@@ -1,0 +1,92 @@
+{
+  "id": "a1-u05-l04-checkpoint",
+  "unitId": "a1-u05-home",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Shtëpia dhe dhomat",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u05-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "In my room has a desk.",
+        "There is a desk in my room.",
+        "There are a desk in my room.",
+        "I am in home."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Përdor 'There is' për njëjës dhe 'in my room'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l04-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso:",
+      "sentenceWithBlank": "___ two bedrooms in our apartment.",
+      "accepted": [
+        "There are"
+      ],
+      "options": [
+        "There is",
+        "There are",
+        "Have"
+      ],
+      "explanationSq": "'Two bedrooms' është shumës -> 'There are'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l04-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Çelësat janë mbi tavolinë.",
+      "acceptedEn": [
+        "The keys are on the table",
+        "The keys are on the table."
+      ],
+      "hintSq": "Përdor 'on the table'.",
+      "explanationSq": "Sipërfaqet marrin 'on'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l04-ex04",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Ndjehu si në shtëpinë tënde!'",
+      "tokens": [
+        "Make",
+        "yourself",
+        "at",
+        "home!",
+        "do",
+        "in"
+      ],
+      "acceptedEn": [
+        "Make yourself at home!",
+        "Make yourself at home"
+      ],
+      "explanationSq": "'Make yourself at home!' me 'make' dhe 'at'.",
+      "errorTags": [
+        "ALB_MAKE_DO",
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l04-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "There is a big table in the kitchen.",
+      "options": [
+        "Ka një tavolinë të madhe në kuzhinë.",
+        "Ka dy karrige në dhomë.",
+        "Jam në shtëpi tani.",
+        "Ku është banjoja?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Big table' = tavolinë e madhe; 'kitchen' = kuzhinë.",
+      "errorTags": []
+    }
+  ]
+}

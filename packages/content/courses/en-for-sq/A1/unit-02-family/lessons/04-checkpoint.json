@@ -1,0 +1,91 @@
+{
+  "id": "a1-u02-l04-checkpoint",
+  "unitId": "a1-u02-family",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Familja dhe njerëzit",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u02-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "My brother have 18 years.",
+        "My brother is 18 years old.",
+        "My brother are 18.",
+        "Brother of me is 18."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me 'my brother' (he) përdorim 'is', jo 'have'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l04-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pronorin e duhur për Ilirin:",
+      "sentenceWithBlank": "Ilir is happy. ___ family is here.",
+      "accepted": [
+        "His",
+        "his"
+      ],
+      "options": [
+        "His",
+        "Her",
+        "He",
+        "It"
+      ],
+      "explanationSq": "Meqë Iliri është mashkull, përdorim 'His'.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u02-l04-ex03",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: 'Sa vjeç je?'",
+      "tokens": [
+        "you",
+        "old",
+        "How",
+        "are"
+      ],
+      "acceptedEn": [
+        "How old are you",
+        "How old are you?"
+      ],
+      "explanationSq": "Rendi i pyetjes: How old + are + you?",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u02-l04-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Prindërit e mi janë nga Shqipëria.",
+      "acceptedEn": [
+        "My parents are from Albania",
+        "My parents are from Albania."
+      ],
+      "hintSq": "'parents' merr foljen në shumës 'are'.",
+      "explanationSq": "'My parents' është shumës, ndaj merr 'are'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l04-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "Say hi to your family!",
+      "options": [
+        "Të fala familjes!",
+        "Sa vjeç je?",
+        "Kjo është motra ime.",
+        "Kam dy vëllezër."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Say hi to your family!' = Të fala familjes!",
+      "errorTags": []
+    }
+  ]
+}

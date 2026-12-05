@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
-import { getCourse, getLesson, getLessonsForUnit } from "@aleng/content";
+import { getLesson, getUnitsForLevel } from "@aleng/content";
+import { DEFAULT_UNIT_UNLOCK_SCORE } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import type { AccentPref } from "@/lib/progress/guest-store";
 import { LessonPlayer } from "@/features/lesson/lesson-player";
@@ -19,16 +20,24 @@ export default async function LessonPage({
   }
 
   let nextLessonId: string | undefined;
-  const course = getCourse();
-  for (const level of course.levels) {
-    const unitSummary = level.units.find((u) => u.id === lesson.unitId);
-    if (unitSummary) {
-      const siblings = getLessonsForUnit(unitSummary.slug);
-      const currentIdx = siblings.findIndex((l) => l.id === lesson.id);
-      if (currentIdx >= 0 && currentIdx + 1 < siblings.length) {
-        nextLessonId = siblings[currentIdx + 1]!.id;
-      }
-      break;
+  let nextUnitTitleSq: string | undefined;
+  let minCheckpointScore = DEFAULT_UNIT_UNLOCK_SCORE;
+
+  const units = getUnitsForLevel("A1");
+  const unitIdx = units.findIndex((entry) => entry.unit.id === lesson.unitId);
+  if (unitIdx >= 0) {
+    const currentEntry = units[unitIdx]!;
+    minCheckpointScore =
+      currentEntry.unit.unlockRule.minCheckpointScore ??
+      DEFAULT_UNIT_UNLOCK_SCORE;
+    const siblings = currentEntry.lessons;
+    const currentIdx = siblings.findIndex((l) => l.id === lesson.id);
+    if (currentIdx >= 0 && currentIdx + 1 < siblings.length) {
+      nextLessonId = siblings[currentIdx + 1]!.id;
+    } else if (unitIdx + 1 < units.length) {
+      const nextEntry = units[unitIdx + 1]!;
+      nextLessonId = nextEntry.lessons[0]?.id;
+      nextUnitTitleSq = nextEntry.unit.titleSq;
     }
   }
 
@@ -57,6 +66,8 @@ export default async function LessonPage({
     <LessonPlayer
       lesson={lesson}
       nextLessonId={nextLessonId}
+      nextUnitTitleSq={nextUnitTitleSq}
+      minCheckpointScore={minCheckpointScore}
       isAuthenticated={isAuthenticated}
       initialAccent={initialAccent}
     />

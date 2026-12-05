@@ -1,0 +1,145 @@
+{
+  "id": "a1-u02-l03-phrases",
+  "unitId": "a1-u02-family",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza për familjen dhe takimet",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u02-this-is-my",
+      "textEn": "This is my brother, Besnik.",
+      "meaningSq": "Ky është vëllai im, Besniku.",
+      "register": "neutral",
+      "contextSq": "Mënyra më natyrale për të prezantuar dikë në grup.",
+      "exampleEn": "Sara, this is my brother, Besnik.",
+      "exampleSq": "Sara, ky është vëllai im, Besniku.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u02-how-old",
+      "textEn": "How old are you?",
+      "meaningSq": "Sa vjeç je?",
+      "register": "neutral",
+      "contextSq": "Pyetja standarde për moshën (fjalë për fjalë: 'Sa i vjetër je?').",
+      "exampleEn": "How old are you? — I'm twenty-two.",
+      "exampleSq": "Sa vjeç je? — Jam njëzet e dy.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u02-do-you-have-siblings",
+      "textEn": "Do you have any brothers or sisters?",
+      "meaningSq": "A ke vëllezër apo motra?",
+      "register": "neutral",
+      "contextSq": "Pyetje e shpeshtë kur njihesh me njerëz të rinj.",
+      "exampleEn": "Do you have any brothers or sisters? — Yes, one sister.",
+      "exampleSq": "A ke vëllezër apo motra? — Po, një motër.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u02-say-hi-to",
+      "textEn": "Say hi to your family!",
+      "meaningSq": "Të fala familjes!",
+      "register": "informal",
+      "contextSq": "Thuhet në fund të bisedës ose telefonatës me një mik.",
+      "exampleEn": "It was great seeing you. Say hi to your family!",
+      "exampleSq": "U kënaqa që u pamë. Të fala familjes!",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u02-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua 'Të fala familjes!' në anglisht?",
+      "options": [
+        "Tell hello your family.",
+        "Say hi to your family!",
+        "Give family hello.",
+        "How old is your family?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Say hi to...' është shprehja e saktë për 'bëj të fala'.",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ]
+    },
+    {
+      "id": "a1-u02-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "How old are you?",
+      "options": [
+        "Si je?",
+        "Nga je?",
+        "Sa vjeç je?",
+        "Si quhesh?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'How old are you?' pyet për moshën.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l03-ex03",
+      "kind": "word_bank",
+      "promptSq": "Formo fjalinë: 'Ky është shoku im.'",
+      "tokens": [
+        "This",
+        "is",
+        "my",
+        "friend",
+        "he",
+        "are"
+      ],
+      "acceptedEn": [
+        "This is my friend",
+        "This is my friend."
+      ],
+      "explanationSq": "Për prezantimin e një personi përdorim 'This is...'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "How old are you?",
+          "sq": "Sa vjeç je?"
+        },
+        {
+          "id": "p2",
+          "en": "Say hi to your family!",
+          "sq": "Të fala familjes!"
+        },
+        {
+          "id": "p3",
+          "en": "This is my sister.",
+          "sq": "Kjo është motra ime."
+        },
+        {
+          "id": "p4",
+          "en": "My parents",
+          "sq": "Prindërit e mi"
+        }
+      ],
+      "explanationSq": "Këto fraza përdoren vazhdimisht në biseda për familjen.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "This is my mother.",
+      "acceptedSq": [
+        "Kjo është nëna ime",
+        "Kjo eshte nena ime",
+        "Kjo është mami im",
+        "Kjo eshte mami im"
+      ],
+      "explanationSq": "'This is my mother' = Kjo është nëna ime.",
+      "errorTags": []
+    }
+  ]
+}

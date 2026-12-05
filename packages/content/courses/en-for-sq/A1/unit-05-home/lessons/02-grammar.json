@@ -1,0 +1,119 @@
+{
+  "id": "a1-u05-l02-grammar",
+  "unitId": "a1-u05-home",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "There is / There are dhe vendndodhja",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u05-there-is-are",
+    "slug": "there-is-there-are",
+    "titleSq": "Shprehjet 'There is / There are' (Ka) dhe parafjalët e vendit",
+    "explanationSq": "Për të thënë që diçka ekziston diku ('ka'), anglishtja përdor 'There is' për njëjës (There is a bed) dhe 'There are' për shumës (There are two beds). Për vendndodhjen: 'in' (brenda), 'on' (mbi sipërfaqe), 'under' (poshtë), 'next to' (ngjitur me).",
+    "albanianContrastSq": "Në shqip themi thjesht 'Ka dy karrige' ose 'Ka një problem', ndaj shqipfolësit shpesh shkruajnë 'Has two chairs' ose 'Have a problem'. KJO ËSHTË GABIM: 'ka' e përgjithshme në anglisht thuhet gjithmonë 'There is / There are', kurrë 'Has/Have'!",
+    "commonErrors": [
+      {
+        "wrong": "In the room has two beds.",
+        "right": "There are two beds in the room.",
+        "noteSq": "Mos përdor 'has' për 'ka'; përdor 'There is / There are'.",
+        "errorTag": "ALB_SUBJECT_DROP"
+      },
+      {
+        "wrong": "There is four chairs.",
+        "right": "There are four chairs.",
+        "noteSq": "Për numrin shumës (two, three, four...) përdoret 'There are'.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u05-l02-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh 'There is' ose 'There are':",
+      "sentenceWithBlank": "___ a sofa in the living room.",
+      "accepted": [
+        "There is",
+        "There's"
+      ],
+      "options": [
+        "There is",
+        "There are",
+        "Has",
+        "It have"
+      ],
+      "explanationSq": "'A sofa' është njëjës, ndaj përdorim 'There is'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l02-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua saktë 'Ka tri dritare në dhomë'?",
+      "options": [
+        "Has three windows in the room.",
+        "There is three windows in the room.",
+        "There are three windows in the room.",
+        "In the room have three windows."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Shumësi kërkon 'There are' (jo 'Has' dhe jo 'There is').",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u05-l02-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh parafjalën e saktë:",
+      "sentenceWithBlank": "The shoes are ___ the bed.",
+      "accepted": [
+        "under"
+      ],
+      "options": [
+        "under",
+        "at",
+        "between"
+      ],
+      "explanationSq": "'Under the bed' = poshtë krevatit.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l02-ex04",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit: 'Ka një tavolinë në kuzhinë.'",
+      "tokens": [
+        "is",
+        "in",
+        "There",
+        "the",
+        "a",
+        "table",
+        "kitchen"
+      ],
+      "acceptedEn": [
+        "There is a table in the kitchen",
+        "There is a table in the kitchen."
+      ],
+      "explanationSq": "There is + sendi + vendi.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u05-l02-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Ka dy karrige.",
+      "acceptedEn": [
+        "There are two chairs",
+        "There are two chairs."
+      ],
+      "hintSq": "Përdor 'There are' për shumës.",
+      "explanationSq": "'There are two chairs' = Ka dy karrige.",
+      "errorTags": []
+    }
+  ]
+}

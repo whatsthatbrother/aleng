@@ -1,18 +1,24 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { motion } from "motion/react";
 import {
   BookOpen,
   CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   Lock,
   MessageCircle,
   Play,
   RotateCcw,
   Sparkles,
+  Target,
+  Trophy,
 } from "lucide-react";
-import type { LessonData, LevelData } from "@aleng/content";
-import { useGuestState } from "@/lib/progress/guest-store";
+import type { LevelData, UnitWithLessons } from "@aleng/content";
+import { DEFAULT_UNIT_UNLOCK_SCORE, isUnitUnlocked } from "@aleng/core";
+import { getTodayGuestXp, useGuestState } from "@/lib/progress/guest-store";
 import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
@@ -26,77 +32,197 @@ import { cn } from "@/lib/utils";
 
 interface UnitPathMapProps {
   level: LevelData;
-  activeUnitLessons: LessonData[];
+  unitsWithLessons: UnitWithLessons[];
+  todayIso: string;
   isAuthenticated?: boolean;
   serverCompletedLessons?: Record<string, { bestScore: number }>;
+  serverTodayXp?: number;
+  serverDailyGoalXp?: number;
 }
 
 const lessonIconByType: Record<string, typeof BookOpen> = {
   vocab: Sparkles,
   grammar: BookOpen,
   phrases: MessageCircle,
+  checkpoint: Trophy,
 };
 
 const lessonLabelByType: Record<string, string> = {
   vocab: "Fjalori",
   grammar: "Gramatika",
   phrases: "Fraza reale",
+  checkpoint: "Checkpoint",
 };
 
 export function UnitPathMap({
   level,
-  activeUnitLessons,
+  unitsWithLessons,
+  todayIso,
   isAuthenticated = false,
   serverCompletedLessons = {},
+  serverTodayXp = 0,
+  serverDailyGoalXp = 20,
 }: UnitPathMapProps) {
   const guestState = useGuestState();
+  const [expandedOverrides, setExpandedOverrides] = useState<
+    Record<string, boolean>
+  >({});
+
   const completedMap = isAuthenticated
     ? serverCompletedLessons
     : guestState.completedLessons;
 
-  const completedCountInUnit1 = activeUnitLessons.filter((l) =>
-    Boolean(completedMap[l.id])
-  ).length;
-  const unit1Done =
-    activeUnitLessons.length > 0 &&
-    completedCountInUnit1 === activeUnitLessons.length;
-  const completedUnitsCount = unit1Done ? 1 : 0;
-  const levelProgressPercent = Math.max(
-    4,
-    Math.round((completedCountInUnit1 / (level.units.length * 3)) * 100)
+  const todayXp = isAuthenticated
+    ? serverTodayXp
+    : getTodayGuestXp(guestState, todayIso);
+  const dailyGoalXp = isAuthenticated
+    ? serverDailyGoalXp
+    : guestState.dailyGoalXp;
+  const dailyGoalPercent = Math.min(
+    100,
+    Math.round((todayXp / Math.max(1, dailyGoalXp)) * 100)
   );
+  const dailyGoalMet = todayXp >= dailyGoalXp;
+
+  const unitStatuses = unitsWithLessons.map((entry, idx) => {
+    const prevEntry = idx > 0 ? unitsWithLessons[idx - 1] : undefined;
+    const prevCheckpoint = prevEntry?.lessons.find(
+      (l) => l.type === "checkpoint"
+    );
+    const prevCheckpointScore = prevCheckpoint
+      ? (completedMap[prevCheckpoint.id]?.bestScore ?? null)
+      : null;
+    const unlockThreshold =
+      prevEntry?.unit.unlockRule.minCheckpointScore ??
+      DEFAULT_UNIT_UNLOCK_SCORE;
+
+    const unlocked = isUnitUnlocked({
+      unitOrder: entry.unit.order,
+      previousUnitCheckpointScore: prevCheckpointScore,
+      minCheckpointScore: unlockThreshold,
+    });
+
+    const ownCheckpoint = entry.lessons.find((l) => l.type === "checkpoint");
+    const ownMin =
+      entry.unit.unlockRule.minCheckpointScore ?? DEFAULT_UNIT_UNLOCK_SCORE;
+    const ownCheckpointScore = ownCheckpoint
+      ? (completedMap[ownCheckpoint.id]?.bestScore ?? null)
+      : null;
+    const passed =
+      ownCheckpointScore !== null && ownCheckpointScore >= ownMin;
+
+    return { unlocked, passed };
+  });
+
+  const firstActiveIdx = unitStatuses.findIndex((s) => s.unlocked && !s.passed);
+  const defaultExpandedId =
+    firstActiveIdx >= 0
+      ? unitsWithLessons[firstActiveIdx]?.unit.id
+      : unitsWithLessons[0]?.unit.id;
+
+  const totalLessonsCount = unitsWithLessons.reduce(
+    (sum, entry) => sum + entry.lessons.length,
+    0
+  );
+  const completedLessonsCount = unitsWithLessons.reduce(
+    (sum, entry) =>
+      sum + entry.lessons.filter((l) => Boolean(completedMap[l.id])).length,
+    0
+  );
+  const completedUnitsCount = unitStatuses.filter((s) => s.passed).length;
+  const levelProgressPercent =
+    totalLessonsCount > 0
+      ? Math.max(
+          completedLessonsCount > 0 ? 4 : 0,
+          Math.round((completedLessonsCount / totalLessonsCount) * 100)
+        )
+      : 0;
+
+  const toggleUnit = (unitId: string, currentlyExpanded: boolean) => {
+    setExpandedOverrides((prev) => ({
+      ...prev,
+      [unitId]: !currentlyExpanded,
+    }));
+  };
 
   return (
     <div className="space-y-6">
-      {/* Level Banner */}
-      <Card className="border-emerald-500/30 bg-gradient-to-br from-emerald-50 via-card to-card dark:from-emerald-950/50">
-        <CardHeader className="pb-3">
-          <div className="flex items-center justify-between">
-            <span className="inline-flex items-center rounded-full bg-emerald-500/15 px-3 py-0.5 text-xs font-bold text-emerald-700 dark:text-emerald-400">
-              Niveli {level.code}
-            </span>
-            <span className="text-xs text-muted-foreground">
-              {level.units.length} njësi
-            </span>
-          </div>
-          <CardTitle className="text-xl mt-2">{level.titleSq}</CardTitle>
-          <CardDescription>{level.canDoSq[0]}</CardDescription>
-        </CardHeader>
-        <CardContent className="space-y-2">
-          <div className="flex justify-between text-xs text-muted-foreground">
-            <span>Progresi i nivelit</span>
-            <span className="font-semibold text-foreground">
-              {completedUnitsCount} / {level.units.length} njësi
-            </span>
-          </div>
-          <Progress value={levelProgressPercent} className="h-2" />
-        </CardContent>
-      </Card>
+      {/* Level + Daily Goal Summary */}
+      <div className="grid gap-3 md:grid-cols-3">
+        <Card className="md:col-span-2 border-emerald-500/30 bg-gradient-to-br from-emerald-50 via-card to-card dark:from-emerald-950/50">
+          <CardHeader className="pb-3">
+            <div className="flex items-center justify-between">
+              <span className="inline-flex items-center rounded-full bg-emerald-500/15 px-3 py-0.5 text-xs font-bold text-emerald-700 dark:text-emerald-400">
+                Niveli {level.code}
+              </span>
+              <span className="text-xs text-muted-foreground">
+                {unitsWithLessons.length} njësi • {totalLessonsCount} mësime
+              </span>
+            </div>
+            <CardTitle className="text-xl mt-2">{level.titleSq}</CardTitle>
+            <CardDescription>{level.canDoSq[0]}</CardDescription>
+          </CardHeader>
+          <CardContent className="space-y-2">
+            <div className="flex justify-between text-xs text-muted-foreground">
+              <span>Progresi i nivelit</span>
+              <span className="font-semibold text-foreground">
+                {completedUnitsCount} / {unitsWithLessons.length} njësi ({completedLessonsCount}/{totalLessonsCount} mësime)
+              </span>
+            </div>
+            <Progress value={levelProgressPercent} className="h-2" />
+          </CardContent>
+        </Card>
+
+        <Card
+          className={cn(
+            "border-border/80",
+            dailyGoalMet &&
+              "border-amber-500/40 bg-amber-50/70 dark:bg-amber-950/20"
+          )}
+        >
+          <CardHeader className="pb-2">
+            <div className="flex items-center justify-between">
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-700 dark:text-amber-400">
+                <Target className="h-4 w-4" />
+                Qëllimi ditor
+              </span>
+              {dailyGoalMet && (
+                <span className="rounded-full bg-emerald-500/15 px-2 py-0.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
+                  Arritur!
+                </span>
+              )}
+            </div>
+            <CardTitle className="text-2xl font-extrabold mt-1">
+              {todayXp} / {dailyGoalXp}{" "}
+              <span className="text-sm font-semibold text-muted-foreground">
+                XP
+              </span>
+            </CardTitle>
+            <CardDescription className="text-xs">
+              {dailyGoalMet
+                ? "E ke përmbushur objektivin e sotëm!"
+                : `Edhe ${Math.max(0, dailyGoalXp - todayXp)} XP për objektivin ditor`}
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <Progress value={dailyGoalPercent} className="h-2" />
+          </CardContent>
+        </Card>
+      </div>
 
       {/* Vertical Winding Path */}
       <div className="relative space-y-5 pl-4 before:absolute before:left-[27px] before:top-6 before:bottom-6 before:w-0.5 before:bg-border/70">
-        {level.units.map((unit, index) => {
-          const isActive = index === 0;
+        {unitsWithLessons.map(({ unit, lessons }, index) => {
+          const status = unitStatuses[index]!;
+          const isUnlocked = status.unlocked;
+          const isPassed = status.passed;
+          const isExpanded =
+            isUnlocked &&
+            (expandedOverrides[unit.id] ?? unit.id === defaultExpandedId);
+          const completedInUnit = lessons.filter((l) =>
+            Boolean(completedMap[l.id])
+          ).length;
+
           const offsetClass =
             index % 2 === 1 ? "sm:translate-x-2" : "sm:-translate-x-1";
 
@@ -105,25 +231,33 @@ export function UnitPathMap({
               key={unit.id}
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: Math.min(index * 0.04, 0.3) }}
+              transition={{ duration: 0.2, delay: Math.min(index * 0.03, 0.25) }}
               className={cn("relative pl-10", offsetClass)}
             >
               {/* Node Circle */}
               <div
                 className={cn(
                   "absolute left-0 top-5 flex h-7 w-7 items-center justify-center rounded-full border-2 text-xs font-bold shadow-sm",
-                  isActive
-                    ? "border-emerald-500 bg-emerald-600 text-white ring-4 ring-emerald-500/20 dark:border-emerald-400 dark:bg-emerald-500 dark:text-zinc-950"
-                    : "border-border bg-muted text-muted-foreground"
+                  isPassed
+                    ? "border-emerald-500 bg-emerald-500 text-white dark:text-zinc-950"
+                    : isUnlocked
+                      ? "border-emerald-500 bg-emerald-600 text-white ring-4 ring-emerald-500/20 dark:border-emerald-400 dark:bg-emerald-500 dark:text-zinc-950"
+                      : "border-border bg-muted text-muted-foreground"
                 )}
               >
-                {isActive ? unit.order : <Lock className="h-3.5 w-3.5" />}
+                {isPassed ? (
+                  <CheckCircle2 className="h-4 w-4" />
+                ) : isUnlocked ? (
+                  unit.order
+                ) : (
+                  <Lock className="h-3.5 w-3.5" />
+                )}
               </div>
 
               <Card
                 className={cn(
                   "transition-all",
-                  isActive
+                  isUnlocked
                     ? "border-emerald-500/50 bg-card shadow-md shadow-emerald-500/5"
                     : "border-border/60 bg-card/50 opacity-75"
                 )}
@@ -133,31 +267,61 @@ export function UnitPathMap({
                     <span
                       className={cn(
                         "text-[11px] font-semibold uppercase tracking-wider",
-                        isActive ? "text-emerald-700 dark:text-emerald-400" : "text-muted-foreground"
+                        isUnlocked
+                          ? "text-emerald-700 dark:text-emerald-400"
+                          : "text-muted-foreground"
                       )}
                     >
                       Njësia {unit.order} •{" "}
-                      {isActive
-                        ? unit1Done
-                          ? "Përfunduar"
-                          : "E hapur"
-                        : "E mbyllur"}
+                      {isPassed
+                        ? "Përfunduar"
+                        : isUnlocked
+                          ? `E hapur (${completedInUnit}/${lessons.length})`
+                          : "E mbyllur"}
                     </span>
-                    {!isActive && (
+
+                    {isUnlocked ? (
+                      <button
+                        type="button"
+                        onClick={() => toggleUnit(unit.id, isExpanded)}
+                        className="inline-flex items-center gap-1 rounded-lg border border-border/80 px-2.5 py-1 text-xs font-medium text-muted-foreground hover:bg-muted hover:text-foreground"
+                        aria-expanded={isExpanded}
+                      >
+                        {isExpanded ? (
+                          <>
+                            Mbyll
+                            <ChevronUp className="h-3.5 w-3.5" />
+                          </>
+                        ) : (
+                          <>
+                            Shfaq mësimet
+                            <ChevronDown className="h-3.5 w-3.5" />
+                          </>
+                        )}
+                      </button>
+                    ) : (
                       <Lock className="h-4 w-4 text-muted-foreground shrink-0" />
                     )}
                   </div>
+
                   <CardTitle className="text-base sm:text-lg">
                     {unit.titleSq}
                   </CardTitle>
                   <CardDescription className="text-xs sm:text-sm">
                     {unit.descriptionSq}
                   </CardDescription>
+
+                  {!isUnlocked && (
+                    <p className="text-[11px] font-medium text-amber-700 dark:text-amber-400 pt-1">
+                      Kalo Checkpoint-in e Njësisë {unit.order - 1} (≥ 80%) për
+                      ta hapur këtë njësi.
+                    </p>
+                  )}
                 </CardHeader>
 
-                {isActive && (
+                {isExpanded && (
                   <CardContent className="pt-2 space-y-2.5">
-                    {activeUnitLessons.map((lesson, lessonIdx) => {
+                    {lessons.map((lesson, lessonIdx) => {
                       const LessonIcon =
                         lessonIconByType[lesson.type] ?? CheckCircle2;
                       const typeLabel =
@@ -165,25 +329,37 @@ export function UnitPathMap({
 
                       const completion = completedMap[lesson.id];
                       const isCompleted = Boolean(completion);
+                      const isCheckpoint = lesson.type === "checkpoint";
+                      const checkpointNeedsRetry =
+                        isCheckpoint &&
+                        completion !== undefined &&
+                        completion.bestScore <
+                          (unit.unlockRule.minCheckpointScore ??
+                            DEFAULT_UNIT_UNLOCK_SCORE);
+
                       const prevLesson =
-                        lessonIdx > 0
-                          ? activeUnitLessons[lessonIdx - 1]
-                          : null;
-                      const isUnlocked =
+                        lessonIdx > 0 ? lessons[lessonIdx - 1] : null;
+                      const lessonUnlocked =
                         lessonIdx === 0 ||
                         Boolean(prevLesson && completedMap[prevLesson.id]);
-                      const isCurrent = isUnlocked && !isCompleted;
+                      const isCurrent =
+                        (lessonUnlocked && !isCompleted) ||
+                        checkpointNeedsRetry;
 
                       return (
                         <div
                           key={lesson.id}
                           className={cn(
                             "flex items-center justify-between gap-3 rounded-xl border p-3",
+                            checkpointNeedsRetry &&
+                              "border-amber-500/50 bg-amber-50/70 dark:bg-amber-950/20",
                             isCurrent &&
+                              !checkpointNeedsRetry &&
                               "border-emerald-500/40 bg-emerald-500/10",
                             isCompleted &&
+                              !checkpointNeedsRetry &&
                               "border-emerald-500/30 bg-emerald-50/70 dark:bg-emerald-950/20",
-                            !isUnlocked &&
+                            !lessonUnlocked &&
                               "border-border/60 bg-background/50 opacity-75"
                           )}
                         >
@@ -191,13 +367,19 @@ export function UnitPathMap({
                             <div
                               className={cn(
                                 "flex h-9 w-9 shrink-0 items-center justify-center rounded-lg",
-                                isCurrent && "bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950",
+                                checkpointNeedsRetry &&
+                                  "bg-amber-600 text-white dark:bg-amber-500 dark:text-zinc-950",
+                                isCurrent &&
+                                  !checkpointNeedsRetry &&
+                                  "bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950",
                                 isCompleted &&
+                                  !checkpointNeedsRetry &&
                                   "bg-emerald-500/20 text-emerald-700 dark:text-emerald-400",
-                                !isUnlocked && "bg-muted text-muted-foreground"
+                                !lessonUnlocked &&
+                                  "bg-muted text-muted-foreground"
                               )}
                             >
-                              {isCompleted ? (
+                              {isCompleted && !checkpointNeedsRetry ? (
                                 <CheckCircle2 className="h-4 w-4" />
                               ) : (
                                 <LessonIcon className="h-4 w-4" />
@@ -212,24 +394,38 @@ export function UnitPathMap({
                                 {lesson.xp} XP
                                 {completion &&
                                   ` • ${Math.round(completion.bestScore * 100)}%`}
+                                {isCheckpoint &&
+                                  (!completion || checkpointNeedsRetry) &&
+                                  " • Kërkon ≥ 80%"}
                               </p>
                             </div>
                           </div>
 
-                          {isUnlocked ? (
+                          {lessonUnlocked ? (
                             <Link
                               href={`/lesson/${lesson.id}`}
                               className={cn(
                                 buttonVariants({
                                   size: "sm",
-                                  variant: isCompleted ? "outline" : "default",
+                                  variant:
+                                    isCompleted && !checkpointNeedsRetry
+                                      ? "outline"
+                                      : "default",
                                 }),
                                 "shrink-0 font-semibold",
+                                checkpointNeedsRetry &&
+                                  "bg-amber-600 text-white hover:bg-amber-500 dark:bg-amber-500 dark:text-zinc-950",
                                 isCurrent &&
+                                  !checkpointNeedsRetry &&
                                   "bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400"
                               )}
                             >
-                              {isCompleted ? (
+                              {checkpointNeedsRetry ? (
+                                <>
+                                  <RotateCcw className="mr-1 h-3.5 w-3.5" />
+                                  Riprovo
+                                </>
+                              ) : isCompleted ? (
                                 <>
                                   <RotateCcw className="mr-1 h-3.5 w-3.5" />
                                   Përsërit

@@ -32,7 +32,10 @@ export default async function AppLayout({
           .select("current")
           .eq("user_id", userId)
           .maybeSingle(),
-        supabase.from("xp_events").select("amount").eq("user_id", userId),
+        supabase
+          .from("xp_events")
+          .select("amount, created_at")
+          .eq("user_id", userId),
         supabase
           .from("srs_cards")
           .select("*", { count: "exact", head: true })
@@ -45,10 +48,21 @@ export default async function AppLayout({
           .eq("resolved", false),
       ]);
 
+      const todayIso = nowIso.slice(0, 10);
       const totalXp = (xpRows ?? []).reduce(
         (sum, row) => sum + (typeof row.amount === "number" ? row.amount : 0),
         0
       );
+      const todayXp = (xpRows ?? []).reduce((sum, row) => {
+        if (
+          typeof row.created_at === "string" &&
+          row.created_at.startsWith(todayIso) &&
+          typeof row.amount === "number"
+        ) {
+          return sum + row.amount;
+        }
+        return sum;
+      }, 0);
 
       const uniqueMistakes = new Set(
         (mistakeRows ?? []).map((m) => m.exercise_id)
@@ -64,6 +78,7 @@ export default async function AppLayout({
         displayName: profile?.display_name ?? fallbackName,
         dailyGoalXp: profile?.daily_goal_xp ?? 20,
         totalXp,
+        todayXp,
         streakCurrent: streak?.current ?? 0,
         reviewBadgeCount: (dueCount ?? 0) + uniqueMistakes,
       };

@@ -1,5 +1,6 @@
 "use server";
 
+import { revalidatePath } from "next/cache";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { z } from "zod";
@@ -249,4 +250,51 @@ export async function saveOnboardingAction(
   );
 
   redirect("/learn");
+}
+
+const updatePrefsSchema = z.object({
+  nativeDialect: z.enum(["geg", "tosk"]),
+  goal: z.enum(["work", "travel", "study", "diaspora"]),
+  accentPref: z.enum(["US", "UK"]),
+  dailyGoalXp: z.number().int().min(10).max(200),
+});
+
+export async function updateProfilePrefsAction(
+  raw: z.infer<typeof updatePrefsSchema>
+): Promise<AuthActionState> {
+  const parsed = updatePrefsSchema.safeParse(raw);
+  if (!parsed.success) {
+    return { error: "Preferenca të pavlefshme." };
+  }
+
+  const supabase = await createServerSupabaseClient();
+  if (!supabase) {
+    return { error: "Supabase nuk është konfiguruar ende." };
+  }
+
+  const { data: claimsData } = await supabase.auth.getClaims();
+  const userId = claimsData?.claims?.sub;
+  if (!userId) {
+    return { error: "Duhet të jesh i kyçur për të ndryshuar preferencat." };
+  }
+
+  const { error } = await supabase
+    .from("profiles")
+    .update({
+      native_dialect: parsed.data.nativeDialect,
+      goal: parsed.data.goal,
+      accent_pref: parsed.data.accentPref,
+      daily_goal_xp: parsed.data.dailyGoalXp,
+    })
+    .eq("user_id", userId);
+
+  if (error) {
+    return { error: `Nuk u ruajt: ${error.message}` };
+  }
+
+  revalidatePath("/profile");
+  revalidatePath("/learn");
+  revalidatePath("/", "layout");
+
+  return { success: "Preferencat u ruajtën." };
 }

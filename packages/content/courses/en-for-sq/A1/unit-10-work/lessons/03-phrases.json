@@ -1,0 +1,148 @@
+{
+  "id": "a1-u10-l03-phrases",
+  "unitId": "a1-u10-work",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza reale në punë",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u10-what-do-you-do",
+      "textEn": "What do you do for a living?",
+      "meaningSq": "Çfarë pune bën?",
+      "register": "neutral",
+      "contextSq": "Mënyra më natyrale për të pyetur dikë për profesionin e tij.",
+      "exampleEn": "Nice to meet you! What do you do for a living?",
+      "exampleSq": "Gëzohem që u njohëm! Çfarë pune bën?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u10-im-in-a-meeting",
+      "textEn": "I'm in a meeting right now.",
+      "meaningSq": "Jam në një mbledhje tani.",
+      "register": "neutral",
+      "contextSq": "Përgjigje e shpejtë me mesazh kur të telefonojnë në punë.",
+      "exampleEn": "Sorry, I'm in a meeting right now. Can I call you back?",
+      "exampleSq": "Më fal, jam në mbledhje tani. A mund të të marr mbrapsht?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u10-no-problem",
+      "textEn": "No problem at all!",
+      "meaningSq": "Asnjë problem fare!",
+      "register": "informal",
+      "contextSq": "Përgjigje miqësore kur dikush të falënderon ose kërkon ndjesë.",
+      "exampleEn": "Thanks for your help! — No problem at all!",
+      "exampleSq": "Faleminderit për ndihmën! — Asnjë problem fare!",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u10-working-from-home",
+      "textEn": "I'm working from home today.",
+      "meaningSq": "Po punoj nga shtëpia sot.",
+      "register": "neutral",
+      "contextSq": "Shumë e zakonshme në punët e zyrës dhe IT.",
+      "exampleEn": "I'm working from home today, send me an email.",
+      "exampleSq": "Po punoj nga shtëpia sot, më dërgo një email.",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si pyet natyrshëm dikë 'Çfarë pune bën?'",
+      "options": [
+        "What do you do for a living?",
+        "What work you make?",
+        "Who is your job?",
+        "Can you drive?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'What do you do for a living?' (ose shkurt 'What do you do?') është pyetja standarde.",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u10-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "I'm working from home today.",
+      "options": [
+        "Po punoj nga shtëpia sot.",
+        "Jam në mbledhje tani.",
+        "E dua punën time të re.",
+        "Asnjë problem fare!"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Working from home' = duke punuar nga shtëpia.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l03-ex03",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Jam në një mbledhje tani.'",
+      "tokens": [
+        "I'm",
+        "in",
+        "a",
+        "meeting",
+        "now",
+        "at"
+      ],
+      "acceptedEn": [
+        "I'm in a meeting now",
+        "I'm in a meeting now."
+      ],
+      "explanationSq": "Thuhet 'in a meeting' (jo 'at meeting').",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u10-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet e punës:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "What do you do?",
+          "sq": "Çfarë pune bën?"
+        },
+        {
+          "id": "p2",
+          "en": "No problem at all!",
+          "sq": "Asnjë problem fare!"
+        },
+        {
+          "id": "p3",
+          "en": "working from home",
+          "sq": "duke punuar nga shtëpia"
+        },
+        {
+          "id": "p4",
+          "en": "bookshop",
+          "sq": "librari"
+        }
+      ],
+      "explanationSq": "Shprehje të përditshme në punë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "Can you help me?",
+      "acceptedSq": [
+        "A mund të më ndihmosh",
+        "A mund te me ndihmosh",
+        "Mund të më ndihmosh",
+        "Mund te me ndihmosh"
+      ],
+      "explanationSq": "'Can you help me?' = A mund të më ndihmosh?",
+      "errorTags": []
+    }
+  ]
+}

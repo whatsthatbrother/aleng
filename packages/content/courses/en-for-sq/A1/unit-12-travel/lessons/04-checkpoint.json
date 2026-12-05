@@ -1,0 +1,95 @@
+{
+  "id": "a1-u12-l04-checkpoint",
+  "unitId": "a1-u12-travel",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Udhëtimi dhe aeroporti",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u12-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është 100% e saktë në anglisht?",
+      "options": [
+        "Say me where is my luggages.",
+        "Tell me where my luggage is.",
+        "Tell me where my luggages are.",
+        "Need some informations."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Tell me' (jo 'say me') dhe 'luggage is' (i panumërueshëm).",
+      "errorTags": [
+        "ALB_SAY_TELL",
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u12-l04-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh foljen e saktë:",
+      "sentenceWithBlank": "Please ___ him I am at the airport.",
+      "accepted": [
+        "tell"
+      ],
+      "options": [
+        "say",
+        "tell"
+      ],
+      "explanationSq": "Pas 'tell' vjen personi ('him').",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ]
+    },
+    {
+      "id": "a1-u12-l04-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Do të doja të bëj check-in, ju lutem.",
+      "acceptedEn": [
+        "I'd like to check in, please",
+        "I'd like to check in, please.",
+        "I would like to check in, please",
+        "I would like to check in, please."
+      ],
+      "hintSq": "Përdor 'I'd like to check in, please'.",
+      "explanationSq": "Shprehje e sjellshme për hotelin dhe aeroportin.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l04-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "Have a safe flight!",
+      "options": [
+        "Fluturim të mbarë!",
+        "Fluturimi im ka vonesë.",
+        "Ku është pasaporta?",
+        "Kam një rezervim."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Have a safe flight!' = Fluturim të mbarë!",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l04-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Bagazhi im është këtu.'",
+      "tokens": [
+        "My",
+        "luggage",
+        "is",
+        "here",
+        "are",
+        "luggages"
+      ],
+      "acceptedEn": [
+        "My luggage is here",
+        "My luggage is here."
+      ],
+      "explanationSq": "'Luggage' merr gjithmonë njëjësin 'is'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    }
+  ]
+}

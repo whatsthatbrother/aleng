@@ -1,0 +1,119 @@
+{
+  "id": "a1-u09-l02-grammar",
+  "unitId": "a1-u09-weather",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Present Continuous: çfarë po ndodh tani",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u09-present-continuous",
+    "slug": "present-continuous-weather",
+    "titleSq": "Present Continuous (am/is/are + -ing) dhe moti me 'It is'",
+    "explanationSq": "Për një veprim që po ndodh pikërisht tani përdorim: 'am/is/are + folje + -ing' (I am working now, It is raining). Për motin në përgjithësi ose zakonet përdorim Present Simple (It rains a lot in autumn).",
+    "albanianContrastSq": "Shqipfolësit bëjnë dy gabime tipike këtu: 1) thonë 'Is raining' pa 'It'; 2) thonë 'I working' ose 'It raining' duke harruar foljen 'am/is/are' para '-ing'.",
+    "commonErrors": [
+      {
+        "wrong": "Is raining outside.",
+        "right": "It is raining outside.",
+        "noteSq": "Gjithmonë vendos 'It' para 'is raining'.",
+        "errorTag": "ALB_SUBJECT_DROP"
+      },
+      {
+        "wrong": "She working right now.",
+        "right": "She is working right now.",
+        "noteSq": "Para foljes me '-ing' duhet patjetër 'am / is / are'.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u09-l02-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua 'Po bie shi tani' në anglisht?",
+      "options": [
+        "Is raining now.",
+        "It raining now.",
+        "It is raining now.",
+        "It rainsing now."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Duhet edhe 'It', edhe 'is', edhe 'raining'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l02-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso kohën e tashme të vazhduar:",
+      "sentenceWithBlank": "Look! They ___ playing football.",
+      "accepted": [
+        "are"
+      ],
+      "options": [
+        "is",
+        "are",
+        "do"
+      ],
+      "explanationSq": "Me 'they' përdorim 'are' + playing.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l02-ex03",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit: 'Unë po studioj anglisht tani.'",
+      "tokens": [
+        "English",
+        "am",
+        "now",
+        "I",
+        "studying"
+      ],
+      "acceptedEn": [
+        "I am studying English now",
+        "I am studying English now."
+      ],
+      "explanationSq": "I + am + studying + English + now.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l02-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Po bie shi.",
+      "acceptedEn": [
+        "It is raining",
+        "It's raining",
+        "It is raining.",
+        "It's raining."
+      ],
+      "hintSq": "Përdor 'It is' + 'raining'.",
+      "explanationSq": "'It's raining' = po bie shi.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l02-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen:",
+      "sentenceWithBlank": "What ___ you doing right now?",
+      "accepted": [
+        "are"
+      ],
+      "options": [
+        "do",
+        "are",
+        "is"
+      ],
+      "explanationSq": "Kur folja kryesore mbaron me '-ing' (doing), ndihmësja është 'are', jo 'do'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    }
+  ]
+}

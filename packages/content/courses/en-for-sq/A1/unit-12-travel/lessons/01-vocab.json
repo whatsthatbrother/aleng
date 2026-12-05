@@ -1,0 +1,227 @@
+{
+  "id": "a1-u12-l01-vocab",
+  "unitId": "a1-u12-travel",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Aeroporti, hoteli dhe udhëtimi",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u12-airport",
+      "lemma": "airport",
+      "pos": "noun",
+      "ipaUs": "/ˈerpɔːrt/",
+      "ipaUk": "/ˈeəpɔːt/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "aeroport",
+          "exampleEn": "We arrive at the airport early.",
+          "exampleSq": "Arrijmë në aeroport herët.",
+          "collocations": [
+            "at the airport",
+            "airport bus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u12-ticket",
+      "lemma": "ticket",
+      "pos": "noun",
+      "ipaUs": "/ˈtɪkɪt/",
+      "ipaUk": "/ˈtɪkɪt/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "biletë",
+          "exampleEn": "Here is my boarding ticket.",
+          "exampleSq": "Ja bileta ime e imbarkimit.",
+          "collocations": [
+            "one-way ticket",
+            "return ticket"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u12-passport",
+      "lemma": "passport",
+      "pos": "noun",
+      "ipaUs": "/ˈpæspɔːrt/",
+      "ipaUk": "/ˈpɑːspɔːt/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "pasaportë",
+          "exampleEn": "Please show your passport at the gate.",
+          "exampleSq": "Ju lutem tregoni pasaportën te porta.",
+          "collocations": [
+            "passport control",
+            "valid passport"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u12-luggage",
+      "lemma": "luggage",
+      "pos": "noun",
+      "ipaUs": "/ˈlʌɡɪdʒ/",
+      "ipaUk": "/ˈlʌɡɪdʒ/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "bagazh (i panumërueshëm!)",
+          "exampleEn": "My luggage is very heavy.",
+          "exampleSq": "Bagazhi im është shumë i rëndë.",
+          "collocations": [
+            "hand luggage",
+            "heavy luggage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u12-hotel",
+      "lemma": "hotel",
+      "pos": "noun",
+      "ipaUs": "/hoʊˈtel/",
+      "ipaUk": "/həʊˈtel/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "hotel",
+          "exampleEn": "I have a reservation at this hotel.",
+          "exampleSq": "Kam një rezervim në këtë hotel.",
+          "collocations": [
+            "hotel room",
+            "stay at a hotel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u12-flight",
+      "lemma": "flight",
+      "pos": "noun",
+      "ipaUs": "/flaɪt/",
+      "ipaUk": "/flaɪt/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "fluturim",
+          "exampleEn": "Have a safe flight!",
+          "exampleSq": "Fluturim të mbarë!",
+          "collocations": [
+            "direct flight",
+            "safe flight"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e udhëtimit:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "airport",
+          "sq": "aeroport"
+        },
+        {
+          "id": "p2",
+          "en": "ticket",
+          "sq": "biletë"
+        },
+        {
+          "id": "p3",
+          "en": "passport",
+          "sq": "pasaportë"
+        },
+        {
+          "id": "p4",
+          "en": "flight",
+          "sq": "fluturim"
+        }
+      ],
+      "explanationSq": "Fjalori themelor në aeroport.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "I have a reservation at this hotel.",
+      "options": [
+        "Kam një rezervim në këtë hotel.",
+        "Bagazhi im është i rëndë.",
+        "Ku është porta e nisjes?",
+        "Fluturim të mbarë!"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Reservation' = rezervim.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën:",
+      "sentenceWithBlank": "Here is my ___, I am ready to fly.",
+      "accepted": [
+        "passport",
+        "ticket"
+      ],
+      "options": [
+        "passport",
+        "hotel",
+        "luggage",
+        "airport"
+      ],
+      "explanationSq": "'Passport' ose 'ticket' përdoret te kontrolli i aeroportit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l01-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Jam në aeroport.",
+      "acceptedEn": [
+        "I am at the airport",
+        "I'm at the airport",
+        "I am at the airport.",
+        "I'm at the airport."
+      ],
+      "hintSq": "Përdor 'at the airport'.",
+      "explanationSq": "Me vendet si aeroporti, stacioni, hoteli përdorim 'at the...'.",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u12-l01-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Fluturim të mbarë!'",
+      "tokens": [
+        "Have",
+        "a",
+        "safe",
+        "flight!",
+        "is",
+        "make"
+      ],
+      "acceptedEn": [
+        "Have a safe flight!",
+        "Have a safe flight"
+      ],
+      "explanationSq": "'Have a safe flight!' = Udhëtim / fluturim të sigurt e të mbarë!",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    }
+  ]
+}

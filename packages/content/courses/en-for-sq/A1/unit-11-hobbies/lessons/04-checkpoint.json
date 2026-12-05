@@ -1,0 +1,91 @@
+{
+  "id": "a1-u11-l04-checkpoint",
+  "unitId": "a1-u11-hobbies",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Koha e lirë dhe hobit",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u11-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "I go always to the gym.",
+        "I always go to the gym.",
+        "I never don't go to the gym.",
+        "She go to the gym."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Always' vendoset para foljes kryesore 'go'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l04-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Te fjala 'walk', cila shkronjë NUK lexohet?",
+      "options": [
+        "w",
+        "a",
+        "l",
+        "k"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Walk' shqiptohet /wɔːk/ — shkronja 'l' është e heshtur.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l04-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "A je i lirë këtë fundjavë?",
+      "acceptedEn": [
+        "Are you free this weekend?",
+        "Are you free this weekend"
+      ],
+      "hintSq": "Përdor 'Are you free...?'",
+      "explanationSq": "'Are you free this weekend?' = A je i lirë këtë fundjavë?",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l04-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "Sounds good to me!",
+      "options": [
+        "Më duket ide e mirë!",
+        "Ndoshta herën tjetër!",
+        "Jam i zënë sonte.",
+        "Shkoj në palestër."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Sounds good to me!' përdoret kur pranon një propozim.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l04-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Më pëlqen të dëgjoj muzikë.'",
+      "tokens": [
+        "I",
+        "like",
+        "listening",
+        "to",
+        "music",
+        "for"
+      ],
+      "acceptedEn": [
+        "I like listening to music",
+        "I like listening to music."
+      ],
+      "explanationSq": "Folja 'listen' merr gjithmonë parafjalën 'to'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    }
+  ]
+}

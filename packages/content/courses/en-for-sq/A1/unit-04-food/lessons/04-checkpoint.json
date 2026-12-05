@@ -1,0 +1,95 @@
+{
+  "id": "a1-u04-l04-checkpoint",
+  "unitId": "a1-u04-food",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Ushqimi dhe kafeneja",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u04-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "I want a bread.",
+        "I'd like some bread.",
+        "I'd like breads.",
+        "Give me an water."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Bread' është i panumërueshëm dhe merr 'some bread'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l04-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso nyjën:",
+      "sentenceWithBlank": "She is eating ___ apple.",
+      "accepted": [
+        "an"
+      ],
+      "options": [
+        "a",
+        "an",
+        "some"
+      ],
+      "explanationSq": "'Apple' fillon me zanore, ndaj merr 'an'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u04-l04-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "Can we have the bill, please?",
+      "options": [
+        "A mund ta marrim llogarinë, ju lutem?",
+        "A mund ta shohim menynë?",
+        "Një gotë ujë, ju lutem.",
+        "Për këtu apo me vete?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Can we have the bill, please?' = A mund ta marrim llogarinë?",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l04-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "A mund të marr pak ujë, ju lutem?",
+      "acceptedEn": [
+        "Can I have some water, please?",
+        "Can I have some water please",
+        "Can I get some water, please?",
+        "Could I have some water, please?"
+      ],
+      "hintSq": "Përdor 'Can I have some water, please?'.",
+      "explanationSq": "'Water' merr 'some', jo 'a'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l04-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Do të doja të porosis tani.'",
+      "tokens": [
+        "I'd",
+        "like",
+        "to",
+        "order",
+        "now",
+        "want"
+      ],
+      "acceptedEn": [
+        "I'd like to order now",
+        "I'd like to order now."
+      ],
+      "explanationSq": "'I'd like to...' është shprehja më e sjellshme.",
+      "errorTags": []
+    }
+  ]
+}

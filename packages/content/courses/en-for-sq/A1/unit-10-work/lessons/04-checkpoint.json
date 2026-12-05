@@ -1,0 +1,91 @@
+{
+  "id": "a1-u10-l04-checkpoint",
+  "unitId": "a1-u10-work",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Puna dhe profesionet",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u10-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "She can to speak German.",
+        "She cans speak German.",
+        "She can speak German.",
+        "She is speak German."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'can' vjen folja e thjeshtë 'speak'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l04-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Ku i merr librat FALAS për t'i lexuar e për t'i kthyer?",
+      "options": [
+        "At the library",
+        "At the office",
+        "At the factory",
+        "At the meeting"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Library' është biblioteka (false friend me 'librari').",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u10-l04-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Ai është mësues.",
+      "acceptedEn": [
+        "He is a teacher",
+        "He's a teacher",
+        "He is a teacher.",
+        "He's a teacher."
+      ],
+      "hintSq": "Përdor nyjën 'a'.",
+      "explanationSq": "Profesionet në njëjës marrin 'a/an'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u10-l04-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "What do you do for a living?",
+      "options": [
+        "Çfarë pune bën?",
+        "Ku jeton?",
+        "A di të ngasësh makinën?",
+        "Sa orë punon?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Frazë klasike për të pyetur profesionin.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l04-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'A di të flasësh anglisht?'",
+      "tokens": [
+        "Can",
+        "you",
+        "speak",
+        "English?",
+        "to",
+        "speaks"
+      ],
+      "acceptedEn": [
+        "Can you speak English?",
+        "Can you speak English"
+      ],
+      "explanationSq": "Pyetja me 'can' fillon me 'Can you...'.",
+      "errorTags": []
+    }
+  ]
+}

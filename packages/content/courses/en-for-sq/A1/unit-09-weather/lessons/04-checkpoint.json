@@ -1,0 +1,93 @@
+{
+  "id": "a1-u09-l04-checkpoint",
+  "unitId": "a1-u09-weather",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Koha dhe stinët",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u09-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "Is raining outside.",
+        "It is raining outside.",
+        "It raining outside.",
+        "Outside is rain."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Duhet 'It' + 'is' + 'raining'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l04-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso:",
+      "sentenceWithBlank": "What ___ you doing right now?",
+      "accepted": [
+        "are"
+      ],
+      "options": [
+        "do",
+        "are",
+        "have"
+      ],
+      "explanationSq": "Për veprimin tani me '-ing', përdorim 'are'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l04-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Si është moti sot?",
+      "acceptedEn": [
+        "What's the weather like today?",
+        "What is the weather like today?",
+        "What's the weather like today",
+        "What is the weather like today"
+      ],
+      "hintSq": "Përdor 'What's the weather like...?'",
+      "explanationSq": "'What's the weather like today?' është pyetja standarde.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u09-l04-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "It is very cold in winter.",
+      "options": [
+        "Është shumë ftohtë në dimër.",
+        "Është ngrohtë në verë.",
+        "Po bie shi jashtë.",
+        "Mos e harro çadrën."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Cold in winter' = ftohtë në dimër.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l04-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Ajo po lexon tani.'",
+      "tokens": [
+        "She",
+        "is",
+        "reading",
+        "now",
+        "reads",
+        "are"
+      ],
+      "acceptedEn": [
+        "She is reading now",
+        "She is reading now."
+      ],
+      "explanationSq": "Present Continuous: She + is + reading.",
+      "errorTags": []
+    }
+  ]
+}

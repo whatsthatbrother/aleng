@@ -1,0 +1,97 @@
+{
+  "id": "a1-u07-l04-checkpoint",
+  "unitId": "a1-u07-city",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Qyteti dhe drejtimet",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u07-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "I don't see nothing.",
+        "I don't see anything.",
+        "You know where is it?",
+        "Does you live here?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Përdor 'don't ... anything' (pa mohim të dyfishtë).",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l04-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen:",
+      "sentenceWithBlank": "___ you know where the pharmacy is?",
+      "accepted": [
+        "Do",
+        "do"
+      ],
+      "options": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "explanationSq": "Me 'you' pyetja fillon me 'Do'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l04-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Si mund të shkoj te stacioni?",
+      "acceptedEn": [
+        "How do I get to the station?",
+        "How do I get to the station"
+      ],
+      "hintSq": "Përdor 'How do I get to...?'",
+      "explanationSq": "'Get to' përdoret për të pyetur si shkohet diku.",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u07-l04-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "Go straight for two minutes.",
+      "options": [
+        "Ec drejt për dy minuta.",
+        "Kthehu djathtas.",
+        "A është larg?",
+        "Banka është majtas."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Go straight' = ec drejt.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l04-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Ajo nuk punon këtu.'",
+      "tokens": [
+        "She",
+        "doesn't",
+        "work",
+        "here",
+        "works",
+        "don't"
+      ],
+      "acceptedEn": [
+        "She doesn't work here",
+        "She doesn't work here."
+      ],
+      "explanationSq": "Pas 'doesn't' folja 'work' rri pa '-s'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    }
+  ]
+}

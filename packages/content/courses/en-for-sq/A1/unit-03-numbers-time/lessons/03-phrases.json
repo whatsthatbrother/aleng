@@ -1,0 +1,143 @@
+{
+  "id": "a1-u03-l03-phrases",
+  "unitId": "a1-u03-numbers-time",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza për orarin dhe takimet",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u03-what-time",
+      "textEn": "What time is it?",
+      "meaningSq": "Sa është ora?",
+      "register": "neutral",
+      "contextSq": "Pyetja më e thjeshtë dhe e përdorshme kudo.",
+      "exampleEn": "Excuse me, what time is it?",
+      "exampleSq": "Më falni, sa është ora?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u03-im-running-late",
+      "textEn": "I'm running late.",
+      "meaningSq": "Jam pak me vonesë.",
+      "register": "informal",
+      "contextSq": "Shumë më natyrale se 'I am late' kur je rrugës për diku.",
+      "exampleEn": "Sorry, I'm running late! Be there in 10 minutes.",
+      "exampleSq": "Më fal, jam me vonesë! Aty jam për 10 minuta.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u03-on-time",
+      "textEn": "I am right on time.",
+      "meaningSq": "Jam fiks në kohë.",
+      "register": "neutral",
+      "contextSq": "'On time' do të thotë në orarin e caktuar, pa vonesë.",
+      "exampleEn": "The train is right on time today.",
+      "exampleSq": "Treni është fiks në kohë sot.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u03-see-you-at",
+      "textEn": "Let's meet at five.",
+      "meaningSq": "Takohemi në orën pesë.",
+      "register": "informal",
+      "contextSq": "'Let's...' përdoret për të propozuar një plan me dikë.",
+      "exampleEn": "Let's meet at five near the square.",
+      "exampleSq": "Takohemi në pesë afër sheshit.",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u03-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua natyrshëm 'Jam pak me vonesë'?",
+      "options": [
+        "I'm running late.",
+        "I run time.",
+        "I am on time.",
+        "What time is it?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'I'm running late' përdoret kur je rrugës dhe po vonohesh.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "Let's meet at five.",
+      "options": [
+        "Takohemi në orën pesë.",
+        "Jam në kohë.",
+        "Sa është ora?",
+        "Shihemi nesër."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Let's meet at five' = Takohemi në orën 5.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l03-ex03",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Më falni, sa është ora?'",
+      "tokens": [
+        "Excuse",
+        "me,",
+        "what",
+        "time",
+        "is",
+        "it?"
+      ],
+      "acceptedEn": [
+        "Excuse me, what time is it?",
+        "Excuse me what time is it"
+      ],
+      "explanationSq": "'Excuse me' përdoret kur pyet një të panjohur në rrugë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "What time is it?",
+          "sq": "Sa është ora?"
+        },
+        {
+          "id": "p2",
+          "en": "I'm running late.",
+          "sq": "Jam me vonesë."
+        },
+        {
+          "id": "p3",
+          "en": "on time",
+          "sq": "në kohë"
+        },
+        {
+          "id": "p4",
+          "en": "Let's meet at five.",
+          "sq": "Takohemi në pesë."
+        }
+      ],
+      "explanationSq": "Shprehje të përditshme për orarin.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "See you on Monday!",
+      "acceptedSq": [
+        "Shihemi të hënën",
+        "Shihemi te henen"
+      ],
+      "explanationSq": "'On Monday' = të hënën.",
+      "errorTags": []
+    }
+  ]
+}

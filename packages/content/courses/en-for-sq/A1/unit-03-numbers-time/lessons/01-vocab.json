@@ -1,0 +1,221 @@
+{
+  "id": "a1-u03-l01-vocab",
+  "unitId": "a1-u03-numbers-time",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Koha, orët dhe ditët",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u03-time",
+      "lemma": "time",
+      "pos": "noun",
+      "ipaUs": "/taɪm/",
+      "ipaUk": "/taɪm/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "kohë / orë",
+          "exampleEn": "What time is it?",
+          "exampleSq": "Sa është ora?",
+          "collocations": [
+            "what time",
+            "on time",
+            "free time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u03-today",
+      "lemma": "today",
+      "pos": "adverb",
+      "ipaUs": "/təˈdeɪ/",
+      "ipaUk": "/təˈdeɪ/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "sot",
+          "exampleEn": "Today is Monday.",
+          "exampleSq": "Sot është e hënë.",
+          "collocations": [
+            "today morning",
+            "until today"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u03-tomorrow",
+      "lemma": "tomorrow",
+      "pos": "adverb",
+      "ipaUs": "/təˈmɔːroʊ/",
+      "ipaUk": "/təˈmɒrəʊ/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "nesër",
+          "exampleEn": "See you tomorrow at five.",
+          "exampleSq": "Shihemi nesër në orën pesë.",
+          "collocations": [
+            "tomorrow morning",
+            "see you tomorrow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u03-morning",
+      "lemma": "morning",
+      "pos": "noun",
+      "ipaUs": "/ˈmɔːrnɪŋ/",
+      "ipaUk": "/ˈmɔːnɪŋ/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "mëngjes",
+          "exampleEn": "I study English in the morning.",
+          "exampleSq": "Studioj anglisht në mëngjes.",
+          "collocations": [
+            "in the morning",
+            "every morning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u03-week",
+      "lemma": "week",
+      "pos": "noun",
+      "ipaUs": "/wiːk/",
+      "ipaUk": "/wiːk/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "javë",
+          "exampleEn": "I work five days a week.",
+          "exampleSq": "Punoj pesë ditë në javë.",
+          "collocations": [
+            "next week",
+            "every week",
+            "weekend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u03-monday",
+      "lemma": "Monday",
+      "pos": "noun",
+      "ipaUs": "/ˈmʌndeɪ/",
+      "ipaUk": "/ˈmʌndeɪ/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "e hënë",
+          "exampleEn": "The meeting is on Monday.",
+          "exampleSq": "Takimi është të hënën.",
+          "collocations": [
+            "on Monday",
+            "Monday morning"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u03-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e kohës:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "today",
+          "sq": "sot"
+        },
+        {
+          "id": "p2",
+          "en": "tomorrow",
+          "sq": "nesër"
+        },
+        {
+          "id": "p3",
+          "en": "week",
+          "sq": "javë"
+        },
+        {
+          "id": "p4",
+          "en": "morning",
+          "sq": "mëngjes"
+        }
+      ],
+      "explanationSq": "Këto fjalë përdoren çdo ditë për të planifikuar orarin.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "See you tomorrow morning.",
+      "options": [
+        "Shihemi nesër në mëngjes.",
+        "Shihemi sot në mbrëmje.",
+        "Shihemi të hënën.",
+        "Sa është ora?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Tomorrow morning' do të thotë nesër në mëngjes.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen për orën:",
+      "sentenceWithBlank": "What ___ is it?",
+      "accepted": [
+        "time"
+      ],
+      "options": [
+        "time",
+        "week",
+        "today",
+        "Monday"
+      ],
+      "explanationSq": "'What time is it?' është pyetja standarde për orën.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l01-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Sot është e hënë.",
+      "acceptedEn": [
+        "Today is Monday",
+        "Today is Monday."
+      ],
+      "hintSq": "Ditët e javës shkruhen gjithmonë me shkronjë të madhe (Monday).",
+      "explanationSq": "Në anglisht ditët e javës dhe muajt fillojnë gjithmonë me shkronjë të madhe.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l01-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Shihemi javën tjetër.'",
+      "tokens": [
+        "See",
+        "you",
+        "next",
+        "week",
+        "morning",
+        "is"
+      ],
+      "acceptedEn": [
+        "See you next week",
+        "See you next week."
+      ],
+      "explanationSq": "'Next week' = javën e ardhshme / tjetër.",
+      "errorTags": []
+    }
+  ]
+}

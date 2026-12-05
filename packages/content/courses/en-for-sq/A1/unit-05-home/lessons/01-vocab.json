@@ -1,0 +1,224 @@
+{
+  "id": "a1-u05-l01-vocab",
+  "unitId": "a1-u05-home",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Dhomat dhe mobiljet",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u05-house",
+      "lemma": "house",
+      "pos": "noun",
+      "ipaUs": "/haʊs/",
+      "ipaUk": "/haʊs/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "shtëpi",
+          "exampleEn": "They live in a quiet house.",
+          "exampleSq": "Ata jetojnë në një shtëpi të qetë.",
+          "collocations": [
+            "at home",
+            "big house"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u05-kitchen",
+      "lemma": "kitchen",
+      "pos": "noun",
+      "ipaUs": "/ˈkɪtʃən/",
+      "ipaUk": "/ˈkɪtʃɪn/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "kuzhinë",
+          "exampleEn": "There is a big table in the kitchen.",
+          "exampleSq": "Ka një tavolinë të madhe në kuzhinë.",
+          "collocations": [
+            "in the kitchen",
+            "kitchen table"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u05-bedroom",
+      "lemma": "bedroom",
+      "pos": "noun",
+      "ipaUs": "/ˈbedruːm/",
+      "ipaUk": "/ˈbedruːm/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "dhomë gjumi",
+          "exampleEn": "My bedroom has two windows.",
+          "exampleSq": "Dhoma ime e gjumit ka dy dritare.",
+          "collocations": [
+            "in the bedroom",
+            "spare bedroom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u05-table",
+      "lemma": "table",
+      "pos": "noun",
+      "ipaUs": "/ˈteɪbəl/",
+      "ipaUk": "/ˈteɪbəl/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "tavolinë",
+          "exampleEn": "The keys are on the table.",
+          "exampleSq": "Çelësat janë mbi tavolinë.",
+          "collocations": [
+            "on the table",
+            "dining table"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u05-chair",
+      "lemma": "chair",
+      "pos": "noun",
+      "ipaUs": "/tʃer/",
+      "ipaUk": "/tʃeə/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "karrige",
+          "exampleEn": "There are four chairs around the table.",
+          "exampleSq": "Ka katër karrige rreth tavolinës.",
+          "collocations": [
+            "sit on a chair",
+            "office chair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u05-key",
+      "lemma": "key",
+      "pos": "noun",
+      "ipaUs": "/kiː/",
+      "ipaUk": "/kiː/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "çelës",
+          "exampleEn": "Where is my house key?",
+          "exampleSq": "Ku është çelësi i shtëpisë sime?",
+          "collocations": [
+            "house key",
+            "car keys"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u05-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e shtëpisë:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "kitchen",
+          "sq": "kuzhinë"
+        },
+        {
+          "id": "p2",
+          "en": "bedroom",
+          "sq": "dhomë gjumi"
+        },
+        {
+          "id": "p3",
+          "en": "table",
+          "sq": "tavolinë"
+        },
+        {
+          "id": "p4",
+          "en": "chair",
+          "sq": "karrige"
+        }
+      ],
+      "explanationSq": "Fjalët kryesore për të përshkruar një banesë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "The keys are on the table.",
+      "options": [
+        "Çelësat janë mbi tavolinë.",
+        "Karriget janë në kuzhinë.",
+        "Shtëpia ka tri dhoma.",
+        "Ku është dhoma e gjumit?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'On the table' = mbi tavolinë.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso dhomën:",
+      "sentenceWithBlank": "We cook dinner in the ___.",
+      "accepted": [
+        "kitchen"
+      ],
+      "options": [
+        "kitchen",
+        "bedroom",
+        "chair",
+        "key"
+      ],
+      "explanationSq": "'Kitchen' është kuzhina ku gatuajmë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l01-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Një shtëpi e vogël.",
+      "acceptedEn": [
+        "A small house",
+        "a small house"
+      ],
+      "hintSq": "Mbiemri vjen para emrit.",
+      "explanationSq": "Në anglisht themi 'small house', jo 'house small'.",
+      "errorTags": [
+        "ALB_ADJ_POSITION",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u05-l01-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Ku është çelësi im?'",
+      "tokens": [
+        "Where",
+        "is",
+        "my",
+        "key?",
+        "are",
+        "the"
+      ],
+      "acceptedEn": [
+        "Where is my key?",
+        "Where is my key"
+      ],
+      "explanationSq": "'Where is...' përdoret për një send në njëjës.",
+      "errorTags": []
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "a1-u09-l03-phrases",
+  "unitId": "a1-u09-weather",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Biseda e vogël për motin",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u09-whats-the-weather-like",
+      "textEn": "What's the weather like today?",
+      "meaningSq": "Si është moti sot?",
+      "register": "neutral",
+      "contextSq": "Pyetja më e zakonshme për motin ('like' këtu do të thotë 'si').",
+      "exampleEn": "What's the weather like in London today?",
+      "exampleSq": "Si është moti në Londër sot?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u09-freezing-outside",
+      "textEn": "It's freezing outside!",
+      "meaningSq": "Është acar (akull i ftohtë) jashtë!",
+      "register": "informal",
+      "contextSq": "Shumë natyrale kur bën shumë ftohtë në dimër.",
+      "exampleEn": "Put on a warm coat, it's freezing outside!",
+      "exampleSq": "Vish një pallto të ngrohtë, jashtë është acar!",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u09-gorgeous-day",
+      "textEn": "What a gorgeous day!",
+      "meaningSq": "Çfarë dite e mrekullueshme!",
+      "register": "informal",
+      "contextSq": "Një nga mënyrat më të shpeshta për të nisur një bisedë në UK/SHBA.",
+      "exampleEn": "Good morning! What a gorgeous day, isn't it?",
+      "exampleSq": "Mirëmëngjes! Çfarë dite e bukur, apo jo?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u09-take-an-umbrella",
+      "textEn": "Don't forget your umbrella.",
+      "meaningSq": "Mos e harro çadrën.",
+      "register": "neutral",
+      "contextSq": "Këshillë e përditshme kur parashikohet shi.",
+      "exampleEn": "It looks cloudy. Don't forget your umbrella.",
+      "exampleSq": "Duket me re. Mos e harro çadrën.",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si pyet 'Si është moti sot?'",
+      "options": [
+        "How is weather?",
+        "What's the weather like today?",
+        "It's freezing outside!",
+        "Is sunny today?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'What's the weather like...?' është pyetja standarde.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "It's freezing outside!",
+      "options": [
+        "Është acar (shumë ftohtë) jashtë!",
+        "Është vapë e madhe!",
+        "Po bie borë në dimër.",
+        "Mos e harro çadrën."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Freezing' = ngrirës / acar.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l03-ex03",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Mos e harro çadrën.'",
+      "tokens": [
+        "Don't",
+        "forget",
+        "your",
+        "umbrella",
+        "no",
+        "an"
+      ],
+      "acceptedEn": [
+        "Don't forget your umbrella",
+        "Don't forget your umbrella."
+      ],
+      "explanationSq": "'Don't forget...' = Mos harro...",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet e motit:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "What's the weather like?",
+          "sq": "Si është moti?"
+        },
+        {
+          "id": "p2",
+          "en": "It's freezing!",
+          "sq": "Është acar!"
+        },
+        {
+          "id": "p3",
+          "en": "It's raining.",
+          "sq": "Po bie shi."
+        },
+        {
+          "id": "p4",
+          "en": "gorgeous day",
+          "sq": "ditë e mrekullueshme"
+        }
+      ],
+      "explanationSq": "Shprehjet më të shpeshta për motin.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "It is sunny today.",
+      "acceptedSq": [
+        "Është me diell sot",
+        "Eshte me diell sot",
+        "Sot është me diell",
+        "Sot eshte me diell"
+      ],
+      "explanationSq": "'Sunny' = me diell.",
+      "errorTags": []
+    }
+  ]
+}

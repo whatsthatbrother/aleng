@@ -1,0 +1,144 @@
+{
+  "id": "a1-u07-l03-phrases",
+  "unitId": "a1-u07-city",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Si të pyesësh për rrugën",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u07-how-do-i-get-to",
+      "textEn": "How do I get to the station?",
+      "meaningSq": "Si mund të shkoj te stacioni?",
+      "register": "neutral",
+      "contextSq": "Mënyra më e zakonshme për të pyetur rrugën ('get to' = arrij te).",
+      "exampleEn": "Excuse me, how do I get to the train station?",
+      "exampleSq": "Më falni, si mund të shkoj te stacioni i trenit?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u07-is-it-far",
+      "textEn": "Is it far from here?",
+      "meaningSq": "A është larg prej këtu?",
+      "register": "neutral",
+      "contextSq": "Për të ditur nëse shkohet në këmbë apo me autobus.",
+      "exampleEn": "Is it far from here? — No, five minutes on foot.",
+      "exampleSq": "A është larg prej këtu? — Jo, pesë minuta në këmbë.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u07-im-lost",
+      "textEn": "I think I'm lost.",
+      "meaningSq": "Më duket se kam humbur rrugën.",
+      "register": "informal",
+      "contextSq": "Kur kërkon ndihmë në një qytet të huaj.",
+      "exampleEn": "Sorry to bother you, I think I'm lost.",
+      "exampleSq": "Më fal që po të shqetësoj, më duket se kam humbur.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u07-you-cant-miss-it",
+      "textEn": "You can't miss it!",
+      "meaningSq": "Është shumë e lehtë ta gjesh (s'ke si e humb)!",
+      "register": "informal",
+      "contextSq": "Do ta dëgjosh shpesh nga vendasit kur të shpjegojnë rrugën.",
+      "exampleEn": "It's the big white building. You can't miss it!",
+      "exampleSq": "Është ndërtesa e madhe e bardhë. S'ke si nuk e sheh!",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si pyet natyrshëm 'Si mund të shkoj te stacioni?'",
+      "options": [
+        "How I go to station?",
+        "How do I get to the station?",
+        "Where go the station?",
+        "You can't miss it."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'How do I get to...?' është shprehja më natyrale.",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u07-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "Is it far from here?",
+      "options": [
+        "A është larg prej këtu?",
+        "A është afër bankës?",
+        "Kam humbur rrugën.",
+        "Kthehu djathtas."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Far from here' = larg prej këtu.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l03-ex03",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Më duket se kam humbur.'",
+      "tokens": [
+        "I",
+        "think",
+        "I'm",
+        "lost",
+        "is",
+        "am"
+      ],
+      "acceptedEn": [
+        "I think I'm lost",
+        "I think I'm lost."
+      ],
+      "explanationSq": "'I'm lost' = kam humbur.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet e rrugës:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "How do I get to...?",
+          "sq": "Si mund të shkoj te...?"
+        },
+        {
+          "id": "p2",
+          "en": "Is it far?",
+          "sq": "A është larg?"
+        },
+        {
+          "id": "p3",
+          "en": "I'm lost.",
+          "sq": "Kam humbur."
+        },
+        {
+          "id": "p4",
+          "en": "You can't miss it!",
+          "sq": "Është shumë e lehtë ta gjesh!"
+        }
+      ],
+      "explanationSq": "Shprehjet kryesore të orientimit në qytet.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "Turn left on the next street.",
+      "acceptedSq": [
+        "Kthehu majtas te rruga tjetër",
+        "Kthehu majtas te rruga tjeter"
+      ],
+      "explanationSq": "'Next street' = rruga tjetër / e ardhshme.",
+      "errorTags": []
+    }
+  ]
+}

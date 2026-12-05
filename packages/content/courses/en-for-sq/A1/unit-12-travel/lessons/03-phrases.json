@@ -1,0 +1,143 @@
+{
+  "id": "a1-u12-l03-phrases",
+  "unitId": "a1-u12-travel",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza reale në aeroport dhe hotel",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u12-check-in",
+      "textEn": "I'd like to check in, please.",
+      "meaningSq": "Do të doja të bëj check-in, ju lutem.",
+      "register": "neutral",
+      "contextSq": "Përdoret si në aeroport ashtu edhe në recepsionin e hotelit.",
+      "exampleEn": "Hello! I'd like to check in, please. My name is Driton.",
+      "exampleSq": "Përshëndetje! Do të doja të bëj check-in. Quhem Driton.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u12-window-or-aisle",
+      "textEn": "A window seat or an aisle seat?",
+      "meaningSq": "Vend te dritarja apo te korridori?",
+      "register": "neutral",
+      "contextSq": "Kujdes: te 'aisle' (korridor), 's'-ja NUK lexohet (/aɪl/).",
+      "exampleEn": "Would you like a window seat or an aisle seat?",
+      "exampleSq": "A dëshironi vend te dritarja apo te korridori?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u12-flight-delayed",
+      "textEn": "My flight is delayed.",
+      "meaningSq": "Fluturimi im ka vonesë.",
+      "register": "neutral",
+      "contextSq": "Frazë e domosdoshme kur njofton familjen ose hotelin.",
+      "exampleEn": "Sorry, my flight is delayed by one hour.",
+      "exampleSq": "Më falni, fluturimi im ka vonesë një orë.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u12-have-a-safe-trip",
+      "textEn": "Have a safe trip!",
+      "meaningSq": "Udhëtim të mbarë!",
+      "register": "neutral",
+      "contextSq": "Urim i ngrohtë para se të niset dikush.",
+      "exampleEn": "Call me when you land. Have a safe trip!",
+      "exampleSq": "Më merr kur të ulesh. Udhëtim të mbarë!",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si i thua recepsionit të hotelit kur sapo mbërrin?",
+      "options": [
+        "I'd like to check in, please.",
+        "My flight is delayed.",
+        "Where is my luggages?",
+        "Say me my room."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Check in' = regjistrimi në hotel ose aeroport.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "My flight is delayed.",
+      "options": [
+        "Fluturimi im ka vonesë.",
+        "Kam një rezervim.",
+        "Udhëtim të mbarë!",
+        "Bagazhi im është këtu."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Delayed' = i vonuar / me vonesë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l03-ex03",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Udhëtim të mbarë!'",
+      "tokens": [
+        "Have",
+        "a",
+        "safe",
+        "trip!",
+        "make",
+        "the"
+      ],
+      "acceptedEn": [
+        "Have a safe trip!",
+        "Have a safe trip"
+      ],
+      "explanationSq": "'Have a safe trip!' = Udhëtim të mbarë!",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat e udhëtimit:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "check in",
+          "sq": "bëj regjistrimin"
+        },
+        {
+          "id": "p2",
+          "en": "delayed",
+          "sq": "me vonesë"
+        },
+        {
+          "id": "p3",
+          "en": "window seat",
+          "sq": "vend te dritarja"
+        },
+        {
+          "id": "p4",
+          "en": "safe trip",
+          "sq": "udhëtim i mbarë"
+        }
+      ],
+      "explanationSq": "Fjalor kyç për udhëtimet.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "Please show your passport.",
+      "acceptedSq": [
+        "Ju lutem tregoni pasaportën",
+        "Ju lutem tregoni pasaporten",
+        "Të lutem trego pasaportën",
+        "Te lutem trego pasaporten"
+      ],
+      "explanationSq": "'Show your passport' = tregoni pasaportën.",
+      "errorTags": []
+    }
+  ]
+}

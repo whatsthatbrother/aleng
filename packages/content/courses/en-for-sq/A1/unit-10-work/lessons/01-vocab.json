@@ -1,0 +1,225 @@
+{
+  "id": "a1-u10-l01-vocab",
+  "unitId": "a1-u10-work",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Puna, zyrë dhe aftësi",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u10-job",
+      "lemma": "job",
+      "pos": "noun",
+      "ipaUs": "/dʒɑːb/",
+      "ipaUk": "/dʒɒb/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "punë (vend pune)",
+          "exampleEn": "I love my new job.",
+          "exampleSq": "E dua shumë punën time të re.",
+          "collocations": [
+            "full-time job",
+            "apply for a job"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u10-teacher",
+      "lemma": "teacher",
+      "pos": "noun",
+      "ipaUs": "/ˈtiːtʃər/",
+      "ipaUk": "/ˈtiːtʃə/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "mësues / mësuese",
+          "exampleEn": "My aunt is an English teacher.",
+          "exampleSq": "Tezja ime është mësuese e anglishtes.",
+          "collocations": [
+            "school teacher",
+            "English teacher"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u10-office",
+      "lemma": "office",
+      "pos": "noun",
+      "ipaUs": "/ˈɔːfɪs/",
+      "ipaUk": "/ˈɒfɪs/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "zyrë",
+          "exampleEn": "She arrives at the office at nine.",
+          "exampleSq": "Ajo arrin në zyrë në orën nëntë.",
+          "collocations": [
+            "in the office",
+            "office hours"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u10-meeting",
+      "lemma": "meeting",
+      "pos": "noun",
+      "ipaUs": "/ˈmiːtɪŋ/",
+      "ipaUk": "/ˈmiːtɪŋ/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "takim / mbledhje",
+          "exampleEn": "We have a team meeting at ten.",
+          "exampleSq": "Kemi një mbledhje ekipi në dhjetë.",
+          "collocations": [
+            "online meeting",
+            "in a meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u10-drive",
+      "lemma": "drive",
+      "pos": "verb",
+      "ipaUs": "/draɪv/",
+      "ipaUk": "/draɪv/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "ngas makinën",
+          "exampleEn": "Can you drive a car?",
+          "exampleSq": "A di të ngasësh makinën?",
+          "collocations": [
+            "drive to work",
+            "driving license"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u10-speak",
+      "lemma": "speak",
+      "pos": "verb",
+      "ipaUs": "/spiːk/",
+      "ipaUk": "/spiːk/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "flas",
+          "exampleEn": "I can speak Albanian and English.",
+          "exampleSq": "Di të flas shqip dhe anglisht.",
+          "collocations": [
+            "speak English",
+            "speak clearly"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e punës:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "job",
+          "sq": "vend pune"
+        },
+        {
+          "id": "p2",
+          "en": "office",
+          "sq": "zyrë"
+        },
+        {
+          "id": "p3",
+          "en": "meeting",
+          "sq": "mbledhje"
+        },
+        {
+          "id": "p4",
+          "en": "teacher",
+          "sq": "mësues"
+        }
+      ],
+      "explanationSq": "Fjalori bazë i punës dhe zyrës.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "I can speak Albanian and English.",
+      "options": [
+        "Di të flas shqip dhe anglisht.",
+        "Punoj në një zyrë të madhe.",
+        "Kam një mbledhje në dhjetë.",
+        "A di të ngasësh makinën?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Can speak' = di / mund të flas.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur:",
+      "sentenceWithBlank": "He works in an ___ in London.",
+      "accepted": [
+        "office"
+      ],
+      "options": [
+        "office",
+        "job",
+        "drive",
+        "speak"
+      ],
+      "explanationSq": "Përdorim 'an office' sepse fillon me zanore.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u10-l01-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Di të ngas makinën.",
+      "acceptedEn": [
+        "I can drive",
+        "I can drive a car",
+        "I can drive.",
+        "I can drive a car."
+      ],
+      "hintSq": "Përdor 'I can drive'.",
+      "explanationSq": "Për aftësitë përdoret 'can' + folja bazë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l01-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'E dua punën time të re.'",
+      "tokens": [
+        "I",
+        "love",
+        "my",
+        "new",
+        "job",
+        "work"
+      ],
+      "acceptedEn": [
+        "I love my new job",
+        "I love my new job."
+      ],
+      "explanationSq": "'New job' = punë e re (pozicion/vend pune).",
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "a1-u08-l02-grammar",
+  "unitId": "a1-u08-shopping",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "How much / How many dhe rendi i mbiemrit",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u08-much-many-adj",
+    "slug": "how-much-many-adj-order",
+    "titleSq": "How much vs How many dhe mbiemri para emrit",
+    "explanationSq": "'How much' përdoret për çmimet ('How much is this?') dhe gjërat e panumërueshme (How much water/money?). 'How many' përdoret për gjërat e numërueshme në shumës (How many shirts?). Mbiemrat në anglisht nuk ndryshojnë formë për shumës dhe vendosen GJITHMONË para emrit: 'red shoes', jo 'shoes reds'.",
+    "albanianContrastSq": "Në shqip mbiemri vjen pas emrit dhe merr shumës ('këmisha të bardha'). Në anglisht: 1) vjen PARA emrit ('white shirts'), 2) mbiemri NUK merr kurrë '-s' në shumës ('white shirts', jo 'whites shirts').",
+    "commonErrors": [
+      {
+        "wrong": "I want a shirt blue.",
+        "right": "I want a blue shirt.",
+        "noteSq": "Mbiemri 'blue' vendoset para emrit 'shirt'.",
+        "errorTag": "ALB_ADJ_POSITION"
+      },
+      {
+        "wrong": "How many costs this?",
+        "right": "How much is this? / How much does this cost?",
+        "noteSq": "Për çmimin përdoret gjithmonë 'How much', jo 'How many'.",
+        "errorTag": "ALB_UNCOUNTABLE"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u08-l02-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh 'How much' ose 'How many':",
+      "sentenceWithBlank": "___ is this black jacket?",
+      "accepted": [
+        "How much",
+        "how much"
+      ],
+      "options": [
+        "How much",
+        "How many"
+      ],
+      "explanationSq": "Për çmimet përdorim gjithmonë 'How much'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l02-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh 'How much' ose 'How many':",
+      "sentenceWithBlank": "___ shirts do you want?",
+      "accepted": [
+        "How many",
+        "how many"
+      ],
+      "options": [
+        "How much",
+        "How many"
+      ],
+      "explanationSq": "'Shirts' është i numërueshëm në shumës -> 'How many'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l02-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila është e saktë?",
+      "options": [
+        "Two shirts blues",
+        "Two blue shirts",
+        "Two blues shirts",
+        "Shirts two blue"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Mbiemri vjen para emrit dhe nuk merr '-s': two blue shirts.",
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ]
+    },
+    {
+      "id": "a1-u08-l02-ex04",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit: 'Sa kushton kjo?'",
+      "tokens": [
+        "this?",
+        "much",
+        "is",
+        "How"
+      ],
+      "acceptedEn": [
+        "How much is this?",
+        "How much is this"
+      ],
+      "explanationSq": "'How much is this?' është pyetja më e shkurtër për çmimin.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u08-l02-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Është shumë e shtrenjtë.",
+      "acceptedEn": [
+        "It is too expensive",
+        "It's too expensive",
+        "It is very expensive",
+        "It's very expensive"
+      ],
+      "hintSq": "Mos e harro 'It is'!",
+      "explanationSq": "Përdor 'It's too expensive' (tepër e shtrenjtë) ose 'very expensive'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    }
+  ]
+}

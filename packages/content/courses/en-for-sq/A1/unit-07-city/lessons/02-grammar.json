@@ -1,0 +1,127 @@
+{
+  "id": "a1-u07-l02-grammar",
+  "unitId": "a1-u07-city",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Pyetjet me do/does dhe mohimi i dyfishtë",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u07-do-does-negation",
+    "slug": "do-does-and-double-negation",
+    "titleSq": "Pyetjet dhe mohimet me do / does dhe shmangia e mohimit të dyfishtë",
+    "explanationSq": "Në të tashmen e thjeshtë (përveç 'to be'), pyetjet bëhen me 'Do' (Do you know...?) ose 'Does' (Does this bus go...?), ndërsa mohimet me 'don't / doesn't'. Pas 'does/doesn't', folja kryesore kthehet në formën bazë pa '-s'.",
+    "albanianContrastSq": "1) Shqipfolësit shpesh pyesin pa 'do': 'You know the way?' në vend të 'Do you know the way?'. 2) Në shqip themi 'Nuk di asgjë' (dy mohime: nuk + asgjë). Në anglisht LEJOHET VETËM NJË MOHIM: 'I don't know anything', KURRË 'I don't know nothing'!",
+    "commonErrors": [
+      {
+        "wrong": "You live near the station?",
+        "right": "Do you live near the station?",
+        "noteSq": "Për pyetjet në Present Simple vendos 'Do' ose 'Does' në fillim.",
+        "errorTag": "ALB_DO_SUPPORT"
+      },
+      {
+        "wrong": "I don't know nothing about this street.",
+        "right": "I don't know anything about this street.",
+        "noteSq": "Pas 'don't / doesn't' përdor 'anything', jo 'nothing'.",
+        "errorTag": "ALB_DOUBLE_NEGATION"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u07-l02-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen me foljen ndihmëse:",
+      "sentenceWithBlank": "___ this bus go to the center?",
+      "accepted": [
+        "Does",
+        "does"
+      ],
+      "options": [
+        "Do",
+        "Does",
+        "Is"
+      ],
+      "explanationSq": "'This bus' (= it) merr 'Does' në fillim të pyetjes.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l02-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë (kujdes mohimin)?",
+      "options": [
+        "I don't have nothing.",
+        "I no have anything.",
+        "I don't have anything.",
+        "I doesn't have anything."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Në anglisht nuk bashkohen dy mohime: 'I don't have anything'.",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l02-ex03",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit pyetjen: 'A e di ku është banka?'",
+      "tokens": [
+        "bank",
+        "Do",
+        "where",
+        "know",
+        "you",
+        "the",
+        "is?"
+      ],
+      "acceptedEn": [
+        "Do you know where the bank is?",
+        "Do you know where the bank is"
+      ],
+      "explanationSq": "Pyetja hapet me 'Do you know...'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l02-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Ai nuk jeton këtu.",
+      "acceptedEn": [
+        "He doesn't live here",
+        "He does not live here",
+        "He doesn't live here."
+      ],
+      "hintSq": "Me 'he' përdoret 'doesn't' + folja pa '-s'.",
+      "explanationSq": "Pas 'doesn't', folja 'live' nuk merr '-s'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l02-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Nuk shoh asnjë farmaci.'",
+      "tokens": [
+        "I",
+        "don't",
+        "see",
+        "any",
+        "pharmacy",
+        "no"
+      ],
+      "acceptedEn": [
+        "I don't see any pharmacy",
+        "I don't see any pharmacy."
+      ],
+      "explanationSq": "Pas 'don't' përdoret 'any', jo 'no'.",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    }
+  ]
+}

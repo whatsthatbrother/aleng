@@ -56,6 +56,7 @@ export interface GuestPrefs {
 export interface GuestState extends GuestPrefs {
   completedLessons: Record<string, GuestLessonCompletion>;
   totalXp: number;
+  dailyXpLog: Record<string, number>;
   streak: StreakState;
   mistakes: GuestMistake[];
   srsItemIds: string[];
@@ -73,6 +74,7 @@ export const DEFAULT_GUEST_STATE: GuestState = {
   accentPref: "US",
   completedLessons: {},
   totalXp: 0,
+  dailyXpLog: {},
   streak: {
     current: 0,
     longest: 0,
@@ -156,10 +158,18 @@ function normalizeLoadedState(parsed: Partial<GuestState>): GuestState {
       ...(parsed.streak ?? {}),
     },
     completedLessons: parsed.completedLessons ?? {},
+    dailyXpLog: parsed.dailyXpLog ?? {},
     mistakes,
     srsItemIds: parsed.srsItemIds ?? [],
     srsCards,
   };
+}
+
+/**
+ * Pure helper to read today's XP earned by a guest without calling new Date() during render.
+ */
+export function getTodayGuestXp(state: GuestState, todayIsoDate: string): number {
+  return state.dailyXpLog[todayIsoDate] ?? 0;
 }
 
 export function getGuestState(): GuestState {
@@ -257,6 +267,7 @@ export function recordGuestLessonCompletion(
     new Set([...current.srsItemIds, ...srsList.map((s) => s.itemId)])
   );
 
+  const todayKey = getLocalIsoDate(now);
   const nextState: GuestState = {
     ...current,
     completedLessons: {
@@ -268,6 +279,10 @@ export function recordGuestLessonCompletion(
       },
     },
     totalXp: current.totalXp + xp.totalXp,
+    dailyXpLog: {
+      ...current.dailyXpLog,
+      [todayKey]: (current.dailyXpLog[todayKey] ?? 0) + xp.totalXp,
+    },
     streak: {
       current: nextStreak.current,
       longest: nextStreak.longest,
@@ -336,12 +351,17 @@ export function reviewGuestSrsCard(
     lastReview: now.toISOString(),
   };
 
-  const nextStreak = updateStreak(current.streak, getLocalIsoDate(now));
+  const todayKey = getLocalIsoDate(now);
+  const nextStreak = updateStreak(current.streak, todayKey);
   const xpEarned = 2;
 
   writeGuestState({
     ...current,
     totalXp: current.totalXp + xpEarned,
+    dailyXpLog: {
+      ...current.dailyXpLog,
+      [todayKey]: (current.dailyXpLog[todayKey] ?? 0) + xpEarned,
+    },
     streak: {
       current: nextStreak.current,
       longest: nextStreak.longest,
@@ -362,12 +382,17 @@ export function resolveGuestMistake(
   now: Date = new Date()
 ): { xpEarned: number; streakCurrent: number } {
   const current = getGuestState();
-  const nextStreak = updateStreak(current.streak, getLocalIsoDate(now));
+  const todayKey = getLocalIsoDate(now);
+  const nextStreak = updateStreak(current.streak, todayKey);
   const xpEarned = 3;
 
   writeGuestState({
     ...current,
     totalXp: current.totalXp + xpEarned,
+    dailyXpLog: {
+      ...current.dailyXpLog,
+      [todayKey]: (current.dailyXpLog[todayKey] ?? 0) + xpEarned,
+    },
     streak: {
       current: nextStreak.current,
       longest: nextStreak.longest,

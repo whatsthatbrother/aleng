@@ -158,6 +158,22 @@ export interface SrsCatalog {
   exercisesById: Record<string, ExerciseCatalogEntry>;
 }
 
+export interface UnitWithLessons {
+  unit: UnitData;
+  lessons: LessonData[];
+}
+
+export function getUnitsForLevel(code: CefrLevel): UnitWithLessons[] {
+  const level = getLevel(code);
+  return level.units
+    .slice()
+    .sort((a, b) => a.order - b.order)
+    .map((u) => ({
+      unit: getUnit(u.slug),
+      lessons: getLessonsForUnit(u.slug),
+    }));
+}
+
 export function getAllLessons(): LessonData[] {
   const root = resolveCourseRoot();
   const levelDirs = fs.readdirSync(root, { withFileTypes: true });

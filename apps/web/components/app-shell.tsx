@@ -12,10 +12,11 @@ import {
   Sparkles,
   User,
 } from "lucide-react";
-import { useGuestState } from "@/lib/progress/guest-store";
+import { getTodayGuestXp, useGuestState } from "@/lib/progress/guest-store";
 import { signOutAction } from "@/features/auth/actions";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { buttonVariants } from "@/components/ui/button";
+import { Progress } from "@/components/ui/progress";
 import { cn } from "@/lib/utils";
 
 export interface AppShellUser {
@@ -23,6 +24,7 @@ export interface AppShellUser {
   displayName: string;
   dailyGoalXp: number;
   totalXp: number;
+  todayXp: number;
   streakCurrent: number;
   reviewBadgeCount: number;
 }
@@ -53,6 +55,14 @@ export function AppShell({
   const dailyGoalXp = initialUser
     ? initialUser.dailyGoalXp
     : guest.dailyGoalXp;
+  const todayIso = initialNowIso ? initialNowIso.slice(0, 10) : "";
+  const todayXp = initialUser
+    ? initialUser.todayXp
+    : getTodayGuestXp(guest, todayIso);
+  const dailyPercent = Math.min(
+    100,
+    Math.round((todayXp / Math.max(1, dailyGoalXp)) * 100)
+  );
 
   const nowMs = initialNowIso ? new Date(initialNowIso).getTime() : 0;
   const guestDueCount =
@@ -134,9 +144,15 @@ export function AppShell({
                 {totalXp} XP
               </span>
             </div>
-            <p className="text-[11px] text-muted-foreground">
-              Qëllimi ditor: {dailyGoalXp} XP
-            </p>
+            <div className="space-y-1.5">
+              <div className="flex items-center justify-between text-[11px] text-muted-foreground">
+                <span>Qëllimi ditor</span>
+                <span className="font-semibold text-foreground">
+                  {todayXp} / {dailyGoalXp} XP
+                </span>
+              </div>
+              <Progress value={dailyPercent} className="h-1.5" />
+            </div>
           </div>
 
           {initialUser ? (

@@ -1,0 +1,122 @@
+{
+  "id": "a1-u03-l02-grammar",
+  "unitId": "a1-u03-numbers-time",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Parafjalët at / on / in dhe ora me 'It is'",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u03-time-prepositions",
+    "slug": "time-prepositions-at-on-in",
+    "titleSq": "Parafjalët e kohës (at, on, in) dhe tregimi i orës",
+    "explanationSq": "Për kohën përdorim tri rregulla të thjeshta: 'at' për orën e saktë (at 5 o'clock, at noon), 'on' për ditët dhe datat (on Monday, on May 5), dhe 'in' për pjesët e ditës, muajt dhe vitet (in the morning, in June).",
+    "albanianContrastSq": "Në shqip themi 'në orën 5', 'në mëngjes', 'të hënën' — ndaj shqipfolësit shpesh përdorin 'in' kudo ('in Monday', 'in 5 o'clock'). Gjithashtu, për orën mos thuaj 'Is 5 o'clock', por gjithmonë 'It is 5 o'clock'.",
+    "commonErrors": [
+      {
+        "wrong": "The meeting is in Monday at 10.",
+        "right": "The meeting is on Monday at 10.",
+        "noteSq": "Ditët e javës marrin gjithmonë 'on', jo 'in'.",
+        "errorTag": "ALB_PREPOSITION"
+      },
+      {
+        "wrong": "Is five o'clock.",
+        "right": "It is five o'clock.",
+        "noteSq": "Gjithmonë vendos 'It' para foljes kur thua orën.",
+        "errorTag": "ALB_SUBJECT_DROP"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u03-l02-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh parafjalën e saktë për orën:",
+      "sentenceWithBlank": "I wake up ___ 7 o'clock.",
+      "accepted": [
+        "at"
+      ],
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "explanationSq": "Orët e sakta marrin gjithmonë 'at'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l02-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh parafjalën e saktë për ditën:",
+      "sentenceWithBlank": "We have English class ___ Monday.",
+      "accepted": [
+        "on"
+      ],
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "explanationSq": "Ditët e javës marrin gjithmonë 'on' (on Monday).",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l02-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "Is three o'clock.",
+        "It is three o'clock.",
+        "Are three o'clock.",
+        "At three o'clock is."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Ora shprehet me 'It is...'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u03-l02-ex04",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit: 'Punoj në mëngjes.'",
+      "tokens": [
+        "morning",
+        "in",
+        "I",
+        "work",
+        "the"
+      ],
+      "acceptedEn": [
+        "I work in the morning",
+        "I work in the morning."
+      ],
+      "explanationSq": "Pjesët e ditës marrin 'in the': in the morning.",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l02-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Takimi është në orën nëntë.",
+      "acceptedEn": [
+        "The meeting is at nine",
+        "The meeting is at 9",
+        "The meeting is at nine o'clock",
+        "The meeting is at 9 o'clock"
+      ],
+      "hintSq": "Përdor 'at' para orës.",
+      "explanationSq": "Për orën përdorim 'at nine' ose 'at 9 o'clock'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": "a1-u11-l01-vocab",
+  "unitId": "a1-u11-hobbies",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Hobit dhe koha e lirë",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u11-music",
+      "lemma": "music",
+      "pos": "noun",
+      "ipaUs": "/ˈmjuːzɪk/",
+      "ipaUk": "/ˈmjuːzɪk/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "muzikë",
+          "exampleEn": "I love listening to music.",
+          "exampleSq": "Më pëlqen shumë të dëgjoj muzikë.",
+          "collocations": [
+            "listen to music",
+            "pop music"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u11-movie",
+      "lemma": "movie",
+      "pos": "noun",
+      "ipaUs": "/ˈmuːvi/",
+      "ipaUk": "/ˈmuːvi/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "film",
+          "exampleEn": "Let's watch a movie tonight.",
+          "exampleSq": "Shohim një film sonte.",
+          "collocations": [
+            "watch a movie",
+            "favorite movie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u11-gym",
+      "lemma": "gym",
+      "pos": "noun",
+      "ipaUs": "/dʒɪm/",
+      "ipaUk": "/dʒɪm/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "palestër (JO gjimnaz!)",
+          "exampleEn": "I go to the gym three times a week.",
+          "exampleSq": "Shkoj në palestër tri herë në javë.",
+          "collocations": [
+            "go to the gym",
+            "at the gym"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u11-walk",
+      "lemma": "walk",
+      "pos": "verb",
+      "ipaUs": "/wɔːk/",
+      "ipaUk": "/wɔːk/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "eci (l-ja NUK lexohet!)",
+          "exampleEn": "We walk in the park every Sunday.",
+          "exampleSq": "Ecim në park çdo të diel.",
+          "collocations": [
+            "go for a walk",
+            "walk home"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u11-cook",
+      "lemma": "cook",
+      "pos": "verb",
+      "ipaUs": "/kʊk/",
+      "ipaUk": "/kʊk/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "gatuaj",
+          "exampleEn": "Do you like cooking?",
+          "exampleSq": "A të pëlqen të gatuash?",
+          "collocations": [
+            "cook dinner",
+            "good cook"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u11-travel",
+      "lemma": "travel",
+      "pos": "verb",
+      "ipaUs": "/ˈtrævəl/",
+      "ipaUk": "/ˈtrævəl/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "udhëtoj",
+          "exampleEn": "They love traveling in summer.",
+          "exampleSq": "Ata e duan udhëtimin në verë.",
+          "collocations": [
+            "travel abroad",
+            "love traveling"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u11-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e kohës së lirë:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "music",
+          "sq": "muzikë"
+        },
+        {
+          "id": "p2",
+          "en": "movie",
+          "sq": "film"
+        },
+        {
+          "id": "p3",
+          "en": "gym",
+          "sq": "palestër"
+        },
+        {
+          "id": "p4",
+          "en": "cook",
+          "sq": "gatuaj"
+        }
+      ],
+      "explanationSq": "Kujdes: 'gym' është palestër, ndërsa shkolla e mesme është 'high school'.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u11-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin (kujdes shqiptimin e 'walk'):",
+      "audioTextEn": "We walk in the park every Sunday.",
+      "options": [
+        "Ecim në park çdo të diel.",
+        "Shkojmë në palestër çdo ditë.",
+        "Shohim një film sonte.",
+        "Gatuajmë darkë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Te 'walk' (/wɔːk/), shkronja 'l' NUK shqiptohet!",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION",
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u11-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën:",
+      "sentenceWithBlank": "I like to listen to ___.",
+      "accepted": [
+        "music"
+      ],
+      "options": [
+        "music",
+        "movie",
+        "gym",
+        "walk"
+      ],
+      "explanationSq": "'Listen to music' = dëgjoj muzikë (kujdes parafjalën 'to').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u11-l01-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Shohim një film sonte.",
+      "acceptedEn": [
+        "Let's watch a movie tonight",
+        "Let's watch a movie tonight.",
+        "We watch a movie tonight"
+      ],
+      "hintSq": "Përdor 'Let's watch a movie tonight'.",
+      "explanationSq": "Për filmat dhe TV-në përdoret folja 'watch'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l01-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Shkoj në palestër.'",
+      "tokens": [
+        "I",
+        "go",
+        "to",
+        "the",
+        "gym",
+        "high"
+      ],
+      "acceptedEn": [
+        "I go to the gym",
+        "I go to the gym."
+      ],
+      "explanationSq": "'Gym' = palestër.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    }
+  ]
+}

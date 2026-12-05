@@ -1,0 +1,143 @@
+{
+  "id": "a1-u11-l03-phrases",
+  "unitId": "a1-u11-hobbies",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Ftesa dhe koha e lirë",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u11-are-you-free",
+      "textEn": "Are you free this weekend?",
+      "meaningSq": "A je i/e lirë këtë fundjavë?",
+      "register": "neutral",
+      "contextSq": "Hapi i parë kur do të ftosh një mik për kafe ose film.",
+      "exampleEn": "Hey, are you free this weekend? Let's grab coffee!",
+      "exampleSq": "Hej, a je i lirë këtë fundjavë? Dalim për kafe!",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u11-sounds-good",
+      "textEn": "Sounds good to me!",
+      "meaningSq": "Më duket ide e mirë!",
+      "register": "informal",
+      "contextSq": "Përgjigjja më natyrale kur pranon një ftesë.",
+      "exampleEn": "Movie at seven? — Sounds good to me!",
+      "exampleSq": "Film në shtatë? — Më duket super!",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u11-in-my-free-time",
+      "textEn": "In my free time, I like reading.",
+      "meaningSq": "Në kohën time të lirë, më pëlqen të lexoj.",
+      "register": "neutral",
+      "contextSq": "Shprehje kyçe për intervista dhe prezantime.",
+      "exampleEn": "In my free time, I like reading and hiking.",
+      "exampleSq": "Në kohën time të lirë më pëlqen të lexoj dhe të eci në natyrë.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u11-maybe-next-time",
+      "textEn": "Maybe next time!",
+      "meaningSq": "Ndoshta herën tjetër!",
+      "register": "informal",
+      "contextSq": "Kur nuk mundesh sot, por do të tregosh mirësjellje.",
+      "exampleEn": "I'm busy tonight, sorry — maybe next time!",
+      "exampleSq": "Jam i zënë sonte, më fal — ndoshta herën tjetër!",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u11-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Shoku të fton për kafe. Si i përgjigjesh me entuziazëm?",
+      "options": [
+        "Sounds good to me!",
+        "Maybe next time!",
+        "I never go.",
+        "Where is the gym?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Sounds good to me!' = Më duket ide e mirë!",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "Are you free this weekend?",
+      "options": [
+        "A je i lirë këtë fundjavë?",
+        "Çfarë bën në kohën e lirë?",
+        "Shohim një film sonte?",
+        "Ndoshta herën tjetër!"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Free this weekend' = i lirë këtë fundjavë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l03-ex03",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Ndoshta herën tjetër!'",
+      "tokens": [
+        "Maybe",
+        "next",
+        "time!",
+        "always",
+        "never"
+      ],
+      "acceptedEn": [
+        "Maybe next time!",
+        "Maybe next time"
+      ],
+      "explanationSq": "'Maybe next time!' = Ndoshta herën tjetër!",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Are you free?",
+          "sq": "A je i lirë?"
+        },
+        {
+          "id": "p2",
+          "en": "Sounds good!",
+          "sq": "Duket super!"
+        },
+        {
+          "id": "p3",
+          "en": "in my free time",
+          "sq": "në kohën time të lirë"
+        },
+        {
+          "id": "p4",
+          "en": "go for a walk",
+          "sq": "dal për shëtitje"
+        }
+      ],
+      "explanationSq": "Shprehjet më të shpeshta të kohës së lirë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "I love listening to music.",
+      "acceptedSq": [
+        "Më pëlqen shumë të dëgjoj muzikë",
+        "Me pelqen shume te degjoj muzike",
+        "Më pëlqen të dëgjoj muzikë",
+        "Me pelqen te degjoj muzike",
+        "E dua muzikën"
+      ],
+      "explanationSq": "'Listening to music' = duke dëgjuar muzikë.",
+      "errorTags": []
+    }
+  ]
+}

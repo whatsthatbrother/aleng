@@ -1,0 +1,219 @@
+{
+  "id": "a1-u07-l01-vocab",
+  "unitId": "a1-u07-city",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Vendet në qytet",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u07-street",
+      "lemma": "street",
+      "pos": "noun",
+      "ipaUs": "/striːt/",
+      "ipaUk": "/striːt/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "rrugë",
+          "exampleEn": "Turn left on the next street.",
+          "exampleSq": "Kthehu majtas te rruga tjetër.",
+          "collocations": [
+            "main street",
+            "across the street"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u07-station",
+      "lemma": "station",
+      "pos": "noun",
+      "ipaUs": "/ˈsteɪʃən/",
+      "ipaUk": "/ˈsteɪʃən/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "stacion",
+          "exampleEn": "Where is the bus station?",
+          "exampleSq": "Ku është stacioni i autobusëve?",
+          "collocations": [
+            "bus station",
+            "train station"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u07-pharmacy",
+      "lemma": "pharmacy",
+      "pos": "noun",
+      "ipaUs": "/ˈfɑːrməsi/",
+      "ipaUk": "/ˈfɑːməsi/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "farmaci",
+          "exampleEn": "There is a pharmacy near the bank.",
+          "exampleSq": "Ka një farmaci afër bankës.",
+          "collocations": [
+            "open pharmacy",
+            "near the pharmacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u07-left",
+      "lemma": "left",
+      "pos": "adverb",
+      "ipaUs": "/left/",
+      "ipaUk": "/left/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "majtas",
+          "exampleEn": "Turn left at the traffic light.",
+          "exampleSq": "Kthehu majtas te semafori.",
+          "collocations": [
+            "turn left",
+            "on the left"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u07-right",
+      "lemma": "right",
+      "pos": "adverb",
+      "ipaUs": "/raɪt/",
+      "ipaUk": "/raɪt/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "djathtas",
+          "exampleEn": "The bank is on your right.",
+          "exampleSq": "Banka është në të djathtën tënde.",
+          "collocations": [
+            "turn right",
+            "on the right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u07-straight",
+      "lemma": "straight",
+      "pos": "adverb",
+      "ipaUs": "/streɪt/",
+      "ipaUk": "/streɪt/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "drejt",
+          "exampleEn": "Go straight for two minutes.",
+          "exampleSq": "Ec drejt për dy minuta.",
+          "collocations": [
+            "go straight",
+            "straight ahead"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh drejtimet dhe vendet:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "left",
+          "sq": "majtas"
+        },
+        {
+          "id": "p2",
+          "en": "right",
+          "sq": "djathtas"
+        },
+        {
+          "id": "p3",
+          "en": "straight",
+          "sq": "drejt"
+        },
+        {
+          "id": "p4",
+          "en": "station",
+          "sq": "stacion"
+        }
+      ],
+      "explanationSq": "Katër fjalët më të nevojshme kur orienton ose pyet në qytet.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh udhëzimin e saktë:",
+      "audioTextEn": "Turn left at the traffic light.",
+      "options": [
+        "Kthehu majtas te semafori.",
+        "Kthehu djathtas te stacioni.",
+        "Ec drejt deri te banka.",
+        "Farmacia është afër."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Turn left' = kthehu majtas.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën për stacionin:",
+      "sentenceWithBlank": "Excuse me, where is the bus ___?",
+      "accepted": [
+        "station"
+      ],
+      "options": [
+        "station",
+        "street",
+        "left",
+        "straight"
+      ],
+      "explanationSq": "'Bus station' = stacioni i autobusëve.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l01-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Ec drejt.",
+      "acceptedEn": [
+        "Go straight",
+        "Go straight ahead",
+        "Walk straight"
+      ],
+      "hintSq": "Përdor 'Go straight'.",
+      "explanationSq": "'Go straight' ose 'Go straight ahead' = ec drejt.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l01-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Kthehu djathtas.'",
+      "tokens": [
+        "Turn",
+        "right",
+        "left",
+        "on",
+        "the"
+      ],
+      "acceptedEn": [
+        "Turn right",
+        "Turn right."
+      ],
+      "explanationSq": "'Turn right' = kthehu djathtas.",
+      "errorTags": []
+    }
+  ]
+}

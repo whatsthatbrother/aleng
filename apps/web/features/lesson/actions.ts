@@ -2,7 +2,13 @@
 
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { calculateLessonXp, newCard, updateStreak } from "@aleng/core";
+import { getLesson, getUnitsForLevel } from "@aleng/content";
+import {
+  calculateLessonXp,
+  DEFAULT_UNIT_UNLOCK_SCORE,
+  newCard,
+  updateStreak,
+} from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 
 const completeLessonSchema = z.object({
@@ -35,6 +41,9 @@ export interface CompleteLessonResult {
   xpEarned: number;
   perfectBonus: number;
   streakCurrent: number;
+  isCheckpoint: boolean;
+  checkpointPassed: boolean;
+  nextUnitTitleSq?: string;
 }
 
 function getTodayUtcDate(): string {
@@ -45,6 +54,21 @@ export async function completeLessonAction(
   rawInput: CompleteLessonInput
 ): Promise<CompleteLessonResult> {
   const input = completeLessonSchema.parse(rawInput);
+
+  const lesson = getLesson(input.lessonId);
+  const a1Units = getUnitsForLevel("A1");
+  const currentUnitIdx = a1Units.findIndex((u) => u.unit.id === lesson.unitId);
+  const currentUnitEntry =
+    currentUnitIdx >= 0 ? a1Units[currentUnitIdx] : undefined;
+  const nextUnitEntry =
+    currentUnitIdx >= 0 ? a1Units[currentUnitIdx + 1] : undefined;
+
+  const minScore =
+    currentUnitEntry?.unit.unlockRule.minCheckpointScore ??
+    DEFAULT_UNIT_UNLOCK_SCORE;
+  const isCheckpoint = lesson.type === "checkpoint";
+  const checkpointPassed = isCheckpoint ? input.score >= minScore : false;
+  const nextUnitTitleSq = nextUnitEntry?.unit.titleSq;
 
   const supabase = await createServerSupabaseClient();
   if (!supabase) {
@@ -57,6 +81,9 @@ export async function completeLessonAction(
       xpEarned: xp.totalXp,
       perfectBonus: xp.perfectBonus,
       streakCurrent: 0,
+      isCheckpoint,
+      checkpointPassed,
+      nextUnitTitleSq,
     };
   }
 
@@ -72,6 +99,9 @@ export async function completeLessonAction(
       xpEarned: xp.totalXp,
       perfectBonus: xp.perfectBonus,
       streakCurrent: 0,
+      isCheckpoint,
+      checkpointPassed,
+      nextUnitTitleSq,
     };
   }
 
@@ -182,6 +212,38 @@ export async function completeLessonAction(
     );
   }
 
+  if (isCheckpoint && checkpointPassed) {
+    await supabase.from("user_unit_progress").upsert(
+      {
+        user_id: userId,
+        unit_id: lesson.unitId,
+        status: input.score >= 1 ? "mastered" : "done",
+        crowns: 1,
+      },
+      { onConflict: "user_id,unit_id" }
+    );
+
+    if (nextUnitEntry) {
+      const { data: existingNext } = await supabase
+        .from("user_unit_progress")
+        .select("status")
+        .eq("user_id", userId)
+        .eq("unit_id", nextUnitEntry.unit.id)
+        .maybeSingle();
+
+      if (!existingNext || existingNext.status === "locked") {
+        await supabase.from("user_unit_progress").upsert(
+          {
+            user_id: userId,
+            unit_id: nextUnitEntry.unit.id,
+            status: "active",
+          },
+          { onConflict: "user_id,unit_id" }
+        );
+      }
+    }
+  }
+
   revalidatePath("/learn");
   revalidatePath("/profile");
 
@@ -190,5 +252,8 @@ export async function completeLessonAction(
     xpEarned: xp.totalXp,
     perfectBonus: xp.perfectBonus,
     streakCurrent: nextStreak.current,
+    isCheckpoint,
+    checkpointPassed,
+    nextUnitTitleSq,
   };
 }

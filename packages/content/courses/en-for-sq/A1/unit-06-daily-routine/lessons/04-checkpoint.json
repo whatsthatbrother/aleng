@@ -1,0 +1,96 @@
+{
+  "id": "a1-u06-l04-checkpoint",
+  "unitId": "a1-u06-daily-routine",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Rutina ditore",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u06-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "She wake up at 7.",
+        "She wakes up at 7.",
+        "She do breakfast.",
+        "Wakes up at 7."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me 'she' folja merr '-s': wakes up.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l04-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh 'make' ose 'do':",
+      "sentenceWithBlank": "Don't worry, everyone can ___ a mistake.",
+      "accepted": [
+        "make"
+      ],
+      "options": [
+        "make",
+        "do"
+      ],
+      "explanationSq": "Thuhet gjithmonë 'make a mistake' (bëj një gabim).",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l04-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Ajo studion anglisht çdo ditë.",
+      "acceptedEn": [
+        "She studies English every day",
+        "She studies English every day."
+      ],
+      "hintSq": "Kujdes 'studies' (y -> ies).",
+      "explanationSq": "'Study' me 'she' bëhet 'studies'.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l04-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "I make breakfast at eight.",
+      "options": [
+        "Përgatis mëngjesin në tetë.",
+        "Bëj detyrat në tetë.",
+        "Zgjohem në shtatë.",
+        "Fle në dhjetë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Make breakfast' = përgatis mëngjesin.",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l04-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Çfarë bën pas pune?'",
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "do",
+        "after",
+        "work?"
+      ],
+      "acceptedEn": [
+        "What do you do after work?",
+        "What do you do after work"
+      ],
+      "explanationSq": "'Do' e parë është ndihmëse për pyetjen, e dyta është folja 'bëj'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    }
+  ]
+}

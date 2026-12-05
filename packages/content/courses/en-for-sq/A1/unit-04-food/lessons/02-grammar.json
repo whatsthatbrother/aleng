@@ -1,0 +1,123 @@
+{
+  "id": "a1-u04-l02-grammar",
+  "unitId": "a1-u04-food",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Nyjat a / an dhe emrat e panumërueshëm",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u04-articles-uncountable",
+    "slug": "a-an-some-uncountable",
+    "titleSq": "Nyjat a / an kundrejt 'some' dhe emrat e panumërueshëm",
+    "explanationSq": "Para emrave të numërueshëm në njëjës përdorim 'a' para bashkëtingëllores (a sandwich) dhe 'an' para zanores (an apple). Lëngjet dhe disa ushqime si 'water', 'bread', 'milk', 'sugar' janë të panumërueshme: nuk marrin 'a/an' dhe as '-s' në shumës, por marrin 'some'.",
+    "albanianContrastSq": "Në shqip themi 'një bukë' ose 'dy ujëra', ndaj shqipfolësit shpesh thonë 'a bread' ose 'waters'. Në anglisht thuhet 'some bread' (ose 'a loaf of bread') dhe 'some water' (ose 'a bottle of water').",
+    "commonErrors": [
+      {
+        "wrong": "I want a bread and two waters.",
+        "right": "I would like some bread and two bottles of water.",
+        "noteSq": "'Bread' dhe 'water' nuk numërohen direkt pa njësi (slice, bottle, glass).",
+        "errorTag": "ALB_UNCOUNTABLE"
+      },
+      {
+        "wrong": "Give me a apple.",
+        "right": "Give me an apple.",
+        "noteSq": "Para tingullit zanor përdor 'an', jo 'a'.",
+        "errorTag": "ALB_ARTICLE_MISUSE"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u04-l02-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh nyjën e saktë:",
+      "sentenceWithBlank": "Would you like ___ orange?",
+      "accepted": [
+        "an"
+      ],
+      "options": [
+        "a",
+        "an",
+        "some"
+      ],
+      "explanationSq": "'Orange' fillon me tingull zanor dhe është njëjës i numërueshëm -> 'an'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u04-l02-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "I need a water.",
+        "I need some water.",
+        "I need waters.",
+        "Need water."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Water' është i panumërueshëm: përdorim 'some water' ose 'a glass of water'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l02-ex03",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit: 'Do të doja pak bukë.'",
+      "tokens": [
+        "like",
+        "would",
+        "bread",
+        "I",
+        "some"
+      ],
+      "acceptedEn": [
+        "I would like some bread",
+        "I would like some bread."
+      ],
+      "explanationSq": "'I would like' është mënyrë e sjellshme për të porositur.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l02-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Një mollë, ju lutem.",
+      "acceptedEn": [
+        "An apple, please",
+        "An apple please"
+      ],
+      "hintSq": "Kujdes 'a' vs 'an' para 'apple'.",
+      "explanationSq": "'An apple' sepse fillon me zanore.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u04-l02-ex05",
+      "kind": "word_bank",
+      "promptSq": "Përkthe: 'Një gotë ujë, ju lutem.'",
+      "tokens": [
+        "A",
+        "glass",
+        "of",
+        "water,",
+        "please",
+        "waters"
+      ],
+      "acceptedEn": [
+        "A glass of water, please",
+        "A glass of water please"
+      ],
+      "explanationSq": "Kur duam ta numërojmë ujin, përdorim 'a glass of water' ose 'a bottle of water'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    }
+  ]
+}

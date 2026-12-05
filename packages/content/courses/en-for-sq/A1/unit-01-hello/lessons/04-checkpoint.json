@@ -1,0 +1,81 @@
+{
+  "id": "a1-u01-l04-checkpoint",
+  "unitId": "a1-u01-hello",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Përshëndetjet dhe prezantimi",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u01-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë në anglisht?",
+      "options": [
+        "Am from Albania.",
+        "I am teacher.",
+        "I am a teacher.",
+        "I are a teacher."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Duhet përemri 'I', forma 'am' dhe nyja 'a' para profesionit në njëjës.",
+      "errorTags": ["ALB_SUBJECT_DROP", "ALB_ARTICLE_OMISSION"]
+    },
+    {
+      "id": "a1-u01-l04-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "How's it going?",
+      "options": [
+        "Si quhesh?",
+        "Si po shkon?",
+        "Sa kohë pa u parë!",
+        "Kujdesu për veten!"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'How's it going?' është mënyra e përditshme për të pyetur 'Si po shkon? / Si je?'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l04-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin e duhur për një send:",
+      "sentenceWithBlank": "This is my phone. ___ is new.",
+      "accepted": ["It", "it"],
+      "options": ["He", "She", "It", "They"],
+      "explanationSq": "Sendet në njëjës në anglisht marrin gjithmonë 'it', jo 'he' apo 'she'.",
+      "errorTags": ["ALB_GENDER_PRONOUN"]
+    },
+    {
+      "id": "a1-u01-l04-ex04",
+      "kind": "word_bank",
+      "promptSq": "Përkthe: 'Gëzohem që u njohëm!'",
+      "tokens": ["Nice", "to", "meet", "you", "name", "are"],
+      "acceptedEn": ["Nice to meet you", "Nice to meet you!"],
+      "explanationSq": "'Nice to meet you' thuhet kur njihesh me dikë për herë të parë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l04-ex05",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat e njësisë së parë:",
+      "pairs": [
+        { "id": "p1", "en": "please", "sq": "ju lutem" },
+        { "id": "p2", "en": "What's up?", "sq": "Ç'kemi?" },
+        { "id": "p3", "en": "Take care!", "sq": "Kujdesu për veten!" },
+        { "id": "p4", "en": "thank you", "sq": "faleminderit" }
+      ],
+      "explanationSq": "Këto janë shprehjet kyçe të përshëndetjes dhe mirësjelljes.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l04-ex06",
+      "kind": "translate_sq_en",
+      "promptSq": "Jam shoku yt.",
+      "acceptedEn": ["I am your friend", "I'm your friend", "I am your friend.", "I'm your friend."],
+      "hintSq": "Përdor 'I am' (ose 'I'm') + 'your friend'.",
+      "explanationSq": "Mos e harro përemrin 'I' para foljes 'am'.",
+      "errorTags": ["ALB_SUBJECT_DROP"]
+    }
+  ]
+}

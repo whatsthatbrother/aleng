@@ -1,0 +1,117 @@
+{
+  "id": "a1-u06-l02-grammar",
+  "unitId": "a1-u06-daily-routine",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Present Simple (-s në vetën e 3-të) dhe make vs do",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u06-present-simple",
+    "slug": "present-simple-3rd-person-make-do",
+    "titleSq": "Koha e tashme e thjeshtë (-s te he/she/it) dhe make vs do",
+    "explanationSq": "Për zakone e përdorim Present Simple: 'I work, you work', por me 'he, she, it' shtojmë '-s' ose '-es': 'She works', 'He studies'. Dallimi make/do: 'make' përdoret kur krijon ose përgatit diçka (make coffee, make breakfast, make a mistake), ndërsa 'do' për detyra e aktivitete (do homework, do exercise).",
+    "albanianContrastSq": "Shumica e nxënësve harrojnë '-s' te veta e tretë njëjës ('She work here'). Gjithashtu në shqip themi 'bëj kafe' dhe 'bëj detyrat' me të njëjtën folje ('bëj'), prandaj ngatërrohet 'make' me 'do'.",
+    "commonErrors": [
+      {
+        "wrong": "She work in Prishtina.",
+        "right": "She works in Prishtina.",
+        "noteSq": "Me 'he / she / it' mos harro '-s' në fund të foljes!",
+        "errorTag": "ALB_3RD_PERSON_S"
+      },
+      {
+        "wrong": "I do coffee every morning.",
+        "right": "I make coffee every morning.",
+        "noteSq": "Për kafe e ushqim përdorim 'make', jo 'do'.",
+        "errorTag": "ALB_MAKE_DO"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u06-l02-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh formën e saktë të foljes:",
+      "sentenceWithBlank": "She ___ in a bank.",
+      "accepted": [
+        "works"
+      ],
+      "options": [
+        "work",
+        "works",
+        "working"
+      ],
+      "explanationSq": "Veta e 3-të njëjës ('she') merr '-s': works.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l02-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh 'make' ose 'do':",
+      "sentenceWithBlank": "Every morning, I ___ coffee.",
+      "accepted": [
+        "make"
+      ],
+      "options": [
+        "make",
+        "do"
+      ],
+      "explanationSq": "Kur përgatit kafe/ushqim përdoret 'make'.",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l02-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh 'make' ose 'do':",
+      "sentenceWithBlank": "The students ___ their homework.",
+      "accepted": [
+        "do"
+      ],
+      "options": [
+        "make",
+        "do"
+      ],
+      "explanationSq": "Detyrat e shtëpisë marrin 'do homework'.",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l02-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "He study English.",
+        "He studies English.",
+        "He studys English.",
+        "Studies English."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Te 'study', 'y' pas bashkëtingëllores kthehet në '-ies': studies.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l02-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Ai punon shumë.",
+      "acceptedEn": [
+        "He works hard",
+        "He works hard.",
+        "He works a lot",
+        "He works a lot."
+      ],
+      "hintSq": "Kujdes '-s' te 'works'!",
+      "explanationSq": "Me 'he' shtojmë '-s': He works hard.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    }
+  ]
+}

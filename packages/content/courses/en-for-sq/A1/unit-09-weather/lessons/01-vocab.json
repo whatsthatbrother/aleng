@@ -1,0 +1,230 @@
+{
+  "id": "a1-u09-l01-vocab",
+  "unitId": "a1-u09-weather",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Moti dhe stinët",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u09-weather",
+      "lemma": "weather",
+      "pos": "noun",
+      "ipaUs": "/ˈweðər/",
+      "ipaUk": "/ˈweðə/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "mot",
+          "exampleEn": "What is the weather like today?",
+          "exampleSq": "Si është moti sot?",
+          "collocations": [
+            "nice weather",
+            "bad weather"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u09-rain",
+      "lemma": "rain",
+      "pos": "verb",
+      "ipaUs": "/reɪn/",
+      "ipaUk": "/reɪn/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "bie shi",
+          "exampleEn": "It is raining outside right now.",
+          "exampleSq": "Po bie shi jashtë tani.",
+          "collocations": [
+            "heavy rain",
+            "it's raining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u09-sunny",
+      "lemma": "sunny",
+      "pos": "adjective",
+      "ipaUs": "/ˈsʌni/",
+      "ipaUk": "/ˈsʌni/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "me diell",
+          "exampleEn": "It is warm and sunny in July.",
+          "exampleSq": "Është ngrohtë dhe me diell në korrik.",
+          "collocations": [
+            "sunny day",
+            "bright and sunny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u09-cold",
+      "lemma": "cold",
+      "pos": "adjective",
+      "ipaUs": "/koʊld/",
+      "ipaUk": "/kəʊld/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "ftohtë",
+          "exampleEn": "It is very cold in winter.",
+          "exampleSq": "Është shumë ftohtë në dimër.",
+          "collocations": [
+            "freezing cold",
+            "cold weather"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u09-summer",
+      "lemma": "summer",
+      "pos": "noun",
+      "ipaUs": "/ˈsʌmər/",
+      "ipaUk": "/ˈsʌmə/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "verë",
+          "exampleEn": "We go to the beach in summer.",
+          "exampleSq": "Shkojmë në plazh në verë.",
+          "collocations": [
+            "in summer",
+            "summer holiday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u09-winter",
+      "lemma": "winter",
+      "pos": "noun",
+      "ipaUs": "/ˈwɪntər/",
+      "ipaUk": "/ˈwɪntə/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "dimër",
+          "exampleEn": "It snows a lot in winter.",
+          "exampleSq": "Bie shumë borë në dimër.",
+          "collocations": [
+            "in winter",
+            "cold winter"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e motit dhe stinëve:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "weather",
+          "sq": "mot"
+        },
+        {
+          "id": "p2",
+          "en": "sunny",
+          "sq": "me diell"
+        },
+        {
+          "id": "p3",
+          "en": "summer",
+          "sq": "verë"
+        },
+        {
+          "id": "p4",
+          "en": "winter",
+          "sq": "dimër"
+        }
+      ],
+      "explanationSq": "Kujdes: 'weather' dhe 'winter' fillojnë me tingullin /w/!",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u09-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "It is warm and sunny in July.",
+      "options": [
+        "Është ngrohtë dhe me diell në korrik.",
+        "Po bie shi jashtë tani.",
+        "Është ftohtë në dimër.",
+        "Si është moti sot?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Warm and sunny' = ngrohtë dhe me diell.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso stinën e ftohtë:",
+      "sentenceWithBlank": "It is very cold in ___.",
+      "accepted": [
+        "winter"
+      ],
+      "options": [
+        "winter",
+        "summer",
+        "sunny",
+        "rain"
+      ],
+      "explanationSq": "'In winter' = në dimër.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u09-l01-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Është ftohtë sot.",
+      "acceptedEn": [
+        "It is cold today",
+        "It's cold today",
+        "It is cold today.",
+        "It's cold today."
+      ],
+      "hintSq": "Mos e harro 'It is'!",
+      "explanationSq": "Për motin përdoret gjithmonë 'It is...'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l01-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Shkojmë në plazh në verë.'",
+      "tokens": [
+        "We",
+        "go",
+        "to",
+        "the",
+        "beach",
+        "in",
+        "summer"
+      ],
+      "acceptedEn": [
+        "We go to the beach in summer",
+        "We go to the beach in summer."
+      ],
+      "explanationSq": "Stinët marrin parafjalën 'in': in summer.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    }
+  ]
+}

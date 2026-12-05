@@ -1,0 +1,117 @@
+{
+  "id": "a1-u11-l02-grammar",
+  "unitId": "a1-u11-hobbies",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Like/love + -ing dhe rendi i 'always / never'",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u11-like-ing-frequency",
+    "slug": "like-ing-and-frequency-adverbs",
+    "titleSq": "Like/love + -ing dhe vendi i always / usually / sometimes / never",
+    "explanationSq": "Pas 'like', 'love' dhe 'hate' përdorim shpesh formën '-ing' (I love cooking, I like reading). Ndajfoljet e shpeshtësisë (always, usually, often, sometimes, never) vendosen PARA foljes kryesore (I always drink coffee), por PAS foljes 'to be' (I am always on time).",
+    "albanianContrastSq": "Në shqip themi 'Pi gjithmonë kafe' (pas foljes) ose 'Gjithmonë pi kafe', por në anglisht 'I drink always coffee' është GABIM! Gjithashtu kujdes me 'gym' (palestër, jo gjimnaz) dhe me fjalën 'walk' ku 'l'-ja është e heshtur.",
+    "commonErrors": [
+      {
+        "wrong": "I drink always coffee in the morning.",
+        "right": "I always drink coffee in the morning.",
+        "noteSq": "'Always / usually / never' vijnë PARA foljes kryesore ('drink').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "I never don't go to the gym.",
+        "right": "I never go to the gym.",
+        "noteSq": "'Never' është vetë mohim, ndaj nuk vihet 'don't' me të.",
+        "errorTag": "ALB_DOUBLE_NEGATION"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u11-l02-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e ka rendin e saktë?",
+      "options": [
+        "She goes usually to the park.",
+        "She usually goes to the park.",
+        "Usually she goes to park.",
+        "She never doesn't go."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Ndajfolja 'usually' vendoset para foljes 'goes'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l02-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur pas 'love':",
+      "sentenceWithBlank": "I love ___ new places.",
+      "accepted": [
+        "traveling",
+        "travelling"
+      ],
+      "options": [
+        "traveling",
+        "travel",
+        "travels"
+      ],
+      "explanationSq": "Pas 'love' përdorim formën '-ing': traveling.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l02-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë me 'never'?",
+      "options": [
+        "I don't never drink tea.",
+        "I never drink tea.",
+        "I drink never tea.",
+        "Never don't I drink tea."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Never' nuk bashkohet me 'don't' dhe vjen para foljes.",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l02-ex04",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit: 'Ai është gjithmonë në kohë.'",
+      "tokens": [
+        "on",
+        "He",
+        "always",
+        "time",
+        "is"
+      ],
+      "acceptedEn": [
+        "He is always on time",
+        "He is always on time."
+      ],
+      "explanationSq": "Me foljen 'to be' (is), 'always' vjen PAS saj: He is always...",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l02-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Më pëlqen të gatuaj.",
+      "acceptedEn": [
+        "I like cooking",
+        "I like to cook",
+        "I like cooking.",
+        "I like to cook."
+      ],
+      "hintSq": "Përdor 'I like cooking'.",
+      "explanationSq": "Të dyja format pranohen, por 'I like cooking' është më e natyrale.",
+      "errorTags": []
+    }
+  ]
+}

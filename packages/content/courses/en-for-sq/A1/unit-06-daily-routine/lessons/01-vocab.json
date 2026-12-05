@@ -1,0 +1,222 @@
+{
+  "id": "a1-u06-l01-vocab",
+  "unitId": "a1-u06-daily-routine",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Veprimet e ditës",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u06-wake-up",
+      "lemma": "wake up",
+      "pos": "verb",
+      "ipaUs": "/weɪk ʌp/",
+      "ipaUk": "/weɪk ʌp/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "zgjohem",
+          "exampleEn": "I wake up at seven every day.",
+          "exampleSq": "Zgjohem në orën shtatë çdo ditë.",
+          "collocations": [
+            "wake up early",
+            "wake up late"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u06-work",
+      "lemma": "work",
+      "pos": "verb",
+      "ipaUs": "/wɜːrk/",
+      "ipaUk": "/wɜːk/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "punoj",
+          "exampleEn": "She works in a hospital.",
+          "exampleSq": "Ajo punon në një spital.",
+          "collocations": [
+            "work hard",
+            "go to work"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u06-study",
+      "lemma": "study",
+      "pos": "verb",
+      "ipaUs": "/ˈstʌdi/",
+      "ipaUk": "/ˈstʌdi/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "studioj",
+          "exampleEn": "He studies English after work.",
+          "exampleSq": "Ai studion anglisht pas pune.",
+          "collocations": [
+            "study hard",
+            "study together"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u06-breakfast",
+      "lemma": "breakfast",
+      "pos": "noun",
+      "ipaUs": "/ˈbrekfəst/",
+      "ipaUk": "/ˈbrekfəst/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "mëngjes (vakti)",
+          "exampleEn": "I make breakfast at eight.",
+          "exampleSq": "Përgatis mëngjesin në tetë.",
+          "collocations": [
+            "have breakfast",
+            "make breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u06-sleep",
+      "lemma": "sleep",
+      "pos": "verb",
+      "ipaUs": "/sliːp/",
+      "ipaUk": "/sliːp/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "fle",
+          "exampleEn": "We sleep eight hours a night.",
+          "exampleSq": "Ne flemë tetë orë në natë.",
+          "collocations": [
+            "sleep well",
+            "go to sleep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u06-every-day",
+      "lemma": "every day",
+      "pos": "adverb",
+      "ipaUs": "/ˈevri deɪ/",
+      "ipaUk": "/ˈevri deɪ/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "çdo ditë",
+          "exampleEn": "I drink coffee every day.",
+          "exampleSq": "Pi kafe çdo ditë.",
+          "collocations": [
+            "almost every day"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh veprimet e ditës:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "wake up",
+          "sq": "zgjohem"
+        },
+        {
+          "id": "p2",
+          "en": "work",
+          "sq": "punoj"
+        },
+        {
+          "id": "p3",
+          "en": "study",
+          "sq": "studioj"
+        },
+        {
+          "id": "p4",
+          "en": "sleep",
+          "sq": "fle"
+        }
+      ],
+      "explanationSq": "Foljet kryesore të rutinës ditore.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "I wake up at seven every day.",
+      "options": [
+        "Zgjohem në shtatë çdo ditë.",
+        "Fle në shtatë çdo ditë.",
+        "Ha mëngjes në tetë.",
+        "Punoj çdo ditë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kujdes shqiptimin e 'wake' (/w/, jo /v/).",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u06-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso vaktin e mëngjesit:",
+      "sentenceWithBlank": "I have ___ at eight o'clock.",
+      "accepted": [
+        "breakfast"
+      ],
+      "options": [
+        "breakfast",
+        "sleep",
+        "study",
+        "work"
+      ],
+      "explanationSq": "'Have breakfast' = ha mëngjes.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l01-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Punoj çdo ditë.",
+      "acceptedEn": [
+        "I work every day",
+        "I work every day."
+      ],
+      "hintSq": "Kujdes: 'work' me /w/, jo /v/!",
+      "explanationSq": "Mos e harro kryefjalën 'I'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u06-l01-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Ne flemë mirë.'",
+      "tokens": [
+        "We",
+        "sleep",
+        "well",
+        "sleeps",
+        "is"
+      ],
+      "acceptedEn": [
+        "We sleep well",
+        "We sleep well."
+      ],
+      "explanationSq": "Me 'we' folja rri në formën bazë 'sleep'.",
+      "errorTags": []
+    }
+  ]
+}

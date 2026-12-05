@@ -1,0 +1,126 @@
+{
+  "id": "a1-u02-l02-grammar",
+  "unitId": "a1-u02-family",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Pronorët (my/his/her) dhe mosha me 'to be'",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u02-possessives-age",
+    "slug": "possessives-and-age",
+    "titleSq": "Përemrat pronorë (my, your, his, her), pronësia me 's dhe mosha",
+    "explanationSq": "Në anglisht përdorim 'my' (im/ime), 'your' (yt/jote), 'his' (i/e tij) dhe 'her' (i/e saj). Pronësia me emra tregohet me 's: 'Arben's sister' (motra e Arbenit). Për moshën përdoret folja 'to be': 'I am 25 years old'.",
+    "albanianContrastSq": "Shqipfolësit shpesh thonë 'I have 25 years' sepse në shqip themi 'Kam 25 vjet'. Në anglisht KJO ËSHTË GABIM: mosha thuhet me 'I am 25'. Gjithashtu 'his' varet nga pronari mashkull, ndërsa 'her' nga pronari femër — jo nga gjinia e sendit!",
+    "commonErrors": [
+      {
+        "wrong": "I have 24 years.",
+        "right": "I am 24 years old.",
+        "noteSq": "Mosha në anglisht shprehet me 'to be' (am/is/are), kurrë me 'have'.",
+        "errorTag": "ALB_FALSE_FRIEND"
+      },
+      {
+        "wrong": "The sister of Arben.",
+        "right": "Arben's sister.",
+        "noteSq": "Për njerëzit përdorim 's (Arben's sister), jo 'of'.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u02-l02-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua saktë 'Jam 25 vjeç' në anglisht?",
+      "options": [
+        "I have 25 years.",
+        "I am 25 years old.",
+        "Am 25 years.",
+        "I has 25."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Mosha thuhet me 'I am 25' ose 'I am 25 years old', jo me 'have'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u02-l02-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh pronorin e saktë për Sarën:",
+      "sentenceWithBlank": "This is Sara. ___ brother is a student.",
+      "accepted": [
+        "Her",
+        "her"
+      ],
+      "options": [
+        "His",
+        "Her",
+        "It",
+        "She"
+      ],
+      "explanationSq": "Meqë pronari është Sara (femër), përdorim 'Her', edhe pse 'vëllai' është mashkull.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u02-l02-ex03",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: 'Vëllai i Dritonit është mjek.'",
+      "tokens": [
+        "is",
+        "Driton's",
+        "doctor",
+        "brother",
+        "a"
+      ],
+      "acceptedEn": [
+        "Driton's brother is a doctor",
+        "Driton's brother is a doctor."
+      ],
+      "explanationSq": "Pronari me 's vjen i pari (Driton's brother), pastaj folja 'is' dhe profesioni me 'a'.",
+      "errorTags": [
+        "ALB_WORD_ORDER",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u02-l02-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Ai është njëzet vjeç.",
+      "acceptedEn": [
+        "He is 20",
+        "He is twenty",
+        "He is 20 years old",
+        "He is twenty years old",
+        "He's 20"
+      ],
+      "hintSq": "Përdor 'He is', jo 'He has'!",
+      "explanationSq": "Për moshën përdorim gjithmonë 'He is...'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l02-ex05",
+      "kind": "word_bank",
+      "promptSq": "Përkthe: 'Emri i saj është Era.'",
+      "tokens": [
+        "Her",
+        "name",
+        "is",
+        "Era",
+        "His",
+        "are"
+      ],
+      "acceptedEn": [
+        "Her name is Era",
+        "Her name is Era."
+      ],
+      "explanationSq": "'Her name is...' përdoret për emrin e një femre.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    }
+  ]
+}

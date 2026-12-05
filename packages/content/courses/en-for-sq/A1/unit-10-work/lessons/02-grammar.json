@@ -1,0 +1,117 @@
+{
+  "id": "a1-u10-l02-grammar",
+  "unitId": "a1-u10-work",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Can / Can't dhe 'False Friends' të punës",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u10-can-false-friends",
+    "slug": "can-cant-false-friends",
+    "titleSq": "Folja modale 'can / can't' dhe fjalët mashtruese (False Friends)",
+    "explanationSq": "'Can' tregon aftësi ose mundësi dhe është e njëjtë për të gjitha vetat (I can, she can — PA '-s' dhe PA 'to' pas saj: 'She can drive', jo 'She can to drive'). Gjithashtu kujdes nga 'false friends': 'library' është bibliotekë (jo librari = bookshop), dhe 'actual' është i vërtetë/aktualisht i saktë (jo i tanishëm = current).",
+    "albanianContrastSq": "Shpesh dëgjojmë 'She cans speak' ose 'I can to swim' duke imituar lidhoren e shqipes ('mund të notoj'). Pas 'can / can't' NUK vihet kurrë 'to' dhe as '-s'! Dhe mos u mashtro nga ngjashmëria me shqipen: 'librari' ≠ library, 'aktual' ≠ actual.",
+    "commonErrors": [
+      {
+        "wrong": "She can to speak English.",
+        "right": "She can speak English.",
+        "noteSq": "Pas 'can / can't' nuk përdoret kurrë 'to'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "I buy books at the library.",
+        "right": "I buy books at the bookshop.",
+        "noteSq": "'Library' është bibliotekë (ku merr libra hua), jo librari (bookshop/bookstore).",
+        "errorTag": "ALB_FALSE_FRIEND"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u10-l02-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "He cans swim.",
+        "He can to swim.",
+        "He can swim.",
+        "He can swimming."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'can' folja rri e pastër (pa '-s', pa 'to', pa '-ing').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l02-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë fjala angleze 'library'?",
+      "options": [
+        "Librari (dyqan librash)",
+        "Bibliotekë (ku lexon e huazon libra)",
+        "Zyrë",
+        "Fabrikë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Library' = bibliotekë! Dyqani i librave quhet 'bookshop' ose 'bookstore'.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u10-l02-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen me 'can':",
+      "sentenceWithBlank": "___ you help me with this email?",
+      "accepted": [
+        "Can",
+        "can"
+      ],
+      "options": [
+        "Can",
+        "Do",
+        "Are"
+      ],
+      "explanationSq": "'Can you help me...?' përdoret për të kërkuar ndihmë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l02-ex04",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit: 'Nuk mund të vij në mbledhje.'",
+      "tokens": [
+        "to",
+        "I",
+        "come",
+        "can't",
+        "meeting",
+        "the"
+      ],
+      "acceptedEn": [
+        "I can't come to the meeting",
+        "I can't come to the meeting."
+      ],
+      "explanationSq": "'Can't' vjen para foljes 'come'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l02-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Ajo është mësuese.",
+      "acceptedEn": [
+        "She is a teacher",
+        "She's a teacher",
+        "She is a teacher.",
+        "She's a teacher."
+      ],
+      "hintSq": "Mos harro nyjën 'a' para profesionit!",
+      "explanationSq": "Profesionet në njëjës marrin gjithmonë 'a/an'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    }
+  ]
+}

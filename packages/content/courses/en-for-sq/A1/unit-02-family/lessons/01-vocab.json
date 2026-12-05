@@ -1,0 +1,222 @@
+{
+  "id": "a1-u02-l01-vocab",
+  "unitId": "a1-u02-family",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Anëtarët e familjes",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u02-mother",
+      "lemma": "mother",
+      "pos": "noun",
+      "ipaUs": "/ˈmʌðər/",
+      "ipaUk": "/ˈmʌðə/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "nënë / mami",
+          "exampleEn": "My mother lives in Tirana.",
+          "exampleSq": "Nëna ime jeton në Tiranë.",
+          "collocations": [
+            "my mother",
+            "mother and father"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u02-father",
+      "lemma": "father",
+      "pos": "noun",
+      "ipaUs": "/ˈfɑːðər/",
+      "ipaUk": "/ˈfɑːðə/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "baba / babi",
+          "exampleEn": "His father is an engineer.",
+          "exampleSq": "Babai i tij është inxhinier.",
+          "collocations": [
+            "my father",
+            "father's job"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u02-brother",
+      "lemma": "brother",
+      "pos": "noun",
+      "ipaUs": "/ˈbrʌðər/",
+      "ipaUk": "/ˈbrʌðə/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "vëlla",
+          "exampleEn": "I have one older brother.",
+          "exampleSq": "Kam një vëlla më të madh.",
+          "collocations": [
+            "older brother",
+            "younger brother"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u02-sister",
+      "lemma": "sister",
+      "pos": "noun",
+      "ipaUs": "/ˈsɪstər/",
+      "ipaUk": "/ˈsɪstə/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "motër",
+          "exampleEn": "Her sister is twenty years old.",
+          "exampleSq": "Motra e saj është njëzet vjeçe.",
+          "collocations": [
+            "little sister",
+            "twin sister"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u02-parents",
+      "lemma": "parents",
+      "pos": "noun",
+      "ipaUs": "/ˈperənts/",
+      "ipaUk": "/ˈpeərənts/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "prindërit",
+          "exampleEn": "My parents are from Gjakova.",
+          "exampleSq": "Prindërit e mi janë nga Gjakova.",
+          "collocations": [
+            "both parents",
+            "meet the parents"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u02-family",
+      "lemma": "family",
+      "pos": "noun",
+      "ipaUs": "/ˈfæməli/",
+      "ipaUk": "/ˈfæmɪli/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "familje",
+          "exampleEn": "We have a big family.",
+          "exampleSq": "Ne kemi një familje të madhe.",
+          "collocations": [
+            "close family",
+            "family dinner"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u02-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e familjes me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "mother",
+          "sq": "nënë"
+        },
+        {
+          "id": "p2",
+          "en": "father",
+          "sq": "baba"
+        },
+        {
+          "id": "p3",
+          "en": "brother",
+          "sq": "vëlla"
+        },
+        {
+          "id": "p4",
+          "en": "sister",
+          "sq": "motër"
+        }
+      ],
+      "explanationSq": "Këto janë katër fjalët bazë të familjes.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "My parents live in Kosovo.",
+      "options": [
+        "Prindërit e mi jetojnë në Kosovë.",
+        "Motra ime jeton në Kosovë.",
+        "Vëllezërit e mi janë studentë.",
+        "Familja ime është e vogël."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Parents' do të thotë prindërit (nëna dhe babai bashkë).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon:",
+      "sentenceWithBlank": "I have one ___ and one sister.",
+      "accepted": [
+        "brother"
+      ],
+      "options": [
+        "brother",
+        "parents",
+        "family",
+        "mother"
+      ],
+      "explanationSq": "'Brother' është vëlla; 'sister' është motër.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l01-ex04",
+      "kind": "word_bank",
+      "promptSq": "Përkthe: 'Ne kemi një familje të madhe.'",
+      "tokens": [
+        "We",
+        "have",
+        "a",
+        "big",
+        "family",
+        "is"
+      ],
+      "acceptedEn": [
+        "We have a big family",
+        "We have a big family."
+      ],
+      "explanationSq": "Mbiemri 'big' vendoset para emrit 'family' dhe me nyjën 'a'.",
+      "errorTags": [
+        "ALB_ADJ_POSITION",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u02-l01-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Motra ime.",
+      "acceptedEn": [
+        "My sister",
+        "my sister"
+      ],
+      "hintSq": "Përdor 'my' + 'sister'.",
+      "explanationSq": "Në anglisht përemri pronor 'my' vjen gjithmonë para emrit.",
+      "errorTags": []
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "a1-u08-l03-phrases",
+  "unitId": "a1-u08-shopping",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza reale në dyqan",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u08-how-much-is-this",
+      "textEn": "How much is this?",
+      "meaningSq": "Sa kushton kjo?",
+      "register": "neutral",
+      "contextSq": "Përdoret kur tregon një artikull në dyqan ose treg.",
+      "exampleEn": "Excuse me, how much is this jacket?",
+      "exampleSq": "Më falni, sa kushton kjo xhaketë?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u08-just-looking",
+      "textEn": "I'm just looking, thank you.",
+      "meaningSq": "Thjesht po shikoj, faleminderit.",
+      "register": "neutral",
+      "contextSq": "Përgjigjja perfekte kur shitësi të pyet 'Can I help you?'.",
+      "exampleEn": "Can I help you find anything? — No, I'm just looking, thanks.",
+      "exampleSq": "A mund t'ju ndihmoj me diçka? — Jo, thjesht po shikoj, faleminderit.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u08-can-i-try-it-on",
+      "textEn": "Can I try this on?",
+      "meaningSq": "A mund ta provoj këtë?",
+      "register": "neutral",
+      "contextSq": "'Try on' përdoret për rrobat dhe këpucët para se t'i blesh.",
+      "exampleEn": "I love this coat. Can I try it on?",
+      "exampleSq": "Më pëlqen ky pallto. A mund ta provoj?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u08-ill-take-it",
+      "textEn": "I'll take it!",
+      "meaningSq": "Po e marr!",
+      "register": "informal",
+      "contextSq": "Kur vendos ta blesh dhe shkon te arka.",
+      "exampleEn": "It fits great. I'll take it!",
+      "exampleSq": "Më rri shumë mirë. Po e marr!",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Shitësi të pyet 'Can I help you?', por ti s'do të blesh ende. Çfarë thua?",
+      "options": [
+        "I'm just looking, thank you.",
+        "I'll take it!",
+        "How much is this?",
+        "Cash only."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'I'm just looking, thank you.' është fraza standarde në dyqane.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "Can I try this on?",
+      "options": [
+        "A mund ta provoj këtë?",
+        "Sa kushton kjo?",
+        "A mund të paguaj me kartë?",
+        "Po e marr!"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Try this on' = ta provoj (një veshje).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l03-ex03",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Sa kushton kjo?'",
+      "tokens": [
+        "How",
+        "much",
+        "is",
+        "this?",
+        "many",
+        "are"
+      ],
+      "acceptedEn": [
+        "How much is this?",
+        "How much is this"
+      ],
+      "explanationSq": "Për një send në njëjës: 'How much is this?'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat e dyqanit:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "I'm just looking.",
+          "sq": "Thjesht po shikoj."
+        },
+        {
+          "id": "p2",
+          "en": "Can I try it on?",
+          "sq": "A mund ta provoj?"
+        },
+        {
+          "id": "p3",
+          "en": "I'll take it!",
+          "sq": "Po e marr!"
+        },
+        {
+          "id": "p4",
+          "en": "pay by card",
+          "sq": "paguaj me kartë"
+        }
+      ],
+      "explanationSq": "Fraza reale për çdo dyqan.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "I'll take it!",
+      "acceptedSq": [
+        "Po e marr",
+        "Do ta marr",
+        "E marr"
+      ],
+      "explanationSq": "'I'll take it' = Po e marr / Do ta marr.",
+      "errorTags": []
+    }
+  ]
+}

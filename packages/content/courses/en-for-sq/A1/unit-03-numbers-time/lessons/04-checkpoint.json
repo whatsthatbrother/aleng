@@ -1,0 +1,99 @@
+{
+  "id": "a1-u03-l04-checkpoint",
+  "unitId": "a1-u03-numbers-time",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Numrat, ora dhe datat",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u03-l04-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me at / on / in:",
+      "sentenceWithBlank": "Our flight is ___ Friday.",
+      "accepted": [
+        "on"
+      ],
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "explanationSq": "Ditët e javës marrin gjithmonë 'on'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l04-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me at / on / in:",
+      "sentenceWithBlank": "The café opens ___ 8 o'clock.",
+      "accepted": [
+        "at"
+      ],
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "explanationSq": "Orët marrin 'at'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l04-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila është e saktë?",
+      "options": [
+        "Is ten o'clock.",
+        "It is ten o'clock.",
+        "It are ten o'clock.",
+        "Ten o'clock is."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Duhet kryefjala 'It' + 'is'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u03-l04-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Jam me vonesë.",
+      "acceptedEn": [
+        "I'm running late",
+        "I am running late",
+        "I am late",
+        "I'm late"
+      ],
+      "explanationSq": "Mund të thuash 'I'm running late' ose 'I am late'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u03-l04-ex05",
+      "kind": "word_bank",
+      "promptSq": "Përkthe: 'Takohemi në mëngjes.'",
+      "tokens": [
+        "Let's",
+        "meet",
+        "in",
+        "the",
+        "morning",
+        "at"
+      ],
+      "acceptedEn": [
+        "Let's meet in the morning",
+        "Let's meet in the morning."
+      ],
+      "explanationSq": "'In the morning' merr parafjalën 'in'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    }
+  ]
+}

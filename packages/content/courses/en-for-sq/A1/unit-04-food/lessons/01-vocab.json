@@ -1,0 +1,229 @@
+{
+  "id": "a1-u04-l01-vocab",
+  "unitId": "a1-u04-food",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Ushqimi dhe pijet",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u04-coffee",
+      "lemma": "coffee",
+      "pos": "noun",
+      "ipaUs": "/ˈkɔːfi/",
+      "ipaUk": "/ˈkɒfi/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "kafe",
+          "exampleEn": "I would like a black coffee, please.",
+          "exampleSq": "Do të doja një kafe të zezë, ju lutem.",
+          "collocations": [
+            "black coffee",
+            "cup of coffee",
+            "iced coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u04-water",
+      "lemma": "water",
+      "pos": "noun",
+      "ipaUs": "/ˈwɔːtər/",
+      "ipaUk": "/ˈwɔːtə/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "ujë",
+          "exampleEn": "Can I have some water, please?",
+          "exampleSq": "A mund të marr pak ujë, ju lutem?",
+          "collocations": [
+            "still water",
+            "sparkling water",
+            "glass of water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u04-bread",
+      "lemma": "bread",
+      "pos": "noun",
+      "ipaUs": "/bred/",
+      "ipaUk": "/bred/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "bukë",
+          "exampleEn": "The bread is fresh and warm.",
+          "exampleSq": "Buka është e freskët dhe e ngrohtë.",
+          "collocations": [
+            "fresh bread",
+            "slice of bread"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u04-apple",
+      "lemma": "apple",
+      "pos": "noun",
+      "ipaUs": "/ˈæpəl/",
+      "ipaUk": "/ˈæpəl/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "mollë",
+          "exampleEn": "I eat an apple every day.",
+          "exampleSq": "Ha një mollë çdo ditë.",
+          "collocations": [
+            "red apple",
+            "apple juice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u04-menu",
+      "lemma": "menu",
+      "pos": "noun",
+      "ipaUs": "/ˈmenjuː/",
+      "ipaUk": "/ˈmenjuː/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "meny",
+          "exampleEn": "Could we see the menu, please?",
+          "exampleSq": "A mund ta shohim menynë, ju lutem?",
+          "collocations": [
+            "on the menu",
+            "lunch menu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u04-bill",
+      "lemma": "bill",
+      "pos": "noun",
+      "ipaUs": "/bɪl/",
+      "ipaUk": "/bɪl/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "llogari / faturë",
+          "exampleEn": "Can we have the bill, please?",
+          "exampleSq": "A mund ta marrim llogarinë, ju lutem?",
+          "collocations": [
+            "pay the bill",
+            "split the bill"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e ushqimit dhe kafenesë:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "coffee",
+          "sq": "kafe"
+        },
+        {
+          "id": "p2",
+          "en": "water",
+          "sq": "ujë"
+        },
+        {
+          "id": "p3",
+          "en": "bread",
+          "sq": "bukë"
+        },
+        {
+          "id": "p4",
+          "en": "bill",
+          "sq": "llogari"
+        }
+      ],
+      "explanationSq": "Kujdes: 'water' fillon me tingullin /w/, jo /v/!",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh porosinë e saktë:",
+      "audioTextEn": "Could we see the menu, please?",
+      "options": [
+        "A mund ta shohim menynë, ju lutem?",
+        "A mund ta marrim llogarinë?",
+        "Një kafe, ju lutem.",
+        "Buka është e freskët."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Could we see the menu, please?' është mënyrë shumë e sjellshme në restorant.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën:",
+      "sentenceWithBlank": "I eat an ___ every morning.",
+      "accepted": [
+        "apple"
+      ],
+      "options": [
+        "apple",
+        "water",
+        "bread",
+        "coffee"
+      ],
+      "explanationSq": "Përdorim 'an' para zanores te 'apple'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l01-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Llogarinë, ju lutem.",
+      "acceptedEn": [
+        "The bill, please",
+        "The bill please",
+        "Can we have the bill, please?",
+        "Check, please"
+      ],
+      "hintSq": "Përdor 'The bill, please'.",
+      "explanationSq": "Në UK thuhet 'the bill', ndërsa në SHBA përdoret shpesh edhe 'the check'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u04-l01-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Buka është e freskët.'",
+      "tokens": [
+        "The",
+        "bread",
+        "is",
+        "fresh",
+        "are",
+        "a"
+      ],
+      "acceptedEn": [
+        "The bread is fresh",
+        "The bread is fresh."
+      ],
+      "explanationSq": "'Bread' është emër i panumërueshëm dhe merr 'is'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    }
+  ]
+}

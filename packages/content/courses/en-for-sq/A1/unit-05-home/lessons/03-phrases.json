@@ -1,0 +1,144 @@
+{
+  "id": "a1-u05-l03-phrases",
+  "unitId": "a1-u05-home",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza në shtëpi dhe me mysafirë",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u05-make-yourself-at-home",
+      "textEn": "Make yourself at home!",
+      "meaningSq": "Ndjehu si në shtëpinë tënde!",
+      "register": "neutral",
+      "contextSq": "Mikpritja klasike kur të vjen dikush për vizitë.",
+      "exampleEn": "Come in! Please, make yourself at home.",
+      "exampleSq": "Hyr brenda! Të lutem, ndjehu si në shtëpinë tënde.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u05-im-at-home",
+      "textEn": "I'm at home right now.",
+      "meaningSq": "Jam në shtëpi tani.",
+      "register": "neutral",
+      "contextSq": "Kujdes: me 'home' përdorim 'at home', pa 'the' dhe pa 'to' te 'go home'.",
+      "exampleEn": "Call me later, I'm at home.",
+      "exampleSq": "Më telefono më vonë, jam në shtëpi.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u05-where-is-the-bathroom",
+      "textEn": "Where is the bathroom?",
+      "meaningSq": "Ku është banjoja?",
+      "register": "neutral",
+      "contextSq": "Frazë e domosdoshme në shtëpi të dikujt ose në lokal.",
+      "exampleEn": "Excuse me, where is the bathroom?",
+      "exampleSq": "Më falni, ku është banjoja?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u05-right-over-there",
+      "textEn": "It's right over there.",
+      "meaningSq": "Është mu atje.",
+      "register": "informal",
+      "contextSq": "Kur i tregon dikujt me gisht ku ndodhet diçka.",
+      "exampleEn": "Where is the kitchen? — It's right over there.",
+      "exampleSq": "Ku është kuzhina? — Mu atje.",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u05-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si i thua një mysafiri 'Ndjehu si në shtëpinë tënde!'?",
+      "options": [
+        "Do yourself in house!",
+        "Make yourself at home!",
+        "Be your house!",
+        "I'm at home."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Shprehja fikse në anglisht është 'Make yourself at home!' (me 'make', jo 'do').",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u05-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "Where is the bathroom?",
+      "options": [
+        "Ku është kuzhina?",
+        "Ku është dhoma e gjumit?",
+        "Ku është banjoja?",
+        "Ku janë çelësat?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Bathroom' = banjo / tualet.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l03-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen 'Jam në shtëpi':",
+      "sentenceWithBlank": "I am ___ home.",
+      "accepted": [
+        "at"
+      ],
+      "options": [
+        "at",
+        "to",
+        "on"
+      ],
+      "explanationSq": "Thuhet gjithmonë 'at home' (jo 'in home').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Make yourself at home!",
+          "sq": "Ndjehu si në shtëpinë tënde!"
+        },
+        {
+          "id": "p2",
+          "en": "at home",
+          "sq": "në shtëpi"
+        },
+        {
+          "id": "p3",
+          "en": "right over there",
+          "sq": "mu atje"
+        },
+        {
+          "id": "p4",
+          "en": "under the table",
+          "sq": "poshtë tavolinës"
+        }
+      ],
+      "explanationSq": "Shprehje praktike për shtëpinë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "It's right over there.",
+      "acceptedSq": [
+        "Është mu atje",
+        "Eshte mu atje",
+        "Është atje",
+        "Eshte atje"
+      ],
+      "explanationSq": "'Right over there' = mu atje.",
+      "errorTags": []
+    }
+  ]
+}

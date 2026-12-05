@@ -1,0 +1,144 @@
+{
+  "id": "a1-u04-l03-phrases",
+  "unitId": "a1-u04-food",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Si të porosisësh me edukatë",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u04-can-i-have",
+      "textEn": "Can I get a coffee to go?",
+      "meaningSq": "A mund të marr një kafe me vete?",
+      "register": "informal",
+      "contextSq": "'To go' (SHBA) ose 'takeaway' (UK) përdoret kur e merr kafen me vete.",
+      "exampleEn": "Hi, can I get a coffee to go, please?",
+      "exampleSq": "Tung, a mund të marr një kafe me vete, ju lutem?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u04-for-here-or-to-go",
+      "textEn": "For here or to go?",
+      "meaningSq": "Për këtu apo me vete?",
+      "register": "neutral",
+      "contextSq": "Pyetja klasike që të bën kamerieri ose baristi.",
+      "exampleEn": "One espresso. For here or to go?",
+      "exampleSq": "Një ekspres. Për këtu apo me vete?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u04-im-allergic",
+      "textEn": "I'd like to order now.",
+      "meaningSq": "Do të doja të porosis tani.",
+      "register": "neutral",
+      "contextSq": "'I'd like' = I would like, shumë më e sjellshme se 'I want'.",
+      "exampleEn": "Excuse me, I'd like to order now.",
+      "exampleSq": "Më falni, do të doja të porosis tani.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u04-it-was-delicious",
+      "textEn": "Everything was delicious!",
+      "meaningSq": "Gjithçka ishte e shijshme!",
+      "register": "neutral",
+      "contextSq": "Kompliment i bukur për kamerierin kur mbaron së ngrëni.",
+      "exampleEn": "Thank you, everything was delicious!",
+      "exampleSq": "Faleminderit, gjithçka ishte e shijshme!",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Baristi të pyet 'For here or to go?'. Çfarë po pyet?",
+      "options": [
+        "A e do kafen me sheqer?",
+        "A do ta pish këtu apo ta marrësh me vete?",
+        "Sa kushton?",
+        "A të pëlqeu?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'For here' = për ta pirë këtu; 'to go' = me vete.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "Everything was delicious!",
+      "options": [
+        "Gjithçka ishte e shijshme!",
+        "Llogarinë, ju lutem.",
+        "Do të doja të porosis.",
+        "Pak ujë, ju lutem."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Delicious' = shumë i shijshëm.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l03-ex03",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'A mund të marr një kafe me vete?'",
+      "tokens": [
+        "Can",
+        "I",
+        "get",
+        "a",
+        "coffee",
+        "to",
+        "go?"
+      ],
+      "acceptedEn": [
+        "Can I get a coffee to go?",
+        "Can I get a coffee to go"
+      ],
+      "explanationSq": "Frazë super e natyrale në çdo kafene.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "to go",
+          "sq": "me vete"
+        },
+        {
+          "id": "p2",
+          "en": "for here",
+          "sq": "për këtu"
+        },
+        {
+          "id": "p3",
+          "en": "the bill",
+          "sq": "llogaria"
+        },
+        {
+          "id": "p4",
+          "en": "delicious",
+          "sq": "e shijshme"
+        }
+      ],
+      "explanationSq": "Fjalori praktik i kafenesë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "I'd like a coffee.",
+      "acceptedSq": [
+        "Do të doja një kafe",
+        "Do te doja nje kafe",
+        "Dua një kafe",
+        "Dua nje kafe"
+      ],
+      "explanationSq": "'I'd like...' është forma e sjellshme për 'dua / do të doja'.",
+      "errorTags": []
+    }
+  ]
+}

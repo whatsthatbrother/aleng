@@ -1,0 +1,93 @@
+{
+  "id": "a1-u08-l04-checkpoint",
+  "unitId": "a1-u08-shopping",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Blerjet dhe çmimet",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a1-u08-l04-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "I like that shirt red.",
+        "I like that red shirt.",
+        "How many is this shirt?",
+        "Is too expensive."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Mbiemri 'red' vendoset para emrit 'shirt'.",
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ]
+    },
+    {
+      "id": "a1-u08-l04-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me much ose many:",
+      "sentenceWithBlank": "How ___ are these shoes?",
+      "accepted": [
+        "much"
+      ],
+      "options": [
+        "much",
+        "many"
+      ],
+      "explanationSq": "Edhe pse 'shoes' është shumës, për çmimin pyesim gjithmonë 'How much'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l04-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "A mund ta provoj këtë?",
+      "acceptedEn": [
+        "Can I try this on?",
+        "Can I try this on",
+        "Can I try it on?",
+        "Can I try it on"
+      ],
+      "hintSq": "Përdor 'Can I try this on?'.",
+      "explanationSq": "'Try on' do të thotë provoj një veshje.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l04-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh:",
+      "audioTextEn": "I'm just looking, thank you.",
+      "options": [
+        "Thjesht po shikoj, faleminderit.",
+        "Po e marr!",
+        "Sa kushton kjo?",
+        "Paguaj me kartë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'I'm just looking' = Thjesht po shikoj.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l04-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'A keni një madhësi të madhe?'",
+      "tokens": [
+        "Do",
+        "you",
+        "have",
+        "a",
+        "large",
+        "size?"
+      ],
+      "acceptedEn": [
+        "Do you have a large size?",
+        "Do you have a large size"
+      ],
+      "explanationSq": "'Large size' = madhësi e madhe.",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_ADJ_POSITION"
+      ]
+    }
+  ]
+}

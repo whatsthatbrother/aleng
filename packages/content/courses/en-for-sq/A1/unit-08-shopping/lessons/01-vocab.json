@@ -1,0 +1,222 @@
+{
+  "id": "a1-u08-l01-vocab",
+  "unitId": "a1-u08-shopping",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Dyqani, rrobat dhe çmimet",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-u08-price",
+      "lemma": "price",
+      "pos": "noun",
+      "ipaUs": "/praɪs/",
+      "ipaUk": "/praɪs/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "çmim",
+          "exampleEn": "What is the price of this jacket?",
+          "exampleSq": "Sa është çmimi i kësaj xhakete?",
+          "collocations": [
+            "good price",
+            "half price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u08-cheap",
+      "lemma": "cheap",
+      "pos": "adjective",
+      "ipaUs": "/tʃiːp/",
+      "ipaUk": "/tʃiːp/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "i lirë (çmim)",
+          "exampleEn": "These shoes are very cheap.",
+          "exampleSq": "Këto këpucë janë shumë të lira.",
+          "collocations": [
+            "cheap ticket",
+            "very cheap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u08-expensive",
+      "lemma": "expensive",
+      "pos": "adjective",
+      "ipaUs": "/ɪkˈspensɪv/",
+      "ipaUk": "/ɪkˈspensɪv/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "i shtrenjtë",
+          "exampleEn": "That coat is too expensive.",
+          "exampleSq": "Ai pallto është shumë i shtrenjtë.",
+          "collocations": [
+            "too expensive",
+            "expensive watch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u08-size",
+      "lemma": "size",
+      "pos": "noun",
+      "ipaUs": "/saɪz/",
+      "ipaUk": "/saɪz/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "madhësi / numër",
+          "exampleEn": "Do you have this in a medium size?",
+          "exampleSq": "A e keni këtë në madhësi mesatare?",
+          "collocations": [
+            "what size",
+            "medium size"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u08-shirt",
+      "lemma": "shirt",
+      "pos": "noun",
+      "ipaUs": "/ʃɜːrt/",
+      "ipaUk": "/ʃɜːt/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "këmishë",
+          "exampleEn": "I like that blue shirt.",
+          "exampleSq": "Më pëlqen ajo këmishë blu.",
+          "collocations": [
+            "white shirt",
+            "T-shirt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-u08-cash",
+      "lemma": "cash",
+      "pos": "noun",
+      "ipaUs": "/kæʃ/",
+      "ipaUk": "/kæʃ/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "para në dorë (kesh)",
+          "exampleEn": "Can I pay by card or cash?",
+          "exampleSq": "A mund të paguaj me kartë apo kesh?",
+          "collocations": [
+            "pay in cash",
+            "cash only"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l01-ex01",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e blerjeve:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "cheap",
+          "sq": "i lirë"
+        },
+        {
+          "id": "p2",
+          "en": "expensive",
+          "sq": "i shtrenjtë"
+        },
+        {
+          "id": "p3",
+          "en": "size",
+          "sq": "madhësi"
+        },
+        {
+          "id": "p4",
+          "en": "shirt",
+          "sq": "këmishë"
+        }
+      ],
+      "explanationSq": "Fjalët bazë kur blen rroba ose krahason çmimet.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l01-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "Can I pay by card or cash?",
+      "options": [
+        "A mund të paguaj me kartë apo kesh?",
+        "Sa kushton kjo këmishë?",
+        "A keni madhësi tjetër?",
+        "Është shumë e shtrenjtë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Pay by card' = paguaj me kartë; 'cash' = para në dorë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l01-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso të kundërtën e 'cheap':",
+      "sentenceWithBlank": "This watch is not cheap, it is very ___.",
+      "accepted": [
+        "expensive"
+      ],
+      "options": [
+        "expensive",
+        "size",
+        "cash",
+        "shirt"
+      ],
+      "explanationSq": "'Expensive' = i shtrenjtë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u08-l01-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Një këmishë e bardhë.",
+      "acceptedEn": [
+        "A white shirt",
+        "a white shirt"
+      ],
+      "hintSq": "Ngjyra (mbiemri) vjen para emrit!",
+      "explanationSq": "'A white shirt', jo 'a shirt white'.",
+      "errorTags": [
+        "ALB_ADJ_POSITION",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u08-l01-ex05",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Këto këpucë janë të lira.'",
+      "tokens": [
+        "These",
+        "shoes",
+        "are",
+        "cheap",
+        "is",
+        "this"
+      ],
+      "acceptedEn": [
+        "These shoes are cheap",
+        "These shoes are cheap."
+      ],
+      "explanationSq": "'Shoes' është shumës, ndaj merr 'These' dhe 'are'.",
+      "errorTags": []
+    }
+  ]
+}

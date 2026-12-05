@@ -1,0 +1,148 @@
+{
+  "id": "a1-u06-l03-phrases",
+  "unitId": "a1-u06-daily-routine",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza për ditën dhe zakonet",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-u06-get-ready",
+      "textEn": "I need to get ready.",
+      "meaningSq": "Duhet të bëhem gati.",
+      "register": "neutral",
+      "contextSq": "Kur përgatitesh në mëngjes për të dalë nga shtëpia.",
+      "exampleEn": "It's 8 o'clock, I need to get ready for work.",
+      "exampleSq": "Është ora 8, duhet të bëhem gati për punë.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u06-have-a-nice-day",
+      "textEn": "Have a great day!",
+      "meaningSq": "Kalofsh një ditë të mrekullueshme!",
+      "register": "neutral",
+      "contextSq": "Thuhet në mëngjes ose para se të ndahesh me kolegët.",
+      "exampleEn": "See you tonight! Have a great day!",
+      "exampleSq": "Shihemi sonte! Kalofsh një ditë të mbarë!",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u06-after-work",
+      "textEn": "What do you do after work?",
+      "meaningSq": "Çfarë bën pas pune?",
+      "register": "neutral",
+      "contextSq": "Pyetje natyrale për biseda me kolegë e miq.",
+      "exampleEn": "What do you do after work? — Usually I go to the gym.",
+      "exampleSq": "Çfarë bën pas pune? — Zakonisht shkoj në palestër.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-u06-im-exhausted",
+      "textEn": "I'm exhausted today.",
+      "meaningSq": "Jam i/e këputur (shumë i lodhur) sot.",
+      "register": "informal",
+      "contextSq": "Shumë më shprehëse se 'I'm very tired'.",
+      "exampleEn": "Long day at the office — I'm exhausted today.",
+      "exampleSq": "Ditë e gjatë në zyrë — jam i këputur sot.",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua 'Duhet të bëhem gati'?",
+      "options": [
+        "I need to do ready.",
+        "I need to get ready.",
+        "I wake up ready.",
+        "I'm exhausted."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Get ready' = bëhem gati.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l03-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin:",
+      "audioTextEn": "What do you do after work?",
+      "options": [
+        "Çfarë bën pas pune?",
+        "Ku punon?",
+        "Kur zgjohesh?",
+        "A pi kafe?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'After work' = pas pune.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l03-ex03",
+      "kind": "word_bank",
+      "promptSq": "Formo: 'Kalofsh një ditë të mbarë!'",
+      "tokens": [
+        "Have",
+        "a",
+        "great",
+        "day!",
+        "make",
+        "is"
+      ],
+      "acceptedEn": [
+        "Have a great day!",
+        "Have a great day"
+      ],
+      "explanationSq": "'Have a great day!' ose 'Have a nice day!'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u06-l03-ex04",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "get ready",
+          "sq": "bëhem gati"
+        },
+        {
+          "id": "p2",
+          "en": "after work",
+          "sq": "pas pune"
+        },
+        {
+          "id": "p3",
+          "en": "make breakfast",
+          "sq": "përgatis mëngjesin"
+        },
+        {
+          "id": "p4",
+          "en": "do homework",
+          "sq": "bëj detyrat"
+        }
+      ],
+      "explanationSq": "Kolokacione të rëndësishme të përditshme.",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l03-ex05",
+      "kind": "translate_en_sq",
+      "promptEn": "I'm exhausted today.",
+      "acceptedSq": [
+        "Jam shumë i lodhur sot",
+        "Jam shume i lodhur sot",
+        "Jam i këputur sot",
+        "Jam e këputur sot",
+        "Jam i lodhur sot"
+      ],
+      "explanationSq": "'Exhausted' do të thotë shumë i lodhur / i këputur.",
+      "errorTags": []
+    }
+  ]
+}

@@ -5,7 +5,11 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { CheckCircle2, X, XCircle } from "lucide-react";
 import type { Exercise, LessonData } from "@aleng/content";
-import { gradeExercise, type GradeResult } from "@aleng/core";
+import {
+  DEFAULT_UNIT_UNLOCK_SCORE,
+  gradeExercise,
+  type GradeResult,
+} from "@aleng/core";
 import {
   recordGuestLessonCompletion,
   saveGuestPrefs,
@@ -29,6 +33,8 @@ import { cn } from "@/lib/utils";
 interface LessonPlayerProps {
   lesson: LessonData;
   nextLessonId?: string;
+  nextUnitTitleSq?: string;
+  minCheckpointScore?: number;
   isAuthenticated: boolean;
   initialAccent?: AccentPref;
 }
@@ -81,6 +87,8 @@ function formatExpectedAnswer(exercise: Exercise, expected: unknown): string {
 export function LessonPlayer({
   lesson,
   nextLessonId,
+  nextUnitTitleSq,
+  minCheckpointScore = DEFAULT_UNIT_UNLOCK_SCORE,
   isAuthenticated,
   initialAccent,
 }: LessonPlayerProps) {
@@ -108,6 +116,7 @@ export function LessonPlayer({
     perfectBonus: number;
     streakCurrent: number;
     savedToCloud: boolean;
+    checkpointPassed: boolean;
   } | null>(null);
 
   const exercises = lesson.exercises;
@@ -190,7 +199,11 @@ export function LessonPlayer({
         });
         setSummaryData({
           accuracyPercent,
-          ...res,
+          xpEarned: res.xpEarned,
+          perfectBonus: res.perfectBonus,
+          streakCurrent: res.streakCurrent,
+          savedToCloud: res.savedToCloud,
+          checkpointPassed: res.checkpointPassed,
         });
       } else {
         const res = recordGuestLessonCompletion({
@@ -203,18 +216,30 @@ export function LessonPlayer({
           })),
           srsItems,
         });
+        const isCheckpoint = lesson.type === "checkpoint";
         setSummaryData({
           accuracyPercent,
           xpEarned: res.xpEarned,
           perfectBonus: res.perfectBonus,
           streakCurrent: res.streakCurrent,
           savedToCloud: false,
+          checkpointPassed: isCheckpoint ? score >= minCheckpointScore : false,
         });
       }
       setStage("summary");
     } finally {
       setIsSaving(false);
     }
+  };
+
+  const handleRetry = () => {
+    setStage(hasIntro ? "intro" : "exercises");
+    setExIndex(0);
+    setUserAnswer(null);
+    setGradeResult(null);
+    setCorrectCount(0);
+    setMistakes([]);
+    setSummaryData(null);
   };
 
   return (
@@ -321,7 +346,11 @@ export function LessonPlayer({
             perfectBonus={summaryData.perfectBonus}
             streakCurrent={summaryData.streakCurrent}
             savedToCloud={summaryData.savedToCloud}
+            isCheckpoint={lesson.type === "checkpoint"}
+            checkpointPassed={summaryData.checkpointPassed}
             nextLessonId={nextLessonId}
+            nextUnitTitleSq={nextUnitTitleSq}
+            onRetry={handleRetry}
           />
         )}
       </main>

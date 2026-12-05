@@ -1,0 +1,118 @@
+{
+  "id": "a1-u12-l02-grammar",
+  "unitId": "a1-u12-travel",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Luggage / Information (pa -s) dhe say vs tell",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u12-uncountable-say-tell",
+    "slug": "luggage-information-say-tell",
+    "titleSq": "Emrat e panumërueshëm (luggage, information) dhe say vs tell",
+    "explanationSq": "'Luggage' (bagazh) dhe 'information' (informacion) janë GJITHMONË të panumërueshme në anglisht: nuk marrin kurrë '-s' (jo 'luggages', jo 'informations') dhe marrin foljen në njëjës ('My luggage is here'). Dallimi say/tell: pas 'tell' vjen direkt personi ('Tell me'), ndërsa pas 'say' jo ('Say hello', 'Say it to me').",
+    "albanianContrastSq": "Në shqip themi 'bagazhet' dhe 'informacionet' në shumës, ndaj shqipfolësit shtojnë '-s' gabimisht. Dhe meqë në shqip 'them' e 'tregoj' shpesh zëvendësojnë njëra-tjetrën, ngatërrohet 'Say me' (GABIM) me 'Tell me' (SAKTË).",
+    "commonErrors": [
+      {
+        "wrong": "My luggages are lost and I need informations.",
+        "right": "My luggage is lost and I need some information.",
+        "noteSq": "'Luggage' dhe 'information' nuk marrin '-s' dhe nuk marrin 'are'.",
+        "errorTag": "ALB_UNCOUNTABLE"
+      },
+      {
+        "wrong": "Please say me the gate number.",
+        "right": "Please tell me the gate number.",
+        "noteSq": "Kur përmend kujt po i flet ('me', 'him', 'us'), përdor 'tell', jo 'say'.",
+        "errorTag": "ALB_SAY_TELL"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u12-l02-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "Where are my luggages?",
+        "Where is my luggage?",
+        "I need two informations.",
+        "My informations is here."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Luggage' është i panumërueshëm: pa '-s' dhe me 'is'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u12-l02-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh 'say' ose 'tell':",
+      "sentenceWithBlank": "Could you ___ me where Gate 5 is?",
+      "accepted": [
+        "tell"
+      ],
+      "options": [
+        "say",
+        "tell"
+      ],
+      "explanationSq": "Kur vjen direkt personi ('me'), përdoret 'tell'.",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ]
+    },
+    {
+      "id": "a1-u12-l02-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me njëjës ose shumës:",
+      "sentenceWithBlank": "This information ___ very helpful.",
+      "accepted": [
+        "is"
+      ],
+      "options": [
+        "is",
+        "are"
+      ],
+      "explanationSq": "'Information' merr gjithmonë foljen në njëjës 'is'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u12-l02-ex04",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit: 'Më trego të vërtetën.'",
+      "tokens": [
+        "truth",
+        "Tell",
+        "the",
+        "me"
+      ],
+      "acceptedEn": [
+        "Tell me the truth",
+        "Tell me the truth."
+      ],
+      "explanationSq": "'Tell me' + objekti.",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ]
+    },
+    {
+      "id": "a1-u12-l02-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Më falni, kam nevojë për pak informacion.",
+      "acceptedEn": [
+        "Excuse me, I need some information",
+        "Excuse me, I need some information.",
+        "Sorry, I need some information",
+        "I need some information"
+      ],
+      "hintSq": "'Information' nuk merr '-s'!",
+      "explanationSq": "Thuhet 'some information', kurrë 'informations'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    }
+  ]
+}
