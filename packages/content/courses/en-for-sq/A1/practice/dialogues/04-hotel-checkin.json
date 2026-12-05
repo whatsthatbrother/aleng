@@ -1,0 +1,91 @@
+{
+  "id": "a1-dial-04-hotel-checkin",
+  "cefr": "A1",
+  "titleEn": "Hotel Check-in",
+  "titleSq": "Check-in në hotel",
+  "settingSq": "Mbërritja në recepsionin e hotelit pas udhëtimit.",
+  "estMinutes": 3,
+  "xp": 20,
+  "speakers": [
+    {
+      "id": "reception",
+      "name": "Mark",
+      "roleSq": "Recepsionisti"
+    },
+    {
+      "id": "guest",
+      "name": "Klea",
+      "roleSq": "Mysafirja"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "d4-l1",
+      "speakerId": "reception",
+      "textEn": "Good evening! Welcome to City Hotel. How may I help you?",
+      "translationSq": "Mirëmbrëma! Mirë se vini në City Hotel. Si mund t'ju ndihmoj?"
+    },
+    {
+      "id": "d4-l2",
+      "speakerId": "guest",
+      "textEn": "Hi, I'd like to check in, please. I have a reservation under Klea Berisha.",
+      "translationSq": "Përshëndetje, do të doja të bëj check-in, ju lutem. Kam një rezervim në emrin Klea Berisha."
+    },
+    {
+      "id": "d4-l3",
+      "speakerId": "reception",
+      "textEn": "Thank you, Ms. Berisha. Could you show me your passport, please? Your room is on the third floor.",
+      "translationSq": "Faleminderit, znj. Berisha. A mund të më tregoni pasaportën, ju lutem? Dhoma juaj është në katin e tretë."
+    },
+    {
+      "id": "d4-l4",
+      "speakerId": "guest",
+      "textEn": "Here you go! What time is breakfast tomorrow morning?",
+      "translationSq": "Urdhëroni! Në çfarë ore është mëngjesi nesër në mëngjes?"
+    },
+    {
+      "id": "d4-l5",
+      "speakerId": "reception",
+      "textEn": "Breakfast is from seven to ten o'clock. Here is your room key. Enjoy your stay!",
+      "translationSq": "Mëngjesi është nga ora shtatë deri në dhjetë. Ja çelësi i dhomës suaj. Këndshëm qëndrimin!"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dq-4-1",
+      "promptSq": "Në cilin kat është dhoma e Kleas?",
+      "options": [
+        "Kati i parë",
+        "Kati i dytë",
+        "Kati i tretë",
+        "Kati i katërt"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "\"Your room is on the third floor.\""
+    },
+    {
+      "id": "dq-4-2",
+      "promptSq": "Nga cila orë shërbehet mëngjesi?",
+      "options": [
+        "6:00 – 9:00",
+        "7:00 – 10:00",
+        "8:00 – 11:00",
+        "Vetëm në 8:00"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Breakfast is from seven to ten o'clock.\""
+    },
+    {
+      "id": "dq-4-3",
+      "promptSq": "Çfarë dokumenti i kërkon recepsionisti?",
+      "options": [
+        "Biletën e avionit",
+        "Pasaportën",
+        "Kartën e bankës",
+        "Patentën"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Could you show me your passport, please?\""
+    }
+  ]
+}

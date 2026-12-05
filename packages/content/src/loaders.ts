@@ -3,14 +3,23 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   type CefrLevel,
+  type DialogueData,
   type Exercise,
+  type FalseFriendData,
+  type GrammarTopic,
   type LessonData,
   type LevelData,
   type PhraseItem,
+  type PronDrillData,
+  type ReadingData,
   type UnitData,
   type VocabItem,
+  dialogueSchema,
+  falseFriendSchema,
   lessonSchema,
   levelSchema,
+  pronDrillSchema,
+  readingSchema,
   unitSchema,
 } from "./schemas";
 
@@ -201,6 +210,7 @@ export function getAllLessons(): LessonData[] {
 
 export function getSrsCatalog(): SrsCatalog {
   const lessons = getAllLessons();
+  const readings = getAllReadings();
   const vocabById: Record<string, VocabItem> = {};
   const phrasesById: Record<string, PhraseItem> = {};
   const exercisesById: Record<string, ExerciseCatalogEntry> = {};
@@ -221,5 +231,134 @@ export function getSrsCatalog(): SrsCatalog {
     }
   }
 
+  for (const reading of readings) {
+    for (const entry of reading.glossary) {
+      if (!vocabById[entry.id]) {
+        vocabById[entry.id] = {
+          id: entry.id,
+          lemma: entry.word,
+          pos: "phrase",
+          ipaUs: entry.ipaUs,
+          ipaUk: entry.ipaUk,
+          cefr: reading.cefr,
+          senses: [
+            {
+              meaningSq: entry.meaningSq,
+              exampleEn: entry.exampleEn,
+              exampleSq: entry.exampleSq,
+              collocations: [],
+            },
+          ],
+        };
+      }
+    }
+  }
+
   return { vocabById, phrasesById, exercisesById };
+}
+
+function readPracticeCollection<T>(
+  subDir: string,
+  parser: { parse: (val: unknown) => T }
+): T[] {
+  const root = resolveCourseRoot();
+  const levelDirs = fs.readdirSync(root, { withFileTypes: true });
+  const results: T[] = [];
+
+  for (const levelDir of levelDirs) {
+    if (!levelDir.isDirectory()) continue;
+    const dirPath = path.join(root, levelDir.name, "practice", subDir);
+    if (!fs.existsSync(dirPath)) continue;
+
+    for (const file of fs.readdirSync(dirPath).sort()) {
+      if (!file.endsWith(".json")) continue;
+      results.push(parser.parse(readJson(path.join(dirPath, file))));
+    }
+  }
+
+  return results;
+}
+
+export function getAllReadings(): ReadingData[] {
+  return readPracticeCollection("readings", readingSchema);
+}
+
+export function getReading(id: string): ReadingData {
+  const item = getAllReadings().find((r) => r.id === id);
+  if (!item) {
+    throw new Error(`Reading "${id}" not found`);
+  }
+  return item;
+}
+
+export function getAllDialogues(): DialogueData[] {
+  return readPracticeCollection("dialogues", dialogueSchema);
+}
+
+export function getDialogue(id: string): DialogueData {
+  const item = getAllDialogues().find((d) => d.id === id);
+  if (!item) {
+    throw new Error(`Dialogue "${id}" not found`);
+  }
+  return item;
+}
+
+export function getAllPronDrills(): PronDrillData[] {
+  return readPracticeCollection("pron-drills", pronDrillSchema);
+}
+
+export function getPronDrill(id: string): PronDrillData {
+  const item = getAllPronDrills().find((p) => p.id === id);
+  if (!item) {
+    throw new Error(`PronDrill "${id}" not found`);
+  }
+  return item;
+}
+
+export function getAllFalseFriends(): FalseFriendData[] {
+  const root = resolveCourseRoot();
+  const levelDirs = fs.readdirSync(root, { withFileTypes: true });
+  const results: FalseFriendData[] = [];
+
+  for (const levelDir of levelDirs) {
+    if (!levelDir.isDirectory()) continue;
+    const filePath = path.join(root, levelDir.name, "practice", "false-friends.json");
+    if (!fs.existsSync(filePath)) continue;
+    const raw = readJson(filePath);
+    if (Array.isArray(raw)) {
+      for (const item of raw) {
+        results.push(falseFriendSchema.parse(item));
+      }
+    }
+  }
+
+  return results;
+}
+
+export interface GrammarTopicEntry {
+  unitOrder: number;
+  unitTitleSq: string;
+  topic: GrammarTopic;
+}
+
+export function getAllGrammarTopics(): GrammarTopicEntry[] {
+  const course = getCourse();
+  const topics: GrammarTopicEntry[] = [];
+
+  for (const level of course.levels) {
+    for (const unitSummary of level.units.slice().sort((a, b) => a.order - b.order)) {
+      const lessons = getLessonsForUnit(unitSummary.slug);
+      for (const lesson of lessons) {
+        if (lesson.grammarTopic) {
+          topics.push({
+            unitOrder: unitSummary.order,
+            unitTitleSq: unitSummary.titleSq,
+            topic: lesson.grammarTopic,
+          });
+        }
+      }
+    }
+  }
+
+  return topics;
 }

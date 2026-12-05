@@ -1,31 +1,65 @@
-import { Mic } from "lucide-react";
 import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
+  getAllDialogues,
+  getAllFalseFriends,
+  getAllGrammarTopics,
+  getAllPronDrills,
+  getAllReadings,
+  getSrsCatalog,
+} from "@aleng/content";
+import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { PracticeHub } from "@/features/practice/practice-hub";
 
-export default function PracticePage() {
+export default async function PracticePage() {
+  const readings = getAllReadings();
+  const dialogues = getAllDialogues();
+  const pronDrills = getAllPronDrills();
+  const falseFriends = getAllFalseFriends();
+  const grammarTopics = getAllGrammarTopics();
+  const catalog = getSrsCatalog();
+
+  const vocabCount = Object.keys(catalog.vocabById).filter(
+    (id) => !id.startsWith("gl-")
+  ).length;
+  const phraseCount = Object.keys(catalog.phrasesById).length;
+
+  let isAuthenticated = false;
+  const serverCompletedPractice: Record<string, boolean> = {};
+
+  const supabase = await createServerSupabaseClient();
+  if (supabase) {
+    const { data: claimsData } = await supabase.auth.getClaims();
+    const userId = claimsData?.claims?.sub;
+    if (userId) {
+      isAuthenticated = true;
+      const { data: rows } = await supabase
+        .from("xp_events")
+        .select("source")
+        .eq("user_id", userId)
+        .like("source", "practice:%");
+
+      for (const row of rows ?? []) {
+        const parts = row.source.split(":");
+        const itemId = parts[2];
+        if (itemId) {
+          serverCompletedPractice[itemId] = true;
+        }
+      }
+    }
+  }
+
   return (
-    <div className="space-y-4">
-      <h1 className="text-2xl font-bold tracking-tight">Praktiko Aftësitë</h1>
-      <Card>
-        <CardHeader>
-          <div className="mb-2 flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">
-            <Mic className="h-5 w-5" />
-          </div>
-          <CardTitle>Së shpejti — Dëgjim, Shqiptim, Speaking &amp; Shkrim</CardTitle>
-          <CardDescription>
-            Dialogje me shpejtësi të kontrolluar, krahasim fonetik me mikrofon,
-            skenarë realë me AI dhe korrigjime shkrimi.
-          </CardDescription>
-        </CardHeader>
-        <CardContent className="text-xs text-muted-foreground">
-          Planifikuar në Fazën 2 dhe Fazën 3.
-        </CardContent>
-      </Card>
-    </div>
+    <PracticeHub
+      readings={readings}
+      dialogues={dialogues}
+      pronDrills={pronDrills}
+      libraryCounts={{
+        vocab: vocabCount,
+        phrases: phraseCount,
+        grammar: grammarTopics.length,
+        falseFriends: falseFriends.length,
+      }}
+      isAuthenticated={isAuthenticated}
+      serverCompletedPractice={serverCompletedPractice}
+    />
   );
 }

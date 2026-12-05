@@ -1,0 +1,85 @@
+{
+  "id": "a1-dial-03-bus-directions",
+  "cefr": "A1",
+  "titleEn": "Asking for Directions",
+  "titleSq": "Pyetja për stacionin e autobusit",
+  "settingSq": "Në rrugë, duke pyetur për linjën e autobusit drejt qendrës.",
+  "estMinutes": 3,
+  "xp": 20,
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Dren",
+      "roleSq": "Udhëtari"
+    },
+    {
+      "id": "local",
+      "name": "Emma",
+      "roleSq": "Vendasja"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "d3-l1",
+      "speakerId": "traveler",
+      "textEn": "Excuse me, does this bus go to the city center?",
+      "translationSq": "Më falni, a shkon ky autobus në qendër të qytetit?"
+    },
+    {
+      "id": "d3-l2",
+      "speakerId": "local",
+      "textEn": "No, this is number 12. You need bus number 5 across the street.",
+      "translationSq": "Jo, ky është numri 12. Ju duhet autobusi numër 5 matanë rrugës."
+    },
+    {
+      "id": "d3-l3",
+      "speakerId": "traveler",
+      "textEn": "Oh, thank you! How often does bus 5 come?",
+      "translationSq": "Oh, faleminderit! Sa shpesh vjen autobusi 5?"
+    },
+    {
+      "id": "d3-l4",
+      "speakerId": "local",
+      "textEn": "Every ten minutes. And there is a pharmacy right next to the stop if you need water.",
+      "translationSq": "Çdo dhjetë minuta. Dhe ka një farmaci ngjitur me stacionin nëse të duhet ujë."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dq-3-1",
+      "promptSq": "Cili autobus shkon në qendër të qytetit?",
+      "options": [
+        "Numri 12",
+        "Numri 5",
+        "Numri 10",
+        "Asnjëri"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"You need bus number 5 across the street.\""
+    },
+    {
+      "id": "dq-3-2",
+      "promptSq": "Çdo sa minuta kalon autobusi numër 5?",
+      "options": [
+        "Çdo 5 minuta",
+        "Çdo 10 minuta",
+        "Çdo 20 minuta",
+        "Një herë në orë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Every ten minutes.\""
+    },
+    {
+      "id": "dq-3-3",
+      "promptSq": "Çfarë ka ngjitur me stacionin?",
+      "options": [
+        "Një shkollë",
+        "Një farmaci",
+        "Një hotel",
+        "Një bibliotekë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"There is a pharmacy right next to the stop.\""
+    }
+  ]
+}

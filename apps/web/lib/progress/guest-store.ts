@@ -21,6 +21,13 @@ export interface GuestLessonCompletion {
   completedAt: string;
 }
 
+export interface GuestPracticeCompletion {
+  kind: "reading" | "dialogue" | "pron";
+  bestScore: number;
+  attempts: number;
+  completedAt: string;
+}
+
 export interface GuestMistake {
   id: string;
   exerciseId: string;
@@ -55,6 +62,7 @@ export interface GuestPrefs {
 
 export interface GuestState extends GuestPrefs {
   completedLessons: Record<string, GuestLessonCompletion>;
+  completedPractice: Record<string, GuestPracticeCompletion>;
   totalXp: number;
   dailyXpLog: Record<string, number>;
   streak: StreakState;
@@ -73,6 +81,7 @@ export const DEFAULT_GUEST_STATE: GuestState = {
   dailyGoalXp: 20,
   accentPref: "US",
   completedLessons: {},
+  completedPractice: {},
   totalXp: 0,
   dailyXpLog: {},
   streak: {
@@ -158,6 +167,7 @@ function normalizeLoadedState(parsed: Partial<GuestState>): GuestState {
       ...(parsed.streak ?? {}),
     },
     completedLessons: parsed.completedLessons ?? {},
+    completedPractice: parsed.completedPractice ?? {},
     dailyXpLog: parsed.dailyXpLog ?? {},
     mistakes,
     srsItemIds: parsed.srsItemIds ?? [],
@@ -405,6 +415,69 @@ export function resolveGuestMistake(
   });
 
   return { xpEarned, streakCurrent: nextStreak.current };
+}
+
+export function recordGuestPracticeCompletion(input: {
+  id: string;
+  kind: "reading" | "dialogue" | "pron";
+  score: number;
+  xp: number;
+  now?: Date;
+}): { xpEarned: number; streakCurrent: number } {
+  const now = input.now ?? new Date();
+  const current = getGuestState();
+  const todayKey = getLocalIsoDate(now);
+  const nextStreak = updateStreak(current.streak, todayKey);
+  const prev = current.completedPractice[input.id];
+  const xpEarned = input.xp;
+
+  writeGuestState({
+    ...current,
+    completedPractice: {
+      ...current.completedPractice,
+      [input.id]: {
+        kind: input.kind,
+        bestScore: Math.max(prev?.bestScore ?? 0, input.score),
+        attempts: (prev?.attempts ?? 0) + 1,
+        completedAt: now.toISOString(),
+      },
+    },
+    totalXp: current.totalXp + xpEarned,
+    dailyXpLog: {
+      ...current.dailyXpLog,
+      [todayKey]: (current.dailyXpLog[todayKey] ?? 0) + xpEarned,
+    },
+    streak: {
+      current: nextStreak.current,
+      longest: nextStreak.longest,
+      lastActiveDate: nextStreak.lastActiveDate,
+      freezes: nextStreak.freezes,
+    },
+  });
+
+  return { xpEarned, streakCurrent: nextStreak.current };
+}
+
+export function addGuestSrsVocabItem(
+  itemId: string,
+  now: Date = new Date()
+): { added: boolean } {
+  const current = getGuestState();
+  const cardKey = makeSrsCardKey("vocab", itemId);
+  if (current.srsCards[cardKey]) {
+    return { added: false };
+  }
+
+  writeGuestState({
+    ...current,
+    srsItemIds: Array.from(new Set([...current.srsItemIds, itemId])),
+    srsCards: {
+      ...current.srsCards,
+      [cardKey]: createGuestSrsCard("vocab", itemId, now),
+    },
+  });
+
+  return { added: true };
 }
 
 function subscribe(callback: () => void): () => void {

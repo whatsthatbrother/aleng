@@ -1,9 +1,14 @@
 import fs from "node:fs";
 import path from "node:path";
+import { z } from "zod";
 import {
+  dialogueSchema,
+  falseFriendSchema,
   getCourseRoot,
   lessonSchema,
   levelSchema,
+  pronDrillSchema,
+  readingSchema,
   unitSchema,
 } from "../src/index";
 
@@ -16,6 +21,10 @@ const seenIds = {
   vocab: new Set<string>(),
   phrase: new Set<string>(),
   grammar: new Set<string>(),
+  reading: new Set<string>(),
+  dialogue: new Set<string>(),
+  pronDrill: new Set<string>(),
+  falseFriend: new Set<string>(),
 };
 
 function recordUnique(
@@ -77,7 +86,7 @@ for (const levelDir of levelDirs) {
 
   const unitDirs = fs
     .readdirSync(levelPath, { withFileTypes: true })
-    .filter((d) => d.isDirectory());
+    .filter((d) => d.isDirectory() && d.name !== "practice");
 
   for (const unitDir of unitDirs) {
     const unitPath = path.join(levelPath, unitDir.name);
@@ -194,6 +203,112 @@ for (const levelDir of levelDirs) {
       }
     }
   }
+
+  const practiceDir = path.join(levelPath, "practice");
+  if (fs.existsSync(practiceDir)) {
+    const readingsDir = path.join(practiceDir, "readings");
+    if (fs.existsSync(readingsDir)) {
+      for (const file of fs.readdirSync(readingsDir).filter((f) => f.endsWith(".json"))) {
+        const filePath = path.join(readingsDir, file);
+        const raw = readJsonSafe(filePath);
+        if (!raw) continue;
+        const parsed = readingSchema.safeParse(raw);
+        if (!parsed.success) {
+          errors.push(
+            `Schema error in ${filePath}:\n${parsed.error.issues
+              .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
+              .join("\n")}`
+          );
+          continue;
+        }
+        const reading = parsed.data;
+        recordUnique("reading", reading.id, filePath);
+        const fullText = reading.paragraphs.map((p) => p.textEn).join(" ").toLowerCase();
+        for (const entry of reading.glossary) {
+          const escaped = entry.word.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+          if (!new RegExp(`\\b${escaped}\\b`, "i").test(fullText)) {
+            errors.push(
+              `Reading "${reading.id}" glossary word "${entry.word}" not found verbatim in paragraphs (${filePath})`
+            );
+          }
+        }
+        for (const q of reading.quiz) {
+          if (q.correctIndex >= q.options.length) {
+            errors.push(`Reading "${reading.id}" quiz "${q.id}" has invalid correctIndex`);
+          }
+        }
+      }
+    }
+
+    const dialoguesDir = path.join(practiceDir, "dialogues");
+    if (fs.existsSync(dialoguesDir)) {
+      for (const file of fs.readdirSync(dialoguesDir).filter((f) => f.endsWith(".json"))) {
+        const filePath = path.join(dialoguesDir, file);
+        const raw = readJsonSafe(filePath);
+        if (!raw) continue;
+        const parsed = dialogueSchema.safeParse(raw);
+        if (!parsed.success) {
+          errors.push(
+            `Schema error in ${filePath}:\n${parsed.error.issues
+              .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
+              .join("\n")}`
+          );
+          continue;
+        }
+        const dialogue = parsed.data;
+        recordUnique("dialogue", dialogue.id, filePath);
+        const speakerIds = new Set(dialogue.speakers.map((s) => s.id));
+        for (const line of dialogue.transcript) {
+          if (!speakerIds.has(line.speakerId)) {
+            errors.push(`Dialogue "${dialogue.id}" references unknown speakerId "${line.speakerId}"`);
+          }
+        }
+        for (const q of dialogue.quiz) {
+          if (q.correctIndex >= q.options.length) {
+            errors.push(`Dialogue "${dialogue.id}" quiz "${q.id}" has invalid correctIndex`);
+          }
+        }
+      }
+    }
+
+    const pronDir = path.join(practiceDir, "pron-drills");
+    if (fs.existsSync(pronDir)) {
+      for (const file of fs.readdirSync(pronDir).filter((f) => f.endsWith(".json"))) {
+        const filePath = path.join(pronDir, file);
+        const raw = readJsonSafe(filePath);
+        if (!raw) continue;
+        const parsed = pronDrillSchema.safeParse(raw);
+        if (!parsed.success) {
+          errors.push(
+            `Schema error in ${filePath}:\n${parsed.error.issues
+              .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
+              .join("\n")}`
+          );
+          continue;
+        }
+        recordUnique("pronDrill", parsed.data.id, filePath);
+      }
+    }
+
+    const ffPath = path.join(practiceDir, "false-friends.json");
+    if (fs.existsSync(ffPath)) {
+      const raw = readJsonSafe(ffPath);
+      if (raw) {
+        const parsed = z.array(falseFriendSchema).safeParse(raw);
+        if (!parsed.success) {
+          errors.push(
+            `Schema error in ${ffPath}:\n${parsed.error.issues
+              .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
+              .join("\n")}`
+          );
+        } else {
+          for (const ff of parsed.data) {
+            recordUnique("falseFriend", ff.id, ffPath);
+          }
+        }
+      }
+    }
+  }
 }
 
 if (errors.length > 0) {
@@ -206,5 +321,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `Content valid: ${seenIds.level.size} level(s), ${seenIds.unit.size} unit(s), ${seenIds.lesson.size} lesson(s), ${seenIds.exercise.size} exercise(s).`
+  `Content valid: ${seenIds.level.size} level(s), ${seenIds.unit.size} unit(s), ${seenIds.lesson.size} lesson(s), ${seenIds.exercise.size} exercise(s), ${seenIds.reading.size} reading(s), ${seenIds.dialogue.size} dialogue(s), ${seenIds.pronDrill.size} pron drill(s), ${seenIds.falseFriend.size} false friend(s).`
 );

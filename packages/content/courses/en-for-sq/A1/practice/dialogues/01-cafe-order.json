@@ -1,0 +1,91 @@
+{
+  "id": "a1-dial-01-cafe-order",
+  "cefr": "A1",
+  "titleEn": "Ordering at a Café",
+  "titleSq": "Porosia në kafene",
+  "settingSq": "Një bisedë e shpejtë mes klientit dhe baristit në mëngjes.",
+  "estMinutes": 3,
+  "xp": 20,
+  "speakers": [
+    {
+      "id": "barista",
+      "name": "Liam",
+      "roleSq": "Baristi"
+    },
+    {
+      "id": "customer",
+      "name": "Era",
+      "roleSq": "Klientja"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "d1-l1",
+      "speakerId": "barista",
+      "textEn": "Good morning! How can I help you today?",
+      "translationSq": "Mirëmëngjes! Si mund t'ju ndihmoj sot?"
+    },
+    {
+      "id": "d1-l2",
+      "speakerId": "customer",
+      "textEn": "Hi! Can I get a medium iced coffee and a cheese sandwich, please?",
+      "translationSq": "Përshëndetje! A mund të marr një kafe të ftohtë mesatare dhe një sanduiç me djathë, ju lutem?"
+    },
+    {
+      "id": "d1-l3",
+      "speakerId": "barista",
+      "textEn": "Sure! Is that for here or to go?",
+      "translationSq": "Patjetër! Për këtu apo me vete?"
+    },
+    {
+      "id": "d1-l4",
+      "speakerId": "customer",
+      "textEn": "To go, please. Can I pay by card?",
+      "translationSq": "Me vete, ju lutem. A mund të paguaj me kartë?"
+    },
+    {
+      "id": "d1-l5",
+      "speakerId": "barista",
+      "textEn": "Yes, of course. That's six euros. Have a good one!",
+      "translationSq": "Po, sigurisht. Janë gjashtë euro. Kalofshi mirë!"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dq-1-1",
+      "promptSq": "Çfarë kafeje porosit Era?",
+      "options": [
+        "Kafe turke të nxehtë",
+        "Kafe të ftohtë mesatare (medium iced coffee)",
+        "Espresso të dyfishtë",
+        "Çaj jeshil"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Can I get a medium iced coffee...\""
+    },
+    {
+      "id": "dq-1-2",
+      "promptSq": "A do të ulet Era në kafene?",
+      "options": [
+        "Po, për këtu (for here)",
+        "Jo, e merr me vete (to go)",
+        "Pritet një shoqe",
+        "Nuk vendoset"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Era përgjigjet: \"To go, please.\""
+    },
+    {
+      "id": "dq-1-3",
+      "promptSq": "Sa kushton porosia e saj?",
+      "options": [
+        "Pesë euro",
+        "Gjashtë euro",
+        "Shtatë euro",
+        "Dhjetë euro"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Baristi thotë: \"That's six euros.\""
+    }
+  ]
+}

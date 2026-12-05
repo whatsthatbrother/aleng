@@ -258,3 +258,123 @@ export const lessonSchema = z.object({
   exercises: z.array(exerciseSchema).min(1),
 });
 export type LessonData = z.infer<typeof lessonSchema>;
+
+export const practiceQuizQuestionSchema = z.object({
+  id: z.string().min(1),
+  promptSq: z.string().min(1),
+  options: z.array(z.string().min(1)).min(2),
+  correctIndex: z.number().int().nonnegative(),
+  explanationSq: z.string().min(1),
+});
+export type PracticeQuizQuestion = z.infer<typeof practiceQuizQuestionSchema>;
+
+export const readingGlossaryEntrySchema = z.object({
+  id: z.string().min(1),
+  word: z.string().min(1),
+  meaningSq: z.string().min(1),
+  ipaUs: z.string().min(1),
+  ipaUk: z.string().min(1),
+  exampleEn: z.string().min(1),
+  exampleSq: z.string().min(1),
+});
+export type ReadingGlossaryEntry = z.infer<typeof readingGlossaryEntrySchema>;
+
+export const readingParagraphSchema = z.object({
+  id: z.string().min(1),
+  textEn: z.string().min(1),
+  translationSq: z.string().min(1),
+});
+
+export const readingSchema = z.object({
+  id: z.string().min(1),
+  cefr: cefrEnum,
+  genre: z.enum(["story", "article", "email", "dialogue_story"]),
+  titleEn: z.string().min(1),
+  titleSq: z.string().min(1),
+  summarySq: z.string().min(1),
+  estMinutes: z.number().int().positive().default(4),
+  xp: z.number().int().positive().default(20),
+  paragraphs: z.array(readingParagraphSchema).min(2),
+  glossary: z.array(readingGlossaryEntrySchema).min(3),
+  quiz: z.array(practiceQuizQuestionSchema).min(3),
+});
+export type ReadingData = z.infer<typeof readingSchema>;
+
+export const dialogueSpeakerSchema = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  roleSq: z.string().min(1),
+});
+
+export const dialogueLineSchema = z.object({
+  id: z.string().min(1),
+  speakerId: z.string().min(1),
+  textEn: z.string().min(1),
+  translationSq: z.string().min(1),
+});
+
+export const dialogueSchema = z.object({
+  id: z.string().min(1),
+  cefr: cefrEnum,
+  titleEn: z.string().min(1),
+  titleSq: z.string().min(1),
+  settingSq: z.string().min(1),
+  estMinutes: z.number().int().positive().default(3),
+  xp: z.number().int().positive().default(20),
+  speakers: z.array(dialogueSpeakerSchema).min(2),
+  transcript: z.array(dialogueLineSchema).min(4),
+  quiz: z.array(practiceQuizQuestionSchema).min(3),
+});
+export type DialogueData = z.infer<typeof dialogueSchema>;
+
+export const minimalPairSchema = z.object({
+  id: z.string().min(1),
+  wordA: z.string().min(1),
+  ipaA: z.string().min(1),
+  meaningASq: z.string().min(1),
+  wordB: z.string().min(1),
+  ipaB: z.string().min(1),
+  meaningBSq: z.string().min(1),
+});
+
+export const pronDrillSchema = z.object({
+  id: z.string().min(1),
+  cefr: cefrEnum,
+  phoneme: z.string().min(1),
+  titleSq: z.string().min(1),
+  subtitleSq: z.string().min(1),
+  albanianTipSq: z.string().min(1),
+  errorTag: errorTagEnum,
+  xp: z.number().int().positive().default(15),
+  minimalPairs: z.array(minimalPairSchema).min(3),
+  words: z
+    .array(
+      z.object({
+        word: z.string().min(1),
+        ipaUs: z.string().min(1),
+        ipaUk: z.string().min(1),
+        meaningSq: z.string().min(1),
+      })
+    )
+    .min(4),
+  sentences: z
+    .array(
+      z.object({
+        textEn: z.string().min(1),
+        translationSq: z.string().min(1),
+      })
+    )
+    .min(2),
+});
+export type PronDrillData = z.infer<typeof pronDrillSchema>;
+
+export const falseFriendSchema = z.object({
+  id: z.string().min(1),
+  en: z.string().min(1),
+  sqLooksLike: z.string().min(1),
+  realMeaningSq: z.string().min(1),
+  exampleEn: z.string().min(1),
+  exampleSq: z.string().min(1),
+  noteSq: z.string().min(1),
+});
+export type FalseFriendData = z.infer<typeof falseFriendSchema>;
