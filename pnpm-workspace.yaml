@@ -1,0 +1,12 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+allowBuilds:
+  esbuild: true
+  sharp: false
+  unrs-resolver: false
+minimumReleaseAgeExclude:
+  - framer-motion@15.0.1
+  - lucide-react@1.88.0
+  - motion-dom@15.0.1
+  - motion@15.0.1

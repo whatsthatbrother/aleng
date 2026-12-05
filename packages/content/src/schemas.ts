@@ -1,0 +1,260 @@
+import { z } from "zod";
+
+export const cefrEnum = z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]);
+export type CefrLevel = z.infer<typeof cefrEnum>;
+
+export const skillEnum = z.enum([
+  "listening",
+  "speaking",
+  "reading",
+  "writing",
+  "vocab",
+  "grammar",
+]);
+export type SkillType = z.infer<typeof skillEnum>;
+
+export const lessonTypeEnum = z.enum([
+  "vocab",
+  "grammar",
+  "phrases",
+  "listening",
+  "pron",
+  "speaking",
+  "reading",
+  "writing",
+  "review",
+  "checkpoint",
+]);
+export type LessonType = z.infer<typeof lessonTypeEnum>;
+
+export const errorTagEnum = z.enum([
+  "ALB_ARTICLE_OMISSION",
+  "ALB_ARTICLE_MISUSE",
+  "ALB_SUBJECT_DROP",
+  "ALB_DO_SUPPORT",
+  "ALB_DOUBLE_NEGATION",
+  "ALB_PRESENT_PERFECT",
+  "ALB_WORD_ORDER",
+  "ALB_ADJ_POSITION",
+  "ALB_GENDER_PRONOUN",
+  "ALB_UNCOUNTABLE",
+  "ALB_PREPOSITION",
+  "ALB_MAKE_DO",
+  "ALB_SAY_TELL",
+  "ALB_FALSE_FRIEND",
+  "ALB_3RD_PERSON_S",
+  "ALB_SPELLING_PRONUNCIATION",
+  "ALB_V_FOR_W",
+  "ALB_TH_SPELLING",
+  "ALB_SHORT_LONG_VOWEL",
+  "ALB_AE_VOWEL",
+]);
+export type ErrorTag = z.infer<typeof errorTagEnum>;
+
+const baseExerciseFields = {
+  id: z.string().min(1),
+  errorTags: z.array(errorTagEnum).default([]),
+  explanationSq: z.string().min(1),
+};
+
+export const multipleChoiceExerciseSchema = z.object({
+  ...baseExerciseFields,
+  kind: z.literal("multiple_choice"),
+  promptSq: z.string().min(1),
+  promptEn: z.string().optional(),
+  options: z.array(z.string().min(1)).min(2),
+  correctIndex: z.number().int().nonnegative(),
+});
+
+export const translateSqEnExerciseSchema = z.object({
+  ...baseExerciseFields,
+  kind: z.literal("translate_sq_en"),
+  promptSq: z.string().min(1),
+  acceptedEn: z.array(z.string().min(1)).min(1),
+  hintSq: z.string().optional(),
+});
+
+export const translateEnSqExerciseSchema = z.object({
+  ...baseExerciseFields,
+  kind: z.literal("translate_en_sq"),
+  promptEn: z.string().min(1),
+  acceptedSq: z.array(z.string().min(1)).min(1),
+  hintSq: z.string().optional(),
+});
+
+export const wordBankExerciseSchema = z.object({
+  ...baseExerciseFields,
+  kind: z.literal("word_bank"),
+  promptSq: z.string().min(1),
+  tokens: z.array(z.string().min(1)).min(2),
+  acceptedEn: z.array(z.string().min(1)).min(1),
+});
+
+export const fillBlankExerciseSchema = z.object({
+  ...baseExerciseFields,
+  kind: z.literal("fill_blank"),
+  promptSq: z.string().min(1),
+  sentenceWithBlank: z.string().min(1),
+  accepted: z.array(z.string().min(1)).min(1),
+  options: z.array(z.string().min(1)).optional(),
+});
+
+export const matchPairsExerciseSchema = z.object({
+  ...baseExerciseFields,
+  kind: z.literal("match_pairs"),
+  promptSq: z.string().min(1),
+  pairs: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        en: z.string().min(1),
+        sq: z.string().min(1),
+      })
+    )
+    .min(2),
+});
+
+export const listenSelectExerciseSchema = z.object({
+  ...baseExerciseFields,
+  kind: z.literal("listen_select"),
+  promptSq: z.string().min(1),
+  audioTextEn: z.string().min(1),
+  audioUrl: z.string().optional(),
+  options: z.array(z.string().min(1)).min(2),
+  correctIndex: z.number().int().nonnegative(),
+});
+
+export const reorderSentenceExerciseSchema = z.object({
+  ...baseExerciseFields,
+  kind: z.literal("reorder_sentence"),
+  promptSq: z.string().min(1),
+  tokens: z.array(z.string().min(1)).min(2),
+  acceptedEn: z.array(z.string().min(1)).min(1),
+});
+
+export const exerciseSchema = z.discriminatedUnion("kind", [
+  multipleChoiceExerciseSchema,
+  translateSqEnExerciseSchema,
+  translateEnSqExerciseSchema,
+  wordBankExerciseSchema,
+  fillBlankExerciseSchema,
+  matchPairsExerciseSchema,
+  listenSelectExerciseSchema,
+  reorderSentenceExerciseSchema,
+]);
+export type Exercise = z.infer<typeof exerciseSchema>;
+
+export const vocabSenseSchema = z.object({
+  meaningSq: z.string().min(1),
+  exampleEn: z.string().min(1),
+  exampleSq: z.string().min(1),
+  collocations: z.array(z.string()).default([]),
+});
+
+export const vocabItemSchema = z.object({
+  id: z.string().min(1),
+  lemma: z.string().min(1),
+  pos: z.enum([
+    "noun",
+    "verb",
+    "adjective",
+    "adverb",
+    "pronoun",
+    "preposition",
+    "conjunction",
+    "interjection",
+    "phrase",
+  ]),
+  ipaUs: z.string().min(1),
+  ipaUk: z.string().min(1),
+  cefr: cefrEnum,
+  freqRank: z.number().int().positive().optional(),
+  senses: z.array(vocabSenseSchema).min(1),
+});
+export type VocabItem = z.infer<typeof vocabItemSchema>;
+
+export const phraseSchema = z.object({
+  id: z.string().min(1),
+  textEn: z.string().min(1),
+  meaningSq: z.string().min(1),
+  register: z.enum(["formal", "neutral", "informal", "slang"]),
+  contextSq: z.string().min(1),
+  exampleEn: z.string().min(1),
+  exampleSq: z.string().min(1),
+  cefr: cefrEnum,
+});
+export type PhraseItem = z.infer<typeof phraseSchema>;
+
+export const grammarTopicSchema = z.object({
+  id: z.string().min(1),
+  slug: z.string().min(1),
+  cefr: cefrEnum,
+  titleSq: z.string().min(1),
+  explanationSq: z.string().min(1),
+  albanianContrastSq: z.string().min(1),
+  commonErrors: z
+    .array(
+      z.object({
+        wrong: z.string().min(1),
+        right: z.string().min(1),
+        noteSq: z.string().min(1),
+        errorTag: errorTagEnum,
+      })
+    )
+    .default([]),
+});
+export type GrammarTopic = z.infer<typeof grammarTopicSchema>;
+
+export const unitSummarySchema = z.object({
+  id: z.string().min(1),
+  order: z.number().int().positive(),
+  slug: z.string().min(1),
+  theme: z.string().min(1),
+  titleSq: z.string().min(1),
+  descriptionSq: z.string().min(1),
+  canDoSq: z.array(z.string().min(1)).min(1),
+});
+export type UnitSummary = z.infer<typeof unitSummarySchema>;
+
+export const levelSchema = z.object({
+  id: z.string().min(1),
+  code: cefrEnum,
+  order: z.number().int().positive(),
+  titleSq: z.string().min(1),
+  canDoSq: z.array(z.string().min(1)).min(1),
+  units: z.array(unitSummarySchema).min(1),
+});
+export type LevelData = z.infer<typeof levelSchema>;
+
+export const unitSchema = z.object({
+  id: z.string().min(1),
+  levelCode: cefrEnum,
+  order: z.number().int().positive(),
+  slug: z.string().min(1),
+  theme: z.string().min(1),
+  titleSq: z.string().min(1),
+  descriptionSq: z.string().min(1),
+  canDoSq: z.array(z.string().min(1)).min(1),
+  lessonIds: z.array(z.string().min(1)).min(1),
+  unlockRule: z
+    .object({
+      minCheckpointScore: z.number().min(0).max(1).default(0.8),
+    })
+    .default({ minCheckpointScore: 0.8 }),
+});
+export type UnitData = z.infer<typeof unitSchema>;
+
+export const lessonSchema = z.object({
+  id: z.string().min(1),
+  unitId: z.string().min(1),
+  order: z.number().int().positive(),
+  type: lessonTypeEnum,
+  titleSq: z.string().min(1),
+  estMinutes: z.number().int().positive().default(4),
+  xp: z.number().int().positive().default(15),
+  vocabItems: z.array(vocabItemSchema).optional(),
+  phrases: z.array(phraseSchema).optional(),
+  grammarTopic: grammarTopicSchema.optional(),
+  exercises: z.array(exerciseSchema).min(1),
+});
+export type LessonData = z.infer<typeof lessonSchema>;

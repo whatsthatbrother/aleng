@@ -1,0 +1,132 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Flame, Map, Mic, RotateCcw, Sparkles, User } from "lucide-react";
+import { cn } from "@/lib/utils";
+
+const navItems = [
+  { href: "/learn", label: "Mëso", icon: Map },
+  { href: "/review", label: "Përsërit", icon: RotateCcw },
+  { href: "/practice", label: "Praktiko", icon: Mic },
+  { href: "/profile", label: "Profili", icon: User },
+] as const;
+
+export function AppShell({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+
+  return (
+    <div className="min-h-screen flex flex-col md:flex-row bg-background text-foreground">
+      {/* Desktop Sidebar */}
+      <aside className="hidden md:flex md:w-64 md:flex-col md:fixed md:inset-y-0 border-r border-border/70 bg-card/40 backdrop-blur-sm">
+        <div className="flex h-16 items-center gap-2.5 px-6 border-b border-border/60">
+          <Link href="/" className="flex items-center gap-2.5">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500 font-bold text-zinc-950 shadow-sm">
+              AE
+            </div>
+            <div>
+              <span className="text-lg font-bold tracking-tight block leading-none">
+                AlEng
+              </span>
+              <span className="text-[11px] text-muted-foreground">
+                Anglisht A1 → C2
+              </span>
+            </div>
+          </Link>
+        </div>
+
+        <nav className="flex-1 space-y-1.5 p-4" aria-label="Navigimi kryesor">
+          {navItems.map((item) => {
+            const Icon = item.icon;
+            const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={cn(
+                  "flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-semibold transition-colors",
+                  active
+                    ? "bg-emerald-500/15 text-emerald-400 border border-emerald-500/30"
+                    : "text-muted-foreground hover:bg-muted/60 hover:text-foreground"
+                )}
+              >
+                <Icon className="h-5 w-5" />
+                <span>{item.label}</span>
+              </Link>
+            );
+          })}
+        </nav>
+
+        <div className="p-4 border-t border-border/60">
+          <div className="rounded-xl border border-border/70 bg-background/60 p-3 space-y-2">
+            <div className="flex items-center justify-between text-xs">
+              <span className="inline-flex items-center gap-1.5 text-amber-400 font-semibold">
+                <Flame className="h-4 w-4" />
+                0 ditë streak
+              </span>
+              <span className="inline-flex items-center gap-1 text-emerald-400 font-semibold">
+                <Sparkles className="h-3.5 w-3.5" />
+                0 XP
+              </span>
+            </div>
+            <p className="text-[11px] text-muted-foreground">
+              Qëllimi ditor: 20 XP
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      {/* Main Content Area */}
+      <div className="flex-1 flex flex-col md:pl-64">
+        {/* Mobile Header */}
+        <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-border/60 bg-background/85 px-4 backdrop-blur-md md:hidden">
+          <Link href="/" className="flex items-center gap-2">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500 font-bold text-zinc-950 text-sm">
+              AE
+            </div>
+            <span className="font-bold tracking-tight">AlEng</span>
+          </Link>
+
+          <div className="flex items-center gap-3 text-xs font-semibold">
+            <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/10 px-2.5 py-1 text-amber-400">
+              <Flame className="h-3.5 w-3.5" />0
+            </span>
+            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2.5 py-1 text-emerald-400">
+              <Sparkles className="h-3.5 w-3.5" />0 XP
+            </span>
+          </div>
+        </header>
+
+        <main className="flex-1 pb-24 md:pb-10">
+          <div className="mx-auto max-w-2xl px-4 py-6">{children}</div>
+        </main>
+      </div>
+
+      {/* Mobile Bottom Tab Navigation */}
+      <nav
+        aria-label="Navigimi në mobile"
+        className="fixed inset-x-0 bottom-0 z-30 border-t border-border/70 bg-background/95 backdrop-blur-md md:hidden"
+      >
+        <div className="grid grid-cols-4 h-16">
+          {navItems.map((item) => {
+            const Icon = item.icon;
+            const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={cn(
+                  "flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition-colors",
+                  active ? "text-emerald-400" : "text-muted-foreground"
+                )}
+              >
+                <Icon className={cn("h-5 w-5", active && "scale-110")} />
+                <span>{item.label}</span>
+              </Link>
+            );
+          })}
+        </div>
+      </nav>
+    </div>
+  );
+}

@@ -1,0 +1,115 @@
+{
+  "id": "a1-u01-l02-grammar",
+  "unitId": "a1-u01-hello",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Folja 'to be' dhe përemrat vetorë",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-to-be",
+    "slug": "to-be-subject-pronouns",
+    "cefr": "A1",
+    "titleSq": "Folja 'to be' (jam) dhe përdorimi i detyrueshëm i përemrit",
+    "explanationSq": "Folja 'to be' ka tri forma në të tashmen: 'am' (me I), 'is' (me he, she, it) dhe 'are' (me you, we, they). Në të folur përdorim shpesh format e shkurtra: I'm, you're, he's, she's, it's.",
+    "albanianContrastSq": "Në shqip themi 'Jam i lodhur' ose 'Është ftohtë' pa e përmendur përemrin. Në anglisht KJO NUK LEJOHET: kryefjala duhet të jetë gjithmonë aty ('I am tired', 'It is cold'). Gjithashtu, para profesioneve në njëjës anglishtja kërkon nyjën 'a/an': 'I am a teacher', jo 'I am teacher'.",
+    "commonErrors": [
+      {
+        "wrong": "Am from Kosovo.",
+        "right": "I am from Kosovo.",
+        "noteSq": "Mos e hiq përemrin 'I' para foljes.",
+        "errorTag": "ALB_SUBJECT_DROP"
+      },
+      {
+        "wrong": "I am student.",
+        "right": "I am a student.",
+        "noteSq": "Para një profesioni ose statusi në njëjës vendos 'a' ose 'an'.",
+        "errorTag": "ALB_ARTICLE_OMISSION"
+      },
+      {
+        "wrong": "The phone is new. He is fast.",
+        "right": "The phone is new. It is fast.",
+        "noteSq": "Sendet dhe kafshët (jo njerëzit) në anglisht marrin 'it', jo 'he/she'.",
+        "errorTag": "ALB_GENDER_PRONOUN"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-u01-l02-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë në anglisht?",
+      "options": [
+        "Am a doctor.",
+        "I am doctor.",
+        "I am a doctor.",
+        "I is a doctor."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Duhet edhe përemri 'I', edhe forma e saktë 'am', edhe nyja 'a' para profesionit 'doctor'.",
+      "errorTags": ["ALB_SUBJECT_DROP", "ALB_ARTICLE_OMISSION"]
+    },
+    {
+      "id": "a1-u01-l02-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh formën e saktë të foljes 'to be':",
+      "sentenceWithBlank": "She ___ from Tirana.",
+      "accepted": ["is", "'s"],
+      "options": ["am", "is", "are"],
+      "explanationSq": "Me 'he', 'she' dhe 'it' përdorim gjithmonë 'is'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l02-ex03",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për të thënë: 'Ti je shoku im.'",
+      "tokens": ["friend", "You", "my", "are"],
+      "acceptedEn": ["You are my friend", "You are my friend."],
+      "explanationSq": "Rendi në anglisht është i ngurtë: Kryefjala (You) + Folja (are) + Pjesa tjetër (my friend).",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u01-l02-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Jam nga Prishtina.",
+      "acceptedEn": ["I am from Prishtina", "I'm from Prishtina", "I am from Pristina", "I'm from Pristina"],
+      "hintSq": "Kujdes: mos e harro përemrin 'I'!",
+      "explanationSq": "Edhe pse në shqip themi shkurt 'Jam nga...', në anglisht duhet patjetër 'I am' ose 'I'm'.",
+      "errorTags": ["ALB_SUBJECT_DROP"]
+    },
+    {
+      "id": "a1-u01-l02-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Flet për kafen tënde ('coffee'). Cilin përemër përdor?",
+      "promptEn": "The coffee is hot. ___ is good.",
+      "options": ["He", "She", "It", "They"],
+      "correctIndex": 2,
+      "explanationSq": "Në shqip 'kafeja' ka gjini femërore, por në anglisht sendet në njëjës marrin gjithmonë 'it'.",
+      "errorTags": ["ALB_GENDER_PRONOUN"]
+    },
+    {
+      "id": "a1-u01-l02-ex06",
+      "kind": "word_bank",
+      "promptSq": "Përkthe: 'Unë jam student.'",
+      "tokens": ["I", "am", "a", "student", "is", "you"],
+      "acceptedEn": ["I am a student", "I am a student."],
+      "explanationSq": "Nyja 'a' vendoset para 'student' sepse është emër i numërueshëm në njëjës.",
+      "errorTags": ["ALB_ARTICLE_OMISSION"]
+    },
+    {
+      "id": "a1-u01-l02-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh fjalinë e saktë:",
+      "audioTextEn": "They are very friendly.",
+      "options": [
+        "Ata janë shumë miqësorë.",
+        "Ai është shumë miqësor.",
+        "Ne jemi shumë miqësorë.",
+        "Ti je shumë miqësor."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'They are' përdoret për shumës (ata / ato).",
+      "errorTags": []
+    }
+  ]
+}

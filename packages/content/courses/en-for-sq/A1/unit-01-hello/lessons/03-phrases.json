@@ -1,0 +1,148 @@
+{
+  "id": "a1-u01-l03-phrases",
+  "unitId": "a1-u01-hello",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza reale: Si flitet në rrugë",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-hows-it-going",
+      "textEn": "How's it going?",
+      "meaningSq": "Si po shkon? / Si je?",
+      "register": "informal",
+      "contextSq": "Përdoret çdo ditë me kolegë, fqinjë dhe shokë në vend të 'How are you?'.",
+      "exampleEn": "Hey, how's it going today?",
+      "exampleSq": "Hej, si po të shkon dita sot?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-whats-up",
+      "textEn": "What's up?",
+      "meaningSq": "Ç'kemi? / Çka ka të re?",
+      "register": "slang",
+      "contextSq": "Shumë e lirshme, mes shokësh. Përgjigjja tipike është 'Not much' (Asgjë e re).",
+      "exampleEn": "Yo, what's up? — Not much, just working.",
+      "exampleSq": "Hej, ç'kemi? — Asgjë e re, veç tu punu.",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-nice-to-meet-you",
+      "textEn": "Nice to meet you.",
+      "meaningSq": "Gëzohem që u njohëm.",
+      "register": "neutral",
+      "contextSq": "Funksionon kudo: si në zyrë ashtu edhe në shoqëri.",
+      "exampleEn": "I'm Luan. Nice to meet you!",
+      "exampleSq": "Jam Luani. Gëzohem që u njohëm!",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-long-time-no-see",
+      "textEn": "Long time no see!",
+      "meaningSq": "Sa kohë pa u parë!",
+      "register": "informal",
+      "contextSq": "Kur takon rastësisht dikë që s'e ke parë prej muajsh.",
+      "exampleEn": "Arben! Long time no see! How have you been?",
+      "exampleSq": "Arben! Sa kohë pa u parë! Si ke qenë?",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-take-care",
+      "textEn": "Take care!",
+      "meaningSq": "Kujdesu për veten! / Kalo mirë!",
+      "register": "neutral",
+      "contextSq": "Një mënyrë e ngrohtë për t'u ndarë në fund të bisedës.",
+      "exampleEn": "See you on Monday. Take care!",
+      "exampleSq": "Shihemi të hënën. Kujdesu për veten!",
+      "cefr": "A1"
+    },
+    {
+      "id": "ph-have-a-good-one",
+      "textEn": "Have a good one!",
+      "meaningSq": "Kalo një ditë të mbarë!",
+      "register": "informal",
+      "contextSq": "Shumë e shpeshtë në dyqane dhe kafene në SHBA/UK kur largohesh.",
+      "exampleEn": "Thanks for the coffee! Have a good one!",
+      "exampleSq": "Faleminderit për kafen! Kalofsh mirë!",
+      "cefr": "A1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l03-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Kur një shok të pyet 'What's up?', cila përgjigje është më natyrale?",
+      "options": [
+        "I am fine, thank you, and you?",
+        "Not much, how about you?",
+        "Yes, up is good.",
+        "Goodbye!"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'What's up?' nuk kërkon përgjigje të gjatë librash; 'Not much' ose 'Nothing much' është përgjigjja reale.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l03-ex02",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazën reale me kuptimin e saj:",
+      "pairs": [
+        { "id": "p1", "en": "How's it going?", "sq": "Si po shkon?" },
+        { "id": "p2", "en": "Long time no see!", "sq": "Sa kohë pa u parë!" },
+        { "id": "p3", "en": "Take care!", "sq": "Kujdesu për veten!" },
+        { "id": "p4", "en": "Have a good one!", "sq": "Kalo mirë!" }
+      ],
+      "explanationSq": "Këto fraza përdoren shumë më shpesh se 'How do you do?' në bisedat e përditshme.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l03-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh situatën e duhur:",
+      "audioTextEn": "Long time no see!",
+      "options": [
+        "Kur takon një mik pas shumë kohësh",
+        "Kur hyn në një intervistë pune",
+        "Kur porosit një kafe",
+        "Kur shkon në gjumë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Long time no see!' thuhet me entuziazëm kur sheh dikë pas një kohe të gjatë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l03-ex04",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: 'Si po shkon?'",
+      "tokens": ["How's", "it", "going", "what", "are"],
+      "acceptedEn": ["How's it going", "How's it going?"],
+      "explanationSq": "'How's it going?' është shkurtim i 'How is it going?'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l03-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën e ndarjes në kafene:",
+      "sentenceWithBlank": "Have a good ___!",
+      "accepted": ["one", "day"],
+      "options": ["one", "name", "friend", "please"],
+      "explanationSq": "Në 'Have a good one!', fjala 'one' zëvendëson fjalën 'day' ose 'weekend'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l03-ex06",
+      "kind": "translate_en_sq",
+      "promptEn": "Take care!",
+      "acceptedSq": [
+        "Kujdesu për veten",
+        "Kujdesu per veten",
+        "Ruaju",
+        "Kalo mirë",
+        "Kalo mire"
+      ],
+      "explanationSq": "'Take care!' është një shprehje e ngrohtë kur ndahesh me dikë.",
+      "errorTags": []
+    }
+  ]
+}
