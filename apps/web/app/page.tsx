@@ -10,6 +10,7 @@ import {
   Mic,
   Sparkles,
 } from "lucide-react";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import {
@@ -59,6 +60,7 @@ export default function LandingPage() {
             <span className="text-lg font-bold tracking-tight">AlEng</span>
           </div>
           <div className="flex items-center gap-2">
+            <ThemeToggle className="h-8 w-8 rounded-lg" />
             <Link
               href="/login"
               className={cn(
@@ -72,7 +74,7 @@ export default function LandingPage() {
               href="/learn"
               className={cn(
                 buttonVariants({ size: "sm" }),
-                "bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold"
+                "bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
               )}
             >
               Fillo falas
@@ -87,7 +89,7 @@ export default function LandingPage() {
           <div className="pointer-events-none absolute inset-x-0 -top-24 mx-auto h-72 max-w-2xl rounded-full bg-emerald-500/15 blur-3xl" />
 
           <div className="relative mx-auto max-w-3xl text-center">
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-medium text-emerald-400">
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-600/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-medium text-emerald-700 dark:border-emerald-500/30 dark:text-emerald-400">
               <Sparkles className="h-3.5 w-3.5" />
               Ekskluzivisht për shqipfolës • A1 → C2
             </div>
@@ -107,7 +109,7 @@ export default function LandingPage() {
                 href="/learn"
                 className={cn(
                   buttonVariants({ size: "lg" }),
-                  "w-full sm:w-auto bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold px-7 h-12 text-base shadow-lg shadow-emerald-500/20"
+                  "w-full sm:w-auto bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold px-7 h-12 text-base shadow-lg shadow-emerald-500/20"
                 )}
               >
                 Fillo falas
@@ -126,15 +128,15 @@ export default function LandingPage() {
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-muted-foreground sm:text-sm">
               <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-emerald-400" />
+                <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
                 9 module të integruara
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Flame className="h-4 w-4 text-amber-400" />
+                <Flame className="h-4 w-4 text-amber-600 dark:text-amber-400" />
                 Mësime 4-minutëshe
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Headphones className="h-4 w-4 text-sky-400" />
+                <Headphones className="h-4 w-4 text-sky-600 dark:text-sky-400" />
                 Audio US &amp; UK
               </span>
             </div>
@@ -151,7 +153,7 @@ export default function LandingPage() {
                   className="border-border/70 bg-card/70 backdrop-blur-sm"
                 >
                   <CardHeader className="pb-2">
-                    <div className="mb-2 flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-400">
+                    <div className="mb-2 flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">
                       <Icon className="h-5 w-5" />
                     </div>
                     <CardTitle className="text-base sm:text-lg">
@@ -168,18 +170,18 @@ export default function LandingPage() {
             })}
           </div>
 
-          <Card className="mt-6 border-emerald-500/30 bg-emerald-950/20">
+          <Card className="mt-6 border-emerald-500/30 bg-emerald-50/80 dark:bg-emerald-950/20">
             <CardContent className="flex flex-col gap-4 p-6 sm:flex-row sm:items-center sm:justify-between">
               <div className="space-y-1">
-                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-400">
+                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
                   <BookOpen className="h-4 w-4" />
                   Shembull kontrastiv në AlEng
                 </div>
                 <p className="text-sm sm:text-base font-medium">
-                  <span className="text-rose-400 line-through mr-2">
+                  <span className="text-rose-600 dark:text-rose-400 line-through mr-2">
                     Am student.
                   </span>
-                  <span className="text-emerald-400 font-semibold">
+                  <span className="text-emerald-700 dark:text-emerald-400 font-semibold">
                     I am a student.
                   </span>
                 </p>

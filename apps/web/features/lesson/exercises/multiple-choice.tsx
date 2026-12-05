@@ -64,7 +64,7 @@ export function MultipleChoiceExercise({
               onClick={() =>
                 speakEnglish(exercise.promptEn!, { accent, rate: 1 })
               }
-              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-400"
+              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-700 dark:text-emerald-400"
               aria-label="Dëgjo fjalinë"
             >
               <Volume2 className="h-4 w-4" />
@@ -86,7 +86,7 @@ export function MultipleChoiceExercise({
             }
             className="flex-1 h-12 rounded-xl font-semibold gap-2 border border-emerald-500/30"
           >
-            <Volume2 className="h-5 w-5 text-emerald-400" />
+            <Volume2 className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
             Dëgjo ({accent})
           </Button>
           <Button
@@ -98,7 +98,7 @@ export function MultipleChoiceExercise({
             className="h-12 px-4 rounded-xl font-semibold gap-1.5"
             title="Shpejtësi e ngadaltë"
           >
-            <Turtle className="h-4 w-4 text-sky-400" />
+            <Turtle className="h-4 w-4 text-sky-600 dark:text-sky-400" />
             0.7x
           </Button>
         </div>
@@ -123,11 +123,11 @@ export function MultipleChoiceExercise({
                     : "border-border/70 bg-card/60 hover:border-border hover:bg-card"),
                 isChecked &&
                   isCorrectOption &&
-                  "border-emerald-500 bg-emerald-500/15 text-emerald-300",
+                  "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300",
                 isChecked &&
                   isSelected &&
                   !isCorrectOption &&
-                  "border-rose-500 bg-rose-500/15 text-rose-300",
+                  "border-rose-500 bg-rose-500/15 text-rose-800 dark:text-rose-300",
                 isChecked &&
                   !isSelected &&
                   !isCorrectOption &&

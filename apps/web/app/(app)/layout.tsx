@@ -14,28 +14,45 @@ export default async function AppLayout({
     const userId = claimsData?.claims?.sub;
 
     if (userId) {
-      const [{ data: profile }, { data: streak }, { data: xpRows }] =
-        await Promise.all([
-          supabase
-            .from("profiles")
-            .select("display_name, daily_goal_xp")
-            .eq("user_id", userId)
-            .maybeSingle(),
-          supabase
-            .from("streaks")
-            .select("current")
-            .eq("user_id", userId)
-            .maybeSingle(),
-          supabase
-            .from("xp_events")
-            .select("amount")
-            .eq("user_id", userId),
-        ]);
+      const nowIso = new Date().toISOString();
+      const [
+        { data: profile },
+        { data: streak },
+        { data: xpRows },
+        { count: dueCount },
+        { data: mistakeRows },
+      ] = await Promise.all([
+        supabase
+          .from("profiles")
+          .select("display_name, daily_goal_xp")
+          .eq("user_id", userId)
+          .maybeSingle(),
+        supabase
+          .from("streaks")
+          .select("current")
+          .eq("user_id", userId)
+          .maybeSingle(),
+        supabase.from("xp_events").select("amount").eq("user_id", userId),
+        supabase
+          .from("srs_cards")
+          .select("*", { count: "exact", head: true })
+          .eq("user_id", userId)
+          .lte("due", nowIso),
+        supabase
+          .from("mistakes")
+          .select("exercise_id")
+          .eq("user_id", userId)
+          .eq("resolved", false),
+      ]);
 
       const totalXp = (xpRows ?? []).reduce(
         (sum, row) => sum + (typeof row.amount === "number" ? row.amount : 0),
         0
       );
+
+      const uniqueMistakes = new Set(
+        (mistakeRows ?? []).map((m) => m.exercise_id)
+      ).size;
 
       const fallbackName =
         typeof claimsData.claims.email === "string"
@@ -48,9 +65,14 @@ export default async function AppLayout({
         dailyGoalXp: profile?.daily_goal_xp ?? 20,
         totalXp,
         streakCurrent: streak?.current ?? 0,
+        reviewBadgeCount: (dueCount ?? 0) + uniqueMistakes,
       };
     }
   }
 
-  return <AppShell initialUser={initialUser}>{children}</AppShell>;
+  return (
+    <AppShell initialUser={initialUser} initialNowIso={new Date().toISOString()}>
+      {children}
+    </AppShell>
+  );
 }

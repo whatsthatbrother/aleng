@@ -2,8 +2,12 @@
 
 import { useSyncExternalStore } from "react";
 import {
+  State,
   calculateLessonXp,
+  newCard,
+  reviewCard,
   updateStreak,
+  type Grade,
   type StreakState,
 } from "@aleng/core";
 
@@ -18,9 +22,27 @@ export interface GuestLessonCompletion {
 }
 
 export interface GuestMistake {
+  id: string;
   exerciseId: string;
   errorTag: string;
   createdAt: string;
+  resolved: boolean;
+}
+
+export interface GuestSrsCard {
+  id: string;
+  itemType: "vocab" | "phrase";
+  itemId: string;
+  due: string;
+  stability: number;
+  difficulty: number;
+  elapsedDays: number;
+  scheduledDays: number;
+  learningSteps: number;
+  reps: number;
+  lapses: number;
+  state: number;
+  lastReview: string | null;
 }
 
 export interface GuestPrefs {
@@ -37,6 +59,7 @@ export interface GuestState extends GuestPrefs {
   streak: StreakState;
   mistakes: GuestMistake[];
   srsItemIds: string[];
+  srsCards: Record<string, GuestSrsCard>;
 }
 
 const STORAGE_KEY = "aleng_guest_state_v1";
@@ -58,6 +81,7 @@ export const DEFAULT_GUEST_STATE: GuestState = {
   },
   mistakes: [],
   srsItemIds: [],
+  srsCards: {},
 };
 
 let cachedRaw: string | null | undefined;
@@ -68,6 +92,74 @@ function getLocalIsoDate(date: Date = new Date()): string {
   const month = String(date.getMonth() + 1).padStart(2, "0");
   const day = String(date.getDate()).padStart(2, "0");
   return `${year}-${month}-${day}`;
+}
+
+export function makeSrsCardKey(
+  itemType: "vocab" | "phrase",
+  itemId: string
+): string {
+  return `${itemType}:${itemId}`;
+}
+
+function createGuestSrsCard(
+  itemType: "vocab" | "phrase",
+  itemId: string,
+  now: Date = new Date()
+): GuestSrsCard {
+  const empty = newCard(now);
+  return {
+    id: makeSrsCardKey(itemType, itemId),
+    itemType,
+    itemId,
+    due: empty.due.toISOString(),
+    stability: empty.stability,
+    difficulty: empty.difficulty,
+    elapsedDays: 0,
+    scheduledDays: empty.scheduled_days,
+    learningSteps: empty.learning_steps,
+    reps: empty.reps,
+    lapses: empty.lapses,
+    state: empty.state,
+    lastReview: null,
+  };
+}
+
+function normalizeLoadedState(parsed: Partial<GuestState>): GuestState {
+  const srsCards: Record<string, GuestSrsCard> = {
+    ...(parsed.srsCards ?? {}),
+  };
+
+  // Auto-migrate legacy srsItemIds if srsCards wasn't populated yet
+  for (const legacyId of parsed.srsItemIds ?? []) {
+    const inferredType: "vocab" | "phrase" = legacyId.startsWith("ph-")
+      ? "phrase"
+      : "vocab";
+    const key = makeSrsCardKey(inferredType, legacyId);
+    if (!srsCards[key]) {
+      srsCards[key] = createGuestSrsCard(inferredType, legacyId);
+    }
+  }
+
+  const mistakes: GuestMistake[] = (parsed.mistakes ?? []).map((m, idx) => ({
+    id: m.id ?? `${m.exerciseId}-${m.createdAt}-${idx}`,
+    exerciseId: m.exerciseId,
+    errorTag: m.errorTag,
+    createdAt: m.createdAt,
+    resolved: typeof m.resolved === "boolean" ? m.resolved : false,
+  }));
+
+  return {
+    ...DEFAULT_GUEST_STATE,
+    ...parsed,
+    streak: {
+      ...DEFAULT_GUEST_STATE.streak,
+      ...(parsed.streak ?? {}),
+    },
+    completedLessons: parsed.completedLessons ?? {},
+    mistakes,
+    srsItemIds: parsed.srsItemIds ?? [],
+    srsCards,
+  };
 }
 
 export function getGuestState(): GuestState {
@@ -86,17 +178,7 @@ export function getGuestState(): GuestState {
       return cachedSnapshot;
     }
     const parsed = JSON.parse(raw) as Partial<GuestState>;
-    cachedSnapshot = {
-      ...DEFAULT_GUEST_STATE,
-      ...parsed,
-      streak: {
-        ...DEFAULT_GUEST_STATE.streak,
-        ...(parsed.streak ?? {}),
-      },
-      completedLessons: parsed.completedLessons ?? {},
-      mistakes: parsed.mistakes ?? [],
-      srsItemIds: parsed.srsItemIds ?? [],
-    };
+    cachedSnapshot = normalizeLoadedState(parsed);
     return cachedSnapshot;
   } catch {
     return DEFAULT_GUEST_STATE;
@@ -126,6 +208,7 @@ export interface RecordGuestLessonInput {
   score: number;
   baseXp: number;
   mistakes?: Array<{ exerciseId: string; errorTag: string }>;
+  srsItems?: Array<{ itemType: "vocab" | "phrase"; itemId: string }>;
   srsItemIds?: string[];
 }
 
@@ -145,15 +228,33 @@ export function recordGuestLessonCompletion(
   const today = getLocalIsoDate();
   const nextStreak = updateStreak(current.streak, today);
 
-  const nowIso = new Date().toISOString();
-  const newMistakes: GuestMistake[] = (input.mistakes ?? []).map((m) => ({
+  const now = new Date();
+  const nowIso = now.toISOString();
+  const newMistakes: GuestMistake[] = (input.mistakes ?? []).map((m, idx) => ({
+    id: `${m.exerciseId}-${now.getTime()}-${idx}`,
     exerciseId: m.exerciseId,
     errorTag: m.errorTag,
     createdAt: nowIso,
+    resolved: false,
   }));
 
-  const mergedSrs = Array.from(
-    new Set([...current.srsItemIds, ...(input.srsItemIds ?? [])])
+  const nextSrsCards = { ...current.srsCards };
+  const srsList: Array<{ itemType: "vocab" | "phrase"; itemId: string }> =
+    input.srsItems ??
+    (input.srsItemIds ?? []).map((id) => ({
+      itemType: id.startsWith("ph-") ? "phrase" : "vocab",
+      itemId: id,
+    }));
+
+  for (const item of srsList) {
+    const key = makeSrsCardKey(item.itemType, item.itemId);
+    if (!nextSrsCards[key]) {
+      nextSrsCards[key] = createGuestSrsCard(item.itemType, item.itemId, now);
+    }
+  }
+
+  const mergedSrsIds = Array.from(
+    new Set([...current.srsItemIds, ...srsList.map((s) => s.itemId)])
   );
 
   const nextState: GuestState = {
@@ -174,7 +275,8 @@ export function recordGuestLessonCompletion(
       freezes: nextStreak.freezes,
     },
     mistakes: [...current.mistakes, ...newMistakes].slice(-200),
-    srsItemIds: mergedSrs,
+    srsItemIds: mergedSrsIds,
+    srsCards: nextSrsCards,
   };
 
   writeGuestState(nextState);
@@ -184,6 +286,100 @@ export function recordGuestLessonCompletion(
     perfectBonus: xp.perfectBonus,
     streakCurrent: nextStreak.current,
   };
+}
+
+export function reviewGuestSrsCard(
+  cardKey: string,
+  rating: Grade,
+  now: Date = new Date()
+): { updatedCard: GuestSrsCard; xpEarned: number; streakCurrent: number } | null {
+  const current = getGuestState();
+  const existing = current.srsCards[cardKey];
+  if (!existing) return null;
+
+  const { card } = reviewCard(
+    {
+      due: existing.due,
+      stability: existing.stability,
+      difficulty: existing.difficulty,
+      scheduled_days: existing.scheduledDays,
+      learning_steps: existing.learningSteps,
+      reps: existing.reps,
+      lapses: existing.lapses,
+      state: existing.state as State,
+      last_review: existing.lastReview,
+    },
+    rating,
+    now
+  );
+
+  const elapsedDays = existing.lastReview
+    ? Math.max(
+        0,
+        Math.round(
+          (now.getTime() - new Date(existing.lastReview).getTime()) / 86_400_000
+        )
+      )
+    : 0;
+
+  const updatedCard: GuestSrsCard = {
+    ...existing,
+    due: card.due.toISOString(),
+    stability: card.stability,
+    difficulty: card.difficulty,
+    elapsedDays,
+    scheduledDays: card.scheduled_days,
+    learningSteps: card.learning_steps,
+    reps: card.reps,
+    lapses: card.lapses,
+    state: card.state,
+    lastReview: now.toISOString(),
+  };
+
+  const nextStreak = updateStreak(current.streak, getLocalIsoDate(now));
+  const xpEarned = 2;
+
+  writeGuestState({
+    ...current,
+    totalXp: current.totalXp + xpEarned,
+    streak: {
+      current: nextStreak.current,
+      longest: nextStreak.longest,
+      lastActiveDate: nextStreak.lastActiveDate,
+      freezes: nextStreak.freezes,
+    },
+    srsCards: {
+      ...current.srsCards,
+      [cardKey]: updatedCard,
+    },
+  });
+
+  return { updatedCard, xpEarned, streakCurrent: nextStreak.current };
+}
+
+export function resolveGuestMistake(
+  exerciseId: string,
+  now: Date = new Date()
+): { xpEarned: number; streakCurrent: number } {
+  const current = getGuestState();
+  const nextStreak = updateStreak(current.streak, getLocalIsoDate(now));
+  const xpEarned = 3;
+
+  writeGuestState({
+    ...current,
+    totalXp: current.totalXp + xpEarned,
+    streak: {
+      current: nextStreak.current,
+      longest: nextStreak.longest,
+      lastActiveDate: nextStreak.lastActiveDate,
+      freezes: nextStreak.freezes,
+    },
+    mistakes: current.mistakes.map((m) =>
+      m.exerciseId === exerciseId ? { ...m, resolved: true } : m
+    ),
+  });
+
+  return { xpEarned, streakCurrent: nextStreak.current };
 }
 
 function subscribe(callback: () => void): () => void {

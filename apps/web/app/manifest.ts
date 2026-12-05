@@ -10,7 +10,7 @@ export default function manifest(): MetadataRoute.Manifest {
       "Mëso anglisht hap pas hapi nga A1 deri në C2: fjalor me SRS, gramatikë kontrastive, shqiptim, dëgjim dhe bisedë me AI.",
     start_url: `${basePath}/learn`,
     display: "standalone",
-    background_color: "#09090b",
+    background_color: "#ffffff",
     theme_color: "#10b981",
     lang: "sq",
   };

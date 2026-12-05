@@ -1,31 +1,84 @@
-import { RotateCcw } from "lucide-react";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
+import { getSrsCatalog } from "@aleng/content";
+import { createServerSupabaseClient } from "@/lib/supabase/server";
+import type { AccentPref } from "@/lib/progress/guest-store";
+import { ReviewHub } from "@/features/review/review-hub";
+import type { MistakeRecord, SrsCardRecord } from "@/features/review/types";
 
-export default function ReviewPage() {
+export default async function ReviewPage() {
+  const catalog = getSrsCatalog();
+  const initialNowIso = new Date().toISOString();
+
+  let isAuthenticated = false;
+  let initialAccent: AccentPref | undefined;
+  let serverCards: SrsCardRecord[] = [];
+  let serverMistakes: MistakeRecord[] = [];
+
+  const supabase = await createServerSupabaseClient();
+  if (supabase) {
+    const { data: claimsData } = await supabase.auth.getClaims();
+    const userId = claimsData?.claims?.sub;
+
+    if (userId) {
+      isAuthenticated = true;
+
+      const [{ data: profile }, { data: cardRows }, { data: mistakeRows }] =
+        await Promise.all([
+          supabase
+            .from("profiles")
+            .select("accent_pref")
+            .eq("user_id", userId)
+            .maybeSingle(),
+          supabase
+            .from("srs_cards")
+            .select("*")
+            .eq("user_id", userId)
+            .order("due", { ascending: true }),
+          supabase
+            .from("mistakes")
+            .select("id, exercise_id, error_tag, created_at, resolved")
+            .eq("user_id", userId)
+            .eq("resolved", false)
+            .order("created_at", { ascending: false }),
+        ]);
+
+      if (profile?.accent_pref === "US" || profile?.accent_pref === "UK") {
+        initialAccent = profile.accent_pref;
+      }
+
+      serverCards = (cardRows ?? []).map((row) => ({
+        id: row.id,
+        itemType: row.item_type === "phrase" ? "phrase" : "vocab",
+        itemId: row.item_id,
+        due: row.due,
+        stability: row.stability,
+        difficulty: row.difficulty,
+        elapsedDays: row.elapsed_days,
+        scheduledDays: row.scheduled_days,
+        learningSteps: 0,
+        reps: row.reps,
+        lapses: row.lapses,
+        state: row.state,
+        lastReview: row.last_review,
+      }));
+
+      serverMistakes = (mistakeRows ?? []).map((row) => ({
+        id: row.id,
+        exerciseId: row.exercise_id,
+        errorTag: row.error_tag,
+        createdAt: row.created_at,
+        resolved: row.resolved,
+      }));
+    }
+  }
+
   return (
-    <div className="space-y-4">
-      <h1 className="text-2xl font-bold tracking-tight">Përsëritja (SRS)</h1>
-      <Card>
-        <CardHeader>
-          <div className="mb-2 flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-400">
-            <RotateCcw className="h-5 w-5" />
-          </div>
-          <CardTitle>Së shpejti — FSRS &amp; Gabimet e mia</CardTitle>
-          <CardDescription>
-            Këtu do të shfaqen kartat ditore të fjalorit (FSRS), frazat dhe
-            ushtrimet e personalizuara nga gabimet e tua të fundit.
-          </CardDescription>
-        </CardHeader>
-        <CardContent className="text-xs text-muted-foreground">
-          Planifikuar në Fazën 1 dhe Fazën 3.
-        </CardContent>
-      </Card>
-    </div>
+    <ReviewHub
+      catalog={catalog}
+      isAuthenticated={isAuthenticated}
+      initialAccent={initialAccent}
+      initialNowIso={initialNowIso}
+      serverCards={serverCards}
+      serverMistakes={serverMistakes}
+    />
   );
 }

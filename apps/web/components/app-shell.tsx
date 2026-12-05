@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { useGuestState } from "@/lib/progress/guest-store";
 import { signOutAction } from "@/features/auth/actions";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -23,6 +24,7 @@ export interface AppShellUser {
   dailyGoalXp: number;
   totalXp: number;
   streakCurrent: number;
+  reviewBadgeCount: number;
 }
 
 const navItems = [
@@ -35,9 +37,11 @@ const navItems = [
 export function AppShell({
   children,
   initialUser = null,
+  initialNowIso,
 }: {
   children: React.ReactNode;
   initialUser?: AppShellUser | null;
+  initialNowIso?: string;
 }) {
   const pathname = usePathname();
   const guest = useGuestState();
@@ -50,13 +54,27 @@ export function AppShell({
     ? initialUser.dailyGoalXp
     : guest.dailyGoalXp;
 
+  const nowMs = initialNowIso ? new Date(initialNowIso).getTime() : 0;
+  const guestDueCount =
+    nowMs === 0
+      ? 0
+      : Object.values(guest.srsCards).filter(
+          (c) => new Date(c.due).getTime() <= nowMs
+        ).length;
+  const guestMistakeCount = new Set(
+    guest.mistakes.filter((m) => !m.resolved).map((m) => m.exerciseId)
+  ).size;
+  const reviewBadgeCount = initialUser
+    ? initialUser.reviewBadgeCount
+    : guestDueCount + guestMistakeCount;
+
   return (
     <div className="min-h-screen flex flex-col md:flex-row bg-background text-foreground">
       {/* Desktop Sidebar */}
-      <aside className="hidden md:flex md:w-64 md:flex-col md:fixed md:inset-y-0 border-r border-border/70 bg-card/40 backdrop-blur-sm">
-        <div className="flex h-16 items-center gap-2.5 px-6 border-b border-border/60">
+      <aside className="hidden md:flex md:w-64 md:flex-col md:fixed md:inset-y-0 border-r border-border/70 bg-card/60 backdrop-blur-sm">
+        <div className="flex h-16 items-center justify-between px-6 border-b border-border/60">
           <Link href="/" className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500 font-bold text-zinc-950 shadow-sm">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-600 font-bold text-white dark:bg-emerald-500 dark:text-zinc-950 shadow-sm">
               AE
             </div>
             <div>
@@ -68,6 +86,7 @@ export function AppShell({
               </span>
             </div>
           </Link>
+          <ThemeToggle className="h-8 w-8 rounded-lg" />
         </div>
 
         <nav className="flex-1 space-y-1.5 p-4" aria-label="Navigimi kryesor">
@@ -75,19 +94,29 @@ export function AppShell({
             const Icon = item.icon;
             const active =
               pathname === item.href || pathname.startsWith(`${item.href}/`);
+            const showBadge =
+              item.href === "/review" && reviewBadgeCount > 0;
+
             return (
               <Link
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-semibold transition-colors",
+                  "flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm font-semibold transition-colors",
                   active
-                    ? "bg-emerald-500/15 text-emerald-400 border border-emerald-500/30"
+                    ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/30"
                     : "text-muted-foreground hover:bg-muted/60 hover:text-foreground"
                 )}
               >
-                <Icon className="h-5 w-5" />
-                <span>{item.label}</span>
+                <span className="flex items-center gap-3">
+                  <Icon className="h-5 w-5" />
+                  <span>{item.label}</span>
+                </span>
+                {showBadge && (
+                  <span className="rounded-full bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950 px-2 py-0.5 text-[10px] font-bold">
+                    {reviewBadgeCount}
+                  </span>
+                )}
               </Link>
             );
           })}
@@ -96,11 +125,11 @@ export function AppShell({
         <div className="p-4 border-t border-border/60 space-y-3">
           <div className="rounded-xl border border-border/70 bg-background/60 p-3 space-y-2">
             <div className="flex items-center justify-between text-xs">
-              <span className="inline-flex items-center gap-1.5 text-amber-400 font-semibold">
+              <span className="inline-flex items-center gap-1.5 text-amber-600 dark:text-amber-400 font-semibold">
                 <Flame className="h-4 w-4" />
                 {streakCurrent} ditë streak
               </span>
-              <span className="inline-flex items-center gap-1 text-emerald-400 font-semibold">
+              <span className="inline-flex items-center gap-1 text-emerald-700 dark:text-emerald-400 font-semibold">
                 <Sparkles className="h-3.5 w-3.5" />
                 {totalXp} XP
               </span>
@@ -145,21 +174,22 @@ export function AppShell({
         {/* Mobile Header */}
         <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-border/60 bg-background/85 px-4 backdrop-blur-md md:hidden">
           <Link href="/" className="flex items-center gap-2">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500 font-bold text-zinc-950 text-sm">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-600 font-bold text-white dark:bg-emerald-500 dark:text-zinc-950 text-sm">
               AE
             </div>
             <span className="font-bold tracking-tight">AlEng</span>
           </Link>
 
-          <div className="flex items-center gap-2 text-xs font-semibold">
-            <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/10 px-2.5 py-1 text-amber-400">
+          <div className="flex items-center gap-1.5 text-xs font-semibold">
+            <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/10 px-2.5 py-1 text-amber-600 dark:text-amber-400">
               <Flame className="h-3.5 w-3.5" />
               {streakCurrent}
             </span>
-            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2.5 py-1 text-emerald-400">
+            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2.5 py-1 text-emerald-700 dark:text-emerald-400">
               <Sparkles className="h-3.5 w-3.5" />
               {totalXp} XP
             </span>
+            <ThemeToggle className="h-8 w-8 rounded-full" />
             {!initialUser && (
               <Link
                 href="/login"
@@ -187,16 +217,27 @@ export function AppShell({
             const Icon = item.icon;
             const active =
               pathname === item.href || pathname.startsWith(`${item.href}/`);
+            const showBadge =
+              item.href === "/review" && reviewBadgeCount > 0;
             return (
               <Link
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition-colors",
-                  active ? "text-emerald-400" : "text-muted-foreground"
+                  "relative flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition-colors",
+                  active
+                    ? "text-emerald-700 dark:text-emerald-400"
+                    : "text-muted-foreground"
                 )}
               >
-                <Icon className={cn("h-5 w-5", active && "scale-110")} />
+                <div className="relative">
+                  <Icon className={cn("h-5 w-5", active && "scale-110")} />
+                  {showBadge && (
+                    <span className="absolute -top-1.5 -right-2.5 rounded-full bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950 px-1.5 text-[9px] font-bold leading-4">
+                      {reviewBadgeCount}
+                    </span>
+                  )}
+                </div>
                 <span>{item.label}</span>
               </Link>
             );

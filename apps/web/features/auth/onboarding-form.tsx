@@ -63,7 +63,7 @@ export function OnboardingForm({
   return (
     <Card className="w-full max-w-lg border-border/70 bg-card/90 shadow-xl">
       <CardHeader className="space-y-1.5">
-        <div className="inline-flex w-fit items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-400">
+        <div className="inline-flex w-fit items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-400">
           <Sparkles className="h-3.5 w-3.5" />
           Personalizimi i kursit
         </div>
@@ -77,7 +77,7 @@ export function OnboardingForm({
 
       <CardContent>
         {state.error && (
-          <div className="mb-4 rounded-xl border border-rose-500/40 bg-rose-500/10 px-3.5 py-2.5 text-xs font-medium text-rose-300">
+          <div className="mb-4 rounded-xl border border-rose-500/40 bg-rose-500/10 px-3.5 py-2.5 text-xs font-medium text-rose-700 dark:text-rose-300">
             {state.error}
           </div>
         )}
@@ -112,7 +112,7 @@ export function OnboardingForm({
                   className={cn(
                     "flex items-center justify-between rounded-xl border px-3 py-2.5 text-left text-xs font-semibold transition-colors",
                     goal === item.value
-                      ? "border-emerald-500 bg-emerald-500/15 text-emerald-300"
+                      ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
                       : "border-border/70 bg-background/40 text-muted-foreground hover:text-foreground"
                   )}
                 >
@@ -140,7 +140,7 @@ export function OnboardingForm({
                     className={cn(
                       "rounded-xl border py-2 text-xs font-semibold transition-colors",
                       dialect === item.value
-                        ? "border-emerald-500 bg-emerald-500/15 text-emerald-300"
+                        ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
                         : "border-border/70 text-muted-foreground"
                     )}
                   >
@@ -166,7 +166,7 @@ export function OnboardingForm({
                     className={cn(
                       "rounded-xl border py-2 text-xs font-semibold transition-colors",
                       accent === item.value
-                        ? "border-emerald-500 bg-emerald-500/15 text-emerald-300"
+                        ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
                         : "border-border/70 text-muted-foreground"
                     )}
                   >
@@ -188,7 +188,7 @@ export function OnboardingForm({
                   className={cn(
                     "rounded-xl border px-3 py-2 text-left transition-colors",
                     dailyXp === item.value
-                      ? "border-emerald-500 bg-emerald-500/15 text-emerald-300"
+                      ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
                       : "border-border/70 bg-background/40 text-muted-foreground hover:text-foreground"
                   )}
                 >
@@ -202,7 +202,7 @@ export function OnboardingForm({
           <Button
             type="submit"
             disabled={pending}
-            className="w-full h-11 bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold"
+            className="w-full h-11 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
           >
             {pending ? "Duke ruajtur..." : "Ruaj dhe fillo kursin →"}
           </Button>

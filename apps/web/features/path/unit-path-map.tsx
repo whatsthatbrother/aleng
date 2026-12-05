@@ -69,10 +69,10 @@ export function UnitPathMap({
   return (
     <div className="space-y-6">
       {/* Level Banner */}
-      <Card className="border-emerald-500/30 bg-gradient-to-br from-emerald-950/50 via-card to-card">
+      <Card className="border-emerald-500/30 bg-gradient-to-br from-emerald-50 via-card to-card dark:from-emerald-950/50">
         <CardHeader className="pb-3">
           <div className="flex items-center justify-between">
-            <span className="inline-flex items-center rounded-full bg-emerald-500/15 px-3 py-0.5 text-xs font-bold text-emerald-400">
+            <span className="inline-flex items-center rounded-full bg-emerald-500/15 px-3 py-0.5 text-xs font-bold text-emerald-700 dark:text-emerald-400">
               Niveli {level.code}
             </span>
             <span className="text-xs text-muted-foreground">
@@ -113,7 +113,7 @@ export function UnitPathMap({
                 className={cn(
                   "absolute left-0 top-5 flex h-7 w-7 items-center justify-center rounded-full border-2 text-xs font-bold shadow-sm",
                   isActive
-                    ? "border-emerald-400 bg-emerald-500 text-zinc-950 ring-4 ring-emerald-500/20"
+                    ? "border-emerald-500 bg-emerald-600 text-white ring-4 ring-emerald-500/20 dark:border-emerald-400 dark:bg-emerald-500 dark:text-zinc-950"
                     : "border-border bg-muted text-muted-foreground"
                 )}
               >
@@ -133,7 +133,7 @@ export function UnitPathMap({
                     <span
                       className={cn(
                         "text-[11px] font-semibold uppercase tracking-wider",
-                        isActive ? "text-emerald-400" : "text-muted-foreground"
+                        isActive ? "text-emerald-700 dark:text-emerald-400" : "text-muted-foreground"
                       )}
                     >
                       Njësia {unit.order} •{" "}
@@ -182,7 +182,7 @@ export function UnitPathMap({
                             isCurrent &&
                               "border-emerald-500/40 bg-emerald-500/10",
                             isCompleted &&
-                              "border-emerald-500/30 bg-emerald-950/20",
+                              "border-emerald-500/30 bg-emerald-50/70 dark:bg-emerald-950/20",
                             !isUnlocked &&
                               "border-border/60 bg-background/50 opacity-75"
                           )}
@@ -191,9 +191,9 @@ export function UnitPathMap({
                             <div
                               className={cn(
                                 "flex h-9 w-9 shrink-0 items-center justify-center rounded-lg",
-                                isCurrent && "bg-emerald-500 text-zinc-950",
+                                isCurrent && "bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950",
                                 isCompleted &&
-                                  "bg-emerald-500/20 text-emerald-400",
+                                  "bg-emerald-500/20 text-emerald-700 dark:text-emerald-400",
                                 !isUnlocked && "bg-muted text-muted-foreground"
                               )}
                             >
@@ -226,7 +226,7 @@ export function UnitPathMap({
                                 }),
                                 "shrink-0 font-semibold",
                                 isCurrent &&
-                                  "bg-emerald-500 text-zinc-950 hover:bg-emerald-400"
+                                  "bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400"
                               )}
                             >
                               {isCompleted ? (

@@ -41,7 +41,7 @@ export function LessonSummary({
       className="mx-auto w-full max-w-md space-y-6 py-6"
     >
       <div className="text-center space-y-3">
-        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500/20 text-emerald-400 ring-4 ring-emerald-500/10">
+        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500/20 text-emerald-700 dark:text-emerald-400 ring-4 ring-emerald-500/10">
           <Award className="h-9 w-9" />
         </div>
         <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
@@ -53,8 +53,8 @@ export function LessonSummary({
       <div className="grid grid-cols-3 gap-2.5">
         <Card className="border-emerald-500/30 bg-emerald-500/10">
           <CardContent className="p-3.5 text-center space-y-1">
-            <Sparkles className="mx-auto h-5 w-5 text-emerald-400" />
-            <div className="text-xl font-extrabold text-emerald-300">
+            <Sparkles className="mx-auto h-5 w-5 text-emerald-600 dark:text-emerald-400" />
+            <div className="text-xl font-extrabold text-emerald-700 dark:text-emerald-300">
               +{xpEarned}
             </div>
             <div className="text-[11px] font-medium text-muted-foreground">
@@ -65,8 +65,8 @@ export function LessonSummary({
 
         <Card className="border-sky-500/30 bg-sky-500/10">
           <CardContent className="p-3.5 text-center space-y-1">
-            <Target className="mx-auto h-5 w-5 text-sky-400" />
-            <div className="text-xl font-extrabold text-sky-300">
+            <Target className="mx-auto h-5 w-5 text-sky-600 dark:text-sky-400" />
+            <div className="text-xl font-extrabold text-sky-700 dark:text-sky-300">
               {accuracyPercent}%
             </div>
             <div className="text-[11px] font-medium text-muted-foreground">
@@ -77,8 +77,8 @@ export function LessonSummary({
 
         <Card className="border-amber-500/30 bg-amber-500/10">
           <CardContent className="p-3.5 text-center space-y-1">
-            <Flame className="mx-auto h-5 w-5 text-amber-400" />
-            <div className="text-xl font-extrabold text-amber-300">
+            <Flame className="mx-auto h-5 w-5 text-amber-600 dark:text-amber-400" />
+            <div className="text-xl font-extrabold text-amber-700 dark:text-amber-300">
               {streakCurrent}
             </div>
             <div className="text-[11px] font-medium text-muted-foreground">
@@ -89,7 +89,7 @@ export function LessonSummary({
       </div>
 
       {perfectBonus > 0 && (
-        <div className="flex items-center justify-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-2.5 text-xs font-semibold text-emerald-300">
+        <div className="flex items-center justify-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-2.5 text-xs font-semibold text-emerald-800 dark:text-emerald-300">
           <CheckCircle2 className="h-4 w-4" />
           Rezultat perfekt! +{perfectBonus} XP bonus
         </div>
@@ -103,7 +103,7 @@ export function LessonSummary({
             Ruajtur lokalisht si mysafir.{" "}
             <Link
               href="/login"
-              className="font-semibold text-emerald-400 hover:underline"
+              className="font-semibold text-emerald-700 dark:text-emerald-400 hover:underline"
             >
               Hyr ose regjistrohu
             </Link>{" "}
@@ -118,7 +118,7 @@ export function LessonSummary({
             href={`/lesson/${nextLessonId}`}
             className={cn(
               buttonVariants({ size: "lg" }),
-              "w-full h-12 bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold text-base"
+              "w-full h-12 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold text-base"
             )}
           >
             Mësimi tjetër
@@ -135,7 +135,7 @@ export function LessonSummary({
             }),
             "w-full h-12 font-semibold text-base",
             !nextLessonId &&
-              "bg-emerald-500 text-zinc-950 hover:bg-emerald-400"
+              "bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400"
           )}
         >
           Kthehu te harta

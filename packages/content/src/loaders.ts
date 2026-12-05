@@ -3,9 +3,12 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   type CefrLevel,
+  type Exercise,
   type LessonData,
   type LevelData,
+  type PhraseItem,
   type UnitData,
+  type VocabItem,
   lessonSchema,
   levelSchema,
   unitSchema,
@@ -141,4 +144,66 @@ export function getLesson(id: string): LessonData {
   }
 
   throw new Error(`Lesson "${id}" not found`);
+}
+
+export interface ExerciseCatalogEntry {
+  lessonId: string;
+  lessonTitleSq: string;
+  exercise: Exercise;
+}
+
+export interface SrsCatalog {
+  vocabById: Record<string, VocabItem>;
+  phrasesById: Record<string, PhraseItem>;
+  exercisesById: Record<string, ExerciseCatalogEntry>;
+}
+
+export function getAllLessons(): LessonData[] {
+  const root = resolveCourseRoot();
+  const levelDirs = fs.readdirSync(root, { withFileTypes: true });
+  const lessons: LessonData[] = [];
+
+  for (const levelDir of levelDirs) {
+    if (!levelDir.isDirectory()) continue;
+    const levelPath = path.join(root, levelDir.name);
+    const unitDirs = fs.readdirSync(levelPath, { withFileTypes: true });
+
+    for (const unitDir of unitDirs) {
+      if (!unitDir.isDirectory()) continue;
+      const lessonsDir = path.join(levelPath, unitDir.name, "lessons");
+      if (!fs.existsSync(lessonsDir)) continue;
+
+      for (const file of fs.readdirSync(lessonsDir).sort()) {
+        if (!file.endsWith(".json")) continue;
+        lessons.push(lessonSchema.parse(readJson(path.join(lessonsDir, file))));
+      }
+    }
+  }
+
+  return lessons;
+}
+
+export function getSrsCatalog(): SrsCatalog {
+  const lessons = getAllLessons();
+  const vocabById: Record<string, VocabItem> = {};
+  const phrasesById: Record<string, PhraseItem> = {};
+  const exercisesById: Record<string, ExerciseCatalogEntry> = {};
+
+  for (const lesson of lessons) {
+    for (const vocab of lesson.vocabItems ?? []) {
+      vocabById[vocab.id] = vocab;
+    }
+    for (const phrase of lesson.phrases ?? []) {
+      phrasesById[phrase.id] = phrase;
+    }
+    for (const exercise of lesson.exercises) {
+      exercisesById[exercise.id] = {
+        lessonId: lesson.id,
+        lessonTitleSq: lesson.titleSq,
+        exercise,
+      };
+    }
+  }
+
+  return { vocabById, phrasesById, exercisesById };
 }

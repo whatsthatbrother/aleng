@@ -36,7 +36,7 @@ export function FillBlankExercise({
           className={cn(
             "mx-1.5 inline-flex min-w-[76px] items-center justify-center rounded-lg border-b-2 px-3 py-0.5 text-center",
             value
-              ? "border-emerald-400 bg-emerald-500/15 text-emerald-300"
+              ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
               : "border-muted-foreground/60 bg-muted/50 text-muted-foreground"
           )}
         >
@@ -58,7 +58,7 @@ export function FillBlankExercise({
                 className={cn(
                   "rounded-xl border-2 py-3.5 px-4 text-base font-semibold transition-all",
                   selected
-                    ? "border-emerald-500 bg-emerald-500/15 text-emerald-300"
+                    ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
                     : "border-border/70 bg-card/60 hover:bg-card"
                 )}
               >

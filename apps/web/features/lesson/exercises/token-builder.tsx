@@ -77,7 +77,7 @@ export function TokenBuilderExercise({
               type="button"
               disabled={disabled}
               onClick={() => removeAt(pos)}
-              className="rounded-xl border border-emerald-500/50 bg-emerald-500/15 px-3.5 py-2 text-sm font-semibold text-emerald-200 transition-transform active:scale-95"
+              className="rounded-xl border border-emerald-500/50 bg-emerald-500/15 px-3.5 py-2 text-sm font-semibold text-emerald-800 dark:text-emerald-200 transition-transform active:scale-95"
             >
               {exercise.tokens[tokenIdx]}
             </button>

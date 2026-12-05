@@ -13,7 +13,7 @@ export default function PracticePage() {
       <h1 className="text-2xl font-bold tracking-tight">Praktiko Aftësitë</h1>
       <Card>
         <CardHeader>
-          <div className="mb-2 flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-400">
+          <div className="mb-2 flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">
             <Mic className="h-5 w-5" />
           </div>
           <CardTitle>Së shpejti — Dëgjim, Shqiptim, Speaking &amp; Shkrim</CardTitle>

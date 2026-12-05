@@ -51,7 +51,7 @@ export function AuthForm({ callbackError }: { callbackError?: string }) {
   return (
     <Card className="w-full max-w-md border-border/70 bg-card/90 backdrop-blur-md shadow-xl">
       <CardHeader className="space-y-2 text-center">
-        <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-500 font-bold text-zinc-950 text-lg shadow-sm">
+        <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-600 font-bold text-white dark:bg-emerald-500 dark:text-zinc-950 text-lg shadow-sm">
           AE
         </div>
         <CardTitle className="text-2xl font-bold">Mirë se vjen në AlEng</CardTitle>
@@ -102,14 +102,14 @@ export function AuthForm({ callbackError }: { callbackError?: string }) {
         </div>
 
         {(callbackError || activeState.error) && (
-          <div className="rounded-xl border border-rose-500/40 bg-rose-500/10 px-3.5 py-2.5 text-xs font-medium text-rose-300">
+          <div className="rounded-xl border border-rose-500/40 bg-rose-500/10 px-3.5 py-2.5 text-xs font-medium text-rose-700 dark:text-rose-300">
             {activeState.error ??
               "Linku i hyrjes skadoi ose nuk është i vlefshëm. Provo sërish."}
           </div>
         )}
 
         {activeState.success && (
-          <div className="rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-3.5 py-2.5 text-xs font-medium text-emerald-300">
+          <div className="rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-3.5 py-2.5 text-xs font-medium text-emerald-800 dark:text-emerald-300">
             {activeState.success}
           </div>
         )}
@@ -156,7 +156,7 @@ export function AuthForm({ callbackError }: { callbackError?: string }) {
           <Button
             type="submit"
             disabled={isPending}
-            className="w-full h-11 bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold"
+            className="w-full h-11 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
           >
             {mode === "signin" && (
               <>
@@ -196,7 +196,7 @@ export function AuthForm({ callbackError }: { callbackError?: string }) {
           )}
         >
           <span className="inline-flex items-center gap-2">
-            <Sparkles className="h-4 w-4 text-emerald-400" />
+            <Sparkles className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
             Vazhdo si mysafir
           </span>
           <ArrowRight className="h-4 w-4" />

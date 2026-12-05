@@ -37,7 +37,7 @@ export function TranslateExercise({
   return (
     <div className="space-y-5">
       <div className="space-y-2">
-        <p className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
+        <p className="text-xs font-semibold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
           {isSqToEn ? "Përkthe në anglisht" : "Përkthe në shqip"}
         </p>
 
@@ -46,7 +46,7 @@ export function TranslateExercise({
             <button
               type="button"
               onClick={() => speakEnglish(sourceText, { accent, rate: 1 })}
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-700 dark:text-emerald-400"
               aria-label="Dëgjo fjalinë"
             >
               <Volume2 className="h-4 w-4" />
@@ -85,13 +85,13 @@ export function TranslateExercise({
               <button
                 type="button"
                 onClick={() => setShowHint(true)}
-                className="inline-flex items-center gap-1.5 text-xs font-medium text-amber-300/90 hover:text-amber-300"
+                className="inline-flex items-center gap-1.5 text-xs font-medium text-amber-700 hover:text-amber-800 dark:text-amber-300/90 dark:hover:text-amber-300"
               >
                 <Lightbulb className="h-3.5 w-3.5" />
                 Shiko ndihmën
               </button>
             ) : (
-              <p className="text-xs text-amber-200/90 rounded-lg bg-amber-500/10 border border-amber-500/30 px-3 py-2">
+              <p className="text-xs text-amber-900 dark:text-amber-200/90 rounded-lg bg-amber-50 dark:bg-amber-500/10 border border-amber-500/30 px-3 py-2">
                 💡 {exercise.hintSq}
               </p>
             )}

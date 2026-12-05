@@ -26,10 +26,10 @@ interface IntroDeckProps {
 }
 
 const registerLabels: Record<string, { label: string; color: string }> = {
-  formal: { label: "Formale", color: "bg-sky-500/15 text-sky-300 border-sky-500/30" },
-  neutral: { label: "Neutrale", color: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30" },
-  informal: { label: "E përditshme", color: "bg-amber-500/15 text-amber-300 border-amber-500/30" },
-  slang: { label: "Slang / Mes miqsh", color: "bg-purple-500/15 text-purple-300 border-purple-500/30" },
+  formal: { label: "Formale", color: "bg-sky-500/15 text-sky-700 border-sky-500/30 dark:text-sky-300" },
+  neutral: { label: "Neutrale", color: "bg-emerald-500/15 text-emerald-700 border-emerald-500/30 dark:text-emerald-300" },
+  informal: { label: "E përditshme", color: "bg-amber-500/15 text-amber-800 border-amber-500/30 dark:text-amber-300" },
+  slang: { label: "Slang / Mes miqsh", color: "bg-purple-500/15 text-purple-700 border-purple-500/30 dark:text-purple-300" },
 };
 
 export function IntroDeck({
@@ -49,7 +49,7 @@ export function IntroDeck({
     return (
       <div className="space-y-5">
         <div className="flex items-center justify-between text-xs text-muted-foreground">
-          <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-400">
+          <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-700 dark:text-emerald-400">
             <Sparkles className="h-4 w-4" />
             Fjalët e reja
           </span>
@@ -82,7 +82,7 @@ export function IntroDeck({
                   aria-label="Dëgjo shqiptimin"
                   title="Dëgjo"
                 >
-                  <Volume2 className="h-4 w-4 text-emerald-400" />
+                  <Volume2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
                 </Button>
                 <Button
                   type="button"
@@ -94,12 +94,12 @@ export function IntroDeck({
                   aria-label="Dëgjo ngadalë"
                   title="Ngadalë"
                 >
-                  <Turtle className="h-4 w-4 text-sky-400" />
+                  <Turtle className="h-4 w-4 text-sky-600 dark:text-sky-400" />
                 </Button>
               </div>
             </div>
 
-            <p className="text-lg font-semibold text-emerald-400">
+            <p className="text-lg font-semibold text-emerald-700 dark:text-emerald-400">
               {sense.meaningSq}
             </p>
           </CardHeader>
@@ -151,7 +151,7 @@ export function IntroDeck({
             <Button
               type="button"
               onClick={() => setCardIndex((i) => i + 1)}
-              className="flex-1 h-11 bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold"
+              className="flex-1 h-11 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
             >
               Fjala tjetër
               <ArrowRight className="ml-2 h-4 w-4" />
@@ -160,7 +160,7 @@ export function IntroDeck({
             <Button
               type="button"
               onClick={onStartExercises}
-              className="flex-1 h-11 bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold"
+              className="flex-1 h-11 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
             >
               Fillo ushtrimet
               <ArrowRight className="ml-2 h-4 w-4" />
@@ -186,7 +186,7 @@ export function IntroDeck({
 
     return (
       <div className="space-y-4">
-        <div className="flex items-center gap-2 text-xs font-semibold text-emerald-400">
+        <div className="flex items-center gap-2 text-xs font-semibold text-emerald-700 dark:text-emerald-400">
           <BookOpen className="h-4 w-4" />
           Gramatika për shqipfolës
         </div>
@@ -198,12 +198,12 @@ export function IntroDeck({
           <CardContent className="space-y-4 text-sm leading-relaxed">
             <p className="text-foreground/90">{topic.explanationSq}</p>
 
-            <div className="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 space-y-1.5">
-              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-300">
+            <div className="rounded-xl border border-amber-500/40 bg-amber-50 dark:bg-amber-500/10 p-3.5 space-y-1.5">
+              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">
                 <AlertTriangle className="h-4 w-4" />
                 Kontrasti me shqipen
               </div>
-              <p className="text-xs sm:text-sm text-amber-100/90 leading-relaxed">
+              <p className="text-xs sm:text-sm text-amber-950 dark:text-amber-100/90 leading-relaxed">
                 {topic.albanianContrastSq}
               </p>
             </div>
@@ -219,11 +219,11 @@ export function IntroDeck({
                     className="rounded-xl border border-border/70 bg-background/50 p-3 space-y-1"
                   >
                     <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm">
-                      <span className="text-rose-400 line-through">
+                      <span className="text-rose-600 dark:text-rose-400 line-through">
                         {err.wrong}
                       </span>
                       <span className="text-muted-foreground">→</span>
-                      <span className="font-semibold text-emerald-400">
+                      <span className="font-semibold text-emerald-700 dark:text-emerald-400">
                         {err.right}
                       </span>
                     </div>
@@ -241,7 +241,7 @@ export function IntroDeck({
         <Button
           type="button"
           onClick={onStartExercises}
-          className="w-full h-12 bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold text-base"
+          className="w-full h-12 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold text-base"
         >
           Fillo ushtrimet
           <ArrowRight className="ml-2 h-4 w-4" />
@@ -259,7 +259,7 @@ export function IntroDeck({
     return (
       <div className="space-y-5">
         <div className="flex items-center justify-between text-xs text-muted-foreground">
-          <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-400">
+          <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-700 dark:text-emerald-400">
             <MessageCircle className="h-4 w-4" />
             Fraza reale
           </span>
@@ -290,7 +290,7 @@ export function IntroDeck({
                   }
                   aria-label="Dëgjo frazën"
                 >
-                  <Volume2 className="h-4 w-4 text-emerald-400" />
+                  <Volume2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
                 </Button>
                 <Button
                   type="button"
@@ -301,12 +301,12 @@ export function IntroDeck({
                   }
                   aria-label="Dëgjo ngadalë"
                 >
-                  <Turtle className="h-4 w-4 text-sky-400" />
+                  <Turtle className="h-4 w-4 text-sky-600 dark:text-sky-400" />
                 </Button>
               </div>
             </div>
 
-            <p className="text-lg font-semibold text-emerald-400">
+            <p className="text-lg font-semibold text-emerald-700 dark:text-emerald-400">
               {phrase.meaningSq}
             </p>
           </CardHeader>
@@ -337,7 +337,7 @@ export function IntroDeck({
             <Button
               type="button"
               onClick={() => setCardIndex((i) => i + 1)}
-              className="flex-1 h-11 bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold"
+              className="flex-1 h-11 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
             >
               Fraza tjetër
               <ArrowRight className="ml-2 h-4 w-4" />
@@ -346,7 +346,7 @@ export function IntroDeck({
             <Button
               type="button"
               onClick={onStartExercises}
-              className="flex-1 h-11 bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold"
+              className="flex-1 h-11 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
             >
               Fillo ushtrimet
               <ArrowRight className="ml-2 h-4 w-4" />
@@ -362,7 +362,7 @@ export function IntroDeck({
       <Button
         type="button"
         onClick={onStartExercises}
-        className="w-full h-12 bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold"
+        className="w-full h-12 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
       >
         Fillo ushtrimet
       </Button>

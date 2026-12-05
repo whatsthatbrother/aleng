@@ -201,7 +201,7 @@ export function LessonPlayer({
             exerciseId: m.exerciseId,
             errorTag: m.errorTag,
           })),
-          srsItemIds: srsItems.map((s) => s.itemId),
+          srsItems,
         });
         setSummaryData({
           accuracyPercent,
@@ -342,7 +342,7 @@ export function LessonPlayer({
                   type="button"
                   disabled={!hasAnswer(currentExercise, userAnswer)}
                   onClick={handleCheck}
-                  className="w-full h-12 rounded-xl bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-bold text-base disabled:opacity-40"
+                  className="w-full h-12 rounded-xl bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-bold text-base disabled:bg-muted disabled:text-muted-foreground disabled:opacity-100"
                 >
                   Kontrollo
                 </Button>
@@ -356,31 +356,31 @@ export function LessonPlayer({
                 className={cn(
                   "border-t-2",
                   gradeResult.correct
-                    ? "border-emerald-500 bg-emerald-950/90"
-                    : "border-rose-500 bg-rose-950/90"
+                    ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/90"
+                    : "border-rose-500 bg-rose-50 dark:bg-rose-950/90"
                 )}
               >
                 <div className="mx-auto max-w-2xl p-4 space-y-3">
                   <div className="flex items-start gap-2.5">
                     {gradeResult.correct ? (
-                      <CheckCircle2 className="h-6 w-6 shrink-0 text-emerald-400 mt-0.5" />
+                      <CheckCircle2 className="h-6 w-6 shrink-0 text-emerald-600 dark:text-emerald-400 mt-0.5" />
                     ) : (
-                      <XCircle className="h-6 w-6 shrink-0 text-rose-400 mt-0.5" />
+                      <XCircle className="h-6 w-6 shrink-0 text-rose-600 dark:text-rose-400 mt-0.5" />
                     )}
                     <div className="space-y-1 flex-1 min-w-0">
                       <p
                         className={cn(
                           "font-extrabold text-base",
                           gradeResult.correct
-                            ? "text-emerald-300"
-                            : "text-rose-300"
+                            ? "text-emerald-800 dark:text-emerald-300"
+                            : "text-rose-800 dark:text-rose-300"
                         )}
                       >
                         {gradeResult.correct ? "Shkëlqyeshëm!" : "Jo saktë"}
                       </p>
 
                       {!gradeResult.correct && (
-                        <p className="text-xs sm:text-sm text-rose-100 font-medium">
+                        <p className="text-xs sm:text-sm text-rose-900 dark:text-rose-100 font-medium">
                           Përgjigjja e saktë:{" "}
                           <span className="font-bold underline">
                             {formatExpectedAnswer(
@@ -402,7 +402,7 @@ export function LessonPlayer({
                               <Badge
                                 key={tag}
                                 variant="outline"
-                                className="border-rose-400/40 bg-rose-500/15 text-rose-200 text-[10px]"
+                                className="border-rose-500/40 bg-rose-500/15 text-rose-800 dark:text-rose-200 text-[10px]"
                               >
                                 {getErrorTagLabel(tag)}
                               </Badge>
@@ -419,8 +419,8 @@ export function LessonPlayer({
                     className={cn(
                       "w-full h-12 rounded-xl font-bold text-base",
                       gradeResult.correct
-                        ? "bg-emerald-500 text-zinc-950 hover:bg-emerald-400"
-                        : "bg-rose-500 text-white hover:bg-rose-400"
+                        ? "bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400"
+                        : "bg-rose-600 text-white hover:bg-rose-500 dark:bg-rose-500"
                     )}
                   >
                     {isSaving

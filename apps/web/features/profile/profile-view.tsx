@@ -16,6 +16,7 @@ import {
   type AccentPref,
 } from "@/lib/progress/guest-store";
 import { signOutAction } from "@/features/auth/actions";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
   Card,
@@ -76,7 +77,7 @@ export function ProfileView({
         <CardHeader className="pb-3">
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-3">
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-400">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-700 dark:text-emerald-400">
                 <User className="h-6 w-6" />
               </div>
               <div>
@@ -101,7 +102,7 @@ export function ProfileView({
                 href="/login"
                 className={cn(
                   buttonVariants({ size: "sm" }),
-                  "bg-emerald-500 text-zinc-950 hover:bg-emerald-400 font-semibold"
+                  "bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
                 )}
               >
                 <LogIn className="mr-1.5 h-3.5 w-3.5" />
@@ -113,13 +114,13 @@ export function ProfileView({
 
         <CardContent className="grid grid-cols-3 gap-2.5 pt-2">
           <div className="rounded-xl border border-border/60 bg-background/40 p-3 text-center">
-            <Sparkles className="mx-auto h-4 w-4 text-emerald-400 mb-1" />
+            <Sparkles className="mx-auto h-4 w-4 text-emerald-600 dark:text-emerald-400 mb-1" />
             <div className="text-lg font-extrabold">{totalXp}</div>
             <div className="text-[11px] text-muted-foreground">XP totale</div>
           </div>
 
           <div className="rounded-xl border border-border/60 bg-background/40 p-3 text-center">
-            <Flame className="mx-auto h-4 w-4 text-amber-400 mb-1" />
+            <Flame className="mx-auto h-4 w-4 text-amber-600 dark:text-amber-400 mb-1" />
             <div className="text-lg font-extrabold">{streakCurrent}</div>
             <div className="text-[11px] text-muted-foreground">
               Streak (rekord {streakLongest})
@@ -127,7 +128,7 @@ export function ProfileView({
           </div>
 
           <div className="rounded-xl border border-border/60 bg-background/40 p-3 text-center">
-            <CheckCircle2 className="mx-auto h-4 w-4 text-sky-400 mb-1" />
+            <CheckCircle2 className="mx-auto h-4 w-4 text-sky-600 dark:text-sky-400 mb-1" />
             <div className="text-lg font-extrabold">{completedCount}</div>
             <div className="text-[11px] text-muted-foreground">Mësime</div>
           </div>
@@ -137,11 +138,16 @@ export function ProfileView({
       <Card className="border-border/70">
         <CardHeader className="pb-3">
           <CardTitle className="text-base flex items-center gap-2">
-            <Settings2 className="h-4 w-4 text-emerald-400" />
+            <Settings2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
             Preferencat e mësimit
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-4 text-sm">
+          <div className="flex items-center justify-between">
+            <span className="text-muted-foreground">Tema e pamjes</span>
+            <ThemeToggle />
+          </div>
+
           <div className="flex items-center justify-between">
             <span className="text-muted-foreground">Theksi i anglishtes</span>
             {isAuth ? (
@@ -158,7 +164,7 @@ export function ProfileView({
                     className={cn(
                       "rounded-lg border px-2.5 py-1 text-xs font-semibold",
                       accentPref === acc
-                        ? "border-emerald-500 bg-emerald-500/15 text-emerald-300"
+                        ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
                         : "border-border text-muted-foreground"
                     )}
                   >

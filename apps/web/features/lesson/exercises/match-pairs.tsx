@@ -15,11 +15,11 @@ interface MatchPairsExerciseProps {
 }
 
 const PAIR_COLORS = [
-  "border-emerald-500 bg-emerald-500/15 text-emerald-200",
-  "border-sky-500 bg-sky-500/15 text-sky-200",
-  "border-amber-500 bg-amber-500/15 text-amber-200",
-  "border-purple-500 bg-purple-500/15 text-purple-200",
-  "border-pink-500 bg-pink-500/15 text-pink-200",
+  "border-emerald-500 bg-emerald-500/15 text-emerald-900 dark:text-emerald-200",
+  "border-sky-500 bg-sky-500/15 text-sky-900 dark:text-sky-200",
+  "border-amber-500 bg-amber-500/15 text-amber-900 dark:text-amber-200",
+  "border-purple-500 bg-purple-500/15 text-purple-900 dark:text-purple-200",
+  "border-pink-500 bg-pink-500/15 text-pink-900 dark:text-pink-200",
 ];
 
 function seededOrder(seed: string, length: number): number[] {
