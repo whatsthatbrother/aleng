@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "motion/react";
 import {
   BookOpen,
@@ -7,9 +8,12 @@ import {
   Lock,
   MessageCircle,
   Play,
+  RotateCcw,
   Sparkles,
 } from "lucide-react";
 import type { LessonData, LevelData } from "@aleng/content";
+import { useGuestState } from "@/lib/progress/guest-store";
+import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardContent,
@@ -18,12 +22,13 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
-import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 interface UnitPathMapProps {
   level: LevelData;
   activeUnitLessons: LessonData[];
+  isAuthenticated?: boolean;
+  serverCompletedLessons?: Record<string, { bestScore: number }>;
 }
 
 const lessonIconByType: Record<string, typeof BookOpen> = {
@@ -38,7 +43,29 @@ const lessonLabelByType: Record<string, string> = {
   phrases: "Fraza reale",
 };
 
-export function UnitPathMap({ level, activeUnitLessons }: UnitPathMapProps) {
+export function UnitPathMap({
+  level,
+  activeUnitLessons,
+  isAuthenticated = false,
+  serverCompletedLessons = {},
+}: UnitPathMapProps) {
+  const guestState = useGuestState();
+  const completedMap = isAuthenticated
+    ? serverCompletedLessons
+    : guestState.completedLessons;
+
+  const completedCountInUnit1 = activeUnitLessons.filter((l) =>
+    Boolean(completedMap[l.id])
+  ).length;
+  const unit1Done =
+    activeUnitLessons.length > 0 &&
+    completedCountInUnit1 === activeUnitLessons.length;
+  const completedUnitsCount = unit1Done ? 1 : 0;
+  const levelProgressPercent = Math.max(
+    4,
+    Math.round((completedCountInUnit1 / (level.units.length * 3)) * 100)
+  );
+
   return (
     <div className="space-y-6">
       {/* Level Banner */}
@@ -58,9 +85,11 @@ export function UnitPathMap({ level, activeUnitLessons }: UnitPathMapProps) {
         <CardContent className="space-y-2">
           <div className="flex justify-between text-xs text-muted-foreground">
             <span>Progresi i nivelit</span>
-            <span className="font-semibold text-foreground">0 / {level.units.length} njësi</span>
+            <span className="font-semibold text-foreground">
+              {completedUnitsCount} / {level.units.length} njësi
+            </span>
           </div>
-          <Progress value={4} className="h-2" />
+          <Progress value={levelProgressPercent} className="h-2" />
         </CardContent>
       </Card>
 
@@ -107,7 +136,12 @@ export function UnitPathMap({ level, activeUnitLessons }: UnitPathMapProps) {
                         isActive ? "text-emerald-400" : "text-muted-foreground"
                       )}
                     >
-                      Njësia {unit.order} • {isActive ? "E hapur" : "E mbyllur"}
+                      Njësia {unit.order} •{" "}
+                      {isActive
+                        ? unit1Done
+                          ? "Përfunduar"
+                          : "E hapur"
+                        : "E mbyllur"}
                     </span>
                     {!isActive && (
                       <Lock className="h-4 w-4 text-muted-foreground shrink-0" />
@@ -128,60 +162,91 @@ export function UnitPathMap({ level, activeUnitLessons }: UnitPathMapProps) {
                         lessonIconByType[lesson.type] ?? CheckCircle2;
                       const typeLabel =
                         lessonLabelByType[lesson.type] ?? lesson.type;
-                      const firstLesson = lessonIdx === 0;
+
+                      const completion = completedMap[lesson.id];
+                      const isCompleted = Boolean(completion);
+                      const prevLesson =
+                        lessonIdx > 0
+                          ? activeUnitLessons[lessonIdx - 1]
+                          : null;
+                      const isUnlocked =
+                        lessonIdx === 0 ||
+                        Boolean(prevLesson && completedMap[prevLesson.id]);
+                      const isCurrent = isUnlocked && !isCompleted;
 
                       return (
                         <div
                           key={lesson.id}
                           className={cn(
                             "flex items-center justify-between gap-3 rounded-xl border p-3",
-                            firstLesson
-                              ? "border-emerald-500/40 bg-emerald-500/10"
-                              : "border-border/60 bg-background/50"
+                            isCurrent &&
+                              "border-emerald-500/40 bg-emerald-500/10",
+                            isCompleted &&
+                              "border-emerald-500/30 bg-emerald-950/20",
+                            !isUnlocked &&
+                              "border-border/60 bg-background/50 opacity-75"
                           )}
                         >
                           <div className="flex items-center gap-3 min-w-0">
                             <div
                               className={cn(
                                 "flex h-9 w-9 shrink-0 items-center justify-center rounded-lg",
-                                firstLesson
-                                  ? "bg-emerald-500 text-zinc-950"
-                                  : "bg-muted text-muted-foreground"
+                                isCurrent && "bg-emerald-500 text-zinc-950",
+                                isCompleted &&
+                                  "bg-emerald-500/20 text-emerald-400",
+                                !isUnlocked && "bg-muted text-muted-foreground"
                               )}
                             >
-                              <LessonIcon className="h-4 w-4" />
+                              {isCompleted ? (
+                                <CheckCircle2 className="h-4 w-4" />
+                              ) : (
+                                <LessonIcon className="h-4 w-4" />
+                              )}
                             </div>
                             <div className="min-w-0">
-                              <p className="truncate text-sm font-semibold">
+                              <p className="text-sm font-semibold leading-snug">
                                 {lesson.titleSq}
                               </p>
-                              <p className="text-xs text-muted-foreground">
+                              <p className="text-xs text-muted-foreground mt-0.5">
                                 {typeLabel} • {lesson.estMinutes} min • +
                                 {lesson.xp} XP
+                                {completion &&
+                                  ` • ${Math.round(completion.bestScore * 100)}%`}
                               </p>
                             </div>
                           </div>
 
-                          <Button
-                            size="sm"
-                            variant={firstLesson ? "default" : "outline"}
-                            className={cn(
-                              "shrink-0 font-semibold",
-                              firstLesson &&
-                                "bg-emerald-500 text-zinc-950 hover:bg-emerald-400"
-                            )}
-                            disabled={!firstLesson}
-                            title="Lesson Player hapet në Fazën 1"
-                          >
-                            {firstLesson ? (
-                              <>
-                                <Play className="mr-1 h-3.5 w-3.5 fill-current" />
-                                Fillo
-                              </>
-                            ) : (
-                              "Së shpejti"
-                            )}
-                          </Button>
+                          {isUnlocked ? (
+                            <Link
+                              href={`/lesson/${lesson.id}`}
+                              className={cn(
+                                buttonVariants({
+                                  size: "sm",
+                                  variant: isCompleted ? "outline" : "default",
+                                }),
+                                "shrink-0 font-semibold",
+                                isCurrent &&
+                                  "bg-emerald-500 text-zinc-950 hover:bg-emerald-400"
+                              )}
+                            >
+                              {isCompleted ? (
+                                <>
+                                  <RotateCcw className="mr-1 h-3.5 w-3.5" />
+                                  Përsërit
+                                </>
+                              ) : (
+                                <>
+                                  <Play className="mr-1 h-3.5 w-3.5 fill-current" />
+                                  Fillo
+                                </>
+                              )}
+                            </Link>
+                          ) : (
+                            <span className="inline-flex items-center gap-1 rounded-lg border border-border/60 px-2.5 py-1.5 text-xs font-medium text-muted-foreground shrink-0">
+                              <Lock className="h-3 w-3" />
+                              Mbyllur
+                            </span>
+                          )}
                         </div>
                       );
                     })}

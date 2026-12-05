@@ -60,6 +60,15 @@ export default function LandingPage() {
           </div>
           <div className="flex items-center gap-2">
             <Link
+              href="/login"
+              className={cn(
+                buttonVariants({ variant: "ghost", size: "sm" }),
+                "font-semibold"
+              )}
+            >
+              Hyr
+            </Link>
+            <Link
               href="/learn"
               className={cn(
                 buttonVariants({ size: "sm" }),

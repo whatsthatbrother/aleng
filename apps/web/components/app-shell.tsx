@@ -2,8 +2,28 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Flame, Map, Mic, RotateCcw, Sparkles, User } from "lucide-react";
+import {
+  Flame,
+  LogIn,
+  LogOut,
+  Map,
+  Mic,
+  RotateCcw,
+  Sparkles,
+  User,
+} from "lucide-react";
+import { useGuestState } from "@/lib/progress/guest-store";
+import { signOutAction } from "@/features/auth/actions";
+import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+
+export interface AppShellUser {
+  id: string;
+  displayName: string;
+  dailyGoalXp: number;
+  totalXp: number;
+  streakCurrent: number;
+}
 
 const navItems = [
   { href: "/learn", label: "Mëso", icon: Map },
@@ -12,8 +32,23 @@ const navItems = [
   { href: "/profile", label: "Profili", icon: User },
 ] as const;
 
-export function AppShell({ children }: { children: React.ReactNode }) {
+export function AppShell({
+  children,
+  initialUser = null,
+}: {
+  children: React.ReactNode;
+  initialUser?: AppShellUser | null;
+}) {
   const pathname = usePathname();
+  const guest = useGuestState();
+
+  const totalXp = initialUser ? initialUser.totalXp : guest.totalXp;
+  const streakCurrent = initialUser
+    ? initialUser.streakCurrent
+    : guest.streak.current;
+  const dailyGoalXp = initialUser
+    ? initialUser.dailyGoalXp
+    : guest.dailyGoalXp;
 
   return (
     <div className="min-h-screen flex flex-col md:flex-row bg-background text-foreground">
@@ -38,7 +73,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <nav className="flex-1 space-y-1.5 p-4" aria-label="Navigimi kryesor">
           {navItems.map((item) => {
             const Icon = item.icon;
-            const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
+            const active =
+              pathname === item.href || pathname.startsWith(`${item.href}/`);
             return (
               <Link
                 key={item.href}
@@ -57,22 +93,50 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           })}
         </nav>
 
-        <div className="p-4 border-t border-border/60">
+        <div className="p-4 border-t border-border/60 space-y-3">
           <div className="rounded-xl border border-border/70 bg-background/60 p-3 space-y-2">
             <div className="flex items-center justify-between text-xs">
               <span className="inline-flex items-center gap-1.5 text-amber-400 font-semibold">
                 <Flame className="h-4 w-4" />
-                0 ditë streak
+                {streakCurrent} ditë streak
               </span>
               <span className="inline-flex items-center gap-1 text-emerald-400 font-semibold">
                 <Sparkles className="h-3.5 w-3.5" />
-                0 XP
+                {totalXp} XP
               </span>
             </div>
             <p className="text-[11px] text-muted-foreground">
-              Qëllimi ditor: 20 XP
+              Qëllimi ditor: {dailyGoalXp} XP
             </p>
           </div>
+
+          {initialUser ? (
+            <div className="flex items-center justify-between gap-2 px-1">
+              <span className="truncate text-xs font-semibold text-foreground">
+                {initialUser.displayName}
+              </span>
+              <form action={signOutAction}>
+                <button
+                  type="submit"
+                  className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground hover:text-foreground"
+                >
+                  <LogOut className="h-3.5 w-3.5" />
+                  Dil
+                </button>
+              </form>
+            </div>
+          ) : (
+            <Link
+              href="/login"
+              className={cn(
+                buttonVariants({ variant: "outline", size: "sm" }),
+                "w-full justify-center gap-1.5 font-semibold"
+              )}
+            >
+              <LogIn className="h-3.5 w-3.5" />
+              Hyr / Regjistrohu
+            </Link>
+          )}
         </div>
       </aside>
 
@@ -87,13 +151,24 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <span className="font-bold tracking-tight">AlEng</span>
           </Link>
 
-          <div className="flex items-center gap-3 text-xs font-semibold">
+          <div className="flex items-center gap-2 text-xs font-semibold">
             <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/10 px-2.5 py-1 text-amber-400">
-              <Flame className="h-3.5 w-3.5" />0
+              <Flame className="h-3.5 w-3.5" />
+              {streakCurrent}
             </span>
             <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2.5 py-1 text-emerald-400">
-              <Sparkles className="h-3.5 w-3.5" />0 XP
+              <Sparkles className="h-3.5 w-3.5" />
+              {totalXp} XP
             </span>
+            {!initialUser && (
+              <Link
+                href="/login"
+                className="inline-flex items-center gap-1 rounded-full border border-border/70 px-2.5 py-1 text-foreground hover:border-emerald-500/50"
+              >
+                <LogIn className="h-3 w-3" />
+                Hyr
+              </Link>
+            )}
           </div>
         </header>
 
@@ -110,7 +185,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <div className="grid grid-cols-4 h-16">
           {navItems.map((item) => {
             const Icon = item.icon;
-            const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
+            const active =
+              pathname === item.href || pathname.startsWith(`${item.href}/`);
             return (
               <Link
                 key={item.href}
