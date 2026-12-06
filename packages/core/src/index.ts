@@ -8,3 +8,4 @@ export * from "./exam";
 export * from "./leagues";
 export * from "./achievements";
 export * from "./graders/index";
+export * from "./interactive-drills";

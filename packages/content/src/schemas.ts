@@ -680,3 +680,45 @@ export const studyGuideSchema = z.object({
   alengTipSq: z.string().min(1),
 });
 export type StudyGuideEntry = z.infer<typeof studyGuideSchema>;
+
+export const dictationItemSchema = z.object({
+  id: z.string().min(1),
+  cefr: cefrEnum,
+  topicSq: z.string().min(1),
+  sentenceEn: z.string().min(1),
+  translationSq: z.string().min(1),
+  hintSq: z.string().min(1),
+  xp: z.number().int().min(10).max(40).default(15),
+});
+export type DictationItem = z.infer<typeof dictationItemSchema>;
+
+export const numberListeningItemSchema = z.object({
+  id: z.string().min(1),
+  category: z.enum(["time", "date", "price", "phone", "quantity"]),
+  cefr: cefrEnum,
+  contextSq: z.string().min(1),
+  spokenEn: z.string().min(1),
+  promptSq: z.string().min(1),
+  acceptedAnswers: z.array(z.string().min(1)).min(1),
+  displayAnswer: z.string().min(1),
+  translationSq: z.string().min(1),
+});
+export type NumberListeningItem = z.infer<typeof numberListeningItemSchema>;
+
+export const shadowingLineSchema = z.object({
+  id: z.string().min(1),
+  textEn: z.string().min(1),
+  translationSq: z.string().min(1),
+  stressGuideEn: z.string().min(1),
+});
+
+export const shadowingClipSchema = z.object({
+  id: z.string().min(1),
+  cefr: cefrEnum,
+  titleSq: z.string().min(1),
+  situationSq: z.string().min(1),
+  focusSq: z.string().min(1),
+  lines: z.array(shadowingLineSchema).min(3),
+  xp: z.number().int().min(15).max(40).default(20),
+});
+export type ShadowingClip = z.infer<typeof shadowingClipSchema>;

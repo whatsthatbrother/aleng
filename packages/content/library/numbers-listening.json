@@ -1,0 +1,676 @@
+[
+  {
+    "id": "num-001",
+    "category": "time",
+    "cefr": "A1",
+    "contextSq": "Orari i trenit",
+    "spokenEn": "The express train to London leaves at seven forty-five.",
+    "promptSq": "Shkruaj orën e nisjes (p.sh. 7:45):",
+    "acceptedAnswers": [
+      "7:45",
+      "07:45"
+    ],
+    "displayAnswer": "7:45",
+    "translationSq": "Treni ekspres për në Londër niset në shtatë e dyzet e pesë."
+  },
+  {
+    "id": "num-002",
+    "category": "time",
+    "cefr": "A1",
+    "contextSq": "Takimi i mëngjesit",
+    "spokenEn": "Our daily team standup begins at nine fifteen sharp.",
+    "promptSq": "Shkruaj orën e takimit:",
+    "acceptedAnswers": [
+      "9:15",
+      "09:15"
+    ],
+    "displayAnswer": "9:15",
+    "translationSq": "Takimi ynë ditor i ekipit fillon në nëntë e pesëmbëdhjetë fiks."
+  },
+  {
+    "id": "num-003",
+    "category": "time",
+    "cefr": "A1",
+    "contextSq": "Hapja e muzeut",
+    "spokenEn": "The city museum opens at ten thirty on Sundays.",
+    "promptSq": "Shkruaj orën kur hapet muzeu:",
+    "acceptedAnswers": [
+      "10:30"
+    ],
+    "displayAnswer": "10:30",
+    "translationSq": "Muzeu i qytetit hapet në dhjetë e gjysmë të dielave."
+  },
+  {
+    "id": "num-004",
+    "category": "time",
+    "cefr": "A2",
+    "contextSq": "Fluturimi",
+    "spokenEn": "Boarding closes at a quarter to six in the afternoon.",
+    "promptSq": "Shkruaj orën (në shifra, p.sh. 5:45):",
+    "acceptedAnswers": [
+      "5:45",
+      "17:45",
+      "05:45"
+    ],
+    "displayAnswer": "5:45 (17:45)",
+    "translationSq": "Imbarkimi mbyllet në gjashtë pa një çerek pasdite."
+  },
+  {
+    "id": "num-005",
+    "category": "time",
+    "cefr": "A2",
+    "contextSq": "Klinika",
+    "spokenEn": "Your dental appointment is confirmed for half past eleven.",
+    "promptSq": "Shkruaj orën e takimit:",
+    "acceptedAnswers": [
+      "11:30"
+    ],
+    "displayAnswer": "11:30",
+    "translationSq": "Takimi juaj te dentisti është konfirmuar për njëmbëdhjetë e gjysmë."
+  },
+  {
+    "id": "num-006",
+    "category": "time",
+    "cefr": "A2",
+    "contextSq": "Darka me miqtë",
+    "spokenEn": "Let's reserve a table for eight twenty tonight.",
+    "promptSq": "Shkruaj orën e rezervimit:",
+    "acceptedAnswers": [
+      "8:20",
+      "20:20",
+      "08:20"
+    ],
+    "displayAnswer": "8:20 (20:20)",
+    "translationSq": "Le të rezervojmë një tavolinë për tetë e njëzet sonte."
+  },
+  {
+    "id": "num-007",
+    "category": "time",
+    "cefr": "B1",
+    "contextSq": "Kontrolli i sistemit",
+    "spokenEn": "The backup window runs from two oh five to two fifty AM.",
+    "promptSq": "Shkruaj orën kur FILLON backup-i:",
+    "acceptedAnswers": [
+      "2:05",
+      "02:05"
+    ],
+    "displayAnswer": "2:05 AM",
+    "translationSq": "Dritarja e kopjes rezervë punon nga ora 2:05 deri në 2:50 të mëngjesit."
+  },
+  {
+    "id": "num-008",
+    "category": "time",
+    "cefr": "B1",
+    "contextSq": "Konferenca",
+    "spokenEn": "The keynote speaker starts at four twelve PM.",
+    "promptSq": "Shkruaj orën e fjalimit kryesor:",
+    "acceptedAnswers": [
+      "4:12",
+      "16:12",
+      "04:12"
+    ],
+    "displayAnswer": "4:12 PM",
+    "translationSq": "Folësi kryesor fillon në katër e dymbëdhjetë pasdite."
+  },
+  {
+    "id": "num-009",
+    "category": "time",
+    "cefr": "B1",
+    "contextSq": "Tren i natës",
+    "spokenEn": "The last bus departs at eleven fifty-five.",
+    "promptSq": "Shkruaj orën e autobusit të fundit:",
+    "acceptedAnswers": [
+      "11:55",
+      "23:55"
+    ],
+    "displayAnswer": "11:55 (23:55)",
+    "translationSq": "Autobusi i fundit niset në njëmbëdhjetë e pesëdhjetë e pesë."
+  },
+  {
+    "id": "num-010",
+    "category": "time",
+    "cefr": "B2",
+    "contextSq": "Transmetimi live",
+    "spokenEn": "Our live webinar starts in the studio at six oh eight.",
+    "promptSq": "Shkruaj orën e saktë:",
+    "acceptedAnswers": [
+      "6:08",
+      "06:08",
+      "18:08"
+    ],
+    "displayAnswer": "6:08",
+    "translationSq": "Webinari ynë drejtpërdrejt nis në studio në gjashtë e tetë minuta."
+  },
+  {
+    "id": "num-011",
+    "category": "date",
+    "cefr": "A1",
+    "contextSq": "Datëlindja",
+    "spokenEn": "My sister was born in nineteen ninety-eight.",
+    "promptSq": "Shkruaj vitin e lindjes:",
+    "acceptedAnswers": [
+      "1998"
+    ],
+    "displayAnswer": "1998",
+    "translationSq": "Motra ime ka lindur në vitin 1998."
+  },
+  {
+    "id": "num-012",
+    "category": "date",
+    "cefr": "A2",
+    "contextSq": "Afati i projektit",
+    "spokenEn": "Please submit the final essay by May fifteenth.",
+    "promptSq": "Shkruaj datën (p.sh. May 15 ose 15/05):",
+    "acceptedAnswers": [
+      "may 15",
+      "may 15th",
+      "15 may",
+      "15/05",
+      "05/15"
+    ],
+    "displayAnswer": "May 15",
+    "translationSq": "Të lutem dorëzo esenë finale deri më 15 maj."
+  },
+  {
+    "id": "num-013",
+    "category": "date",
+    "cefr": "A2",
+    "contextSq": "Rezervimi i hotelit",
+    "spokenEn": "We booked two rooms starting on October twenty-third.",
+    "promptSq": "Shkruaj ditën dhe muajin:",
+    "acceptedAnswers": [
+      "october 23",
+      "october 23rd",
+      "23 october",
+      "23/10",
+      "10/23"
+    ],
+    "displayAnswer": "October 23",
+    "translationSq": "Rezervuam dy dhoma duke filluar nga 23 tetori."
+  },
+  {
+    "id": "num-014",
+    "category": "date",
+    "cefr": "B1",
+    "contextSq": "Kontrata",
+    "spokenEn": "The new office lease begins on January first, twenty twenty-seven.",
+    "promptSq": "Shkruaj vitin e fillimit:",
+    "acceptedAnswers": [
+      "2027"
+    ],
+    "displayAnswer": "2027",
+    "translationSq": "Qiraja e re e zyrës fillon më 1 janar 2027."
+  },
+  {
+    "id": "num-015",
+    "category": "date",
+    "cefr": "B1",
+    "contextSq": "Ngjarje historike",
+    "spokenEn": "The library building first opened in eighteen seventy-four.",
+    "promptSq": "Shkruaj vitin:",
+    "acceptedAnswers": [
+      "1874"
+    ],
+    "displayAnswer": "1874",
+    "translationSq": "Ndërtesa e bibliotekës u hap për herë të parë më 1874."
+  },
+  {
+    "id": "num-016",
+    "category": "date",
+    "cefr": "B1",
+    "contextSq": "Provimi zyrtar",
+    "spokenEn": "Registration closes on September twelfth at noon.",
+    "promptSq": "Shkruaj muajin dhe ditën:",
+    "acceptedAnswers": [
+      "september 12",
+      "september 12th",
+      "12 september",
+      "12/09",
+      "09/12"
+    ],
+    "displayAnswer": "September 12",
+    "translationSq": "Regjistrimi mbyllet më 12 shtator në mesditë."
+  },
+  {
+    "id": "num-017",
+    "category": "date",
+    "cefr": "B2",
+    "contextSq": "Përmbledhja financiare",
+    "spokenEn": "Quarterly results will be announced on November thirtieth.",
+    "promptSq": "Shkruaj datën (p.sh. Nov 30 ose November 30):",
+    "acceptedAnswers": [
+      "november 30",
+      "november 30th",
+      "nov 30",
+      "30 november",
+      "30/11",
+      "11/30"
+    ],
+    "displayAnswer": "November 30",
+    "translationSq": "Rezultatet tremujore do të shpallen më 30 nëntor."
+  },
+  {
+    "id": "num-018",
+    "category": "date",
+    "cefr": "B2",
+    "contextSq": "Garancia",
+    "spokenEn": "The extended warranty expires on July twenty-ninth.",
+    "promptSq": "Shkruaj datën:",
+    "acceptedAnswers": [
+      "july 29",
+      "july 29th",
+      "29 july",
+      "29/07",
+      "07/29"
+    ],
+    "displayAnswer": "July 29",
+    "translationSq": "Garancia e zgjatur skadon më 29 korrik."
+  },
+  {
+    "id": "num-019",
+    "category": "date",
+    "cefr": "C1",
+    "contextSq": "Arkiva",
+    "spokenEn": "These letters were written back in nineteen oh-four.",
+    "promptSq": "Shkruaj vitin e saktë:",
+    "acceptedAnswers": [
+      "1904"
+    ],
+    "displayAnswer": "1904",
+    "translationSq": "Këto letra janë shkruar qysh në vitin 1904."
+  },
+  {
+    "id": "num-020",
+    "category": "price",
+    "cefr": "A1",
+    "contextSq": "Kafeneja",
+    "spokenEn": "That comes to four dollars and fifty cents, please.",
+    "promptSq": "Shkruaj çmimin (p.sh. 4.50):",
+    "acceptedAnswers": [
+      "4.50",
+      "4.5",
+      "$4.50"
+    ],
+    "displayAnswer": "$4.50",
+    "translationSq": "Kjo kushton katër dollarë e pesëdhjetë cent, ju lutem."
+  },
+  {
+    "id": "num-021",
+    "category": "price",
+    "cefr": "A1",
+    "contextSq": "Libraria",
+    "spokenEn": "This pocket dictionary is only twelve euros.",
+    "promptSq": "Shkruaj çmimin:",
+    "acceptedAnswers": [
+      "12",
+      "12.00",
+      "€12"
+    ],
+    "displayAnswer": "€12",
+    "translationSq": "Ky fjalor xhepi kushton vetëm dymbëdhjetë euro."
+  },
+  {
+    "id": "num-022",
+    "category": "price",
+    "cefr": "A2",
+    "contextSq": "Bileta e trenit",
+    "spokenEn": "A round-trip ticket costs thirty-eight pounds and ninety pence.",
+    "promptSq": "Shkruaj çmimin (p.sh. 38.90):",
+    "acceptedAnswers": [
+      "38.90",
+      "38.9",
+      "£38.90"
+    ],
+    "displayAnswer": "£38.90",
+    "translationSq": "Bileta vajtje-ardhje kushton tridhjetë e tetë paund e nëntëdhjetë pens."
+  },
+  {
+    "id": "num-023",
+    "category": "price",
+    "cefr": "A2",
+    "contextSq": "Dyqani ushqimor",
+    "spokenEn": "Your total for the groceries is sixty-four dollars and twenty-five cents.",
+    "promptSq": "Shkruaj totalin:",
+    "acceptedAnswers": [
+      "64.25",
+      "$64.25"
+    ],
+    "displayAnswer": "$64.25",
+    "translationSq": "Totali juaj për ushqimet është gjashtëdhjetë e katër dollarë e njëzet e pesë cent."
+  },
+  {
+    "id": "num-024",
+    "category": "price",
+    "cefr": "B1",
+    "contextSq": "Abonimi vjetor",
+    "spokenEn": "With the student discount, the annual plan is ninety-nine dollars.",
+    "promptSq": "Shkruaj shumën:",
+    "acceptedAnswers": [
+      "99",
+      "99.00",
+      "$99"
+    ],
+    "displayAnswer": "$99",
+    "translationSq": "Me zbritjen studentore, plani vjetor është nëntëdhjetë e nëntë dollarë."
+  },
+  {
+    "id": "num-025",
+    "category": "price",
+    "cefr": "B1",
+    "contextSq": "Fatura e shërbimit",
+    "spokenEn": "The repair invoice came to two hundred and fifteen euros.",
+    "promptSq": "Shkruaj shumën e faturës:",
+    "acceptedAnswers": [
+      "215",
+      "215.00",
+      "€215"
+    ],
+    "displayAnswer": "€215",
+    "translationSq": "Fatura e riparimit doli dyqind e pesëmbëdhjetë euro."
+  },
+  {
+    "id": "num-026",
+    "category": "price",
+    "cefr": "B1",
+    "contextSq": "Këmbim valutor",
+    "spokenEn": "Currently, one hundred dollars equals about ninety-two euros and forty cents.",
+    "promptSq": "Shkruaj shumën në euro (p.sh. 92.40):",
+    "acceptedAnswers": [
+      "92.40",
+      "92.4",
+      "€92.40"
+    ],
+    "displayAnswer": "€92.40",
+    "translationSq": "Aktualisht, njëqind dollarë barazohen me rreth nëntëdhjetë e dy euro e dyzet cent."
+  },
+  {
+    "id": "num-027",
+    "category": "price",
+    "cefr": "B2",
+    "contextSq": "Qiraja e apartamentit",
+    "spokenEn": "Monthly rent plus utilities averages seven hundred and eighty-five euros.",
+    "promptSq": "Shkruaj shumën:",
+    "acceptedAnswers": [
+      "785",
+      "€785"
+    ],
+    "displayAnswer": "€785",
+    "translationSq": "Qiraja mujore bashkë me faturat shkon mesatarisht shtatëqind e tetëdhjetë e pesë euro."
+  },
+  {
+    "id": "num-028",
+    "category": "price",
+    "cefr": "B2",
+    "contextSq": "Bileta avioni",
+    "spokenEn": "They found a direct flight for four hundred and nineteen dollars.",
+    "promptSq": "Shkruaj çmimin e biletës:",
+    "acceptedAnswers": [
+      "419",
+      "$419"
+    ],
+    "displayAnswer": "$419",
+    "translationSq": "Ata gjetën një fluturim direkt për katërqind e nëntëmbëdhjetë dollarë."
+  },
+  {
+    "id": "num-029",
+    "category": "price",
+    "cefr": "C1",
+    "contextSq": "Buxheti i projektit",
+    "spokenEn": "We approved an initial budget of fifteen thousand four hundred dollars.",
+    "promptSq": "Shkruaj buxhetin (shifra, p.sh. 15400):",
+    "acceptedAnswers": [
+      "15400",
+      "$15400"
+    ],
+    "displayAnswer": "$15,400",
+    "translationSq": "Miratuam një buxhet fillestar prej pesëmbëdhjetë mijë e katërqind dollarësh."
+  },
+  {
+    "id": "num-030",
+    "category": "phone",
+    "cefr": "A1",
+    "contextSq": "Recepsioni",
+    "spokenEn": "Please call our desk at five five five, zero one four two.",
+    "promptSq": "Shkruaj numrin e telefonit (7 shifra):",
+    "acceptedAnswers": [
+      "5550142"
+    ],
+    "displayAnswer": "555-0142",
+    "translationSq": "Të lutem telefono recepsionin te 555-0142."
+  },
+  {
+    "id": "num-031",
+    "category": "phone",
+    "cefr": "A2",
+    "contextSq": "Shërbimi i klientit",
+    "spokenEn": "Reach support at eight hundred, four two six, double-three nine zero.",
+    "promptSq": "Shkruaj numrin e plotë (10 shifra):",
+    "acceptedAnswers": [
+      "8004263390"
+    ],
+    "displayAnswer": "800-426-3390",
+    "translationSq": "Kontakto mbështetjen te 800-426-3390."
+  },
+  {
+    "id": "num-032",
+    "category": "phone",
+    "cefr": "A2",
+    "contextSq": "Klinika mjekësore",
+    "spokenEn": "Our reception number is two one two, seven eight five, zero nine one four.",
+    "promptSq": "Shkruaj numrin (10 shifra):",
+    "acceptedAnswers": [
+      "2127850914"
+    ],
+    "displayAnswer": "212-785-0914",
+    "translationSq": "Numri ynë i recepsionit është 212-785-0914."
+  },
+  {
+    "id": "num-033",
+    "category": "phone",
+    "cefr": "B1",
+    "contextSq": "Shërbimi postar",
+    "spokenEn": "Your package pickup code is nine four eight, two seven one.",
+    "promptSq": "Shkruaj kodin 6-shifror:",
+    "acceptedAnswers": [
+      "948271"
+    ],
+    "displayAnswer": "948-271",
+    "translationSq": "Kodi juaj i marrjes së pakos është 948-271."
+  },
+  {
+    "id": "num-034",
+    "category": "phone",
+    "cefr": "B1",
+    "contextSq": "Zyra në Londër",
+    "spokenEn": "Dial zero two zero, seven nine four six, zero eight two one.",
+    "promptSq": "Shkruaj numrin (11 shifra me 0 në fillim):",
+    "acceptedAnswers": [
+      "02079460821"
+    ],
+    "displayAnswer": "020 7946 0821",
+    "translationSq": "Formo numrin 020 7946 0821."
+  },
+  {
+    "id": "num-035",
+    "category": "phone",
+    "cefr": "B1",
+    "contextSq": "Kontakti i kolegut",
+    "spokenEn": "Text me on six four six, three nine zero, double-five one eight.",
+    "promptSq": "Shkruaj numrin (10 shifra):",
+    "acceptedAnswers": [
+      "6463905518"
+    ],
+    "displayAnswer": "646-390-5518",
+    "translationSq": "Më shkruaj mesazh te 646-390-5518."
+  },
+  {
+    "id": "num-036",
+    "category": "phone",
+    "cefr": "B2",
+    "contextSq": "Rezervimi",
+    "spokenEn": "Quote reference number seven three oh, six one nine, four four.",
+    "promptSq": "Shkruaj numrin e referencës (8 shifra):",
+    "acceptedAnswers": [
+      "73061944"
+    ],
+    "displayAnswer": "7306-1944",
+    "translationSq": "Përmend numrin e referencës 7306-1944."
+  },
+  {
+    "id": "num-037",
+    "category": "phone",
+    "cefr": "B2",
+    "contextSq": "Linja emergjente",
+    "spokenEn": "Night maintenance can be reached at three one two, eight five zero, seven six two three.",
+    "promptSq": "Shkruaj numrin (10 shifra):",
+    "acceptedAnswers": [
+      "3128507623"
+    ],
+    "displayAnswer": "312-850-7623",
+    "translationSq": "Mirëmbajtja e natës mund të kontaktohet te 312-850-7623."
+  },
+  {
+    "id": "num-038",
+    "category": "phone",
+    "cefr": "C1",
+    "contextSq": "Zyra ndërkombëtare",
+    "spokenEn": "Our Dublin desk extension is double-four, nine eight seven, three two one.",
+    "promptSq": "Shkruaj numrin (8 shifra):",
+    "acceptedAnswers": [
+      "44987321"
+    ],
+    "displayAnswer": "4498-7321",
+    "translationSq": "Shtesa e zyrës sonë në Dublin është 4498-7321."
+  },
+  {
+    "id": "num-039",
+    "category": "quantity",
+    "cefr": "A1",
+    "contextSq": "Klasa e kursit",
+    "spokenEn": "There are twenty-four students in our morning group.",
+    "promptSq": "Shkruaj numrin e studentëve:",
+    "acceptedAnswers": [
+      "24"
+    ],
+    "displayAnswer": "24",
+    "translationSq": "Ka njëzet e katër studentë në grupin tonë të mëngjesit."
+  },
+  {
+    "id": "num-040",
+    "category": "quantity",
+    "cefr": "A1",
+    "contextSq": "Udhëtimi me makinë",
+    "spokenEn": "The coastal city is about one hundred and sixty kilometers away.",
+    "promptSq": "Shkruaj distancën (numër):",
+    "acceptedAnswers": [
+      "160"
+    ],
+    "displayAnswer": "160 km",
+    "translationSq": "Qyteti bregdetar është rreth 160 kilometra larg."
+  },
+  {
+    "id": "num-041",
+    "category": "quantity",
+    "cefr": "A2",
+    "contextSq": "Leximi",
+    "spokenEn": "This graded novel has one hundred and forty-eight pages.",
+    "promptSq": "Shkruaj numrin e faqeve:",
+    "acceptedAnswers": [
+      "148"
+    ],
+    "displayAnswer": "148",
+    "translationSq": "Ky roman i graduar ka njëqind e dyzet e tetë faqe."
+  },
+  {
+    "id": "num-042",
+    "category": "quantity",
+    "cefr": "A2",
+    "contextSq": "Receta",
+    "spokenEn": "Bake the potatoes for thirty-five minutes at two hundred degrees.",
+    "promptSq": "Shkruaj minutat e pjekjes:",
+    "acceptedAnswers": [
+      "35"
+    ],
+    "displayAnswer": "35",
+    "translationSq": "Piqi patatet për tridhjetë e pesë minuta në dyqind gradë."
+  },
+  {
+    "id": "num-043",
+    "category": "quantity",
+    "cefr": "B1",
+    "contextSq": "Biblioteka",
+    "spokenEn": "Our expanded vocabulary list now includes one thousand and thirty words.",
+    "promptSq": "Shkruaj numrin e fjalëve:",
+    "acceptedAnswers": [
+      "1030"
+    ],
+    "displayAnswer": "1,030",
+    "translationSq": "Lista jonë e zgjeruar e fjalorit tani përfshin 1,030 fjalë."
+  },
+  {
+    "id": "num-044",
+    "category": "quantity",
+    "cefr": "B1",
+    "contextSq": "Pjesëmarrja",
+    "spokenEn": "Over three thousand four hundred runners finished the marathon.",
+    "promptSq": "Shkruaj numrin e vrapuesve:",
+    "acceptedAnswers": [
+      "3400"
+    ],
+    "displayAnswer": "3,400",
+    "translationSq": "Mbi tre mijë e katërqind vrapues e përfunduan maratonën."
+  },
+  {
+    "id": "num-045",
+    "category": "quantity",
+    "cefr": "B1",
+    "contextSq": "Ngarkesa",
+    "spokenEn": "The checked suitcase must weigh under twenty-three kilograms.",
+    "promptSq": "Shkruaj peshën maksimale (numër):",
+    "acceptedAnswers": [
+      "23"
+    ],
+    "displayAnswer": "23 kg",
+    "translationSq": "Valixhja e dorëzuar duhet të peshojë nën njëzet e tre kilogramë."
+  },
+  {
+    "id": "num-046",
+    "category": "quantity",
+    "cefr": "B2",
+    "contextSq": "Anketimi",
+    "spokenEn": "Sixty-eight percent of learners prefer short daily listening sessions.",
+    "promptSq": "Shkruaj përqindjen (p.sh. 68 ose 68%):",
+    "acceptedAnswers": [
+      "68",
+      "68%"
+    ],
+    "displayAnswer": "68%",
+    "translationSq": "Gjashtëdhjetë e tetë për qind e nxënësve preferojnë seanca të shkurtra dëgjimi."
+  },
+  {
+    "id": "num-047",
+    "category": "quantity",
+    "cefr": "B2",
+    "contextSq": "Serveri",
+    "spokenEn": "The API processed twelve thousand eight hundred requests per minute.",
+    "promptSq": "Shkruaj numrin e kërkesave:",
+    "acceptedAnswers": [
+      "12800"
+    ],
+    "displayAnswer": "12,800",
+    "translationSq": "API-ja përpunoi dymbëdhjetë mijë e tetëqind kërkesa në minutë."
+  },
+  {
+    "id": "num-048",
+    "category": "quantity",
+    "cefr": "C1",
+    "contextSq": "Raporti demografik",
+    "spokenEn": "Roughly two million six hundred thousand visitors arrived this summer.",
+    "promptSq": "Shkruaj numrin e plotë (p.sh. 2600000):",
+    "acceptedAnswers": [
+      "2600000"
+    ],
+    "displayAnswer": "2,600,000",
+    "translationSq": "Rreth dy milionë e gjashtëqind mijë vizitorë mbërritën këtë verë."
+  }
+]

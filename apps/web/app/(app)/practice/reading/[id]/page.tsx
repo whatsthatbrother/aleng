@@ -21,6 +21,7 @@ export default async function ReadingPracticePage({
   let isAuthenticated = false;
   let initialAccent: AccentPref | undefined;
   const serverSavedSrsIds: string[] = [];
+  const serverSavedPhraseIds: string[] = [];
 
   const supabase = await createServerSupabaseClient();
   if (supabase) {
@@ -36,16 +37,19 @@ export default async function ReadingPracticePage({
           .maybeSingle(),
         supabase
           .from("srs_cards")
-          .select("item_id")
-          .eq("user_id", userId)
-          .eq("item_type", "vocab"),
+          .select("item_type, item_id")
+          .eq("user_id", userId),
       ]);
 
       if (profile?.accent_pref === "US" || profile?.accent_pref === "UK") {
         initialAccent = profile.accent_pref;
       }
       for (const c of cards ?? []) {
-        serverSavedSrsIds.push(c.item_id);
+        if (c.item_type === "phrase") {
+          serverSavedPhraseIds.push(c.item_id);
+        } else {
+          serverSavedSrsIds.push(c.item_id);
+        }
       }
     }
   }
@@ -56,6 +60,7 @@ export default async function ReadingPracticePage({
       isAuthenticated={isAuthenticated}
       initialAccent={initialAccent}
       serverSavedSrsIds={serverSavedSrsIds}
+      serverSavedPhraseIds={serverSavedPhraseIds}
     />
   );
 }

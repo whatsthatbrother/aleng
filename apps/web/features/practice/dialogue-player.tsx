@@ -1,9 +1,11 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useTransition } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
+  BookmarkCheck,
+  BookmarkPlus,
   CheckCircle2,
   Eye,
   EyeOff,
@@ -16,6 +18,8 @@ import {
 } from "lucide-react";
 import type { DialogueData } from "@aleng/content";
 import {
+  addGuestSrsItem,
+  makeSrsCardKey,
   recordGuestPracticeCompletion,
   saveGuestPrefs,
   useGuestState,
@@ -28,7 +32,10 @@ import {
   stopSpeaking,
   type VoicePersona,
 } from "@/lib/speech/tts";
-import { completePracticeAction } from "@/features/practice/actions";
+import {
+  completePracticeAction,
+  saveGlossaryWordToSrsAction,
+} from "@/features/practice/actions";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
@@ -44,6 +51,7 @@ interface DialoguePlayerProps {
   dialogue: DialogueData;
   isAuthenticated: boolean;
   initialAccent?: AccentPref;
+  serverSavedPhraseIds: string[];
 }
 
 const speeds = [0.75, 1, 1.15] as const;
@@ -52,6 +60,7 @@ export function DialoguePlayer({
   dialogue,
   isAuthenticated,
   initialAccent,
+  serverSavedPhraseIds,
 }: DialoguePlayerProps) {
   const guest = useGuestState();
   const [accentOverride, setAccentOverride] = useState<AccentPref | null>(
@@ -64,6 +73,9 @@ export function DialoguePlayer({
   const [showTranslations, setShowTranslations] = useState(false);
   const [activeLineId, setActiveLineId] = useState<string | null>(null);
   const [isPlayingAll, setIsPlayingAll] = useState(false);
+  const [savedPhraseIds, setSavedPhraseIds] =
+    useState<string[]>(serverSavedPhraseIds);
+  const [isSavingSrs, startSrsTransition] = useTransition();
   const cancelledRef = useRef(false);
 
   // Quiz state
@@ -84,6 +96,29 @@ export function DialoguePlayer({
   }, []);
 
   const speakerMap = new Map(dialogue.speakers.map((s) => [s.id, s]));
+
+  const isLineSaved = (phraseId: string) =>
+    isAuthenticated
+      ? savedPhraseIds.includes(phraseId)
+      : Boolean(guest.srsCards[makeSrsCardKey("phrase", phraseId)]);
+
+  const handleSaveLinePhrase = (phraseId: string) => {
+    if (!isAuthenticated) {
+      addGuestSrsItem("phrase", phraseId);
+      return;
+    }
+    startSrsTransition(async () => {
+      const res = await saveGlossaryWordToSrsAction({
+        itemId: phraseId,
+        itemType: "phrase",
+      });
+      if (res.saved) {
+        setSavedPhraseIds((prev) =>
+          prev.includes(phraseId) ? prev : [...prev, phraseId]
+        );
+      }
+    });
+  };
 
   const toggleAccent = () => {
     const next: AccentPref = accent === "US" ? "UK" : "US";
@@ -301,20 +336,49 @@ export function DialoguePlayer({
                 <span className="text-xs font-bold text-muted-foreground">
                   {speaker?.name ?? line.speakerId} • {speaker?.roleSq ?? ""}
                 </span>
-                <button
-                  type="button"
-                  onClick={() =>
-                    speakEnglish(line.textEn, {
-                      accent,
-                      rate,
-                      voice: isSecondSpeaker ? "male" : "female",
-                    })
-                  }
-                  className="rounded-lg border border-border/70 bg-background p-1.5 text-sky-700 dark:text-sky-400"
-                  aria-label={`Dëgjo replikën ${idx + 1}`}
-                >
-                  <Volume2 className="h-3.5 w-3.5" />
-                </button>
+                <div className="flex items-center gap-1.5">
+                  {!blindMode && (
+                    <button
+                      type="button"
+                      disabled={isLineSaved(`sm-dlg-${dialogue.id}-${line.id}`) || isSavingSrs}
+                      onClick={() =>
+                        handleSaveLinePhrase(`sm-dlg-${dialogue.id}-${line.id}`)
+                      }
+                      title="Sentence Mining: ruaj replikën në SRS"
+                      className={cn(
+                        "inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold transition-colors",
+                        isLineSaved(`sm-dlg-${dialogue.id}-${line.id}`)
+                          ? "border-emerald-500/40 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
+                          : "border-border/70 bg-background text-muted-foreground hover:text-foreground"
+                      )}
+                    >
+                      {isLineSaved(`sm-dlg-${dialogue.id}-${line.id}`) ? (
+                        <>
+                          <BookmarkCheck className="h-3.5 w-3.5" />
+                          Në SRS
+                        </>
+                      ) : (
+                        <>
+                          <BookmarkPlus className="h-3.5 w-3.5" />+ Fjali
+                        </>
+                      )}
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() =>
+                      speakEnglish(line.textEn, {
+                        accent,
+                        rate,
+                        voice: isSecondSpeaker ? "male" : "female",
+                      })
+                    }
+                    className="rounded-lg border border-border/70 bg-background p-1.5 text-sky-700 dark:text-sky-400"
+                    aria-label={`Dëgjo replikën ${idx + 1}`}
+                  >
+                    <Volume2 className="h-3.5 w-3.5" />
+                  </button>
+                </div>
               </div>
 
               <p

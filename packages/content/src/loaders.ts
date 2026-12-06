@@ -5,6 +5,7 @@ import {
   type CefrLevel,
   type CuratedResource,
   type DialogueData,
+  type DictationItem,
   type Exercise,
   type FalseFriendData,
   type FinalExamData,
@@ -14,11 +15,13 @@ import {
   type LessonData,
   type LevelData,
   type LibraryVocabEntry,
+  type NumberListeningItem,
   type PhraseItem,
   type PhrasalVerbEntry,
   type PlacementTestData,
   type PronDrillData,
   type ReadingData,
+  type ShadowingClip,
   type SpeakingScenarioData,
   type StudyGuideEntry,
   type TechJargonEntry,
@@ -27,6 +30,7 @@ import {
   type WritingPromptData,
   curatedResourceSchema,
   dialogueSchema,
+  dictationItemSchema,
   falseFriendSchema,
   finalExamSchema,
   idiomEntrySchema,
@@ -34,10 +38,12 @@ import {
   lessonSchema,
   levelSchema,
   libraryVocabEntrySchema,
+  numberListeningItemSchema,
   phrasalVerbEntrySchema,
   placementTestSchema,
   pronDrillSchema,
   readingSchema,
+  shadowingClipSchema,
   speakingScenarioSchema,
   studyGuideSchema,
   techJargonEntrySchema,
@@ -71,6 +77,9 @@ let cachedIdioms: IdiomEntry[] | null = null;
 let cachedTechJargon: TechJargonEntry[] | null = null;
 let cachedCuratedResources: CuratedResource[] | null = null;
 let cachedStudyGuides: StudyGuideEntry[] | null = null;
+let cachedDictations: DictationItem[] | null = null;
+let cachedNumberListening: NumberListeningItem[] | null = null;
+let cachedShadowingClips: ShadowingClip[] | null = null;
 
 export function clearContentCache(): void {
   cachedCourseRoot = null;
@@ -99,6 +108,9 @@ export function clearContentCache(): void {
   cachedTechJargon = null;
   cachedCuratedResources = null;
   cachedStudyGuides = null;
+  cachedDictations = null;
+  cachedNumberListening = null;
+  cachedShadowingClips = null;
 }
 
 function resolveLibraryRoot(): string | null {
@@ -489,6 +501,77 @@ export function getSrsCatalog(): SrsCatalog {
     }
   }
 
+  // Sentence Mining: index reading paragraphs, dialogue lines, dictations, and shadowing lines
+  for (const reading of readings) {
+    reading.paragraphs.forEach((p, idx) => {
+      const id = `sm-read-${reading.id}-${idx}`;
+      if (!phrasesById[id]) {
+        phrasesById[id] = {
+          id,
+          textEn: p.textEn,
+          meaningSq: p.translationSq,
+          register: "neutral",
+          contextSq: `Sentence Mining · Lexim: ${reading.titleSq}`,
+          exampleEn: p.textEn,
+          exampleSq: p.translationSq,
+          cefr: reading.cefr,
+        };
+      }
+    });
+  }
+
+  for (const dlg of getAllDialogues()) {
+    for (const line of dlg.transcript) {
+      const id = `sm-dlg-${dlg.id}-${line.id}`;
+      if (!phrasesById[id]) {
+        phrasesById[id] = {
+          id,
+          textEn: line.textEn,
+          meaningSq: line.translationSq,
+          register: "neutral",
+          contextSq: `Sentence Mining · Dëgjim: ${dlg.titleSq}`,
+          exampleEn: line.textEn,
+          exampleSq: line.translationSq,
+          cefr: dlg.cefr,
+        };
+      }
+    }
+  }
+
+  for (const d of getDictations()) {
+    const id = `sm-dict-${d.id}`;
+    if (!phrasesById[id]) {
+      phrasesById[id] = {
+        id,
+        textEn: d.sentenceEn,
+        meaningSq: d.translationSq,
+        register: "neutral",
+        contextSq: `Sentence Mining · Diktat (${d.topicSq})`,
+        exampleEn: d.sentenceEn,
+        exampleSq: d.translationSq,
+        cefr: d.cefr,
+      };
+    }
+  }
+
+  for (const clip of getShadowingClips()) {
+    for (const line of clip.lines) {
+      const id = `sm-shd-${clip.id}-${line.id}`;
+      if (!phrasesById[id]) {
+        phrasesById[id] = {
+          id,
+          textEn: line.textEn,
+          meaningSq: line.translationSq,
+          register: "neutral",
+          contextSq: `Sentence Mining · Shadowing: ${clip.titleSq}`,
+          exampleEn: line.textEn,
+          exampleSq: line.translationSq,
+          cefr: clip.cefr,
+        };
+      }
+    }
+  }
+
   cachedSrsCatalog = { vocabById, phrasesById, exercisesById };
   return cachedSrsCatalog;
 }
@@ -772,4 +855,28 @@ export function getStudyGuides(): StudyGuideEntry[] {
     cachedStudyGuides = readLibraryArray("study-guides.json", studyGuideSchema);
   }
   return cachedStudyGuides;
+}
+
+export function getDictations(): DictationItem[] {
+  if (!cachedDictations) {
+    cachedDictations = readLibraryArray("dictations.json", dictationItemSchema);
+  }
+  return cachedDictations;
+}
+
+export function getNumberListeningItems(): NumberListeningItem[] {
+  if (!cachedNumberListening) {
+    cachedNumberListening = readLibraryArray(
+      "numbers-listening.json",
+      numberListeningItemSchema
+    );
+  }
+  return cachedNumberListening;
+}
+
+export function getShadowingClips(): ShadowingClip[] {
+  if (!cachedShadowingClips) {
+    cachedShadowingClips = readLibraryArray("shadowing.json", shadowingClipSchema);
+  }
+  return cachedShadowingClips;
 }

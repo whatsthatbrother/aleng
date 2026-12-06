@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import type { ReadingData, ReadingGlossaryEntry } from "@aleng/content";
 import {
+  addGuestSrsItem,
   addGuestSrsVocabItem,
   makeSrsCardKey,
   recordGuestPracticeCompletion,
@@ -47,6 +48,7 @@ interface ReadingPlayerProps {
   isAuthenticated: boolean;
   initialAccent?: AccentPref;
   serverSavedSrsIds: string[];
+  serverSavedPhraseIds: string[];
 }
 
 export function ReadingPlayer({
@@ -54,6 +56,7 @@ export function ReadingPlayer({
   isAuthenticated,
   initialAccent,
   serverSavedSrsIds,
+  serverSavedPhraseIds,
 }: ReadingPlayerProps) {
   const guest = useGuestState();
   const [accentOverride, setAccentOverride] = useState<AccentPref | null>(
@@ -67,6 +70,8 @@ export function ReadingPlayer({
   const [selectedWord, setSelectedWord] =
     useState<ReadingGlossaryEntry | null>(null);
   const [savedIds, setSavedIds] = useState<string[]>(serverSavedSrsIds);
+  const [savedPhraseIds, setSavedPhraseIds] =
+    useState<string[]>(serverSavedPhraseIds);
   const [isSavingSrs, startSrsTransition] = useTransition();
 
   // Quiz state
@@ -125,6 +130,31 @@ export function ReadingPlayer({
       if (res.saved) {
         setSavedIds((prev) =>
           prev.includes(entry.id) ? prev : [...prev, entry.id]
+        );
+      }
+    });
+  };
+
+  const isPhraseInSrs = (phraseId: string) => {
+    if (isAuthenticated) {
+      return savedPhraseIds.includes(phraseId);
+    }
+    return Boolean(guest.srsCards[makeSrsCardKey("phrase", phraseId)]);
+  };
+
+  const handleSaveParagraphPhrase = (phraseId: string) => {
+    if (!isAuthenticated) {
+      addGuestSrsItem("phrase", phraseId);
+      return;
+    }
+    startSrsTransition(async () => {
+      const res = await saveGlossaryWordToSrsAction({
+        itemId: phraseId,
+        itemType: "phrase",
+      });
+      if (res.saved) {
+        setSavedPhraseIds((prev) =>
+          prev.includes(phraseId) ? prev : [...prev, phraseId]
         );
       }
     });
@@ -367,28 +397,57 @@ export function ReadingPlayer({
             shqiptimin dhe për t&apos;i shtuar në SRS.
           </p>
 
-          {reading.paragraphs.map((para) => (
-            <div key={para.id} className="space-y-1.5">
-              <div className="flex items-start gap-2">
-                <p className="text-base leading-relaxed flex-1">
-                  {renderInteractiveParagraph(para.textEn)}
-                </p>
-                <button
-                  type="button"
-                  onClick={() => speakEnglish(para.textEn, { accent, rate })}
-                  className="mt-1 shrink-0 rounded-lg border border-border/70 p-1.5 text-muted-foreground hover:text-emerald-700"
-                  aria-label="Dëgjo paragrafin"
-                >
-                  <Volume2 className="h-4 w-4" />
-                </button>
+          {reading.paragraphs.map((para, paraIdx) => {
+            const phraseSrsId = `sm-read-${reading.id}-${paraIdx}`;
+            const phraseSaved = isPhraseInSrs(phraseSrsId);
+            return (
+              <div key={para.id} className="space-y-1.5">
+                <div className="flex items-start gap-2">
+                  <p className="text-base leading-relaxed flex-1">
+                    {renderInteractiveParagraph(para.textEn)}
+                  </p>
+                  <div className="mt-1 shrink-0 flex items-center gap-1">
+                    <button
+                      type="button"
+                      onClick={() => speakEnglish(para.textEn, { accent, rate })}
+                      className="rounded-lg border border-border/70 p-1.5 text-muted-foreground hover:text-emerald-700"
+                      aria-label="Dëgjo paragrafin"
+                    >
+                      <Volume2 className="h-4 w-4" />
+                    </button>
+                    <button
+                      type="button"
+                      disabled={phraseSaved || isSavingSrs}
+                      onClick={() => handleSaveParagraphPhrase(phraseSrsId)}
+                      title="Sentence Mining: ruaj paragrafin në SRS"
+                      className={cn(
+                        "inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold transition-colors",
+                        phraseSaved
+                          ? "border-emerald-500/40 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
+                          : "border-border/70 text-muted-foreground hover:text-foreground hover:bg-muted"
+                      )}
+                    >
+                      {phraseSaved ? (
+                        <>
+                          <BookmarkCheck className="h-3.5 w-3.5" />
+                          Fjali në SRS
+                        </>
+                      ) : (
+                        <>
+                          <BookmarkPlus className="h-3.5" />+ Fjali
+                        </>
+                      )}
+                    </button>
+                  </div>
+                </div>
+                {showTranslations && (
+                  <p className="rounded-lg bg-muted/60 px-3 py-2 text-xs sm:text-sm text-muted-foreground">
+                    {para.translationSq}
+                  </p>
+                )}
               </div>
-              {showTranslations && (
-                <p className="rounded-lg bg-muted/60 px-3 py-2 text-xs sm:text-sm text-muted-foreground">
-                  {para.translationSq}
-                </p>
-              )}
-            </div>
-          ))}
+            );
+          })}
         </CardContent>
       </Card>
 

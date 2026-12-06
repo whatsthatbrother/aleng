@@ -4,22 +4,30 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import {
   getDialogue,
+  getDictations,
   getFinalExam,
+  getNumberListeningItems,
   getPlacementTest,
   getPronDrill,
   getReading,
+  getShadowingClips,
   getSpeakingScenario,
   getWritingPrompt,
   type CefrLevel,
 } from "@aleng/content";
 import {
+  estimateVocabularySize,
   evaluateWritingSubmission,
+  gradeDictationAnswer,
+  gradeNumberAnswer,
   newCard,
   scoreFinalExam,
   scorePlacementTest,
+  type DictationGradeResult,
   type FinalExamResult,
   type PlacementAnswerItem,
   type PlacementResult,
+  type VocabSizeEstimateResult,
   type WritingEvalResult,
 } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
@@ -684,5 +692,251 @@ export async function submitFinalExamAction(
     modelAnswerEn,
     certificateId: payload.certificate_id ?? undefined,
     cooldownUntilIso,
+  };
+}
+
+async function recordInteractivePractice(params: {
+  kind: "reading" | "dialogue";
+  itemId: string;
+  cefr: CefrLevel;
+  score: number;
+  xp: number;
+}): Promise<{ savedToCloud: boolean; xpEarned: number; streakCurrent: number }> {
+  const { supabase, userId, fallbackName } = await getAuthenticatedUser();
+  if (!supabase || !userId) {
+    return { savedToCloud: false, xpEarned: params.xp, streakCurrent: 0 };
+  }
+
+  const adminSupabase = createAdminSupabaseClient();
+  if (!adminSupabase) {
+    console.error("SUPABASE_SERVICE_ROLE_KEY is missing; record_practice_activity skipped");
+    return { savedToCloud: false, xpEarned: params.xp, streakCurrent: 0 };
+  }
+
+  const { data: rpcData, error: rpcError } = await adminSupabase.rpc(
+    "record_practice_activity",
+    {
+      p_user_id: userId,
+      p_kind: params.kind,
+      p_item_id: params.itemId,
+      p_cefr: params.cefr,
+      p_score: Number(Math.min(1, Math.max(0, params.score)).toFixed(2)),
+      p_xp: params.xp,
+      p_phoneme_scores: null,
+      p_fallback_name: fallbackName,
+    }
+  );
+
+  if (rpcError || !rpcData) {
+    console.error("recordInteractivePractice RPC failed:", rpcError);
+    return { savedToCloud: false, xpEarned: params.xp, streakCurrent: 0 };
+  }
+
+  const payload = rpcData as { xp_earned?: number; streak_current?: number };
+
+  revalidatePath("/practice");
+  revalidatePath("/profile");
+  revalidatePath("/learn");
+
+  return {
+    savedToCloud: true,
+    xpEarned: payload.xp_earned ?? params.xp,
+    streakCurrent: payload.streak_current ?? 0,
+  };
+}
+
+const submitDictationSchema = z.object({
+  dictationId: z.string().min(1),
+  userInput: z.string().trim().min(1).max(1000),
+});
+
+export interface SubmitDictationResult extends CompletePracticeResult {
+  evaluation: DictationGradeResult;
+  sentenceEn: string;
+  translationSq: string;
+}
+
+export async function submitDictationAction(
+  raw: z.input<typeof submitDictationSchema>
+): Promise<SubmitDictationResult> {
+  const input = submitDictationSchema.parse(raw);
+  const item = getDictations().find((d) => d.id === input.dictationId);
+  if (!item) {
+    throw new Error(`Dictation not found: ${input.dictationId}`);
+  }
+
+  const evaluation = gradeDictationAnswer(item.sentenceEn, input.userInput);
+  const accuracyPercent = Math.round(evaluation.accuracy * 100);
+  const targetXp = evaluation.accuracy >= 0.6 ? item.xp : 5;
+
+  const saved = await recordInteractivePractice({
+    kind: "dialogue",
+    itemId: `dictation-${item.id}`,
+    cefr: item.cefr,
+    score: evaluation.accuracy,
+    xp: targetXp,
+  });
+
+  return {
+    savedToCloud: saved.savedToCloud,
+    xpEarned: saved.xpEarned,
+    streakCurrent: saved.streakCurrent,
+    accuracyPercent,
+    scorePercent: accuracyPercent,
+    evaluation,
+    sentenceEn: item.sentenceEn,
+    translationSq: item.translationSq,
+  };
+}
+
+const submitNumbersSchema = z.object({
+  answers: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        answer: z.string().max(120),
+      })
+    )
+    .min(1)
+    .max(20),
+});
+
+export interface NumberQuestionOutcome {
+  id: string;
+  correct: boolean;
+  displayAnswer: string;
+  spokenEn: string;
+  translationSq: string;
+}
+
+export interface SubmitNumbersSessionResult extends CompletePracticeResult {
+  results: NumberQuestionOutcome[];
+  correctCount: number;
+  totalCount: number;
+}
+
+export async function submitNumbersSessionAction(
+  raw: z.input<typeof submitNumbersSchema>
+): Promise<SubmitNumbersSessionResult> {
+  const input = submitNumbersSchema.parse(raw);
+  const byId = new Map(getNumberListeningItems().map((x) => [x.id, x]));
+
+  const results: NumberQuestionOutcome[] = [];
+  let correctCount = 0;
+
+  for (const entry of input.answers) {
+    const item = byId.get(entry.id);
+    if (!item) continue;
+    const graded = gradeNumberAnswer(item.acceptedAnswers, entry.answer);
+    if (graded.correct) correctCount += 1;
+    results.push({
+      id: item.id,
+      correct: graded.correct,
+      displayAnswer: item.displayAnswer,
+      spokenEn: item.spokenEn,
+      translationSq: item.translationSq,
+    });
+  }
+
+  const totalCount = results.length;
+  const score = totalCount > 0 ? correctCount / totalCount : 0;
+  const scorePercent = Math.round(score * 100);
+  const targetXp = correctCount >= 4 ? 20 : 10;
+  const sessionDateKey = new Date().toISOString().slice(0, 10);
+
+  const saved = await recordInteractivePractice({
+    kind: "dialogue",
+    itemId: `numbers-${sessionDateKey}`,
+    cefr: "B1",
+    score,
+    xp: targetXp,
+  });
+
+  return {
+    savedToCloud: saved.savedToCloud,
+    xpEarned: saved.xpEarned,
+    streakCurrent: saved.streakCurrent,
+    accuracyPercent: scorePercent,
+    scorePercent,
+    results,
+    correctCount,
+    totalCount,
+  };
+}
+
+const submitShadowingSchema = z.object({
+  clipId: z.string().min(1),
+  practicedLines: z.number().int().min(1).max(20),
+});
+
+export async function submitShadowingAction(
+  raw: z.input<typeof submitShadowingSchema>
+): Promise<CompletePracticeResult> {
+  const input = submitShadowingSchema.parse(raw);
+  const clip = getShadowingClips().find((c) => c.id === input.clipId);
+  if (!clip) {
+    throw new Error(`Shadowing clip not found: ${input.clipId}`);
+  }
+
+  const score = Math.min(1, input.practicedLines / clip.lines.length);
+  const scorePercent = Math.round(score * 100);
+
+  const saved = await recordInteractivePractice({
+    kind: "dialogue",
+    itemId: `shadowing-${clip.id}`,
+    cefr: clip.cefr,
+    score,
+    xp: clip.xp,
+  });
+
+  return {
+    savedToCloud: saved.savedToCloud,
+    xpEarned: saved.xpEarned,
+    streakCurrent: saved.streakCurrent,
+    accuracyPercent: scorePercent,
+    scorePercent,
+  };
+}
+
+const submitVocabTestSchema = z.object({
+  responses: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        cefr: z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]),
+        known: z.boolean(),
+      })
+    )
+    .min(6)
+    .max(100),
+});
+
+export interface SubmitVocabTestResult extends CompletePracticeResult {
+  estimate: VocabSizeEstimateResult;
+}
+
+export async function submitVocabTestAction(
+  raw: z.input<typeof submitVocabTestSchema>
+): Promise<SubmitVocabTestResult> {
+  const input = submitVocabTestSchema.parse(raw);
+  const estimate = estimateVocabularySize(input.responses);
+  const score = Math.min(1, estimate.estimatedWords / 10000);
+  const scorePercent = Math.round(score * 100);
+
+  const saved = await recordInteractivePractice({
+    kind: "reading",
+    itemId: `vocab-size-${estimate.estimatedCefr}`,
+    cefr: estimate.estimatedCefr,
+    score,
+    xp: 25,
+  });
+
+  return {
+    savedToCloud: saved.savedToCloud,
+    xpEarned: saved.xpEarned,
+    streakCurrent: saved.streakCurrent,
+    accuracyPercent: scorePercent,
+    scorePercent,
+    estimate,
   };
 }
