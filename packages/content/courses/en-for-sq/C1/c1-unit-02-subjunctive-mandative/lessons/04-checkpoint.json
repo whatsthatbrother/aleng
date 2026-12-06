@@ -1,0 +1,118 @@
+{
+  "id": "c1-u02-l04-checkpoint",
+  "unitId": "c1-u02-subjunctive-mandative",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Lidhësorja formale dhe kushtoret stilistike (Subjunctive & Were/Should)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c1-u02-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë në stil zyrtar C1:",
+      "options": [
+        "Should any discrepancy arise, please notify compliance immediately.",
+        "Should any discrepancy arises, please notify compliance immediately.",
+        "Were we to waived the fee, applicants would increase."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Pas 'Should + kryefjalë', folja vjen në formë bazë ('arise', jo 'arises')."
+    },
+    {
+      "id": "c1-u02-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso kushtoren mohore formale:",
+      "sentenceWithBlank": "___ we not checked the appendix, the amendment would have failed.",
+      "accepted": [
+        "Had"
+      ],
+      "options": [
+        "Had",
+        "If",
+        "Did",
+        "Were"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Had we not checked...' = 'If we hadn't checked...'."
+    },
+    {
+      "id": "c1-u02-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Po ta miratonte bordi amendamentin, besimi do të rritej.",
+      "acceptedEn": [
+        "Were the board to ratify the amendment, trust would grow.",
+        "Were the board to approve the amendment, trust would grow.",
+        "If the board ratified the amendment, trust would grow."
+      ],
+      "hintSq": "Provo me 'Were the board to ratify...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Were + kryefjalë + to + folje' është elegante dhe formale."
+    },
+    {
+      "id": "c1-u02-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Komiteti rekomandoi që raporti të rishikohet.",
+      "tokens": [
+        "The",
+        "committee",
+        "recommended",
+        "that",
+        "the",
+        "report",
+        "be",
+        "revised."
+      ],
+      "acceptedEn": [
+        "The committee recommended that the report be revised."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Recommended that + subject + be + V3'."
+    },
+    {
+      "id": "c1-u02-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh përgjigjen e duhur:",
+      "audioTextEn": "Had it not been for her amendment, small clinics would have lost funding.",
+      "options": [
+        "Po mos të ishte për amendamentin e saj, klinikat e vogla do ta kishin humbur financimin.",
+        "Klinikat e vogla humbën gjithë fondet.",
+        "Amendamenti i saj u refuzua."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Had it not been for...' = Po mos të ishte për..."
+    },
+    {
+      "id": "c1-u02-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "It",
+        "is",
+        "imperative",
+        "that",
+        "applicants",
+        "comply",
+        "with",
+        "deadlines."
+      ],
+      "acceptedEn": [
+        "It is imperative that applicants comply with deadlines."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'It is imperative that... + comply with'."
+    }
+  ]
+}

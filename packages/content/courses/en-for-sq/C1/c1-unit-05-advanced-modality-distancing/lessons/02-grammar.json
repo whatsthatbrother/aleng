@@ -1,0 +1,124 @@
+{
+  "id": "c1-u05-l02-grammar",
+  "unitId": "c1-u05-advanced-modality-distancing",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Pësorja raportuese e shkuar (is alleged to have) & may well / couldn't have",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-distancing-modality",
+    "slug": "c1-distancing-and-epistemic-modals",
+    "titleSq": "Si krijohet distanca objektive dhe shkalla e sigurisë në C1",
+    "explanationSq": "1) Pësorja distancuese (Reportive Passive): për fakte tani -> 'is said / thought / reported TO BE'; për veprime në vazhdim -> 'is believed TO BE working'; për veprime TË SHKUARA -> 'is alleged / reported TO HAVE + V3' ('He is alleged to have altered the file'). 2) Modalet me 'well / conceivably': 'may well + verb' = ka shumë gjasa (më e fortë se 'may' thjesht); 'could scarcely' = vështirë se mundej; 'can't / couldn't possibly have + V3' = është absolutisht e pamundur të ketë ndodhur. 3) Ndajfolje distancimi: 'reportedly', 'apparently', 'seemingly'.",
+    "albanianContrastSq": "Në shqip përdorim thjesht 'thuhet se ai e ka ndryshuar skedarin'; kur e kthejnë në anglisht, nxënësit harrojnë 'have' dhe thonë gabimisht 'He is alleged to alter the file yesterday' në vend të 'to have altered'! Dallimi: 'to alter' = zakon ose e tashme; 'to have altered' = veprim i shkuar.",
+    "commonErrors": [
+      {
+        "wrong": "The CFO is alleged to leave the country last Tuesday.",
+        "right": "The CFO is alleged to have left the country last Tuesday.",
+        "noteSq": "Kur koha është e shkuar ('last Tuesday'), duhet infinitivi perfekt: 'to have + V3'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "This change may very much well improve retention.",
+        "right": "This change may well improve retention.",
+        "noteSq": "Shprehja fikse nuk merr 'very much'; është thjesht 'may well / might well'.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u05-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali raportuese tregon veprim TË SHKUAR me distancë gazetareske?",
+      "options": [
+        "The archive is thought to have burned down in 1892.",
+        "The archive is thought to burn down in 1892.",
+        "The archive is thinking to have burned down in 1892."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Is thought to have + V3' vendos veprimin në të shkuarën (1892)."
+    },
+    {
+      "id": "c1-u05-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen 'may well' (ka shumë gjasa):",
+      "sentenceWithBlank": "That early experiment may ___ prove decisive next year.",
+      "accepted": [
+        "well"
+      ],
+      "options": [
+        "well",
+        "very",
+        "much",
+        "quite"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'May well + folje bazë' = 'ka shumë mundësi të...'."
+    },
+    {
+      "id": "c1-u05-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Ai pretendohet se ka udhëtuar drejt Cyrihut.",
+      "tokens": [
+        "He",
+        "is",
+        "alleged",
+        "to",
+        "have",
+        "traveled",
+        "to",
+        "Zurich."
+      ],
+      "acceptedEn": [
+        "He is alleged to have traveled to Zurich."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Is alleged to have + V3'."
+    },
+    {
+      "id": "c1-u05-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "could",
+        "scarcely",
+        "have",
+        "imagined",
+        "such",
+        "support."
+      ],
+      "acceptedEn": [
+        "She could scarcely have imagined such support."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Could scarcely have + V3' = vështirë se mund ta kishte imagjinuar."
+    },
+    {
+      "id": "c1-u05-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Thuhet se ata po hetojnë një skandal të ri (tani, në vazhdim).",
+      "acceptedEn": [
+        "They are reported to be investigating a new scandal.",
+        "They are said to be investigating a new scandal."
+      ],
+      "hintSq": "'Are reported to be + -ing'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Për veprim në zhvillim tani: 'to be + -ing'."
+    }
+  ]
+}

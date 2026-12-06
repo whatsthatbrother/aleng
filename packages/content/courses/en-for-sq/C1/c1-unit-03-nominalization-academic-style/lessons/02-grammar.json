@@ -1,0 +1,125 @@
+{
+  "id": "c1-u03-l02-grammar",
+  "unitId": "c1-u03-nominalization-academic-style",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Emërzimi C1: Shndërrimi i klauzolave në grupe emërore të ngjeshura",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-nominalization",
+    "slug": "c1-nominalization-compact-prose",
+    "titleSq": "Si funksionon emërzimi në anglishten akademike dhe ekzekutive",
+    "explanationSq": "Emërzimi (Nominalization) zëvendëson foljet/mbiemrat + përemrat vetorë ('Because people migrated rapidly, housing became scarce') me një grup emëror abstrakt + folje të fortë ('Rapid urban migration exacerbated housing scarcity'). Përfitimet: 1) Ton objektiv e autoritativ (heq 'we / people'). 2) Dy ose tri fjali bashkohen në një fjali të qartë shkak–pasojë me 'led to / stemmed from / triggered / accounted for'. Prapashtesa tipike: '-tion' (implementation), '-ment' (enforcement), '-ity' (scarcity), '-ance' (reliance).",
+    "albanianContrastSq": "Nxënësit shqiptarë shpesh krijojnë fjali të gjata me 'that / because / when' njëra pas tjetrës, ose harrojnë nyjën 'the' kur emërzojnë me 'of': thonë 'Implementation of new rules took months' (pa 'The'!) — kur specifikon 'of + emër', duhet 'THE implementation of new rules'!",
+    "commonErrors": [
+      {
+        "wrong": "Because they failed to invest earlier, this led to slower growth.",
+        "right": "Their failure to invest earlier led to slower growth.",
+        "noteSq": "Mos përzien 'Because...' + 'this led to...'; emërzo shkakun ('Failure to invest earlier') si kryefjalë të drejtpërdrejtë!",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Implementation of the new privacy law took six months.",
+        "right": "The implementation of the new privacy law took six months.",
+        "noteSq": "Emri i specifikuar me 'of the...' kërkon nyjën shquese 'The' në krye.",
+        "errorTag": "ALB_ARTICLE_OMISSION"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u03-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cili version emërzon më mirë: 'Because people rely heavily on cars, emissions rose'?",
+      "options": [
+        "Heavy reliance on private cars drove up urban emissions.",
+        "Because heavy reliance on cars, emissions rose.",
+        "People relying on cars caused that emissions rise."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Heavy reliance on...' bëhet kryefjalë kompakte pa përsëritur 'Because... caused...'."
+    },
+    {
+      "id": "c1-u03-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me nyjën e duhur para emërzimit të specifikuar me 'of':",
+      "sentenceWithBlank": "___ introduction of evening buses dramatically cut commute times.",
+      "accepted": [
+        "The"
+      ],
+      "options": [
+        "The",
+        "A",
+        "An",
+        "Any"
+      ],
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'The introduction of...' specifikon futjen konkrete të autobusëve të mbrëmjes."
+    },
+    {
+      "id": "c1-u03-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Zbatimi i hershëm i reformave zbuti presionet e kostos.",
+      "tokens": [
+        "Early",
+        "implementation",
+        "of",
+        "reforms",
+        "mitigated",
+        "cost",
+        "pressures."
+      ],
+      "acceptedEn": [
+        "Early implementation of reforms mitigated cost pressures."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Grup emëror me mbiemër ('Early implementation of...') nuk ka nevojë për 'the' kur 'reforms' është i përgjithshëm."
+    },
+    {
+      "id": "c1-u03-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Closer",
+        "scrutiny",
+        "of",
+        "the",
+        "budget",
+        "warrants",
+        "immediate",
+        "review."
+      ],
+      "acceptedEn": [
+        "Closer scrutiny of the budget warrants immediate review."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Closer scrutiny ... warrants immediate review.'"
+    },
+    {
+      "id": "c1-u03-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me stil C1 (emërzim): Mungesa e transparencës dobësoi besimin publik.",
+      "acceptedEn": [
+        "A lack of transparency undermined public trust.",
+        "The lack of transparency undermined public trust.",
+        "A lack of transparency weakened public trust."
+      ],
+      "hintSq": "Nis me 'A lack of transparency...' ose 'The lack of transparency...'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'Lack of + abstract noun' shërben si kryefjalë e pastër akademike."
+    }
+  ]
+}

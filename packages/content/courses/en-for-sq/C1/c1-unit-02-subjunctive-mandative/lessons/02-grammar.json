@@ -1,0 +1,123 @@
+{
+  "id": "c1-u02-l02-grammar",
+  "unitId": "c1-u02-subjunctive-mandative",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Mandative Subjunctive & Përmbysja kushtore (Should / Were / Had)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-mandative-subjunctive",
+    "slug": "c1-subjunctive-inverted-conditionals",
+    "titleSq": "Lidhësorja zyrtare pa '-s' dhe kushtoret e përmbysura",
+    "explanationSq": "1) Mandative Subjunctive: Pas 'recommend / insist / demand / stipulate / propose THAT' dhe 'It is vital / imperative / essential THAT', anglishtja formale (sidomos AE dhe tekstet zyrtare) përdor formën BAZË të foljes — pa '-s' te veta e tretë dhe 'be' në vend të 'is/are': 'They recommended that he resign immediately'; 'It is essential that the form be signed'. 2) Inverted Conditionals (pa 'if'): Tipi 1 -> 'Should you need help,...' (= If you need); Tipi 2 -> 'Were she to accept,...' (= If she accepted); Tipi 3 -> 'Had it not been for your help,...' (= Without your help).",
+    "albanianContrastSq": "Në shqip lidhësorja formohet me 'që të + folje', dhe nxënësit shpesh përdorin në anglisht gabimisht infinitiv ('They recommended him to be quiet') ose vendosin '-s' ('insisted that he comes'). Te 'Had it not been for...' kujdes ku vendoset 'not': gjithmonë PAS kryefjalës ('Had it not been', KURRË 'Hadn't it been for' në përmbysje formale!).",
+    "commonErrors": [
+      {
+        "wrong": "Hadn't it been for the mentor, I would have quit.",
+        "right": "Had it not been for the mentor, I would have quit.",
+        "noteSq": "Në përmbysjet kushtore, forma e shkurtuar 'Hadn't / Weren't' NUK lejohet në krye — 'not' vjen pas kryefjalës ('Had it not been').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "The committee demanded that the director is replaced.",
+        "right": "The committee demanded that the director be replaced.",
+        "noteSq": "Lidhësorja formale përdor 'be' (ose 'should be') pa u zgjedhuar në 'is/was'.",
+        "errorTag": "ALB_3RD_PERSON_S"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u02-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë përmbysjen mohore të Tipit 3?",
+      "options": [
+        "Had it not been for the backup file, we would have lost months of work.",
+        "Hadn't it been for the backup file, we would have lost months of work.",
+        "Were it not been for the backup file, we lost work."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Had it not been for...' është forma e vetme e saktë në anglishten e shkruar C1."
+    },
+    {
+      "id": "c1-u02-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso lidhësoren zyrtare (Mandative Subjunctive):",
+      "sentenceWithBlank": "Regulations require that every parcel ___ inspected prior to customs.",
+      "accepted": [
+        "be"
+      ],
+      "options": [
+        "be",
+        "is",
+        "are",
+        "was"
+      ],
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "'Require that + subject + be + V3'."
+    },
+    {
+      "id": "c1-u02-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto kushtoren formale Tipi 1 (pa 'if'): Nëse keni nevojë për sqarime, më telefononi.",
+      "tokens": [
+        "Should",
+        "you",
+        "need",
+        "clarification,",
+        "please",
+        "call",
+        "me."
+      ],
+      "acceptedEn": [
+        "Should you need clarification, please call me."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Should you need...' = 'If you (happen to) need...'."
+    },
+    {
+      "id": "c1-u02-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë (Tipi 2 formal):",
+      "tokens": [
+        "Were",
+        "we",
+        "to",
+        "accept,",
+        "costs",
+        "would",
+        "rise."
+      ],
+      "acceptedEn": [
+        "Were we to accept, costs would rise."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Were + subject + to + folje' shpreh hipotezë formale."
+    },
+    {
+      "id": "c1-u02-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me lidhësore formale: Është jetike që ai ta dorëzojë raportin sot.",
+      "acceptedEn": [
+        "It is vital that he submit the report today.",
+        "It's vital that he submit the report today."
+      ],
+      "hintSq": "Mos shto '-s' te 'submit' (Mandative Subjunctive!).",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Pas 'It is vital that...', 'submit' mbetet në formë bazë edhe për 'he'."
+    }
+  ]
+}

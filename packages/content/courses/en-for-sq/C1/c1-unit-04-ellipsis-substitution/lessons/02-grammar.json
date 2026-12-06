@@ -1,0 +1,129 @@
+{
+  "id": "c1-u04-l02-grammar",
+  "unitId": "c1-u04-ellipsis-substitution",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Elipsa (pas to/modaleve) & Zëvendësimi (do so / if so / suspect not)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-ellipsis-substitution",
+    "slug": "c1-ellipsis-and-substitution",
+    "titleSq": "Si shkurtohet gjuha natyrale pa humbur qartësinë",
+    "explanationSq": "1) 'Do so / does so / did so / doing so': zëvendëson një folje veprimi + kundrinor të përmendur më parë ('Anyone wishing to leave early may do so'). 2) 'So / Not' pas foljeve të mendimit: 'Is the train delayed?' -> 'I believe so / I think not / I hope not' (kujdes: 'I don't think so', KURRË 'I hope so not'!). 3) Elipsa pas 'to': në vend se të përsërisësh foljen, lë vetëm 'to': 'She asked me to stay, though I hadn't planned to.' 4) 'If so / If not' zëvendëson një fjali të tërë kushtore.",
+    "albanianContrastSq": "Në shqip mund të thuash 'Shpresoj që jo' ose 'Nuk mendoj kështu'. Në anglisht kujdes: 'hope' dhe 'suspect' zakonisht marrin 'I hope NOT / I suspect NOT' (jo 'I don't hope so'!); ndërsa 'think / believe' preferojnë 'I don't think so'. Gjithashtu, mos e harro 'to' në fund kur shkurton paskajoren: thuaj 'I'd love TO', jo 'I'd love'!",
+    "commonErrors": [
+      {
+        "wrong": "Will fees increase tomorrow? — I don't hope so.",
+        "right": "Will fees increase tomorrow? — I hope not.",
+        "noteSq": "Me 'hope' mohimi shprehet me 'I hope not' (kurrë 'I don't hope so').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "We haven't met our target yet, though we hoped to do.",
+        "right": "We haven't met our target yet, though we hoped to.",
+        "noteSq": "Pas 'to' në elipsë nuk shtohet 'do' — mjafton vetëm 'to' ('we hoped to').",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u04-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila përgjigje e shkurtuar është 100% natyrale dhe e saktë?",
+      "options": [
+        "Did the supplier reply? — I suspect not, otherwise she would have forwarded it.",
+        "Did the supplier reply? — I don't hope so.",
+        "You don't need to attend unless you want."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'I suspect not' është elegante C1; fjalia 3 duhej 'unless you want TO'."
+    },
+    {
+      "id": "c1-u04-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso zëvendësimin formal për 'të bëjnë këtë gjë':",
+      "sentenceWithBlank": "Guests wishing to request a vegetarian meal should ___ so before noon.",
+      "accepted": [
+        "do"
+      ],
+      "options": [
+        "do",
+        "make",
+        "be",
+        "have"
+      ],
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "Shprehja fikse zëvendësuese është 'do so' (kurrë 'make so')."
+    },
+    {
+      "id": "c1-u04-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Ajo më ftoi të bashkohesha, por nuk kisha ndërmend (me elipsë).",
+      "tokens": [
+        "She",
+        "asked",
+        "me",
+        "to",
+        "join,",
+        "but",
+        "I",
+        "didn't",
+        "want",
+        "to."
+      ],
+      "acceptedEn": [
+        "She asked me to join, but I didn't want to."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Elipsa natyrale ndalet te 'to' pa e përsëritur 'join'."
+    },
+    {
+      "id": "c1-u04-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Have",
+        "all",
+        "members",
+        "voted?",
+        "If",
+        "not,",
+        "extend",
+        "the",
+        "poll."
+      ],
+      "acceptedEn": [
+        "Have all members voted? If not, extend the poll."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'If not' shmang përsëritjen e gjithë fjalisë ('If all members haven't voted')."
+    },
+    {
+      "id": "c1-u04-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: A do të bjerë shi? — Shpresoj që jo.",
+      "acceptedEn": [
+        "Will it rain? — I hope not.",
+        "Is it going to rain? — I hope not.",
+        "I hope not."
+      ],
+      "hintSq": "Përdor 'I hope not' (kurrë 'I don't hope so').",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përgjigje fikse: 'I hope not'."
+    }
+  ]
+}

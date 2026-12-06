@@ -1,0 +1,112 @@
+{
+  "id": "c1-u05-l04-checkpoint",
+  "unitId": "c1-u05-advanced-modality-distancing",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Modaliteti i nuancuar dhe distancimi gazetaresk (Distancing & Nuance)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c1-u05-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "The startup is reported to have raised two million euros last autumn.",
+        "The startup is reported to raise two million euros last autumn.",
+        "This reform is bound raise questions."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'To have raised' për ngjarjen e vjeshtës së kaluar; te 3 mungon 'to' ('bound TO raise')."
+    },
+    {
+      "id": "c1-u05-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me ndajfoljen distancuese 'në dukje':",
+      "sentenceWithBlank": "The office moved ___ to save rent, though staff suspected layoffs.",
+      "accepted": [
+        "ostensibly"
+      ],
+      "options": [
+        "ostensibly",
+        "scarcely",
+        "bound",
+        "formerly"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Ostensibly' tregon motiv zyrtar të deklaruar përballë dyshimit."
+    },
+    {
+      "id": "c1-u05-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ky hap ka shumë gjasa të sjellë debat (me 'may well').",
+      "acceptedEn": [
+        "This step may well spark debate.",
+        "This move may well bring debate.",
+        "This step may well raise debate."
+      ],
+      "hintSq": "'May well + folje bazë'.",
+      "errorTags": [],
+      "explanationSq": "'May well' shton shkallën e probabilitetit."
+    },
+    {
+      "id": "c1-u05-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Mbetet për t'u parë nëse çmimet bien.",
+      "tokens": [
+        "It",
+        "remains",
+        "to",
+        "be",
+        "seen",
+        "whether",
+        "prices",
+        "fall."
+      ],
+      "acceptedEn": [
+        "It remains to be seen whether prices fall."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'It remains to be seen whether...'."
+    },
+    {
+      "id": "c1-u05-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe gjej si u shpreh dyshimi:",
+      "audioTextEn": "On the face of it, the figures look solid; yet the discrepancy warrants scrutiny.",
+      "options": [
+        "Në pamje të parë shifrat duken të forta, por mospërputhja meriton shqyrtim.",
+        "Shifrat janë të rreme që në shikim të parë.",
+        "Nuk ka asnjë mospërputhje në raport."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'On the face of it' + 'discrepancy warrants scrutiny'."
+    },
+    {
+      "id": "c1-u05-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Independent",
+        "records",
+        "corroborated",
+        "every",
+        "purported",
+        "claim."
+      ],
+      "acceptedEn": [
+        "Independent records corroborated every purported claim."
+      ],
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ],
+      "explanationSq": "'Purported claim' = pretendim i thënë/publikuar."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "c1-u04-l03-phrases",
+  "unitId": "c1-u04-ellipsis-substitution",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza bisedore e akademike me elipsë",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "p-c1-if-so-if-not",
+      "textEn": "Do you have the receipt? If so, upload a photo.",
+      "meaningSq": "A e ke faturën? Nëse po, ngarko një foto.",
+      "register": "neutral",
+      "contextSq": "Në udhëzime teknike, formularë dhe emaile pune.",
+      "exampleEn": "Can you attend at nine? If so, accept the invite.",
+      "exampleSq": "A mund të marrësh pjesë në nëntë? Nëse po, prano ftesën.",
+      "cefr": "C1"
+    },
+    {
+      "id": "p-c1-unless-otherwise",
+      "textEn": "Unless stated otherwise, the meeting stays in Room 4.",
+      "meaningSq": "Përveç nëse thuhet ndryshe, takimi mbetet në Sallën 4.",
+      "register": "formal",
+      "contextSq": "Në njoftime zyre dhe rregullore provimesh.",
+      "exampleEn": "Unless notified otherwise, submit drafts electronically.",
+      "exampleSq": "Përveç nëse njoftoheni ndryshe, dorëzoni draftet elektronikisht.",
+      "cefr": "C1"
+    },
+    {
+      "id": "p-c1-those-who",
+      "textEn": "Those wishing to appeal must submit forms by Monday.",
+      "meaningSq": "Ata që dëshirojnë të ankohen duhet të dorëzojnë formularët deri të hënën.",
+      "register": "formal",
+      "contextSq": "Forma elegante C1 për 'People who wish to...'.",
+      "exampleEn": "Those seeking funding must outline clear milestones.",
+      "exampleSq": "Ata që kërkojnë financim duhet të skicojnë etapa të qarta.",
+      "cefr": "C1"
+    },
+    {
+      "id": "p-c1-not-necessarily",
+      "textEn": "Cheaper doesn't necessarily mean lower quality.",
+      "meaningSq": "Më lirë nuk do të thotë domosdoshmërisht cilësi më e ulët.",
+      "register": "neutral",
+      "contextSq": "Për të shmangur përgjithësimet në diskutime.",
+      "exampleEn": "More meetings don't necessarily produce better results.",
+      "exampleSq": "Më shumë mbledhje nuk prodhojnë domosdoshmërisht rezultate më të mira.",
+      "cefr": "C1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c1-u04-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila frazë përdor elipsë të saktë profesionale?",
+      "options": [
+        "Unless stated otherwise, submissions close at midnight.",
+        "Unless it doesn't state otherwise, submissions close.",
+        "Unless stating otherwise people, submissions close."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Unless stated otherwise' = elipsë pasive e 'Unless it is stated otherwise'."
+    },
+    {
+      "id": "c1-u04-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazën koncize me kuptimin:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "If so",
+          "sq": "Nëse po / Nëse është kështu"
+        },
+        {
+          "id": "p2",
+          "en": "Unless stated otherwise",
+          "sq": "Përveç nëse thuhet ndryshe"
+        },
+        {
+          "id": "p3",
+          "en": "Those wishing to...",
+          "sq": "Ata që dëshirojnë të..."
+        },
+        {
+          "id": "p4",
+          "en": "not necessarily",
+          "sq": "jo domosdoshmërisht"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shkurtime shumë të shpeshta në dokumente dhe biseda C1."
+    },
+    {
+      "id": "c1-u04-l3-ex3",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin tregues formal para 'seeking / wishing':",
+      "sentenceWithBlank": "___ interested in joining the panel should send a short bio.",
+      "accepted": [
+        "Those"
+      ],
+      "options": [
+        "Those",
+        "Them",
+        "These",
+        "They"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Those interested in...' = Ata që janë të interesuar për..."
+    },
+    {
+      "id": "c1-u04-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Longer hours do not necessarily mean higher productivity.",
+      "acceptedSq": [
+        "Orët më të gjata nuk do të thonë domosdoshmërisht produktivitet më i lartë.",
+        "Oraret më të gjata nuk sjellin domosdoshmërisht produktivitet më të lartë."
+      ],
+      "hintSq": "'Not necessarily' = jo domosdoshmërisht.",
+      "errorTags": [],
+      "explanationSq": "Formulim klasik i balancuar C1."
+    },
+    {
+      "id": "c1-u04-l3-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Unless advised otherwise, continue monitoring the servers until Friday.",
+      "options": [
+        "Përveç nëse këshilloheni ndryshe, vazhdoni monitorimin deri të premten.",
+        "Fikini serverët menjëherë.",
+        "Nuk keni nevojë të monitoroni deri të premten."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Unless advised otherwise' = elipsë elegante për udhëzime pune."
+    }
+  ]
+}

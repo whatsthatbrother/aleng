@@ -1,0 +1,109 @@
+{
+  "id": "c1-u03-l04-checkpoint",
+  "unitId": "c1-u03-nominalization-academic-style",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Emërzimi dhe stili akademik/ekzekutiv (Nominalization)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c1-u03-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë me stil më të mirë akademik C1:",
+      "options": [
+        "The rapid expansion of metro lines mitigated inner-city traffic.",
+        "Because metro lines expanded fast, so inner-city traffic mitigated.",
+        "Expansion of the metro lines yielded to less traffic."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "Emërzim i pastër me 'The rapid expansion of...' + folje transitive 'mitigated'."
+    },
+    {
+      "id": "c1-u03-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e saktë akademike:",
+      "sentenceWithBlank": "Unresolved errors ___ closer scrutiny by independent auditors.",
+      "accepted": [
+        "warrant"
+      ],
+      "options": [
+        "warrant",
+        "stem",
+        "comply",
+        "waive"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Warrant closer scrutiny' = përligjin / kërkojnë shqyrtim më të rreptë."
+    },
+    {
+      "id": "c1-u03-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Kjo politikë solli rezultate inkurajuese (me foljen 'yield').",
+      "acceptedEn": [
+        "This policy yielded encouraging results.",
+        "This policy has yielded encouraging results."
+      ],
+      "hintSq": "Përdor 'yielded encouraging results'.",
+      "errorTags": [],
+      "explanationSq": "'Yield results' është kolokacion i nivelit C1."
+    },
+    {
+      "id": "c1-u03-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Ngadalësimi buron nga rënia e eksporteve.",
+      "tokens": [
+        "The",
+        "slowdown",
+        "stems",
+        "from",
+        "falling",
+        "exports."
+      ],
+      "acceptedEn": [
+        "The slowdown stems from falling exports."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Stems from + falling exports'."
+    },
+    {
+      "id": "c1-u03-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "Vague guidelines often give rise to conflicting interpretations.",
+      "options": [
+        "Udhëzimet e paqarta shpesh lindin interpretime kontradiktore.",
+        "Udhëzimet e paqarta i zgjidhin konfliktet.",
+        "Interpretimet janë gjithmonë identike."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Give rise to' = shkakton / lind."
+    },
+    {
+      "id": "c1-u03-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Remote",
+        "teams",
+        "account",
+        "for",
+        "rising",
+        "productivity."
+      ],
+      "acceptedEn": [
+        "Remote teams account for rising productivity."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Account for' = shpjegojnë / përbëjnë arsyen e..."
+    }
+  ]
+}

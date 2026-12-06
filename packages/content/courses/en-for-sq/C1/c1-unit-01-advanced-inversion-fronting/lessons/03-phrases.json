@@ -1,0 +1,142 @@
+{
+  "id": "c1-u01-l03-phrases",
+  "unitId": "c1-u01-advanced-inversion-fronting",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje retorike dhe theksuese C1",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "p-c1-on-no-account",
+      "textEn": "On no account should quality controls be bypassed.",
+      "meaningSq": "Për asnjë arsye nuk duhen anashkaluar kontrollet e cilësisë.",
+      "register": "formal",
+      "contextSq": "Në rregullore, kontrata ose udhëzime kritike sigurie.",
+      "exampleEn": "On no account should passwords be shared by email.",
+      "exampleSq": "Për asnjë arsye fjalëkalimet s'duhet të ndahen me email.",
+      "cefr": "C1"
+    },
+    {
+      "id": "p-c1-only-after",
+      "textEn": "Only after the audit did the real flaw emerge.",
+      "meaningSq": "Vetëm pas auditimit doli në pah e meta e vërtetë.",
+      "register": "formal",
+      "contextSq": "Kur thekson momentin vendimtar të një zbulimi ('Only after/when + ... + inversion').",
+      "exampleEn": "Only when funding ran dry did managers review costs.",
+      "exampleSq": "Vetëm kur shteruan fondet i rishikuan kostot menaxherët.",
+      "cefr": "C1"
+    },
+    {
+      "id": "p-c1-little-did-imagine",
+      "textEn": "Little did we imagine it would scale globally.",
+      "meaningSq": "Aspak s'e kishim imagjinuar se do të zgjerohej globalisht.",
+      "register": "neutral",
+      "contextSq": "Në fjalime, intervista apo tregime retrospektive.",
+      "exampleEn": "Little did I imagine my short essay would win first prize.",
+      "exampleSq": "Aspak s'e kisha menduar se eseja ime e shkurtër do të fitonte çmimin e parë.",
+      "cefr": "C1"
+    },
+    {
+      "id": "p-c1-not-for-a-moment",
+      "textEn": "Not for a second did she doubt the verdict.",
+      "meaningSq": "As për një sekondë nuk e vuri në dyshim verdiktin.",
+      "register": "neutral",
+      "contextSq": "Për të shprehur bindje ose këmbëngulje të plotë.",
+      "exampleEn": "Not for a moment did the crew consider turning back.",
+      "exampleSq": "As për një çast ekuipazhi nuk mendoi të kthehej pas.",
+      "cefr": "C1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c1-u01-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila frazë me 'Only after...' e bën përmbysjen në pjesën e saktë (të dytën)?",
+      "options": [
+        "Only after testing did they release the update.",
+        "Only after did testing they release the update.",
+        "Only after testing they released the update."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Te 'Only after / Only when', përmbysja ('did they release') ndodh te fjalia KRYESORE!"
+    },
+    {
+      "id": "c1-u01-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazën C1 me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "On no account",
+          "sq": "Për asnjë arsye / kurrsesi"
+        },
+        {
+          "id": "p2",
+          "en": "Little did we imagine",
+          "sq": "Aspak s'e imagjinonim"
+        },
+        {
+          "id": "p3",
+          "en": "Not for a second",
+          "sq": "As për një sekondë"
+        },
+        {
+          "id": "p4",
+          "en": "Only after the audit",
+          "sq": "Vetëm pas auditimit"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Katër shprehje retorike klasike të nivelit C1."
+    },
+    {
+      "id": "c1-u01-l3-ex3",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me parafjalën fikse para 'no account':",
+      "sentenceWithBlank": "___ no account must confidential notes leave this archive.",
+      "accepted": [
+        "On"
+      ],
+      "options": [
+        "On",
+        "In",
+        "By",
+        "At"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'On no account' = ashtu si 'Under no circumstances'."
+    },
+    {
+      "id": "c1-u01-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Not for a second did she regret her decision.",
+      "acceptedSq": [
+        "As për një sekondë nuk u pendua për vendimin e saj.",
+        "Ajo nuk u pendua as për një sekondë për vendimin e saj."
+      ],
+      "hintSq": "'Not for a second' = as për një sekondë.",
+      "errorTags": [],
+      "explanationSq": "Përdorim elegant për bindje të palëkundur."
+    },
+    {
+      "id": "c1-u01-l3-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Only when the second trial succeeded did critics soften their tone.",
+      "options": [
+        "Vetëm kur prova e dytë pati sukses, kritikët e zbutën tonin.",
+        "Kritikët e zbutën tonin para provës së parë.",
+        "Prova e dytë dështoi plotësisht."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Only when ... did critics soften...' = përmbysja në fjalinë kryesore."
+    }
+  ]
+}

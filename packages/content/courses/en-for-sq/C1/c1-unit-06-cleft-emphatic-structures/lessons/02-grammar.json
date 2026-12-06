@@ -1,0 +1,126 @@
+{
+  "id": "c1-u06-l02-grammar",
+  "unitId": "c1-u06-cleft-emphatic-structures",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "It wasn't until... that, All + clause + is & Mbiemër + as/though",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-cleft-concession",
+    "slug": "c1-cleft-and-emphatic-concession",
+    "titleSq": "Theksimi i kohës/arsyes dhe fjalitë koncesive C1",
+    "explanationSq": "1) Theksimi i kohës me 'It wasn't until [kohë] THAT [veprim]': 'It wasn't until midnight that the alert cleared' (= nuk u pastrua para mesnatës; kurrë 'when', gjithmonë 'that'!). 2) 'All + S + do/need/want + is (to) + folje': 'All you need to do is sign here'. 3) 'The reason why ... is that ...' (kurrë 'is because'). 4) Koncesioni i avancuar C1: 'Mbiemër + as/though + kryefjalë + folje' ('Exhausted though we were, we continued') dhe 'However + mbiemër / No matter how + mbiemër + kryefjalë + folje' ('No matter how hard it gets').",
+    "albanianContrastSq": "Dy gabime të përsëritura te shqiptarët: 1) Te 'The reason why...', në shqip thuhet 'Arsyeja pse ... është SEPSE ...', ndaj thonë gabimisht 'The reason why I came is because...' — në anglishten e saktë C1 thuhet 'is THAT...', jo 'is because'! 2) Te 'It wasn't until ...', vendosin 'when' në vend të 'that'.",
+    "commonErrors": [
+      {
+        "wrong": "The reason why costs rose is because fuel became expensive.",
+        "right": "The reason why costs rose is that fuel became expensive.",
+        "noteSq": "Pas 'The reason why ... is' vjen gjithmonë 'that' (jo 'because', pasi 'reason' e mbart tashmë shkakun!).",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "It wasn't until 2022 when fiber reached our village.",
+        "right": "It wasn't until 2022 that fiber reached our village.",
+        "noteSq": "Struktura 'It is/was not until ... THAT' përdor 'that' (ose përmbysje 'Not until 2022 did fiber reach').",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u06-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali C1 zbaton saktë strukturën 'The reason why...'?",
+      "options": [
+        "The reason why voters hesitated is that the timetable felt rushed.",
+        "The reason why voters hesitated is because the timetable felt rushed.",
+        "It wasn't until Friday when voters decided."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'The reason why ... is THAT...' dhe 'It wasn't until ... THAT'."
+    },
+    {
+      "id": "c1-u06-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë koncesive elegante (Mbiemër + though/as + ...):",
+      "sentenceWithBlank": "Compelling ___ the argument seemed, the board requested more data.",
+      "accepted": [
+        "though",
+        "as"
+      ],
+      "options": [
+        "though",
+        "but",
+        "despite",
+        "although"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Mbiemër + as/though + kryefjalë + folje' = Sado bindës që dukej..."
+    },
+    {
+      "id": "c1-u06-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: E vetmja gjë që duam është një përgjigje e drejtë.",
+      "tokens": [
+        "All",
+        "we",
+        "want",
+        "is",
+        "one",
+        "fair",
+        "answer."
+      ],
+      "acceptedEn": [
+        "All we want is one fair answer."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'All + subject + want + is...'."
+    },
+    {
+      "id": "c1-u06-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "No",
+        "matter",
+        "how",
+        "daunting",
+        "it",
+        "looks,",
+        "keep",
+        "going."
+      ],
+      "acceptedEn": [
+        "No matter how daunting it looks, keep going."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'No matter how + mbiemër + kryefjalë + folje'."
+    },
+    {
+      "id": "c1-u06-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Vetëm në qershor arritëm konsensus (me 'It wasn't until').",
+      "acceptedEn": [
+        "It wasn't until June that we reached consensus.",
+        "It wasn't until June that we reached a consensus.",
+        "It was not until June that we reached consensus."
+      ],
+      "hintSq": "'It wasn't until June THAT we reached...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Mos harro 'that' pas kohës!"
+    }
+  ]
+}

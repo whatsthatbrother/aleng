@@ -1,0 +1,126 @@
+{
+  "id": "c1-u01-l02-grammar",
+  "unitId": "c1-u01-advanced-inversion-fronting",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Përmbysja C1: Under no circumstances, No sooner... than, So... that",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-advanced-inversion",
+    "slug": "c1-advanced-inversion-fronting",
+    "titleSq": "Përmbysja e plotë e gjuhës formale (C1 Inversion & Fronting)",
+    "explanationSq": "Kur vendos shprehje negative ose kufizuese në krye të fjalisë, ndihmësi kalon PARA kryefjalës: 1) 'Under no circumstances / At no point / On no account + should/did/have + subject + verb'. 2) 'Little did they know / Little did she suspect' (= nuk e kishin idenë). 3) 'No sooner had + subject + V3 ... THAN ...' (menjëherë sapo) dhe 'Hardly / Scarcely had + subject + V3 ... WHEN ...'. 4) Fronting me 'So + adj + was/were + noun + that...' ose 'Such + was + noun + that...'.",
+    "albanianContrastSq": "Dy kurthe klasike C1: së pari, shqipfolësit harrojnë ndihmësin 'did/had' te 'Little did I know' (thonë gabimisht 'Little I knew'); së dyti, te 'No sooner... than' përdorin 'when' në vend të 'than' (krahasorja 'sooner' lidhet vetëm me 'than', ndërsa 'hardly/scarcely' lidhet me 'when'!).",
+    "commonErrors": [
+      {
+        "wrong": "No sooner had the bell rung when students left the hall.",
+        "right": "No sooner had the bell rung than students left the hall.",
+        "noteSq": "'No sooner' shoqërohet GJITHMONË me 'than' (jo 'when').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Little we suspected that the policy would change overnight.",
+        "right": "Little did we suspect that the policy would change overnight.",
+        "noteSq": "Pas 'Little' në fillim me kuptim mohues ('aspak'), duhet përmbysja me 'did + suspect'.",
+        "errorTag": "ALB_DO_SUPPORT"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u01-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin e 'No sooner...'?",
+      "options": [
+        "No sooner had he signed the lease than the rent dropped.",
+        "No sooner had he signed the lease when the rent dropped.",
+        "No sooner he had signed the lease than the rent dropped."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'No sooner + had + subject + V3 ... + than'."
+    },
+    {
+      "id": "c1-u01-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso lidhëzën e duhur pas 'Scarcely had...':",
+      "sentenceWithBlank": "Scarcely had we uploaded the update ___ traffic doubled.",
+      "accepted": [
+        "when"
+      ],
+      "options": [
+        "when",
+        "than",
+        "that",
+        "which"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Hardly / Scarcely ... WHEN', ndryshe nga 'No sooner ... THAN'."
+    },
+    {
+      "id": "c1-u01-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Pak e dinin ata sa shpejt do të ndryshonte gjithçka.",
+      "tokens": [
+        "Little",
+        "did",
+        "they",
+        "know",
+        "how",
+        "quickly",
+        "everything",
+        "would",
+        "change."
+      ],
+      "acceptedEn": [
+        "Little did they know how quickly everything would change."
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "'Little did they know...'."
+    },
+    {
+      "id": "c1-u01-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë (fronting me 'So'):",
+      "tokens": [
+        "So",
+        "compelling",
+        "was",
+        "her",
+        "case",
+        "that",
+        "everyone",
+        "agreed."
+      ],
+      "acceptedEn": [
+        "So compelling was her case that everyone agreed."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'So + mbiemër + folje + kryefjalë + that...'."
+    },
+    {
+      "id": "c1-u01-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me përmbysje: Në asnjë moment nuk u ankua ekipi.",
+      "acceptedEn": [
+        "At no point did the team complain.",
+        "At no time did the team complain."
+      ],
+      "hintSq": "Nis me 'At no point did...'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "'At no point + did + kryefjalë + folje bazë'."
+    }
+  ]
+}

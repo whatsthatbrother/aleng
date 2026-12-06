@@ -1,0 +1,120 @@
+{
+  "id": "c1-u01-l04-checkpoint",
+  "unitId": "c1-u01-advanced-inversion-fronting",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Përmbysja e avancuar dhe fronting (Under no circumstances / Little did)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c1-u01-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë C1 pa asnjë gabim:",
+      "options": [
+        "Under no circumstances should unverified claims reach print.",
+        "Under no circumstance unverified claims should reach print.",
+        "No sooner had he spoken when the room went silent."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Under no circumstances (shumës) + should + kryefjalë + folje'."
+    },
+    {
+      "id": "c1-u01-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë me 'So + mbiemër':",
+      "sentenceWithBlank": "So convincing ___ the data that the board voted yes immediately.",
+      "accepted": [
+        "was"
+      ],
+      "options": [
+        "was",
+        "did",
+        "had",
+        "were"
+      ],
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Data' këtu merret si njëjës masiv ('was the data')."
+    },
+    {
+      "id": "c1-u01-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me përmbysje: Sapo kishte zbritur avioni kur nisi shiu.",
+      "acceptedEn": [
+        "Hardly had the plane landed when it started raining.",
+        "Scarcely had the plane landed when it started raining.",
+        "No sooner had the plane landed than it started raining."
+      ],
+      "hintSq": "Përdor 'Hardly had ... when' ose 'No sooner had ... than'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përmbysje kohore e nivelit C1."
+    },
+    {
+      "id": "c1-u01-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: E tillë ishte përmasa e krizës sa të gjithë bashkëpunuan.",
+      "tokens": [
+        "Such",
+        "was",
+        "the",
+        "magnitude",
+        "of",
+        "the",
+        "crisis",
+        "that",
+        "everyone",
+        "cooperated."
+      ],
+      "acceptedEn": [
+        "Such was the magnitude of the crisis that everyone cooperated."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Such + was + noun phrase + that...'."
+    },
+    {
+      "id": "c1-u01-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh interpretimin e saktë:",
+      "audioTextEn": "At no point did the minister foresee how fast costs would escalate.",
+      "options": [
+        "Në asnjë moment ministri s'e parashikoi sa shpejt do të rriteshin kostot.",
+        "Ministri e kishte parashikuar rritjen e kostove që në fillim.",
+        "Kostot nuk ndryshuan aspak."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'At no point did ... foresee' = në asnjë pikë s'e parashikoi."
+    },
+    {
+      "id": "c1-u01-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Never",
+        "before",
+        "have",
+        "we",
+        "seen",
+        "such",
+        "unprecedented",
+        "growth."
+      ],
+      "acceptedEn": [
+        "Never before have we seen such unprecedented growth."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Never before + have + we + V3'."
+    }
+  ]
+}

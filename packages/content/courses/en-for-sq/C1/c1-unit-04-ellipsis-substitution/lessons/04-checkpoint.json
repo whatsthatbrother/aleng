@@ -1,0 +1,115 @@
+{
+  "id": "c1-u04-l04-checkpoint",
+  "unitId": "c1-u04-ellipsis-substitution",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Elipsa dhe zëvendësimi natyral (do so / if not / so do I)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c1-u04-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë 'do so' dhe shmang përsëritjen?",
+      "options": [
+        "Those who wish to withdraw an application may do so before July.",
+        "Those who wish to withdraw an application may make so before July.",
+        "She asked me to verify the draft, so I did so it."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "'Do so' (pa 'it' pas tij dhe me 'do', jo 'make')."
+    },
+    {
+      "id": "c1-u04-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso elipsën pas foljes së dëshirës:",
+      "sentenceWithBlank": "I didn't revise the whole appendix, though I probably ought ___.",
+      "accepted": [
+        "to"
+      ],
+      "options": [
+        "to",
+        "do",
+        "so",
+        "for"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas 'ought', 'to' duhet lënë patjetër në elipsë ('ought to')."
+    },
+    {
+      "id": "c1-u04-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: A mbaroi takimi? — Mendoj se po (me 'believe').",
+      "acceptedEn": [
+        "Is the meeting over? — I believe so.",
+        "I believe so."
+      ],
+      "hintSq": "Përdor 'I believe so.'",
+      "errorTags": [],
+      "explanationSq": "'I believe so / I suppose so / I expect so'."
+    },
+    {
+      "id": "c1-u04-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Mes cilësisë dhe shpejtësisë, zgjodhëm të parën.",
+      "tokens": [
+        "Between",
+        "quality",
+        "and",
+        "speed,",
+        "we",
+        "chose",
+        "the",
+        "former."
+      ],
+      "acceptedEn": [
+        "Between quality and speed, we chose the former."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'The former' referon te 'quality'."
+    },
+    {
+      "id": "c1-u04-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh përgjigjen e duhur:",
+      "audioTextEn": "Will the committee postpone the hearing? — I suspect not.",
+      "options": [
+        "Folësi dyshon / mendon se komiteti NUK do ta shtyjë seancën.",
+        "Folësi është i sigurt se seanca u shty.",
+        "Folësi nuk e dëgjoi pyetjen."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'I suspect not' = mendoj / dyshoj se jo."
+    },
+    {
+      "id": "c1-u04-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "He",
+        "didn't",
+        "apologize,",
+        "nor",
+        "did",
+        "he",
+        "intend",
+        "to."
+      ],
+      "acceptedEn": [
+        "He didn't apologize, nor did he intend to."
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Kombinohet përmbysja ('nor did he') me elipsën ('intend to')."
+    }
+  ]
+}

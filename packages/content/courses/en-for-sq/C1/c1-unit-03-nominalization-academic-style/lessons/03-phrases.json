@@ -1,0 +1,140 @@
+{
+  "id": "c1-u03-l03-phrases",
+  "unitId": "c1-u03-nominalization-academic-style",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje shkak–pasoje për ese dhe raporte C1",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "p-c1-stem-from",
+      "textEn": "The slowdown stems primarily from supply bottlenecks.",
+      "meaningSq": "Ngadalësimi buron kryesisht nga ngërçet e furnizimit.",
+      "register": "formal",
+      "contextSq": "Për të shpjeguar shkakun rrënjësor në analiza.",
+      "exampleEn": "Most billing disputes stem from unclear onboarding terms.",
+      "exampleSq": "Shumica e mosmarrëveshjeve të faturimit burojnë nga kushte të paqarta hyrëse.",
+      "cefr": "C1"
+    },
+    {
+      "id": "p-c1-account-for",
+      "textEn": "Renewable sources now account for half of peak output.",
+      "meaningSq": "Burimet e ripërtëritshme tani përbëjnë gjysmën e prodhimit maksimal.",
+      "register": "formal",
+      "contextSq": "Kur citon shifra, grafika ose përqindje.",
+      "exampleEn": "Small businesses account for over seventy percent of local jobs.",
+      "exampleSq": "Bizneset e vogla përbëjnë mbi 70% të vendeve vendore të punës.",
+      "cefr": "C1"
+    },
+    {
+      "id": "p-c1-give-rise-to",
+      "textEn": "Ambiguous rules often give rise to inconsistent verdicts.",
+      "meaningSq": "Rregullat e paqarta shpesh lindin / shkaktojnë vendime jokoherente.",
+      "register": "formal",
+      "contextSq": "Sinonimi i sofistikuar C1 për 'cause'.",
+      "exampleEn": "Rapid automation gave rise to fresh retraining debates.",
+      "exampleSq": "Automatizimi i shpejtë nxiti debate të reja për rikualifikimin.",
+      "cefr": "C1"
+    },
+    {
+      "id": "p-c1-by-the-same-token",
+      "textEn": "By the same token, cuts in training hurt quality.",
+      "meaningSq": "Për të njëjtën arsye / Po ashtu, shkurtimet në trajnim dëmtojnë cilësinë.",
+      "register": "neutral",
+      "contextSq": "Për të lidhur një argument paralel me të njëjtën logjikë.",
+      "exampleEn": "Fair pay retains talent; by the same token, recognition keeps morale high.",
+      "exampleSq": "Paga e drejtë mban talentet; po ashtu, vlerësimi mban lart moralin.",
+      "cefr": "C1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c1-u03-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje përdoret me statistika për të thënë 'përbëjnë X%'?",
+      "options": [
+        "account for",
+        "stem from",
+        "give rise to"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Account for + percentage/share' = përbëjnë një pjesë të caktuar; 'stem from' = burojnë nga."
+    },
+    {
+      "id": "c1-u03-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat akademike shkak–pasojë me kuptimin:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "stem from",
+          "sq": "buron nga / vjen prej"
+        },
+        {
+          "id": "p2",
+          "en": "account for",
+          "sq": "përbën (përqindje / arsye)"
+        },
+        {
+          "id": "p3",
+          "en": "give rise to",
+          "sq": "shkakton / nxit"
+        },
+        {
+          "id": "p4",
+          "en": "by the same token",
+          "sq": "për të njëjtën arsye / po kështu"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Katër lidhëza/folje kyçe për kohezion akademik C1."
+    },
+    {
+      "id": "c1-u03-l3-ex3",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën pas 'stem':",
+      "sentenceWithBlank": "Many translation slips stem ___ literal word-for-word habits.",
+      "accepted": [
+        "from"
+      ],
+      "options": [
+        "from",
+        "of",
+        "by",
+        "in"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Stem FROM' = rrjedh / buron nga."
+    },
+    {
+      "id": "c1-u03-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Coastal tourism accounts for a third of seasonal jobs.",
+      "acceptedSq": [
+        "Turizmi bregdetar përbën një të tretën e vendeve sezonale të punës.",
+        "Turizmi bregdetar zë një të tretën e punësimeve sezonale."
+      ],
+      "hintSq": "'Account for' = përbën / zë.",
+      "errorTags": [],
+      "explanationSq": "Shprehje e saktë për analiza ekonomike."
+    },
+    {
+      "id": "c1-u03-l3-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Tighter budgets exacerbate pressure on schools; by the same token, clear priorities help.",
+      "options": [
+        "Buxhetet e shtrënguara shtojnë presionin; po ashtu, prioritetet e qarta ndihmojnë.",
+        "Buxhetet e shtrënguara e zgjidhin çdo problem vetvetiu.",
+        "Prioritetet e qarta s'kanë asnjë efekt."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'By the same token' lidh dy vëzhgime logjike paralele."
+    }
+  ]
+}

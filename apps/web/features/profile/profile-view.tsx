@@ -359,13 +359,15 @@ export function ProfileView({
                       <span
                         className={cn(
                           "inline-flex items-center gap-1.5 font-semibold",
-                          lvl.code === "B2"
-                            ? "text-amber-700 dark:text-amber-400"
-                            : lvl.code === "B1"
-                              ? "text-violet-700 dark:text-violet-400"
-                              : lvl.code === "A2"
-                                ? "text-sky-700 dark:text-sky-400"
-                                : "text-emerald-700 dark:text-emerald-400"
+                          lvl.code === "C1"
+                            ? "text-rose-700 dark:text-rose-400"
+                            : lvl.code === "B2"
+                              ? "text-amber-700 dark:text-amber-400"
+                              : lvl.code === "B1"
+                                ? "text-violet-700 dark:text-violet-400"
+                                : lvl.code === "A2"
+                                  ? "text-sky-700 dark:text-sky-400"
+                                  : "text-emerald-700 dark:text-emerald-400"
                         )}
                       >
                         <Trophy className="h-3.5 w-3.5" />
