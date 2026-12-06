@@ -1,0 +1,140 @@
+{
+  "id": "b2-u08-l03-phrases",
+  "unitId": "b2-u08-advanced-reported-speech",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza për përmbledhjen e takimeve dhe citimin",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "p-b2-to-put-it-briefly",
+      "textEn": "To summarize what was agreed...",
+      "meaningSq": "Për të përmbledhur çfarë u ra dakord...",
+      "register": "formal",
+      "contextSq": "Në fund të mbledhjeve ose në minuta zyrtare.",
+      "exampleEn": "To summarize what was agreed, Phase 1 starts on Monday.",
+      "exampleSq": "Për të përmbledhur çfarë u ra dakord, Faza 1 nis të hënën.",
+      "cefr": "B2"
+    },
+    {
+      "id": "p-b2-for-the-record",
+      "textEn": "Just for the record, I opposed that clause.",
+      "meaningSq": "Sa për saktësi / protokoll, unë e kundërshtova atë klauzolë.",
+      "register": "neutral",
+      "contextSq": "Kur do të lësh qëndrimin tënd të qartë në një diskutim.",
+      "exampleEn": "For the record, our team delivered its part on schedule.",
+      "exampleSq": "Sa për saktësi, ekipi ynë e dorëzoi pjesën e vet në orar.",
+      "cefr": "B2"
+    },
+    {
+      "id": "p-b2-misquoted",
+      "textEn": "Her remarks were taken out of context.",
+      "meaningSq": "Komentet e saj u nxorën jashtë kontekstit.",
+      "register": "formal",
+      "contextSq": "Kur sqaron një keqkuptim mediatik ose publik.",
+      "exampleEn": "The headline misled readers because his quote was taken out of context.",
+      "exampleSq": "Titulli i çoi lexuesit gabim sepse citati i tij u nxor jashtë kontekstit.",
+      "cefr": "B2"
+    },
+    {
+      "id": "p-b2-word-for-word",
+      "textEn": "He promised to keep us posted.",
+      "meaningSq": "Ai premtoi të na mbante të informuar.",
+      "register": "informal",
+      "contextSq": "Në biseda pune pas një takimi.",
+      "exampleEn": "The HR director promised to keep us posted by Friday.",
+      "exampleSq": "Drejtori i HR premtoi të na mbante të informuar deri të premten.",
+      "cefr": "B2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2-u08-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë 'His quote was taken out of context'?",
+      "options": [
+        "Citati i tij u shkëput nga konteksti origjinal dhe u keqkuptua.",
+        "Ai foli shumë gjatë në konferencë.",
+        "Ai i harroi shënimet në shtëpi."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Taken out of context' = nxjerrë jashtë kontekstit."
+    },
+    {
+      "id": "b2-u08-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazën me kuptimin:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "for the record",
+          "sq": "sa për saktësi / regjistrim zyrtar"
+        },
+        {
+          "id": "p2",
+          "en": "keep someone posted",
+          "sq": "mbaj dikë të informuar"
+        },
+        {
+          "id": "p3",
+          "en": "taken out of context",
+          "sq": "nxjerrë jashtë kontekstit"
+        },
+        {
+          "id": "p4",
+          "en": "summarize what was agreed",
+          "sq": "përmbledh çfarë u vendos"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza kyçe për gazetari dhe mbledhje biznesi."
+    },
+    {
+      "id": "b2-u08-l3-ex3",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen për protokollin:",
+      "sentenceWithBlank": "Just ___ the record, I warned them about that risk in May.",
+      "accepted": [
+        "for"
+      ],
+      "options": [
+        "for",
+        "on",
+        "at",
+        "by"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Just for the record' = sa për saktësi."
+    },
+    {
+      "id": "b2-u08-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "He promised to keep us posted.",
+      "acceptedSq": [
+        "Ai premtoi të na mbante të informuar.",
+        "Ai premtoi se do të na mbajë të informuar."
+      ],
+      "hintSq": "'Keep us posted' = të na njoftojë / mbajë në dijeni.",
+      "errorTags": [],
+      "explanationSq": "Shprehje e zakonshme pas takimeve ose intervistave."
+    },
+    {
+      "id": "b2-u08-l3-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh përgjigjen e saktë:",
+      "audioTextEn": "To summarize what was agreed, all teams will submit budgets by Tuesday.",
+      "options": [
+        "Për ta përmbledhur, të gjitha ekipet dorëzojnë buxhetet deri të martën.",
+        "Takimi u shty për javën tjetër.",
+        "Askush nuk pranoi të përgatiste buxhet."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Submit budgets by Tuesday' = dorëzojnë buxhetet deri të martën."
+    }
+  ]
+}

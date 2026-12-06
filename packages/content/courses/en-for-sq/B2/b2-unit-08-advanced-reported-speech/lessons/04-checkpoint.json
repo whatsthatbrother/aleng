@@ -1,0 +1,116 @@
+{
+  "id": "b2-u08-l04-checkpoint",
+  "unitId": "b2-u08-advanced-reported-speech",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Foljet raportuese të avancuara (advise, deny, accuse, insist)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u08-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "Mira reminded her colleague to back up the files.",
+        "Mira reminded to her colleague backing up the files.",
+        "Mira suggested her colleague backing up the files."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Remind + someone + to + folje bazë'."
+    },
+    {
+      "id": "b2-u08-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e saktë pas 'congratulate':",
+      "sentenceWithBlank": "Everyone congratulated Arben ___ winning the national prize.",
+      "accepted": [
+        "on"
+      ],
+      "options": [
+        "on",
+        "for",
+        "of",
+        "with"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Në anglisht thuhet 'congratulate someone ON + -ing' (jo 'for'!)."
+    },
+    {
+      "id": "b2-u08-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo më këshilloi të mos e nënshkruaja menjëherë.",
+      "acceptedEn": [
+        "She advised me not to sign immediately.",
+        "She advised me not to sign right away.",
+        "She advised me not to sign it immediately."
+      ],
+      "hintSq": "'Advise someone NOT TO + folje'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Forma mohore me infinitiv vendos 'not' para 'to': 'not to sign'."
+    },
+    {
+      "id": "b2-u08-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Kritiku e akuzoi autorin për plagjiaturë.",
+      "tokens": [
+        "The",
+        "critic",
+        "accused",
+        "the",
+        "author",
+        "of",
+        "plagiarism."
+      ],
+      "acceptedEn": [
+        "The critic accused the author of plagiarism."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Accuse sb of + noun / -ing'."
+    },
+    {
+      "id": "b2-u08-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe gjej si e raportoi folësi takimin:",
+      "audioTextEn": "They urged the city council to clarify the new parking rules.",
+      "options": [
+        "Ata i bënë thirrje këshillit bashkiak t'i qartësonte rregullat e reja të parkimit.",
+        "Këshilli bashkiak i anuloi të gjitha gjobat.",
+        "Ata mohuan se kishte rregulla të reja."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Urge + sb + to clarify' = i bëri thirrje të qartësonte."
+    },
+    {
+      "id": "b2-u08-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "insisted",
+        "on",
+        "verifying",
+        "every",
+        "single",
+        "figure."
+      ],
+      "acceptedEn": [
+        "She insisted on verifying every single figure."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Insist on + -ing' është modeli standard B2."
+    }
+  ]
+}

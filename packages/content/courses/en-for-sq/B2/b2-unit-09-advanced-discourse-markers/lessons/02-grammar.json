@@ -1,0 +1,128 @@
+{
+  "id": "b2-u09-l02-grammar",
+  "unitId": "b2-u09-advanced-discourse-markers",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Parafjalë vs Lidhëza (Despite vs Although / Due to vs Because)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-discourse-markers",
+    "slug": "b2-discourse-markers-contrast",
+    "titleSq": "Saktësia pas lidhëzave të kontrastit, shkakut dhe kushtit",
+    "explanationSq": "1) Pas 'Despite / In spite of / Due to / Owing to' vjen VETËM emër, përemër ose '-ing' ('Despite the rain...', 'In spite of arriving late...', 'Due to heavy traffic...'). Për fjali të plotë përdor 'Despite the fact that...'. 2) Pas 'Although / Even though / Whereas / Provided that' vjen fjali e plotë me kryefjalë + folje. 3) Për qëllimin negativ përdor 'in order not to' ose 'so as not to' (kurrë 'for not to').",
+    "albanianContrastSq": "Gabimi nr. 1 i nxënësve B1–B2 është përzierja e kategorive: thonë 'Despite it was raining' (GABIM!) ose 'Due to she was sick' (GABIM!), sepse në shqip 'pavarësisht se' merr folje. Po ashtu, kurrë mos përdor 'will' pas 'provided that' ose 'as long as' kur flet për të ardhmen!",
+    "commonErrors": [
+      {
+        "wrong": "Despite the flight was delayed, we caught the train.",
+        "right": "Although the flight was delayed, we caught the train. / Despite the delay, ...",
+        "noteSq": "Pas 'Despite' nuk vjen fjali me folje ('was delayed'); përdor 'Despite + emër' ose 'Although + fjali'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "I wrote it down for not to forget.",
+        "right": "I wrote it down in order not to forget. / so as not to forget.",
+        "noteSq": "Në anglisht qëllimi me paskajore nuk përdor 'for'; përdor 'in order (not) to'.",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u09-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka përdorim të saktë pas lidhëzës/parafjalës?",
+      "options": [
+        "Owing to poor weather, the summit moved indoors.",
+        "Owing to the weather was poor, the summit moved indoors.",
+        "Because the poor weather, the summit moved indoors."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Owing to / Due to + grup emëror'; 'Because + fjali' (ose 'Because of + emër')."
+    },
+    {
+      "id": "b2-u09-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me lidhëzën që krahason dy fakte të njëkohshme:",
+      "sentenceWithBlank": "Urban salaries rose steadily, ___ rural wages remained flat.",
+      "accepted": [
+        "whereas",
+        "while"
+      ],
+      "options": [
+        "whereas",
+        "despite",
+        "due to",
+        "provided"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Whereas' krahason drejtpërdrejt dy realitete të kundërta ('ndërsa')."
+    },
+    {
+      "id": "b2-u09-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: E shënova që të mos e harroja.",
+      "tokens": [
+        "I",
+        "wrote",
+        "it",
+        "down",
+        "so",
+        "as",
+        "not",
+        "to",
+        "forget."
+      ],
+      "acceptedEn": [
+        "I wrote it down so as not to forget."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'So as not to + folje' ose 'in order not to + folje'."
+    },
+    {
+      "id": "b2-u09-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "In",
+        "spite",
+        "of",
+        "facing",
+        "criticism,",
+        "the",
+        "plan",
+        "worked."
+      ],
+      "acceptedEn": [
+        "In spite of facing criticism, the plan worked."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'In spite of + -ing' ('facing criticism')."
+    },
+    {
+      "id": "b2-u09-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Do të nënshkruajmë me kusht që ta kontrollojmë të dhënën.",
+      "acceptedEn": [
+        "We will sign provided that we check the data.",
+        "We'll sign provided that we check the data.",
+        "We will sign provided we check the data."
+      ],
+      "hintSq": "Mos përdor 'will' pas 'provided that'!",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'provided that' përdoret Present Simple ('we check'), jo 'will check'."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "b2-u07-l04-checkpoint",
+  "unitId": "b2-u07-wish-regrets",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Dëshirat dhe pendimet (wish / if only / would rather)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u07-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "If only we hadn't overlooked that safety check!",
+        "If only we didn't overlook that safety check yesterday!",
+        "If only we wouldn't have overlooked it!"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pendimi për të shkuarën kërkon 'If only + had(n't) + V3'."
+    },
+    {
+      "id": "b2-u07-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e saktë:",
+      "sentenceWithBlank": "It's high time you ___ a clear decision about your internship.",
+      "accepted": [
+        "made"
+      ],
+      "options": [
+        "made",
+        "make",
+        "have made",
+        "will make"
+      ],
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "'It's high time + Past Simple' dhe kolokacioni 'make a decision'."
+    },
+    {
+      "id": "b2-u07-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Më mirë do të doja të mos vije vonë nesër.",
+      "acceptedEn": [
+        "I'd rather you didn't arrive late tomorrow.",
+        "I would rather you didn't arrive late tomorrow.",
+        "I'd rather you didn't come late tomorrow."
+      ],
+      "hintSq": "'I'd rather you didn't...'",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Would rather + person + didn't + folje' vlen edhe për të ardhmen."
+    },
+    {
+      "id": "b2-u07-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Do të doja të kisha mësuar anglisht më herët.",
+      "tokens": [
+        "I",
+        "wish",
+        "I",
+        "had",
+        "learned",
+        "English",
+        "sooner."
+      ],
+      "acceptedEn": [
+        "I wish I had learned English sooner."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'I wish + I + had + V3'."
+    },
+    {
+      "id": "b2-u07-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh interpretimin e saktë:",
+      "audioTextEn": "With hindsight, I wish I hadn't turned down that scholarship.",
+      "options": [
+        "Folësi pendohet që e refuzoi bursën.",
+        "Folësi fitoi një bursë të re sot.",
+        "Folësi nuk aplikoi fare."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Turn down' = refuzoj; 'wish I hadn't turned down' = pendohem që e refuzova."
+    },
+    {
+      "id": "b2-u07-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos në rendin e saktë:",
+      "tokens": [
+        "There's",
+        "no",
+        "point",
+        "regretting",
+        "a",
+        "past",
+        "outcome."
+      ],
+      "acceptedEn": [
+        "There's no point regretting a past outcome."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'There's no point + -ing'."
+    }
+  ]
+}

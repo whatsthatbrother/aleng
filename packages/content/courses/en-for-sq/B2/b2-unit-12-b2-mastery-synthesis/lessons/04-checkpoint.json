@@ -1,0 +1,114 @@
+{
+  "id": "b2-u12-l04-checkpoint",
+  "unitId": "b2-u12-b2-mastery-synthesis",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Sinteza B2: Argumentimi dhe rrjedhshmëria (B2 Mastery Review)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u12-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë B2 pa asnjë gabim gramatikor:",
+      "options": [
+        "Not only did they reduce waste, but they also created green jobs.",
+        "Not only they reduced waste, but also created green jobs.",
+        "Despite they faced skepticism, the initiative succeeded."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Përmbysja e saktë me 'Not only did they reduce...'."
+    },
+    {
+      "id": "b2-u12-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen raportuese ose shprehjen e saktë:",
+      "sentenceWithBlank": "___ finished their B2 journey, the students feel ready for academic debates.",
+      "accepted": [
+        "Having"
+      ],
+      "options": [
+        "Having",
+        "Had",
+        "Have",
+        "To have"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Having + V3' tregon përfundimin e hapit të parë."
+    },
+    {
+      "id": "b2-u12-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Po të kishim investuar në edukim, do të shihnim rezultate tani.",
+      "acceptedEn": [
+        "If we had invested in education, we would see results now.",
+        "Had we invested in education, we would see results now."
+      ],
+      "hintSq": "Kushtore e përzier (e shkuara -> 'now').",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Had invested' + 'would see now'."
+    },
+    {
+      "id": "b2-u12-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Thuhet se ajo e udhëhoqi reformën.",
+      "tokens": [
+        "She",
+        "is",
+        "said",
+        "to",
+        "have",
+        "led",
+        "the",
+        "reform."
+      ],
+      "acceptedEn": [
+        "She is said to have led the reform."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pësorja raportuese për veprim të shkuar: 'is said to have + V3'."
+    },
+    {
+      "id": "b2-u12-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh përgjigjen e duhur:",
+      "audioTextEn": "It goes without saying that sustainable growth depends on transparent leadership.",
+      "options": [
+        "Nënkuptohet vetvetiu se rritja e qëndrueshme varet nga udhëheqja transparente.",
+        "Rritja nuk ka lidhje me transparencën.",
+        "Askush nuk flet për rritje të qëndrueshme."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjali sintetizuese e nivelit B2."
+    },
+    {
+      "id": "b2-u12-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "I",
+        "wish",
+        "everyone",
+        "had",
+        "been",
+        "equally",
+        "resilient."
+      ],
+      "acceptedEn": [
+        "I wish everyone had been equally resilient."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'I wish + everyone + had been + equally resilient'."
+    }
+  ]
+}

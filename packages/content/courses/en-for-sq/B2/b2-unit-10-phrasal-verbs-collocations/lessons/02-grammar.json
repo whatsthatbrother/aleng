@@ -1,0 +1,125 @@
+{
+  "id": "b2-u10-l02-grammar",
+  "unitId": "b2-u10-phrasal-verbs-collocations",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Ndarja e foljeve frazore & Kolokacionet me make/take/pose",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-phrasal-separability",
+    "slug": "b2-phrasal-verbs-separability",
+    "titleSq": "Kur ndahen foljet frazore dhe si zgjidhen kolokacionet",
+    "explanationSq": "1) Folje frazore të ndashme (separable): me emër mund të thuash 'carry out the plan' OSE 'carry the plan out'. POR me PËREMËR ('it / them') përemri shkon DETYRIMISHT NË MES: 'carry it out', 'rule it out', 'turn it down' — kurrë 'rule out it'! 2) Foljet me 3 pjesë (three-word phrasals) si 'put up with', 'live up to', 'come up with', 'look down on' NUK NDAHEN KURRË: 'put up with it'. 3) Kolokacione tipike B2: 'pose a threat/challenge', 'raise awareness', 'bear in mind', 'meet a requirement'.",
+    "albanianContrastSq": "Në shqip mund të thuash 'përjashtoje atë' duke e lënë përemrin në fund; prandaj shqipfolësit shpesh thonë gabimisht 'Let's sort out it' ose 'Don't put off it'. Në anglisht përemri i shkurtër futet mes foljes dhe grimcës: 'sort it out', 'put it off', 'bring it about'!",
+    "commonErrors": [
+      {
+        "wrong": "That option looks risky, so we should rule out it.",
+        "right": "That option looks risky, so we should rule it out.",
+        "noteSq": "Kur kundrinori është përemër ('it/them'), vendose mes foljes dhe grimcës.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "This new software puts a big challenge for beginners.",
+        "right": "This new software poses a challenge for beginners.",
+        "noteSq": "Kolokacioni i saktë është 'pose a challenge / threat', jo 'put a challenge'.",
+        "errorTag": "ALB_MAKE_DO"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u10-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e vendos përemrin 'it' në pozicionin e saktë?",
+      "options": [
+        "The offer was generous, yet she turned it down.",
+        "The offer was generous, yet she turned down it.",
+        "She couldn't put it up with anymore."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Turn it down' ndahet; 'put up with it' (3 pjesë) nuk ndahet kurrë."
+    },
+    {
+      "id": "b2-u10-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso kolokacionin fiks me 'challenge':",
+      "sentenceWithBlank": "Rising energy prices ___ a serious challenge for small bakeries.",
+      "accepted": [
+        "pose",
+        "present"
+      ],
+      "options": [
+        "pose",
+        "make",
+        "do",
+        "put"
+      ],
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "Në anglisht thuhet 'pose a challenge / pose a threat'."
+    },
+    {
+      "id": "b2-u10-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Duhet ta kemi parasysh koston.",
+      "tokens": [
+        "We",
+        "must",
+        "bear",
+        "the",
+        "cost",
+        "in",
+        "mind."
+      ],
+      "acceptedEn": [
+        "We must bear the cost in mind."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kolokacioni formal: 'bear something in mind' (= keep in mind)."
+    },
+    {
+      "id": "b2-u10-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "came",
+        "up",
+        "with",
+        "a",
+        "brilliant",
+        "strategy."
+      ],
+      "acceptedEn": [
+        "She came up with a brilliant strategy."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Come up with' (3 fjalë, e pandashme) = shpiku / gjeti një ide."
+    },
+    {
+      "id": "b2-u10-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Le ta zgjidhim (atë problem) menjëherë (me përemrin 'it').",
+      "acceptedEn": [
+        "Let's sort it out right away.",
+        "Let's sort it out immediately.",
+        "Let us sort it out right away."
+      ],
+      "hintSq": "Vendose 'it' mes 'sort' dhe 'out'!",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Sort it out' = zgjidhim / sqarojmë atë çështje."
+    }
+  ]
+}

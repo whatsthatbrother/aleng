@@ -1,0 +1,116 @@
+{
+  "id": "b2-u09-l04-checkpoint",
+  "unitId": "b2-u09-advanced-discourse-markers",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Lidhëzat akademike dhe të debatit (nonetheless, whereas, provided that)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u09-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh strukturën 100% të saktë:",
+      "options": [
+        "Despite lacking experience, she handled the debate smoothly.",
+        "Despite she lacked experience, she handled the debate smoothly.",
+        "In spite lacking experience, she handled the debate smoothly."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Despite + -ing' (pa 'of') ose 'In spite OF + -ing'."
+    },
+    {
+      "id": "b2-u09-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën formale të shkakut:",
+      "sentenceWithBlank": "___ to a power cut, the live broadcast paused briefly.",
+      "accepted": [
+        "Due",
+        "Owing"
+      ],
+      "options": [
+        "Due",
+        "Because",
+        "Although",
+        "Whereas"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Due to / Owing to + grup emëror' ('a power cut')."
+    },
+    {
+      "id": "b2-u09-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Edhe pse ishte e shtrenjtë, ia vlente.",
+      "acceptedEn": [
+        "Although it was expensive, it was worth it.",
+        "Even though it was expensive, it was worth it."
+      ],
+      "hintSq": "Përdor 'Although' + fjali e plotë (pa 'but'!).",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kur nis me 'Although', mos shto 'but' në fjalinë e dytë."
+    },
+    {
+      "id": "b2-u09-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Ekonomia u rrit; megjithatë, pabarazia mbeti.",
+      "tokens": [
+        "The",
+        "economy",
+        "grew;",
+        "nonetheless,",
+        "disparity",
+        "remained."
+      ],
+      "acceptedEn": [
+        "The economy grew; nonetheless, disparity remained."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përdorim klasik akademik me pikëpresje + 'nonetheless,'."
+    },
+    {
+      "id": "b2-u09-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kushtin e saktë:",
+      "audioTextEn": "We can launch next month provided that testing finishes without errors.",
+      "options": [
+        "Mund ta nisim muajin tjetër me kusht që testimi të mbarojë pa gabime.",
+        "Lansimi u anulua për shkak të gabimeve.",
+        "Testimi nuk ka rëndësi për lansimin."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Provided that' vendos një kusht të domosdoshëm."
+    },
+    {
+      "id": "b2-u09-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "In",
+        "order",
+        "not",
+        "to",
+        "mislead",
+        "readers,",
+        "cite",
+        "sources."
+      ],
+      "acceptedEn": [
+        "In order not to mislead readers, cite sources."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'In order not to + folje' për qëllim negativ."
+    }
+  ]
+}

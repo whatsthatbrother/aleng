@@ -1,0 +1,73 @@
+{
+  "id": "b2-speak-01-negotiating-deadline",
+  "cefr": "B2",
+  "titleSq": "Negocimi diplomatik i një afati jorealist",
+  "settingSq": "Një klient i rëndësishëm kërkon që raporti tremujor plus prezantimi të dorëzohen brenda 24 orësh.",
+  "aiPersonaName": "Martin",
+  "aiPersonaRoleSq": "Klient Korporativ",
+  "xp": 35,
+  "goalsSq": [
+    "Pranon urgjencën e klientit pa u acaruar",
+    "Zbut refuzimin duke përdorur hedging ('I'm afraid', 'may not be feasible')",
+    "Propozon kompromis konkret ('meet halfway', 'provided that')"
+  ],
+  "targetPhrases": [
+    "I'm afraid that may not be feasible...",
+    "We want to avoid compromising accuracy.",
+    "Could we meet halfway?",
+    "Provided that you confirm..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Hi! Our executive board moved the strategy meeting to tomorrow at nine. Can you finalize the full twenty-page audit and slide deck tonight?",
+      "aiTranslationSq": "Përshëndetje! Bordi ynë ekzekutiv e lëvizi mbledhjen e strategjisë nesër në nëntë. A mund ta finalizoni auditin e plotë njëzetfaqësh dhe prezantimin sonte?",
+      "goalSq": "Shpreh mirëkuptim, por shpjego me takt pse dorëzimi i plotë sonte nuk është i realizueshëm.",
+      "hintEn": "I understand the urgency, yet I'm afraid finishing all twenty pages tonight may not be feasible.",
+      "acceptedKeywords": [
+        "afraid",
+        "feasible",
+        "understand",
+        "urgency",
+        "thorough",
+        "accuracy",
+        "tonight"
+      ],
+      "sampleReplyEn": "I completely understand why you need it early, Martin, though I'm afraid finalizing twenty pages overnight may not be feasible without rushing accuracy."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "Wait—so are you saying we won't have anything ready to show the directors tomorrow morning?",
+      "aiTranslationSq": "Prit — pra po thua se nuk do të kemi asgjë gati për t'u treguar drejtorëve nesër në mëngjes?",
+      "goalSq": "Propozo të takoheni në mes ('meet halfway') me një plan dyfazor.",
+      "hintEn": "Not at all! Could we meet halfway? We can send the executive summary and key numbers by eight a.m.",
+      "acceptedKeywords": [
+        "halfway",
+        "summary",
+        "morning",
+        "eight",
+        "core",
+        "first",
+        "phase"
+      ],
+      "sampleReplyEn": "Not at all! Could we meet halfway? Our team can deliver the two-page executive summary and key charts by eight a.m."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Having the executive summary and top charts for nine o'clock would actually cover eighty percent of the questions. When could we expect the full audit?",
+      "aiTranslationSq": "Përmbledhja ekzekutive dhe grafikët kryesorë në orën nëntë në fakt do të mbulonin 80% të pyetjeve. Kur mund ta presim auditin e plotë?",
+      "goalSq": "Jep një datë duke përdorur 'provided that' ose 'lock in'.",
+      "hintEn": "Provided that the summary covers tomorrow, we will send the full verified audit on Thursday afternoon.",
+      "acceptedKeywords": [
+        "provided",
+        "thursday",
+        "friday",
+        "send",
+        "verify",
+        "full",
+        "confirmed"
+      ],
+      "sampleReplyEn": "Provided that the summary covers tomorrow's review, we will deliver the full verified report on Thursday afternoon."
+    }
+  ]
+}

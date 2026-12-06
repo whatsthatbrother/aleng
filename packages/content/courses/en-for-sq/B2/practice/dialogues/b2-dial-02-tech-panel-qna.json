@@ -1,0 +1,99 @@
+{
+  "id": "b2-dial-02-tech-panel-qna",
+  "cefr": "B2",
+  "titleEn": "Tech Summit Panel: AI & Critical Thinking",
+  "titleSq": "Panel diskutimi: Inteligjenca artificiale dhe mendimi kritik",
+  "settingSq": "Skena e një konference teknologjike me moderatoren Jonida, folësin Dr. Ilir dhe pyetje nga salla.",
+  "estMinutes": 5,
+  "xp": 30,
+  "speakers": [
+    {
+      "id": "jonida",
+      "name": "Jonida",
+      "roleSq": "Moderatore"
+    },
+    {
+      "id": "ilir",
+      "name": "Dr. Ilir",
+      "roleSq": "Studiues edukimi"
+    },
+    {
+      "id": "sara",
+      "name": "Sara",
+      "roleSq": "Studentja në audiencë"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "t1",
+      "speakerId": "jonida",
+      "textEn": "Dr. Ilir, some headlines warn that automated essay tools are replacing university writing. Do you find those fears overstated?",
+      "translationSq": "Dr. Ilir, disa tituj lajmesh paralajmërojnë se mjetet automatike po zëvendësojnë shkrimin universitar. A i gjeni këto frikëra të ekzagjeruara?"
+    },
+    {
+      "id": "t2",
+      "speakerId": "ilir",
+      "textEn": "Broadly speaking, yes. Tools can draft routine paragraphs, yet they cannot replace original judgment. Universities simply need to evaluate how students think, not just polished phrasing.",
+      "translationSq": "Në vija të përgjithshme, po. Mjetet mund të shkruajnë paragrafë rutinë, por nuk e zëvendësojnë gjykimin origjinal. Universitetet thjesht duhet të vlerësojnë si mendojnë studentët, jo vetëm frazat e lëmuara."
+    },
+    {
+      "id": "t3",
+      "speakerId": "sara",
+      "textEn": "With respect, aren't rural schools likely to fall behind if they lack teacher training to adapt?",
+      "translationSq": "Me gjithë respektin, a nuk rrezikojnë shkollat rurale të mbeten prapa nëse u mungon trajnimi i mësuesve?"
+    },
+    {
+      "id": "t4",
+      "speakerId": "ilir",
+      "textEn": "That raises a crucial question, Sara. Not only must ministries supply hardware, but they must also fund practical workshops for educators.",
+      "translationSq": "Kjo ngre një pyetje thelbësore, Sara. Jo vetëm që ministritë duhet të furnizojnë pajisje, por duhet të financojnë edhe punëtori praktike për mësuesit."
+    },
+    {
+      "id": "t5",
+      "speakerId": "jonida",
+      "textEn": "What would your single takeaway be for graduates entering the job market this June?",
+      "translationSq": "Cili do të ishte mesazhi juaj i vetëmshtrirë për të diplomuarit që hyjnë në tregun e punës këtë qershor?"
+    },
+    {
+      "id": "t6",
+      "speakerId": "ilir",
+      "textEn": "Never stop questioning outputs! Having learned how to verify evidence and communicate clearly, you will remain indispensable regardless of software trends.",
+      "translationSq": "Kurrë mos ndaloni së vëni në dyshim rezultatet! Pasi të keni mësuar të verifikoni provat e të komunikoni qartë, do të mbeteni të pazëvendësueshëm pavarësisht prirjeve të softuerit."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dq1",
+      "promptSq": "Çfarë mendon Dr. Iliri se duhet të vlerësojnë universitetet?",
+      "options": [
+        "Si mendojnë studentët, jo vetëm stilin e lëmuar të frazave.",
+        "Vetëm gjatësinë e esesë.",
+        "Shpejtësinë e shtypjes në tastierë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Universities simply need to evaluate how students think, not just polished phrasing.'"
+    },
+    {
+      "id": "dq2",
+      "promptSq": "Cilin rrezik ngriti studentja Sara nga salla?",
+      "options": [
+        "Hendekun për shkollat rurale nëse mungon trajnimi i mësuesve.",
+        "Mungesën e studentëve nëpër konferenca.",
+        "Kostot e larta të udhëtimit."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'aren't rural schools likely to fall behind if they lack teacher training...'"
+    },
+    {
+      "id": "dq3",
+      "promptSq": "Cila strukturë gramatikore e nivelit B2 shfaqet në përgjigjen t4?",
+      "options": [
+        "Përmbysja negative: 'Not only must ministries supply..., but they must also fund...'",
+        "Koha e tashme e thjeshtë pa ndihmës.",
+        "Kushtorja zero."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Not only + modal ('must') + subject + folje'."
+    }
+  ]
+}

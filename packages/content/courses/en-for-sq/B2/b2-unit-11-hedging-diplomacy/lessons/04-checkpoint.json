@@ -1,0 +1,114 @@
+{
+  "id": "b2-u11-l04-checkpoint",
+  "unitId": "b2-u11-hedging-diplomacy",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Gjuha diplomatike dhe nuancat (Hedging & Softening)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u11-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbut një kritikë në mënyrë profesionale?",
+      "options": [
+        "The report appears slightly rushed in the final section.",
+        "The report is awful and completely useless.",
+        "Why you rushed the report?"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "'Appears slightly rushed' zbut kritikën dhe mban fokusin te puna."
+    },
+    {
+      "id": "b2-u11-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen 'hard to overstate':",
+      "sentenceWithBlank": "It is hard to ___ the importance of clear feedback.",
+      "accepted": [
+        "overstate"
+      ],
+      "options": [
+        "overstate",
+        "reluctant",
+        "feasible",
+        "tentative"
+      ],
+      "errorTags": [],
+      "explanationSq": "'It is hard to overstate the importance of...' = s'mund të mbivlerësohet mjaftueshëm rëndësia e..."
+    },
+    {
+      "id": "b2-u11-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me takt: Po pyesja veten nëse mund ta kontrolloje këtë.",
+      "acceptedEn": [
+        "I was wondering if you could check this.",
+        "I was wondering whether you could check this."
+      ],
+      "hintSq": "Nis me 'I was wondering if you could...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetja e zbutur me 'if you could' nuk bën përmbysje me 'could you'."
+    },
+    {
+      "id": "b2-u11-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Çmimet priren të rriten gjatë verës.",
+      "tokens": [
+        "Prices",
+        "tend",
+        "to",
+        "rise",
+        "during",
+        "the",
+        "summer."
+      ],
+      "acceptedEn": [
+        "Prices tend to rise during the summer."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Tend to + folje' për prirje tipike."
+    },
+    {
+      "id": "b2-u11-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh përgjigjen e duhur:",
+      "audioTextEn": "I'm afraid that deadline won't be feasible unless we simplify the design.",
+      "options": [
+        "Ai afat s'është i realizueshëm nëse nuk e thjeshtojmë dizajnin.",
+        "Dizajni duhet ndërlikuar më shumë.",
+        "Afati u pranua pa kushte."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Kombinim i 'I'm afraid' + 'feasible' + 'unless'."
+    },
+    {
+      "id": "b2-u11-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Would",
+        "you",
+        "mind",
+        "if",
+        "I",
+        "made",
+        "one",
+        "suggestion?"
+      ],
+      "acceptedEn": [
+        "Would you mind if I made one suggestion?"
+      ],
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "'Would you mind if I + Past Simple ('made')' + 'make a suggestion'."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "b2-u08-l02-grammar",
+  "unitId": "b2-u08-advanced-reported-speech",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Strukturat e foljeve raportuese (to / -ing / preposition + -ing)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-reporting-verbs",
+    "slug": "b2-reporting-verb-patterns",
+    "titleSq": "Katër grupet e foljeve raportuese në anglisht",
+    "explanationSq": "1) Verb + object + to-infinitive: advise, warn, remind, persuade, urge ('He warned us not to sign'). 2) Verb + -ing: deny, admit, recommend, suggest ('She denied taking it'; 'I suggest waiting'). 3) Verb + preposition + -ing: insist ON, apologize FOR, accuse sb OF, congratulate sb ON ('They apologized for arriving late'). 4) Verb + to-infinitive: promise, refuse, threaten, offer ('She refused to comment').",
+    "albanianContrastSq": "Në shqip thuhet 'sugjeroj të shkojmë', 'këmbëngul të paguaj', 'akuzoj për vonesë'. Prandaj shqipfolësit gabojnë duke thënë 'He suggested me to go' (GABIM!) ose 'He refused answering' (GABIM!). Mbaj mend: 'suggest + -ing' (pa 'me to') dhe 'insist on + -ing'!",
+    "commonErrors": [
+      {
+        "wrong": "The doctor suggested me to rest for three days.",
+        "right": "The doctor suggested resting for three days. / suggested that I rest.",
+        "noteSq": "Folja 'suggest' NUK merr kurrë strukturën 'someone to do'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "He accused me for breaking the coffee machine.",
+        "right": "He accused me of breaking the coffee machine.",
+        "noteSq": "Folja 'accuse' lidhet gjithmonë me parafjalën 'of', jo 'for'.",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u08-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali me 'suggest' është gramatikisht e saktë?",
+      "options": [
+        "He suggested taking a short break before voting.",
+        "He suggested us to take a short break before voting.",
+        "He suggested to taking a short break."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Suggest + -ing' ose 'suggest (that) we take...'; kurrë 'suggest sb to'."
+    },
+    {
+      "id": "b2-u08-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën e foljes pas 'warn':",
+      "sentenceWithBlank": "Security warned visitors not ___ leave bags unattended.",
+      "accepted": [
+        "to"
+      ],
+      "options": [
+        "to",
+        "for",
+        "of",
+        "from"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Warn someone NOT TO do something'."
+    },
+    {
+      "id": "b2-u08-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ata kërkuan falje që e humbën afatin.",
+      "tokens": [
+        "They",
+        "apologized",
+        "for",
+        "missing",
+        "the",
+        "deadline."
+      ],
+      "acceptedEn": [
+        "They apologized for missing the deadline."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Apologize FOR + -ing'."
+    },
+    {
+      "id": "b2-u08-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "refused",
+        "to",
+        "reveal",
+        "her",
+        "confidential",
+        "source."
+      ],
+      "acceptedEn": [
+        "She refused to reveal her confidential source."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Refuse + to + folje bazë'."
+    },
+    {
+      "id": "b2-u08-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ai mohoi se e kishte thyer premtimin.",
+      "acceptedEn": [
+        "He denied breaking the promise.",
+        "He denied having broken the promise.",
+        "He denied breaking his promise."
+      ],
+      "hintSq": "'Deny + -ing' (ose 'having + V3').",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ],
+      "explanationSq": "'Deny + gerund' shpreh mohimin e një veprimi."
+    }
+  ]
+}

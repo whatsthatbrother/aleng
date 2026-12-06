@@ -1,0 +1,124 @@
+{
+  "id": "b2-u07-l02-grammar",
+  "unitId": "b2-u07-wish-regrets",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Wish, If only, Would rather & It's high time",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-wish-regrets",
+    "slug": "b2-wish-if-only-would-rather",
+    "titleSq": "Dëshirat, pendimet dhe koha e duhur (Past Subjunctive)",
+    "explanationSq": "1) Për të TASHMEN: 'I wish / If only + Past Simple' ('I wish I spoke Spanish' = do të doja ta flisja tani). 2) Për të SHKUARËN (pendim): 'I wish / If only + had + V3' ('If only I hadn't said that!'). 3) Irritim nga zakoni i tjetrit: 'I wish you wouldn't interrupt me'. 4) Preferencë për tjetrin & urgencë: 'I'd rather you stayed' dhe 'It's high time we left' (me Past Simple, jo Present!).",
+    "albanianContrastSq": "Shqipfolësit shpesh përdorin kohën e tashme pas 'I wish' ose 'It's time': thonë gabimisht 'I wish I have more money' ose 'It's high time we go'. Anglishtja e kthen foljen një kohë pas: 'had', 'spoke', 'were', 'left'!",
+    "commonErrors": [
+      {
+        "wrong": "I wish I didn't buy that old laptop yesterday.",
+        "right": "I wish I hadn't bought that old laptop yesterday.",
+        "noteSq": "Për pendim të së shkuarës ('yesterday') duhet Past Perfect ('hadn't bought').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "It's high time the city builds a new bike lane.",
+        "right": "It's high time the city built a new bike lane.",
+        "noteSq": "Pas 'It's (high) time + kryefjalë' vjen Past Simple ('built') për kuptim të tashëm.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u07-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Si shpreh pendim për një gabim që bëre javën e kaluar?",
+      "options": [
+        "If only I had listened to your advice last week!",
+        "If only I listened to your advice last week!",
+        "If only I would listen to your advice last week!"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'If only + had + V3' shpreh pendim të parealizueshëm në të shkuarën."
+    },
+    {
+      "id": "b2-u07-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen e urgencës 'It's high time...':",
+      "sentenceWithBlank": "It's high time we ___ seriously about our budget.",
+      "accepted": [
+        "talked",
+        "spoke"
+      ],
+      "options": [
+        "talked",
+        "talk",
+        "will talk",
+        "talking"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'It's high time + subject + Past Simple' ('talked')."
+    },
+    {
+      "id": "b2-u07-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Më mirë do të preferoja të mos e përmendje këtë.",
+      "tokens": [
+        "I'd",
+        "rather",
+        "you",
+        "didn't",
+        "mention",
+        "this."
+      ],
+      "acceptedEn": [
+        "I'd rather you didn't mention this.",
+        "I would rather you didn't mention this."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Would rather + person + Past Simple' për preferencë tani/nesër."
+    },
+    {
+      "id": "b2-u07-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë (irritim):",
+      "tokens": [
+        "I",
+        "wish",
+        "you",
+        "wouldn't",
+        "check",
+        "your",
+        "phone."
+      ],
+      "acceptedEn": [
+        "I wish you wouldn't check your phone."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'I wish + person + wouldn't + folje' shpreh bezdi nga zakoni i tjetrit."
+    },
+    {
+      "id": "b2-u07-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Uroj të kisha më shumë kohë të lirë tani.",
+      "acceptedEn": [
+        "I wish I had more free time now.",
+        "I wish I had more spare time now."
+      ],
+      "hintSq": "Pas 'I wish', koha e tashme përdor Past Simple ('had').",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Dëshirë për të tashmen -> 'I wish I had...'."
+    }
+  ]
+}

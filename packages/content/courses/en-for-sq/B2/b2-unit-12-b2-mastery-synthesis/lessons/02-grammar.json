@@ -1,0 +1,128 @@
+{
+  "id": "b2-u12-l02-grammar",
+  "unitId": "b2-u12-b2-mastery-synthesis",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Sinteza B2: Lidhja e 6 shtyllave të nivelit (B2 Synthesis)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-synthesis",
+    "slug": "b2-mastery-synthesis",
+    "titleSq": "Sinteza gramatikore B2: Kontrolli përfundimtar i stilit",
+    "explanationSq": "Në nivelin B2 i ndërthur strukturat natyrshëm brenda një paragrafi: 1) Kushtore të përziera ose përmbysje formale ('Had we acted sooner, we would be ahead now'). 2) Fjali me pjesore për shkurtësi ('Having evaluated the options...'). 3) Përmbysje negative për theks ('Not only did the project succeed, but it also inspired others'). 4) Hedging & modalet e së shkuarës për nuancë ('They must have foreseen the risk, yet it seems slightly underestimated').",
+    "albanianContrastSq": "Para se të kalosh në C1, rishiko 3 kurthet e përsëritura të shqipfolësve në B2: 1) Mos harro përmbysjen te 'Not only DID...' (jo 'Not only he came'); 2) Te pjesoret në fillim të fjalisë, kryefjala kryesore pas presjes duhet të jetë po ai që bëri veprimin; 3) Mos përdor 'of' pas 'despite' ose 'to' pas 'suggest someone'.",
+    "commonErrors": [
+      {
+        "wrong": "Not only the city planted trees, but also built new parks.",
+        "right": "Not only did the city plant trees, but it also built new parks.",
+        "noteSq": "Pas 'Not only' në fillim vjen përmbysja pyetëse ('did the city plant')!",
+        "errorTag": "ALB_DO_SUPPORT"
+      },
+      {
+        "wrong": "Having finished the audit, the results were published.",
+        "right": "Having finished the audit, the team published the results.",
+        "noteSq": "Kryefjala pas presjes duhet të jetë ekipi që përfundoi auditin, jo 'the results'!",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u12-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali sintetizon saktë përmbysjen negative?",
+      "options": [
+        "Seldom have local schools seen such strong parent engagement.",
+        "Seldom local schools have seen such strong parent engagement.",
+        "Seldom did local schools saw such engagement."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'Seldom' në krye, ndihmësi ('have') kalon para kryefjalës ('local schools')."
+    },
+    {
+      "id": "b2-u12-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pjesoren e së shkuarës (veprimi i parë):",
+      "sentenceWithBlank": "___ evaluated all four proposals, the jury announced the winner.",
+      "accepted": [
+        "Having"
+      ],
+      "options": [
+        "Having",
+        "Being",
+        "Had",
+        "To have"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Having + V3' tregon se vlerësimi mbaroi para shpalljes së fituesit."
+    },
+    {
+      "id": "b2-u12-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto kushtoren e përzier me përmbysje: Po ta kishim ditur, s'do të habiteshim tani.",
+      "tokens": [
+        "Had",
+        "we",
+        "known",
+        "earlier,",
+        "we",
+        "wouldn't",
+        "be",
+        "surprised",
+        "now."
+      ],
+      "acceptedEn": [
+        "Had we known earlier, we wouldn't be surprised now."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Had we known' (= If we had known) + 'wouldn't be surprised now'."
+    },
+    {
+      "id": "b2-u12-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "By",
+        "2028,",
+        "the",
+        "region",
+        "will",
+        "have",
+        "doubled",
+        "solar",
+        "output."
+      ],
+      "acceptedEn": [
+        "By 2028, the region will have doubled solar output."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Future Perfect ('will have + V3') me 'By 2028'."
+    },
+    {
+      "id": "b2-u12-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo duhet ta ketë parashikuar problemin (përfundim logjik 95%).",
+      "acceptedEn": [
+        "She must have foreseen the problem.",
+        "She must have predicted the problem.",
+        "She must have anticipated the problem."
+      ],
+      "hintSq": "Përdor 'must have + V3' ('foreseen / predicted').",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ],
+      "explanationSq": "Modal i së shkuarës për deduksion logjik: 'must have + V3'."
+    }
+  ]
+}

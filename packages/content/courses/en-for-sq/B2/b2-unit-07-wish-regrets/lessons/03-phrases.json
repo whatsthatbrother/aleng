@@ -1,0 +1,141 @@
+{
+  "id": "b2-u07-l03-phrases",
+  "unitId": "b2-u07-wish-regrets",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza për reflektim dhe zgjedhje diplomatike",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "p-b2-with-benefit-hindsight",
+      "textEn": "With the benefit of hindsight, I'd do it differently.",
+      "meaningSq": "Duke e parë tani pas faktit, do ta bëja ndryshe.",
+      "register": "formal",
+      "contextSq": "Në intervista pune ose analiza projekti.",
+      "exampleEn": "With the benefit of hindsight, I'd test the app earlier.",
+      "exampleSq": "Duke e parë pas faktit, do ta testoja aplikacionin më herët.",
+      "cefr": "B2"
+    },
+    {
+      "id": "p-b2-no-use-crying",
+      "textEn": "There's no point dwelling on past mistakes.",
+      "meaningSq": "Nuk ka kuptim të mbetesh peng i gabimeve të së shkuarës.",
+      "register": "neutral",
+      "contextSq": "Kur inkurajon dikë të shohë përpara.",
+      "exampleEn": "We missed the flight, but there's no point dwelling on it.",
+      "exampleSq": "E humbëm fluturimin, por s'ka kuptim ta vrasim mendjen më.",
+      "cefr": "B2"
+    },
+    {
+      "id": "p-b2-better-safe",
+      "textEn": "I'd sooner postpone it than rush a poor result.",
+      "meaningSq": "Më mirë ta shtyj sesa të nxitoj një rezultat të dobët.",
+      "register": "neutral",
+      "contextSq": "Kur shpreh preferencë të fortë profesionale.",
+      "exampleEn": "I'd sooner check twice than apologize later.",
+      "exampleSq": "Më mirë të kontrolloj dy herë sesa të kërkoj falje më vonë.",
+      "cefr": "B2"
+    },
+    {
+      "id": "p-b2-live-and-learn",
+      "textEn": "Every setback is a learning curve.",
+      "meaningSq": "Çdo pengesë është një mësim i vlefshëm.",
+      "register": "informal",
+      "contextSq": "Kur mbyll një reflektim pozitivisht.",
+      "exampleEn": "The first pitch failed, yet it proved a great learning curve.",
+      "exampleSq": "Prezantimi i parë dështoi, megjithatë rezultoi një mësim i madh.",
+      "cefr": "B2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2-u07-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila frazë do të thotë 'Nuk ka kuptim të mbetesh peng i së shkuarës'?",
+      "options": [
+        "There's no point dwelling on past mistakes.",
+        "With the benefit of hindsight, I missed it.",
+        "I'd rather dwell on everything."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Dwell on' = ngec duke menduar vazhdimisht për diçka negative."
+    },
+    {
+      "id": "b2-u07-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazën me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "with the benefit of hindsight",
+          "sq": "duke e parë tani pas faktit"
+        },
+        {
+          "id": "p2",
+          "en": "dwell on something",
+          "sq": "ngul këmbë / vras mendjen kot"
+        },
+        {
+          "id": "p3",
+          "en": "I'd sooner postpone it",
+          "sq": "më parë do ta shtyja"
+        },
+        {
+          "id": "p4",
+          "en": "learning curve",
+          "sq": "proces mësimi nga përvoja"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Idioma dhe kolokacione natyrale B2."
+    },
+    {
+      "id": "b2-u07-l3-ex3",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen 'There's no point...':",
+      "sentenceWithBlank": "There's no point ___ about yesterday's weather.",
+      "accepted": [
+        "complaining"
+      ],
+      "options": [
+        "complaining",
+        "to complain",
+        "complain",
+        "complained"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'There's no point (in)...' përdoret gjithmonë forma '-ing'."
+    },
+    {
+      "id": "b2-u07-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Every setback is a learning curve.",
+      "acceptedSq": [
+        "Çdo pengesë është një mësim i vlefshëm.",
+        "Çdo pengesë është një proces mësimi.",
+        "Çdo vështirësi është një mësim."
+      ],
+      "hintSq": "'Setback' = pengesë / hap prapa.",
+      "errorTags": [],
+      "explanationSq": "Frazë motivuese shumë e përdorur në biznes."
+    },
+    {
+      "id": "b2-u07-l3-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh përgjigjen e duhur:",
+      "audioTextEn": "I would sooner wait another week than sign an unclear contract.",
+      "options": [
+        "Folësi preferon të presë edhe një javë sesa të firmosë kontratë të paqartë.",
+        "Folësi e firmosi kontratën menjëherë.",
+        "Folësi thotë se kontrata u anullua."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Would sooner A than B' = njësoj si 'would rather A than B'."
+    }
+  ]
+}

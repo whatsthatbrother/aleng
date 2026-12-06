@@ -1,0 +1,72 @@
+{
+  "id": "b2-speak-02-defending-policy",
+  "cefr": "B2",
+  "titleSq": "Mbrojtja e një propozimi në takim bordi (Debate & Contrast)",
+  "settingSq": "Po prezanton kalimin në javën katërditëshe ose orar fleksibël për një ekip shërbimi.",
+  "aiPersonaName": "Dafina",
+  "aiPersonaRoleSq": "Drejtoreshë Operacionale",
+  "xp": 35,
+  "goalsSq": [
+    "Sfidon një paragjykim me 'Contrary to popular belief' ose 'However'",
+    "Përdor lidhëza B2 ('despite', 'whereas', 'nonetheless')",
+    "Mbyll me balancimin e përfitimeve ndaj kostove ('outweigh', 'long run')"
+  ],
+  "targetPhrases": [
+    "Contrary to popular belief...",
+    "Despite initial concerns...",
+    "Nonetheless, productivity rose.",
+    "In the long run, the benefits outweigh..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Everyone assumes shorter workweeks automatically lower customer response speed. Why shouldn't we expect a drop in output?",
+      "aiTranslationSq": "Të gjithë supozojnë se javët më të shkurtra ulin automatikisht shpejtësinë e përgjigjes ndaj klientëve. Pse s'duhet të presim rënie rendimenti?",
+      "goalSq": "Përgjigju me 'Contrary to popular belief' ose 'Despite' duke përmendur fokusin.",
+      "hintEn": "Contrary to popular belief, focused teams solve issues faster despite working fewer total hours.",
+      "acceptedKeywords": [
+        "contrary",
+        "despite",
+        "although",
+        "focus",
+        "productive",
+        "faster"
+      ],
+      "sampleReplyEn": "Contrary to popular belief, pilot data shows teams keep output steady despite fewer hours because interruptions drop."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "Interesting, yet what happens on Fridays if two teammates are off while urgent client requests arrive?",
+      "aiTranslationSq": "Interesante, por çfarë ndodh të premteve nëse dy kolegë janë pushim ndërsa vijnë kërkesa urgjente klientësh?",
+      "goalSq": "Shpjego rotacionin me 'whereas' ose 'nonetheless'.",
+      "hintEn": "Half the team covers Thursday off whereas the other half takes Friday off; nonetheless, Friday coverage stays 100%.",
+      "acceptedKeywords": [
+        "whereas",
+        "nonetheless",
+        "rotation",
+        "half",
+        "cover",
+        "coverage",
+        "split"
+      ],
+      "sampleReplyEn": "Half the team takes Monday off whereas the other half takes Friday; nonetheless, full five-day coverage stays guaranteed."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Okay, scheduling rotations solves coverage. Looking six months ahead, what is your strongest argument for approving a trial?",
+      "aiTranslationSq": "Dakord, rotacioni e zgjidh mbulimin. Duke parë gjashtë muaj përpara, cili është argumenti yt më i fortë për ta miratuar provën?",
+      "goalSq": "Mbylle me 'in the long run' dhe 'outweigh'.",
+      "hintEn": "In the long run, lower burnout and stronger retention far outweigh the minor scheduling adjustment.",
+      "acceptedKeywords": [
+        "long",
+        "run",
+        "outweigh",
+        "burnout",
+        "retention",
+        "benefits",
+        "trial"
+      ],
+      "sampleReplyEn": "In the long run, lower turnover and higher energy clearly outweigh any brief effort needed to coordinate shifts."
+    }
+  ]
+}

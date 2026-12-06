@@ -1,0 +1,114 @@
+{
+  "id": "b2-read-02-midnight-patch",
+  "cefr": "B2",
+  "genre": "story",
+  "titleEn": "The Midnight Patch Before Demo Day",
+  "titleSq": "Përditësimi i mesnatës para ditës së prezantimit",
+  "summarySq": "Një skuadër e vogël zbulon një gabim të fshehur pak orë para prezantimit me investitorët dhe mëson fuqinë e rishikimit me gjakftohtësi.",
+  "estMinutes": 7,
+  "xp": 35,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "textEn": "Having rehearsed their product pitch six times, Dritan and Rea closed their laptops at eleven confident that Demo Day would go smoothly. Half an hour later, however, an automated alert warned them that checkout receipts were failing in mobile browsers.",
+      "translationSq": "Pasi e kishin provuar gjashtë herë prezantimin e produktit, Dritani dhe Rea i mbyllën laptopët në orën njëmbëdhjetë të bindur se Dita e Prezantimit do të shkonte vaj. Mirëpo, gjysmë ore më vonë, një sinjalizim automatik i paralajmëroi se faturat e pagesës po dështonin në shfletuesit celularë."
+    },
+    {
+      "id": "p2",
+      "textEn": "\"Someone must have pushed an untested dependency right before dinner,\" Rea muttered while reopening her terminal. \"Even worse, I should have insisted on running full mobile tests before locking the release branch.\"",
+      "translationSq": "\"Dikush duhet të ketë ngarkuar një paketë të patestuar pak para darkës,\" mërmëriti Rea duke rihapur terminalin. \"Edhe më keq, duhej të kisha ngulur këmbë të bëheshin testet e plota mobile para se ta mbyllnim degën.\""
+    },
+    {
+      "id": "p3",
+      "textEn": "Not only did they isolate the subtle currency formatting bug within forty minutes, but they also wrote automated safeguards so it could never recur. Had they ignored the alert and gone to sleep, investors would be staring at a broken screen right now.",
+      "translationSq": "Jo vetëm që e izoluan gabimin e hollë të formatimit të monedhës brenda dyzet minutash, por shkruan edhe mbrojtje automatike që të mos përsëritej kurrë. Po ta kishin injoruar sinjalizimin e të kishin fjetur, investitorët do të ishin duke parë një ekran të prishur tani."
+    },
+    {
+      "id": "p4",
+      "textEn": "By eight the next morning, their live demo ran flawlessly and lived up to every promise. With the benefit of hindsight, both founders admitted that staying calm under pressure mattered far more than never making mistakes.",
+      "translationSq": "Deri në orën tetë të mëngjesit tjetër, demoja live funksionoi pa asnjë njollë dhe i përmbushi të gjitha premtimet. Duke e parë tani pas faktit, të dy themeluesit pranuan se ruajtja e qetësisë nën presion vlente shumë më tepër sesa të mos bëje kurrë gabime."
+    }
+  ],
+  "glossary": [
+    {
+      "id": "gl-b2-rehearse",
+      "word": "rehearsed",
+      "meaningSq": "ushtruar me prova para prezantimit",
+      "ipaUs": "/rɪˈhɜːrs/",
+      "ipaUk": "/rɪˈhɜːs/",
+      "exampleEn": "Rehearse your pitch twice with a timer.",
+      "exampleSq": "Bëj provë prezantimin dy herë me kronometër."
+    },
+    {
+      "id": "gl-b2-subtle-read",
+      "word": "subtle",
+      "meaningSq": "i hollë / i vështirë për t'u vënë re (b-ja nuk lexohet)",
+      "ipaUs": "/ˈsʌtəl/",
+      "ipaUk": "/ˈsʌtəl/",
+      "exampleEn": "It was a subtle bug in the footer.",
+      "exampleSq": "Ishte një gabim i imët në fundin e faqes."
+    },
+    {
+      "id": "gl-b2-recur",
+      "word": "recur",
+      "meaningSq": "përsëritet sërish (zakonisht problem)",
+      "ipaUs": "/rɪˈkɜːr/",
+      "ipaUk": "/rɪˈkɜː/",
+      "exampleEn": "Add checks so the error cannot recur.",
+      "exampleSq": "Shto kontrolle që gabimi të mos përsëritet."
+    },
+    {
+      "id": "gl-b2-flawlessly",
+      "word": "flawlessly",
+      "meaningSq": "pa asnjë të metë / në mënyrë të përsosur",
+      "ipaUs": "/ˈflɔːləsli/",
+      "ipaUk": "/ˈflɔːləsli/",
+      "exampleEn": "The presentation ran flawlessly.",
+      "exampleSq": "Prezantimi eci pa asnjë problem."
+    },
+    {
+      "id": "gl-b2-hindsight-gl",
+      "word": "with the benefit of hindsight",
+      "meaningSq": "duke e gjykuar tani pas ngjarjes",
+      "ipaUs": "/wɪð ðə ˈbɛnɪfɪt əv ˈhaɪndsaɪt/",
+      "ipaUk": "/wɪð ðə ˈbɛnɪfɪt əv ˈhaɪndsaɪt/",
+      "exampleEn": "With the benefit of hindsight, we reacted fast.",
+      "exampleSq": "Duke e parë pas faktit, reaguam shpejt."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "promptSq": "Pse mendoi Rea se duhej të kishte vepruar ndryshe më herët?",
+      "options": [
+        "Duhej të kishte ngulur këmbë për teste të plota mobile para mbylljes së versionit.",
+        "Duhej të kishte anuluar Demo Day-in.",
+        "Duhej të kishte fshirë sinjalizimet automatike."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Paragrafi 2: 'I should have insisted on running full mobile tests...'"
+    },
+    {
+      "id": "q2",
+      "promptSq": "Çfarë bënë ata brenda 40 minutash?",
+      "options": [
+        "Izoluan gabimin e monedhës dhe shtuan mbrojtje automatike.",
+        "Shkuan të flinin deri në orën tetë.",
+        "Ndërruan plotësisht projektin."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Paragrafi 3: 'Not only did they isolate the subtle currency formatting bug... but they also wrote automated safeguards'."
+    },
+    {
+      "id": "q3",
+      "promptSq": "Çfarë mësimi nxorën të dy themeluesit në fund?",
+      "options": [
+        "Ruajtja e qetësisë nën presion ka më shumë peshë sesa të mos gabosh kurrë.",
+        "Testet automatike janë humbje kohe.",
+        "Investitorët nuk vërejnë gabimet në celular."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Paragrafi 4: 'staying calm under pressure mattered far more than never making mistakes.'"
+    }
+  ]
+}

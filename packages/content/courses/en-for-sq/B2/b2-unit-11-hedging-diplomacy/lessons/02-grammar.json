@@ -1,0 +1,123 @@
+{
+  "id": "b2-u11-l02-grammar",
+  "unitId": "b2-u11-hedging-diplomacy",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Hedging (tend to / seem to) & Pyetjet e zbutura (Were you to...)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-hedging-diplomacy",
+    "slug": "b2-hedging-softening",
+    "titleSq": "Si të zbutësh gjuhën e drejtpërdrejtë në anglisht",
+    "explanationSq": "Në shqip mund të thuash drejtpërdrejt 'Kjo është e gabuar' ose 'Më jep raportin'; në anglishten e kulturuar B2 kjo tingëllon e vrazhdë. Përdor 3 teknika hedging: 1) Folje zbutëse: 'tend to', 'seem to / appear to' ('Costs tend to rise in winter'). 2) Past Continuous / Would për kërkesa: 'I was wondering if you could...' (më e sjellshme se 'Can you?'), 'Would you mind if I opened...?'. 3) Mohim me kuptim pozitiv: 'It's not quite clear yet' (= it's unclear) dhe 'slightly / somewhat / a little'.",
+    "albanianContrastSq": "Shqipfolësit shpesh përkthejnë fjalë për fjalë urdhëroren ('Send me the file!') ose pyetje shumë të drejta ('Why didn't you reply?'), duke krijuar padashje ton të ftohtë. Duke shtuar 'I was wondering if...', 'tends to' ose 'not quite', bëhesh menjëherë diplomatik dhe natyral!",
+    "commonErrors": [
+      {
+        "wrong": "Your estimate is completely wrong and unrealistic.",
+        "right": "Your estimate seems a little optimistic and may not be feasible.",
+        "noteSq": "Zëvendëso mbiemrat e ashpër ('completely wrong') me 'seems a little... / may not be'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Would you mind if I open the window tomorrow?",
+        "right": "Would you mind if I opened the window? / Would you mind my opening...?",
+        "noteSq": "Pas 'Would you mind if I...' anglishtja formale preferon Past Simple ('opened').",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u11-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila kërkesë është më diplomatike dhe natyrale në email pune?",
+      "options": [
+        "I was wondering if you could clarify section three.",
+        "Clarify section three for me today.",
+        "Why didn't you clarify section three?"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'I was wondering if you could...' është standardi i artë i mirësjelljes."
+    },
+    {
+      "id": "b2-u11-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e zbutjes për prirje të përgjithshme:",
+      "sentenceWithBlank": "Remote meetings ___ to take longer when agendas are vague.",
+      "accepted": [
+        "tend"
+      ],
+      "options": [
+        "tend",
+        "must",
+        "force",
+        "insist"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Tend to + folje bazë' = priren të (nuk bën përgjithësim absolut)."
+    },
+    {
+      "id": "b2-u11-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen e sjellshme: A do t'ju shqetësonte po ta zhvendosnim takimin?",
+      "tokens": [
+        "Would",
+        "you",
+        "mind",
+        "if",
+        "we",
+        "moved",
+        "the",
+        "meeting?"
+      ],
+      "acceptedEn": [
+        "Would you mind if we moved the meeting?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Would you mind if + we + Past Simple ('moved')?'."
+    },
+    {
+      "id": "b2-u11-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "To",
+        "a",
+        "certain",
+        "extent,",
+        "both",
+        "proposals",
+        "seem",
+        "reasonable."
+      ],
+      "acceptedEn": [
+        "To a certain extent, both proposals seem reasonable."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'To a certain extent' = deri në një farë mase."
+    },
+    {
+      "id": "b2-u11-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me ton të zbutur: Pjesa e dytë nuk është plotësisht e qartë.",
+      "acceptedEn": [
+        "The second part isn't quite clear.",
+        "The second part is not quite clear."
+      ],
+      "hintSq": "Përdor 'isn't quite clear'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Not quite clear' tingëllon shumë më me takt se 'totally confusing'."
+    }
+  ]
+}
