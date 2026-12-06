@@ -130,7 +130,8 @@
       "options": [
         "exhaustive",
         "contingent",
-        "pertinent"
+        "pertinent",
+        "imminent"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Pas një shqyrtimi shterues, edhe kritikët pranuan se gjetjet ishin të shëndosha.",
         "Kritikët refuzuan të lexonin shqyrtimin.",
-        "Shqyrtimi u bë shkel e shko."
+        "Shqyrtimi u bë shkel e shko.",
+        "Përveç nëse thuhet ndryshe, takimi mbetet në Sallën 4."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -210,6 +212,52 @@
       "hintSq": "Përdor mbiemrin 'pertinent'.",
       "errorTags": [],
       "explanationSq": "'A pertinent question' = pyetje me vend / drejtpërdrejt në temë."
+    },
+    {
+      "id": "c1-u10-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Me financimin bashkiak më në fund të siguruar, ekipet e ndërtimit nisën punën.\"",
+      "tokens": [
+        "With",
+        "municipal",
+        "funding",
+        "finally",
+        "secured",
+        "construction",
+        "crews",
+        "broke",
+        "ground"
+      ],
+      "acceptedEn": [
+        "With municipal funding finally secured, construction crews broke ground."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"With municipal funding finally secured, construction crews broke ground.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u10-l01-vocab-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Punësimi mbetet i varur nga miratimi i buxhetit të së martës.\"",
+      "tokens": [
+        "Hiring",
+        "remains",
+        "contingent",
+        "on",
+        "the",
+        "parliament",
+        "passing",
+        "Tuesday's",
+        "budget"
+      ],
+      "acceptedEn": [
+        "Hiring remains contingent on the parliament passing Tuesday's budget."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Hiring remains contingent on the parliament passing Tuesday's budget.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

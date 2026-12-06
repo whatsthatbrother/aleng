@@ -224,6 +224,39 @@
       "errorTags": [
         "ALB_UNCOUNTABLE"
       ]
+    },
+    {
+      "id": "a1-u04-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Do të doja një kafe të zezë, ju lutem.\"):",
+      "sentenceWithBlank": "I would like a black ____, please.",
+      "accepted": [
+        "coffee"
+      ],
+      "explanationSq": "\"coffee\" do të thotë \"kafe\". Shembull: \"I would like a black coffee, please.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"A mund të marr pak ujë, ju lutem?\"",
+      "tokens": [
+        "Can",
+        "I",
+        "have",
+        "some",
+        "water",
+        "please"
+      ],
+      "acceptedEn": [
+        "Can I have some water, please?"
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Can I have some water, please?\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

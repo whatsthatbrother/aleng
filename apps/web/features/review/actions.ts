@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { reviewCard, type Grade } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { createAdminSupabaseClient } from "@/lib/supabase/admin";
 import type { SrsCardRecord } from "./types";
 
 const submitReviewSchema = z.object({
@@ -112,9 +113,15 @@ export async function submitSrsReviewAction(rawInput: {
     console.error("srs_review_logs insert failed:", logError);
   }
 
-  const { data: xpRpc, error: xpError } = await supabase.rpc(
+  const adminSupabase = createAdminSupabaseClient();
+  if (!adminSupabase) {
+    throw new Error("SUPABASE_SERVICE_ROLE_KEY nuk është konfiguruar.");
+  }
+
+  const { data: xpRpc, error: xpError } = await adminSupabase.rpc(
     "record_srs_review_xp",
     {
+      p_user_id: userId,
       p_award_xp: isDue,
     }
   );
@@ -175,9 +182,15 @@ export async function resolveMistakeAction(rawInput: {
     throw new Error("Duhet të jesh i kyçur.");
   }
 
-  const { data: resData, error: resError } = await supabase.rpc(
+  const adminSupabase = createAdminSupabaseClient();
+  if (!adminSupabase) {
+    throw new Error("SUPABASE_SERVICE_ROLE_KEY nuk është konfiguruar.");
+  }
+
+  const { data: resData, error: resError } = await adminSupabase.rpc(
     "resolve_mistake_and_award",
     {
+      p_user_id: userId,
       p_exercise_id: input.exerciseId,
     }
   );

@@ -56,7 +56,8 @@
       "options": [
         "Get well soon!",
         "Count me in!",
-        "So far, so good."
+        "So far, so good.",
+        "I'll answer it!"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Ndihem pak pa qejf sot.",
         "Sot është mot shumë i ngrohtë.",
-        "Po shkoj në plazh."
+        "Po shkoj në plazh.",
+        "My flight was delayed."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -132,6 +134,40 @@
       ],
       "errorTags": [],
       "explanationSq": "Proverb shumë i përdorur në anglishten e përditshme."
+    },
+    {
+      "id": "a2-u05-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "I feel a bit under the weather.",
+      "options": [
+        "Pajtohem plotësisht! (Nuk mund të pajtohesha më shumë).",
+        "Ndihem pak pa qejf / jo mirë me shëndet.",
+        "Koncerti u anulua mbrëmë.",
+        "Ajo e arriti objektivin e saj dje."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"I feel a bit under the weather.\" do të thotë \"Ndihem pak pa qejf / jo mirë me shëndet.\". Idiomë elegante kur ke ftohje të lehtë ose lodhje.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u05-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Të shkuara! / Shërim të shpejtë!\"",
+      "tokens": [
+        "Get",
+        "well",
+        "soon"
+      ],
+      "acceptedEn": [
+        "Get well soon!"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Get well soon!\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -56,7 +56,8 @@
       "options": [
         "Only after testing did they release the update.",
         "Only after did testing they release the update.",
-        "Only after testing they released the update."
+        "Only after testing they released the update.",
+        "Because metro lines expanded fast, so inner-city traffic mitigated."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -132,11 +133,52 @@
       "options": [
         "Vetëm kur prova e dytë pati sukses, kritikët e zbutën tonin.",
         "Kritikët e zbutën tonin para provës së parë.",
-        "Prova e dytë dështoi plotësisht."
+        "Prova e dytë dështoi plotësisht.",
+        "Le të flasim për problemin e dukshëm që askush s'po e përmend: largimin e stafit."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Only when ... did critics soften...' = përmbysja në fjalinë kryesore."
+    },
+    {
+      "id": "c1-u01-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "On no account should quality controls be bypassed.",
+      "options": [
+        "Saktësia nuk luan asnjë rol.",
+        "Për asnjë arsye nuk duhen anashkaluar kontrollet e cilësisë.",
+        "pasues / që vjen më pas në kohë",
+        "Shqyrtuam kushtet nën të cilat ndodhi gabimi."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"On no account should quality controls be bypassed.\" do të thotë \"Për asnjë arsye nuk duhen anashkaluar kontrollet e cilësisë.\". Në rregullore, kontrata ose udhëzime kritike sigurie.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c1-u01-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Vetëm pas auditimit doli në pah e meta e vërtetë.\"",
+      "tokens": [
+        "Only",
+        "after",
+        "the",
+        "audit",
+        "did",
+        "the",
+        "real",
+        "flaw",
+        "emerge"
+      ],
+      "acceptedEn": [
+        "Only after the audit did the real flaw emerge."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Only after the audit did the real flaw emerge.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

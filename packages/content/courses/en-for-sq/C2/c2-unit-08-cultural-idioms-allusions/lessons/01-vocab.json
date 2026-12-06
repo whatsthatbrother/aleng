@@ -130,7 +130,8 @@
       "options": [
         "hubris",
         "epitome",
-        "panacea"
+        "panacea",
+        "notwithstanding"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Ta quash automatizimin e shpejtë ilaç magjik shpërfill dilemën rregullatore që vjen.",
         "Automatizimi zgjidh çdo problem rregullator.",
-        "Nuk ekziston asnjë dilemë rregullatore."
+        "Nuk ekziston asnjë dilemë rregullatore.",
+        "Duam integrim më të shpejtë; për atë qëllim, thjeshtuam hapin e parë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -209,6 +211,43 @@
       "hintSq": "'The epitome of...'.",
       "errorTags": [],
       "explanationSq": "'The epitome OF' me nyjën 'the' dhe parafjalën 'of'."
+    },
+    {
+      "id": "c2-u08-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Marrëveshja e 1998-ës doli një pikë kthese e vërtetë në transportin rajonal.\"):",
+      "sentenceWithBlank": "The 1998 accord proved a true ____ moment in regional transit.",
+      "accepted": [
+        "watershed"
+      ],
+      "explanationSq": "\"watershed\" do të thotë \"pikë kthese historike / moment ndarës mes dy epokash\". Shembull: \"The 1998 accord proved a true watershed moment in regional transit.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u08-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shkurtimet i lanë drejtorët e spitaleve në një dilemë të mprehtë etike.\"",
+      "tokens": [
+        "Budget",
+        "cuts",
+        "left",
+        "hospital",
+        "directors",
+        "in",
+        "an",
+        "acute",
+        "ethical",
+        "quandary"
+      ],
+      "acceptedEn": [
+        "Budget cuts left hospital directors in an acute ethical quandary."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Budget cuts left hospital directors in an acute ethical quandary.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -7,6 +7,29 @@ import {
   type PreviousExamSnapshot,
 } from "@/features/exams/final-exam-runner";
 
+const EXAM_RETAKE_COOLDOWN_MS = 15 * 60 * 1000;
+
+function seededShuffle<T>(items: T[], seedStr: string): T[] {
+  const arr = [...items];
+  let seed = 2166136261;
+  for (let i = 0; i < seedStr.length; i++) {
+    seed ^= seedStr.charCodeAt(i);
+    seed = Math.imul(seed, 16777619);
+  }
+  const nextRand = () => {
+    seed += 0x6d2b79f5;
+    let t = seed;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(nextRand() * (i + 1));
+    [arr[i], arr[j]] = [arr[j]!, arr[i]!];
+  }
+  return arr;
+}
+
 export default async function FinalExamLevelPage({
   params,
 }: {
@@ -18,11 +41,16 @@ export default async function FinalExamLevelPage({
     notFound();
   }
 
-  const todayIso = new Date().toISOString().slice(0, 10);
+  const nowDate = new Date();
+  const nowMs = nowDate.getTime();
+  const todayIso = nowDate.toISOString().slice(0, 10);
   let isAuthenticated = false;
+  let userIdKey = "anon";
+  let attemptCount = 0;
   let displayName = "Nxënës";
   let initialAccent: AccentPref | undefined;
   let previousResult: PreviousExamSnapshot | null = null;
+  let cooldownUntilIso: string | undefined;
 
   const supabase = await createServerSupabaseClient();
   if (supabase) {
@@ -30,6 +58,7 @@ export default async function FinalExamLevelPage({
     const userId = claimsData?.claims?.sub;
     if (userId) {
       isAuthenticated = true;
+      userIdKey = userId;
       const email =
         typeof claimsData.claims.email === "string"
           ? claimsData.claims.email
@@ -65,21 +94,29 @@ export default async function FinalExamLevelPage({
       }
 
       if (attemptRows && attemptRows.length > 0) {
+        attemptCount = attemptRows.length;
+        const latest = attemptRows[0]!;
+        if (!latest.passed) {
+          const unlockMs = Date.parse(latest.created_at) + EXAM_RETAKE_COOLDOWN_MS;
+          if (unlockMs > nowMs) {
+            cooldownUntilIso = new Date(unlockMs).toISOString();
+          }
+        }
+
         let bestScore = 0;
         let passedAny = false;
         let bestSkillMap: Record<string, number> = {};
-        let bestDate = attemptRows[0]!.created_at;
+        let bestDate = latest.created_at;
 
         for (const row of attemptRows) {
           const scores = row.per_skill_scores ?? {};
           const overall =
             typeof scores.overall === "number"
               ? scores.overall
-              : (["vocab", "grammar", "reading", "listening", "writing"].reduce(
+              : ["vocab", "grammar", "reading", "listening", "writing"].reduce(
                   (sum, k) => sum + (typeof scores[k] === "number" ? scores[k] : 0),
                   0
-                ) /
-                  5);
+                ) / 5;
           if (row.passed) passedAny = true;
           if (overall >= bestScore) {
             bestScore = Number(overall.toFixed(2));
@@ -100,16 +137,22 @@ export default async function FinalExamLevelPage({
     }
   }
 
-  const sanitizedExam = {
-    ...exam,
-    questions: exam.questions.map((q) => ({
+  const seedBase = `${userIdKey}:${exam.id}:${attemptCount}`;
+  const shuffledQuestions = seededShuffle(
+    exam.questions.map((q) => ({
       id: q.id,
       skill: q.skill,
       promptSq: q.promptSq,
       contextEn: q.contextEn,
       audioTextEn: q.audioTextEn,
-      options: q.options,
+      options: seededShuffle(q.options, `${seedBase}:${q.id}`),
     })),
+    seedBase
+  );
+
+  const sanitizedExam = {
+    ...exam,
+    questions: shuffledQuestions,
     writingTask: {
       titleSq: exam.writingTask.titleSq,
       promptSq: exam.writingTask.promptSq,
@@ -126,6 +169,7 @@ export default async function FinalExamLevelPage({
       initialAccent={initialAccent}
       todayIso={todayIso}
       previousResult={previousResult}
+      cooldownUntilIso={cooldownUntilIso}
     />
   );
 }

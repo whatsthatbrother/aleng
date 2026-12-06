@@ -130,7 +130,8 @@
       "options": [
         "corroborate",
         "ostensibly",
-        "discrepancy"
+        "discrepancy",
+        "pragmatic"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Asnjë dëshmitar s'e vërtetoi mospërputhjen, duke e lënë pretendimin pa prova.",
         "Dëshmitarët e konfirmuan menjëherë akuzën.",
-        "Pretendimi u provua me dokumente doganore."
+        "Pretendimi u provua me dokumente doganore.",
+        "Përveç vonesave të paparashikuara, shtypi mbaron të premten."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -210,6 +212,45 @@
         "ALB_ARTICLE_MISUSE"
       ],
       "explanationSq": "Kujdes nyjën 'an' para zanores /ʌ/ te 'unsubstantiated'."
+    },
+    {
+      "id": "c1-u05-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Rritja e tarifës u vendos në dukje për të financuar tragete më të pastra.\"):",
+      "sentenceWithBlank": "The fee hike was introduced ____ to fund cleaner ferries.",
+      "accepted": [
+        "ostensibly"
+      ],
+      "explanationSq": "\"ostensibly\" do të thotë \"në dukje / me arsyen e deklaruar zyrtarisht (por dyshohet tjetër gjë)\". Shembull: \"The fee hike was introduced ostensibly to fund cleaner ferries.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u05-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Memorandumi i rrjedhur supozohet të jetë hartuar gjashtë muaj para votimit.\"",
+      "tokens": [
+        "The",
+        "leaked",
+        "memo",
+        "was",
+        "purportedly",
+        "drafted",
+        "six",
+        "months",
+        "prior",
+        "to",
+        "the",
+        "vote"
+      ],
+      "acceptedEn": [
+        "The leaked memo was purportedly drafted six months prior to the vote."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"The leaked memo was purportedly drafted six months prior to the vote.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

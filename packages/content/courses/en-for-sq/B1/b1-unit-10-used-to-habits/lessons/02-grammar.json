@@ -130,7 +130,8 @@
       "options": [
         "I used to wake up early.",
         "I'm used to waking up early.",
-        "I'm used to wake up early."
+        "I'm used to wake up early.",
+        "Despite he studied late, he felt energized."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -210,6 +211,49 @@
       "hintSq": "Përdor 'I used to ...'",
       "errorTags": [],
       "explanationSq": "'Used to' tregon diçka që ka ndryshuar."
+    },
+    {
+      "id": "b1-u10-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Don't worry, I'm used to drive in heavy traffic.",
+        "Don't worry, I'm used to driving in heavy traffic. (incorrect form)",
+        "Don't worry, I'm used to driving in heavy traffic.",
+        "Easier said than done."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'be used to / get used to' vjen gjithmonë '-ing' ose emër ('driving'). Forma e saktë: \"Don't worry, I'm used to driving in heavy traffic.\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "b1-u10-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Në fillim u duk e vështirë, por tani jam mësuar të punoj nga distanca.\"",
+      "tokens": [
+        "It",
+        "felt",
+        "hard",
+        "at",
+        "first",
+        "but",
+        "now",
+        "I",
+        "am",
+        "used",
+        "to",
+        "working",
+        "remotely"
+      ],
+      "acceptedEn": [
+        "It felt hard at first, but now I am used to working remotely."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"It felt hard at first, but now I am used to working remotely.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

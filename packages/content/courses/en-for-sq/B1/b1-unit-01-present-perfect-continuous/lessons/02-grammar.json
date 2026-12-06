@@ -118,7 +118,8 @@
       "options": [
         "I am working here since three years.",
         "I have been working here for three years.",
-        "I work here since three years."
+        "I work here since three years.",
+        "I have been working here since three years."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -203,6 +204,44 @@
         "ALB_PRESENT_PERFECT"
       ],
       "explanationSq": "'Have been working' shpreh veprimin e vazhdueshëm kohët e fundit."
+    },
+    {
+      "id": "b1-u01-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "She has been writing three reports today.",
+        "She has written three reports today. (incorrect form)",
+        "She has written three reports today.",
+        "I'm used to wake up early."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kur përmend numrin e saktë të rezultateve ('three reports'), përdor 'have/has + V3'. Forma e saktë: \"She has written three reports today.\".",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ]
+    },
+    {
+      "id": "b1-u01-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Kemi shqyrtuar tashmë dymbëdhjetë aplikime këtë mëngjes.\"",
+      "tokens": [
+        "We",
+        "have",
+        "already",
+        "reviewed",
+        "twelve",
+        "applications",
+        "this",
+        "morning"
+      ],
+      "acceptedEn": [
+        "We have already reviewed twelve applications this morning."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"We have already reviewed twelve applications this morning.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

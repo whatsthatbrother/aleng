@@ -56,7 +56,8 @@
       "options": [
         "sets up a false dichotomy",
         "even granting that",
-        "raises the question"
+        "raises the question",
+        "It may well be that earlier audits missed the link."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -129,11 +130,55 @@
       "options": [
         "Mundësitë e barabarta duken aksiomatike, por rezultatet empirike ende ndryshojnë.",
         "Rezultatet empirike janë gjithmonë identike.",
-        "Mundësitë e barabarta nuk kanë vlerë."
+        "Mundësitë e barabarta nuk kanë vlerë.",
+        "fajtor ligjërisht a moralisht / i dënueshëm për neglizhencë"
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Axiomatic' vs 'empirical outcomes'."
+    },
+    {
+      "id": "c2-u09-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Even granting that savings occur early, hidden upkeep costs remain.",
+      "options": [
+        "ndërhyrës / shpjegues mes dy vizash ose presjesh",
+        "Edhe sikur ta pranojmë se kursimet ndodhin herët, kostot e fshehura mbeten.",
+        "Tre inxhinierë — secili duke punuar veçmas — sinjalizuan saktësisht të njëjtën të metë.",
+        "që shpreh ide të ndërlikuara me kthjelltësi e lehtësi të plotë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Even granting that savings occur early, hidden upkeep costs remain.\" do të thotë \"Edhe sikur ta pranojmë se kursimet ndodhin herët, kostot e fshehura mbeten.\". E pranon pikën e kundërshtarit përkohësisht për t'i rrëzuar përfundimin.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c2-u09-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Nga rrëshqitje të izoluara nuk rrjedh se dështoi i gjithë sistemi.\"",
+      "tokens": [
+        "From",
+        "isolated",
+        "slips",
+        "it",
+        "does",
+        "not",
+        "follow",
+        "that",
+        "the",
+        "entire",
+        "system",
+        "failed"
+      ],
+      "acceptedEn": [
+        "From isolated slips, it does not follow that the entire system failed."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"From isolated slips, it does not follow that the entire system failed.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

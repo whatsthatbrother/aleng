@@ -56,7 +56,8 @@
       "options": [
         "In much the same vein",
         "To that end",
-        "On the contrary"
+        "On the contrary",
+        "In stark contrast to yesterday's noise, today's consensus feels cogent."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -128,11 +129,54 @@
       "options": [
         "Ajo tezë doli vendimtare sapo shifrat e barazisë vërtetuan çdo hendek kryesor.",
         "Shifrat e barazisë e hodhën poshtë tezën.",
-        "Asnjë hendek nuk u gjet në raport."
+        "Asnjë hendek nuk u gjet në raport.",
+        "i dalë jashtë përdorimit / i vjetëruar teknikisht"
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Contention' + 'parity' + 'salient'."
+    },
+    {
+      "id": "c2-u06-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Rigid rules curb risk; by the same token, they can stifle agility.",
+      "options": [
+        "Në kontrast të thellë me zhurmën e djeshme, konsensusi i sotëm duket bindës.",
+        "Rregullat e rrepta frenojnë rrezikun; me të njëjtën logjikë, mund të mbysin shkathtësinë.",
+        "pavarësisht nga / me gjithë (në stil të lartë ligjor; edhe pas emrit)",
+        "Paditësi humbi çdo të drejtë ligjore."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Rigid rules curb risk; by the same token, they can stifle agility.\" do të thotë \"Rregullat e rrepta frenojnë rrezikun; me të njëjtën logjikë, mund të mbysin shkathtësinë.\". Për të shtuar anën tjetër simetrike të së njëjtës monedhë.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c2-u06-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Duam integrim më të shpejtë; për atë qëllim, thjeshtuam hapin e parë.\"",
+      "tokens": [
+        "We",
+        "want",
+        "faster",
+        "onboarding",
+        "to",
+        "that",
+        "end",
+        "we",
+        "simplified",
+        "step",
+        "one"
+      ],
+      "acceptedEn": [
+        "We want faster onboarding; to that end, we simplified step one."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"We want faster onboarding; to that end, we simplified step one.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

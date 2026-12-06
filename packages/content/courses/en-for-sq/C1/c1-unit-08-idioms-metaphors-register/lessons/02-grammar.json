@@ -127,7 +127,8 @@
       "options": [
         "Klienti ndryshoi padrejtësisht kriteret ose kërkesat pasi projekti kishte nisur.",
         "Klienti e pëlqeu ndeshjen e futbollit.",
-        "Klienti uli çmimin e kontratës."
+        "Klienti uli çmimin e kontratës.",
+        "rrethanë / kusht specifik"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -207,6 +208,50 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Kujdes: 'the tip', jo 'top'."
+    },
+    {
+      "id": "c1-u08-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "That minor complaint is just top of the iceberg.",
+        "That minor complaint are just the tip of the iceberg.",
+        "That minor complaint is just the tip of the iceberg.",
+        "We examined the conditions under which the error occurred."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Përdoret 'the TIP of the iceberg' (jo 'top'). Forma e saktë: \"That minor complaint is just the tip of the iceberg.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u08-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Auditi konfirmoi se këto gabime faturimi ishin thjesht maja e ajsbergut.\"",
+      "tokens": [
+        "The",
+        "audit",
+        "confirmed",
+        "that",
+        "these",
+        "billing",
+        "errors",
+        "were",
+        "merely",
+        "the",
+        "tip",
+        "of",
+        "the",
+        "iceberg"
+      ],
+      "acceptedEn": [
+        "The audit confirmed that these billing errors were merely the tip of the iceberg."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"The audit confirmed that these billing errors were merely the tip of the iceberg.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

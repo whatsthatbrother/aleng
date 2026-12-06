@@ -176,7 +176,8 @@
       "options": [
         "Ajo dëshiron ta flasë anglishten rrjedhshëm para vjeshtës.",
         "Ajo ka një zakon të keq.",
-        "Ajo e arriti objektivin e saj dje."
+        "Ajo e arriti objektivin e saj dje.",
+        "Ajo zgjodhi xhaketën blu dje."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -213,6 +214,41 @@
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Mos harro kryefjalën 'I'."
+    },
+    {
+      "id": "a2-u12-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Qëllimi im kryesor këtë vit është të arrij nivelin B1.\"):",
+      "sentenceWithBlank": "My main ____ this year is to reach level B1.",
+      "accepted": [
+        "goal"
+      ],
+      "explanationSq": "\"goal\" do të thotë \"qëllim / synim\". Shembull: \"My main goal this year is to reach level B1.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a2-u12-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Leximi i tregimeve të shkurtra të ndihmon të përmirësosh anglishten.\"",
+      "tokens": [
+        "Reading",
+        "short",
+        "stories",
+        "helps",
+        "you",
+        "improve",
+        "your",
+        "English"
+      ],
+      "acceptedEn": [
+        "Reading short stories helps you improve your English."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Reading short stories helps you improve your English.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -56,7 +56,8 @@
       "options": [
         "Let's not jump to conclusions.",
         "There is no going back.",
-        "It's only a matter of time."
+        "It's only a matter of time.",
+        "pabarazi / hendek i madh"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Siç rezulton, raporti ishte verifikuar tashmë dje.",
         "Raporti nuk ka asnjë provë.",
-        "Ata duhej të kishin pyetur më parë."
+        "Ata duhej të kishin pyetur më parë.",
+        "paraprak / ende jo përfundimtar"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -135,6 +137,42 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Should have known better'."
+    },
+    {
+      "id": "b2-u02-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "I should have known better.",
+      "options": [
+        "Kjo është me siguri diçka që të vë në mendime.",
+        "Duhej ta kisha kuptuar / Duhej të isha treguar më i zgjuar.",
+        "Rritja nuk ka lidhje me transparencën.",
+        "Ajo refuzoi të shpërngulej në qytet tjetër."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"I should have known better.\" do të thotë \"Duhej ta kisha kuptuar / Duhej të isha treguar më i zgjuar.\". Shprehje e sinqertë vetëkritike pas një gabimi që duhej ta parashikoje.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b2-u02-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Le të mos nxjerrim përfundime të nxituara.\"",
+      "tokens": [
+        "Let's",
+        "not",
+        "jump",
+        "to",
+        "conclusions"
+      ],
+      "acceptedEn": [
+        "Let's not jump to conclusions."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Let's not jump to conclusions.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -130,7 +130,8 @@
       "options": [
         "sekret / konfidencial",
         "i sigurt në vetvete / me vetëbesim",
-        "i penduar"
+        "i penduar",
+        "Kam pasur ndërmend të të telefonoj (por s'më doli koha)."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -175,7 +176,8 @@
       "options": [
         "Arritja e nivelit B1 të jep vetëbesim të vërtetë në punë.",
         "Duhet të pendohesh për zgjedhjen.",
-        "Rezultati nuk është shpallur ende."
+        "Rezultati nuk është shpallur ende.",
+        "Puna është se... / Çështja është se..."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -213,6 +215,44 @@
         "ALB_FALSE_FRIEND"
       ],
       "explanationSq": "'More confident' (kurrë 'confidenter')."
+    },
+    {
+      "id": "b1-u12-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Kurrë nuk do të pendohesh që investove kohë në mësimin e gjuhëve.\"):",
+      "sentenceWithBlank": "You will never ____ investing time in learning languages.",
+      "accepted": [
+        "regret"
+      ],
+      "explanationSq": "\"regret\" do të thotë \"pendohem / më vjen keq (për diçka të bërë)\". Shembull: \"You will never regret investing time in learning languages.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u12-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Po të ishim përgatitur më herët, rezultati do të kishte qenë më i mirë.\"",
+      "tokens": [
+        "If",
+        "we",
+        "had",
+        "prepared",
+        "sooner",
+        "the",
+        "outcome",
+        "would",
+        "have",
+        "been",
+        "better"
+      ],
+      "acceptedEn": [
+        "If we had prepared sooner, the outcome would have been better."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"If we had prepared sooner, the outcome would have been better.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

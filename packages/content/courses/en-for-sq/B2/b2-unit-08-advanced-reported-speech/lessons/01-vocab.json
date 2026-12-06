@@ -130,7 +130,8 @@
       "options": [
         "deny",
         "urge",
-        "clarify"
+        "clarify",
+        "concession"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Zëdhënësi i mohoi prerazi të gjitha pretendimet për vonesë.",
         "Zëdhënësi pranoi se kishte një vonesë të madhe.",
-        "Zëdhënësi akuzoi stafin për gabimin."
+        "Zëdhënësi akuzoi stafin për gabimin.",
+        "zbatoj / vë në praktikë (një plan a politikë)"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -211,6 +213,49 @@
         "ALB_PREPOSITION"
       ],
       "explanationSq": "Pas 'insist' në këtë model vjen gjithmonë 'on + -ing' (jo 'to pay')."
+    },
+    {
+      "id": "b2-u08-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Menaxheri mohoi se e kishte nxjerrë raportin e brendshëm.\"",
+      "tokens": [
+        "The",
+        "manager",
+        "denied",
+        "leaking",
+        "the",
+        "internal",
+        "report"
+      ],
+      "acceptedEn": [
+        "The manager denied leaking the internal report."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"The manager denied leaking the internal report.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u08-l01-vocab-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo nguli këmbë ta rishikonte çdo kontratë para të premtes.\"",
+      "tokens": [
+        "She",
+        "insisted",
+        "on",
+        "reviewing",
+        "every",
+        "contract",
+        "before",
+        "Friday"
+      ],
+      "acceptedEn": [
+        "She insisted on reviewing every contract before Friday."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"She insisted on reviewing every contract before Friday.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

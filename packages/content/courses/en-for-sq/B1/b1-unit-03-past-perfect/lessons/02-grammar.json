@@ -121,7 +121,8 @@
       "options": [
         "I couldn't enter because I had forgot my password.",
         "I couldn't enter because I had forgotten my password.",
-        "I couldn't enter because I have forget my password."
+        "I couldn't enter because I have forget my password.",
+        "Jam 100% i sigurt"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -200,6 +201,47 @@
       "hintSq": "Përdor 'had left'.",
       "errorTags": [],
       "explanationSq": "'The train had left.'"
+    },
+    {
+      "id": "b1-u03-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "She realized she had went to the wrong gate.",
+        "She realized she had gone to the wrong gate. (incorrect form)",
+        "She realized she had gone to the wrong gate.",
+        "If I saw your message, I would have replied."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'had' vjen gjithmonë pjesorja V3 ('gone'), jo Past Simple ('went'). Forma e saktë: \"She realized she had gone to the wrong gate.\".",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "b1-u03-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ai kuptoi se e kishte harruar kartën e imbarkimit te kafeneja.\"",
+      "tokens": [
+        "He",
+        "realized",
+        "he",
+        "had",
+        "left",
+        "his",
+        "boarding",
+        "pass",
+        "at",
+        "the",
+        "café"
+      ],
+      "acceptedEn": [
+        "He realized he had left his boarding pass at the café."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"He realized he had left his boarding pass at the café.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

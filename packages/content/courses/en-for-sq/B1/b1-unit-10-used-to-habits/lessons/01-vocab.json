@@ -130,7 +130,8 @@
       "options": [
         "commute",
         "adapt",
-        "pace"
+        "pace",
+        "flexible"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Ajo u përshtat gradualisht me ritmin e shpejtë të jetës në Londër.",
         "Ajo dikur jetonte në një fshat të vogël bregdetar.",
-        "Metroja ishte shumë larg zyrës."
+        "Metroja ishte shumë larg zyrës.",
+        "Në momentin e fundit / Fiks në sekondën e duhur"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -211,6 +213,42 @@
         "ALB_PREPOSITION"
       ],
       "explanationSq": "'Me ritmin tënd' = 'at your own pace'."
+    },
+    {
+      "id": "b1-u10-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Iu deshën dy muaj për t'u përshtatur me qytetin e ri.\"):",
+      "sentenceWithBlank": "It took her two months to ____ to the new city.",
+      "accepted": [
+        "adapt"
+      ],
+      "explanationSq": "\"adapt\" do të thotë \"përshtatem (me një vend ose sistem të ri)\". Shembull: \"It took her two months to adapt to the new city.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u10-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shpërngulja në bregdet na dha një stil jetese më të shëndetshëm.\"",
+      "tokens": [
+        "Moving",
+        "to",
+        "the",
+        "coast",
+        "gave",
+        "us",
+        "a",
+        "healthier",
+        "lifestyle"
+      ],
+      "acceptedEn": [
+        "Moving to the coast gave us a healthier lifestyle."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Moving to the coast gave us a healthier lifestyle.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

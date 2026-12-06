@@ -13,7 +13,8 @@
     "typecheck": "turbo run typecheck",
     "test": "turbo run test",
     "content:validate": "pnpm --filter @aleng/content validate",
-    "db:generate": "pnpm --filter @aleng/db generate"
+    "db:generate": "pnpm --filter @aleng/db generate",
+    "db:seed": "pnpm --filter @aleng/db seed"
   },
   "devDependencies": {
     "turbo": "^2.5.0",

@@ -127,7 +127,8 @@
       "options": [
         "I am agree with you.",
         "I agree with you.",
-        "I am very interesting in music."
+        "I am very interesting in music.",
+        "Could I get a refund?"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -212,6 +213,46 @@
         "ALB_ADJ_POSITION"
       ],
       "explanationSq": "'I am bored' = ndihem i mërzitur."
+    },
+    {
+      "id": "a2-u11-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "I am agree with you.",
+        "I agree with you. (incorrect form)",
+        "I agree with you.",
+        "I am agree with you. (incorrect form)"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Agree' është folje, jo mbiemër! Mos vendos kurrë 'am' para 'agree' ose 'disagree'. Forma e saktë: \"I agree with you.\".",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u11-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Pajtohem me vlerësimin tënd, megjithëse fundi më befasoi.\"",
+      "tokens": [
+        "I",
+        "agree",
+        "with",
+        "your",
+        "review",
+        "although",
+        "the",
+        "ending",
+        "surprised",
+        "me"
+      ],
+      "acceptedEn": [
+        "I agree with your review, although the ending surprised me."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"I agree with your review, although the ending surprised me.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

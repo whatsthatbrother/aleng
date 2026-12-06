@@ -1,8 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
 import {
   ArrowRight,
@@ -26,7 +25,6 @@ import {
 import type { CefrLevel, LevelData, UnitWithLessons } from "@aleng/content";
 import { DEFAULT_UNIT_UNLOCK_SCORE, isUnitUnlocked } from "@aleng/core";
 import { getTodayGuestXp, useGuestState } from "@/lib/progress/guest-store";
-import { migrateGuestProgressAction } from "@/features/auth/actions";
 import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
@@ -79,42 +77,11 @@ export function UnitPathMap({
   serverPassedExams = {},
 }: UnitPathMapProps) {
   const guestState = useGuestState();
-  const router = useRouter();
   const [selectedLevelCode, setSelectedLevelCode] =
     useState<CefrLevel>(initialLevelCode);
   const [expandedOverrides, setExpandedOverrides] = useState<
     Record<string, boolean>
   >({});
-
-  useEffect(() => {
-    if (!isAuthenticated) return;
-    const migratedKey = "aleng_guest_migrated_v1";
-    try {
-      if (localStorage.getItem(migratedKey) === "1") return;
-      const completedLessons = Object.entries(guestState.completedLessons).map(
-        ([lessonId, info]) => ({
-          lessonId,
-          bestScore: info.bestScore,
-        })
-      );
-      const srsItems = Object.values(guestState.srsCards).map((card) => ({
-        itemType: card.itemType,
-        itemId: card.itemId,
-      }));
-      if (completedLessons.length === 0 && srsItems.length === 0) return;
-      localStorage.setItem(migratedKey, "1");
-      void migrateGuestProgressAction({
-        completedLessons: completedLessons.slice(0, 30),
-        srsItems: srsItems.slice(0, 50),
-      }).then((res) => {
-        if (res.migratedLessons > 0 || res.migratedSrs > 0) {
-          router.refresh();
-        }
-      });
-    } catch {
-      // Ignore storage failures
-    }
-  }, [isAuthenticated, guestState.completedLessons, guestState.srsCards, router]);
 
   const completedMap = isAuthenticated
     ? serverCompletedLessons

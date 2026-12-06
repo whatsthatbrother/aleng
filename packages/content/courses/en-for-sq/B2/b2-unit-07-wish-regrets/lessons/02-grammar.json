@@ -120,7 +120,8 @@
       "options": [
         "If only I had listened to your advice last week!",
         "If only I listened to your advice last week!",
-        "If only I would listen to your advice last week!"
+        "If only I would listen to your advice last week!",
+        "If only will I had listened to your advice last week!"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -203,6 +204,45 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Dëshirë për të tashmen -> 'I wish I had...'."
+    },
+    {
+      "id": "b2-u07-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "It's high time the city builds a new bike lane.",
+        "It's high time the city built a new bike lane. (incorrect form)",
+        "It's high time the city built a new bike lane.",
+        "It takes practice, but you'll get the hang of it."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'It's (high) time + kryefjalë' vjen Past Simple ('built') për kuptim të tashëm. Forma e saktë: \"It's high time the city built a new bike lane.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u07-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Është koha e fundit që bashkia ta riparojë atë vendkalim këmbësorësh.\"",
+      "tokens": [
+        "It's",
+        "high",
+        "time",
+        "the",
+        "municipality",
+        "repaired",
+        "that",
+        "pedestrian",
+        "crossing"
+      ],
+      "acceptedEn": [
+        "It's high time the municipality repaired that pedestrian crossing."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"It's high time the municipality repaired that pedestrian crossing.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

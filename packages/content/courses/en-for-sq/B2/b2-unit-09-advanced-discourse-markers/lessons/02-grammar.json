@@ -128,7 +128,8 @@
       "options": [
         "Owing to poor weather, the summit moved indoors.",
         "Owing to the weather was poor, the summit moved indoors.",
-        "Because the poor weather, the summit moved indoors."
+        "Because the poor weather, the summit moved indoors.",
+        "Rarely did quality matter."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -215,6 +216,49 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Pas 'provided that' përdoret Present Simple ('we check'), jo 'will check'."
+    },
+    {
+      "id": "b2-u09-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "I wrote it down for not to forget.",
+        "I wrote it down in order not to forget. (incorrect form)",
+        "I wrote it down in order not to forget.",
+        "pabarazi / hendek i madh"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Në anglisht qëllimi me paskajore nuk përdor 'for'; përdor 'in order (not) to'. Forma e saktë: \"I wrote it down in order not to forget.\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "b2-u09-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Vura një alarm të hershëm që të mos e humbisja trenin e mëngjesit.\"",
+      "tokens": [
+        "I",
+        "set",
+        "an",
+        "early",
+        "alarm",
+        "in",
+        "order",
+        "not",
+        "to",
+        "miss",
+        "the",
+        "morning",
+        "train"
+      ],
+      "acceptedEn": [
+        "I set an early alarm in order not to miss the morning train."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"I set an early alarm in order not to miss the morning train.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -14,7 +14,8 @@
       "options": [
         "Where is my luggages?",
         "Where is my luggage?",
-        "Where are my luggage?"
+        "Where are my luggage?",
+        "My flight was delayed."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -80,7 +81,8 @@
       "options": [
         "Të gjithë pasagjerët kanë nevojë për kartë imbarkimi dhe pasaportë të vlefshme.",
         "Fluturimi u anulua për shkak të shiut.",
-        "Mëngjesi shërbehet në orën shtatë."
+        "Mëngjesi shërbehet në orën shtatë.",
+        "Unë nuk shkova në intervistë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -104,6 +106,22 @@
         "ALB_UNCOUNTABLE"
       ],
       "explanationSq": "'Information' është e panumërueshme: 'This information was...'"
+    },
+    {
+      "id": "a2-u10-l04-checkpoint-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"reservation\"?",
+      "options": [
+        "colleague",
+        "battery",
+        "rezervim",
+        "cancel"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "\"reservation\" do të thotë \"rezervim\". Shembull: \"I have a reservation under the name Krasniqi.\"",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
     }
   ]
 }

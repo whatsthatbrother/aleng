@@ -56,7 +56,8 @@
       "options": [
         "Barring unforeseen delays,",
         "All things considered,",
-        "Other things being equal,"
+        "Other things being equal,",
+        "over which"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -128,11 +129,49 @@
       "options": [
         "Përveç ndonjë defekti teknik të papritur, portali hapet fiks në orën nëntë.",
         "Portali ka pësuar një defekt teknik dhe shtyhet.",
-        "Portali nuk ka asnjë orar hapjeje."
+        "Portali nuk ka asnjë orar hapjeje.",
+        "Pas një shqyrtimi shterues, edhe kritikët pranuan se gjetjet ishin të shëndosha."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Barring technical glitches' = përveç defekteve teknike."
+    },
+    {
+      "id": "c1-u10-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Time permitting, we'll hold an open Q&A afterward.",
+      "options": [
+        "Studimi nuk gjeti lidhje me tregun e banesave.",
+        "Nëse lejon koha, do të mbajmë pyetje-përgjigje pas kësaj.",
+        "Prioritetet e qarta s'kanë asnjë efekt.",
+        "i dyti / i fundit nga dy të përmendurit"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Time permitting, we'll hold an open Q&A afterward.\" do të thotë \"Nëse lejon koha, do të mbajmë pyetje-përgjigje pas kësaj.\". Në agjenda konferencash, mbledhje dhe prezantime.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c1-u10-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Përveç vonesave të paparashikuara, shtypi mbaron të premten.\"",
+      "tokens": [
+        "Barring",
+        "unforeseen",
+        "delays",
+        "printing",
+        "finishes",
+        "Friday"
+      ],
+      "acceptedEn": [
+        "Barring unforeseen delays, printing finishes Friday."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Barring unforeseen delays, printing finishes Friday.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

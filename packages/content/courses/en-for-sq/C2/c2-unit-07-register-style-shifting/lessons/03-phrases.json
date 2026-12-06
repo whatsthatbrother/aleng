@@ -56,7 +56,8 @@
       "options": [
         "dispense with preamble",
         "defer to judgment",
-        "err on the side of caution"
+        "err on the side of caution",
+        "dispense from preamble"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -128,11 +129,56 @@
       "options": [
         "Drejtimi kursimtar hedh poshtë shpenzimet fëminore pa u bërë dorështrënguar me stafin.",
         "Drejtimi fëminor i rriti shpenzimet luksoze.",
-        "Stafi nuk mori asnjë mbështetje."
+        "Stafi nuk mori asnjë mbështetje.",
+        "vendos dy gjëra krah për krah për të nxjerrë kontrastin"
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "Dallim i shkëlqyer mes 'frugal', 'childish' dhe 'stingy'."
+    },
+    {
+      "id": "c2-u07-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "I gladly defer to your deeper familiarity with regional law.",
+      "options": [
+        "Stafi nuk mori asnjë mbështetje.",
+        "Me kënaqësi ia lë radhën njohjes suaj më të thellë të ligjit rajonal.",
+        "mendjemadhësi e tepruar fatale që çon në rënie (nga tragjedia greke)",
+        "Një fitore e shpejtë pa asnjë shpenzim."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"I gladly defer to your deeper familiarity with regional law.\" do të thotë \"Me kënaqësi ia lë radhën njohjes suaj më të thellë të ligjit rajonal.\". Përulësi elegante dhe respekt profesional në diskutime eksperte.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c2-u07-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Kur harton letra të ndjeshme, ia vlen të anosh nga kujdesi i tepruar.\"",
+      "tokens": [
+        "When",
+        "wording",
+        "sensitive",
+        "letters",
+        "it",
+        "pays",
+        "to",
+        "err",
+        "on",
+        "the",
+        "side",
+        "of",
+        "caution"
+      ],
+      "acceptedEn": [
+        "When wording sensitive letters, it pays to err on the side of caution."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"When wording sensitive letters, it pays to err on the side of caution.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

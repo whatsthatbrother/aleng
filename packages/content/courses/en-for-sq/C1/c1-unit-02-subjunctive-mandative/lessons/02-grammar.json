@@ -122,7 +122,8 @@
       "options": [
         "Had it not been for the backup file, we would have lost months of work.",
         "Hadn't it been for the backup file, we would have lost months of work.",
-        "Were it not been for the backup file, we lost work."
+        "Were it not been for the backup file, we lost work.",
+        "Had it not been for the backup file, we will have lost months of work."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -204,6 +205,49 @@
         "ALB_3RD_PERSON_S"
       ],
       "explanationSq": "Pas 'It is vital that...', 'submit' mbetet në formë bazë edhe për 'he'."
+    },
+    {
+      "id": "c1-u02-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "The committee demanded that the director is replaced.",
+        "The committee demanded that the director be replaced. (incorrect form)",
+        "The committee demanded that the director be replaced.",
+        "Consistent retention speaks volumes about workplace culture."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Lidhësorja formale përdor 'be' (ose 'should be') pa u zgjedhuar në 'is/was'. Forma e saktë: \"The committee demanded that the director be replaced.\".",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "c1-u02-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Sikur të mos ishte bërë puna e shpejtë e kullimit, lugina do të ishte përmbytur.\"",
+      "tokens": [
+        "Had",
+        "it",
+        "not",
+        "been",
+        "for",
+        "rapid",
+        "drainage",
+        "work",
+        "the",
+        "valley",
+        "would",
+        "have",
+        "flooded"
+      ],
+      "acceptedEn": [
+        "Had it not been for rapid drainage work, the valley would have flooded."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Had it not been for rapid drainage work, the valley would have flooded.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

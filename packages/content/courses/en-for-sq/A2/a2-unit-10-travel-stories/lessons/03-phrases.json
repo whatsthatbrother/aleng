@@ -56,7 +56,8 @@
       "options": [
         "Safe travels!",
         "Get a refund!",
-        "Is breakfast included?"
+        "Is breakfast included?",
+        "last week"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Më falni, a është mëngjesi i përfshirë në këtë tarifë?",
         "Ku mund ta marr kartën e imbarkimit?",
-        "Bagazhi im nuk ka mbërritur ende."
+        "Bagazhi im nuk ka mbërritur ende.",
+        "Me shumë kënaqësi po nisem tani."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -135,6 +137,41 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "'A refund' është e numërueshme në njëjës, ndaj merr nyjën 'a'."
+    },
+    {
+      "id": "a2-u10-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Is breakfast included?",
+      "options": [
+        "Para disa ditësh u kthyem herët.",
+        "A është i përfshirë mëngjesi?",
+        "Më llogarit edhe mua! / Jam brenda!",
+        "Të shohim si vijnë punët të shtunën."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Is breakfast included?\" do të thotë \"A është i përfshirë mëngjesi?\". Pyetja më praktike kur bën check-in në hotel.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u10-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Fluturimi im u vonua.\"",
+      "tokens": [
+        "My",
+        "flight",
+        "was",
+        "delayed"
+      ],
+      "acceptedEn": [
+        "My flight was delayed."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"My flight was delayed.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

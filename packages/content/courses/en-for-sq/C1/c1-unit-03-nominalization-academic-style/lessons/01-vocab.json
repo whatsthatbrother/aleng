@@ -130,7 +130,8 @@
       "options": [
         "mitigate",
         "warrant",
-        "yield"
+        "yield",
+        "omit"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Rritja e çmimeve të banesave bart pasoja të gjera afatgjata për të diplomuarit e rinj.",
         "Banesat janë bërë krejt falas për studentët.",
-        "Studimi nuk gjeti lidhje me tregun e banesave."
+        "Studimi nuk gjeti lidhje me tregun e banesave.",
+        "heq / lë jashtë qëllimisht ose pa dashje"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -208,6 +210,51 @@
       "hintSq": "Përdor foljen 'mitigate'.",
       "errorTags": [],
       "explanationSq": "'Mitigate risk' është kolokacion standard në raporte C1."
+    },
+    {
+      "id": "c1-u03-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Mirëmbajtja e vonuar vetëm sa e përkeqësoi bllokimin në unazë.\"",
+      "tokens": [
+        "Delayed",
+        "maintenance",
+        "only",
+        "exacerbated",
+        "the",
+        "congestion",
+        "along",
+        "the",
+        "ring",
+        "road"
+      ],
+      "acceptedEn": [
+        "Delayed maintenance only exacerbated the congestion along the ring road."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Delayed maintenance only exacerbated the congestion along the ring road.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u03-l01-vocab-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Furnitorët e diversifikuar ndihmuan në zbutjen e ndërprerjeve në fabrika.\"",
+      "tokens": [
+        "Diversified",
+        "suppliers",
+        "helped",
+        "mitigate",
+        "disruption",
+        "across",
+        "factories"
+      ],
+      "acceptedEn": [
+        "Diversified suppliers helped mitigate disruption across factories."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Diversified suppliers helped mitigate disruption across factories.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

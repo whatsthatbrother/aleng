@@ -56,7 +56,8 @@
       "options": [
         "meet the deadline",
         "do the deadline",
-        "say the deadline"
+        "say the deadline",
+        "a fever"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -101,7 +102,8 @@
       "options": [
         "Jam përgjegjës për trajnimin e kolegëve të rinj.",
         "Punoj nga shtëpia çdo ditë.",
-        "Kërkoj një punë me orar të pjesshëm."
+        "Kërkoj një punë me orar të pjesshëm.",
+        "Po merrem menjëherë me këtë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -137,6 +139,40 @@
         "ALB_PREPOSITION"
       ],
       "explanationSq": "'Work from home' = punoj nga shtëpia."
+    },
+    {
+      "id": "a2-u09-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "I'm in charge of the project.",
+      "options": [
+        "Punoj nga shtëpia çdo ditë.",
+        "Jam përgjegjës / në krye të projektit.",
+        "karta e imbarkimit (biletë hyrjeje në avion)",
+        "Ku mund ta marr kartën e imbarkimit?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"I'm in charge of the project.\" do të thotë \"Jam përgjegjës / në krye të projektit.\". Shprehje e shkëlqyer për të treguar rolin tënd në CV ose intervistë.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u09-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Respektoj / kap afatin në kohë\"",
+      "tokens": [
+        "Meet",
+        "the",
+        "deadline"
+      ],
+      "acceptedEn": [
+        "Meet the deadline"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Meet the deadline\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

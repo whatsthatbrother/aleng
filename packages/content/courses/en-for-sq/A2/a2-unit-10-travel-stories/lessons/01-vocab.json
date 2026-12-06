@@ -131,7 +131,8 @@
       "options": [
         "My luggages are lost.",
         "My luggage is lost.",
-        "I have two luggages."
+        "I have two luggages.",
+        "My luggages is lost."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -176,7 +177,8 @@
       "options": [
         "Kam një rezervim për dy net.",
         "Dua ta anuloj kartën.",
-        "Bagazhi im është vonuar."
+        "Bagazhi im është vonuar.",
+        "E shpjegova rrugën me qetësi."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -212,6 +214,42 @@
         "ALB_UNCOUNTABLE"
       ],
       "explanationSq": "'Luggage' sillet si emër në njëjës."
+    },
+    {
+      "id": "a2-u10-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Fluturimi ynë për në Vjenë u vonua me dy orë.\"):",
+      "sentenceWithBlank": "Our flight to Vienna was ____ by two hours.",
+      "accepted": [
+        "delayed"
+      ],
+      "explanationSq": "\"delayed\" do të thotë \"me vonesë / i vonuar\". Shembull: \"Our flight to Vienna was delayed by two hours.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a2-u10-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Bagazhi im është i rëndë, ndaj më duhet një karrocë.\"",
+      "tokens": [
+        "My",
+        "luggage",
+        "is",
+        "heavy",
+        "so",
+        "I",
+        "need",
+        "a",
+        "trolley"
+      ],
+      "acceptedEn": [
+        "My luggage is heavy, so I need a trolley."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"My luggage is heavy, so I need a trolley.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

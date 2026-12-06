@@ -14,7 +14,8 @@
       "options": [
         "The TV is loud, turn down it.",
         "The TV is loud, turn it down.",
-        "The TV is loud, turn off it."
+        "The TV is loud, turn off it.",
+        "The TV are loud, turn it down."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -83,7 +84,8 @@
       "options": [
         "Ai e refuzoi ofertën sepse donte të punonte nga shtëpia.",
         "Ai e pranoi ofertën menjëherë.",
-        "Ai mbeti pa bateri gjatë telefonatës."
+        "Ai mbeti pa bateri gjatë telefonatës.",
+        "negocioj / bisedoj për kushte"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -108,6 +110,22 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Mbyllje e shkëlqyer e njësisë së parë gjysmë të B1!"
+    },
+    {
+      "id": "b1-u06-l04-checkpoint-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"turn down\"?",
+      "options": [
+        "Ata refuzuan të udhëtojnë këtë muaj.",
+        "shmang (dikë ose të bësh diçka)",
+        "ul zërin / refuzoj (një ofertë)",
+        "Ia vlen të presim dy orë të tjera."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "\"turn down\" do të thotë \"ul zërin / refuzoj (një ofertë)\". Shembull: \"He turned down the job offer because the commute was too long.\"",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
     }
   ]
 }

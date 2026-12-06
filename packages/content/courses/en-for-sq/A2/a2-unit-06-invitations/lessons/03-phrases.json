@@ -56,7 +56,8 @@
       "options": [
         "Sorry, I can't make it.",
         "Tell to them no.",
-        "Count me in!"
+        "Count me in!",
+        "My luggages are lost."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Asnjë problem fare, edhe ne sapo mbërritëm.",
         "Me shumë kënaqësi do të vij.",
-        "Nuk mund të vij sonte."
+        "Nuk mund të vij sonte.",
+        "Për ta prerë shkurt, u kthyem vonë në shtëpi."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -135,6 +137,41 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Pas 'Would you mind' vjen folja me '-ing': 'waiting'."
+    },
+    {
+      "id": "a2-u06-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Would you mind opening the window?",
+      "options": [
+        "The woman where works here speaks four languages.",
+        "A do ta kishe problem ta hapje dritaren?",
+        "Did you went to Tirana?",
+        "My mind went away."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Would you mind opening the window?\" do të thotë \"A do ta kishe problem ta hapje dritaren?\". Pas 'Would you mind' vjen folja me '-ing'. Shumë e sjellshme!",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u06-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Me shumë kënaqësi, faleminderit!\"",
+      "tokens": [
+        "I'd",
+        "love",
+        "to",
+        "thanks"
+      ],
+      "acceptedEn": [
+        "I'd love to, thanks!"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"I'd love to, thanks!\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

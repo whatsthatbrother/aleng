@@ -130,7 +130,8 @@
       "options": [
         "unequivocal",
         "cohesive",
-        "erratic"
+        "erratic",
+        "unprecedented"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Vetëm nën drejtim transparent e ndryshoi instituti trajektoren e vet financiare.",
         "Instituti mbeti në të njëjtën gjendje financiare.",
-        "Drejtimi transparent u refuzua nga instituti."
+        "Drejtimi transparent u refuzua nga instituti.",
+        "Yjet e izoluar punojnë më mirë pa ekip."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -208,6 +210,42 @@
       "hintSq": "Përdor 'unequivocal support'.",
       "errorTags": [],
       "explanationSq": "'Unequivocal support' = mbështetje e qartë dhe e vendosur."
+    },
+    {
+      "id": "c1-u12-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Ajo që i dallon esetë e shkëlqyera C1 është filli koheziv i rrëfimit.\"):",
+      "sentenceWithBlank": "What sets great C1 essays apart is a ____ narrative thread.",
+      "accepted": [
+        "cohesive"
+      ],
+      "explanationSq": "\"cohesive\" do të thotë \"koheziv / i lidhur ngushtë dhe në mënyrë organike\". Shembull: \"What sets great C1 essays apart is a cohesive narrative thread.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u12-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Analistët me përvojë dallojnë shpejt ndryshimet e holla pas frazave të sjellshme.\"",
+      "tokens": [
+        "Experienced",
+        "analysts",
+        "quickly",
+        "discern",
+        "subtle",
+        "shifts",
+        "behind",
+        "polite",
+        "phrasing"
+      ],
+      "acceptedEn": [
+        "Experienced analysts quickly discern subtle shifts behind polite phrasing."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Experienced analysts quickly discern subtle shifts behind polite phrasing.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

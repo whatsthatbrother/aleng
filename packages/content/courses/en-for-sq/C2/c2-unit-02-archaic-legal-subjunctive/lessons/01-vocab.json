@@ -130,7 +130,8 @@
       "options": [
         "notwithstanding",
         "inasmuch",
-        "redress"
+        "redress",
+        "untenable"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Duke qenë se njoftimi u anashkalua, paditësi ruan të drejtën e plotë për dëmshpërblim.",
         "Paditësi humbi çdo të drejtë ligjore.",
-        "Njoftimi u dërgua një vit më parë."
+        "Njoftimi u dërgua një vit më parë.",
+        "Nëse më lejohet të flas hapur pa doreza, rregullimet sipërfaqësore s'e zgjidhin dot inercinë bazë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -210,6 +212,43 @@
         "ALB_PREPOSITION"
       ],
       "explanationSq": "Kolokacioni i pastër është 'fall under / within X's jurisdiction'."
+    },
+    {
+      "id": "c2-u02-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Pavarësisht shqyrtimit të rreptë, karta kaloi pa amendamente.\"):",
+      "sentenceWithBlank": "____ intense scrutiny, the charter passed without amendment.",
+      "accepted": [
+        "Notwithstanding",
+        "notwithstanding"
+      ],
+      "explanationSq": "\"Notwithstanding\" do të thotë \"pavarësisht nga / me gjithë (në stil të lartë ligjor; edhe pas emrit)\". Shembull: \"Notwithstanding intense scrutiny, the charter passed without amendment.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u02-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Vendimi ka rëndësi për aq sa detyron agjencitë bashkiake.\"",
+      "tokens": [
+        "The",
+        "ruling",
+        "matters",
+        "inasmuch",
+        "as",
+        "it",
+        "binds",
+        "municipal",
+        "agencies"
+      ],
+      "acceptedEn": [
+        "The ruling matters inasmuch as it binds municipal agencies."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"The ruling matters inasmuch as it binds municipal agencies.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

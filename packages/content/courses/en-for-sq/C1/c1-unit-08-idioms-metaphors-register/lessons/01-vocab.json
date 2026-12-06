@@ -130,7 +130,8 @@
       "options": [
         "pragmatic",
         "counterproductive",
-        "prevalent"
+        "prevalent",
+        "unprecedented"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Kursimi mbi cilësinë për të fituar një javë doli kundërproduktiv.",
         "Kursimi i kohës e dyfishoi cilësinë.",
-        "Askush nuk punoi gjatë asaj jave."
+        "Askush nuk punoi gjatë asaj jave.",
+        "Burimet e ripërtëritshme tani përbëjnë gjysmën e prodhimit maksimal."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -211,6 +213,42 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Kujdes nyjën 'a' para 'pragmatic approach'."
+    },
+    {
+      "id": "c1-u08-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Pasi dështuan një herë, inxhinierët nisën nga e para me një plan pragmatik.\"):",
+      "sentenceWithBlank": "After failing once, the engineers went back to the drawing board with a ____ plan.",
+      "accepted": [
+        "pragmatic"
+      ],
+      "explanationSq": "\"pragmatic\" do të thotë \"pragmatik / praktik dhe realist në zgjidhje\". Shembull: \"After failing once, the engineers went back to the drawing board with a pragmatic plan.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u08-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kursimi mbi cilësinë në testim thuajse gjithmonë del kundërproduktiv më vonë.\"",
+      "tokens": [
+        "Cutting",
+        "corners",
+        "on",
+        "testing",
+        "almost",
+        "always",
+        "proves",
+        "counterproductive",
+        "later"
+      ],
+      "acceptedEn": [
+        "Cutting corners on testing almost always proves counterproductive later."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Cutting corners on testing almost always proves counterproductive later.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

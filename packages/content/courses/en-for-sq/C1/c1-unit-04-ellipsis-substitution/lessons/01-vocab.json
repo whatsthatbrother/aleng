@@ -130,7 +130,8 @@
       "options": [
         "the former",
         "the latter",
-        "the preceding"
+        "the preceding",
+        "Come what may,"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Analistët preferuan zgjerimin e autostradës (alternativën e dytë).",
         "Analistët preferuan zgjerimin e hekurudhës (alternativën e parë).",
-        "Analistët i refuzuan të dyja."
+        "Analistët i refuzuan të dyja.",
+        "sipas pretendimeve (të paverifikuara ende)"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -211,6 +213,46 @@
         "ALB_SPELLING_PRONUNCIATION"
       ],
       "explanationSq": "'Succinct' shqiptohet /səkˈsɪŋkt/ (nuk është 'suksint')."
+    },
+    {
+      "id": "c1-u04-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Fshirja e fjalive të tepërta i bën përmbledhjet ligjore shumë më të lehta për t'u lexuar.\"):",
+      "sentenceWithBlank": "Deleting ____ clauses makes legal summaries far easier to scan.",
+      "accepted": [
+        "redundant"
+      ],
+      "explanationSq": "\"redundant\" do të thotë \"i tepërt / përsëritës pa nevojë\". Shembull: \"Deleting redundant clauses makes legal summaries far easier to scan.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u04-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Përgjigjja e saj ishte e shkurtër e e prerë: 'Nëse po, firmosim; nëse jo, largohemi.'\"",
+      "tokens": [
+        "Her",
+        "reply",
+        "was",
+        "succinct",
+        "'If",
+        "so",
+        "we",
+        "sign",
+        "if",
+        "not",
+        "we",
+        "walk",
+        "'"
+      ],
+      "acceptedEn": [
+        "Her reply was succinct: 'If so, we sign; if not, we walk.'"
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Her reply was succinct: 'If so, we sign; if not, we walk.'\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

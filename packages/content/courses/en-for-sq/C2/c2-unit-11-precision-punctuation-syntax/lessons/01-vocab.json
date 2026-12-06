@@ -130,7 +130,8 @@
       "options": [
         "lucid",
         "verbose",
-        "parenthetical"
+        "parenthetical",
+        "contention"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Heqja e tepricave fjalëshumë solli sintaksë të kthjellët pa hequr kuptimin e nuancuar.",
         "Teksti u bë më i gjatë dhe më i paqartë.",
-        "Nuancat u hoqën gjatë redaktimit."
+        "Nuancat u hoqën gjatë redaktimit.",
+        "Tre inxhinierë — secili duke punuar veçmas — sinjalizuan saktësisht të njëjtën të metë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -210,6 +212,43 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Kujdes nyjën 'a' para 'lucid explanation'."
+    },
+    {
+      "id": "c2-u11-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Proza e kthjellët respekton kohën e lexuesit; çdo presje i shërben qartësisë.\"):",
+      "sentenceWithBlank": "____ prose respects the reader's time; every comma serves clarity.",
+      "accepted": [
+        "Lucid",
+        "lucid"
+      ],
+      "explanationSq": "\"Lucid\" do të thotë \"i kthjellët kristal / jashtëzakonisht i qartë e i kuptueshëm\". Shembull: \"Lucid prose respects the reader's time; every comma serves clarity.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u11-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Zëvendësimi i hyrjeve fjalëshumë me fjali të prera e dyfishoi leximin.\"",
+      "tokens": [
+        "Replacing",
+        "verbose",
+        "preambles",
+        "with",
+        "terse",
+        "topic",
+        "lines",
+        "doubled",
+        "engagement"
+      ],
+      "acceptedEn": [
+        "Replacing verbose preambles with terse topic lines doubled engagement."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Replacing verbose preambles with terse topic lines doubled engagement.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

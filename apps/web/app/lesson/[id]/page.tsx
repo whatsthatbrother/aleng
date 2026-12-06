@@ -1,4 +1,4 @@
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import {
   getCourse,
   getLesson,
@@ -59,6 +59,9 @@ export default async function LessonPage({
   if (supabase) {
     const { data: claimsData } = await supabase.auth.getClaims();
     const userId = claimsData?.claims?.sub;
+    if (!userId) {
+      redirect(`/login?next=${encodeURIComponent(`/lesson/${id}`)}`);
+    }
     if (userId) {
       isAuthenticated = true;
       const { data: profile } = await supabase

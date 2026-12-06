@@ -56,7 +56,8 @@
       "options": [
         "E gabuar ose e pasaktë në thelb (e thënë me edukatë).",
         "Plotësisht e saktë në çdo numër.",
-        "Shumë afër realizimit."
+        "Shumë afër realizimit.",
+        "Inercia institucionale e ndihmon transparencën."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -128,11 +129,53 @@
       "options": [
         "Asnjë aplikacion nuk është ilaç magjik, por fjalorët digjitalë shënuan moment kthese.",
         "Fjalorët digjitalë dështuan plotësisht.",
-        "Një aplikacion zgjidh çdo vështirësi njerëzore."
+        "Një aplikacion zgjidh çdo vështirësi njerëzore.",
+        "Mundësitë e barabarta nuk kanë vlerë."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Panacea' + 'watershed moment'."
+    },
+    {
+      "id": "c2-u08-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Winning market share by slashing margins below cost is a Pyrrhic victory.",
+      "options": [
+        "Qoftë me qëllim apo rastësisht, memorandumi anashkaloi kufijtë e kostos.",
+        "Fitimi i tregut duke i prerë marzhet nën kosto është fitore e Pirros.",
+        "Ajo nuk mori pjesë në rimëkëmbje.",
+        "Për ta thyer inercinë institucionale, transparenca shpesh shërben si katalizator."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Winning market share by slashing margins below cost is a Pyrrhic victory.\" do të thotë \"Fitimi i tregut duke i prerë marzhet nën kosto është fitore e Pirros.\". Kur suksesi afatshkurtër sjell dëm të madh afatgjatë.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c2-u08-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Sapo u nënshkrua publikisht, të dyja ministritë e kaluan Rubikonin për reformën.\"",
+      "tokens": [
+        "Once",
+        "signed",
+        "publicly",
+        "both",
+        "ministries",
+        "crossed",
+        "the",
+        "Rubicon",
+        "on",
+        "reform"
+      ],
+      "acceptedEn": [
+        "Once signed publicly, both ministries crossed the Rubicon on reform."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Once signed publicly, both ministries crossed the Rubicon on reform.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

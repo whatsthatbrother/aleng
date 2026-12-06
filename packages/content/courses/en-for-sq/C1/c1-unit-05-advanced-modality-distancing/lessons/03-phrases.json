@@ -56,7 +56,8 @@
       "options": [
         "It remains to be seen.",
         "It stands to reason.",
-        "Take it with a pinch of salt."
+        "Take it with a pinch of salt.",
+        "As it turned out, the delay proved a blessing in disguise."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -130,11 +131,53 @@
       "options": [
         "Merri premtimet e mëdha me rezervë derisa t'i vërtetojnë auditorët.",
         "Besoji menjëherë të gjitha premtimet e fushatës.",
-        "Auditorët nuk kanë të drejtë të kontrollojnë."
+        "Auditorët nuk kanë të drejtë të kontrollojnë.",
+        "katalizator / shtysë që shpejton ndryshimin"
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Pinch of salt' + 'corroborate' = gjykim i shëndoshë kritik."
+    },
+    {
+      "id": "c1-u05-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "It remains to be seen whether the reform delivers.",
+      "options": [
+        "Zbulimi u konsiderua i parëndësishëm.",
+        "Mbetet për t'u parë nëse reforma do të japë rezultat.",
+        "Prova e dytë dështoi plotësisht.",
+        "përputhem / zbatoj rregullat me përpikëri"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"It remains to be seen whether the reform delivers.\" do të thotë \"Mbetet për t'u parë nëse reforma do të japë rezultat.\". Kur gjykon me maturi një politikë ose produkt të ri.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c1-u05-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Është krejt e logjikshme që stafi i trajnuar bën më pak gabime.\"",
+      "tokens": [
+        "It",
+        "stands",
+        "to",
+        "reason",
+        "that",
+        "trained",
+        "staff",
+        "make",
+        "fewer",
+        "errors"
+      ],
+      "acceptedEn": [
+        "It stands to reason that trained staff make fewer errors."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"It stands to reason that trained staff make fewer errors.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -139,6 +139,42 @@
       ],
       "explanationSq": "'Next street' = rruga tjetër / e ardhshme.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u07-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "How do I get to the station?",
+      "options": [
+        "Buka është e freskët.",
+        "Si mund të shkoj te stacioni?",
+        "Do të doja të porosis.",
+        "Karriget janë në kuzhinë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"How do I get to the station?\" do të thotë \"Si mund të shkoj te stacioni?\". Mënyra më e zakonshme për të pyetur rrugën ('get to' = arrij te).",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u07-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"A është larg prej këtu?\"",
+      "tokens": [
+        "Is",
+        "it",
+        "far",
+        "from",
+        "here"
+      ],
+      "acceptedEn": [
+        "Is it far from here?"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Is it far from here?\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

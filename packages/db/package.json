@@ -8,9 +8,11 @@
   },
   "scripts": {
     "generate": "drizzle-kit generate",
+    "seed": "tsx src/seed.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@aleng/content": "workspace:*",
     "drizzle-orm": "^0.45.4",
     "postgres": "^3.4.5"
   },

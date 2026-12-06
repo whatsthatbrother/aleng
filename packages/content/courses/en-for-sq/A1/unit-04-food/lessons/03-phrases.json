@@ -139,6 +139,42 @@
       ],
       "explanationSq": "'I'd like...' është forma e sjellshme për 'dua / do të doja'.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u04-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Can I get a coffee to go?",
+      "options": [
+        "Si është moti sot?",
+        "A mund të marr një kafe me vete?",
+        "Është shumë ftohtë në dimër.",
+        "Bibliotekë (ku lexon e huazon libra)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Can I get a coffee to go?\" do të thotë \"A mund të marr një kafe me vete?\". 'To go' (SHBA) ose 'takeaway' (UK) përdoret kur e merr kafen me vete.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u04-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Për këtu apo me vete?\"",
+      "tokens": [
+        "For",
+        "here",
+        "or",
+        "to",
+        "go"
+      ],
+      "acceptedEn": [
+        "For here or to go?"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"For here or to go?\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

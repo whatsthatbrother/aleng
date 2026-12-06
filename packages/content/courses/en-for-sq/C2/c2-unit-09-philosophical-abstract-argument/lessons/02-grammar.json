@@ -123,7 +123,8 @@
       "options": [
         "Empty labs prompt—wait: raise the question of why grants paused mid-year.",
         "Empty labs beg the question of why grants paused mid-year.",
-        "Your claim conflates speed between fluency."
+        "Your claim conflates speed between fluency.",
+        "Tarifa e menduar keq rrit besimin."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -200,6 +201,48 @@
       "hintSq": "'It does not follow that...'.",
       "errorTags": [],
       "explanationSq": "Shprehje klasike e logjikës akademike."
+    },
+    {
+      "id": "c2-u09-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "That argument conflates cost between value.",
+        "That argument conflates cost with value. (incorrect form)",
+        "That argument conflates cost with value.",
+        "It stands to reason that transparent pay lowers staff turnover."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Folja 'conflate' lidhet me 'WITH' ('conflate X with Y'), jo me 'between'. Forma e saktë: \"That argument conflates cost with value.\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "c2-u09-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ta ngatërrosh mësimin përmendsh të shpejtë me rrjedhshmërinë e qëndrueshme do të thotë ta keqkuptosh përvetësimin e gjuhës.\"",
+      "tokens": [
+        "To",
+        "conflate",
+        "rapid",
+        "memorization",
+        "with",
+        "lasting",
+        "fluency",
+        "is",
+        "to",
+        "misunderstand",
+        "language",
+        "acquisition"
+      ],
+      "acceptedEn": [
+        "To conflate rapid memorization with lasting fluency is to misunderstand language acquisition."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"To conflate rapid memorization with lasting fluency is to misunderstand language acquisition.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

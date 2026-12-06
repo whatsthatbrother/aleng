@@ -56,7 +56,8 @@
       "options": [
         "beyond reproach",
         "bear repeating",
-        "gloss over"
+        "gloss over",
+        "defer to judgment"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -128,11 +129,54 @@
       "options": [
         "Lexuesit mprehtëvështrues dallojnë menjëherë nëse proza pasqyron mjeshtëri të vërtetë.",
         "Lexuesit s'e dallojnë dot mjeshtërinë.",
-        "Proza e mirë s'ka nevojë për saktësi."
+        "Proza e mirë s'ka nevojë për saktësi.",
+        "Afati kohor është perfekt."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Perspicacious' + 'discern' + 'mastery'."
+    },
+    {
+      "id": "c2-u12-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Core benchmarks of fairness bear repeating, however obvious they seem.",
+      "options": [
+        "mendjemadhësi e tepruar fatale që çon në rënie (nga tragjedia greke)",
+        "Etalonet bazë të drejtësisë ia vlen të përsëriten, sado të qarta të duken.",
+        "Një fitore e shpejtë pa asnjë shpenzim.",
+        "Plotësisht e saktë në çdo numër."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Core benchmarks of fairness bear repeating, however obvious they seem.\" do të thotë \"Etalonet bazë të drejtësisë ia vlen të përsëriten, sado të qarta të duken.\". Për të theksuar një të vërtetë themelore pa tingëlluar përsëritës.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c2-u12-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Gojëtaria qëndron te përshtatja e fjalës së saktë me çastin e saktë.\"",
+      "tokens": [
+        "Eloquence",
+        "lies",
+        "in",
+        "matching",
+        "the",
+        "exact",
+        "word",
+        "to",
+        "the",
+        "exact",
+        "moment"
+      ],
+      "acceptedEn": [
+        "Eloquence lies in matching the exact word to the exact moment."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Eloquence lies in matching the exact word to the exact moment.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

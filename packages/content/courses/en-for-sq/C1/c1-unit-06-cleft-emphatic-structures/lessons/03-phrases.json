@@ -56,7 +56,8 @@
       "options": [
         "Much as I admire...",
         "All it takes is...",
-        "It wasn't until..."
+        "It wasn't until...",
+        "As it turned out, the delay proved a blessing in disguise."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -130,11 +131,53 @@
       "options": [
         "Sado që e vlerësoj shpejtësinë tënde, saktësia mbetet vendimtare këtu.",
         "Shpejtësia është e vetmja gjë që ka rëndësi.",
-        "Saktësia nuk luan asnjë rol."
+        "Saktësia nuk luan asnjë rol.",
+        "i paprecedentë / i pashoq më parë"
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Much as + I appreciate...' = kompliment diplomatik para së vërtetës kryesore."
+    },
+    {
+      "id": "c1-u06-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "All it takes is one clear prototype to persuade skeptics.",
+      "options": [
+        "Analistët preferuan zgjerimin e autostradës (alternativën e dytë).",
+        "Gjithçka që duhet është një prototip i qartë për t'i bindur skeptikët.",
+        "Përveç nëse këshilloheni ndryshe, vazhdoni monitorimin deri të premten.",
+        "sipas pretendimeve (të paverifikuara ende)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"All it takes is one clear prototype to persuade skeptics.\" do të thotë \"Gjithçka që duhet është një prototip i qartë për t'i bindur skeptikët.\". Për të thjeshtuar një zgjidhje komplekse në prezantim.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c1-u06-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Sado që u munduam, nuk arritëm ta gjenim skedarin origjinal.\"",
+      "tokens": [
+        "Try",
+        "as",
+        "we",
+        "might",
+        "we",
+        "couldn't",
+        "trace",
+        "the",
+        "original",
+        "file"
+      ],
+      "acceptedEn": [
+        "Try as we might, we couldn't trace the original file."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Try as we might, we couldn't trace the original file.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

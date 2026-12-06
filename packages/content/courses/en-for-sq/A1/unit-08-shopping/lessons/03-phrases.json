@@ -137,6 +137,42 @@
       ],
       "explanationSq": "'I'll take it' = Po e marr / Do ta marr.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u08-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "How much is this?",
+      "options": [
+        "Cash only.",
+        "Sa kushton kjo?",
+        "How is weather?",
+        "He can swim."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"How much is this?\" do të thotë \"Sa kushton kjo?\". Përdoret kur tregon një artikull në dyqan ose treg.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u08-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Thjesht po shikoj, faleminderit.\"",
+      "tokens": [
+        "I'm",
+        "just",
+        "looking",
+        "thank",
+        "you"
+      ],
+      "acceptedEn": [
+        "I'm just looking, thank you."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"I'm just looking, thank you.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

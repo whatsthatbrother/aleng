@@ -125,7 +125,8 @@
       "options": [
         "The article was written from a journalist in Tirana.",
         "The article was written by a journalist in Tirana.",
-        "The article written by a journalist in Tirana."
+        "The article written by a journalist in Tirana.",
+        "The article were written by a journalist in Tirana."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -201,6 +202,45 @@
       "hintSq": "Përdor 'The request was approved.'",
       "errorTags": [],
       "explanationSq": "Past Simple Passive: 'was approved'."
+    },
+    {
+      "id": "b1-u07-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "The package was deliver yesterday.",
+        "The package were delivered yesterday.",
+        "The package was delivered yesterday.",
+        "As far as I know, how did it go?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'was/is/were' në pësore përdoret gjithmonë pjesorja e tretë V3 ('delivered', 'written', 'built'). Forma e saktë: \"The package was delivered yesterday.\".",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "b1-u07-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Të gjithë kandidatët do të njoftohen me email të hënën e ardhshme.\"",
+      "tokens": [
+        "All",
+        "candidates",
+        "will",
+        "be",
+        "notified",
+        "by",
+        "email",
+        "next",
+        "Monday"
+      ],
+      "acceptedEn": [
+        "All candidates will be notified by email next Monday."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"All candidates will be notified by email next Monday.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

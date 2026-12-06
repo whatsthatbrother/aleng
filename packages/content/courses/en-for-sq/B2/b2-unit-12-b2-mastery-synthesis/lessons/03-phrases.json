@@ -56,7 +56,8 @@
       "options": [
         "The benefits outweigh the drawbacks.",
         "The drawbacks bring about benefits.",
-        "It goes without saying drawbacks win."
+        "It goes without saying drawbacks win.",
+        "In light of recent feedback, we updated the plan."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -130,11 +131,48 @@
       "options": [
         "Duke peshuar gjithë faktorët, fitimet afatgjata i tejkalojnë kostot fillestare.",
         "Kostot fillestare e bëjnë projektin të pamundur.",
-        "Askush nuk i analizoi faktorët."
+        "Askush nuk i analizoi faktorët.",
+        "Në asnjë rrethanë nuk duhet ta ndash fjalëkalimin."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Initial costs' vs 'long-term gains'."
+    },
+    {
+      "id": "b2-u12-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Weighing up both sides, the benefits outweigh the drawbacks.",
+      "options": [
+        "Nuk e kuptoj aspak pikëpamjen tënde.",
+        "Duke peshuar të dyja palët, përfitimet i tejkalojnë disavantazhet.",
+        "transformues / që sjell ndryshim rrënjësor",
+        "Duke peshuar gjithë faktorët, fitimet afatgjata i tejkalojnë kostot fillestare."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Weighing up both sides, the benefits outweigh the drawbacks.\" do të thotë \"Duke peshuar të dyja palët, përfitimet i tejkalojnë disavantazhet.\". Përfundim klasik në ese argumentuese dhe takime.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b2-u12-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Kjo është me siguri diçka që të vë në mendime.\"",
+      "tokens": [
+        "That's",
+        "certainly",
+        "food",
+        "for",
+        "thought"
+      ],
+      "acceptedEn": [
+        "That's certainly food for thought."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"That's certainly food for thought.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

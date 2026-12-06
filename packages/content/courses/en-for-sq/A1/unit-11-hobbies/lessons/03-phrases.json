@@ -138,6 +138,41 @@
       ],
       "explanationSq": "'Listening to music' = duke dëgjuar muzikë.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u11-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Are you free this weekend?",
+      "options": [
+        "Është shumë ftohtë në dimër.",
+        "A je i/e lirë këtë fundjavë?",
+        "Bibliotekë (ku lexon e huazon libra)",
+        "Shkojmë në palestër çdo ditë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Are you free this weekend?\" do të thotë \"A je i/e lirë këtë fundjavë?\". Hapi i parë kur do të ftosh një mik për kafe ose film.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u11-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Më duket ide e mirë!\"",
+      "tokens": [
+        "Sounds",
+        "good",
+        "to",
+        "me"
+      ],
+      "acceptedEn": [
+        "Sounds good to me!"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Sounds good to me!\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

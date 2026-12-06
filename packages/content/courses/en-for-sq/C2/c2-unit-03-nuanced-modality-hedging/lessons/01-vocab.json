@@ -130,7 +130,8 @@
       "options": [
         "inadvertent",
         "plausible",
-        "untenable"
+        "untenable",
+        "substantiate"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Pa vërtetim provash, ajo teori mbetet hamendësim, ndonëse jo krejt e pabesueshme.",
         "Teoria është vërtetuar 100% nga provat.",
-        "Teoria është shpallur plotësisht e pamundur."
+        "Teoria është shpallur plotësisht e pamundur.",
+        "Redaktorët me sy të mprehtë vlerësojnë qartësinë e artikuluar mbi shfaqjen fjalëshumë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -210,6 +212,41 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "'An inadvertent error / oversight'."
+    },
+    {
+      "id": "c2-u03-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Ka shumë gjasa që modeli më i thjeshtë të ofrojë një përgjigje të besueshme.\"):",
+      "sentenceWithBlank": "It may well be that the simpler model offers a ____ answer.",
+      "accepted": [
+        "plausible"
+      ],
+      "explanationSq": "\"plausible\" do të thotë \"i besueshëm në pamje të parë / logjikisht i mundshëm\". Shembull: \"It may well be that the simpler model offers a plausible answer.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u03-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Pa vërtetim arkivor, ato afate mbeten hamendësim i pastër.\"",
+      "tokens": [
+        "Without",
+        "archival",
+        "corroboration",
+        "those",
+        "timelines",
+        "remain",
+        "pure",
+        "conjecture"
+      ],
+      "acceptedEn": [
+        "Without archival corroboration, those timelines remain pure conjecture."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Without archival corroboration, those timelines remain pure conjecture.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

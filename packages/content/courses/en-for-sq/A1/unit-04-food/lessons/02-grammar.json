@@ -206,6 +206,46 @@
       "errorTags": [
         "ALB_UNCOUNTABLE"
       ]
+    },
+    {
+      "id": "a1-u04-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Give me a apple.",
+        "Give me an apple. (incorrect form)",
+        "Give me an apple.",
+        "Ata nuk janë nga Londra."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Para tingullit zanor përdor 'an', jo 'a'. Forma e saktë: \"Give me an apple.\".",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u04-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"A mund të marr një mollë dhe dy filxhanë kafe?\"",
+      "tokens": [
+        "Can",
+        "I",
+        "have",
+        "an",
+        "apple",
+        "and",
+        "two",
+        "cups",
+        "of",
+        "coffee"
+      ],
+      "acceptedEn": [
+        "Can I have an apple and two cups of coffee?"
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Can I have an apple and two cups of coffee?\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -56,7 +56,8 @@
       "options": [
         "I am proud for me.",
         "I'm proud of myself.",
-        "Time flies of me."
+        "Time flies of me.",
+        "She didn't arrived on time."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -101,7 +102,8 @@
       "options": [
         "U përmirësove hap pas hapi dhe arrite nivelin A2!",
         "Koha fluturoi pa mësuar gjë.",
-        "Dikur jetoja në fshat."
+        "Dikur jetoja në fshat.",
+        "Nuk guxon të dalësh nga shtëpia."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -135,6 +137,40 @@
         "ALB_3RD_PERSON_S"
       ],
       "explanationSq": "'Practice' është në njëjës, ndaj folja merr '-s': 'makes'."
+    },
+    {
+      "id": "a2-u12-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Step by step.",
+      "options": [
+        "a symptom",
+        "Hap pas hapi.",
+        "nder / favor",
+        "Meet the deadline"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Step by step.\" do të thotë \"Hap pas hapi.\". Për çdo proces mësimi ose projekti që ndërtohet me qetësi.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u12-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Praktika të bën të përsosur.\"",
+      "tokens": [
+        "Practice",
+        "makes",
+        "perfect"
+      ],
+      "acceptedEn": [
+        "Practice makes perfect."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Practice makes perfect.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

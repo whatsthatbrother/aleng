@@ -14,7 +14,8 @@
       "options": [
         "I must to take my prescription.",
         "I must take my prescription.",
-        "I must taking my prescription."
+        "I must taking my prescription.",
+        "We were sleeping when the phone rang."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -84,7 +85,8 @@
       "options": [
         "Duhet të hash ushqim të shëndetshëm dhe të pushosh pak.",
         "Nuk guxon të dalësh nga shtëpia.",
-        "Ndihem më mirë se dje."
+        "Ndihem më mirë se dje.",
+        "Unë nuk shkova në intervistë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -109,6 +111,22 @@
         "ALB_SAY_TELL"
       ],
       "explanationSq": "'Tell' ndiqet direkt nga personi ('the doctor') pa 'to'."
+    },
+    {
+      "id": "a2-u05-l04-checkpoint-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"symptom\"?",
+      "options": [
+        "ftesë",
+        "fjalëkalim",
+        "simptomë",
+        "vonë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "\"symptom\" do të thotë \"simptomë\". Shembull: \"Tell the doctor about every symptom you have.\"",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
     }
   ]
 }

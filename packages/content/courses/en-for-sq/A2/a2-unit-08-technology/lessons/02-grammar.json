@@ -119,7 +119,8 @@
       "options": [
         "If it will rain, I will take a taxi.",
         "If it rains, I will take a taxi.",
-        "If it raining, I take a taxi."
+        "If it raining, I take a taxi.",
+        "If it will rains, I will take a taxi."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -207,6 +208,48 @@
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Kryefjalët 'you' dhe 'I' janë të detyrueshme."
+    },
+    {
+      "id": "a2-u08-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "If it rain tomorrow, we stay home.",
+        "If it will rains tomorrow, we will stay home.",
+        "If it rains tomorrow, we will stay home.",
+        "If it will will rains tomorrow, we will stay home."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Te 'it' në kohën e tashme mos harro '-s' ('rains') dhe 'will' në pjesën kryesore. Forma e saktë: \"If it rains tomorrow, we will stay home.\".",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a2-u08-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Nëse ajo harron fjalëkalimin, sistemi do t'i dërgojë një link rivendosjeje.\"",
+      "tokens": [
+        "If",
+        "she",
+        "forgets",
+        "her",
+        "password",
+        "the",
+        "system",
+        "will",
+        "send",
+        "a",
+        "reset",
+        "link"
+      ],
+      "acceptedEn": [
+        "If she forgets her password, the system will send a reset link."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"If she forgets her password, the system will send a reset link.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

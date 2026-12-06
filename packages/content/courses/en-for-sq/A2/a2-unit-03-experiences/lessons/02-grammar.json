@@ -121,7 +121,8 @@
       "options": [
         "I have seen him yesterday.",
         "I saw him yesterday.",
-        "I see him since 2020."
+        "I see him since 2020.",
+        "I'm in charge of the project."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -205,6 +206,45 @@
         "ALB_PREPOSITION"
       ],
       "explanationSq": "Për vizita përdorim 'been to', jo 'been in'."
+    },
+    {
+      "id": "a2-u03-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "I have visited Rome yesterday.",
+        "I visited Rome yesterday. (incorrect form)",
+        "I visited Rome yesterday.",
+        "I am agree that the news is exciting."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Me fjalë kohe të mbyllur ('yesterday, last week, in 2021') përdoret vetëm Past Simple. Forma e saktë: \"I visited Rome yesterday.\".",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ]
+    },
+    {
+      "id": "a2-u03-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"E vizituam Italinë dy vjet më parë dhe na pëlqeu Roma.\"",
+      "tokens": [
+        "We",
+        "visited",
+        "Italy",
+        "two",
+        "years",
+        "ago",
+        "and",
+        "loved",
+        "Rome"
+      ],
+      "acceptedEn": [
+        "We visited Italy two years ago and loved Rome."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"We visited Italy two years ago and loved Rome.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

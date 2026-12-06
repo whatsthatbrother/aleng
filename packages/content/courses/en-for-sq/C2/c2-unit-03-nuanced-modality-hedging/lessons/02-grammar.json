@@ -128,7 +128,8 @@
       "options": [
         "We needn't have packed heavy coats; Milan turned out sunny.",
         "We didn't need to pack heavy coats, so our bags stayed light.",
-        "We may well pack heavy coats tomorrow."
+        "We may well pack heavy coats tomorrow.",
+        "In stark contrast to yesterday's noise, today's consensus feels cogent."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -205,6 +206,51 @@
       "hintSq": "'You needn't have + V3'.",
       "errorTags": [],
       "explanationSq": "Pa 'to' pas 'needn't'!"
+    },
+    {
+      "id": "c2-u03-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "She needn't to have translated all forty pages before the meeting canceled.",
+        "She needn't have translated all forty pages before the meeting were canceled.",
+        "She needn't have translated all forty pages before the meeting was canceled.",
+        "Editing requires patience; moreover, one principle rules all: cut verbose noise."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'needn't' (si modale) NUK vendoset kurrë 'to': direkt 'needn't have + V3'! Forma e saktë: \"She needn't have translated all forty pages before the meeting was canceled.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u03-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Meqë trageti nuk nis imbarkimin për një orë, po aq mirë mund të marrim nga një ekspres.\"",
+      "tokens": [
+        "Since",
+        "the",
+        "ferry",
+        "won't",
+        "board",
+        "for",
+        "an",
+        "hour",
+        "we",
+        "might",
+        "as",
+        "well",
+        "grab",
+        "an",
+        "espresso"
+      ],
+      "acceptedEn": [
+        "Since the ferry won't board for an hour, we might as well grab an espresso."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Since the ferry won't board for an hour, we might as well grab an espresso.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

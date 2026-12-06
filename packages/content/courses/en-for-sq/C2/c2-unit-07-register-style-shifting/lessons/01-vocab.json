@@ -130,7 +130,8 @@
       "options": [
         "frugal",
         "stingy",
-        "blunt"
+        "blunt",
+        "perspicacious"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Redaktorët skrupulozë u referohen burimeve parësore në vend se thashethemeve të vrazhda.",
         "Redaktorët i shpërfillin burimet parësore.",
-        "Burimet parësore u zëvendësuan me thashetheme."
+        "Burimet parësore u zëvendësuan me thashetheme.",
+        "konciz / i përmbledhur me pak fjalë por kuptim të plotë"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -209,6 +211,51 @@
       "hintSq": "'Keep scrupulous notes'.",
       "errorTags": [],
       "explanationSq": "'Scrupulous' thekson saktësinë dhe ndershmërinë morale."
+    },
+    {
+      "id": "c2-u07-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ligjvënësit e shtynë votimin derisa të mbylleshin auditimet e pavarura.\"",
+      "tokens": [
+        "Lawmakers",
+        "deferred",
+        "the",
+        "vote",
+        "until",
+        "independent",
+        "impact",
+        "audits",
+        "concluded"
+      ],
+      "acceptedEn": [
+        "Lawmakers deferred the vote until independent impact audits concluded."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Lawmakers deferred the vote until independent impact audits concluded.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u07-l01-vocab-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kujdestaria kursimtare i ruajti rezervat pa lënë pa fonde kërkimin bazë.\"",
+      "tokens": [
+        "Frugal",
+        "stewardship",
+        "preserved",
+        "reserves",
+        "without",
+        "starving",
+        "core",
+        "research"
+      ],
+      "acceptedEn": [
+        "Frugal stewardship preserved reserves without starving core research."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Frugal stewardship preserved reserves without starving core research.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -130,7 +130,8 @@
       "options": [
         "imminent",
         "precursor",
-        "retrospect"
+        "retrospect",
+        "benchmark"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Duke parë prapa, punëtoria modeste e verës do të bëhej një lëvizje mbarëkombëtare.",
         "Punëtoria e verës u anullua para se të niste.",
-        "Askush nuk mori pjesë në punëtori."
+        "Askush nuk mori pjesë në punëtori.",
+        "Përparimi ka qenë inkurajues, ndonëse aspak pa mundim."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -211,6 +213,41 @@
         "ALB_PREPOSITION"
       ],
       "explanationSq": "Pas parafjalës 'of' vjen gjithmonë '-ing' ('signing')."
+    },
+    {
+      "id": "c1-u09-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Në 2019-ën, startup-i ishte në prag të mbylljes para grantit të parë.\"):",
+      "sentenceWithBlank": "In 2019, the startup was on the ____ of shutting down before its first grant.",
+      "accepted": [
+        "verge"
+      ],
+      "explanationSq": "\"verge\" do të thotë \"prag / buzë e një ngjarjeje të afërt ('on the verge of')\". Shembull: \"In 2019, the startup was on the verge of shutting down before its first grant.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u09-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Analistët paralajmëruan se një ndryshim tarifash ishte i afërt.\"",
+      "tokens": [
+        "Analysts",
+        "warned",
+        "that",
+        "a",
+        "tariff",
+        "shift",
+        "was",
+        "imminent"
+      ],
+      "acceptedEn": [
+        "Analysts warned that a tariff shift was imminent."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Analysts warned that a tariff shift was imminent.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

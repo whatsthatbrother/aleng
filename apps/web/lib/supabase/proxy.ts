@@ -34,14 +34,27 @@ export async function updateSession(request: NextRequest) {
   const user = data?.claims;
 
   const pathname = request.nextUrl.pathname;
-  const isOnboarding =
-    pathname === "/onboarding" || pathname.startsWith("/onboarding/");
+  const isPublicPath =
+    pathname === "/" ||
+    pathname === "/login" ||
+    pathname.startsWith("/auth/callback") ||
+    pathname === "/manifest.webmanifest" ||
+    pathname.startsWith("/verify/") ||
+    pathname.startsWith("/api/");
 
-  if (!user && isOnboarding) {
+  if (!user && !isPublicPath) {
     const loginUrl = request.nextUrl.clone();
     loginUrl.pathname = "/login";
-    loginUrl.search = "";
+    const nextDest = `${pathname}${request.nextUrl.search}`;
+    loginUrl.search = nextDest && nextDest !== "/" ? `?next=${encodeURIComponent(nextDest)}` : "";
     return NextResponse.redirect(loginUrl);
+  }
+
+  if (user && pathname === "/login") {
+    const learnUrl = request.nextUrl.clone();
+    learnUrl.pathname = "/learn";
+    learnUrl.search = "";
+    return NextResponse.redirect(learnUrl);
   }
 
   return supabaseResponse;

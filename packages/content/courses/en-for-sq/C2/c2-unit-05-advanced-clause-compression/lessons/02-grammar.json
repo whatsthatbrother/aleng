@@ -120,7 +120,8 @@
       "options": [
         "The summit reached agreement, albeit through tough midnight compromises.",
         "The summit reached agreement, albeit delegates compromised at midnight.",
-        "If leaving unchecked, small glitches multiply."
+        "If leaving unchecked, small glitches multiply.",
+        "The summit reached agreement, albeit it is through tough midnight compromises."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -199,6 +200,46 @@
       "hintSq": "'...albeit slow.'",
       "errorTags": [],
       "explanationSq": "Ngjeshja perfekte C2 me 'albeit + mbiemër'."
+    },
+    {
+      "id": "c2-u05-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "If leaving unchecked, inflation erodes household savings.",
+        "If left will unchecked, inflation erodes household savings.",
+        "If left unchecked, inflation erodes household savings.",
+        "If left will will unchecked, inflation erodes household savings."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Inflacioni PËSON lënien pa kontroll (pasive -> 'If LEFT unchecked', jo 'leaving'). Forma e saktë: \"If left unchecked, inflation erodes household savings.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u05-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Po të lihet pa u trajtuar, stresi i vogël termik dobëson gradualisht urat prej çeliku.\"",
+      "tokens": [
+        "If",
+        "left",
+        "unaddressed",
+        "minor",
+        "thermal",
+        "stress",
+        "gradually",
+        "weakens",
+        "steel",
+        "bridges"
+      ],
+      "acceptedEn": [
+        "If left unaddressed, minor thermal stress gradually weakens steel bridges."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"If left unaddressed, minor thermal stress gradually weakens steel bridges.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

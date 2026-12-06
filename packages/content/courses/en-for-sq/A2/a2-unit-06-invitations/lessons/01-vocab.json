@@ -131,7 +131,8 @@
       "options": [
         "borrow me",
         "lend me",
-        "reply me"
+        "reply me",
+        "Para disa ditësh"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -176,7 +177,8 @@
       "options": [
         "A mund të më bësh një nder të shpejtë?",
         "A mund të më kthesh librin?",
-        "Kërkoj falje për vonesën."
+        "Kërkoj falje për vonesën.",
+        "Bagazhi im nuk ka mbërritur ende."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -215,6 +217,41 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "'Thank you for the invitation.'"
+    },
+    {
+      "id": "a2-u06-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Faleminderit për ftesën në darkën e ditëlindjes sate.\"):",
+      "sentenceWithBlank": "Thank you for the ____ to your birthday dinner.",
+      "accepted": [
+        "invitation"
+      ],
+      "explanationSq": "\"invitation\" do të thotë \"ftesë\". Shembull: \"Thank you for the invitation to your birthday dinner.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a2-u06-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"A mund ta marr hua stilolapsin tënd për një çast?\"",
+      "tokens": [
+        "May",
+        "I",
+        "borrow",
+        "your",
+        "pen",
+        "for",
+        "a",
+        "moment"
+      ],
+      "acceptedEn": [
+        "May I borrow your pen for a moment?"
+      ],
+      "explanationSq": "Përkthimi i saktë: \"May I borrow your pen for a moment?\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

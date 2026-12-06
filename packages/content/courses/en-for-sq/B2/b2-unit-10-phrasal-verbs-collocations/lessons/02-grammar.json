@@ -122,7 +122,8 @@
       "options": [
         "The offer was generous, yet she turned it down.",
         "The offer was generous, yet she turned down it.",
-        "She couldn't put it up with anymore."
+        "She couldn't put it up with anymore.",
+        "The offer were generous, yet she turned it down."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -206,6 +207,47 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Sort it out' = zgjidhim / sqarojmë atë çështje."
+    },
+    {
+      "id": "b2-u10-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "This new software puts a big challenge for beginners.",
+        "This new software poses a challenge for beginners. (incorrect form)",
+        "This new software poses a challenge for beginners.",
+        "If I would have brought a map, we aren't lost now."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kolokacioni i saktë është 'pose a challenge / threat', jo 'put a challenge'. Forma e saktë: \"This new software poses a challenge for beginners.\".",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "b2-u10-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Mungesa e transportit të besueshëm përbën një sfidë serioze për qytezat rurale.\"",
+      "tokens": [
+        "Lack",
+        "of",
+        "reliable",
+        "transit",
+        "poses",
+        "a",
+        "serious",
+        "challenge",
+        "for",
+        "rural",
+        "towns"
+      ],
+      "acceptedEn": [
+        "Lack of reliable transit poses a serious challenge for rural towns."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Lack of reliable transit poses a serious challenge for rural towns.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

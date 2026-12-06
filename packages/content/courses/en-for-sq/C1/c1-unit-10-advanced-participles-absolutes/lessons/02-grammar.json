@@ -120,7 +120,8 @@
       "options": [
         "With key reforms implemented, investor confidence returned quickly.",
         "With key reforms implementing, investor confidence returned quickly.",
-        "Implementing key reforms, investor confidence returned."
+        "Implementing key reforms, investor confidence returned.",
+        "No sooner he had signed the lease than the rent dropped."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -199,6 +200,46 @@
       "hintSq": "Nis me 'Seen / Viewed from a distance,'.",
       "errorTags": [],
       "explanationSq": "'Seen from a distance, the bridge...' ka kryefjalë të përputhur ('the bridge')."
+    },
+    {
+      "id": "c1-u10-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Unless weather permits, we will cancel; weather allowed, we sail.",
+        "Weather permitting, we sail at dawn. (incorrect form)",
+        "Weather permitting, we sail at dawn.",
+        "Ambiguous rules often give rise to inconsistent verdicts."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Shprehja idiomatike fikse me pjesore aktive është 'Weather permitting' (kurrë 'Weather permitted'). Forma e saktë: \"Weather permitting, we sail at dawn.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u10-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Nëse lejon moti, simfonia në natyrë do të nisë në shtatë fiks.\"",
+      "tokens": [
+        "Weather",
+        "permitting",
+        "the",
+        "outdoor",
+        "symphony",
+        "will",
+        "start",
+        "at",
+        "seven",
+        "sharp"
+      ],
+      "acceptedEn": [
+        "Weather permitting, the outdoor symphony will start at seven sharp."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Weather permitting, the outdoor symphony will start at seven sharp.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

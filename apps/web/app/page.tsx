@@ -71,7 +71,7 @@ export default function LandingPage() {
               Hyr
             </Link>
             <Link
-              href="/learn"
+              href="/login"
               className={cn(
                 buttonVariants({ size: "sm" }),
                 "bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
@@ -106,7 +106,7 @@ export default function LandingPage() {
 
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Link
-                href="/learn"
+                href="/login"
                 className={cn(
                   buttonVariants({ size: "lg" }),
                   "w-full sm:w-auto bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold px-7 h-12 text-base shadow-lg shadow-emerald-500/20"
@@ -116,7 +116,7 @@ export default function LandingPage() {
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
               <Link
-                href="/learn"
+                href="/login"
                 className={cn(
                   buttonVariants({ variant: "outline", size: "lg" }),
                   "w-full sm:w-auto h-12 px-6 text-base"
@@ -207,13 +207,13 @@ export default function LandingPage() {
                 </p>
               </div>
               <Link
-                href="/learn"
+                href="/login"
                 className={cn(
                   buttonVariants({ variant: "secondary" }),
                   "shrink-0 font-semibold"
                 )}
               >
-                Provo njësinë e parë
+                Fillo njësinë e parë
               </Link>
             </CardContent>
           </Card>

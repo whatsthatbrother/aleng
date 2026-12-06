@@ -130,7 +130,8 @@
       "options": [
         "ta nisësh takimin herët",
         "ta shtysh takimin për më vonë",
-        "ta shkurtoj takimin"
+        "ta shkurtoj takimin",
+        "Oraret fleksibël janë një disavantazh."
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Na mbaroi koha para se ta mbaronim slajdin e fundit.",
         "E shtymë takimin për nesër.",
-        "Refuzuam ofertën e re."
+        "Refuzuam ofertën e re.",
+        "If I was rich, I will travel."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -210,6 +212,50 @@
       "hintSq": "Përdor 'give up'.",
       "errorTags": [],
       "explanationSq": "'Don't give up!'"
+    },
+    {
+      "id": "b1-u06-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Më jep pesë minuta dhe do ta gjej zgjidhjen.\"",
+      "tokens": [
+        "Give",
+        "me",
+        "five",
+        "minutes",
+        "and",
+        "I'll",
+        "figure",
+        "it",
+        "out"
+      ],
+      "acceptedEn": [
+        "Give me five minutes and I'll figure it out."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Give me five minutes and I'll figure it out.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u06-l01-vocab-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Mos u dorëzo kur gramatika duket e ndërlikuar!\"",
+      "tokens": [
+        "Don't",
+        "give",
+        "up",
+        "when",
+        "grammar",
+        "feels",
+        "tricky"
+      ],
+      "acceptedEn": [
+        "Don't give up when grammar feels tricky!"
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Don't give up when grammar feels tricky!\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

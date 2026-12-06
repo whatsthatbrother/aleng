@@ -118,7 +118,8 @@
       "options": [
         "If I would have seen your message, I would reply.",
         "If I had seen your message, I would have replied.",
-        "If I saw your message, I would have replied."
+        "If I saw your message, I would have replied.",
+        "If I had seen your message, I will have replied."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -197,6 +198,47 @@
       "hintSq": "Përdor 'I wish I had had...' (e para 'had' ndihmëse, e dyta V3!).",
       "errorTags": [],
       "explanationSq": "'I wish I'd had more time' është krejt natyrale."
+    },
+    {
+      "id": "b1-u12-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "I wish I bring my umbrella this morning.",
+        "I wish I had brought my umbrella this morning. (incorrect form)",
+        "I wish I had brought my umbrella this morning.",
+        "On the one hand..., on the other hand..."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pendimi për të shkuarën formohet me 'I wish + kryefjalë + had + V3'. Forma e saktë: \"I wish I had brought my umbrella this morning.\".",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ]
+    },
+    {
+      "id": "b1-u12-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ah sikur ta kisha kontrolluar parashikimin e motit para se të dilja nga shtëpia.\"",
+      "tokens": [
+        "I",
+        "wish",
+        "I",
+        "had",
+        "checked",
+        "the",
+        "weather",
+        "forecast",
+        "before",
+        "leaving",
+        "home"
+      ],
+      "acceptedEn": [
+        "I wish I had checked the weather forecast before leaving home."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"I wish I had checked the weather forecast before leaving home.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

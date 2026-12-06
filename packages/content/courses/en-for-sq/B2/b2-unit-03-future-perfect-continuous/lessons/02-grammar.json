@@ -121,7 +121,8 @@
       "options": [
         "Until next June, my sister will have graduated.",
         "By next June, my sister will have graduated.",
-        "By next June, my sister will graduated."
+        "By next June, my sister will graduated.",
+        "from next June, my sister will have graduated."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -205,6 +206,48 @@
       "hintSq": "Përdor 'will be studying'.",
       "errorTags": [],
       "explanationSq": "Future Continuous."
+    },
+    {
+      "id": "b2-u03-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "At 9 AM tomorrow, I will fly over the Alps.",
+        "At 9 AM tomorrow, I will be flying over the Alps. (incorrect form)",
+        "At 9 AM tomorrow, I will be flying over the Alps.",
+        "He mustn't have finished a 50-page report in ten minutes!"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kur përshkruan një skenë në mes të veprimit në një orë të saktë të ardhshme, përdor 'will be + -ing'. Forma e saktë: \"At 9 AM tomorrow, I will be flying over the Alps.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u03-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Nesër në nëntë të mëngjesit, do të jem duke prezantuar në sallën kryesore.\"",
+      "tokens": [
+        "At",
+        "nine",
+        "tomorrow",
+        "morning",
+        "I",
+        "will",
+        "be",
+        "presenting",
+        "in",
+        "the",
+        "main",
+        "hall"
+      ],
+      "acceptedEn": [
+        "At nine tomorrow morning, I will be presenting in the main hall."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"At nine tomorrow morning, I will be presenting in the main hall.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

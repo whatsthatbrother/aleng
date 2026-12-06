@@ -130,7 +130,8 @@
       "options": [
         "with hindsight",
         "with outcome",
-        "with concession"
+        "with concession",
+        "from hindsight"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Duke e parë mbrapsht, s'duhej ta kishim anashkaluar afatin.",
         "Afati u shty me kërkesën tonë.",
-        "Askush nuk e kishte parë rezultatin."
+        "Askush nuk e kishte parë rezultatin.",
+        "Të dhënat mund të ngarkohen çdo të premte."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -212,6 +214,43 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Pas 'regret' për të shkuarën përdoret gerundi: 'regret not asking'."
+    },
+    {
+      "id": "b2-u07-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Pendohem thellësisht që nuk kërkova sqarim më herët.\"):",
+      "sentenceWithBlank": "I deeply ____ not asking for clarification sooner.",
+      "accepted": [
+        "regret"
+      ],
+      "explanationSq": "\"regret\" do të thotë \"pendohem / më vjen keq për diçka\". Shembull: \"I deeply regret not asking for clarification sooner.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u07-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Duke e parë pas faktit, uroj të kisha negociuar kushtet e kontratës.\"",
+      "tokens": [
+        "With",
+        "hindsight",
+        "I",
+        "wish",
+        "I",
+        "had",
+        "negotiated",
+        "the",
+        "contract",
+        "terms"
+      ],
+      "acceptedEn": [
+        "With hindsight, I wish I had negotiated the contract terms."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"With hindsight, I wish I had negotiated the contract terms.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

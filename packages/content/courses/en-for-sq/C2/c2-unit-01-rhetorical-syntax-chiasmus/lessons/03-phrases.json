@@ -56,7 +56,8 @@
       "options": [
         "In stark contrast to",
         "Little wonder that",
-        "Such is the cadence"
+        "Such is the cadence",
+        "Rarely one concise brief proved so lucid, albeit it was terse."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -129,11 +130,53 @@
       "options": [
         "Me të njëjtën lëvizje, vënia krah për krah e kostos dhe cilësisë e qartësoi antitezën.",
         "Kostoja dhe cilësia u fshinë nga raporti.",
-        "Antiteza e ngatërroi publikun."
+        "Antiteza e ngatërroi publikun.",
+        "Asnjë hendek nuk u gjet në raport."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'By the same stroke' = me të njëjtën lëvizje / goditje."
+    },
+    {
+      "id": "c2-u01-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Little wonder that public trust eroded after repeated secrecy.",
+      "options": [
+        "i kudondodhur / që haset kudo njëkohësisht",
+        "Aspak çudi që besimi publik u gërrye pas fshehtësisë së përsëritur.",
+        "Ndriçimi rezervë doli mjerisht i pamjaftueshëm gjatë stuhisë së dimrit.",
+        "ndonëse / edhe pse (vetëm para mbiemrit, ndajfoljes ose togfjalëshit — PA folje!)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Little wonder that public trust eroded after repeated secrecy.\" do të thotë \"Aspak çudi që besimi publik u gërrye pas fshehtësisë së përsëritur.\". Për të lidhur një shkak të qartë me pasojën e tij të pashmangshme.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c2-u01-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"E tillë është shkalla e reformës sa durimi bëhet thelbësor.\"",
+      "tokens": [
+        "Such",
+        "is",
+        "the",
+        "scale",
+        "of",
+        "reform",
+        "that",
+        "patience",
+        "becomes",
+        "essential"
+      ],
+      "acceptedEn": [
+        "Such is the scale of reform that patience becomes essential."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Such is the scale of reform that patience becomes essential.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

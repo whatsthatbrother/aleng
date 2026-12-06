@@ -124,7 +124,8 @@
       "options": [
         "Although the rent was high, but they took the flat.",
         "Despite the high rent, they took the flat.",
-        "Despite of the high rent, they took the flat."
+        "Despite of the high rent, they took the flat.",
+        "If only I had listened earlier!"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -208,6 +209,45 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Mos përdor 'but' kur fillon me 'although'."
+    },
+    {
+      "id": "b1-u11-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Despite of the traffic, we arrived on time.",
+        "Despite the traffic, we arrived on time. (incorrect form)",
+        "Despite the traffic, we arrived on time.",
+        "Despite of the traffic, we arrived on time. (incorrect form)"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Despite' nuk merr kurrë 'of' ('in spite of' po, 'despite' jo). Forma e saktë: \"Despite the traffic, we arrived on time.\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "b1-u11-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Pavarësisht shiut të dendur, ata mbërritën dhjetë minuta më herët.\"",
+      "tokens": [
+        "Despite",
+        "the",
+        "heavy",
+        "rain",
+        "they",
+        "arrived",
+        "ten",
+        "minutes",
+        "early"
+      ],
+      "acceptedEn": [
+        "Despite the heavy rain, they arrived ten minutes early."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Despite the heavy rain, they arrived ten minutes early.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -56,7 +56,8 @@
       "options": [
         "Citati i tij u shkëput nga konteksti origjinal dhe u keqkuptua.",
         "Ai foli shumë gjatë në konferencë.",
-        "Ai i harroi shënimet në shtëpi."
+        "Ai i harroi shënimet në shtëpi.",
+        "Për ta përmbledhur, të gjitha ekipet dorëzojnë buxhetet deri të martën."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -130,11 +131,51 @@
       "options": [
         "Për ta përmbledhur, të gjitha ekipet dorëzojnë buxhetet deri të martën.",
         "Takimi u shty për javën tjetër.",
-        "Askush nuk pranoi të përgatiste buxhet."
+        "Askush nuk pranoi të përgatiste buxhet.",
+        "caktoj / ndaj burime ose buxhet"
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Submit budgets by Tuesday' = dorëzojnë buxhetet deri të martën."
+    },
+    {
+      "id": "b2-u08-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "To summarize what was agreed...",
+      "options": [
+        "Në planin afatgjatë, parandalimi kursen shumë më tepër se riparimi.",
+        "Për të përmbledhur çfarë u ra dakord...",
+        "Askush nuk flet për rritje të qëndrueshme.",
+        "Askush nuk i pa pasojat e vendimit."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"To summarize what was agreed...\" do të thotë \"Për të përmbledhur çfarë u ra dakord...\". Në fund të mbledhjeve ose në minuta zyrtare.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b2-u08-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Sa për saktësi / protokoll, unë e kundërshtova atë klauzolë.\"",
+      "tokens": [
+        "Just",
+        "for",
+        "the",
+        "record",
+        "I",
+        "opposed",
+        "that",
+        "clause"
+      ],
+      "acceptedEn": [
+        "Just for the record, I opposed that clause."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Just for the record, I opposed that clause.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

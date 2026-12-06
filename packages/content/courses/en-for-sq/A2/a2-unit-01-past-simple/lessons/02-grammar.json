@@ -207,6 +207,45 @@
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Pas 'didn't' përdorim 'see', kurse në anglisht shkruhet kryefjala 'I'."
+    },
+    {
+      "id": "a2-u01-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "I didn't saw nothing.",
+        "I didn't see anything. (incorrect form)",
+        "I didn't see anything.",
+        "You were talking on the phone."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Mohimi i dyfishtë ('didn't + nothing') është gabim; pas 'didn't' folja kthehet në 'see' dhe përdoret 'anything'. Forma e saktë: \"I didn't see anything.\".",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a2-u01-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Nuk pamë njeri pranë stacionit mbrëmë.\"",
+      "tokens": [
+        "We",
+        "didn't",
+        "see",
+        "anyone",
+        "near",
+        "the",
+        "station",
+        "last",
+        "night"
+      ],
+      "acceptedEn": [
+        "We didn't see anyone near the station last night."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"We didn't see anyone near the station last night.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

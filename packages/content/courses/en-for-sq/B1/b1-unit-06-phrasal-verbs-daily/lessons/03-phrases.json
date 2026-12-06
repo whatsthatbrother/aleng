@@ -56,7 +56,8 @@
       "options": [
         "We'll figure it out.",
         "We turned out it.",
-        "We looked it after."
+        "We looked it after.",
+        "I work here since three years."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -101,7 +102,8 @@
       "options": [
         "Nëse e shtyn shumë gjatë, mund ta humbasësh afatin.",
         "Nëse punon fort, do ta fitosh çmimin.",
-        "Koha fluturon kur mëson anglisht."
+        "Koha fluturon kur mëson anglisht.",
+        "gjurmë / e dhënë / ide"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -135,6 +137,43 @@
       ],
       "errorTags": [],
       "explanationSq": "'Look after yourself' = kujdesu për veten."
+    },
+    {
+      "id": "b1-u06-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Don't worry, we'll figure it out.",
+      "options": [
+        "Sfida ishte shumë e madhe.",
+        "Mos u shqetëso, do t'ia gjejmë zgjidhjen.",
+        "Çfarë lehtësimi! E gjetën bagazhin tonë të humbur.",
+        "Doli se takimi ishte shtyrë për të premten."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Don't worry, we'll figure it out.\" do të thotë \"Mos u shqetëso, do t'ia gjejmë zgjidhjen.\". Shprehje pozitive zgjidhjeje në punë ose në shtëpi.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b1-u06-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Kurrë mos hiq dorë nga qëllimet e tua.\"",
+      "tokens": [
+        "Never",
+        "give",
+        "up",
+        "on",
+        "your",
+        "goals"
+      ],
+      "acceptedEn": [
+        "Never give up on your goals."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Never give up on your goals.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

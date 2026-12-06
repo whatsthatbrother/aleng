@@ -130,7 +130,8 @@
       "options": [
         "mbyll zyrën përgjithmonë",
         "ia beson një pune një pale/kompanie të jashtme me kontratë",
-        "anulon pagesën e klientit"
+        "anulon pagesën e klientit",
+        "nuancë / hollësi e rëndësishme kuptimore"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Vlerësohet se riparimet do të kushtojnë rreth pesëqind euro.",
         "Riparimet mbaruan javën e kaluar.",
-        "Nuk mund të delegojmë asnjë detyrë."
+        "Nuk mund të delegojmë asnjë detyrë.",
+        "ngurrues / pa shumë dëshirë"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -209,6 +211,50 @@
       "hintSq": "'Delegate' + 'tasks'.",
       "errorTags": [],
       "explanationSq": "'Learn to delegate tasks'."
+    },
+    {
+      "id": "b2-u05-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ata e çuan furrën e bukës për t'u rinovuar plotësisht pranverën e kaluar.\"",
+      "tokens": [
+        "They",
+        "had",
+        "their",
+        "bakery",
+        "completely",
+        "renovated",
+        "last",
+        "spring"
+      ],
+      "acceptedEn": [
+        "They had their bakery completely renovated last spring."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"They had their bakery completely renovated last spring.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u05-l01-vocab-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Menaxherët e mirë dinë si t'i delegojnë detyrat rutinë.\"",
+      "tokens": [
+        "Good",
+        "managers",
+        "know",
+        "how",
+        "to",
+        "delegate",
+        "routine",
+        "tasks"
+      ],
+      "acceptedEn": [
+        "Good managers know how to delegate routine tasks."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Good managers know how to delegate routine tasks.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

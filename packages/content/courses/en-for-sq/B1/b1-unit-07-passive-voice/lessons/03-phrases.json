@@ -56,7 +56,8 @@
       "options": [
         "It's already been taken care of.",
         "It's under construction.",
-        "It's made from scratch."
+        "It's made from scratch.",
+        "As far as I know..."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Supozohet të mbërrijmë në zyrë deri në orën nëntë.",
         "Zyra është ende në ndërtim.",
-        "Ushqimi u gatua nga e para."
+        "Ushqimi u gatua nga e para.",
+        "ta shtysh takimin për më vonë"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -137,6 +139,43 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Present Perfect Passive: 'has been taken care of'."
+    },
+    {
+      "id": "b1-u07-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "The road is under construction.",
+      "options": [
+        "Do t'ua marrësh shpejt dorën foljeve frazore në anglisht.",
+        "Rruga është në ndërtim e sipër / po punohet.",
+        "disavantazh / anë e dobët",
+        "Nga pikëpamja ime, arritja e një kompromisi u sjell dobi të gjithëve."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"The road is under construction.\" do të thotë \"Rruga është në ndërtim e sipër / po punohet.\". Tabelë dhe shprehje standarde kur po ndërtohet ose rregullohet diçka.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b1-u07-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Është zgjidhur / Është marrë masa tashmë.\"",
+      "tokens": [
+        "It's",
+        "already",
+        "been",
+        "taken",
+        "care",
+        "of"
+      ],
+      "acceptedEn": [
+        "It's already been taken care of."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"It's already been taken care of.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

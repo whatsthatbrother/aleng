@@ -56,7 +56,8 @@
       "options": [
         "speaks volumes",
         "stands the test of time",
-        "in the final analysis"
+        "in the final analysis",
+        "under which"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -128,11 +129,50 @@
       "options": [
         "Në analizën përfundimtare, një ekip koheziv ia kalon yjeve të izoluar.",
         "Yjet e izoluar punojnë më mirë pa ekip.",
-        "Kohezioni nuk ndikon te rezultati."
+        "Kohezioni nuk ndikon te rezultati.",
+        "A e ke faturën? Nëse po, ngarko një foto."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Cohesive team' + 'in the final analysis'."
+    },
+    {
+      "id": "c1-u12-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "In the final analysis, execution matters more than rhetoric.",
+      "options": [
+        "fatkeqësi / vështirësi e rëndë e jetës a tregut",
+        "Në analizën përfundimtare, zbatimi ka më shumë peshë se retorika.",
+        "Po të lexosh mes rreshtave, mund të pasojnë shkurtime vendesh.",
+        "Automatizimi është thikë me dy presa me pasoja komplekse afatgjata."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"In the final analysis, execution matters more than rhetoric.\" do të thotë \"Në analizën përfundimtare, zbatimi ka më shumë peshë se retorika.\". Përmbyllje e fuqishme në ese, editorialë ose fjalime.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c1-u12-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Mbajtja e vazhdueshme e stafit flet vetë / thotë shumë për kulturën e punës.\"",
+      "tokens": [
+        "Consistent",
+        "retention",
+        "speaks",
+        "volumes",
+        "about",
+        "workplace",
+        "culture"
+      ],
+      "acceptedEn": [
+        "Consistent retention speaks volumes about workplace culture."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Consistent retention speaks volumes about workplace culture.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

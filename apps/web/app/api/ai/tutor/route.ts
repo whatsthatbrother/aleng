@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { evaluateWritingSubmission } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { createAdminSupabaseClient } from "@/lib/supabase/admin";
 
 const DAILY_TUTOR_LIMIT = 30;
 
@@ -253,9 +254,18 @@ export async function POST(request: Request) {
         : "nxenes";
     const fallbackName = email.split("@")[0] || "Nxënës";
 
-    const { data: quotaData, error: quotaError } = await supabase.rpc(
+    const adminSupabase = createAdminSupabaseClient();
+    if (!adminSupabase) {
+      return NextResponse.json(
+        { error: "SUPABASE_SERVICE_ROLE_KEY nuk është konfiguruar në server." },
+        { status: 503 }
+      );
+    }
+
+    const { data: quotaData, error: quotaError } = await adminSupabase.rpc(
       "consume_ai_tutor_quota",
       {
+        p_user_id: userId,
         p_daily_limit: DAILY_TUTOR_LIMIT,
         p_fallback_name: fallbackName,
       }

@@ -130,7 +130,8 @@
       "options": [
         "realizoj / ndërtoj një projekt",
         "kuptoj / vetëdijesohem për diçka",
-        "anuloj një takim"
+        "anuloj një takim",
+        "Meqë ra fjala, nuk kam qenë kurrë atje."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -175,7 +176,8 @@
       "options": [
         "Çfarë lehtësimi! E gjetën bagazhin tonë të humbur.",
         "Ndërkohë humbëm edhe pasaportat.",
-        "Ishte një takim i papritur."
+        "Ishte një takim i papritur.",
+        "Çështja është se selia u mbyll."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -213,6 +215,57 @@
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "'It was unexpected.'"
+    },
+    {
+      "id": "b1-u03-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kur shkova në shtëpi, kuptova se i kisha harruar çelësat në punë.\"",
+      "tokens": [
+        "When",
+        "I",
+        "got",
+        "home",
+        "I",
+        "realized",
+        "I",
+        "had",
+        "left",
+        "my",
+        "keys",
+        "at",
+        "work"
+      ],
+      "acceptedEn": [
+        "When I got home, I realized I had left my keys at work."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"When I got home, I realized I had left my keys at work.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u03-l01-vocab-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ata zbuluan se muzeu ishte mbyllur një orë më parë.\"",
+      "tokens": [
+        "They",
+        "discovered",
+        "that",
+        "the",
+        "museum",
+        "had",
+        "closed",
+        "an",
+        "hour",
+        "earlier"
+      ],
+      "acceptedEn": [
+        "They discovered that the museum had closed an hour earlier."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"They discovered that the museum had closed an hour earlier.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

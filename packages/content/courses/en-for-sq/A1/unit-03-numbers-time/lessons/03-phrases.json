@@ -138,6 +138,40 @@
       ],
       "explanationSq": "'On Monday' = të hënën.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u03-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "What time is it?",
+      "options": [
+        "përshëndetje / tungjatjeta",
+        "Sa është ora?",
+        "Sa vjeç je?",
+        "Ku është banjoja?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"What time is it?\" do të thotë \"Sa është ora?\". Pyetja më e thjeshtë dhe e përdorshme kudo.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u03-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Jam pak me vonesë.\"",
+      "tokens": [
+        "I'm",
+        "running",
+        "late"
+      ],
+      "acceptedEn": [
+        "I'm running late."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"I'm running late.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

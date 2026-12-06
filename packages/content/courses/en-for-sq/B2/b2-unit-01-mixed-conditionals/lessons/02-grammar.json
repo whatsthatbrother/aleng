@@ -126,7 +126,8 @@
       "options": [
         "If I had brought a map, we wouldn't be lost now.",
         "If I brought a map, we wouldn't have been lost now.",
-        "If I would have brought a map, we aren't lost now."
+        "If I would have brought a map, we aren't lost now.",
+        "If I will had brought a map, we wouldn't be lost now."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -210,6 +211,48 @@
       "hintSq": "Përdor 'If I had taken..., I would live ... now.'",
       "errorTags": [],
       "explanationSq": "Lidhet 'had taken' me 'would live now'."
+    },
+    {
+      "id": "b2-u01-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "If she wasn't busy usually, she would help us yesterday.",
+        "If she weren't so busy, she will have helped us yesterday.",
+        "If she weren't so busy, she would have helped us yesterday.",
+        "If she will weren't so busy, she will have helped us yesterday."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Gjendja e tashme/përhershme ('weren't') lidhet me pasojën e djeshme ('would have helped'). Forma e saktë: \"If she weren't so busy, she would have helped us yesterday.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u01-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Sikur ta fliste mirë frëngjishten, do ta kishte drejtuar telefonatën e djeshme me klientin.\"",
+      "tokens": [
+        "If",
+        "he",
+        "spoke",
+        "French",
+        "well",
+        "he",
+        "would",
+        "have",
+        "led",
+        "yesterday's",
+        "client",
+        "call"
+      ],
+      "acceptedEn": [
+        "If he spoke French well, he would have led yesterday's client call."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"If he spoke French well, he would have led yesterday's client call.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

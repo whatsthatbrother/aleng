@@ -149,7 +149,8 @@
       "options": [
         "përparësi e madhe",
         "disavantazh / anë e dobët",
-        "marrëveshje rroge"
+        "marrëveshje rroge",
+        "Kam një parandjenjë se..."
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -192,7 +193,8 @@
       "options": [
         "Të dyja ekipet arritën një kompromis të drejtë për afatin.",
         "Orari nuk është më fleksibël.",
-        "Produktiviteti ra këtë muaj."
+        "Produktiviteti ra këtë muaj.",
+        "Kam një shpjegim të qartë"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -230,6 +232,41 @@
         "ALB_ADJ_POSITION"
       ],
       "explanationSq": "Mbiemri 'flexible' vjen para emrit."
+    },
+    {
+      "id": "b1-u11-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Një avantazh i qartë i punës hibride është kursimi i kohës së rrugës.\"):",
+      "sentenceWithBlank": "One clear ____ of hybrid work is saving commute time.",
+      "accepted": [
+        "advantage"
+      ],
+      "explanationSq": "\"advantage\" do të thotë \"avantazh / përparësi\". Shembull: \"One clear advantage of hybrid work is saving commute time.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u11-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"I vetmi disavantazh është ndjesia e izolimit nga kolegët.\"",
+      "tokens": [
+        "The",
+        "only",
+        "drawback",
+        "is",
+        "feeling",
+        "isolated",
+        "from",
+        "teammates"
+      ],
+      "acceptedEn": [
+        "The only drawback is feeling isolated from teammates."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"The only drawback is feeling isolated from teammates.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

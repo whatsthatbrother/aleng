@@ -130,7 +130,8 @@
       "options": [
         "whereby",
         "benchmark",
-        "subsequent"
+        "subsequent",
+        "foresee"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Testuam tridhjetë mostra, asnjëra prej të cilave nuk ra nën etalonin tonë të sigurisë.",
         "Asnjë nga tridhjetë mostrat nuk kaloi testin.",
-        "Etaloni i sigurisë u hoq."
+        "Etaloni i sigurisë u hoq.",
+        "Aplikacioni i vjetër s'ka nevojë për ndryshime."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -212,6 +214,42 @@
         "ALB_UNCOUNTABLE"
       ],
       "explanationSq": "'Criterion' (njëjës) vs 'Criteria' (shumës)."
+    },
+    {
+      "id": "c1-u07-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Transparenca është kriteri kryesor me të cilin gjykohen auditimet.\"):",
+      "sentenceWithBlank": "Transparency is the primary ____ by which audits are judged.",
+      "accepted": [
+        "criterion"
+      ],
+      "explanationSq": "\"criterion\" do të thotë \"kriter (njëjës; shumësi = criteria)\". Shembull: \"Transparency is the primary criterion by which audits are judged.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u07-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ata projektuan një sistem përmes të cilit studentët rishikojnë draftet në mënyrë anonime.\"",
+      "tokens": [
+        "They",
+        "designed",
+        "a",
+        "system",
+        "whereby",
+        "students",
+        "review",
+        "drafts",
+        "anonymously"
+      ],
+      "acceptedEn": [
+        "They designed a system whereby students review drafts anonymously."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"They designed a system whereby students review drafts anonymously.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

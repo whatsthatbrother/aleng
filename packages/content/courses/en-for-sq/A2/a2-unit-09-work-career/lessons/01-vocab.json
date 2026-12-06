@@ -150,7 +150,8 @@
       "options": [
         "apply to a job",
         "apply for a job",
-        "apply in a job"
+        "apply in a job",
+        "I have worked here since 2022."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -195,7 +196,8 @@
       "options": [
         "Ajo ka punë me orar të pjesshëm dhe studion pasdite.",
         "Ajo ka intervistë pune pasdite.",
-        "Kolegët e saj janë shumë të mirë."
+        "Kolegët e saj janë shumë të mirë.",
+        "Lexova pesë vlerësime pozitive para se ta blija këtë libër."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -233,6 +235,40 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "'The deadline is tomorrow.'"
+    },
+    {
+      "id": "a2-u09-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Kam një intervistë pune nesër në orën dhjetë.\"):",
+      "sentenceWithBlank": "I have a job ____ tomorrow at ten.",
+      "accepted": [
+        "interview"
+      ],
+      "explanationSq": "\"interview\" do të thotë \"intervistë pune\". Shembull: \"I have a job interview tomorrow at ten.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a2-u09-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ata më ofruan një pagë të mirë fillestare.\"",
+      "tokens": [
+        "They",
+        "offered",
+        "me",
+        "a",
+        "good",
+        "starting",
+        "salary"
+      ],
+      "acceptedEn": [
+        "They offered me a good starting salary."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"They offered me a good starting salary.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

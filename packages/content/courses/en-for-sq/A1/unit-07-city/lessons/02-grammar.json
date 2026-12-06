@@ -206,6 +206,43 @@
       "errorTags": [
         "ALB_DOUBLE_NEGATION"
       ]
+    },
+    {
+      "id": "a1-u07-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "I don't know nothing about this street.",
+        "I don't know anything about this street. (incorrect form)",
+        "I don't know anything about this street.",
+        "I don't know nothing about this street. (incorrect form)"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'don't / doesn't' përdor 'anything', jo 'nothing'. Forma e saktë: \"I don't know anything about this street.\".",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Nuk kam nevojë për asgjë tjetër, faleminderit.\"",
+      "tokens": [
+        "I",
+        "don't",
+        "need",
+        "anything",
+        "else",
+        "thank",
+        "you"
+      ],
+      "acceptedEn": [
+        "I don't need anything else, thank you."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"I don't need anything else, thank you.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

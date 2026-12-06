@@ -1,8 +1,7 @@
 "use client";
 
 import { useActionState, useState } from "react";
-import Link from "next/link";
-import { ArrowRight, KeyRound, Mail, Sparkles, UserPlus } from "lucide-react";
+import { KeyRound, Mail, UserPlus } from "lucide-react";
 import {
   signInWithGoogleAction,
   signInWithMagicLinkAction,
@@ -10,7 +9,7 @@ import {
   signUpWithPasswordAction,
   type AuthActionState,
 } from "./actions";
-import { Button, buttonVariants } from "@/components/ui/button";
+import { Button } from "@/components/ui/button";
 import {
   Card,
   CardContent,
@@ -62,8 +61,7 @@ export function AuthForm({ callbackError }: { callbackError?: string }) {
         </div>
         <CardTitle className="text-2xl font-bold">Mirë se vjen në AlEng</CardTitle>
         <CardDescription>
-          Hyr për ta ruajtur progresin në cloud ose provo kursin menjëherë si
-          mysafir.
+          Hyr ose krijo llogari falas për të nisur kursin A1–C2 dhe për ta ruajtur progresin në cloud.
         </CardDescription>
       </CardHeader>
 
@@ -229,20 +227,6 @@ export function AuthForm({ callbackError }: { callbackError?: string }) {
             </span>
           </Button>
         </form>
-
-        <Link
-          href="/learn"
-          className={cn(
-            buttonVariants({ variant: "outline" }),
-            "w-full h-11 font-semibold justify-between px-4"
-          )}
-        >
-          <span className="inline-flex items-center gap-2">
-            <Sparkles className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
-            Vazhdo si mysafir
-          </span>
-          <ArrowRight className="h-4 w-4" />
-        </Link>
       </CardContent>
     </Card>
   );

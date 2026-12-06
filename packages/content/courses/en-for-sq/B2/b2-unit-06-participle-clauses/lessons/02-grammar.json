@@ -115,7 +115,8 @@
       "options": [
         "Looking out the window, the mountains looked snowy.",
         "Looking out the window, we saw the snowy mountains.",
-        "Having look out the window, we saw snow."
+        "Having look out the window, we saw snow.",
+        "Despite they faced skepticism, the initiative succeeded."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -192,6 +193,46 @@
       "hintSq": "'Having finished...' + 'he went home.'",
       "errorTags": [],
       "explanationSq": "'Having + V3' tregon radhën e qartë të veprimeve."
+    },
+    {
+      "id": "b2-u06-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Having finish the exam, she left the room.",
+        "Having finished the exam, she left the room. (incorrect form)",
+        "Having finished the exam, she left the room.",
+        "In the long run, prevention saves far more than repair."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'Having' vjen gjithmonë pjesorja e tretë V3 ('finished', 'seen', 'written'). Forma e saktë: \"Having finished the exam, she left the room.\".",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "b2-u06-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"E rrethuar nga pisha, bujtina mbetet e freskët gjithë verën.\"",
+      "tokens": [
+        "Surrounded",
+        "by",
+        "pine",
+        "trees",
+        "the",
+        "guesthouse",
+        "stays",
+        "cool",
+        "all",
+        "summer"
+      ],
+      "acceptedEn": [
+        "Surrounded by pine trees, the guesthouse stays cool all summer."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Surrounded by pine trees, the guesthouse stays cool all summer.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

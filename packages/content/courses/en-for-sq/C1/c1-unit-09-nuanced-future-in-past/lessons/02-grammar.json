@@ -127,7 +127,8 @@
       "options": [
         "The summit was to have taken place in October, but travel strikes intervened.",
         "In 2010 she met a mentor who was to transform her writing.",
-        "The ferry is due to depart at six."
+        "The ferry is due to depart at six.",
+        "The summit were to have taken place in October, but travel strikes intervened."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -210,6 +211,50 @@
       "hintSq": "Përdor 'I was about to...'.",
       "errorTags": [],
       "explanationSq": "'Was about to' = gati në sekondën e fundit."
+    },
+    {
+      "id": "c1-u09-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "The flight was to arrive yesterday morning, though fog canceled it.",
+        "The flight were to have arrived",
+        "The flight was to have arrived",
+        "Progress has been encouraging, though by no means effortless."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kur plani u anulua dhe nuk ndodhi, përdor 'was to have + V3' ose 'was due to'. Forma e saktë: \"The flight was to have arrived\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u09-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Trageti ishte parashikuar të nisej në agim, por dallgët e larta i mbajtën të gjithë në breg.\"",
+      "tokens": [
+        "The",
+        "ferry",
+        "was",
+        "to",
+        "have",
+        "departed",
+        "at",
+        "dawn",
+        "yet",
+        "high",
+        "waves",
+        "kept",
+        "everyone",
+        "ashore"
+      ],
+      "acceptedEn": [
+        "The ferry was to have departed at dawn, yet high waves kept everyone ashore."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"The ferry was to have departed at dawn, yet high waves kept everyone ashore.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

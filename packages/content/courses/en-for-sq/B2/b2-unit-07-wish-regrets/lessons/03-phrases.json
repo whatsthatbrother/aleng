@@ -56,7 +56,8 @@
       "options": [
         "There's no point dwelling on past mistakes.",
         "With the benefit of hindsight, I missed it.",
-        "I'd rather dwell on everything."
+        "I'd rather dwell on everything.",
+        "Behind the scenes, dozens of people helped."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -131,11 +132,50 @@
       "options": [
         "Folësi preferon të presë edhe një javë sesa të firmosë kontratë të paqartë.",
         "Folësi e firmosi kontratën menjëherë.",
-        "Folësi thotë se kontrata u anullua."
+        "Folësi thotë se kontrata u anullua.",
+        "A mund të takohemi në mes për afatin?"
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Would sooner A than B' = njësoj si 'would rather A than B'."
+    },
+    {
+      "id": "b2-u07-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "With the benefit of hindsight, I'd do it differently.",
+      "options": [
+        "transparent / i qartë e i hapur ndaj publikut",
+        "Duke e parë tani pas faktit, do ta bëja ndryshe.",
+        "Në planin afatgjatë, parandalimi kursen shumë më tepër se riparimi.",
+        "Askush nuk flet për rritje të qëndrueshme."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"With the benefit of hindsight, I'd do it differently.\" do të thotë \"Duke e parë tani pas faktit, do ta bëja ndryshe.\". Në intervista pune ose analiza projekti.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b2-u07-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Nuk ka kuptim të mbetesh peng i gabimeve të së shkuarës.\"",
+      "tokens": [
+        "There's",
+        "no",
+        "point",
+        "dwelling",
+        "on",
+        "past",
+        "mistakes"
+      ],
+      "acceptedEn": [
+        "There's no point dwelling on past mistakes."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"There's no point dwelling on past mistakes.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

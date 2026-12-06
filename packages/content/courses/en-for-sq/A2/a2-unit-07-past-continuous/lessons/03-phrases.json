@@ -56,7 +56,8 @@
       "options": [
         "No way!",
         "All of a sudden!",
-        "Get well soon!"
+        "Get well soon!",
+        "depends on"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Të jem i sinqertë, po ndihesha nervoz në fillim.",
         "Krejt papritur ndaloi shiu.",
-        "S'ka mundësi të ndodhë kjo!"
+        "S'ka mundësi të ndodhë kjo!",
+        "Nëse e shkarkon skedarin, s'do të të duhet internet më vonë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -137,6 +139,39 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'All of a sudden' hap fjalinë dramatike."
+    },
+    {
+      "id": "a2-u07-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "All of a sudden...",
+      "options": [
+        "I finished to write the report.",
+        "Papritmas / Krejt papritur...",
+        "My luggages are lost.",
+        "Fluturimi im u vonua."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"All of a sudden...\" do të thotë \"Papritmas / Krejt papritur...\". Shprehje shumë ekspresive në vend të 'suddenly' kur tregon një histori.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u07-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Gjeje çfarë ndodhi! / Merre me mend!\"",
+      "tokens": [
+        "Guess",
+        "what"
+      ],
+      "acceptedEn": [
+        "Guess what!"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Guess what!\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

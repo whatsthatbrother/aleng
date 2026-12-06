@@ -123,7 +123,8 @@
       "options": [
         "Her reasoning wasn't altogether sound, though all together the team spotted the flaw.",
         "Let's meet altogether in front of the cinema at eight.",
-        "This hotel leaves everything to wishing."
+        "This hotel leaves everything to wishing.",
+        "Do you have the receipt? If so, upload a photo."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -202,6 +203,46 @@
       "hintSq": "'Far from ideal'.",
       "errorTags": [],
       "explanationSq": "Shprehje e qetë dhe shumë e fuqishme C1."
+    },
+    {
+      "id": "c1-u11-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "The current software leaves a lot for wishing.",
+        "The current software leaves much to be desired. (incorrect form)",
+        "The current software leaves much to be desired.",
+        "In the final analysis, execution matters more than rhetoric."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Shprehja fikse idiomatike në anglisht është 'leaves much / a lot to be desired'. Forma e saktë: \"The current software leaves much to be desired.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u11-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Komisioni nuk ishte plotësisht i bindur se shifrat përputheshin.\"",
+      "tokens": [
+        "The",
+        "committee",
+        "wasn't",
+        "altogether",
+        "convinced",
+        "that",
+        "the",
+        "numbers",
+        "added",
+        "up"
+      ],
+      "acceptedEn": [
+        "The committee wasn't altogether convinced that the numbers added up."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"The committee wasn't altogether convinced that the numbers added up.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

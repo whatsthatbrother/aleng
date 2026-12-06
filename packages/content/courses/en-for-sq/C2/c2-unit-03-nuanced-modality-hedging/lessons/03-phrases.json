@@ -56,7 +56,8 @@
       "options": [
         "We might just as well",
         "It may well be that",
-        "I dare say"
+        "I dare say",
+        "Ignoring whistleblower alerts is tantamount to endorsing misconduct."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -128,11 +129,54 @@
       "options": [
         "Ai s'kishte pse ta rishkruante kot shënimin; shënimi i tij i mëparshëm dykuptimësh mjaftoi.",
         "Ai nuk e rishkroi shënimin sepse e harroi.",
-        "Shënimi i mëparshëm dështoi plotësisht."
+        "Shënimi i mëparshëm dështoi plotësisht.",
+        "Fitimi i tregut duke i prerë marzhet nën kosto është fitore e Pirros."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Needn't have rewritten' = e rishkroi, por s'kishte nevojë."
+    },
+    {
+      "id": "c2-u03-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "It may well be that earlier audits missed the link.",
+      "options": [
+        "Ky konsensus i kahershëm, tashmë kyç, udhëheq tregtinë rajonale.",
+        "Ka shumë gjasa që auditimet e mëparshme ta kenë humbur lidhjen.",
+        "inerci / ngurtësim e mosveprim për ta lënë gjënë siç është",
+        "Transparenca nuk sjell asnjë ndryshim."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"It may well be that earlier audits missed the link.\" do të thotë \"Ka shumë gjasa që auditimet e mëparshme ta kenë humbur lidhjen.\". Kur pranon një probabilitet të lartë pa deklaruar siguri absolute.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c2-u03-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Meqë projektori ngeci, po aq mirë mund t'i shohim fletëpalosjet.\"",
+      "tokens": [
+        "Since",
+        "the",
+        "projector",
+        "stalled",
+        "we",
+        "might",
+        "just",
+        "as",
+        "well",
+        "review",
+        "handouts"
+      ],
+      "acceptedEn": [
+        "Since the projector stalled, we might just as well review handouts."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Since the projector stalled, we might just as well review handouts.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

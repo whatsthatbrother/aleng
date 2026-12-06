@@ -149,7 +149,8 @@
       "options": [
         "projected",
         "sustainable",
-        "decisive"
+        "decisive",
+        "remarkable"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -192,7 +193,8 @@
       "options": [
         "Deri të premten pasdite, do të kemi realizuar çdo pikë të listës.",
         "Parashikimi i motit ndryshoi sot.",
-        "Kalimi në zyrën e re u anulua."
+        "Kalimi në zyrën e re u anulua.",
+        "Nuk e kuptoj aspak pikëpamjen tënde."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -229,6 +231,45 @@
       "hintSq": "Përdor 'smooth transition'.",
       "errorTags": [],
       "explanationSq": "'Smooth transition' = kolokacion klasik B2."
+    },
+    {
+      "id": "b2-u03-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Deri në dhjetor, do të kemi arritur objektivin tonë të tretë vjetor.\"):",
+      "sentenceWithBlank": "By December, we will have reached our third annual ____.",
+      "accepted": [
+        "milestone"
+      ],
+      "explanationSq": "\"milestone\" do të thotë \"pikë kyçe e progresit / afat kryesor\". Shembull: \"By December, we will have reached our third annual milestone.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u03-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shih sa shumë do të kesh realizuar deri në fund të B2-shit!\"",
+      "tokens": [
+        "Look",
+        "how",
+        "much",
+        "you",
+        "will",
+        "have",
+        "accomplished",
+        "by",
+        "the",
+        "end",
+        "of",
+        "B2"
+      ],
+      "acceptedEn": [
+        "Look how much you will have accomplished by the end of B2!"
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Look how much you will have accomplished by the end of B2!\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

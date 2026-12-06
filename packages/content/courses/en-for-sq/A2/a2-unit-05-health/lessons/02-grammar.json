@@ -126,7 +126,8 @@
       "options": [
         "You should to stay home.",
         "You should stay home.",
-        "You should staying home."
+        "You should staying home.",
+        "Please tell Anna that we are waiting."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -209,6 +210,48 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Pas 'should' vjen direkt 'rest'."
+    },
+    {
+      "id": "a2-u05-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "I must to see a doctor.",
+        "I must see a doctor. (incorrect form)",
+        "I must see a doctor.",
+        "I must to see a doctor. (incorrect form)"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Vetëm 'have to' merr 'to'; 'must' lidhet direkt me foljen ('must see'). Forma e saktë: \"I must see a doctor.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a2-u05-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Nuk ke pse paguan tani, por duhet patjetër të sjellësh kartën e ID.\"",
+      "tokens": [
+        "You",
+        "don't",
+        "have",
+        "to",
+        "pay",
+        "now",
+        "but",
+        "you",
+        "must",
+        "bring",
+        "your",
+        "ID"
+      ],
+      "acceptedEn": [
+        "You don't have to pay now, but you must bring your ID."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"You don't have to pay now, but you must bring your ID.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

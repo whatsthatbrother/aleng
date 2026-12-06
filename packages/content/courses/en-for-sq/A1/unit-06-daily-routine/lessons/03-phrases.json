@@ -143,6 +143,41 @@
       ],
       "explanationSq": "'Exhausted' do të thotë shumë i lodhur / i këputur.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u06-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "I need to get ready.",
+      "options": [
+        "Çelësat janë mbi tavolinë.",
+        "Duhet të bëhem gati.",
+        "Ka dy karrige në dhomë.",
+        "A është afër bankës?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"I need to get ready.\" do të thotë \"Duhet të bëhem gati.\". Kur përgatitesh në mëngjes për të dalë nga shtëpia.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u06-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Kalofsh një ditë të mrekullueshme!\"",
+      "tokens": [
+        "Have",
+        "a",
+        "great",
+        "day"
+      ],
+      "acceptedEn": [
+        "Have a great day!"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Have a great day!\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

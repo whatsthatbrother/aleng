@@ -125,7 +125,8 @@
       "options": [
         "Not until independent checks concluded did the agency lift the warning.",
         "Not until did independent checks conclude the agency lifted the warning.",
-        "Not until independent checks concluded, the agency did lift the warning."
+        "Not until independent checks concluded, the agency did lift the warning.",
+        "Those who wish to withdraw an application may make so before July."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -210,6 +211,47 @@
       "hintSq": "'I suspect not.'",
       "errorTags": [],
       "explanationSq": "Zëvendësimi elegant C1 me 'not'."
+    },
+    {
+      "id": "c1-u12-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Twenty studies reviewed, none of them confirmed the rumor.",
+        "Twenty studies was reviewed, none of which confirmed the rumor.",
+        "Twenty studies were reviewed, none of which confirmed the rumor.",
+        "Those who wish to withdraw an application may make so before July."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Shmang comma splice me 'none of which' (dhe pësorja 'were reviewed'). Forma e saktë: \"Twenty studies were reviewed, none of which confirmed the rumor.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u12-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"U shqyrtuan njëzet raporte, asnjëri prej të cilëve nuk e mbështeti thashethemin fillestar.\"",
+      "tokens": [
+        "Twenty",
+        "reports",
+        "were",
+        "examined",
+        "none",
+        "of",
+        "which",
+        "supported",
+        "the",
+        "initial",
+        "rumor"
+      ],
+      "acceptedEn": [
+        "Twenty reports were examined, none of which supported the initial rumor."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Twenty reports were examined, none of which supported the initial rumor.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

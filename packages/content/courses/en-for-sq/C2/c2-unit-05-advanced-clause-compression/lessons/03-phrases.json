@@ -56,7 +56,8 @@
       "options": [
         "albeit reluctantly",
         "if left unchecked",
-        "by design or accident"
+        "by design or accident",
+        "albeit it is reluctantly"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -128,11 +129,54 @@
       "options": [
         "Një tarifë e menduar keq, ndonëse e vogël në fillim, gërryen besimin e brendshëm.",
         "Tarifa e menduar keq rrit besimin.",
-        "Tarifat s'kanë asnjë efekt te besimi."
+        "Tarifat s'kanë asnjë efekt te besimi.",
+        "Një fitore e shpejtë pa asnjë shpenzim."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "Apozicioni ', though small at first,' + 'intrinsic trust'."
+    },
+    {
+      "id": "c2-u05-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "If left unchecked, duplication bloats maintenance budgets.",
+      "options": [
+        "Auditimët e besueshëm kurrë s'i kalojnë shkarazi mospërputhjet e sikletshme.",
+        "Po të lihet pa kontroll, dyfishimi i fryn buxhetet e mirëmbajtjes.",
+        "Shënimi u fshi nga arkiva.",
+        "Heqja e tepricave fjalëshumë solli sintaksë të kthjellët pa hequr kuptimin e nuancuar."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"If left unchecked, duplication bloats maintenance budgets.\" do të thotë \"Po të lihet pa kontroll, dyfishimi i fryn buxhetet e mirëmbajtjes.\". Për të paralajmëruar pasoja në rritje pa shpenzuar fjalë të tepërta.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c2-u05-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Qoftë me qëllim apo rastësisht, memorandumi anashkaloi kufijtë e kostos.\"",
+      "tokens": [
+        "Whether",
+        "by",
+        "design",
+        "or",
+        "by",
+        "accident",
+        "the",
+        "memo",
+        "omitted",
+        "cost",
+        "limits"
+      ],
+      "acceptedEn": [
+        "Whether by design or by accident, the memo omitted cost limits."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Whether by design or by accident, the memo omitted cost limits.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

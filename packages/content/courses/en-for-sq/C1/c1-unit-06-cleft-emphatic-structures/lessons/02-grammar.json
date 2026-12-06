@@ -125,7 +125,8 @@
       "options": [
         "The reason why voters hesitated is that the timetable felt rushed.",
         "The reason why voters hesitated is because the timetable felt rushed.",
-        "It wasn't until Friday when voters decided."
+        "It wasn't until Friday when voters decided.",
+        "The reason why voters hesitated are that the timetable felt rushed."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -210,6 +211,48 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Mos harro 'that' pas kohës!"
+    },
+    {
+      "id": "c1-u06-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "It wasn't until 2022 when fiber reached our village.",
+        "It wasn't until 2022 that fiber reached our village. (incorrect form)",
+        "It wasn't until 2022 that fiber reached our village.",
+        "People relying on cars caused that emissions rise."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Struktura 'It is/was not until ... THAT' përdor 'that' (ose përmbysje 'Not until 2022 did fiber reach'). Forma e saktë: \"It wasn't until 2022 that fiber reached our village.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u06-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Arsyeja pse trageti ndaloi është se erërat bregdetare u bënë të forta.\"",
+      "tokens": [
+        "The",
+        "reason",
+        "why",
+        "the",
+        "ferry",
+        "stopped",
+        "is",
+        "that",
+        "coastal",
+        "winds",
+        "turned",
+        "fierce"
+      ],
+      "acceptedEn": [
+        "The reason why the ferry stopped is that coastal winds turned fierce."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"The reason why the ferry stopped is that coastal winds turned fierce.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

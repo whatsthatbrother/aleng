@@ -130,7 +130,8 @@
       "options": [
         "stipulate",
         "waive",
-        "ratify"
+        "ratify",
+        "ostensibly"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Udhëzimet e grantit përcaktojnë shprehimisht që përfituesit të zbatojnë raportimin vjetor.",
         "Granti nuk kërkon asnjë raport vjetor.",
-        "Përfituesit mund ta anulojnë kontratën në çdo çast."
+        "Përfituesit mund ta anulojnë kontratën në çdo çast.",
+        "Analistët preferuan zgjerimin e hekurudhës (alternativën e parë)."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -211,6 +213,43 @@
         "ALB_SPELLING_PRONUNCIATION"
       ],
       "explanationSq": "Kujdes drejtshkrimin: 'waive' (fal tarifë), jo 'wave' (valë / tund dorën)."
+    },
+    {
+      "id": "c1-u02-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Është e domosdoshme që çdo kontraktor t'i dorëzojë regjistrat e sigurisë çdo javë.\"):",
+      "sentenceWithBlank": "It is ____ that every contractor submit safety logs weekly.",
+      "accepted": [
+        "imperative"
+      ],
+      "explanationSq": "\"imperative\" do të thotë \"i domosdoshëm / urgjent e i panegociueshëm\". Shembull: \"It is imperative that every contractor submit safety logs weekly.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u02-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Paneli bëri thirrje që amendamenti të ratifikohej para dimrit.\"",
+      "tokens": [
+        "The",
+        "panel",
+        "urged",
+        "that",
+        "the",
+        "amendment",
+        "be",
+        "ratified",
+        "before",
+        "winter"
+      ],
+      "acceptedEn": [
+        "The panel urged that the amendment be ratified before winter."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"The panel urged that the amendment be ratified before winter.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

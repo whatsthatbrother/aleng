@@ -121,7 +121,8 @@
       "options": [
         "He suggested taking a short break before voting.",
         "He suggested us to take a short break before voting.",
-        "He suggested to taking a short break."
+        "He suggested to taking a short break.",
+        "He suggested me to taking a short break before voting."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -203,6 +204,47 @@
         "ALB_GENDER_PRONOUN"
       ],
       "explanationSq": "'Deny + gerund' shpreh mohimin e një veprimi."
+    },
+    {
+      "id": "b2-u08-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "He accused me for breaking the coffee machine.",
+        "He accused me of breaking the coffee machine. (incorrect form)",
+        "He accused me of breaking the coffee machine.",
+        "Sa për saktësi / protokoll, unë e kundërshtova atë klauzolë."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Folja 'accuse' lidhet gjithmonë me parafjalën 'of', jo 'for'. Forma e saktë: \"He accused me of breaking the coffee machine.\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "b2-u08-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ata kërkuan falje që humbën afatin dhe premtuan se do ta dorëzonin sot.\"",
+      "tokens": [
+        "They",
+        "apologized",
+        "for",
+        "missing",
+        "the",
+        "deadline",
+        "and",
+        "promised",
+        "to",
+        "deliver",
+        "today"
+      ],
+      "acceptedEn": [
+        "They apologized for missing the deadline and promised to deliver today."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"They apologized for missing the deadline and promised to deliver today.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

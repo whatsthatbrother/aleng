@@ -56,7 +56,8 @@
       "options": [
         "Between you and me...",
         "Word has it...",
-        "Let me confirm you..."
+        "Let me confirm you...",
+        "Nuk ka asnjë dyshim për shifrat."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Të mbetet mes nesh, ai nuk ishte shumë i kënaqur me pagën.",
         "Ai e konfirmoi takimin për nesër.",
-        "Flitet se po hapet një degë e re."
+        "Flitet se po hapet një degë e re.",
+        "Rezultati nuk është shpallur ende."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -138,6 +140,43 @@
         "ALB_PREPOSITION"
       ],
       "explanationSq": "'Remind someone about something'."
+    },
+    {
+      "id": "b1-u04-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Word has it that...",
+      "options": [
+        "Nuk po vendos dot / Jam i lëkundur.",
+        "Flitet se / Thuhet që...",
+        "kuptoj papritur / bëhem i vetëdijshëm (kujdes: jo 'realizoj'!)",
+        "Ndërkohë humbëm edhe pasaportat."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Word has it that...\" do të thotë \"Flitet se / Thuhet që...\". Kur përcjell një lajm ose thashethem që po qarkullon.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b1-u04-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Për ta prerë shkurt...\"",
+      "tokens": [
+        "To",
+        "cut",
+        "a",
+        "long",
+        "story",
+        "short"
+      ],
+      "acceptedEn": [
+        "To cut a long story short..."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"To cut a long story short...\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

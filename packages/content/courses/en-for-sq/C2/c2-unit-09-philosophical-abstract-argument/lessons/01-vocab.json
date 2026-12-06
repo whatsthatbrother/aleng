@@ -130,7 +130,8 @@
       "options": [
         "conflate",
         "juxtapose",
-        "defer"
+        "defer",
+        "untenable"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Të ngatërrosh shpejtësinë me mjeshtërinë është një sofizëm pa mbështetje empirike.",
         "Shpejtësia garanton mjeshtërinë.",
-        "Provat empirike mbështesin nxitimin."
+        "Provat empirike mbështesin nxitimin.",
+        "Një pabarazi e tillë ngre pashmangshmërisht pyetjen e anshmërisë në mbikëqyrje."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -210,6 +212,44 @@
       "hintSq": "'Rests on a flawed premise'.",
       "errorTags": [],
       "explanationSq": "'Rest on / be premised on a flawed premise'."
+    },
+    {
+      "id": "c2-u09-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Komentatorët shpesh ngatërrojnë konsensusin e shpejtë me vlefshmërinë afatgjatë.\"):",
+      "sentenceWithBlank": "Commentators frequently ____ quick consensus with lasting validity.",
+      "accepted": [
+        "conflate"
+      ],
+      "explanationSq": "\"conflate\" do të thotë \"ngatërroj / shkrij gabimisht dy koncepte të ndryshme në një\". Shembull: \"Commentators frequently conflate quick consensus with lasting validity.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u09-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Paraqitja e rritjes kundër sigurisë si zgjedhje binare krijon dikotomi të rreme.\"",
+      "tokens": [
+        "Framing",
+        "growth",
+        "versus",
+        "safety",
+        "as",
+        "a",
+        "binary",
+        "creates",
+        "a",
+        "false",
+        "dichotomy"
+      ],
+      "acceptedEn": [
+        "Framing growth versus safety as a binary creates a false dichotomy."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Framing growth versus safety as a binary creates a false dichotomy.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

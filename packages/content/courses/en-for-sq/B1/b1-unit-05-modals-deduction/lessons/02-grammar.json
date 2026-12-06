@@ -121,7 +121,8 @@
       "options": [
         "That mustn't be Anna!",
         "That can't be Anna!",
-        "That doesn't must be Anna!"
+        "That doesn't must be Anna!",
+        "I'm didn't use to like green tea."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -201,6 +202,47 @@
         "ALB_FALSE_FRIEND"
       ],
       "explanationSq": "Kurrë mos përdor 'mustn't be' në këtë rast."
+    },
+    {
+      "id": "b1-u05-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "He must to be at the office.",
+        "He must be at the office. (incorrect form)",
+        "He must be at the office.",
+        "He must to be at the office. (incorrect form)"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'must' vjen direkt 'be', pa 'to'. Forma e saktë: \"He must be at the office.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u05-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Dritat janë ndezur brenda — dikush duhet të jetë duke punuar vonë.\"",
+      "tokens": [
+        "The",
+        "lights",
+        "are",
+        "on",
+        "inside",
+        "someone",
+        "must",
+        "be",
+        "working",
+        "late"
+      ],
+      "acceptedEn": [
+        "The lights are on inside someone must be working late",
+        "The lights are on inside someone must be working late."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"The lights are on inside—someone must be working late.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

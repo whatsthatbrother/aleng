@@ -199,6 +199,44 @@
       "errorTags": [
         "ALB_UNCOUNTABLE"
       ]
+    },
+    {
+      "id": "a1-u12-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Please say me the gate number.",
+        "Please tell me the gate number. (incorrect form)",
+        "Please tell me the gate number.",
+        "Jam i/e këputur (shumë i lodhur) sot."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kur përmend kujt po i flet ('me', 'him', 'us'), përdor 'tell', jo 'say'. Forma e saktë: \"Please tell me the gate number.\".",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ]
+    },
+    {
+      "id": "a1-u12-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ja i gjithë informacioni rreth bagazhit tuaj.\"",
+      "tokens": [
+        "Here",
+        "is",
+        "all",
+        "the",
+        "information",
+        "about",
+        "your",
+        "luggage"
+      ],
+      "acceptedEn": [
+        "Here is all the information about your luggage."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Here is all the information about your luggage.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

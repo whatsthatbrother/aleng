@@ -122,7 +122,8 @@
       "options": [
         "Rarely we see such dedication nowadays.",
         "Rarely do we see such dedication nowadays.",
-        "Rarely do we don't see such dedication."
+        "Rarely do we don't see such dedication.",
+        "Because the poor weather, the summit moved indoors."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -203,6 +204,49 @@
       "hintSq": "Përdor 'What matters is...'",
       "errorTags": [],
       "explanationSq": "Cleft sentence e thjeshtë por shumë elegante."
+    },
+    {
+      "id": "b2-u04-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Not only he finished early, but also helped everyone.",
+        "Not only he finishs early, but he also helped everyone.",
+        "Not only did he finish early, but he also helped everyone.",
+        "It goes without saying that..."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'Not only' në krye duhet 'did + kryefjalë + folje bazë'. Forma e saktë: \"Not only did he finish early, but he also helped everyone.\".",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "b2-u04-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Jo vetëm që uli kohën e ngarkimit, por edhe rregulloi paraqitjen.\"",
+      "tokens": [
+        "Not",
+        "only",
+        "did",
+        "he",
+        "reduce",
+        "loading",
+        "time",
+        "but",
+        "he",
+        "also",
+        "fixed",
+        "the",
+        "layout"
+      ],
+      "acceptedEn": [
+        "Not only did he reduce loading time, but he also fixed the layout."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Not only did he reduce loading time, but he also fixed the layout.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

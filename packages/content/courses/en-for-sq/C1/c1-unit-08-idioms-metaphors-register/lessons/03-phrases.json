@@ -56,7 +56,8 @@
       "options": [
         "the elephant in the room",
         "a ballpark figure",
-        "a silver lining"
+        "a silver lining",
+        "Never cut corners on encryption—any breach is the tip of the iceberg."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -128,11 +129,52 @@
       "options": [
         "Për ta ulur rrezikun, s'duhet të varemi vetëm nga një burim apo klient.",
         "Duhet ta shesim gjithë kompaninë te një klient.",
-        "Duhet të investojmë vetëm në bujqësi."
+        "Duhet të investojmë vetëm në bujqësi.",
+        "Auditimët e pavarur prishën konsensusin."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "Metafora klasike për diversifikim."
+    },
+    {
+      "id": "c1-u08-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "If you read between the lines, layoffs may follow.",
+      "options": [
+        "pasues / që vjen më pas në kohë",
+        "Po të lexosh mes rreshtave, mund të pasojnë shkurtime vendesh.",
+        "Shqyrtuam kushtet nën të cilat ndodhi gabimi.",
+        "pragmatik / praktik dhe realist në zgjidhje"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"If you read between the lines, layoffs may follow.\" do të thotë \"Po të lexosh mes rreshtave, mund të pasojnë shkurtime vendesh.\". Kur kupton nënkuptimin e pashprehur në një deklaratë.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c1-u08-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Të mos i vëmë të gjitha vezët në një shportë (të mos varemi nga një burim i vetëm).\"",
+      "tokens": [
+        "Let's",
+        "not",
+        "put",
+        "all",
+        "our",
+        "eggs",
+        "in",
+        "one",
+        "basket"
+      ],
+      "acceptedEn": [
+        "Let's not put all our eggs in one basket."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Let's not put all our eggs in one basket.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

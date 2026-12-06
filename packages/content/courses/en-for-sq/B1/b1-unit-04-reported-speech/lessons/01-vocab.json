@@ -149,7 +149,8 @@
       "options": [
         "remember me",
         "remind me",
-        "rumor me"
+        "rumor me",
+        "këndeveshtrim / perspektivë"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -194,7 +195,8 @@
       "options": [
         "Ata konfirmuan se takimi do të niste në orën dhjetë.",
         "Ata e anuluan takimin për shkak të thashethemeve.",
-        "Ajo më kujtoi ta dërgoja faturën."
+        "Ajo më kujtoi ta dërgoja faturën.",
+        "Nuk jam mësuar me zhurmën."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -233,6 +235,42 @@
         "ALB_PREPOSITION"
       ],
       "explanationSq": "'Warn someone' merr kundrinor direkt pa 'to'."
+    },
+    {
+      "id": "b1-u04-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"A e përmendi ai kur fillon trajnimi?\"):",
+      "sentenceWithBlank": "Did he ____ when the training starts?",
+      "accepted": [
+        "mention"
+      ],
+      "explanationSq": "\"mention\" do të thotë \"përmend\". Shembull: \"Did he mention when the training starts?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u04-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kompania pohoi se përditësimi i rregulloi të gjitha gabimet.\"",
+      "tokens": [
+        "The",
+        "company",
+        "claimed",
+        "that",
+        "the",
+        "update",
+        "fixed",
+        "every",
+        "bug"
+      ],
+      "acceptedEn": [
+        "The company claimed that the update fixed every bug."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"The company claimed that the update fixed every bug.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

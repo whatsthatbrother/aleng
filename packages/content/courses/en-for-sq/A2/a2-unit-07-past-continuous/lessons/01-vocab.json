@@ -193,7 +193,8 @@
       "options": [
         "Një i panjohur miqësor na ndihmoi ta gjenim stacionin.",
         "Një shok i vjetër na takoi në stacion.",
-        "E shpjegova rrugën me qetësi."
+        "E shpjegova rrugën me qetësi.",
+        "Jam përgjegjës / në krye të projektit."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -231,6 +232,43 @@
         "ALB_GENDER_PRONOUN"
       ],
       "explanationSq": "'Explain' nuk merr 'to' direkt para sendit: 'explained it'."
+    },
+    {
+      "id": "a2-u07-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Papritur, dritat ikën në gjithë ndërtesën.\"):",
+      "sentenceWithBlank": "____, the lights went out in the whole building.",
+      "accepted": [
+        "Suddenly",
+        "suddenly"
+      ],
+      "explanationSq": "\"Suddenly\" do të thotë \"papritur / befas\". Shembull: \"Suddenly, the lights went out in the whole building.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a2-u07-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Unë po gatuaja darkën ndërsa motra ime po lexonte.\"",
+      "tokens": [
+        "I",
+        "was",
+        "cooking",
+        "dinner",
+        "while",
+        "my",
+        "sister",
+        "was",
+        "reading"
+      ],
+      "acceptedEn": [
+        "I was cooking dinner while my sister was reading."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"I was cooking dinner while my sister was reading.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

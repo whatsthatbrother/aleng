@@ -127,7 +127,8 @@
       "options": [
         "Did the supplier reply? — I suspect not, otherwise she would have forwarded it.",
         "Did the supplier reply? — I don't hope so.",
-        "You don't need to attend unless you want."
+        "You don't need to attend unless you want.",
+        "Did the supplier reply? — I suspect not, otherwise she will have forwarded it."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -215,6 +216,47 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Përgjigje fikse: 'I hope not'."
+    },
+    {
+      "id": "c1-u04-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "We haven't met our target yet, though we hoped to do.",
+        "We haven't met our target yet, though we hoped to. (incorrect form)",
+        "We haven't met our target yet, though we hoped to.",
+        "As it turned out, the delay proved a blessing in disguise."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'to' në elipsë nuk shtohet 'do' — mjafton vetëm 'to' ('we hoped to'). Forma e saktë: \"We haven't met our target yet, though we hoped to.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u04-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ende nuk kemi arritur kapacitetin e plotë, megjithëse sigurisht që presim ta arrijmë.\"",
+      "tokens": [
+        "We",
+        "haven't",
+        "reached",
+        "full",
+        "capacity",
+        "yet",
+        "though",
+        "we",
+        "certainly",
+        "expect",
+        "to"
+      ],
+      "acceptedEn": [
+        "We haven't reached full capacity yet, though we certainly expect to."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"We haven't reached full capacity yet, though we certainly expect to.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

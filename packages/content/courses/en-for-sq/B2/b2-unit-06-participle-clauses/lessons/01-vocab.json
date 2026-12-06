@@ -130,7 +130,8 @@
       "options": [
         "concise",
         "ambitious",
-        "plausible"
+        "plausible",
+        "hindsight"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Pasi i vlerësoi të gjithë aplikantët sipas kritereve të qarta, komiteti votoi.",
         "Komiteti nuk kishte asnjë kriter vlerësimi.",
-        "Planit iu shtua një faqe e panevojshme."
+        "Planit iu shtua një faqe e panevojshme.",
+        "Folësi nuk theksoi asgjë të re."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -207,6 +209,45 @@
       "hintSq": "Përdor 'clear and concise'.",
       "errorTags": [],
       "explanationSq": "Kolokacion shumë i përdorur."
+    },
+    {
+      "id": "b2-u06-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Përdorimi i fjalive me pjesore i bën emailet akademike shumë më të përmbledhura.\"):",
+      "sentenceWithBlank": "Using participle clauses makes academic emails much more ____.",
+      "accepted": [
+        "concise"
+      ],
+      "explanationSq": "\"concise\" do të thotë \"i përmbledhur dhe i qartë (pa fjalë të tepërta)\". Shembull: \"Using participle clauses makes academic emails much more concise.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u06-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"E shkruar qartë, propozimi formon një plan koherent nga fillimi në fund.\"",
+      "tokens": [
+        "Written",
+        "clearly",
+        "the",
+        "proposal",
+        "forms",
+        "a",
+        "coherent",
+        "plan",
+        "from",
+        "start",
+        "to",
+        "finish"
+      ],
+      "acceptedEn": [
+        "Written clearly, the proposal forms a coherent plan from start to finish."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Written clearly, the proposal forms a coherent plan from start to finish.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

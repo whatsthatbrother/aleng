@@ -56,7 +56,8 @@
       "options": [
         "That makes sense.",
         "It's hard to tell.",
-        "There must be impossible."
+        "There must be impossible.",
+        "ta shkurtoj takimin"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Është e vështirë ta thuash pa i kontrolluar shifrat më parë.",
         "Nuk ka asnjë dyshim për shifrat.",
-        "Kam një parandjenjë të keqe."
+        "Kam një parandjenjë të keqe.",
+        "Me sa di unë, themeluesi jeton ende në Prishtinë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -139,6 +141,43 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Have a feeling' merr nyjën 'a'."
+    },
+    {
+      "id": "b1-u05-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "That makes sense.",
+      "options": [
+        "ia dal mbanë (të bëj diçka të vështirë)",
+        "Ka kuptim / Është logjike.",
+        "Ata nuk munden ta përballojnë qiranë.",
+        "Ai pranoi se kishte gabuar."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"That makes sense.\" do të thotë \"Ka kuptim / Është logjike.\". Kur dikush të jep një shpjegim bindës dhe ti pajtohesh.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b1-u05-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Nuk ka asnjë dyshim për këtë.\"",
+      "tokens": [
+        "There",
+        "is",
+        "no",
+        "doubt",
+        "about",
+        "it"
+      ],
+      "acceptedEn": [
+        "There is no doubt about it."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"There is no doubt about it.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

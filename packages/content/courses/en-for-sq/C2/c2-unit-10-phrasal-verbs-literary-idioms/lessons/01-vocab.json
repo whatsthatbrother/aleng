@@ -130,7 +130,8 @@
       "options": [
         "preclude",
         "bolster",
-        "entail"
+        "entail",
+        "juxtapose"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "U takon redaktorëve t'i mbështetin citimet me prova që rrjedhjet të mos e pengojnë dialogun.",
         "Redaktorët duhet t'i fshehin citimet.",
-        "Rrjedhjet ndihmojnë dialogun e drejtë."
+        "Rrjedhjet ndihmojnë dialogun e drejtë.",
+        "i besueshëm në pamje të parë / logjikisht i mundshëm"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -208,6 +210,56 @@
       "hintSq": "'Bolster public trust / confidence'.",
       "errorTags": [],
       "explanationSq": "'Bolster' = forcoj/ngre moralin ose besimin."
+    },
+    {
+      "id": "c2-u10-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shifrat e pavarura laboratorike e mbështetën qartë me prova hipotezën e saj.\"",
+      "tokens": [
+        "Independent",
+        "lab",
+        "numbers",
+        "clearly",
+        "substantiated",
+        "indeed",
+        "bore",
+        "out",
+        "her",
+        "hypothesis"
+      ],
+      "acceptedEn": [
+        "Independent lab numbers clearly substantiated indeed bore out her hypothesis",
+        "Independent lab numbers clearly substantiated indeed bore out her hypothesis."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Independent lab numbers clearly substantiated—indeed bore out—her hypothesis.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u10-l01-vocab-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Grantet emergjente ndihmuan të forcohen buxhetet e klinikave rurale.\"",
+      "tokens": [
+        "Emergency",
+        "grants",
+        "helped",
+        "bolster",
+        "or",
+        "shore",
+        "up",
+        "rural",
+        "clinic",
+        "budgets"
+      ],
+      "acceptedEn": [
+        "Emergency grants helped bolster or shore up rural clinic budgets",
+        "Emergency grants helped bolster or shore up rural clinic budgets."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Emergency grants helped bolster—or shore up—rural clinic budgets.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

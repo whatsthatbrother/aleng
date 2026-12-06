@@ -115,7 +115,8 @@
       "options": [
         "Heavy reliance on private cars drove up urban emissions.",
         "Because heavy reliance on cars, emissions rose.",
-        "People relying on cars caused that emissions rise."
+        "People relying on cars caused that emissions rise.",
+        "No sooner he had signed the lease than the rent dropped."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -199,6 +200,46 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "'Lack of + abstract noun' shërben si kryefjalë e pastër akademike."
+    },
+    {
+      "id": "c1-u03-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Implementation of the new privacy law took six months.",
+        "The implementation of the new privacy law took six months. (incorrect form)",
+        "The implementation of the new privacy law took six months.",
+        "Come what may, the team will meet Friday's launch."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Emri i specifikuar me 'of the...' kërkon nyjën shquese 'The' në krye. Forma e saktë: \"The implementation of the new privacy law took six months.\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "c1-u03-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ngurrimi i tyre për të ndarë gjetjet e hershme vonoi trajtimin e koordinuar mjekësor.\"",
+      "tokens": [
+        "Their",
+        "reluctance",
+        "to",
+        "share",
+        "early",
+        "findings",
+        "delayed",
+        "coordinated",
+        "medical",
+        "treatment"
+      ],
+      "acceptedEn": [
+        "Their reluctance to share early findings delayed coordinated medical treatment."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Their reluctance to share early findings delayed coordinated medical treatment.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

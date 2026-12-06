@@ -56,7 +56,8 @@
       "options": [
         "Një rezultat i ditur e i paracaktuar që para se të nisë.",
         "Një gabim i harruar plotësisht.",
-        "Një mbledhje e shtyrë."
+        "Një mbledhje e shtyrë.",
+        "Klinikat vendore mbyllën konsultimet."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -129,11 +130,51 @@
       "options": [
         "Duke parë prapa, braktisja e sistemit të vjetër doli të ishte për mirë.",
         "Braktisja e sistemit e shkatërroi projektin.",
-        "Sistemi i vjetër mbeti në përdorim."
+        "Sistemi i vjetër mbeti në përdorim.",
+        "Buxhetet e shtrënguara e zgjidhin çdo problem vetvetiu."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Scrape/scrap' + 'blessing in disguise'."
+    },
+    {
+      "id": "c1-u09-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "As it turned out, the delay proved a blessing in disguise.",
+      "options": [
+        "i domosdoshëm / urgjent e i panegociueshëm",
+        "Siç doli më pas, vonesa rezultoi një e mirë e fshehur.",
+        "Granti nuk kërkon asnjë raport vjetor.",
+        "Neni gjashtë u hoq nga kontrata."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"As it turned out, the delay proved a blessing in disguise.\" do të thotë \"Siç doli më pas, vonesa rezultoi një e mirë e fshehur.\". Kur rrëfen si një pengesë e shkuar solli sukses të papritur.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c1-u09-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Duke parë pas, rezultati nuk ishte aspak i paracaktuar.\"",
+      "tokens": [
+        "In",
+        "hindsight",
+        "the",
+        "outcome",
+        "wasn't",
+        "a",
+        "foregone",
+        "conclusion"
+      ],
+      "acceptedEn": [
+        "In hindsight, the outcome wasn't a foregone conclusion."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"In hindsight, the outcome wasn't a foregone conclusion.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

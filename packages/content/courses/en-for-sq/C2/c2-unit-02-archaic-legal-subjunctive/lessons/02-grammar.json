@@ -123,7 +123,8 @@
       "options": [
         "She saved an offline copy lest the cloud node fail overnight.",
         "She saved an offline copy lest the cloud node doesn't fail overnight.",
-        "She saved an offline copy lest the cloud node fails not."
+        "She saved an offline copy lest the cloud node fails not.",
+        "She saved an offline copy lest the don't cloud node fail overnight."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -205,6 +206,47 @@
       "hintSq": "'Come what may,...'.",
       "errorTags": [],
       "explanationSq": "'Come what may' = formë e lidhësores arkaike."
+    },
+    {
+      "id": "c2-u02-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Suffices it to say that delays hurt confidence.",
+        "Suffice it to say that delays hurt confidence. (incorrect form)",
+        "Suffice it to say that delays hurt confidence.",
+        "His childlike tantrum ruined the serious board review."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Formula fikse është në lidhësore pa '-s': 'Suffice it to say...'. Forma e saktë: \"Suffice it to say that delays hurt confidence.\".",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "c2-u02-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Mjafton të thuhet se shkurtimet e parakohshme dëmtuan besueshmërinë e hekurudhës rajonale.\"",
+      "tokens": [
+        "Suffice",
+        "it",
+        "to",
+        "say",
+        "that",
+        "premature",
+        "cuts",
+        "undermined",
+        "regional",
+        "rail",
+        "reliability"
+      ],
+      "acceptedEn": [
+        "Suffice it to say that premature cuts undermined regional rail reliability."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Suffice it to say that premature cuts undermined regional rail reliability.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

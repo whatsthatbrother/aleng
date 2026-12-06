@@ -130,7 +130,8 @@
       "options": [
         "reluctant",
         "feasible",
-        "tentative"
+        "tentative",
+        "speculate"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Ideja tingëllon premtuese, por afati duket pak optimist dhe mund të mos jetë i realizueshëm.",
         "Ideja është krejtësisht e gabuar dhe e pamundur.",
-        "Afati do të shkurtohet edhe më shumë."
+        "Afati do të shkurtohet edhe më shumë.",
+        "Në asnjë rrethanë nuk duhet ta ndash fjalëkalimin."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -212,6 +214,43 @@
         "ALB_ADJ_POSITION"
       ],
       "explanationSq": "Mbiemri 'tentative' vendoset para emrit 'meeting'."
+    },
+    {
+      "id": "b2-u11-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Ajo dha një përgjigje diplomatike që qetësoi të dyja palët.\"):",
+      "sentenceWithBlank": "She gave a ____ answer that reassured both sides.",
+      "accepted": [
+        "diplomatic"
+      ],
+      "explanationSq": "\"diplomatic\" do të thotë \"diplomatik / me takt e maturi\". Shembull: \"She gave a diplomatic answer that reassured both sides.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u11-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Le të caktojmë një datë paraprake për të enjten dhe ta konfirmojmë nesër.\"",
+      "tokens": [
+        "Let's",
+        "set",
+        "a",
+        "tentative",
+        "date",
+        "for",
+        "Thursday",
+        "and",
+        "confirm",
+        "tomorrow"
+      ],
+      "acceptedEn": [
+        "Let's set a tentative date for Thursday and confirm tomorrow."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Let's set a tentative date for Thursday and confirm tomorrow.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

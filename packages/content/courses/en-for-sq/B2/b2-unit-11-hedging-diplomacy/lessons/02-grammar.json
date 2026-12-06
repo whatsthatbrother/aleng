@@ -122,7 +122,8 @@
       "options": [
         "I was wondering if you could clarify section three.",
         "Clarify section three for me today.",
-        "Why didn't you clarify section three?"
+        "Why didn't you clarify section three?",
+        "I was wondering If you will could clarify section three."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -204,6 +205,46 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Not quite clear' tingëllon shumë më me takt se 'totally confusing'."
+    },
+    {
+      "id": "b2-u11-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Would you mind if I open the window tomorrow?",
+        "will you mind if I opened the window?",
+        "Would you mind if I opened the window?",
+        "will you mind If I will opened the window?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'Would you mind if I...' anglishtja formale preferon Past Simple ('opened'). Forma e saktë: \"Would you mind if I opened the window?\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u11-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Kërkesa për energji ka prirje të rritet ndjeshëm gjatë javëve më të ftohta të dimrit.\"",
+      "tokens": [
+        "Energy",
+        "demand",
+        "tends",
+        "to",
+        "rise",
+        "sharply",
+        "during",
+        "colder",
+        "winter",
+        "weeks"
+      ],
+      "acceptedEn": [
+        "Energy demand tends to rise sharply during colder winter weeks."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Energy demand tends to rise sharply during colder winter weeks.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -130,7 +130,8 @@
       "options": [
         "tenuous",
         "erratic",
-        "skeptical"
+        "skeptical",
+        "unprecedented"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Lansimi ishte vërtet kaotik dhe pjesëmarrja ishte shumë e dobët.",
         "Lansimi shkoi mrekullisht dhe salla u mbush plot.",
-        "Askush nuk kishte vërejtje."
+        "Askush nuk kishte vërejtje.",
+        "Ajo ishte pika e saktë ku bisedimet ngecën."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -209,6 +211,43 @@
       "hintSq": "Përdor 'not altogether convincing'.",
       "errorTags": [],
       "explanationSq": "'Not altogether + adj' = mënyrë e kulturuar për të thënë se ka të meta."
+    },
+    {
+      "id": "c1-u11-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Ta quash një ndërprerje katërorëshe 'defekt të vogël' është vërtet nënvlerësim.\"):",
+      "sentenceWithBlank": "Calling a four-hour outage a 'minor glitch' is quite an ____.",
+      "accepted": [
+        "understatement"
+      ],
+      "explanationSq": "\"understatement\" do të thotë \"nënvlerësim / zbutje e qëllimshme retorike e së vërtetës\". Shembull: \"Calling a four-hour outage a 'minor glitch' is quite an understatement.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c1-u11-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shpjegimi i saj për faturat e munguara nuk ishte plotësisht bindës.\"",
+      "tokens": [
+        "Her",
+        "explanation",
+        "of",
+        "the",
+        "missing",
+        "receipts",
+        "was",
+        "not",
+        "altogether",
+        "convincing"
+      ],
+      "acceptedEn": [
+        "Her explanation of the missing receipts was not altogether convincing."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Her explanation of the missing receipts was not altogether convincing.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

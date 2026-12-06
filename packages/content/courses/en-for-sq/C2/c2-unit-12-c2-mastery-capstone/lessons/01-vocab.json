@@ -130,7 +130,8 @@
       "options": [
         "magisterial",
         "verbose",
-        "inadvertent"
+        "inadvertent",
+        "intrinsic"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Redaktorët me sy të mprehtë vlerësojnë qartësinë e artikuluar mbi shfaqjen fjalëshumë.",
         "Redaktorët preferojnë tekstet sa më të mjegullta.",
-        "Shfaqja fjalëshumë fiton gjithmonë."
+        "Shfaqja fjalëshumë fiton gjithmonë.",
+        "i barasvlershëm në efekt me diçka të rëndë (zakonisht negative)"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -210,6 +212,44 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Shqiptimi dhe nyja e saktë para 'articulate'."
+    },
+    {
+      "id": "c2-u12-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Mendimtarët e kthjellët i kthejnë abstraksionet e vështira në pohime bindëse.\"):",
+      "sentenceWithBlank": "____ thinkers turn thorny abstractions into cogent, memorable claims.",
+      "accepted": [
+        "Articulate",
+        "articulate"
+      ],
+      "explanationSq": "\"Articulate\" do të thotë \"që shpreh ide të ndërlikuara me kthjelltësi e lehtësi të plotë\". Shembull: \"Articulate thinkers turn thorny abstractions into cogent, memorable claims.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u12-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Lexuesit me sy të mprehtë vërejnë menjëherë kur proza ngatërron shkëlqimin me thellësinë.\"",
+      "tokens": [
+        "Discerning",
+        "readers",
+        "notice",
+        "immediately",
+        "when",
+        "prose",
+        "conflates",
+        "flair",
+        "with",
+        "depth"
+      ],
+      "acceptedEn": [
+        "Discerning readers notice immediately when prose conflates flair with depth."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Discerning readers notice immediately when prose conflates flair with depth.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

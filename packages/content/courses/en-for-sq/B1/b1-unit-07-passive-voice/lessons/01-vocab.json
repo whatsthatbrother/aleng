@@ -149,7 +149,8 @@
       "options": [
         "invent",
         "approve",
-        "repair"
+        "repair",
+        "rumor"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -192,7 +193,8 @@
       "options": [
         "Porosia jote online do të dorëzohet nesër pasdite.",
         "Porosia u anulua para dy orësh.",
-        "Fabrika nuk prodhon më këtë model."
+        "Fabrika nuk prodhon më këtë model.",
+        "Të jem i sinqertë me ty..."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -229,6 +231,48 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Po riparohet tani' = 'is being repaired'."
+    },
+    {
+      "id": "b1-u07-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Këto shishe vaji ulliri prodhohen në vend.\"",
+      "tokens": [
+        "These",
+        "olive",
+        "oil",
+        "bottles",
+        "are",
+        "manufactured",
+        "locally"
+      ],
+      "acceptedEn": [
+        "These olive oil bottles are manufactured locally."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"These olive oil bottles are manufactured locally.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u07-l01-vocab-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Pakoja juaj do të dorëzohet nesër pasdite.\"",
+      "tokens": [
+        "Your",
+        "package",
+        "will",
+        "be",
+        "delivered",
+        "tomorrow",
+        "afternoon"
+      ],
+      "acceptedEn": [
+        "Your package will be delivered tomorrow afternoon."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Your package will be delivered tomorrow afternoon.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

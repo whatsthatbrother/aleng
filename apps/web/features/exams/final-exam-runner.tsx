@@ -85,6 +85,16 @@ interface FinalExamRunnerProps {
   initialAccent?: AccentPref;
   todayIso: string;
   previousResult?: PreviousExamSnapshot | null;
+  cooldownUntilIso?: string | null;
+}
+
+function shuffleClientArray<T>(items: T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j]!, arr[i]!];
+  }
+  return arr;
 }
 
 const skillLabelsSq: Record<FinalExamSkill, string> = {
@@ -182,6 +192,7 @@ export function FinalExamRunner({
   initialAccent,
   todayIso,
   previousResult = null,
+  cooldownUntilIso = null,
 }: FinalExamRunnerProps) {
   const guest = useGuestState();
   const [accentOverride, setAccentOverride] = useState<AccentPref | null>(
@@ -192,16 +203,24 @@ export function FinalExamRunner({
   const theme = themeByCefr[exam.cefr];
 
   const [phase, setPhase] = useState<"intro" | "taking" | "results">("intro");
-  const [stepIdx, setStepIdx] = useState(0);
-  const [selectedOptions, setSelectedOptions] = useState<Record<number, number>>(
-    {}
+  const [activeQuestions, setActiveQuestions] = useState<ClientFinalExamQuestion[]>(
+    exam.questions
   );
+  const [stepIdx, setStepIdx] = useState(0);
+  const [selectedByQuestionId, setSelectedByQuestionId] = useState<
+    Record<string, string>
+  >({});
   const [writingText, setWritingText] = useState("");
   const [showPassage, setShowPassage] = useState(true);
   const [showModelAnswer, setShowModelAnswer] = useState(false);
   const [showQuestionReview, setShowQuestionReview] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(exam.durationMinutes * 60);
   const [isSaving, setIsSaving] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [cooldownUntil, setCooldownUntil] = useState<string | null>(
+    cooldownUntilIso
+  );
+  const [nowTickMs, setNowTickMs] = useState(() => Date.now());
 
   const [outcome, setOutcome] = useState<{
     result: FinalExamResult;
@@ -214,6 +233,16 @@ export function FinalExamRunner({
     modelAnswerEn?: string;
     certificateId?: string;
   } | null>(null);
+
+  useEffect(() => {
+    if (!cooldownUntil) return;
+    const id = window.setInterval(() => setNowTickMs(Date.now()), 15_000);
+    return () => window.clearInterval(id);
+  }, [cooldownUntil]);
+
+  const cooldownRemainingMin = cooldownUntil
+    ? Math.max(0, Math.ceil((Date.parse(cooldownUntil) - nowTickMs) / 60_000))
+    : 0;
 
   useEffect(() => {
     if (phase !== "taking") return;
@@ -235,9 +264,9 @@ export function FinalExamRunner({
         }
       : null;
 
-  const totalSteps = exam.questions.length + 1;
-  const isWritingStep = stepIdx === exam.questions.length;
-  const currentQ = !isWritingStep ? exam.questions[stepIdx] : undefined;
+  const totalSteps = activeQuestions.length + 1;
+  const isWritingStep = stepIdx === activeQuestions.length;
+  const currentQ = !isWritingStep ? activeQuestions[stepIdx] : undefined;
   const progressPct =
     phase === "results"
       ? 100
@@ -258,12 +287,20 @@ export function FinalExamRunner({
   };
 
   const startFreshExam = () => {
+    if (cooldownRemainingMin > 0) return;
+    setActiveQuestions(
+      shuffleClientArray(exam.questions).map((q) => ({
+        ...q,
+        options: shuffleClientArray(q.options),
+      }))
+    );
     setStepIdx(0);
-    setSelectedOptions({});
+    setSelectedByQuestionId({});
     setWritingText("");
     setShowPassage(true);
     setShowModelAnswer(false);
     setShowQuestionReview(false);
+    setSubmitError(null);
     setSecondsLeft(exam.durationMinutes * 60);
     setOutcome(null);
     setPhase("taking");
@@ -317,18 +354,19 @@ export function FinalExamRunner({
   const handleSubmitExam = async () => {
     if (isSaving || writingText.trim().length === 0) return;
     setIsSaving(true);
+    setSubmitError(null);
 
     try {
-      const stringSelectedOptions: Record<string, number> = {};
-      for (const [k, v] of Object.entries(selectedOptions)) {
-        stringSelectedOptions[String(k)] = v;
-      }
-
       const res = await submitFinalExamAction({
         testId: exam.id,
-        selectedOptions: stringSelectedOptions,
+        selectedAnswersById: selectedByQuestionId,
         writingText,
       });
+
+      if (!res.result.passed && res.cooldownUntilIso) {
+        setCooldownUntil(res.cooldownUntilIso);
+        setNowTickMs(Date.now());
+      }
 
       if (isAuthenticated) {
         setOutcome({
@@ -364,12 +402,18 @@ export function FinalExamRunner({
         });
       }
       setPhase("results");
+    } catch (err) {
+      setSubmitError(
+        err instanceof Error
+          ? err.message
+          : "Nuk u arrit të dorëzohej provimi. Provo sërish."
+      );
     } finally {
       setIsSaving(false);
     }
   };
 
-  const answeredCount = Object.keys(selectedOptions).length;
+  const answeredCount = Object.keys(selectedByQuestionId).length;
 
   return (
     <div className="space-y-4">
@@ -487,13 +531,22 @@ export function FinalExamRunner({
             </div>
 
             <div className="grid gap-2">
+              {cooldownRemainingMin > 0 && (
+                <div className="rounded-xl border border-amber-500/40 bg-amber-500/10 px-3.5 py-2.5 text-xs font-medium text-amber-800 dark:text-amber-200">
+                  Mund ta riprovosh provimin pas {cooldownRemainingMin} minutash. Përdor këtë kohë për të rishikuar mësimet e nivelit {exam.cefr}.
+                </div>
+              )}
+
               <Button
                 type="button"
                 size="lg"
+                disabled={cooldownRemainingMin > 0}
                 onClick={startFreshExam}
                 className={cn("w-full h-11 font-bold", theme.primaryBtn)}
               >
-                Nis Provimin Final
+                {cooldownRemainingMin > 0
+                  ? `Riprovo pas ${cooldownRemainingMin} min`
+                  : "Nis Provimin Final"}
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
 
@@ -564,7 +617,7 @@ export function FinalExamRunner({
                   {exam.cefr} • {skillLabelsSq[currentQ.skill]}
                 </Badge>
                 <span className="text-xs text-muted-foreground">
-                  Përgjigjur: {answeredCount}/{exam.questions.length}
+                  Përgjigjur: {answeredCount}/{activeQuestions.length}
                 </span>
               </div>
               <CardTitle className="text-base sm:text-lg leading-snug">
@@ -614,15 +667,15 @@ export function FinalExamRunner({
 
               <div className="grid gap-2">
                 {currentQ.options.map((opt, idx) => {
-                  const selected = selectedOptions[stepIdx] === idx;
+                  const selected = selectedByQuestionId[currentQ.id] === opt;
                   return (
                     <button
                       key={idx}
                       type="button"
                       onClick={() =>
-                        setSelectedOptions((prev) => ({
+                        setSelectedByQuestionId((prev) => ({
                           ...prev,
-                          [stepIdx]: idx,
+                          [currentQ.id]: opt,
                         }))
                       }
                       className={cn(
@@ -651,11 +704,11 @@ export function FinalExamRunner({
 
                 <Button
                   type="button"
-                  disabled={selectedOptions[stepIdx] === undefined}
+                  disabled={!selectedByQuestionId[currentQ.id]}
                   onClick={() => setStepIdx((i) => i + 1)}
                   className={cn("font-bold", theme.primaryBtn)}
                 >
-                  {stepIdx === exam.questions.length - 1
+                  {stepIdx === activeQuestions.length - 1
                     ? "Kalo te Shkrimi"
                     : "Vazhdo"}
                   <ArrowRight className="ml-1.5 h-4 w-4" />
@@ -735,7 +788,7 @@ export function FinalExamRunner({
                 type="button"
                 variant="outline"
                 disabled={isSaving}
-                onClick={() => setStepIdx(exam.questions.length - 1)}
+                onClick={() => setStepIdx(activeQuestions.length - 1)}
               >
                 <ArrowLeft className="mr-1.5 h-4 w-4" />
                 Mbrapa
@@ -750,6 +803,11 @@ export function FinalExamRunner({
                 {isSaving ? "Duke vlerësuar..." : "Dorëzo Provimin Final"}
               </Button>
             </div>
+            {submitError && (
+              <p className="text-xs font-medium text-rose-700 dark:text-rose-300">
+                {submitError}
+              </p>
+            )}
           </CardContent>
         </Card>
       )}
@@ -904,28 +962,32 @@ export function FinalExamRunner({
                   </div>
                 )}
 
-                <button
-                  type="button"
-                  onClick={() => setShowModelAnswer((v) => !v)}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline"
-                >
-                  {showModelAnswer ? (
-                    <>
-                      <ChevronUp className="h-3.5 w-3.5" />
-                      Fshih modelin e përgjigjes
-                    </>
-                  ) : (
-                    <>
-                      <ChevronDown className="h-3.5 w-3.5" />
-                      Shfaq model përgjigjeje (EN)
-                    </>
-                  )}
-                </button>
+                {outcome.modelAnswerEn && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => setShowModelAnswer((v) => !v)}
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline"
+                    >
+                      {showModelAnswer ? (
+                        <>
+                          <ChevronUp className="h-3.5 w-3.5" />
+                          Fshih modelin e përgjigjes
+                        </>
+                      ) : (
+                        <>
+                          <ChevronDown className="h-3.5 w-3.5" />
+                          Shfaq model përgjigjeje (EN)
+                        </>
+                      )}
+                    </button>
 
-                {showModelAnswer && outcome.modelAnswerEn && (
-                  <div className="rounded-xl border border-border/70 bg-muted/40 p-3 text-xs leading-relaxed">
-                    {outcome.modelAnswerEn}
-                  </div>
+                    {showModelAnswer && (
+                      <div className="rounded-xl border border-border/70 bg-muted/40 p-3 text-xs leading-relaxed">
+                        {outcome.modelAnswerEn}
+                      </div>
+                    )}
+                  </>
                 )}
               </CardContent>
             </Card>
@@ -941,7 +1003,7 @@ export function FinalExamRunner({
                   className="flex w-full items-center justify-between text-left text-sm font-bold"
                 >
                   <span>
-                    Shiko korrigjimin e {exam.questions.length} pyetjeve
+                    Shiko korrigjimin e {activeQuestions.length} pyetjeve
                   </span>
                   {showQuestionReview ? (
                     <ChevronUp className="h-4 w-4" />
@@ -953,9 +1015,15 @@ export function FinalExamRunner({
 
               {showQuestionReview && (
                 <CardContent className="space-y-2.5 pt-0">
-                  {exam.questions.map((q, idx) => {
-                    const rev = outcome.reviewItems?.[idx];
-                    const picked = rev?.pickedIndex ?? selectedOptions[idx];
+                  {!outcome.result.passed && (
+                    <p className="text-xs text-muted-foreground rounded-lg border border-amber-500/30 bg-amber-500/10 p-2.5">
+                      Përgjigjet e sakta dhe modeli i shkrimit shfaqen pasi ta kalosh provimin. Rishiko pikat e dobëta dhe riprovo pas 15 minutash.
+                    </p>
+                  )}
+                  {activeQuestions.map((q, idx) => {
+                    const rev = outcome.reviewItems?.find((r) => r.id === q.id);
+                    const pickedText =
+                      rev?.pickedText ?? selectedByQuestionId[q.id];
                     const ok = rev?.correct ?? false;
                     return (
                       <div
@@ -977,20 +1045,26 @@ export function FinalExamRunner({
                             {idx + 1}. {q.promptSq}
                           </span>
                         </p>
-                        {!ok && picked !== undefined && (
-                          <p className="text-rose-800 dark:text-rose-300">
-                            Zgjedhja jote: {q.options[picked]}
+                        {pickedText && (
+                          <p
+                            className={
+                              ok
+                                ? "text-emerald-800 dark:text-emerald-300"
+                                : "text-rose-800 dark:text-rose-300"
+                            }
+                          >
+                            Zgjedhja jote: {pickedText}
                           </p>
                         )}
-                        {rev && (
-                          <>
-                            <p className="font-semibold text-emerald-800 dark:text-emerald-300">
-                              E saktë: {q.options[rev.correctIndex]}
-                            </p>
-                            <p className="text-muted-foreground">
-                              {rev.explanationSq}
-                            </p>
-                          </>
+                        {rev?.correctOptionText && (
+                          <p className="font-semibold text-emerald-800 dark:text-emerald-300">
+                            E saktë: {rev.correctOptionText}
+                          </p>
+                        )}
+                        {rev?.explanationSq && (
+                          <p className="text-muted-foreground">
+                            {rev.explanationSq}
+                          </p>
                         )}
                       </div>
                     );
@@ -1020,11 +1094,14 @@ export function FinalExamRunner({
               type="button"
               variant="outline"
               size="lg"
+              disabled={cooldownRemainingMin > 0}
               onClick={startFreshExam}
               className="w-full h-11 font-semibold"
             >
               <RotateCcw className="mr-2 h-4 w-4" />
-              Riprovo Provimin
+              {cooldownRemainingMin > 0
+                ? `Riprovo pas ${cooldownRemainingMin} min`
+                : "Riprovo Provimin"}
             </Button>
 
             <Link

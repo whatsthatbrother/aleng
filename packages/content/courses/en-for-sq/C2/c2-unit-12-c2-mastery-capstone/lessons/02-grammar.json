@@ -132,7 +132,8 @@
       "options": [
         "Rarely has one concise brief proved so lucid—albeit terse—or so fraught with timely warning.",
         "Rarely one concise brief proved so lucid, albeit it was terse.",
-        "Avoiding transparency is tantamount to hide public data, however, rules stand."
+        "Avoiding transparency is tantamount to hide public data, however, rules stand.",
+        "Rarely has one concise brief proved so lucid—albeit it is terse—or so fraught with timely warning."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -213,6 +214,50 @@
       "hintSq": "'You needn't have rewritten it; however, ...'.",
       "errorTags": [],
       "explanationSq": "Kombinim i modalitetit C2 me pikëpresjen."
+    },
+    {
+      "id": "c2-u12-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "We found imperative to avoid conflating brevity between shallowness.",
+        "We found it imperative to avoid conflating brevity with shallowness. (incorrect form)",
+        "We found it imperative to avoid conflating brevity with shallowness.",
+        "Tekstit i mungonin nuancat."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Shto 'it' pas 'found' dhe përdor 'conflate X WITH Y'. Forma e saktë: \"We found it imperative to avoid conflating brevity with shallowness.\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "c2-u12-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Paneli e gjykoi të domosdoshme të publikoheshin metodat e papërpunuara; megjithatë, identitetet personale mbetën të mbrojtura.\"",
+      "tokens": [
+        "The",
+        "panel",
+        "deemed",
+        "it",
+        "imperative",
+        "to",
+        "publish",
+        "raw",
+        "methods",
+        "however",
+        "personal",
+        "identities",
+        "stayed",
+        "sealed"
+      ],
+      "acceptedEn": [
+        "The panel deemed it imperative to publish raw methods; however, personal identities stayed sealed."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"The panel deemed it imperative to publish raw methods; however, personal identities stayed sealed.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

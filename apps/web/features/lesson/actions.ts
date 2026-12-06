@@ -14,6 +14,7 @@ import {
   gradeExercise,
 } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { createAdminSupabaseClient } from "@/lib/supabase/admin";
 
 const completeLessonSchema = z.object({
   lessonId: z.string().min(1),
@@ -145,9 +146,25 @@ export async function completeLessonAction(
       : "nxenes";
   const fallbackName = email.split("@")[0] || "Nxënës";
 
-  const { data: rpcData, error: rpcError } = await supabase.rpc(
+  const adminSupabase = createAdminSupabaseClient();
+  if (!adminSupabase) {
+    console.error("SUPABASE_SERVICE_ROLE_KEY is missing; cannot call complete_lesson");
+    return {
+      savedToCloud: false,
+      accuracyPercent,
+      xpEarned: fallbackXp.totalXp,
+      perfectBonus: fallbackXp.perfectBonus,
+      streakCurrent: 0,
+      isCheckpoint,
+      checkpointPassed,
+      nextUnitTitleSq,
+    };
+  }
+
+  const { data: rpcData, error: rpcError } = await adminSupabase.rpc(
     "complete_lesson",
     {
+      p_user_id: userId,
       p_lesson_id: lesson.id,
       p_score: score,
       p_mistakes: serverMistakes,

@@ -122,7 +122,8 @@
       "options": [
         "He mustn't have finished a 50-page report in ten minutes!",
         "He can't have finished a 50-page report in ten minutes!",
-        "He can't finished a 50-page report in ten minutes!"
+        "He can't finished a 50-page report in ten minutes!",
+        "If we would have saved more last year, we would afford it."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -200,6 +201,47 @@
       "hintSq": "Përdor 'shouldn't have + bought'.",
       "errorTags": [],
       "explanationSq": "Pendim klasik me 'shouldn't have + V3'."
+    },
+    {
+      "id": "b2-u02-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "You should verify the file before sending it yesterday.",
+        "You should to have verified the file before sending it yesterday.",
+        "You should have verified the file before sending it yesterday.",
+        "You should to to have verified the file before sending it yesterday."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kur qorton/këshillon për një gabim TË DJESHËM, duhet 'should have + V3'. Forma e saktë: \"You should have verified the file before sending it yesterday.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u02-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"S'ka mundësi ta ketë injoruar mesazhin tënd — ajo kontrollon emailin çdo orë.\"",
+      "tokens": [
+        "She",
+        "can't",
+        "have",
+        "ignored",
+        "your",
+        "message",
+        "she",
+        "checks",
+        "email",
+        "hourly"
+      ],
+      "acceptedEn": [
+        "She can't have ignored your message she checks email hourly",
+        "She can't have ignored your message she checks email hourly."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"She can't have ignored your message—she checks email hourly.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

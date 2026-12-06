@@ -56,7 +56,8 @@
       "options": [
         "It's worth to watch.",
         "It's worth watching.",
-        "It's boring watching."
+        "It's boring watching.",
+        "Step by step."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -101,7 +102,8 @@
       "options": [
         "Sipas mendimit tim, ai artikull ia vlen vërtet të lexohet.",
         "Nuk pajtohem me artikullin.",
-        "Filmi ishte shumë i gjatë."
+        "Filmi ishte shumë i gjatë.",
+        "Tirana is bigger from Durrës."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -138,6 +140,41 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'In my opinion' (jo 'by my opinion')."
+    },
+    {
+      "id": "a2-u11-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "In my opinion...",
+      "options": [
+        "a prescription",
+        "Sipas mendimit tim...",
+        "papritur / befas",
+        "Work from home"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"In my opinion...\" do të thotë \"Sipas mendimit tim...\". Mënyra më e qartë dhe më e përdorur për të hapur opinionin tënd.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u11-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Pajtohem plotësisht! (Nuk mund të pajtohesha më shumë).\"",
+      "tokens": [
+        "I",
+        "couldn't",
+        "agree",
+        "more"
+      ],
+      "acceptedEn": [
+        "I couldn't agree more."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"I couldn't agree more.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -217,6 +217,38 @@
       ],
       "explanationSq": "'Shoes' është shumës, ndaj merr 'These' dhe 'are'.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u08-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Sa është çmimi i kësaj xhakete?\"):",
+      "sentenceWithBlank": "What is the ____ of this jacket?",
+      "accepted": [
+        "price"
+      ],
+      "explanationSq": "\"price\" do të thotë \"çmim\". Shembull: \"What is the price of this jacket?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u08-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Këto këpucë janë shumë të lira.\"",
+      "tokens": [
+        "These",
+        "shoes",
+        "are",
+        "very",
+        "cheap"
+      ],
+      "acceptedEn": [
+        "These shoes are very cheap."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"These shoes are very cheap.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

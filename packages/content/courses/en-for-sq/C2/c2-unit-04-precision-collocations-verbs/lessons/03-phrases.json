@@ -56,7 +56,8 @@
       "options": [
         "blissfully ignorant",
         "painfully aware",
-        "diametrically opposed"
+        "diametrically opposed",
+        "bear out"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -130,11 +131,52 @@
       "options": [
         "Telefonat u bënë të kudondodhur, por sallat e qeta mbeten të favorshme për fokus.",
         "Sallat e qeta u zëvendësuan nga telefonat.",
-        "Telefonat ndihmojnë fokusin në çdo dhomë."
+        "Telefonat ndihmojnë fokusin në çdo dhomë.",
+        "dikotomi / ndarje e prerë e diçkaje në dy pole të kundërta (shpesh e rreme)"
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Ubiquitous' + 'conducive to'."
+    },
+    {
+      "id": "c2-u04-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Both ministries hold diametrically opposed priorities on zoning.",
+      "options": [
+        "Vënia e inovacionit kundër privatësisë krijon një dikotomi të rreme.",
+        "Të dyja ministritë mbajnë përparësi diametralisht të kundërta për zonimin.",
+        "Askush nuk flet për shkathtësinë.",
+        "U takon redaktorëve t'i mbështetin citimet me prova që rrjedhjet të mos e pengojnë dialogun."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Both ministries hold diametrically opposed priorities on zoning.\" do të thotë \"Të dyja ministritë mbajnë përparësi diametralisht të kundërta për zonimin.\". Për mospajtime themelore që s'afrohen lehtë.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c2-u04-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Tërheqja e padisë tani duket e barasvlershme me pranimin e fajit.\"",
+      "tokens": [
+        "Withdrawing",
+        "the",
+        "lawsuit",
+        "now",
+        "looks",
+        "tantamount",
+        "to",
+        "admitting",
+        "fault"
+      ],
+      "acceptedEn": [
+        "Withdrawing the lawsuit now looks tantamount to admitting fault."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Withdrawing the lawsuit now looks tantamount to admitting fault.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -125,7 +125,8 @@
       "options": [
         "The panel assessed eight grants, three of which targeted rural schools.",
         "The panel assessed eight grants, three of them targeted rural schools.",
-        "The panel assessed eight grants, three of whom targeted rural schools."
+        "The panel assessed eight grants, three of whom targeted rural schools.",
+        "All it takes is..."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -210,6 +211,46 @@
         "ALB_PREPOSITION"
       ],
       "explanationSq": "'In which' zëvendëson në stil formal fjalën 'where'."
+    },
+    {
+      "id": "c1-u07-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "The principle about that he spoke remains controversial.",
+        "The principle about which he spoke remains controversial. (incorrect form)",
+        "The principle about which he spoke remains controversial.",
+        "Clearing the site, permits were finally granted."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas një parafjale ('about / in / by / from') NUK përdoret kurrë 'that' — vetëm 'which' ose 'whom'. Forma e saktë: \"The principle about which he spoke remains controversial.\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "c1-u07-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ky është kuadri transparent nëpërmjet të cilit ndahen grantet e vogla.\"",
+      "tokens": [
+        "This",
+        "is",
+        "the",
+        "transparent",
+        "framework",
+        "whereby",
+        "small",
+        "grants",
+        "are",
+        "allocated"
+      ],
+      "acceptedEn": [
+        "This is the transparent framework whereby small grants are allocated."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"This is the transparent framework whereby small grants are allocated.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

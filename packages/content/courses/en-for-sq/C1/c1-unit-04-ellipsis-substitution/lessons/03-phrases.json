@@ -56,7 +56,8 @@
       "options": [
         "Unless stated otherwise, submissions close at midnight.",
         "Unless it doesn't state otherwise, submissions close.",
-        "Unless stating otherwise people, submissions close."
+        "Unless stating otherwise people, submissions close.",
+        "Renewable sources now account for half of peak output."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -130,11 +131,52 @@
       "options": [
         "Përveç nëse këshilloheni ndryshe, vazhdoni monitorimin deri të premten.",
         "Fikini serverët menjëherë.",
-        "Nuk keni nevojë të monitoroni deri të premten."
+        "Nuk keni nevojë të monitoroni deri të premten.",
+        "Saktësia nuk luan asnjë rol."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Unless advised otherwise' = elipsë elegante për udhëzime pune."
+    },
+    {
+      "id": "c1-u04-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Do you have the receipt? If so, upload a photo.",
+      "options": [
+        "Analistët preferuan zgjerimin e autostradës (alternativën e dytë).",
+        "A e ke faturën? Nëse po, ngarko një foto.",
+        "Përveç nëse këshilloheni ndryshe, vazhdoni monitorimin deri të premten.",
+        "sipas pretendimeve (të paverifikuara ende)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Do you have the receipt? If so, upload a photo.\" do të thotë \"A e ke faturën? Nëse po, ngarko një foto.\". Në udhëzime teknike, formularë dhe emaile pune.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c1-u04-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Përveç nëse thuhet ndryshe, takimi mbetet në Sallën 4.\"",
+      "tokens": [
+        "Unless",
+        "stated",
+        "otherwise",
+        "the",
+        "meeting",
+        "stays",
+        "in",
+        "Room",
+        "4"
+      ],
+      "acceptedEn": [
+        "Unless stated otherwise, the meeting stays in Room 4."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Unless stated otherwise, the meeting stays in Room 4.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

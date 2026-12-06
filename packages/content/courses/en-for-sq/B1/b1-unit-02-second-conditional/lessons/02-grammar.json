@@ -116,7 +116,8 @@
       "options": [
         "If she would know English, she got the job.",
         "If she knew English, she would get the job.",
-        "If she knows English, she would get the job."
+        "If she knows English, she would get the job.",
+        "If she knew English, she will get the job."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -198,6 +199,46 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'If I were you, I would wait.'"
+    },
+    {
+      "id": "b1-u02-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "If I am you, I wouldn't worry.",
+        "If I will were you, I wouldn't worry.",
+        "If I were you, I wouldn't worry.",
+        "If I will will were you, I wouldn't worry."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për këshillat imagjinare thuhet 'If I were you' (jo 'If I am you'). Forma e saktë: \"If I were you, I wouldn't worry.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u02-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Po të isha në vendin tënd, do ta kontrolloja dy herë kontratën më parë.\"",
+      "tokens": [
+        "If",
+        "I",
+        "were",
+        "you",
+        "I",
+        "would",
+        "double-check",
+        "the",
+        "contract",
+        "first"
+      ],
+      "acceptedEn": [
+        "If I were you, I would double-check the contract first."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"If I were you, I would double-check the contract first.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

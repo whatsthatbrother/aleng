@@ -175,7 +175,8 @@
       "options": [
         "Të jetosh pranë qendrës është më praktike.",
         "Qendra është shumë e shtrenjtë.",
-        "Preferoj të banoj në fshat."
+        "Preferoj të banoj në fshat.",
+        "Sipas mendimit tim, ai artikull ia vlen vërtet të lexohet."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -211,6 +212,42 @@
         "ALB_ADJ_POSITION"
       ],
       "explanationSq": "Mbiemrat e shkurtër marrin '-er' (jo 'more cheap')."
+    },
+    {
+      "id": "a2-u04-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Të marrësh autobusin është më lirë sesa të marrësh taksi.\"):",
+      "sentenceWithBlank": "Taking the bus is ____ than taking a taxi.",
+      "accepted": [
+        "cheaper"
+      ],
+      "explanationSq": "\"cheaper\" do të thotë \"më i lirë (nga 'cheap')\". Shembull: \"Taking the bus is cheaper than taking a taxi.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a2-u04-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kjo karrige është më e rehatshme se ajo prej druri.\"",
+      "tokens": [
+        "This",
+        "chair",
+        "is",
+        "more",
+        "comfortable",
+        "than",
+        "the",
+        "wooden",
+        "one"
+      ],
+      "acceptedEn": [
+        "This chair is more comfortable than the wooden one."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"This chair is more comfortable than the wooden one.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

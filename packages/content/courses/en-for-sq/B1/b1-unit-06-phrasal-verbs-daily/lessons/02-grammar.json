@@ -128,7 +128,8 @@
       "options": [
         "I couldn't figure out it.",
         "I couldn't figure it out.",
-        "I couldn't it figure out."
+        "I couldn't it figure out.",
+        "Despite the high rent, they took the flat."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -207,6 +208,48 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Don't put it off!'"
+    },
+    {
+      "id": "b1-u06-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Who will look the kids after?",
+        "Who will look after the kids? (incorrect form)",
+        "Who will look after the kids?",
+        "That mustn't be Anna!"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Look after' është e pandashme: fjalët nuk ndahen. Forma e saktë: \"Who will look after the kids?\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "b1-u06-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Na mbaroi qumështi, kështu që duhet të marr pak.\"",
+      "tokens": [
+        "We",
+        "ran",
+        "out",
+        "of",
+        "milk",
+        "so",
+        "I",
+        "need",
+        "to",
+        "pick",
+        "some",
+        "up"
+      ],
+      "acceptedEn": [
+        "We ran out of milk, so I need to pick some up."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"We ran out of milk, so I need to pick some up.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

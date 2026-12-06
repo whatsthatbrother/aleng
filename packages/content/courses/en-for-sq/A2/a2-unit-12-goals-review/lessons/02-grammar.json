@@ -131,7 +131,8 @@
       "options": [
         "The woman which works here speaks four languages.",
         "The woman who works here speaks four languages.",
-        "The woman where works here speaks four languages."
+        "The woman where works here speaks four languages.",
+        "harroj (e shkuara: forgot)"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -212,6 +213,48 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Për sende përdorim 'which / that'."
+    },
+    {
+      "id": "a2-u12-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Now I use to study every morning.",
+        "Now I usually study every morning. (incorrect form)",
+        "Now I usually study every morning.",
+        "I saw him yesterday."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Used to' është vetëm për të kaluarën; për zakonet e sotme përdoret 'usually'. Forma e saktë: \"Now I usually study every morning.\".",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u12-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Kolegu që më trajnoi më tregoi zyrën ku punoj.\"",
+      "tokens": [
+        "The",
+        "colleague",
+        "who",
+        "trained",
+        "me",
+        "showed",
+        "me",
+        "the",
+        "office",
+        "where",
+        "I",
+        "work"
+      ],
+      "acceptedEn": [
+        "The colleague who trained me showed me the office where I work."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"The colleague who trained me showed me the office where I work.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

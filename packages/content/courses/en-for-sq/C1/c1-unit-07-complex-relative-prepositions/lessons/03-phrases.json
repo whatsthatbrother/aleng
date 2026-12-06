@@ -56,7 +56,8 @@
       "options": [
         "under which",
         "over which",
-        "at whom"
+        "at whom",
+        "the latter"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -132,11 +133,52 @@
       "options": [
         "Komiteti përgëzoi të dhjetë finalistët, gjysma e të cilëve vinin nga shkolla publike.",
         "Vetëm gjysma e finalistëve morën çmim.",
-        "Asnjë finalist nuk vinte nga shkollat publike."
+        "Asnjë finalist nuk vinte nga shkollat publike.",
+        "trembës / frikësues nga vështirësia e madhe"
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Half of whom' lidhet me 'finalists'."
+    },
+    {
+      "id": "c1-u07-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "The extent to which habits stick depends on consistency.",
+      "options": [
+        "Ato kursime kostosh duken në rastin më të mirë të përkohshme.",
+        "Shkalla në të cilën nguliten zakonet varet nga vazhdueshmëria.",
+        "Siguria te aplikacioni i vjetër është shembullore.",
+        "kujdestari e përgjegjshme dhe menaxhim afatgjatë i burimeve"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"The extent to which habits stick depends on consistency.\" do të thotë \"Shkalla në të cilën nguliten zakonet varet nga vazhdueshmëria.\". Në ese analitike, prezantime dhe pyetje diskutimi.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c1-u07-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Ajo ishte pika e saktë ku bisedimet ngecën.\"",
+      "tokens": [
+        "That",
+        "was",
+        "the",
+        "exact",
+        "point",
+        "at",
+        "which",
+        "talks",
+        "stalled"
+      ],
+      "acceptedEn": [
+        "That was the exact point at which talks stalled."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"That was the exact point at which talks stalled.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

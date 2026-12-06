@@ -119,7 +119,8 @@
       "options": [
         "We was sleeping when the phone rang.",
         "We were sleeping when the phone rang.",
-        "We were sleep when the phone was ring."
+        "We were sleep when the phone was ring.",
+        "It depends on the price."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -201,6 +202,46 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Mos harro nyjën 'a' para 'book'."
+    },
+    {
+      "id": "a2-u07-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "I was walk when it rained.",
+        "I were walking when it started to rain.",
+        "I was walking when it started to rain.",
+        "I must taking my prescription."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'was/were' folja kryesore duhet të marrë '-ing'. Forma e saktë: \"I was walking when it started to rain.\".",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a2-u07-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ata po shikonin ndeshjen kur ikën dritat.\"",
+      "tokens": [
+        "They",
+        "were",
+        "watching",
+        "the",
+        "match",
+        "when",
+        "the",
+        "power",
+        "went",
+        "out"
+      ],
+      "acceptedEn": [
+        "They were watching the match when the power went out."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"They were watching the match when the power went out.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

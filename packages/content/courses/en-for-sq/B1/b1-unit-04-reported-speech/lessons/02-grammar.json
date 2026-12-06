@@ -123,7 +123,8 @@
       "options": [
         "He asked me where did I live.",
         "He asked me where I lived.",
-        "He told where I live."
+        "He told where I live.",
+        "kompromis / zgjidhje e mesme (kujdes: jo veç 'turpërim'!)"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -205,6 +206,49 @@
         "ALB_SAY_TELL"
       ],
       "explanationSq": "'She said (that) she was tired.'"
+    },
+    {
+      "id": "b1-u04-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "She asked me where did I work.",
+        "She asked me where I worked. (incorrect form)",
+        "She asked me where I worked.",
+        "Sikur të kisha mundësinë, do të investoja në një kafene të vogël."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Në pyetjet e zhdrejta nuk përdoret 'do/did' dhe kryefjala del para foljes. Forma e saktë: \"She asked me where I worked.\".",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "b1-u04-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Recepsionistja pyeti nga vinim dhe sa gjatë po qëndronim.\"",
+      "tokens": [
+        "The",
+        "receptionist",
+        "asked",
+        "where",
+        "we",
+        "came",
+        "from",
+        "and",
+        "how",
+        "long",
+        "we",
+        "were",
+        "staying"
+      ],
+      "acceptedEn": [
+        "The receptionist asked where we came from and how long we were staying."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"The receptionist asked where we came from and how long we were staying.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -149,7 +149,8 @@
       "options": [
         "invest on",
         "invest in",
-        "invest at"
+        "invest at",
+        "invest for"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -194,7 +195,8 @@
       "options": [
         "Sikur të kisha mundësinë, do të investoja në një kafene të vogël.",
         "Kam blerë një kafene javën e kaluar.",
-        "Nuk më pëlqen të marr rreziqe."
+        "Nuk më pëlqen të marr rreziqe.",
+        "kohët e fundit / së fundmi"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -231,6 +233,44 @@
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "'It was a big challenge.'"
+    },
+    {
+      "id": "b1-u02-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Imagjino të jetosh në një shtëpi të qetë buzë liqenit.\"):",
+      "sentenceWithBlank": "____ living in a quiet house by the lake.",
+      "accepted": [
+        "Imagine",
+        "imagine"
+      ],
+      "explanationSq": "\"Imagine\" do të thotë \"imagjinoj / mendoj\". Shembull: \"Imagine living in a quiet house by the lake.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u02-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Sikur të kisha mundësinë, do të mësoja edhe italisht.\"",
+      "tokens": [
+        "If",
+        "I",
+        "had",
+        "the",
+        "opportunity",
+        "I",
+        "would",
+        "learn",
+        "Italian",
+        "too"
+      ],
+      "acceptedEn": [
+        "If I had the opportunity, I would learn Italian too."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"If I had the opportunity, I would learn Italian too.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

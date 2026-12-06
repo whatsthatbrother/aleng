@@ -124,7 +124,8 @@
       "options": [
         "Tirana is bigger from Durrës.",
         "Tirana is more big than Durrës.",
-        "Tirana is bigger than Durrës."
+        "Tirana is bigger than Durrës.",
+        "Tirana are bigger than Durrës."
       ],
       "correctIndex": 2,
       "errorTags": [
@@ -209,6 +210,45 @@
         "ALB_PREPOSITION"
       ],
       "explanationSq": "'Fast → faster than'."
+    },
+    {
+      "id": "a2-u04-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "This bag is more cheaper.",
+        "This bag are cheaper.",
+        "This bag is cheaper.",
+        "My flight was delayed."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Mos përdor 'more' bashkë me mbaresën '-er'. Forma e saktë: \"This bag is cheaper.\".",
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ]
+    },
+    {
+      "id": "a2-u04-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ajo kafene shërben ekspresin më të mirë në qytet.\"",
+      "tokens": [
+        "That",
+        "café",
+        "serves",
+        "the",
+        "best",
+        "espresso",
+        "in",
+        "the",
+        "city"
+      ],
+      "acceptedEn": [
+        "That café serves the best espresso in the city."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"That café serves the best espresso in the city.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -56,7 +56,8 @@
       "options": [
         "In the nick of time",
         "It turned out that...",
-        "Easier said than done"
+        "Easier said than done",
+        "He mustn't be tired—he slept 11 hours!"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Doli se takimi ishte shtyrë për të premten.",
         "Mbërritëm në sekondën e fundit.",
-        "Askush nuk e kuptoi arsyen."
+        "Askush nuk e kuptoi arsyen.",
+        "Flitet se po hapet një degë e re."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -139,6 +141,41 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'By the time + Past Simple, Past Perfect'."
+    },
+    {
+      "id": "b1-u03-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "By the time we arrived...",
+      "options": [
+        "Ajo po punon orë shtesë nesër.",
+        "Derisa mbërritëm ne (tashmë kishte ndodhur)...",
+        "Ajo ka lexuar njëzet faqe deri tani sot.",
+        "Sikur të isha në vendin tënd..."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"By the time we arrived...\" do të thotë \"Derisa mbërritëm ne (tashmë kishte ndodhur)...\". Shprehja kyçe që lidh Past Simple me Past Perfect.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b1-u03-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Pa e kuptuar fare / Sa hap e mbyll sytë...\"",
+      "tokens": [
+        "Before",
+        "I",
+        "knew",
+        "it"
+      ],
+      "acceptedEn": [
+        "Before I knew it..."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Before I knew it...\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

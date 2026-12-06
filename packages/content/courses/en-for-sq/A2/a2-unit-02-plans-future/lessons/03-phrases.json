@@ -56,7 +56,8 @@
       "options": [
         "Count me in!",
         "It slipped my mind.",
-        "Long story short."
+        "Long story short.",
+        "Count me for!"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Mezi po e pres fundjavën.",
         "Fundjava shkoi shumë shpejt.",
-        "Më doli nga mendja fundjava."
+        "Më doli nga mendja fundjava.",
+        "Me shumë kënaqësi do të vij."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -136,6 +138,40 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Let's play it by ear' është idiomë shumë e përdorur."
+    },
+    {
+      "id": "a2-u02-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "I'm looking forward to it.",
+      "options": [
+        "I agree with you.",
+        "Mezi po e pres!",
+        "The woman which works here speaks four languages.",
+        "harroj (e shkuara: forgot)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"I'm looking forward to it.\" do të thotë \"Mezi po e pres!\". Përdoret si në mesazhe pune ashtu edhe me miq kur diçka e bukur po afrohet.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u02-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Më llogarit edhe mua! / Jam brenda!\"",
+      "tokens": [
+        "Count",
+        "me",
+        "in"
+      ],
+      "acceptedEn": [
+        "Count me in!"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Count me in!\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

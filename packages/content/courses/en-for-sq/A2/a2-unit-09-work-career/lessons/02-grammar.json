@@ -119,7 +119,8 @@
       "options": [
         "I finished to write the report.",
         "I finished writing the report.",
-        "I enjoy to write reports."
+        "I enjoy to write reports.",
+        "You were talking on the phone."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -202,6 +203,47 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Enjoy + working'."
+    },
+    {
+      "id": "a2-u09-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "She is good at speak English.",
+        "She are good at speaking English.",
+        "She is good at speaking English.",
+        "Jo aq keq sa mendoja."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas parafjalës 'at' (dhe 'in, for, about') folja merr '-ing'. Forma e saktë: \"She is good at speaking English.\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a2-u09-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Mbarova së shkruari CV-në time dhe vendosa ta dërgoj sot.\"",
+      "tokens": [
+        "I",
+        "finished",
+        "writing",
+        "my",
+        "CV",
+        "and",
+        "decided",
+        "to",
+        "send",
+        "it",
+        "today"
+      ],
+      "acceptedEn": [
+        "I finished writing my CV and decided to send it today."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"I finished writing my CV and decided to send it today.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

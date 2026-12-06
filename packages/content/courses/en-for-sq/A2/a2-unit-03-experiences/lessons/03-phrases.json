@@ -56,7 +56,8 @@
       "options": [
         "Not yet.",
         "So far, so good.",
-        "What happened?"
+        "What happened?",
+        "I must taking my prescription."
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Ende nuk e ka mbaruar librin.",
         "E mbaroi librin dje.",
-        "Nuk do ta lexojë kurrë."
+        "Nuk do ta lexojë kurrë.",
+        "Kërkoj falje për vonesën."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -136,6 +138,41 @@
         "ALB_PRESENT_PERFECT"
       ],
       "explanationSq": "Pyetje klasike përvojash në Present Perfect."
+    },
+    {
+      "id": "a2-u03-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Have you ever tried it?",
+      "options": [
+        "Orari im është i ngarkuar nesër në mëngjes.",
+        "A e ke provuar ndonjëherë?",
+        "Fundjava shkoi shumë shpejt.",
+        "ende / akoma (në fund të pyetjes/mohimit)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Have you ever tried it?\" do të thotë \"A e ke provuar ndonjëherë?\". Pyetje miqësore për ushqim, sport ose eksperiencë të re.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u03-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Deri tani, gjithçka mirë.\"",
+      "tokens": [
+        "So",
+        "far",
+        "so",
+        "good"
+      ],
+      "acceptedEn": [
+        "So far, so good."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"So far, so good.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

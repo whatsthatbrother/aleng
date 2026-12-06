@@ -139,6 +139,42 @@
       ],
       "explanationSq": "'Right over there' = mu atje.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u05-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Make yourself at home!",
+      "options": [
+        "Është ngrohtë dhe me diell në korrik.",
+        "Ndjehu si në shtëpinë tënde!",
+        "Është acar (shumë ftohtë) jashtë!",
+        "Punoj në një zyrë të madhe."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Make yourself at home!\" do të thotë \"Ndjehu si në shtëpinë tënde!\". Mikpritja klasike kur të vjen dikush për vizitë.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u05-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Jam në shtëpi tani.\"",
+      "tokens": [
+        "I'm",
+        "at",
+        "home",
+        "right",
+        "now"
+      ],
+      "acceptedEn": [
+        "I'm at home right now."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"I'm at home right now.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

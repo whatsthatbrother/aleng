@@ -130,7 +130,8 @@
       "options": [
         "resilient",
         "transparent",
-        "tentative"
+        "tentative",
+        "decisive"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Ndërtimi i një qyteti të qëndrueshëm e të fortë kërkon qeverisje vendore transparente.",
         "Qytetet nuk kanë nevojë për qeverisje vendore.",
-        "Transparenca pengon zhvillimin e qyteteve."
+        "Transparenca pengon zhvillimin e qyteteve.",
+        "Po mos të kishte qenë për atë bursë, ajo nuk do të jetonte në Vjenë sot."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -212,6 +214,41 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Mos harro nyjën 'the' para 'impact' kur është konkret!"
+    },
+    {
+      "id": "b2-u12-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Qytetet kanë nevojë për sisteme transporti të zbatueshme ekonomikisht.\"):",
+      "sentenceWithBlank": "Cities need economically ____ transit systems to reduce congestion.",
+      "accepted": [
+        "viable"
+      ],
+      "explanationSq": "\"viable\" do të thotë \"i realizueshëm / i zbatueshëm afatgjatë\". Shembull: \"Cities need economically viable transit systems to reduce congestion.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u12-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Komunitetet vendase u treguan jashtëzakonisht të forta gjatë tranzicionit.\"",
+      "tokens": [
+        "Local",
+        "communities",
+        "proved",
+        "remarkably",
+        "resilient",
+        "during",
+        "the",
+        "transition"
+      ],
+      "acceptedEn": [
+        "Local communities proved remarkably resilient during the transition."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Local communities proved remarkably resilient during the transition.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

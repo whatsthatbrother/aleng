@@ -122,7 +122,8 @@
       "options": [
         "No sooner had he signed the lease than the rent dropped.",
         "No sooner had he signed the lease when the rent dropped.",
-        "No sooner he had signed the lease than the rent dropped."
+        "No sooner he had signed the lease than the rent dropped.",
+        "No sooner had he signed the lease from the rent dropped."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -207,6 +208,47 @@
         "ALB_DO_SUPPORT"
       ],
       "explanationSq": "'At no point + did + kryefjalë + folje bazë'."
+    },
+    {
+      "id": "c1-u01-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Little we suspected that the policy would change overnight.",
+        "Little did we suspect that the policy will change overnight.",
+        "Little did we suspect that the policy would change overnight.",
+        "In hindsight, the outcome wasn't a foregone conclusion."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'Little' në fillim me kuptim mohues ('aspak'), duhet përmbysja me 'did + suspect'. Forma e saktë: \"Little did we suspect that the policy would change overnight.\".",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "c1-u01-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Aspak nuk e kuptuam se sa shpejt do të rritej qyteti bregdetar.\"",
+      "tokens": [
+        "Little",
+        "did",
+        "we",
+        "realize",
+        "how",
+        "quickly",
+        "the",
+        "coastal",
+        "town",
+        "would",
+        "grow"
+      ],
+      "acceptedEn": [
+        "Little did we realize how quickly the coastal town would grow."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Little did we realize how quickly the coastal town would grow.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

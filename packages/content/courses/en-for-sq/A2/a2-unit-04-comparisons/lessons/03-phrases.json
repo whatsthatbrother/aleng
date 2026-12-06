@@ -56,7 +56,8 @@
       "options": [
         "depends from",
         "depends on",
-        "depends to"
+        "depends to",
+        "depends at"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -101,7 +102,8 @@
       "options": [
         "Sa më shpejt ta mbarojmë, aq më mirë.",
         "Varet nga moti.",
-        "Është shumë vonë tani."
+        "Është shumë vonë tani.",
+        "Jam përgjegjës / në krye të projektit."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -140,6 +142,41 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'By far' vendoset para 'the best'."
+    },
+    {
+      "id": "a2-u04-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "It depends on the price.",
+      "options": [
+        "ndonjëherë (në pyetje)",
+        "Varet nga çmimi.",
+        "Varet nga moti.",
+        "reply me"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"It depends on the price.\" do të thotë \"Varet nga çmimi.\". Pas 'depend' përdoret gjithmonë parafjala 'on' (jo 'from').",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u04-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Sa më shpejt, aq më mirë.\"",
+      "tokens": [
+        "The",
+        "sooner",
+        "the",
+        "better"
+      ],
+      "acceptedEn": [
+        "The sooner, the better."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"The sooner, the better.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -56,7 +56,8 @@
       "options": [
         "I look forward to hearing from you.",
         "I look forward to hear from you.",
-        "I suggest to hear from you."
+        "I suggest to hear from you.",
+        "When I got home, my parents had gone out."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -101,7 +102,8 @@
       "options": [
         "Nuk ka kuptim të debatojmë për një vonesë të vogël.",
         "Ia vlen të presim dy orë të tjera.",
-        "Ai pranoi se kishte gabuar."
+        "Ai pranoi se kishte gabuar.",
+        "Nuk ka asnjë dyshim për shifrat."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -139,6 +141,46 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Couldn't help + -ing'."
+    },
+    {
+      "id": "b1-u09-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "It's definitely worth trying.",
+      "options": [
+        "Aty ndodhet selia qendrore e kompanisë.",
+        "Ia vlen patjetër ta provosh.",
+        "Meqë ra fjala, nuk kam qenë kurrë atje.",
+        "kam mundësi financiare / kohore (të blej a bëj diçka)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"It's definitely worth trying.\" do të thotë \"Ia vlen patjetër ta provosh.\". Pas 'worth' vjen gjithmonë folja me '-ing' ('worth seeing', 'worth reading').",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b1-u09-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Nuk mund të mos buzëqesh kur e dëgjoj atë këngë.\"",
+      "tokens": [
+        "I",
+        "can't",
+        "help",
+        "smiling",
+        "when",
+        "I",
+        "hear",
+        "that",
+        "song"
+      ],
+      "acceptedEn": [
+        "I can't help smiling when I hear that song."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"I can't help smiling when I hear that song.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -140,6 +140,41 @@
       ],
       "explanationSq": "'This is my mother' = Kjo është nëna ime.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u02-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "This is my brother, Besnik.",
+      "options": [
+        "Ata nuk janë nga Londra.",
+        "Ky është vëllai im, Besniku.",
+        "Kur hyn në një intervistë pune",
+        "Prindërit e mi jetojnë në Kosovë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"This is my brother, Besnik.\" do të thotë \"Ky është vëllai im, Besniku.\". Mënyra më natyrale për të prezantuar dikë në grup.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u02-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Sa vjeç je?\"",
+      "tokens": [
+        "How",
+        "old",
+        "are",
+        "you"
+      ],
+      "acceptedEn": [
+        "How old are you?"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"How old are you?\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -149,7 +149,8 @@
       "options": [
         "Jam 100% i sigurt",
         "Nuk kam asnjë ide / s'e di fare",
-        "Kam një shpjegim të qartë"
+        "Kam një shpjegim të qartë",
+        "Të dyja ekipet arritën një kompromis të drejtë për afatin."
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -192,7 +193,8 @@
       "options": [
         "Duhet të ketë një shpjegim logjik për këtë vonesë.",
         "Është e pamundur të shpjegohet.",
-        "Nuk jam i sigurt ku shkuan."
+        "Nuk jam i sigurt ku shkuan.",
+        "stil jetese / mënyrë jetese"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -228,6 +230,43 @@
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Kryefjala 'It' është e detyrueshme."
+    },
+    {
+      "id": "b1-u05-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Jam i sigurt që e kyçëm derën kryesore.\"):",
+      "sentenceWithBlank": "I am ____ that we locked the front door.",
+      "accepted": [
+        "certain"
+      ],
+      "explanationSq": "\"certain\" do të thotë \"i sigurt (100%)\". Shembull: \"I am certain that we locked the front door.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u05-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Është e dukshme që ajo u ushtrua shumë para fjalimit.\"",
+      "tokens": [
+        "It's",
+        "obvious",
+        "that",
+        "she",
+        "practiced",
+        "a",
+        "lot",
+        "before",
+        "the",
+        "talk"
+      ],
+      "acceptedEn": [
+        "It's obvious that she practiced a lot before the talk."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"It's obvious that she practiced a lot before the talk.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

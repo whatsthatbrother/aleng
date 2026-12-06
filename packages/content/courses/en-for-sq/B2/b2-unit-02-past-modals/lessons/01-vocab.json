@@ -149,7 +149,8 @@
       "options": [
         "many evidences",
         "an evidence",
-        "clear evidence (e panumërueshme, pa -s)"
+        "clear evidence (e panumërueshme, pa -s)",
+        "i përmbledhur dhe i qartë (pa fjalë të tepërta)"
       ],
       "correctIndex": 2,
       "errorTags": [
@@ -194,7 +195,8 @@
       "options": [
         "Ata duhet ta kenë anashkaluar atë klauzolë të vogël në faqen katër.",
         "Ata i kontrolluan të gjitha provat me kujdes.",
-        "Shpjegimi nuk ishte i besueshëm."
+        "Shpjegimi nuk ishte i besueshëm.",
+        "Nuk e kemi përjashtuar hapjen e një grupi dimëror nëse kërkesa mbetet e fortë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -232,6 +234,54 @@
         "ALB_DOUBLE_NEGATION"
       ],
       "explanationSq": "'No clear evidence' me foljen 'is'."
+    },
+    {
+      "id": "b2-u02-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ata duhet ta kenë anashkaluar një klauzolë të rëndësishme në kontratë.\"",
+      "tokens": [
+        "They",
+        "must",
+        "have",
+        "overlooked",
+        "an",
+        "important",
+        "clause",
+        "in",
+        "the",
+        "contract"
+      ],
+      "acceptedEn": [
+        "They must have overlooked an important clause in the contract."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"They must have overlooked an important clause in the contract.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u02-l01-vocab-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Nuk duhej ta kisha marrë si të mirëqenë se zyra rrinte hapur pas orës pesë.\"",
+      "tokens": [
+        "I",
+        "shouldn't",
+        "have",
+        "assumed",
+        "the",
+        "office",
+        "stayed",
+        "open",
+        "after",
+        "five"
+      ],
+      "acceptedEn": [
+        "I shouldn't have assumed the office stayed open after five."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"I shouldn't have assumed the office stayed open after five.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

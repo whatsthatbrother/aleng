@@ -149,7 +149,8 @@
       "options": [
         "reliable",
         "talented",
-        "landmark"
+        "landmark",
+        "productivity"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -192,7 +193,8 @@
       "options": [
         "Ai është kolegu, këshilla e të cilit na shpëtoi gjithë prezantimin.",
         "Aty ndodhet selia qendrore e kompanisë.",
-        "Fqinji ynë ka një dyqan të vogël."
+        "Fqinji ynë ka një dyqan të vogël.",
+        "kujdesem për (dikë / kafshë / bimë)"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -229,6 +231,42 @@
         "ALB_GENDER_PRONOUN"
       ],
       "explanationSq": "'I besueshëm' (në sjellje/punë) = 'reliable'."
+    },
+    {
+      "id": "b1-u08-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Ajo është kolegia që organizoi punëtorinë.\"):",
+      "sentenceWithBlank": "She is the ____ who organized the workshop.",
+      "accepted": [
+        "colleague"
+      ],
+      "explanationSq": "\"colleague\" do të thotë \"koleg / kolege pune\". Shembull: \"She is the colleague who organized the workshop.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u08-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Fqinji ynë, qeni i të cilit leh çdo mëngjes, u shpërngul.\"",
+      "tokens": [
+        "Our",
+        "neighbor",
+        "whose",
+        "dog",
+        "barks",
+        "every",
+        "morning",
+        "moved",
+        "away"
+      ],
+      "acceptedEn": [
+        "Our neighbor, whose dog barks every morning, moved away."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Our neighbor, whose dog barks every morning, moved away.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

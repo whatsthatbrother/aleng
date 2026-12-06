@@ -123,7 +123,8 @@
       "options": [
         "Seldom have local schools seen such strong parent engagement.",
         "Seldom local schools have seen such strong parent engagement.",
-        "Seldom did local schools saw such engagement."
+        "Seldom did local schools saw such engagement.",
+        "It takes practice, but you'll get the hang of it."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -210,6 +211,45 @@
         "ALB_GENDER_PRONOUN"
       ],
       "explanationSq": "Modal i së shkuarës për deduksion logjik: 'must have + V3'."
+    },
+    {
+      "id": "b2-u12-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Having finished the audit, the results were published.",
+        "Having finished the audit, the team published the results. (incorrect form)",
+        "Having finished the audit, the team published the results.",
+        "It's a blessing in disguise."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kryefjala pas presjes duhet të jetë ekipi që përfundoi auditin, jo 'the results'! Forma e saktë: \"Having finished the audit, the team published the results.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u12-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Pasi shqyrtoi të gjitha propozimet, komisioni zgjodhi dy finalistë.\"",
+      "tokens": [
+        "Having",
+        "examined",
+        "all",
+        "proposals",
+        "the",
+        "committee",
+        "selected",
+        "two",
+        "finalists"
+      ],
+      "acceptedEn": [
+        "Having examined all proposals, the committee selected two finalists."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Having examined all proposals, the committee selected two finalists.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

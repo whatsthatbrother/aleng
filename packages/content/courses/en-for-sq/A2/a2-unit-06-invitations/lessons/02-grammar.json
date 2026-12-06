@@ -124,7 +124,8 @@
       "options": [
         "Please tell to Anna that we are waiting.",
         "Please tell Anna that we are waiting.",
-        "Please say Anna that we are waiting."
+        "Please say Anna that we are waiting.",
+        "Please tell Anna that we is waiting."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -207,6 +208,46 @@
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Pas 'might' vjen direkt folja bazë pa 'to'."
+    },
+    {
+      "id": "a2-u06-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Tell to him about the party.",
+        "Tell him about the party. (incorrect form)",
+        "Tell him about the party.",
+        "I see him since 2020."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Tell' ndiqet menjëherë nga personi pa parafjalën 'to'. Forma e saktë: \"Tell him about the party.\".",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ]
+    },
+    {
+      "id": "a2-u06-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"A do të doje të darkoje me ne të premten?\"",
+      "tokens": [
+        "Would",
+        "you",
+        "like",
+        "to",
+        "grab",
+        "dinner",
+        "with",
+        "us",
+        "on",
+        "Friday"
+      ],
+      "acceptedEn": [
+        "Would you like to grab dinner with us on Friday?"
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Would you like to grab dinner with us on Friday?\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

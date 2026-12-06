@@ -220,6 +220,39 @@
       "errorTags": [
         "ALB_ADJ_POSITION"
       ]
+    },
+    {
+      "id": "a1-u10-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"E dua shumë punën time të re.\"):",
+      "sentenceWithBlank": "I love my new ____.",
+      "accepted": [
+        "job"
+      ],
+      "explanationSq": "\"job\" do të thotë \"punë (vend pune)\". Shembull: \"I love my new job.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Tezja ime është mësuese e anglishtes.\"",
+      "tokens": [
+        "My",
+        "aunt",
+        "is",
+        "an",
+        "English",
+        "teacher"
+      ],
+      "acceptedEn": [
+        "My aunt is an English teacher."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"My aunt is an English teacher.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

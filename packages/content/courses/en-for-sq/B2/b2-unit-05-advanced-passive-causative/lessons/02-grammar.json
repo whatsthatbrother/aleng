@@ -118,7 +118,8 @@
       "options": [
         "I had checked my teeth yesterday.",
         "I had my teeth checked yesterday.",
-        "I checked my teeth myself at the dentist."
+        "I checked my teeth myself at the dentist.",
+        "Had it not been for your advice..."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -199,6 +200,46 @@
       "hintSq": "Përdor 'got + my watch + fixed/repaired'.",
       "errorTags": [],
       "explanationSq": "'Get something fixed' përdoret shpesh në të folur."
+    },
+    {
+      "id": "b2-u05-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Is believed that prices will stay stable.",
+        "It are believed that prices will stay stable.",
+        "It is believed that prices will stay stable.",
+        "It was a blessing in disguise."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Mos e lë kryefjalën jopersonale 'It' jashtë ('It is believed...'). Forma e saktë: \"It is believed that prices will stay stable.\".",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "b2-u05-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Besohet gjerësisht se gjumi i hershëm përmirëson kujtesën.\"",
+      "tokens": [
+        "It",
+        "is",
+        "widely",
+        "believed",
+        "that",
+        "early",
+        "sleep",
+        "improves",
+        "memory",
+        "recall"
+      ],
+      "acceptedEn": [
+        "It is widely believed that early sleep improves memory recall."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"It is widely believed that early sleep improves memory recall.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

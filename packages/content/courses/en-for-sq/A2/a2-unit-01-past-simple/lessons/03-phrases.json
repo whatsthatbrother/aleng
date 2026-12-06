@@ -56,7 +56,8 @@
       "options": [
         "It stayed in my hand.",
         "It completely slipped my mind.",
-        "My mind went away."
+        "My mind went away.",
+        "apply to a job"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -101,7 +102,8 @@
       "options": [
         "Për ta prerë shkurt, u kthyem vonë në shtëpi.",
         "Historia ishte e shkurtër dhe e bukur.",
-        "Para disa ditësh u kthyem herët."
+        "Para disa ditësh u kthyem herët.",
+        "Fluturimi u vonua dy orë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -141,6 +143,42 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Me 'What' si kryefjalë nuk përdorim 'did': 'What happened?'"
+    },
+    {
+      "id": "a2-u01-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "What happened?",
+      "options": [
+        "i zbrazët",
+        "Çfarë ndodhi?",
+        "i shëndetshëm",
+        "Provoje një herë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"What happened?\" do të thotë \"Çfarë ndodhi?\". Përdoret menjëherë kur pyet për një ngjarje ose problem që ka ndodhur.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u01-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Më doli krejtësisht nga mendja.\"",
+      "tokens": [
+        "It",
+        "completely",
+        "slipped",
+        "my",
+        "mind"
+      ],
+      "acceptedEn": [
+        "It completely slipped my mind."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"It completely slipped my mind.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

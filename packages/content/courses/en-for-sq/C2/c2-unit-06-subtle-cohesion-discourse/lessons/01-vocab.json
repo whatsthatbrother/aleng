@@ -130,7 +130,8 @@
       "options": [
         "salient",
         "ubiquitous",
-        "culpable"
+        "culpable",
+        "connotation"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Për ta thyer inercinë institucionale, transparenca shpesh shërben si katalizator.",
         "Inercia institucionale e ndihmon transparencën.",
-        "Transparenca nuk sjell asnjë ndryshim."
+        "Transparenca nuk sjell asnjë ndryshim.",
+        "Drejtimi kursimtar hedh poshtë shpenzimet fëminore pa u bërë dorështrënguar me stafin."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -208,6 +210,43 @@
       "hintSq": "'The (most) salient point of the report'.",
       "errorTags": [],
       "explanationSq": "'Salient point / fact'."
+    },
+    {
+      "id": "c2-u06-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Kjo situatë e ngatërruar fiskale i detyroi kryetarët t'i rishikojnë subvencionet.\"):",
+      "sentenceWithBlank": "This fiscal ____ forced mayors to rethink transit subsidies.",
+      "accepted": [
+        "predicament"
+      ],
+      "explanationSq": "\"predicament\" do të thotë \"situatë e vështirë e ngatërruar nga e cila dilet me mundim\". Shembull: \"This fiscal predicament forced mayors to rethink transit subsidies.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u06-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Një inerci e tillë institucionale buron më pak nga keqdashja sesa nga zakoni.\"",
+      "tokens": [
+        "Such",
+        "institutional",
+        "inertia",
+        "stems",
+        "less",
+        "from",
+        "malice",
+        "than",
+        "from",
+        "habit"
+      ],
+      "acceptedEn": [
+        "Such institutional inertia stems less from malice than from habit."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Such institutional inertia stems less from malice than from habit.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

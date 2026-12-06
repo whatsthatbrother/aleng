@@ -23,6 +23,7 @@ import {
   type WritingEvalResult,
 } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { createAdminSupabaseClient } from "@/lib/supabase/admin";
 
 export interface CompletePracticeResult {
   savedToCloud: boolean;
@@ -116,9 +117,22 @@ export async function completePracticeAction(
     };
   }
 
-  const { data: rpcData, error: rpcError } = await supabase.rpc(
+  const adminSupabase = createAdminSupabaseClient();
+  if (!adminSupabase) {
+    console.error("SUPABASE_SERVICE_ROLE_KEY is missing; record_practice_activity skipped");
+    return {
+      savedToCloud: false,
+      xpEarned: xp,
+      streakCurrent: 0,
+      accuracyPercent: scorePercent,
+      scorePercent,
+    };
+  }
+
+  const { data: rpcData, error: rpcError } = await adminSupabase.rpc(
     "record_practice_activity",
     {
+      p_user_id: userId,
       p_kind: input.kind,
       p_item_id: input.id,
       p_cefr: cefr,
@@ -233,9 +247,22 @@ export async function submitWritingAction(
     };
   }
 
-  const { data: rpcData, error: rpcError } = await supabase.rpc(
+  const adminSupabase = createAdminSupabaseClient();
+  if (!adminSupabase) {
+    console.error("SUPABASE_SERVICE_ROLE_KEY is missing; record_writing_submission skipped");
+    return {
+      savedToCloud: false,
+      xpEarned: prompt.xp,
+      streakCurrent: 0,
+      evaluation,
+      scorePercent,
+    };
+  }
+
+  const { data: rpcData, error: rpcError } = await adminSupabase.rpc(
     "record_writing_submission",
     {
+      p_user_id: userId,
       p_prompt_id: prompt.id,
       p_cefr: prompt.cefr,
       p_text: input.text,
@@ -327,9 +354,21 @@ export async function completeSpeakingScenarioAction(
     };
   }
 
-  const { data: rpcData, error: rpcError } = await supabase.rpc(
+  const adminSupabase = createAdminSupabaseClient();
+  if (!adminSupabase) {
+    console.error("SUPABASE_SERVICE_ROLE_KEY is missing; record_speaking_session skipped");
+    return {
+      savedToCloud: false,
+      xpEarned: scenario.xp,
+      streakCurrent: 0,
+      scorePercent,
+    };
+  }
+
+  const { data: rpcData, error: rpcError } = await adminSupabase.rpc(
     "record_speaking_session",
     {
+      p_user_id: userId,
       p_scenario_id: scenario.id,
       p_cefr: scenario.cefr,
       p_transcript: input.transcript,
@@ -402,9 +441,21 @@ export async function submitPlacementTestAction(
     };
   }
 
-  const { data: rpcData, error: rpcError } = await supabase.rpc(
+  const adminSupabase = createAdminSupabaseClient();
+  if (!adminSupabase) {
+    console.error("SUPABASE_SERVICE_ROLE_KEY is missing; submit_placement_attempt skipped");
+    return {
+      savedToCloud: false,
+      xpEarned: test.xp,
+      streakCurrent: 0,
+      diagnosis,
+    };
+  }
+
+  const { data: rpcData, error: rpcError } = await adminSupabase.rpc(
     "submit_placement_attempt",
     {
+      p_user_id: userId,
       p_test_id: test.id,
       p_estimated_cefr: diagnosis.estimatedCefr,
       p_per_skill_scores: diagnosis.perSkillScores,
@@ -437,35 +488,71 @@ export async function submitPlacementTestAction(
   };
 }
 
+const EXAM_RETAKE_COOLDOWN_MS = 15 * 60 * 1000;
+
 const submitFinalExamSchema = z.object({
   testId: z.string().min(1),
-  selectedOptions: z.record(z.string(), z.number().int().min(0).max(10)),
+  selectedOptions: z
+    .record(z.string(), z.number().int().min(0).max(10))
+    .optional()
+    .default({}),
+  selectedAnswersById: z.record(z.string(), z.string()).optional(),
   writingText: z.string().trim().min(1).max(10000),
 });
 
 export interface ExamReviewItem {
   id: string;
   pickedIndex?: number;
-  correctIndex: number;
+  pickedText?: string;
+  correctIndex?: number;
+  correctOptionText?: string;
   correct: boolean;
-  explanationSq: string;
+  explanationSq?: string;
 }
 
 export interface SubmitFinalExamResult extends CompletePracticeResult {
   result: FinalExamResult;
   writingEval: WritingEvalResult;
   reviewItems: ExamReviewItem[];
-  modelAnswerEn: string;
+  modelAnswerEn?: string;
   certificateId?: string;
+  cooldownUntilIso?: string;
 }
 
 export async function submitFinalExamAction(
-  raw: z.infer<typeof submitFinalExamSchema>
+  raw: z.input<typeof submitFinalExamSchema>
 ): Promise<SubmitFinalExamResult> {
   const input = submitFinalExamSchema.parse(raw);
   const exam = getFinalExam(input.testId);
   if (!exam) {
     throw new Error("Provimi final nuk u gjet.");
+  }
+
+  const { supabase, userId, fallbackName } = await getAuthenticatedUser();
+  if (!supabase || !userId) {
+    throw new Error("Duhet të jesh i kyçur për të dorëzuar provimin final.");
+  }
+
+  const { data: latestAttempts } = await supabase
+    .from("test_attempts")
+    .select("passed, created_at")
+    .eq("user_id", userId)
+    .eq("test_id", exam.id)
+    .order("created_at", { ascending: false })
+    .limit(1);
+
+  const lastAttempt = latestAttempts?.[0];
+  if (lastAttempt && !lastAttempt.passed) {
+    const elapsedMs = Date.now() - Date.parse(lastAttempt.created_at);
+    if (elapsedMs >= 0 && elapsedMs < EXAM_RETAKE_COOLDOWN_MS) {
+      const remainingMin = Math.max(
+        1,
+        Math.ceil((EXAM_RETAKE_COOLDOWN_MS - elapsedMs) / 60_000)
+      );
+      throw new Error(
+        `Duhet të presësh edhe ${remainingMin} minuta para tentativës tjetër.`
+      );
+    }
   }
 
   const writingEval = evaluateWritingSubmission({
@@ -474,34 +561,69 @@ export async function submitFinalExamAction(
     requiredKeywords: exam.writingTask.requiredKeywords.map((k) => k.word),
   });
 
-  const reviewItems: ExamReviewItem[] = exam.questions.map((q, idx) => {
-    const picked = input.selectedOptions[String(idx)];
-    const correct = picked === q.correctIndex;
-    return {
-      id: q.id,
-      pickedIndex: picked,
-      correctIndex: q.correctIndex,
-      correct,
-      explanationSq: q.explanationSq,
-    };
+  const evalRows = exam.questions.map((q, idx) => {
+    const expectedText = q.options[q.correctIndex] ?? "";
+    const pickedById = input.selectedAnswersById?.[q.id];
+    const pickedIdx =
+      pickedById !== undefined
+        ? q.options.indexOf(pickedById)
+        : input.selectedOptions[String(idx)];
+    const pickedText =
+      pickedById !== undefined
+        ? pickedById
+        : typeof pickedIdx === "number"
+          ? q.options[pickedIdx]
+          : undefined;
+    const correct =
+      pickedById !== undefined
+        ? pickedById === expectedText
+        : pickedIdx === q.correctIndex;
+
+    return { q, pickedIdx, pickedText, expectedText, correct };
   });
 
   const scored = scoreFinalExam({
     cefr: exam.cefr,
     passingScore: exam.passingScore,
-    objectiveAnswers: exam.questions.map((q, idx) => ({
-      skill: q.skill,
-      correct: reviewItems[idx]!.correct,
+    objectiveAnswers: evalRows.map((row) => ({
+      skill: row.q.skill,
+      correct: row.correct,
     })),
     writingScore: writingEval.score,
   });
+
+  // Hide answer key and model essay on failed attempts to prevent attempt #2 memorization gaming
+  const reviewItems: ExamReviewItem[] = evalRows.map((row) => ({
+    id: row.q.id,
+    pickedIndex:
+      typeof row.pickedIdx === "number" && row.pickedIdx >= 0
+        ? row.pickedIdx
+        : undefined,
+    pickedText: row.pickedText,
+    correct: row.correct,
+    ...(scored.passed
+      ? {
+          correctIndex: row.q.correctIndex,
+          correctOptionText: row.expectedText,
+          explanationSq: row.q.explanationSq,
+        }
+      : {}),
+  }));
+
+  const cooldownUntilIso = !scored.passed
+    ? new Date(Date.now() + EXAM_RETAKE_COOLDOWN_MS).toISOString()
+    : undefined;
+  const modelAnswerEn = scored.passed
+    ? exam.writingTask.modelAnswerEn
+    : undefined;
 
   const fallbackXpEarned = scored.passed
     ? exam.xp
     : Math.max(15, Math.round(exam.xp * 0.25));
 
-  const { supabase, userId, fallbackName } = await getAuthenticatedUser();
-  if (!supabase || !userId) {
+  const adminSupabase = createAdminSupabaseClient();
+  if (!adminSupabase) {
+    console.error("SUPABASE_SERVICE_ROLE_KEY is missing; submit_exam_attempt skipped");
     return {
       savedToCloud: false,
       xpEarned: fallbackXpEarned,
@@ -509,13 +631,15 @@ export async function submitFinalExamAction(
       result: scored,
       writingEval,
       reviewItems,
-      modelAnswerEn: exam.writingTask.modelAnswerEn,
+      modelAnswerEn,
+      cooldownUntilIso,
     };
   }
 
-  const { data: rpcData, error: rpcError } = await supabase.rpc(
+  const { data: rpcData, error: rpcError } = await adminSupabase.rpc(
     "submit_exam_attempt",
     {
+      p_user_id: userId,
       p_test_id: exam.id,
       p_overall_score: scored.overallScore,
       p_per_skill_scores: scored.perSkillScores,
@@ -533,7 +657,8 @@ export async function submitFinalExamAction(
       result: scored,
       writingEval,
       reviewItems,
-      modelAnswerEn: exam.writingTask.modelAnswerEn,
+      modelAnswerEn,
+      cooldownUntilIso,
     };
   }
 
@@ -556,7 +681,8 @@ export async function submitFinalExamAction(
     result: scored,
     writingEval,
     reviewItems,
-    modelAnswerEn: exam.writingTask.modelAnswerEn,
+    modelAnswerEn,
     certificateId: payload.certificate_id ?? undefined,
+    cooldownUntilIso,
   };
 }

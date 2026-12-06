@@ -56,7 +56,8 @@
       "options": [
         "It was a blessing in disguise.",
         "There is no going back.",
-        "For better or worse, I forgot."
+        "For better or worse, I forgot.",
+        "It were a blessing in disguise."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Po mos të kishte qenë për atë bursë, ajo nuk do të jetonte në Vjenë sot.",
         "Ajo refuzoi të aplikonte për bursë.",
-        "Nuk ka asnjë pasojë nga vendimi i saj."
+        "Nuk ka asnjë pasojë nga vendimi i saj.",
+        "Prapa kuintave / Në prapaskenë, ndihmuan dhjetëra vetë."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -138,6 +140,45 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'For better or worse' hap fjalinë."
+    },
+    {
+      "id": "b2-u01-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "For better or worse, we made our choice.",
+      "options": [
+        "Testimi nuk ka rëndësi për lansimin.",
+        "Për mirë a për keq, e bëmë zgjedhjen tonë.",
+        "Grupi i dimrit u anulua përfundimisht.",
+        "Softueri u fshi pas dy ditësh."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"For better or worse, we made our choice.\" do të thotë \"Për mirë a për keq, e bëmë zgjedhjen tonë.\". Shprehje e pjekur kur pranon një vendim të madh me gjithë pasojat.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b2-u01-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Pasi të firmosësh, nuk ka më kthim pas.\"",
+      "tokens": [
+        "Once",
+        "you",
+        "sign",
+        "there",
+        "is",
+        "no",
+        "going",
+        "back"
+      ],
+      "acceptedEn": [
+        "Once you sign, there is no going back."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Once you sign, there is no going back.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

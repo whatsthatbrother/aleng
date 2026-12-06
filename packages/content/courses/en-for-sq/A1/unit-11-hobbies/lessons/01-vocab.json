@@ -224,6 +224,38 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a1-u11-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Më pëlqen shumë të dëgjoj muzikë.\"):",
+      "sentenceWithBlank": "I love listening to ____.",
+      "accepted": [
+        "music"
+      ],
+      "explanationSq": "\"music\" do të thotë \"muzikë\". Shembull: \"I love listening to music.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shohim një film sonte.\"",
+      "tokens": [
+        "Let's",
+        "watch",
+        "a",
+        "movie",
+        "tonight"
+      ],
+      "acceptedEn": [
+        "Let's watch a movie tonight."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Let's watch a movie tonight.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

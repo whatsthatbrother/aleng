@@ -138,6 +138,40 @@
       ],
       "explanationSq": "'Sunny' = me diell.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u09-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "What's the weather like today?",
+      "options": [
+        "natën e mirë (vetëm kur ndahesh ose para gjumit)",
+        "Si është moti sot?",
+        "Ai është miku im nga qyteti.",
+        "A je ti kolegu im në Londër?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"What's the weather like today?\" do të thotë \"Si është moti sot?\". Pyetja më e zakonshme për motin ('like' këtu do të thotë 'si').",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u09-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Është acar (akull i ftohtë) jashtë!\"",
+      "tokens": [
+        "It's",
+        "freezing",
+        "outside"
+      ],
+      "acceptedEn": [
+        "It's freezing outside!"
+      ],
+      "explanationSq": "Shprehja natyrale është: \"It's freezing outside!\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

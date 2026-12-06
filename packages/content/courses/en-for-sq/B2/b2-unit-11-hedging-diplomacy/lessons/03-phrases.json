@@ -56,7 +56,8 @@
       "options": [
         "Could we meet halfway on the budget?",
         "With respect, you must accept my price.",
-        "I tend to disagree completely."
+        "I tend to disagree completely.",
+        "Not only did it save time, but it also cut costs."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -130,11 +131,51 @@
       "options": [
         "E kuptoj deri diku pikën tënde, por ngurroj ta nxitoj rishikimin final.",
         "Jam plotësisht dakord ta mbyllim sot pa kontroll.",
-        "Nuk e kuptoj aspak pikëpamjen tënde."
+        "Nuk e kuptoj aspak pikëpamjen tënde.",
+        "Qyteti nuk zgjerohet këtë vit."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "Ton i balancuar dhe i qetë në debat."
+    },
+    {
+      "id": "b2-u11-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "I see your point to a certain extent, however...",
+      "options": [
+        "Siç po del / Siç rezulton...",
+        "E kuptoj pikën tënde deri diku, megjithatë...",
+        "pikë kyçe e progresit / afat kryesor",
+        "Kalimi në zyrën e re u anulua."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"I see your point to a certain extent, however...\" do të thotë \"E kuptoj pikën tënde deri diku, megjithatë...\". Për të rënë dakord pjesërisht para se të japësh kundër-argumentin.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b2-u11-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Kam frikë se kjo nuk do të jetë e realizueshme tani.\"",
+      "tokens": [
+        "I'm",
+        "afraid",
+        "that",
+        "won't",
+        "be",
+        "feasible",
+        "right",
+        "now"
+      ],
+      "acceptedEn": [
+        "I'm afraid that won't be feasible right now."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"I'm afraid that won't be feasible right now.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

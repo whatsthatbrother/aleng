@@ -194,7 +194,8 @@
       "options": [
         "Caktova një termin te mjeku.",
         "Kam temperaturë të lartë.",
-        "Bleva një recetë të re."
+        "Bleva një recetë të re.",
+        "bagazhe (e panumërueshme në anglisht!)"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -234,6 +235,43 @@
         "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "'She has a high fever.'"
+    },
+    {
+      "id": "a2-u05-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Kam një dhimbje koke të fortë sot.\"):",
+      "sentenceWithBlank": "I have a terrible ____ today.",
+      "accepted": [
+        "headache"
+      ],
+      "explanationSq": "\"headache\" do të thotë \"dhimbje koke\". Shembull: \"I have a terrible headache today.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a2-u05-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo ka temperaturë të lartë dhe duhet të rrijë në shtrat.\"",
+      "tokens": [
+        "She",
+        "has",
+        "a",
+        "high",
+        "fever",
+        "and",
+        "should",
+        "stay",
+        "in",
+        "bed"
+      ],
+      "acceptedEn": [
+        "She has a high fever and should stay in bed."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"She has a high fever and should stay in bed.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -86,6 +86,41 @@
       "correctIndex": 0,
       "explanationSq": "'Say hi to your family!' = Të fala familjes!",
       "errorTags": []
+    },
+    {
+      "id": "a1-u02-l04-checkpoint-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"family\"?",
+      "options": [
+        "mirupafshim",
+        "luggage",
+        "familje",
+        "Goodbye"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "\"family\" do të thotë \"familje\". Shembull: \"We have a big family.\"",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u02-l04-checkpoint-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përsëritje frazash — thuaj në anglisht: \"Ky është vëllai im, Besniku.\"",
+      "tokens": [
+        "This",
+        "is",
+        "my",
+        "brother",
+        "Besnik"
+      ],
+      "acceptedEn": [
+        "This is my brother, Besnik."
+      ],
+      "explanationSq": "Forma e saktë është: \"This is my brother, Besnik.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

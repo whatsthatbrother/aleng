@@ -124,7 +124,8 @@
       "options": [
         "Here is the email that I sent it this morning.",
         "Here is the email that I sent this morning.",
-        "Here is the email who I sent this morning."
+        "Here is the email who I sent this morning.",
+        "Here are the email that I sent this morning."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -205,6 +206,46 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Where we met' = ku u takuam."
+    },
+    {
+      "id": "b1-u08-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Tirana is the city which I live.",
+        "Tirana are the city where I live.",
+        "Tirana is the city where I live.",
+        "If I were in your shoes..."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për një vend ku bën diçka (pa parafjalë tjetër) përdoret 'where' (ose 'in which'). Forma e saktë: \"Tirana is the city where I live.\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "b1-u08-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Tirana është qyteti ku kalova vitet e universitetit.\"",
+      "tokens": [
+        "Tirana",
+        "is",
+        "the",
+        "city",
+        "where",
+        "I",
+        "spent",
+        "my",
+        "university",
+        "years"
+      ],
+      "acceptedEn": [
+        "Tirana is the city where I spent my university years."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Tirana is the city where I spent my university years.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

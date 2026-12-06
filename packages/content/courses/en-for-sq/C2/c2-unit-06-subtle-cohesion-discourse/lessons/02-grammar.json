@@ -122,7 +122,8 @@
       "options": [
         "Solar subsidies didn't slow growth; on the contrary, they spurred private labs.",
         "Morning traffic dropped sharply; on the contrary, evening delays worsened.",
-        "On the contrary, London rains often, while Lisbon enjoys sun."
+        "On the contrary, London rains often, while Lisbon enjoys sun.",
+        "In much the same vein"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -199,6 +200,48 @@
       "hintSq": "'This predicament...'.",
       "errorTags": [],
       "explanationSq": "'This predicament' e lidh direkt me fjalinë e mëparshme."
+    },
+    {
+      "id": "c2-u06-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "To this end we should lower fares, that will bring commuters back.",
+        "To that end, lowering fares could attract commuters back. (incorrect form)",
+        "To that end, lowering fares could attract commuters back.",
+        "It stands to reason that transparent pay lowers staff turnover."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Përdor 'To that end' me presje + fjali normale (dhe shmang comma splice me 'that will'). Forma e saktë: \"To that end, lowering fares could attract commuters back.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u06-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Raporti nuk është sipërfaqësor; përkundrazi, ai analizon imtësisht çdo supozim fiskal.\"",
+      "tokens": [
+        "The",
+        "report",
+        "isn't",
+        "superficial",
+        "on",
+        "the",
+        "contrary",
+        "it",
+        "dissects",
+        "every",
+        "fiscal",
+        "assumption"
+      ],
+      "acceptedEn": [
+        "The report isn't superficial; on the contrary, it dissects every fiscal assumption."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"The report isn't superficial; on the contrary, it dissects every fiscal assumption.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

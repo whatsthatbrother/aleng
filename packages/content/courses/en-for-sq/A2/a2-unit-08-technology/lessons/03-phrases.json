@@ -56,7 +56,8 @@
       "options": [
         "My screen attached.",
         "My battery died.",
-        "Give it a try."
+        "Give it a try.",
+        "boarding pass"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "A më dëgjon tani? Sinjali është i dobët këtu.",
         "A mund ta shkarkosh dokumentin?",
-        "Ekrani im është i thyer."
+        "Ekrani im është i thyer.",
+        "Lexova pesë vlerësime pozitive para se ta blija këtë libër."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -137,6 +139,42 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "'Send you the file' nuk ka nevojë për 'to' kur personi vjen i pari."
+    },
+    {
+      "id": "a2-u08-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "My battery died.",
+      "options": [
+        "E kam kaluar vetë atë / E njoh mirë atë situatë.",
+        "Më vdiq bateria / M'u fik telefoni.",
+        "komod / i rehatshëm",
+        "Tirana is bigger from Durrës."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"My battery died.\" do të thotë \"Më vdiq bateria / M'u fik telefoni.\". Shprehja më natyrale kur telefoni fiket pa bateri.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a2-u08-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Do të ta dërgoj linkun.\"",
+      "tokens": [
+        "I'll",
+        "send",
+        "you",
+        "the",
+        "link"
+      ],
+      "acceptedEn": [
+        "I'll send you the link."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"I'll send you the link.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

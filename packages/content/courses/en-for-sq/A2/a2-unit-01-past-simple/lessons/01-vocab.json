@@ -197,7 +197,8 @@
       "options": [
         "Ajo zgjodhi xhaketën blu dje.",
         "Ajo harroi xhaketën blu dje.",
-        "Ajo u kthye në shtëpi javën e kaluar."
+        "Ajo u kthye në shtëpi javën e kaluar.",
+        "My brother is taller from me."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -235,6 +236,39 @@
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht kryefjala 'We' nuk mund të hiqet."
+    },
+    {
+      "id": "a2-u01-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Mbërrita në Londër dje në mëngjes.\"):",
+      "sentenceWithBlank": "I arrived in London ____ morning.",
+      "accepted": [
+        "yesterday"
+      ],
+      "explanationSq": "\"yesterday\" do të thotë \"dje\". Shembull: \"I arrived in London yesterday morning.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a2-u01-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ne vizituam të afërmit tanë javën e kaluar.\"",
+      "tokens": [
+        "We",
+        "visited",
+        "our",
+        "relatives",
+        "last",
+        "week"
+      ],
+      "acceptedEn": [
+        "We visited our relatives last week."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"We visited our relatives last week.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -121,7 +121,8 @@
       "options": [
         "The first essay was terse; nevertheless, its closing paragraph carried quiet power.",
         "The first essay was terse, nevertheless, its closing paragraph carried quiet power.",
-        "Good writing depends on: structure, tone, and rhythm."
+        "Good writing depends on: structure, tone, and rhythm.",
+        "The first essay were terse; nevertheless, its closing paragraph carried quiet power."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -129,18 +130,15 @@
     },
     {
       "id": "c2-u11-l2-ex2",
-      "kind": "fill_blank",
-      "promptSq": "Zgjidh shenjën e saktë të pikësimit që bashkon dy fjali të plota me 'consequently':",
-      "sentenceWithBlank": "Editing trimmed forty redundant adjectives___ consequently, clarity surged.",
-      "accepted": [
-        ";"
-      ],
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh versionin me pikësimin e saktë që bashkon dy fjali të plota me 'consequently':",
       "options": [
-        ";",
-        ",",
-        ":",
-        "/"
+        "Editing trimmed forty redundant adjectives, consequently, clarity surged.",
+        "Editing trimmed forty redundant adjectives; consequently, clarity surged.",
+        "Editing trimmed forty redundant adjectives: consequently, clarity surged.",
+        "Editing trimmed forty redundant adjectives/ consequently, clarity surged."
       ],
+      "correctIndex": 1,
       "errorTags": [],
       "explanationSq": "Pikëpresja ';' parandalon comma splice para 'consequently,'."
     },
@@ -198,6 +196,46 @@
       "hintSq": "'...concise; however, ...'.",
       "errorTags": [],
       "explanationSq": "'; however,' shmang gabimin më klasik të eseve."
+    },
+    {
+      "id": "c2-u11-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Our strategy relies on: speed, honesty, and care.",
+        "Our strategy relies on three habits: speed, honesty, and care. (incorrect form)",
+        "Our strategy relies on three habits: speed, honesty, and care.",
+        "Her address was neither too brief nor did it lack clarity."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Mos vendos ':' pas parafjalës ose foljes pa mbyllur më parë një fjali të plotë. Forma e saktë: \"Our strategy relies on three habits: speed, honesty, and care.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "c2-u11-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Inxhinieria e pastër mbështetet në tri zotime: qartësinë, verifikueshmërinë dhe maturinë.\"",
+      "tokens": [
+        "Clean",
+        "engineering",
+        "rests",
+        "on",
+        "three",
+        "commitments",
+        "clarity",
+        "verifiability",
+        "and",
+        "restraint"
+      ],
+      "acceptedEn": [
+        "Clean engineering rests on three commitments: clarity, verifiability, and restraint."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Clean engineering rests on three commitments: clarity, verifiability, and restraint.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

@@ -56,7 +56,8 @@
       "options": [
         "Speaking of which, how did the interview go?",
         "Under construction, how did the interview go?",
-        "As far as I know, how did it go?"
+        "As far as I know, how did it go?",
+        "Run out of time."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -99,7 +100,8 @@
       "options": [
         "Me sa di unë, themeluesi jeton ende në Prishtinë.",
         "Meqë ra fjala, nuk kam qenë kurrë atje.",
-        "Çështja është se selia u mbyll."
+        "Çështja është se selia u mbyll.",
+        "ul zërin / refuzoj (një ofertë)"
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -138,6 +140,40 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Struktura fikse: 'As far as I know,'."
+    },
+    {
+      "id": "b1-u08-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "As far as I know...",
+      "options": [
+        "pikë kthese / arritje e rëndësishme",
+        "Me sa di unë...",
+        "Ah, sikur të kisha dëgjuar më herët!",
+        "Duke marrë parasysh gjithçka, përfundimi i 12 njësive B1 është një arritje për t'u krenuar."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"As far as I know...\" do të thotë \"Me sa di unë...\". Kur jep një informacion duke treguar me modesti kufirin e sigurisë sate.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "b1-u08-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Meqë ra fjala (për këtë)...\"",
+      "tokens": [
+        "Speaking",
+        "of",
+        "which"
+      ],
+      "acceptedEn": [
+        "Speaking of which..."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Speaking of which...\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

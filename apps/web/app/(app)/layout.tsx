@@ -1,3 +1,4 @@
+import { redirect } from "next/navigation";
 import { AppShell, type AppShellUser } from "@/components/app-shell";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 
@@ -12,6 +13,10 @@ export default async function AppLayout({
   if (supabase) {
     const { data: claimsData } = await supabase.auth.getClaims();
     const userId = claimsData?.claims?.sub;
+
+    if (!userId) {
+      redirect("/login");
+    }
 
     if (userId) {
       const nowIso = new Date().toISOString();

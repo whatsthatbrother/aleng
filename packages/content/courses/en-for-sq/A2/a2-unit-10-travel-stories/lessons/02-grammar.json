@@ -127,7 +127,8 @@
       "options": [
         "These advices are great.",
         "This advice is great.",
-        "Those luggages were heavy."
+        "Those luggages were heavy.",
+        "This advices is great."
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -205,6 +206,47 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Pësorja e së shkuarës: 'was canceled'."
+    },
+    {
+      "id": "a2-u10-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "The flight delayed yesterday.",
+        "The flight were delayed yesterday.",
+        "The flight was delayed yesterday.",
+        "Where is my luggage?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fluturimi u vonua nga kushtet/kompania, prandaj duhet forma pësore 'was delayed'. Forma e saktë: \"The flight was delayed yesterday.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a2-u10-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Stafi na dha informacion shumë të qartë për trenin e ri.\"",
+      "tokens": [
+        "The",
+        "staff",
+        "gave",
+        "us",
+        "very",
+        "clear",
+        "information",
+        "about",
+        "the",
+        "new",
+        "train"
+      ],
+      "acceptedEn": [
+        "The staff gave us very clear information about the new train."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"The staff gave us very clear information about the new train.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

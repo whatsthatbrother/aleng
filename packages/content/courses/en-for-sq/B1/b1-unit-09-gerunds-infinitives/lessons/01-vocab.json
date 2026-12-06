@@ -149,7 +149,8 @@
       "options": [
         "avoid",
         "manage",
-        "admit"
+        "admit",
+        "founder"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -192,7 +193,8 @@
       "options": [
         "Ata po shqyrtojnë hapjen e një dege të vogël në Vlorë.",
         "Ata refuzuan të udhëtojnë këtë muaj.",
-        "Ata nuk munden ta përballojnë qiranë."
+        "Ata nuk munden ta përballojnë qiranë.",
+        "Ndërrimi i karrierës tingëllon emocionues, por është më i lehtë me fjalë se me vepra."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -231,6 +233,43 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Pas 'suggest' vjen '-ing' ('suggested waiting'), kurrë 'to wait'!"
+    },
+    {
+      "id": "b1-u09-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Përpiqu të shmangësh përkthimin fjalë për fjalë nga shqipja.\"):",
+      "sentenceWithBlank": "Try to ____ translating word for word from Albanian.",
+      "accepted": [
+        "avoid"
+      ],
+      "explanationSq": "\"avoid\" do të thotë \"shmang (dikë ose të bësh diçka)\". Shembull: \"Try to avoid translating word for word from Albanian.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u09-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Sugjeroj të bëjmë një pushim të shkurtër para njësisë tjetër.\"",
+      "tokens": [
+        "I",
+        "suggest",
+        "taking",
+        "a",
+        "short",
+        "break",
+        "before",
+        "the",
+        "next",
+        "unit"
+      ],
+      "acceptedEn": [
+        "I suggest taking a short break before the next unit."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"I suggest taking a short break before the next unit.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

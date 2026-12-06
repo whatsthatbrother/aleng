@@ -56,7 +56,8 @@
       "options": [
         "Be that as it may,",
         "If need be,",
-        "Come what may,"
+        "Come what may,",
+        "Menaxhmenti arriti konsensus para auditimeve."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -128,11 +129,51 @@
       "options": [
         "Sido që të jetë, çdo kontraktor duhet sërish ta zbatojë nenin gjashtë.",
         "Neni gjashtë u hoq nga kontrata.",
-        "Kontraktorët janë të përjashtuar nga neni gjashtë."
+        "Kontraktorët janë të përjashtuar nga neni gjashtë.",
+        "Ata që dëshirojnë të ankohen duhet të dorëzojnë formularët deri të hënën."
       ],
       "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Comply with clause six' = zbatoj nenin gjashtë."
+    },
+    {
+      "id": "c1-u02-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "Be that as it may, our deadline remains firm.",
+      "options": [
+        "Ngërçi u përkeqësua pas ndërhyrjes.",
+        "Sido që të jetë / Pavarësisht nga kjo, afati ynë mbetet i prerë.",
+        "zbërthej (mister) ose thurret/prishet (plan/marrëveshje)",
+        "Vetëm kur prova e dytë pati sukses, kritikët e zbutën tonin."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Be that as it may, our deadline remains firm.\" do të thotë \"Sido që të jetë / Pavarësisht nga kjo, afati ynë mbetet i prerë.\". Kur pranon një shpjegim apo pengesë, por kthen fokusin te vendimi kryesor.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "c1-u02-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Mjafton të thuhet se askush nuk priste kaq duartrokitje.\"",
+      "tokens": [
+        "Suffice",
+        "it",
+        "to",
+        "say",
+        "nobody",
+        "expected",
+        "such",
+        "applause"
+      ],
+      "acceptedEn": [
+        "Suffice it to say, nobody expected such applause."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"Suffice it to say, nobody expected such applause.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

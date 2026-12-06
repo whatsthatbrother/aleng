@@ -118,7 +118,8 @@
       "options": [
         "Her address was neither overly brief nor needlessly verbose.",
         "Her address was neither too brief nor did it lack clarity.",
-        "Success stems from bold vision, steady work, and adapting quickly."
+        "Success stems from bold vision, steady work, and adapting quickly.",
+        "Her address were neither overly brief nor needlessly verbose."
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -200,6 +201,49 @@
         "ALB_WORD_ORDER"
       ],
       "explanationSq": "Përmbysja me 'Never before' vendos 'have' para 'we'."
+    },
+    {
+      "id": "c2-u01-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "Not only the plan saves money, it creates jobs.",
+        "Not only does the plan save money, but it also creates jobs. (incorrect form)",
+        "Not only does the plan save money, but it also creates jobs.",
+        "Inspectors preserved the server logs lest vital evidence be lost."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Not only' në krye të fjalisë kërkon përmbysjen 'does the plan save'. Forma e saktë: \"Not only does the plan save money, but it also creates jobs.\".",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "c2-u01-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Reforma jo vetëm që uli fërkimet administrative, por riktheu edhe besimin.\"",
+      "tokens": [
+        "Not",
+        "only",
+        "did",
+        "the",
+        "reform",
+        "lower",
+        "administrative",
+        "friction",
+        "but",
+        "it",
+        "also",
+        "restored",
+        "confidence"
+      ],
+      "acceptedEn": [
+        "Not only did the reform lower administrative friction, but it also restored confidence."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Not only did the reform lower administrative friction, but it also restored confidence.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

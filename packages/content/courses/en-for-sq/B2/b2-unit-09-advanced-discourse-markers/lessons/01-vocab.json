@@ -130,7 +130,8 @@
       "options": [
         "controversial",
         "persuasive",
-        "inevitable"
+        "inevitable",
+        "transparent"
       ],
       "correctIndex": 1,
       "errorTags": [],
@@ -173,7 +174,8 @@
       "options": [
         "Edhe pse propozimi është i diskutueshëm, ai sjell përfitime bindëse ekonomike.",
         "Propozimi u refuzua pa diskutim.",
-        "Nuk ka asnjë të dhënë ekonomike."
+        "Nuk ka asnjë të dhënë ekonomike.",
+        "Zëdhënësi akuzoi stafin për gabimin."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -212,6 +214,42 @@
         "ALB_ARTICLE_MISUSE"
       ],
       "explanationSq": "Emrat abstraktë në përgjithësi ('Change') nuk marrin 'The' në fillim."
+    },
+    {
+      "id": "b2-u09-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Të dhënat ishin të pakta; megjithatë, prirja është mbresëlënëse.\"):",
+      "sentenceWithBlank": "The dataset was small; ____, the pattern is striking.",
+      "accepted": [
+        "nonetheless"
+      ],
+      "explanationSq": "\"nonetheless\" do të thotë \"megjithatë / pavarësisht kësaj (formal)\". Shembull: \"The dataset was small; nonetheless, the pattern is striking.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b2-u09-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ndalimi i makinave në qendër mbetet një politikë e diskutueshme.\"",
+      "tokens": [
+        "Banning",
+        "cars",
+        "from",
+        "the",
+        "center",
+        "remains",
+        "a",
+        "controversial",
+        "policy"
+      ],
+      "acceptedEn": [
+        "Banning cars from the center remains a controversial policy."
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Banning cars from the center remains a controversial policy.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

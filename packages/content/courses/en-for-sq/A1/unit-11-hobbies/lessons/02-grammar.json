@@ -198,6 +198,45 @@
       "hintSq": "Përdor 'I like cooking'.",
       "explanationSq": "Të dyja format pranohen, por 'I like cooking' është më e natyrale.",
       "errorTags": []
+    },
+    {
+      "id": "a1-u11-l02-grammar-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "options": [
+        "I never don't go to the gym.",
+        "I never go to the gym. (incorrect form)",
+        "I never go to the gym.",
+        "I am a teacher."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Never' është vetë mohim, ndaj nuk vihet 'don't' me të. Forma e saktë: \"I never go to the gym.\".",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l02-grammar-ex07",
+      "kind": "word_bank",
+      "promptSq": "Përkthe duke zbatuar rregullin: \"Ajo e do ecjen në natyrë dhe nuk e humbet kurrë shëtitjen e fundjavës.\"",
+      "tokens": [
+        "She",
+        "loves",
+        "hiking",
+        "and",
+        "never",
+        "misses",
+        "the",
+        "weekend",
+        "walk"
+      ],
+      "acceptedEn": [
+        "She loves hiking and never misses the weekend walk."
+      ],
+      "explanationSq": "Fjalia e saktë është: \"She loves hiking and never misses the weekend walk.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

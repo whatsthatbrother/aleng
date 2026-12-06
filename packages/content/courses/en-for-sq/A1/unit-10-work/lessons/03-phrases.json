@@ -143,6 +143,43 @@
       ],
       "explanationSq": "'Can you help me?' = A mund të më ndihmosh?",
       "errorTags": []
+    },
+    {
+      "id": "a1-u10-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
+      "audioTextEn": "What do you do for a living?",
+      "options": [
+        "nxënës / student",
+        "Çfarë pune bën?",
+        "Kam dy vëllezër.",
+        "llogari / faturë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"What do you do for a living?\" do të thotë \"Çfarë pune bën?\". Mënyra më natyrale për të pyetur dikë për profesionin e tij.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u10-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Jam në një mbledhje tani.\"",
+      "tokens": [
+        "I'm",
+        "in",
+        "a",
+        "meeting",
+        "right",
+        "now"
+      ],
+      "acceptedEn": [
+        "I'm in a meeting right now."
+      ],
+      "explanationSq": "Shprehja natyrale është: \"I'm in a meeting right now.\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }

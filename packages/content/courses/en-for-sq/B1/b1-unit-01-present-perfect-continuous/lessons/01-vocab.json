@@ -149,7 +149,8 @@
       "options": [
         "do progress",
         "make progress",
-        "have progress"
+        "have progress",
+        "take progress"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -195,7 +196,8 @@
       "options": [
         "Ajo është përqendruar te prezantimi i saj kohët e fundit.",
         "Ajo e humbi prezantimin dje.",
-        "Ajo po punon orë shtesë nesër."
+        "Ajo po punon orë shtesë nesër.",
+        "Puna është se... / Çështja është se..."
       ],
       "correctIndex": 0,
       "errorTags": [],
@@ -235,6 +237,39 @@
         "ALB_UNCOUNTABLE"
       ],
       "explanationSq": "'Progress' është e panumërueshme, prandaj nuk merr 'a' ose '-es'."
+    },
+    {
+      "id": "b1-u01-l01-vocab-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon (\"Kohët e fundit kam lexuar shumë artikuj në anglisht.\"):",
+      "sentenceWithBlank": "I have been reading a lot of English articles ____.",
+      "accepted": [
+        "recently"
+      ],
+      "explanationSq": "\"recently\" do të thotë \"kohët e fundit / së fundmi\". Shembull: \"I have been reading a lot of English articles recently.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u01-l01-vocab-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"A ke fjetur mirë këto ditë?\"",
+      "tokens": [
+        "Have",
+        "you",
+        "been",
+        "sleeping",
+        "well",
+        "lately"
+      ],
+      "acceptedEn": [
+        "Have you been sleeping well lately?"
+      ],
+      "explanationSq": "Përkthimi i saktë: \"Have you been sleeping well lately?\".",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     }
   ]
 }
