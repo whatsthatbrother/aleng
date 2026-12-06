@@ -1,0 +1,109 @@
+{
+  "id": "c2-u09-l04-checkpoint",
+  "unitId": "c2-u09-philosophical-abstract-argument",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Argumentimi filozofik, abstraksioni dhe shmangia e sofizmave (Logic & Fallacies)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c2-u09-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë me saktësi të lartë logjike C2:",
+      "options": [
+        "Even granting short-term stress, it does not follow that we should conflate pace with care.",
+        "Empty queues beg the question of why offices opened late.",
+        "Her argument conflates truth between habit."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Even granting' + 'it does not follow that' + 'conflate X with Y'."
+    },
+    {
+      "id": "c2-u09-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që do të thotë 'i mbështetur në fakte të vëzhguara':",
+      "sentenceWithBlank": "Decisions rested on ___ telemetry rather than guesswork.",
+      "accepted": [
+        "empirical"
+      ],
+      "options": [
+        "empirical",
+        "axiomatic",
+        "equivocal",
+        "verbal"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Empirical telemetry / evidence'."
+    },
+    {
+      "id": "c2-u09-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Kjo ngre pyetjen e transparencës (me 'raises the question').",
+      "acceptedEn": [
+        "This raises the question of transparency.",
+        "That raises the question of transparency."
+      ],
+      "hintSq": "'Raises the question of transparency'.",
+      "errorTags": [],
+      "explanationSq": "Shmang 'begs the question'!"
+    },
+    {
+      "id": "c2-u09-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Mos ngatërro zhurmën me provat empirike.",
+      "tokens": [
+        "Do",
+        "not",
+        "conflate",
+        "noise",
+        "with",
+        "empirical",
+        "proof."
+      ],
+      "acceptedEn": [
+        "Do not conflate noise with empirical proof."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Conflate noise WITH proof'."
+    },
+    {
+      "id": "c2-u09-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh vlerësimin e duhur:",
+      "audioTextEn": "Treating safety and agility as opposites exposes a classic false dichotomy.",
+      "options": [
+        "Trajtimi i sigurisë dhe shkathtësisë si të kundërta zbulon një dikotomi klasike të rreme.",
+        "Siguria dhe shkathtësia s'mund të bashkëjetojnë kurrë.",
+        "Askush nuk flet për shkathtësinë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'False dichotomy'."
+    },
+    {
+      "id": "c2-u09-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "That",
+        "claim",
+        "rests",
+        "on",
+        "a",
+        "circular",
+        "fallacy."
+      ],
+      "acceptedEn": [
+        "That claim rests on a circular fallacy."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Rest on a fallacy'."
+    }
+  ]
+}

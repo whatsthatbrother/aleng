@@ -1,0 +1,124 @@
+{
+  "id": "c2-u10-l02-grammar",
+  "unitId": "c2-u10-phrasal-verbs-literary-idioms",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Foljet Frazore Abstrakte dhe Ekstrapozimi Formal me 'It' C2",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-abstract-phrasals-extraposition",
+    "slug": "c2-abstract-phrasals-and-extraposition",
+    "titleSq": "Foljet frazore abstrakte dhe ekstrapozimi me 'It'",
+    "explanationSq": "1) Foljet frazore të larta C2 kanë kuptim abstrakt dhe NUK ndahen kur janë jokalimtare ose paraprijnë tog: 'boil down to' (= reduktohet në thelbin e), 'hinge on' (= varet tërësisht nga), 'gloss over' (= kalon shkarazi mbi një të metë), 'bear out' (= vërteton me fakte — ndahet: 'data bore her out'), 'shore up' (= forcon një strukturë të lëkundur). 2) Ekstrapozimi me 'it': kur kundrinori është paskajore ose klauzolë 'that', anglishtja vendos DETYRIMISHT një 'it' fiktive: 'It stands to reason that...', 'It behooves us to...', 'Board members find it difficult to approve...' (KURRË 'find difficult to' pa 'it'!).",
+    "albanianContrastSq": "Një gabim shumë tipik i shqipfolësve edhe në C1/C2 ndodh te foljet 'consider / find / deem / make' + mbiemër + paskajore: sepse në shqip themi 'E konsideroj të vështirë të...', pa e ndjerë fjalën 'të/atë', në anglisht shkruajnë 'I consider important to clarify' (GABIM!). Duhet GJITHMONË 'it' para mbiemrit: 'I consider IT vital to clarify...', 'We find IT untenable to ignore...'.",
+    "commonErrors": [
+      {
+        "wrong": "Lawmakers deemed necessary to tighten audit schedules.",
+        "right": "Lawmakers deemed it necessary to tighten audit schedules.",
+        "noteSq": "Foljet 'deem / consider / find / make' kërkojnë domosdoshmërisht 'IT' para mbiemrit + 'to + verb'!",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "In the end, everything boils down on clear communication.",
+        "right": "In the end, everything boils down to clear communication.",
+        "noteSq": "Folja frazore fikse është 'boil down TO' (jo 'on').",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u10-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë ekstrapozimin me 'it' dhe foljen frazore C2?",
+      "options": [
+        "Inspectors found it imperative to shore up reserve servers before elections.",
+        "Inspectors found imperative to shore up reserve servers.",
+        "Everything hinges to independent verification."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Found IT imperative to...' (me 'it' fiktive!)."
+    },
+    {
+      "id": "c2-u10-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën pas 'hinge' (= varet tërësisht nga):",
+      "sentenceWithBlank": "Timely approval will hinge ___ whether suppliers submit clean logs.",
+      "accepted": [
+        "on",
+        "upon"
+      ],
+      "options": [
+        "on",
+        "to",
+        "for",
+        "at"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Hinge ON / UPON'."
+    },
+    {
+      "id": "c2-u10-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Provat e pavarura e vërtetuan plotësisht parashikimin e saj.",
+      "tokens": [
+        "Independent",
+        "records",
+        "bore",
+        "out",
+        "her",
+        "forecast."
+      ],
+      "acceptedEn": [
+        "Independent records bore out her forecast."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Bear out' (e shkuara: 'bore out') = vërteton/mbështet me fakte."
+    },
+    {
+      "id": "c2-u10-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "It",
+        "stands",
+        "to",
+        "reason",
+        "that",
+        "trust",
+        "matters."
+      ],
+      "acceptedEn": [
+        "It stands to reason that trust matters."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'It stands to reason that...' = është krejt e natyrshme/logjike se..."
+    },
+    {
+      "id": "c2-u10-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me ekstrapozimin e duhur: E konsiderojmë thelbësore të sqarojmë kushtet (me 'deem').",
+      "acceptedEn": [
+        "We deem it essential to clarify the terms.",
+        "We deem it vital to clarify the terms.",
+        "We consider it essential to clarify the terms."
+      ],
+      "hintSq": "'We deem IT essential to...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kurrë mos e harro 'it' pas 'deem / consider / find'!"
+    }
+  ]
+}

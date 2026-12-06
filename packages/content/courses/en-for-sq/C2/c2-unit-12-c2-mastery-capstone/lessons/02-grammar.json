@@ -1,0 +1,122 @@
+{
+  "id": "c2-u12-l02-grammar",
+  "unitId": "c2-u12-c2-mastery-capstone",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Sinteza Përfundimtare C2: Kontrolli i Plotë i Gjuhës (A1 → C2)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-capstone-synthesis",
+    "slug": "c2-capstone-synthesis",
+    "titleSq": "Sinteza C2: Paralelizëm, Lidhësore, Modalitet, Pikësim & Kohezion",
+    "explanationSq": "Një zotërues i nivelit C2 bashkon pa sforcim: 1) Paralelizmin dhe përmbysjen ('Not only does clarity aid speed, but it also precludes error'); 2) Lidhësoren formulaike pa mohim te 'lest' ('lest trust erode'); 3) Kolokacionet dhe parafjalët fikse ('tantamount to obscuring', 'fraught with', 'devoid of'); 4) Ngjeshjen pa folje ('albeit brief', 'if left unchecked'); 5) Ekstrapozimin dhe pikësimin botues ('deemed it urgent; however, ...').",
+    "albanianContrastSq": "Para se të nisësh provimet finale A1–C2, bëj katër kontrollet e arta në mendje sa herë shkruan apo flet anglisht C2: 1) Pas 'albeit' asnjë folje e zgjedhuar; 2) Pas 'lest' asnjë 'not / doesn't'; 3) Pas 'tantamount to / conducive to' përdor '-ing' ose emër; 4) Mes dy fjalish të plota me 'however', përdor '; however,'!",
+    "commonErrors": [
+      {
+        "wrong": "Not only the book won awards, albeit it cost years, lest critics don't read it.",
+        "right": "Not only did the book win awards—albeit after years of work—but it also convinced discerning critics.",
+        "noteSq": "Kujdes tre rregullat njëherësh: përmbysja pas 'Not only', asnjë folje pas 'albeit', dhe simetria me 'but it also'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "We found imperative to avoid conflating brevity between shallowness.",
+        "right": "We found it imperative to avoid conflating brevity with shallowness.",
+        "noteSq": "Shto 'it' pas 'found' dhe përdor 'conflate X WITH Y'.",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u12-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali sintetizon saktë C2-shin (përmbysje, 'albeit', 'tantamount to -ing')?",
+      "options": [
+        "Rarely has one concise brief proved so lucid—albeit terse—or so fraught with timely warning.",
+        "Rarely one concise brief proved so lucid, albeit it was terse.",
+        "Avoiding transparency is tantamount to hide public data, however, rules stand."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Rarely has...' (përmbysje) + 'albeit terse' (pa folje) + 'fraught with'."
+    },
+    {
+      "id": "c2-u12-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyç në sintezën e lidhësores 'lest':",
+      "sentenceWithBlank": "Archives preserved every draft, ___ future scholars misread the debate.",
+      "accepted": [
+        "lest"
+      ],
+      "options": [
+        "lest",
+        "albeit",
+        "inasmuch",
+        "pursuant"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Lest future scholars misread' (= që të mos keqkuptojnë)."
+    },
+    {
+      "id": "c2-u12-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: E gjetëm të domosdoshme të shmangim dikotomët e rreme.",
+      "tokens": [
+        "We",
+        "deemed",
+        "it",
+        "vital",
+        "to",
+        "avoid",
+        "false",
+        "dichotomies."
+      ],
+      "acceptedEn": [
+        "We deemed it vital to avoid false dichotomies."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Deemed IT vital to...'."
+    },
+    {
+      "id": "c2-u12-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "It",
+        "stands",
+        "to",
+        "reason",
+        "that",
+        "mastery",
+        "takes",
+        "patience."
+      ],
+      "acceptedEn": [
+        "It stands to reason that mastery takes patience."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'It stands to reason that...'."
+    },
+    {
+      "id": "c2-u12-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk kishe pse ta rishkruaje; megjithatë, u bë më e kthjellët (me 'needn't have' dhe '; however,').",
+      "acceptedEn": [
+        "You needn't have rewritten it; however, it became clearer.",
+        "You needn't have rewritten it; however, it grew more lucid.",
+        "You need not have rewritten it; however, it became more lucid."
+      ],
+      "hintSq": "'You needn't have rewritten it; however, ...'.",
+      "errorTags": [],
+      "explanationSq": "Kombinim i modalitetit C2 me pikëpresjen."
+    }
+  ]
+}

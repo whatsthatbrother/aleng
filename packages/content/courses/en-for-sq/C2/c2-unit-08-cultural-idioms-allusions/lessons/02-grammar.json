@@ -1,0 +1,120 @@
+{
+  "id": "c2-u08-l02-grammar",
+  "unitId": "c2-u08-cultural-idioms-allusions",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Aluzionet Historike (Pyrrhic Victory / Catch-22) dhe Ironia e Hollë",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-allusions-idioms",
+    "slug": "c2-cultural-allusions-and-irony",
+    "titleSq": "Aluzionet letrare/historike dhe ironia britanike (Understatement)",
+    "explanationSq": "1) Aluzionet kryesore C2: 'a Pyrrhic victory' (fitore me kosto kaq të rëndë sa barazohet me humbje — nga mbreti Pirro i Epirit!); 'a Catch-22' (kurth logjik rrethor pa dalje); 'cross the Rubicon' (merr vendim të pakthyeshëm); 'double bind' (situatë ku çdo zgjedhje ndëshkohet). 2) Ironia e kulturuar me litotes: 'not entirely without merit' (= ka një farë vlere, por jo fort bindëse!), 'somewhat wide of the mark' (= krejt gabim), 'with all due respect' (paraprin kundërshtimin e fortë).",
+    "albanianContrastSq": "Shqiptarët e njohin mirë historinë e Pirros ('fitore e Pirros'), por kujdes drejtshkrimin në anglisht: 'Pyrrhic' (me P-y-rr-h-i-c dhe P të madhe!). Po ashtu, kur lexon një shkrim britanik si 'That proposal is not entirely without merit, though its math remains somewhat optimistic', mos u mashtro nga fjalët e buta: autori po thotë hapur se propozimi dështon në llogaritë bazë!",
+    "commonErrors": [
+      {
+        "wrong": "Winning the court case at triple the budget was a Pirro victory.",
+        "right": "Winning the court case at triple the budget was a Pyrrhic victory.",
+        "noteSq": "Shkrimi zyrtar në anglisht është 'a Pyrrhic victory' (me 'y' dhe 'rrh').",
+        "errorTag": "ALB_SPELLING_PRONUNCIATION"
+      },
+      {
+        "wrong": "New hires face a Catch-22: needing experience for getting an entry job, no?",
+        "right": "New hires face a classic Catch-22: needing prior experience just to land an entry role.",
+        "noteSq": "Shprehja zyrtare shkruhet 'a Catch-22' (me vizë në mes).",
+        "errorTag": "ALB_SPELLING_PRONUNCIATION"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u08-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë përshkruan me saktësi aluzioni 'a Pyrrhic victory'?",
+      "options": [
+        "Një fitore që kushtoi kaq shtrenjtë sa në fakt të rrënoi ose të barazohet me humbje.",
+        "Një fitore e shpejtë pa asnjë shpenzim.",
+        "Një kompromis miqësor mes palëve."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Prej fitores së kushtueshme të Pirros kundër Romës."
+    },
+    {
+      "id": "c2-u08-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso emrin klasik te aluzioni 'merr vendim të pakthyeshëm':",
+      "sentenceWithBlank": "By launching an open-source kernel, the consortium crossed the ___.",
+      "accepted": [
+        "Rubicon"
+      ],
+      "options": [
+        "Rubicon",
+        "Pandora",
+        "Titanic",
+        "Olympus"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Cross the Rubicon' = kalon pikën e pakthyeshme (nga Jul Cezari)."
+    },
+    {
+      "id": "c2-u08-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto komentin ironik: Propozimi nuk është krejt pa meritë.",
+      "tokens": [
+        "The",
+        "draft",
+        "is",
+        "not",
+        "entirely",
+        "without",
+        "merit."
+      ],
+      "acceptedEn": [
+        "The draft is not entirely without merit."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Not entirely without merit' = vlerësim i matur C2."
+    },
+    {
+      "id": "c2-u08-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Early",
+        "founders",
+        "faced",
+        "a",
+        "classic",
+        "Catch-22",
+        "dilemma."
+      ],
+      "acceptedEn": [
+        "Early founders faced a classic Catch-22 dilemma."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'A classic Catch-22'."
+    },
+    {
+      "id": "c2-u08-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ai raport ishte një pikë kthese e vërtetë (me 'watershed moment').",
+      "acceptedEn": [
+        "That report was a true watershed moment.",
+        "That report marked a true watershed moment.",
+        "That report was a real watershed moment."
+      ],
+      "hintSq": "'A watershed moment'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'A watershed moment'."
+    }
+  ]
+}

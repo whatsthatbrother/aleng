@@ -1,0 +1,116 @@
+{
+  "id": "c2-u07-l02-grammar",
+  "unitId": "c2-u07-register-style-shifting",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Shkallët e Regjistrit, Konotacioni dhe Përplasja Stilistike (Register Clash)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-register-nuance",
+    "slug": "c2-register-and-lexical-nuance",
+    "titleSq": "Kontrolli i Regjistrit, Konotacioni dhe Përplasja Stilistike",
+    "explanationSq": "1) Shkallët leksikore (Register Ladders): Informal -> Neutral -> Formal C2: 'put off -> postpone -> defer'; 'look into -> examine -> scrutinize'; 'get rid of -> remove -> eliminate / dispense with'; 'a lot of -> many -> myriad / a plethora of'. 2) Shmang 'register clash' (përzierjen brenda së njëjtës fjali të gjuhës së rrugës me gjuhën juridike: p.sh. 'Pursuant to Clause 4, we fixed the mess' -> duhet 'remedied the irregularity'!). 3) Çiftet me konotacion të kundërt: 'childlike' (i pafajshëm, pozitiv) vs 'childish' (fëminor, kritikues); 'frugal' vs 'stingy'; 'slim' vs 'skinny'.",
+    "albanianContrastSq": "Në shqip mund të përziesh herë-herë fjalë të thjeshta bisedore brenda një takimi zyrtar pa rënë shumë në sy, por në anglishten C2 kjo quhet 'register clash' dhe prish menjëherë efektin! Për shembull, pas 'Pursuant to' ose 'Notwithstanding' mos vendos kurrë 'a ton of', 'screw up', 'pretty much' apo 'figure out'. Po ashtu, kujdes me 'defer': kur merr kundrinor direkt ('defer the vote') = shtyj; kur merr 'TO' ('defer to the chair') = respektoj autoritetin e kryetarit!",
+    "commonErrors": [
+      {
+        "wrong": "Pursuant to yesterday's charter, the board decided to ditch the old fee.",
+        "right": "Pursuant to yesterday's charter, the board resolved to abolish the obsolete fee.",
+        "noteSq": "Mos përziej hapje të lartë juridike ('Pursuant to') me folje bisedore slengu ('ditch').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "His stubbornness showed childlike immaturity during negotiations.",
+        "right": "His stubbornness showed childish immaturity during negotiations.",
+        "noteSq": "'Childlike' = pastërti/sinqeritet pozitiv (si fëmijë); 'childish' = papjekuri negative fëminore!",
+        "errorTag": "ALB_FALSE_FRIEND"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u07-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka regjistër plotësisht koherent zyrtar pa 'register clash'?",
+      "options": [
+        "Auditors scrutinized quarterly ledgers and promptly rectified the discrepancy.",
+        "Auditors scrutinized quarterly ledgers and sorted out the weird glitch ASAP.",
+        "His childlike tantrum ruined the serious board review."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Scrutinized' + 'promptly rectified' + 'discrepancy' ruajnë regjistër të njësuar C2."
+    },
+    {
+      "id": "c2-u07-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso mbiemrin me konotacion POZITIV ('gëzim i çiltër, si i fëmijës'):",
+      "sentenceWithBlank": "Despite decades in science, the inventor kept a ___ wonder at nature.",
+      "accepted": [
+        "childlike"
+      ],
+      "options": [
+        "childlike",
+        "childish",
+        "stingy",
+        "blunt"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Childlike wonder' = habi e bukur dhe e çiltër."
+    },
+    {
+      "id": "c2-u07-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në regjistër të lartë: Komiteti e shtyu votimin deri të premten.",
+      "tokens": [
+        "The",
+        "panel",
+        "deferred",
+        "its",
+        "verdict",
+        "until",
+        "Friday."
+      ],
+      "acceptedEn": [
+        "The panel deferred its verdict until Friday."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Defer a verdict / vote'."
+    },
+    {
+      "id": "c2-u07-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Tactful",
+        "diplomacy",
+        "outlasts",
+        "blunt",
+        "ultimatums."
+      ],
+      "acceptedEn": [
+        "Tactful diplomacy outlasts blunt ultimatums."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kontrast mes 'tactful' dhe 'blunt'."
+    },
+    {
+      "id": "c2-u07-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në regjistër formal (pa 'put off'): Vendosëm ta shtyjmë publikimin.",
+      "acceptedEn": [
+        "We decided to defer publication.",
+        "We chose to defer publication.",
+        "We agreed to defer the release."
+      ],
+      "hintSq": "'Defer publication / release'.",
+      "errorTags": [],
+      "explanationSq": "'Defer' është shkalla më e lartë formale e 'put off'."
+    }
+  ]
+}

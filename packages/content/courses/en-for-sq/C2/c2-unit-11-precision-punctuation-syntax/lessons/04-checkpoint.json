@@ -1,0 +1,108 @@
+{
+  "id": "c2-u11-l04-checkpoint",
+  "unitId": "c2-u11-precision-punctuation-syntax",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Shenjat e pikësimit të lartë dhe ritmi i prozës (Semicolon, Em-Dash & Colon Mastery)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c2-u11-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali respekton 100% rregullat e pikëpresjes dhe dy pikave?",
+      "options": [
+        "Editing requires patience; moreover, one principle rules all: cut verbose noise.",
+        "Editing requires patience, moreover, one principle rules all.",
+        "Great essays need: lucid logic, cadence, and brevity."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'; moreover,' dhe ':' pas fjalisë së plotë ('one principle rules all:')."
+    },
+    {
+      "id": "c2-u11-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso mbiemrin që do të thotë 'i shkurtër, i prerë e pa fjalë të tepërta':",
+      "sentenceWithBlank": "His ___ two-sentence memo left zero doubt about Tuesday's deadline.",
+      "accepted": [
+        "terse",
+        "lucid"
+      ],
+      "options": [
+        "terse",
+        "verbose",
+        "parenthetical",
+        "bloated"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Terse memo'."
+    },
+    {
+      "id": "c2-u11-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me '; nevertheless,': Prova dështoi; megjithatë, ekipi mësoi mjaft.",
+      "acceptedEn": [
+        "The trial failed; nevertheless, the team learned plenty.",
+        "The test failed; nevertheless, the team learned a lot.",
+        "The trial failed; nevertheless, the team learned much."
+      ],
+      "hintSq": "'The trial failed; nevertheless, ...'.",
+      "errorTags": [],
+      "explanationSq": "Pikëpresje + 'nevertheless,'."
+    },
+    {
+      "id": "c2-u11-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Sintaksa e kthjellët shmang fjalitë fjalëshumë.",
+      "tokens": [
+        "Lucid",
+        "syntax",
+        "avoids",
+        "verbose",
+        "clutter."
+      ],
+      "acceptedEn": [
+        "Lucid syntax avoids verbose clutter."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Lucid syntax' vs 'verbose clutter'."
+    },
+    {
+      "id": "c2-u11-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Every parenthetical aside should illuminate the main claim, never bury it.",
+      "options": [
+        "Çdo shënim ndërhyrës duhet ta ndriçojë tezën kryesore, kurrë ta varrosë atë.",
+        "Shënimet ndërhyrëse duhet të jenë më të gjata se fjalia kryesore.",
+        "Teza kryesore s'duhet përmendur."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Parenthetical aside'."
+    },
+    {
+      "id": "c2-u11-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Nuanced",
+        "punctuation",
+        "gives",
+        "prose",
+        "clear",
+        "rhythm."
+      ],
+      "acceptedEn": [
+        "Nuanced punctuation gives prose clear rhythm."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Sintaksa dhe pikësimi i nuancuar."
+    }
+  ]
+}

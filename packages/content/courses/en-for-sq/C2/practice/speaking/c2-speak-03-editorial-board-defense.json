@@ -1,0 +1,73 @@
+{
+  "id": "c2-speak-03-editorial-board-defense",
+  "cefr": "C2",
+  "titleSq": "Bordi Redaktorial: Mbrojtja e një investigimi të ndjeshëm para botimit",
+  "settingSq": "Je kryeredaktori që mbron publikimin e një raporti investigativ përballë këshilltares ligjore të gazetës.",
+  "aiPersonaName": "Av. Nora",
+  "aiPersonaRoleSq": "Këshilltare Ligjore e Medias",
+  "xp": 45,
+  "goalsSq": [
+    "Përdor terminologjinë e provave dhe ligjit ('substantiate', 'corroboration', 'disinterested', 'beyond reproach')",
+    "Shmang gabimet klasike ('raises the question', 'fraught with', 'defer to')",
+    "Merr vendim të prerë por të përgjegjshëm ('err on the side of', 'come what may')"
+  ],
+  "targetPhrases": [
+    "Every citation has been substantiated...",
+    "We erred on the side of caution...",
+    "Our sourcing stays beyond reproach.",
+    "Let's not gloss over any..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Publishing an allegation naming two regional contractors is fraught with defamation risk. Are your sources genuinely disinterested, or could this turn into a Pyrrhic victory in court?",
+      "aiTranslationSq": "Publikimi i një akuze me emra kontraktorësh mbart plot rrezik shpifjeje. A janë burimet vërtet të paanshme, apo mund të kthehet në fitore të Pirros në gjykatë?",
+      "goalSq": "Siguroje me gjuhë të lartë ('substantiated', 'corroboration', 'scrupulous').",
+      "hintEn": "Every invoice discrepancy has been substantiated by three disinterested auditors; our corroboration stays scrupulous.",
+      "acceptedKeywords": [
+        "substantiated",
+        "disinterested",
+        "corroboration",
+        "scrupulous",
+        "verified",
+        "reproach",
+        "evidence"
+      ],
+      "sampleReplyEn": "Every serial invoice was substantiated independently by three disinterested forensic accountants—our factual corroboration is scrupulous."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "What about paragraph six? The wording implies intentional deception before prosecutors have ruled. Shouldn't we soften that phrase somewhat?",
+      "aiTranslationSq": "Po paragrafi gjashtë? Formulimi nënkupton mashtrim të qëllimshëm para vendimit të prokurorisë. A s'duhet ta zbutim disi atë shprehje?",
+      "goalSq": "Pranoje me takt ('I gladly defer to...', 'err on the side of caution') pa braktisur faktet.",
+      "hintEn": "I gladly defer to your legal phrasing there—let's err on the side of caution without glossing over verified figures.",
+      "acceptedKeywords": [
+        "defer",
+        "caution",
+        "side",
+        "gloss",
+        "tactful",
+        "adjust",
+        "merit"
+      ],
+      "sampleReplyEn": "Your point is well taken and I gladly defer to legal counsel on wording—let's err on the side of restraint without glossing over the verified math."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "One final check: are you satisfied the corrected final proof honors every editorial standard before it hits print at midnight?",
+      "aiTranslationSq": "Një kontroll i fundit: a je i bindur se kopja e rishikuar nderon çdo standard redaktorial para shtypit në mesnatë?",
+      "goalSq": "Përmbyll me frazë formale C2 ('beyond reproach', 'notwithstanding', 'stands the test').",
+      "hintEn": "Litigation risks notwithstanding, our corrected edition stands utterly beyond reproach and upholds public redress.",
+      "acceptedKeywords": [
+        "reproach",
+        "notwithstanding",
+        "lucid",
+        "mastery",
+        "public",
+        "print",
+        "ready"
+      ],
+      "sampleReplyEn": "Costly pressures notwithstanding, the revised text is concise, wholly substantiated, and stands utterly beyond reproach."
+    }
+  ]
+}

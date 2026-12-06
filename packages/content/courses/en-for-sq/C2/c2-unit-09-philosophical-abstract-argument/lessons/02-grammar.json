@@ -1,0 +1,118 @@
+{
+  "id": "c2-u09-l02-grammar",
+  "unitId": "c2-u09-philosophical-abstract-argument",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Shmangia e Sofizmave ('Begging the Question') dhe Nyjet Logjike C2",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-logical-argumentation",
+    "slug": "c2-logical-argumentation-and-fallacies",
+    "titleSq": "Argumentimi Formal, Sofizmat dhe 'Begging the Question'",
+    "explanationSq": "1) Ç'do të thotë realisht 'begging the question' në nivelin C2? NUK do të thotë 'ngre pyetjen' (për atë thuhet 'raises the question'!), por është sofizmi rrethor (circular reasoning) ku përfundimi merret i mirëqenë brenda premisës! P.sh.: 'Reading boosts grades because good books make better scores.' 2) Shprehje të larta kundërshtuese pa u acaruar: 'Even granting that...' (Edhe sikur ta pranojmë se...), 'It does not follow that...' (= Nuk rrjedh logjikisht se...), 'To conflate X with Y is to miss...'.",
+    "albanianContrastSq": "Një ngatërresë shumë e përhapur madje edhe mes folësve vendas është 'begging the question' vs 'raising the question'. Në ese akademike C2, nëse do të thuash thjesht 'Kjo ngre pyetjen se pse...', përdor 'This RAISES / PROMPTS the question of why...'. Ruaje 'begs the question' vetëm për kritikën logjike kur dikush bën arsyetim rrethor!",
+    "commonErrors": [
+      {
+        "wrong": "Delayed bus schedules beg the question of where municipal tickets went.",
+        "right": "Delayed bus schedules raise the question of where municipal revenues went.",
+        "noteSq": "Kur do të thuash 'kjo sjell/ngre pyetjen e...', përdor 'RAISE the question' (jo 'beg the question'!).",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "That argument conflates cost between value.",
+        "right": "That argument conflates cost with value.",
+        "noteSq": "Folja 'conflate' lidhet me 'WITH' ('conflate X with Y'), jo me 'between'.",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u09-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë dallimin C2 mes 'raise the question' dhe 'beg the question'?",
+      "options": [
+        "Empty labs prompt—wait: raise the question of why grants paused mid-year.",
+        "Empty labs beg the question of why grants paused mid-year.",
+        "Your claim conflates speed between fluency."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Raise the question of...' = ngre pyetjen se..."
+    },
+    {
+      "id": "c2-u09-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën te nyja logjike 'Nuk rrjedh domosdoshmërisht se...':",
+      "sentenceWithBlank": "Costs rose mildly; however, it does not ___ that quality fell.",
+      "accepted": [
+        "follow"
+      ],
+      "options": [
+        "follow",
+        "grant",
+        "premise",
+        "conflate"
+      ],
+      "errorTags": [],
+      "explanationSq": "'It does not follow that...' (= non sequitur / nuk rrjedh se)."
+    },
+    {
+      "id": "c2-u09-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto lëshimin argumentues: Edhe sikur ta pranojmë atë premisë, kostoja mbetet.",
+      "tokens": [
+        "Even",
+        "granting",
+        "that",
+        "premise,",
+        "the",
+        "cost",
+        "remains."
+      ],
+      "acceptedEn": [
+        "Even granting that premise, the cost remains."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Even granting that...' = lëshim i mençur në debat C2."
+    },
+    {
+      "id": "c2-u09-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Framing",
+        "it",
+        "thus",
+        "creates",
+        "a",
+        "false",
+        "dichotomy."
+      ],
+      "acceptedEn": [
+        "Framing it thus creates a false dichotomy."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'False dichotomy' = zgjedhje e rreme bardh e zi."
+    },
+    {
+      "id": "c2-u09-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk rrjedh logjikisht se të gjithë do të largohen.",
+      "acceptedEn": [
+        "It does not follow that everyone will leave.",
+        "It doesn't follow that everyone will leave.",
+        "It does not follow that all will leave."
+      ],
+      "hintSq": "'It does not follow that...'.",
+      "errorTags": [],
+      "explanationSq": "Shprehje klasike e logjikës akademike."
+    }
+  ]
+}

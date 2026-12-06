@@ -1,0 +1,112 @@
+{
+  "id": "c2-u10-l04-checkpoint",
+  "unitId": "c2-u10-phrasal-verbs-literary-idioms",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Foljet frazore abstrakte dhe sintaksa me 'it' të avancuar (Abstract Phrasals & Extraposition)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c2-u10-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka ekstrapozimin me 'it' dhe foljen frazore 100% të saktë?",
+      "options": [
+        "Auditors deemed it irresponsible to gloss over unsubstantiated charges.",
+        "Auditors deemed irresponsible to gloss over unsubstantiated charges.",
+        "Their entire plan boils down with timely funding."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Deemed IT irresponsible to...' + 'gloss over'."
+    },
+    {
+      "id": "c2-u10-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen formale që do të thotë 'zbeh / zvogëloj rëndësinë':",
+      "sentenceWithBlank": "Inspectors refused to ___ the risks flagged in Appendix Three.",
+      "accepted": [
+        "downplay",
+        "preclude"
+      ],
+      "options": [
+        "downplay",
+        "bolster",
+        "entail",
+        "substantiate"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Downplay the risks'."
+    },
+    {
+      "id": "c2-u10-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Kjo nënkupton domosdoshmërisht verifikim të dyfishtë (me 'entails').",
+      "acceptedEn": [
+        "This entails double verification.",
+        "That entails double verification.",
+        "It entails double checking."
+      ],
+      "hintSq": "'This entails...'.",
+      "errorTags": [],
+      "explanationSq": "'Entail' = sjell si kërkesë ose pasojë të pandashme."
+    },
+    {
+      "id": "c2-u10-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Na takon ta forcojmë sigurinë para publikimit.",
+      "tokens": [
+        "It",
+        "behooves",
+        "us",
+        "to",
+        "bolster",
+        "security",
+        "first."
+      ],
+      "acceptedEn": [
+        "It behooves us to bolster security first."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'It behooves us to...'."
+    },
+    {
+      "id": "c2-u10-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh mesazhin e saktë:",
+      "audioTextEn": "Subsequent records substantiated her memo, leaving no room to gloss over flaws.",
+      "options": [
+        "Regjistrat pasues e vërtetuan shënimin e saj, duke mos lënë vend për anashkalim të metash.",
+        "Regjistrat pasues e kundërshtuan shënimin e saj.",
+        "Shënimi u fshi nga arkiva."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Substantiated' + 'gloss over'."
+    },
+    {
+      "id": "c2-u10-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Policy",
+        "success",
+        "hinges",
+        "on",
+        "honest",
+        "funding."
+      ],
+      "acceptedEn": [
+        "Policy success hinges on honest funding."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Hinge ON'."
+    }
+  ]
+}

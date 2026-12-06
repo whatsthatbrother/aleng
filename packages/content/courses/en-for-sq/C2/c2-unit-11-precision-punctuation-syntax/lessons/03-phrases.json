@@ -1,0 +1,138 @@
+{
+  "id": "c2-u11-l03-phrases",
+  "unitId": "c2-u11-precision-punctuation-syntax",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Modele pikësimi dhe shprehje redaktoriale C2",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "p-c2-semicolon-contrast",
+      "textEn": "Data informs decisions; wisdom interprets what numbers omit.",
+      "meaningSq": "Të dhënat informojnë vendimet; mençuria interpreton çfarë lënë jashtë shifrat.",
+      "register": "formal",
+      "contextSq": "Përdorim elegant i pikëpresjes për kontrast pa lidhëz.",
+      "exampleEn": "Speed wins headlines; accuracy builds trust.",
+      "exampleSq": "Shpejtësia fiton tituj; saktësia ndërton besim.",
+      "cefr": "C2"
+    },
+    {
+      "id": "p-c2-colon-reveal",
+      "textEn": "One principle guided every revision: brevity serves clarity.",
+      "meaningSq": "Një parim udhëhoqi çdo rishikim: shkurtësia i shërben qartësisë.",
+      "register": "formal",
+      "contextSq": "Dy pikat pas fjalisë së plotë për të zbuluar thelbin.",
+      "exampleEn": "His rule stayed simple: verify before publishing.",
+      "exampleSq": "Rregulli i tij mbeti i thjeshtë: verifiko para botimit.",
+      "cefr": "C2"
+    },
+    {
+      "id": "p-c2-em-dash-emphasis",
+      "textEn": "Three engineers—each working independently—flagged the exact same flaw.",
+      "meaningSq": "Tre inxhinierë — secili duke punuar veçmas — sinjalizuan saktësisht të njëjtën të metë.",
+      "register": "formal",
+      "contextSq": "Viza e gjatë ('em-dash') për ndërhyrje ekspresive në mes të fjalisë.",
+      "exampleEn": "Clarity—not volume—earns reader trust.",
+      "exampleSq": "Qartësia — jo vëllimi — fiton besimin e lexuesit.",
+      "cefr": "C2"
+    },
+    {
+      "id": "p-c2-however-semicolon",
+      "textEn": "Drafts tightened nicely; moreover, footnotes became effortless to verify.",
+      "meaningSq": "Draftet u ngjeshën bukur; për më tepër, shënimet u bënë të lehta për verifikim.",
+      "register": "formal",
+      "contextSq": "Pikëpresja para ndajfoljeve lidhëse ('moreover', 'consequently', 'nonetheless').",
+      "exampleEn": "Costs dipped; consequently, enrollment expanded.",
+      "exampleSq": "Kostot ranë; si rrjedhojë, regjistrimet u rritën.",
+      "cefr": "C2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c2-u11-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shenjë pikësimi shton theks dramatik rreth një shënimi ndërhyrës në mes të fjalisë?",
+      "options": [
+        "em-dash (—)",
+        "colon (:)",
+        "slash (/)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Vizat e gjata ('em-dashes — ... —') japin frymëmarrje dhe theks të fortë."
+    },
+    {
+      "id": "c2-u11-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shenjën e pikësimit me rolin e saj kryesor në C2:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "; however,",
+          "sq": "lidh dy fjali të plota pa comma splice"
+        },
+        {
+          "id": "p2",
+          "en": ": explanation",
+          "sq": "shpjegon ose liston pas klauzole të plotë"
+        },
+        {
+          "id": "p3",
+          "en": "— aside —",
+          "sq": "veçon ndërhyrje me theks të fortë"
+        },
+        {
+          "id": "p4",
+          "en": "terse syntax",
+          "sq": "fjali e prerë me ekonomi fjalësh"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Mjetet e stilistikës redaktoriale."
+    },
+    {
+      "id": "c2-u11-l3-ex3",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën C2 për tekst 'të stërzgjatur me fjalë të tepërta':",
+      "sentenceWithBlank": "Tight editing turned a ___ forty-page report into ten lucid pages.",
+      "accepted": [
+        "verbose"
+      ],
+      "options": [
+        "verbose",
+        "terse",
+        "lucid",
+        "salient"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Verbose' (= fjalëshumë) vs 'lucid' (= kristal i qartë)."
+    },
+    {
+      "id": "c2-u11-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Clarity—not jargon—distinguishes serious scholarship.",
+      "acceptedSq": [
+        "Qartësia — jo zhargoni — dallon shkencën serioze.",
+        "Kthjelltësia — dhe jo zhargoni — e dallon dijen serioze."
+      ],
+      "hintSq": "Ruaj kontrastin me viza të gjata.",
+      "errorTags": [],
+      "explanationSq": "Kontrast ekspresiv me dy viza të gjata."
+    },
+    {
+      "id": "c2-u11-l3-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Though terse, her editorial remained remarkably nuanced and lucid throughout.",
+      "options": [
+        "Ndonëse i shkurtër e i prerë, editoriali i saj mbeti çuditërisht i nuancuar e i kthjellët fund e krye.",
+        "Editoriali ishte kaq i gjatë sa u lodhën lexuesit.",
+        "Tekstit i mungonin nuancat."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Though terse' + 'nuanced and lucid'."
+    }
+  ]
+}

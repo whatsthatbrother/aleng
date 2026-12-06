@@ -1,0 +1,118 @@
+{
+  "id": "c2-u11-l02-grammar",
+  "unitId": "c2-u11-precision-punctuation-syntax",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Pikëpresja (';'), Dy Pikat (':'), Viza e Gjatë ('—') dhe Comma Splice",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-punctuation-rhythm",
+    "slug": "c2-punctuation-and-prose-rhythm",
+    "titleSq": "Pikëpresja, Dy Pikat, Em-Dash dhe Eliminimi i Comma Splice",
+    "explanationSq": "1) Pikëpresja (';') bashkon dy fjali të plota të lidhura ngushtë në kuptim, ose vendoset PARA ndajfoljeve lidhëse ('however', 'nevertheless', 'moreover', 'consequently'): 'Draft one was verbose; however, draft two achieved clarity.' (Kurrë presje para 'however' kur lidh dy fjali të plota!). 2) Dy pikat (':') hapin shpjegim, provë ose listë VETËM pas një fjalie të plotë ('Three risks remain: cost, scope, and time'; KURRË 'The three risks are: cost...'!). 3) Viza e gjatë ('—') jep theks dramatik ose rrethon një sqarim.",
+    "albanianContrastSq": "Në shqip jemi mësuar të vendosim presje para 'megjithatë / prandaj' edhe mes dy fjalish të plota, ose dy pika menjëherë pas foljes 'janë:'! Në anglishten formale C2: 1) Presja para 'however' mes dy fjalish të plota krijon COMMA SPLICE (gabim klasik në IELTS/CPE — duhet '; however,'); 2) Dy pikat NUK duhet të ndajnë foljen/parafjalën nga lista e vet ('The core pillars include: trust...' = GABIM; duhet 'Three pillars matter: trust...' ose pa dy pika!).",
+    "commonErrors": [
+      {
+        "wrong": "Revenue rose cleanly in Q2, however, shipping fees climbed too.",
+        "right": "Revenue rose cleanly in Q2; however, shipping fees climbed too.",
+        "noteSq": "Mes dy fjalish të plota, para 'however / moreover / therefore' duhet PIKËPRESJE (';'), jo presje!",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Our strategy relies on: speed, honesty, and care.",
+        "right": "Our strategy relies on three habits: speed, honesty, and care.",
+        "noteSq": "Mos vendos ':' pas parafjalës ose foljes pa mbyllur më parë një fjali të plotë.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u11-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë pikësimin botues C2 pa comma splice?",
+      "options": [
+        "The first essay was terse; nevertheless, its closing paragraph carried quiet power.",
+        "The first essay was terse, nevertheless, its closing paragraph carried quiet power.",
+        "Good writing depends on: structure, tone, and rhythm."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Pikëpresje ';' para 'nevertheless,' lidh dy klauzola të pavarura."
+    },
+    {
+      "id": "c2-u11-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh shenjën e saktë të pikësimit që bashkon dy fjali të plota me 'consequently':",
+      "sentenceWithBlank": "Editing trimmed forty redundant adjectives___ consequently, clarity surged.",
+      "accepted": [
+        ";"
+      ],
+      "options": [
+        ";",
+        ",",
+        ":",
+        "/"
+      ],
+      "errorTags": [],
+      "explanationSq": "Pikëpresja ';' parandalon comma splice para 'consequently,'."
+    },
+    {
+      "id": "c2-u11-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë korrekte me dy pika pas fjalie të plotë:",
+      "tokens": [
+        "Two",
+        "virtues",
+        "anchor",
+        "style:",
+        "precision",
+        "and",
+        "restraint."
+      ],
+      "acceptedEn": [
+        "Two virtues anchor style: precision and restraint."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Two virtues anchor style:' është klauzolë e plotë para ':'."
+    },
+    {
+      "id": "c2-u11-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Verbose",
+        "notes",
+        "blur",
+        "meaning;",
+        "lucid",
+        "lines",
+        "stick."
+      ],
+      "acceptedEn": [
+        "Verbose notes blur meaning; lucid lines stick."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pikëpresja ';' pa lidhëz balancon dy fjali simetrike."
+    },
+    {
+      "id": "c2-u11-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur '; however,': Plani ishte konciz; megjithatë, kostoja mbeti e lartë.",
+      "acceptedEn": [
+        "The plan was concise; however, the cost stayed high.",
+        "The plan was concise; however, the cost remained high.",
+        "The plan was concise; however, costs stayed high."
+      ],
+      "hintSq": "'...concise; however, ...'.",
+      "errorTags": [],
+      "explanationSq": "'; however,' shmang gabimin më klasik të eseve."
+    }
+  ]
+}

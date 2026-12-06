@@ -1,0 +1,73 @@
+{
+  "id": "c2-speak-02-oxford-union-debate",
+  "cefr": "C2",
+  "titleSq": "Debati i Oxford Union: Retorika, kiazmi dhe çmontimi i argumentit",
+  "settingSq": "Je folës kryesor në një sallë universitare duke argumentuar pse leximi i thellë letrar mbetet i pazëvendësueshëm në epokën e algoritmeve.",
+  "aiPersonaName": "Prof. Julian",
+  "aiPersonaRoleSq": "Kundërshtar i Tezës",
+  "xp": 45,
+  "goalsSq": [
+    "Përdor përmbysjen retorike ose paralelizmin ('Not merely...', 'Little wonder that...')",
+    "Kundërshto sofizmat me elegancë ('Even granting that', 'It does not follow that', 'conflate')",
+    "Ruaj ritmin dhe intonacionin e qetë C2 ('panacea', 'antithesis', 'hubris')"
+  ],
+  "targetPhrases": [
+    "To conflate speed with mastery...",
+    "Even granting your premise...",
+    "Not merely what we read, but how we reason.",
+    "It does not follow that..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Honestly, when summaries deliver the gist of a three-hundred-page treatise in ten seconds, isn't insisting on slow cover-to-cover reading merely romantic nostalgia?",
+      "aiTranslationSq": "Sinqerisht, kur përmbledhjet sjellin thelbin e një traktati 300-faqësh në 10 sekonda, a s'është këmbëngulja për lexim të ngadaltë thjesht nostalgji romantike?",
+      "goalSq": "Përgjigju me 'conflate' ose 'Not merely ... but ...' duke treguar se përmbledhja humbet nuancën.",
+      "hintEn": "To conflate information retrieval with deep comprehension misses the cadence and nuance that shape how we reason.",
+      "acceptedKeywords": [
+        "conflate",
+        "merely",
+        "nuance",
+        "cadence",
+        "comprehension",
+        "wonder",
+        "fallacy"
+      ],
+      "sampleReplyEn": "To conflate skimming bullet points with genuine thought is a subtle fallacy; slow reading shapes not merely what we know, but how we reason."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "Yet modern clinicians and engineers barely have twenty minutes between shifts. Surely brief synthesized briefs outperform unread books gathering dust!",
+      "aiTranslationSq": "Megjithatë mjekët e inxhinierët mezi kanë njëzet minuta mes turnesh. Sigurisht përmbledhjet e shkurtra janë më mirë se librat e palexuar plot pluhur!",
+      "goalSq": "Bëj lëshim taktik ('Even granting that...') pastaj ktheje me 'it does not follow that' ose 'albeit'.",
+      "hintEn": "Even granting that busy triage demands concise briefs, albeit practical ones, it does not follow that books grow obsolete.",
+      "acceptedKeywords": [
+        "granting",
+        "follow",
+        "albeit",
+        "obsolete",
+        "panacea",
+        "merit",
+        "conducive"
+      ],
+      "sampleReplyEn": "Even granting that triage teams need concise digests—albeit carefully vetted ones—it does not follow that sustained argument becomes obsolete."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "One final sentence for undecided voters in this hall before ballots close: why cast their vote with you tonight?",
+      "aiTranslationSq": "Një fjali e fundit për votuesit e pavendosur në sallë: pse ta hedhin votën për anën tënde sonte?",
+      "goalSq": "Jep një fjali kurorëzuese me paralelizëm ose përmbysje ('Such is...', 'Never before...', 'antithesis').",
+      "hintEn": "Ask not how fast tools answer, ask how discerning our questions remain—for curiosity is the antithesis of automated inertia.",
+      "acceptedKeywords": [
+        "antithesis",
+        "such",
+        "never",
+        "ask",
+        "discerning",
+        "mastery",
+        "eloquence"
+      ],
+      "sampleReplyEn": "Ask not how fast an engine replies, ask how discerning our questions remain—for active thought is the antithesis of passive habit."
+    }
+  ]
+}

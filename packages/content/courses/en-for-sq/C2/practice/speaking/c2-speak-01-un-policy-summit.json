@@ -1,0 +1,73 @@
+{
+  "id": "c2-speak-01-un-policy-summit",
+  "cefr": "C2",
+  "titleSq": "Samiti Europian: Diplomacia e ekuilibruar dhe zbutja epistemike",
+  "settingSq": "Je kryenegociatori i delegacionit në një samit mbi rregullimin e infrastrukturës digjitale dhe të drejtave të punëtorëve.",
+  "aiPersonaName": "Ambasadorja Elena",
+  "aiPersonaRoleSq": "Kryesuese e Samitit Europian",
+  "xp": 45,
+  "goalsSq": [
+    "Shmang dikotomitë e rreme duke përdorur sintaksë të balancuar ('false dichotomy', 'conversely')",
+    "Përdor diplomacinë dhe lidhësoren formulaike ('Far be it from me', 'defer final', 'it behooves us')",
+    "Përmbyll me vizion bindës ('albeit', 'beyond reproach', 'tantamount to')"
+  ],
+  "targetPhrases": [
+    "Far be it from me to dismiss...",
+    "Setting safety against speed creates a false dichotomy.",
+    "It behooves both delegations to...",
+    "Ignoring oversight is tantamount to..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Ambassador, several capitals argue that strict privacy audits will freeze startup innovation overnight. Must Europe choose squarely between citizen protection and technological agility?",
+      "aiTranslationSq": "Ambasador, disa kryeqytete argumentojnë se auditimet e rrepta të privatësisë do ta ngrijnë inovacionin brenda natës. A duhet të zgjedhë Europa prerë mes mbrojtjes së qytetarëve dhe shkathtësisë teknologjike?",
+      "goalSq": "Çmonto dilemën binare duke përdorur 'false dichotomy' dhe 'on the contrary / conversely'.",
+      "hintEn": "Framing privacy against innovation sets up a false dichotomy; on the contrary, transparent audits bolster lasting trust.",
+      "acceptedKeywords": [
+        "dichotomy",
+        "contrary",
+        "conflate",
+        "bolster",
+        "trust",
+        "far",
+        "agility"
+      ],
+      "sampleReplyEn": "Far be it from me to overlook startup speed, yet pitting safety against agility sets up a false dichotomy; on the contrary, clear safeguards bolster market trust."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "Fair point—yet smaller member states fear opaque regional exceptions might silently turn into permanent loopholes. How would you prevent precedent drift?",
+      "aiTranslationSq": "Pikë e drejtë — megjithatë shtetet e vogla i druhen faktit se përjashtimet e errëta mund të kthehen heshtazi në zbrazëtira të përhershme. Si ta parandaloni devijimin e precedentit?",
+      "goalSq": "Përdor 'lest' (pa mohim!) ose 'tantamount to + -ing' për garanci ligjore.",
+      "hintEn": "It behooves us to mandate annual sunset reviews, lest temporary waivers turn into permanent precedent.",
+      "acceptedKeywords": [
+        "lest",
+        "tantamount",
+        "precedent",
+        "behooves",
+        "pursuant",
+        "audit",
+        "waiver"
+      ],
+      "sampleReplyEn": "It behooves us to require automatic sunset clauses pursuant to Article Nine, lest narrow temporary exemptions set a perilous precedent."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "With forty delegations listening live, what closing pledge defines our shared charter going forward?",
+      "aiTranslationSq": "Me dyzet delegacione që po na ndjekin drejtpërdrejt, cili zotim përmbyllës e përcakton kartën tonë të përbashkët?",
+      "goalSq": "Mbylle me prozë oratorike ('Not only... but also', 'albeit', 'stand the test of time').",
+      "hintEn": "Not only must our charter prove lucid today, albeit concise, but it must also remain beyond reproach for decades.",
+      "acceptedKeywords": [
+        "not only",
+        "albeit",
+        "reproach",
+        "clarity",
+        "time",
+        "eloquent",
+        "stewardship"
+      ],
+      "sampleReplyEn": "Not only must this charter stay lucid—albeit compact—but it must also hold every platform beyond reproach for generations to come."
+    }
+  ]
+}
