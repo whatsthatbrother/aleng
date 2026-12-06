@@ -1,0 +1,120 @@
+{
+  "id": "b1-u06-l02-grammar",
+  "unitId": "b1-u06-phrasal-verbs-daily",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Foljet frazore të ndashme: 'turn it down'!",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-phrasal-verbs-separable",
+    "slug": "b1-phrasal-verbs-separable",
+    "titleSq": "Rendi te foljet frazore: 'turn down the offer' vs 'turn it down'",
+    "explanationSq": "Te foljet frazore të ndashme ('turn down, put off, figure out, pick up'): 1) Me një emër të plotë ke dy mundësi ('turn down the music' OSE 'turn the music down'); 2) Kur emrin e zëvendëson me PËREMËR ('it, him, her, them'), përemri shkon DETYRIMISHT NË MES: 'turn it down', 'put it off', 'figure it out'. Te foljet e pandashme me 3 fjalë ('look after, run out of'), gjithçka rri bashkë ('look after her').",
+    "albanianContrastSq": "Shqipfolësit shpesh e vendosin përemrin në fund: 'I turned down it' ose 'Put off it'. Në anglisht kjo është e gabuar — përemri hyn gjithmonë mes foljes dhe parafjalës ('I turned it down', 'Put it off').",
+    "commonErrors": [
+      {
+        "wrong": "The music is loud—please turn down it.",
+        "right": "The music is loud—please turn it down.",
+        "noteSq": "Përemri ('it, them, him, her') futet gjithmonë në mes te foljet frazore të ndashme.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Who will look the kids after?",
+        "right": "Who will look after the kids?",
+        "noteSq": "'Look after' është e pandashme: fjalët nuk ndahen.",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u06-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë me përemrin 'it':",
+      "options": [
+        "I couldn't figure out it.",
+        "I couldn't figure it out.",
+        "I couldn't it figure out."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përemri 'it' hyn në mes: 'figure it out'."
+    },
+    {
+      "id": "b1-u06-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me pjesën e duhur pas 'ran out':",
+      "sentenceWithBlank": "Oh no, we ran out ___ milk for the coffee.",
+      "accepted": [
+        "of"
+      ],
+      "options": [
+        "of",
+        "from",
+        "with",
+        "at"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Struktura e plotë është 'run out OF something'."
+    },
+    {
+      "id": "b1-u06-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ai e refuzoi atë (ofertën).",
+      "tokens": [
+        "He",
+        "turned",
+        "it",
+        "down",
+        "politely."
+      ],
+      "acceptedEn": [
+        "He turned it down politely."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Turned it down' me 'it' në mes."
+    },
+    {
+      "id": "b1-u06-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Please",
+        "look",
+        "after",
+        "your",
+        "health."
+      ],
+      "acceptedEn": [
+        "Please look after your health."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Look after' është e pandashme."
+    },
+    {
+      "id": "b1-u06-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Mos e shtyj atë! (përdor 'put off')",
+      "acceptedEn": [
+        "Don't put it off!",
+        "Do not put it off!",
+        "Don't put it off."
+      ],
+      "hintSq": "Vendos 'it' në mes të 'put' dhe 'off'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Don't put it off!'"
+    }
+  ]
+}

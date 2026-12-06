@@ -1,0 +1,114 @@
+{
+  "id": "b1-u01-l04-checkpoint",
+  "unitId": "b1-u01-present-perfect-continuous",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Vazhdimësia e veprimeve (Present Perfect Continuous)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u01-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "He is studying medicine since 2022.",
+        "He has been studying medicine since 2022.",
+        "He has been study medicine for 2022."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Veprim që zgjat që nga 2022: 'has been studying since 2022'."
+    },
+    {
+      "id": "b1-u01-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë (pa nyjën 'a' dhe pa shumës):",
+      "sentenceWithBlank": "You have made fantastic ___ this month.",
+      "accepted": [
+        "progress"
+      ],
+      "options": [
+        "progress",
+        "progresses",
+        "effort",
+        "exhausted"
+      ],
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Progress' është e panumërueshme."
+    },
+    {
+      "id": "b1-u01-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Dukesh i dërrmuar! A ke punuar orë shtesë?",
+      "tokens": [
+        "Have",
+        "you",
+        "been",
+        "working",
+        "overtime",
+        "recently?"
+      ],
+      "acceptedEn": [
+        "Have you been working overtime recently?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetja: 'Have you been working...?'"
+    },
+    {
+      "id": "b1-u01-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Po pres prej dy orësh.",
+      "acceptedEn": [
+        "I have been waiting for two hours.",
+        "I've been waiting for two hours."
+      ],
+      "hintSq": "Përdor 'have been waiting for...'",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Kohëzgjatja me 'for two hours'."
+    },
+    {
+      "id": "b1-u01-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "She has read twenty pages so far today.",
+      "options": [
+        "Ajo ka lexuar njëzet faqe deri tani sot.",
+        "Ajo po fle gjithë ditën.",
+        "Ajo ka punuar orë shtesë mbrëmë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Numër i saktë faqesh ('twenty pages') -> Present Perfect Simple."
+    },
+    {
+      "id": "b1-u01-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "I've",
+        "been",
+        "meaning",
+        "to",
+        "thank",
+        "you."
+      ],
+      "acceptedEn": [
+        "I've been meaning to thank you."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Shprehje e bukur falënderimi me vonesë."
+    }
+  ]
+}

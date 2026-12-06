@@ -184,9 +184,11 @@ export function UnitPathMap({
                 className={cn(
                   "flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-bold transition-all",
                   active
-                    ? lvl.code === "A2"
-                      ? "border-sky-500 bg-sky-50 text-sky-900 shadow-sm dark:bg-sky-950/50 dark:text-sky-200"
-                      : "border-emerald-500 bg-emerald-50 text-emerald-900 shadow-sm dark:bg-emerald-950/50 dark:text-emerald-200"
+                    ? lvl.code === "B1"
+                      ? "border-violet-500 bg-violet-50 text-violet-900 shadow-sm dark:bg-violet-950/50 dark:text-violet-200"
+                      : lvl.code === "A2"
+                        ? "border-sky-500 bg-sky-50 text-sky-900 shadow-sm dark:bg-sky-950/50 dark:text-sky-200"
+                        : "border-emerald-500 bg-emerald-50 text-emerald-900 shadow-sm dark:bg-emerald-950/50 dark:text-emerald-200"
                     : "border-border/80 bg-card text-muted-foreground hover:text-foreground"
                 )}
               >
@@ -194,9 +196,11 @@ export function UnitPathMap({
                   className={cn(
                     "inline-flex h-5 items-center rounded-md px-1.5 text-[11px] font-extrabold",
                     active
-                      ? lvl.code === "A2"
-                        ? "bg-sky-600 text-white dark:bg-sky-500 dark:text-zinc-950"
-                        : "bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950"
+                      ? lvl.code === "B1"
+                        ? "bg-violet-600 text-white dark:bg-violet-500 dark:text-zinc-950"
+                        : lvl.code === "A2"
+                          ? "bg-sky-600 text-white dark:bg-sky-500 dark:text-zinc-950"
+                          : "bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950"
                       : "bg-muted text-muted-foreground"
                   )}
                 >
@@ -217,9 +221,11 @@ export function UnitPathMap({
         <Card
           className={cn(
             "md:col-span-2 bg-gradient-to-br via-card to-card",
-            level.code === "A2"
-              ? "border-sky-500/30 from-sky-50 dark:from-sky-950/50"
-              : "border-emerald-500/30 from-emerald-50 dark:from-emerald-950/50"
+            level.code === "B1"
+              ? "border-violet-500/30 from-violet-50 dark:from-violet-950/50"
+              : level.code === "A2"
+                ? "border-sky-500/30 from-sky-50 dark:from-sky-950/50"
+                : "border-emerald-500/30 from-emerald-50 dark:from-emerald-950/50"
           )}
         >
           <CardHeader className="pb-3">
@@ -227,9 +233,11 @@ export function UnitPathMap({
               <span
                 className={cn(
                   "inline-flex items-center rounded-full px-3 py-0.5 text-xs font-bold",
-                  level.code === "A2"
-                    ? "bg-sky-500/15 text-sky-700 dark:text-sky-400"
-                    : "bg-emerald-500/15 text-emerald-700 dark:text-emerald-400"
+                  level.code === "B1"
+                    ? "bg-violet-500/15 text-violet-700 dark:text-violet-400"
+                    : level.code === "A2"
+                      ? "bg-sky-500/15 text-sky-700 dark:text-sky-400"
+                      : "bg-emerald-500/15 text-emerald-700 dark:text-emerald-400"
                 )}
               >
                 Niveli {level.code}

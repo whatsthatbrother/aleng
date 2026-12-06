@@ -1,0 +1,123 @@
+{
+  "id": "b1-u04-l02-grammar",
+  "unitId": "b1-u04-reported-speech",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Reported Speech: say vs tell, backshift & pyetjet",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-reported-speech",
+    "slug": "b1-reported-speech",
+    "titleSq": "Ligjërata e zhdrejtë (said, told, asked)",
+    "explanationSq": "Kur raportojmë fjalët e dikujt në të shkuarën, koha shkon një hap pas: Present Simple → Past Simple ('am → was'), 'will → would', 'can → could'. Kujdes: 'said (that) ...' vs 'told ME (that) ...' ('tell' kërkon personin!). Te pyetjet e zhdrejta përdoret rendi pohues dhe HIQET 'do/did': 'Where do you live?' → 'She asked where I lived.'",
+    "albanianContrastSq": "Dy gabime klasike të shqipfolësve: 1) 'He told that he is tired' (gabim: 'tell' duhet të ketë personin: 'He told ME that he WAS tired' ose përdor 'He said'); 2) 'She asked where did I go' (gabim: hiq 'did' dhe ktheje në rend pohues: 'She asked where I had gone / went').",
+    "commonErrors": [
+      {
+        "wrong": "He told that he would arrive late.",
+        "right": "He said that he would arrive late.",
+        "noteSq": "Pa personin pas foljes përdoret 'said'; 'told' kërkon patjetër personin ('told me').",
+        "errorTag": "ALB_SAY_TELL"
+      },
+      {
+        "wrong": "She asked me where did I work.",
+        "right": "She asked me where I worked.",
+        "noteSq": "Në pyetjet e zhdrejta nuk përdoret 'do/did' dhe kryefjala del para foljes.",
+        "errorTag": "ALB_DO_SUPPORT"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u04-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh raportimin e saktë të frazës 'Where do you live?':",
+      "options": [
+        "He asked me where did I live.",
+        "He asked me where I lived.",
+        "He told where I live."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Hiqet 'did' dhe folja shkon në Past Simple: 'where I lived'."
+    },
+    {
+      "id": "b1-u04-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'said' ose 'told' (shiko: s'ka person pas boshllëkut):",
+      "sentenceWithBlank": "Anna ___ that she couldn't attend the meeting.",
+      "accepted": [
+        "said"
+      ],
+      "options": [
+        "said",
+        "told",
+        "reminded",
+        "warned"
+      ],
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "Kur pason direkt 'that' pa person, përdoret 'said'."
+    },
+    {
+      "id": "b1-u04-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ai më tha se do të më ndihmonte ('will → would').",
+      "tokens": [
+        "He",
+        "told",
+        "me",
+        "he",
+        "would",
+        "help."
+      ],
+      "acceptedEn": [
+        "He told me he would help."
+      ],
+      "errorTags": [
+        "ALB_SAY_TELL",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Told me' + 'he would help'."
+    },
+    {
+      "id": "b1-u04-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "asked",
+        "if",
+        "I",
+        "was",
+        "ready."
+      ],
+      "acceptedEn": [
+        "She asked if I was ready."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetjet Po/Jo të zhdrejta lidhen me 'if / whether' dhe rend pohues."
+    },
+    {
+      "id": "b1-u04-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo tha se ishte e lodhur.",
+      "acceptedEn": [
+        "She said she was tired.",
+        "She said that she was tired."
+      ],
+      "hintSq": "'Is' bëhet 'was'.",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "'She said (that) she was tired.'"
+    }
+  ]
+}

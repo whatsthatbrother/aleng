@@ -1,0 +1,121 @@
+{
+  "id": "b1-u05-l02-grammar",
+  "unitId": "b1-u05-modals-deduction",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Supozimet: must be / might be / can't be",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-modals-deduction",
+    "slug": "b1-modals-deduction",
+    "titleSq": "Supozimi logjik: 'must', 'might/could' dhe 'can't' (jo 'mustn't'!)",
+    "explanationSq": "Kur supozon tani nga provat që sheh: 1) 'must + folje' kur je ~95% i sigurt që PO ('She worked 12 hours; she must be exhausted'); 2) 'might / may / could + folje' kur je ~50% ('He isn't answering; he might be driving'); 3) 'can't + folje' kur je 95% i sigurt që JO ('He just ate dinner—he can't be hungry!').",
+    "albanianContrastSq": "Në shqip themi 'Ai s'duhet të jetë në shtëpi' (në kuptimin 's'ka mundësi'), prandaj shqipfolësit thonë gabimisht 'He mustn't be at home'. Gabim i madh! 'Mustn't' do të thotë vetëm NDALOHET! Për supozim mohues përdoret VETËM 'can't be' ('He can't be at home').",
+    "commonErrors": [
+      {
+        "wrong": "That mustn't be Besa—she is in Berlin today!",
+        "right": "That can't be Besa—she is in Berlin today!",
+        "noteSq": "E kundërta e 'must be' për supozim është 'can't be', kurrë 'mustn't be'.",
+        "errorTag": "ALB_FALSE_FRIEND"
+      },
+      {
+        "wrong": "He must to be at the office.",
+        "right": "He must be at the office.",
+        "noteSq": "Pas 'must' vjen direkt 'be', pa 'to'.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u05-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Mikja jote është në Itali sot, por dikush ngjan me të në rrugë. Çfarë thua?",
+      "options": [
+        "That mustn't be Anna!",
+        "That can't be Anna!",
+        "That doesn't must be Anna!"
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "Supozimi i pamundur shprehet me 'can't be'."
+    },
+    {
+      "id": "b1-u05-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso supozimin me siguri pozitive (dritat janë ndezur, makina aty):",
+      "sentenceWithBlank": "They ___ be home because all the lights are on.",
+      "accepted": [
+        "must"
+      ],
+      "options": [
+        "must",
+        "can't",
+        "shouldn't",
+        "didn't"
+      ],
+      "errorTags": [],
+      "explanationSq": "Kur provat tregojnë siguri pozitive -> 'must be'."
+    },
+    {
+      "id": "b1-u05-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Mund të bjerë shi më vonë ('might').",
+      "tokens": [
+        "It",
+        "might",
+        "rain",
+        "later",
+        "this",
+        "evening."
+      ],
+      "acceptedEn": [
+        "It might rain later this evening."
+      ],
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Might' tregon mundësi 50%."
+    },
+    {
+      "id": "b1-u05-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "could",
+        "be",
+        "stuck",
+        "in",
+        "traffic."
+      ],
+      "acceptedEn": [
+        "She could be stuck in traffic."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Could be stuck in traffic' = mund të ketë ngecur në trafik."
+    },
+    {
+      "id": "b1-u05-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk mund të jetë e vërtetë!",
+      "acceptedEn": [
+        "It can't be true!",
+        "That can't be true!",
+        "It cannot be true!"
+      ],
+      "hintSq": "Përdor 'can't be true'.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "Kurrë mos përdor 'mustn't be' në këtë rast."
+    }
+  ]
+}

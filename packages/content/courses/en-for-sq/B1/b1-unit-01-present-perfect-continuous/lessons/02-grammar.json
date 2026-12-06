@@ -1,0 +1,126 @@
+{
+  "id": "b1-u01-l02-grammar",
+  "unitId": "b1-u01-present-perfect-continuous",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Present Perfect Continuous (have/has been + -ing)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-present-perfect-continuous",
+    "slug": "b1-present-perfect-continuous",
+    "titleSq": "Have/has been + -ing vs Present Perfect Simple",
+    "explanationSq": "Përdor 'have/has been + folje-ing' për një veprim që filloi në të kaluarën dhe ende vazhdon ose sapo ka lënë gjurmë të dukshme ('I'm tired because I have been running'). Kur fokusohesh te sa herë ose sa gjëra ke përfunduar (numri/rezultati), përdor Present Perfect Simple ('I have written five emails today').",
+    "albanianContrastSq": "Në shqip themi 'Po studioj anglisht prej dy orësh' (me kohën e tashme!). Shqipfolësit shpesh thonë gabimisht 'I am studying English since two hours'. Në anglisht, kur thua sa zgjat deri tani, duhet 'have been studying for two hours' (ose 'since 9 AM').",
+    "commonErrors": [
+      {
+        "wrong": "I am waiting here since 30 minutes.",
+        "right": "I have been waiting here for 30 minutes.",
+        "noteSq": "Për veprimin që zgjat deri në momentin e tanishëm përdoret 'have been + -ing' dhe 'for' para kohëzgjatjes.",
+        "errorTag": "ALB_PRESENT_PERFECT"
+      },
+      {
+        "wrong": "She has been writing three reports today.",
+        "right": "She has written three reports today.",
+        "noteSq": "Kur përmend numrin e saktë të rezultateve ('three reports'), përdor 'have/has + V3'.",
+        "errorTag": "ALB_PRESENT_PERFECT"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u01-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "I am working here since three years.",
+        "I have been working here for three years.",
+        "I work here since three years."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Kohëzgjatja deri tani kërkon 'have been working' + 'for three years'."
+    },
+    {
+      "id": "b1-u01-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'for' ose 'since' para orës së fiksuar:",
+      "sentenceWithBlank": "It has been raining ___ 8 o'clock this morning.",
+      "accepted": [
+        "since"
+      ],
+      "options": [
+        "since",
+        "for",
+        "from",
+        "during"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Para një pike fikse në kohë (8 o'clock) përdoret 'since'."
+    },
+    {
+      "id": "b1-u01-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Prej sa kohësh po mëson anglisht?",
+      "tokens": [
+        "How",
+        "long",
+        "have",
+        "you",
+        "been",
+        "learning",
+        "English?"
+      ],
+      "acceptedEn": [
+        "How long have you been learning English?"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'How long have you been + -ing?' është pyetja standarde për kohëzgjatjen."
+    },
+    {
+      "id": "b1-u01-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë (fokus te numri = Simple):",
+      "tokens": [
+        "I",
+        "have",
+        "sent",
+        "four",
+        "emails",
+        "this",
+        "morning."
+      ],
+      "acceptedEn": [
+        "I have sent four emails this morning."
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Sepse ka sasi të përfunduar ('four emails'), përdoret 'have sent'."
+    },
+    {
+      "id": "b1-u01-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Po punoj orë shtesë kohët e fundit.",
+      "acceptedEn": [
+        "I have been working overtime lately.",
+        "I've been working overtime lately.",
+        "I have been working overtime recently."
+      ],
+      "hintSq": "Përdor 'I have been working...'",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'Have been working' shpreh veprimin e vazhdueshëm kohët e fundit."
+    }
+  ]
+}

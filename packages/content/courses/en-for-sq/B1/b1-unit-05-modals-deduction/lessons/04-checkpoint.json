@@ -1,0 +1,112 @@
+{
+  "id": "b1-u05-l04-checkpoint",
+  "unitId": "b1-u05-modals-deduction",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Supozimet dhe siguria (Modals of Deduction)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u05-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh supozimin e saktë:",
+      "options": [
+        "He mustn't be tired—he slept 11 hours!",
+        "He can't be tired—he slept 11 hours!",
+        "He must to be rested."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Can't be' shpreh pamundësi logjike."
+    },
+    {
+      "id": "b1-u05-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe:",
+      "sentenceWithBlank": "I have no ___ where I put my sunglasses.",
+      "accepted": [
+        "clue",
+        "idea"
+      ],
+      "options": [
+        "clue",
+        "doubt",
+        "likely",
+        "obvious"
+      ],
+      "errorTags": [],
+      "explanationSq": "'I have no clue' = S'kam asnjë ide."
+    },
+    {
+      "id": "b1-u05-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ajo sigurisht është në një takim tani.",
+      "tokens": [
+        "She",
+        "must",
+        "be",
+        "in",
+        "a",
+        "meeting",
+        "now."
+      ],
+      "acceptedEn": [
+        "She must be in a meeting now."
+      ],
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'Must be in a meeting' = jam i sigurt që është në takim."
+    },
+    {
+      "id": "b1-u05-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ka kuptim.",
+      "acceptedEn": [
+        "That makes sense.",
+        "It makes sense."
+      ],
+      "hintSq": "Përdor 'makes sense'.",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "Gjithmonë 'make sense' (jo 'do sense')."
+    },
+    {
+      "id": "b1-u05-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "There is no doubt that practice improves confidence.",
+      "options": [
+        "Nuk ka dyshim se praktika e rrit vetëbesimin.",
+        "Është e vështirë ta thuash nëse ndihmon.",
+        "Ajo dyshon se do të ketë shi."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'There is no doubt' = nuk ka dyshim."
+    },
+    {
+      "id": "b1-u05-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "He",
+        "might",
+        "know",
+        "the",
+        "explanation."
+      ],
+      "acceptedEn": [
+        "He might know the explanation."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Might + know' (mundësi)."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "b1-u05-l03-phrases",
+  "unitId": "b1-u05-modals-deduction",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje B1 për logjikën dhe hamendësimin",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b1-makes-sense",
+      "textEn": "That makes sense.",
+      "meaningSq": "Ka kuptim / Është logjike.",
+      "register": "neutral",
+      "contextSq": "Kur dikush të jep një shpjegim bindës dhe ti pajtohesh.",
+      "exampleEn": "Oh, the road was closed? That makes sense why you were late.",
+      "exampleSq": "Oh, rruga ishte e mbyllur? Ka kuptim pse u vonove.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-no-doubt",
+      "textEn": "There is no doubt about it.",
+      "meaningSq": "Nuk ka asnjë dyshim për këtë.",
+      "register": "neutral",
+      "contextSq": "Kur je plotësisht i bindur për një fakt.",
+      "exampleEn": "She is the best speaker in the room—there is no doubt about it.",
+      "exampleSq": "Ajo është folësja më e mirë në sallë — s'ka asnjë dyshim.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-have-a-feeling",
+      "textEn": "I have a feeling that...",
+      "meaningSq": "Kam një parandjenjë se...",
+      "register": "informal",
+      "contextSq": "Kur shpreh një intuitë ose hamendësim miqësor.",
+      "exampleEn": "I have a feeling that this summer is going to be great.",
+      "exampleSq": "Kam një parandjenjë se kjo verë do të jetë e mrekullueshme.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-hard-to-tell",
+      "textEn": "It's hard to tell.",
+      "meaningSq": "Është e vështirë ta thuash me siguri.",
+      "register": "neutral",
+      "contextSq": "Kur provat nuk mjaftojnë për të qenë i sigurt.",
+      "exampleEn": "Will the train arrive on time? It's hard to tell right now.",
+      "exampleSq": "A do të mbërrijë treni në kohë? Është e vështirë ta thuash tani.",
+      "cefr": "B1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u05-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Kolegu ta shpjegon pse u vonua raporti dhe arsyeja duket krejt logjike. Çfarë thua?",
+      "options": [
+        "That makes sense.",
+        "It's hard to tell.",
+        "There must be impossible."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'That makes sense' = Kjo ka plotësisht kuptim."
+    },
+    {
+      "id": "b1-u05-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "That makes sense.",
+          "sq": "Ka kuptim / Është logjike."
+        },
+        {
+          "id": "p2",
+          "en": "There's no doubt.",
+          "sq": "Nuk ka dyshim."
+        },
+        {
+          "id": "p3",
+          "en": "I have a feeling that...",
+          "sq": "Kam një parandjenjë se..."
+        },
+        {
+          "id": "p4",
+          "en": "It's hard to tell.",
+          "sq": "Është e vështirë ta thuash."
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje shumë të përdorura në bisedat e përditshme."
+    },
+    {
+      "id": "b1-u05-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "It's hard to tell without checking the numbers first.",
+      "options": [
+        "Është e vështirë ta thuash pa i kontrolluar shifrat më parë.",
+        "Nuk ka asnjë dyshim për shifrat.",
+        "Kam një parandjenjë të keqe."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'It's hard to tell' = vështirë të thuhet."
+    },
+    {
+      "id": "b1-u05-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "That makes total sense.",
+      "acceptedSq": [
+        "Kjo ka kuptim të plotë.",
+        "Ka plotësisht kuptim.",
+        "Është krejt logjike."
+      ],
+      "hintSq": "'Makes sense' = ka kuptim.",
+      "errorTags": [],
+      "explanationSq": "Fraze shumë e zakonshme pohimi."
+    },
+    {
+      "id": "b1-u05-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Kam një parandjenjë se do të funksionojë.",
+      "tokens": [
+        "I",
+        "have",
+        "a",
+        "feeling",
+        "it",
+        "will",
+        "work."
+      ],
+      "acceptedEn": [
+        "I have a feeling it will work."
+      ],
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Have a feeling' merr nyjën 'a'."
+    }
+  ]
+}

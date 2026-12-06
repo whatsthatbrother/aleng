@@ -21,8 +21,15 @@ export interface CompletePracticeResult {
   streakCurrent: number;
 }
 
-function inferCefrFromId(id: string): "A1" | "A2" {
-  return id.startsWith("a2-") ? "A2" : "A1";
+function inferCefrFromId(
+  id: string
+): "A1" | "A2" | "B1" | "B2" | "C1" | "C2" {
+  if (id.startsWith("c2-")) return "C2";
+  if (id.startsWith("c1-")) return "C1";
+  if (id.startsWith("b2-")) return "B2";
+  if (id.startsWith("b1-")) return "B1";
+  if (id.startsWith("a2-")) return "A2";
+  return "A1";
 }
 
 export async function completePracticeAction(

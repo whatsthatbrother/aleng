@@ -1,0 +1,117 @@
+{
+  "id": "b1-u03-l04-checkpoint",
+  "unitId": "b1-u03-past-perfect",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Ngjarje para së shkuarës (Past Perfect)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u03-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "When I got home, my parents had went out.",
+        "When I got home, my parents had gone out.",
+        "When I got home, my parents gone out."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Pas 'had' përdoret 'gone' (jo 'went')."
+    },
+    {
+      "id": "b1-u03-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me fjalën e saktë (jo mikun e rremë për 'realizoj projekt'!):",
+      "sentenceWithBlank": "Halfway to the airport, I ___ I had left my passport on the table.",
+      "accepted": [
+        "realized",
+        "noticed",
+        "discovered"
+      ],
+      "options": [
+        "realized",
+        "relief",
+        "meanwhile",
+        "missed"
+      ],
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Realize' = kuptoj papritur."
+    },
+    {
+      "id": "b1-u03-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Doli se kishim fituar.",
+      "tokens": [
+        "It",
+        "turned",
+        "out",
+        "that",
+        "we",
+        "had",
+        "won."
+      ],
+      "acceptedEn": [
+        "It turned out that we had won."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'It turned out that...' + Past Perfect."
+    },
+    {
+      "id": "b1-u03-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Çfarë lehtësimi!",
+      "acceptedEn": [
+        "What a relief!",
+        "What a relief"
+      ],
+      "hintSq": "Mos harro nyjën 'a'!",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'What a relief!'"
+    },
+    {
+      "id": "b1-u03-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "She didn't want to miss out on the summer internship.",
+      "options": [
+        "Ajo nuk donte ta humbiste stazhin e verës.",
+        "Ajo e kishte mbaruar stazhin më parë.",
+        "Ishte një vendim i papritur."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Miss out on' = humbas një rast."
+    },
+    {
+      "id": "b1-u03-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "He",
+        "discovered",
+        "who",
+        "had",
+        "sent",
+        "the",
+        "message."
+      ],
+      "acceptedEn": [
+        "He discovered who had sent the message."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Had sent' tregon veprimin para zbulimit."
+    }
+  ]
+}

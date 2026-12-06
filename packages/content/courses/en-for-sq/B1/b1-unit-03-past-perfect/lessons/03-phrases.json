@@ -1,0 +1,144 @@
+{
+  "id": "b1-u03-l03-phrases",
+  "unitId": "b1-u03-past-perfect",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje B1 për rrëfimet kohore",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b1-by-the-time",
+      "textEn": "By the time we arrived...",
+      "meaningSq": "Derisa mbërritëm ne (tashmë kishte ndodhur)...",
+      "register": "neutral",
+      "contextSq": "Shprehja kyçe që lidh Past Simple me Past Perfect.",
+      "exampleEn": "By the time we arrived, the shop had already closed.",
+      "exampleSq": "Derisa mbërritëm ne, dyqani ishte mbyllur tashmë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-before-i-knew-it",
+      "textEn": "Before I knew it...",
+      "meaningSq": "Pa e kuptuar fare / Sa hap e mbyll sytë...",
+      "register": "informal",
+      "contextSq": "Kur diçka ndodh shumë shpejt dhe befas.",
+      "exampleEn": "Before I knew it, the two-hour workshop had ended.",
+      "exampleSq": "Sa hap e mbyll sytë, trajnimi dyditor kishte mbaruar.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-turned-out",
+      "textEn": "It turned out that...",
+      "meaningSq": "Doli se / Rezultoi që...",
+      "register": "neutral",
+      "contextSq": "Kur zbulon të vërtetën ose fundin e papritur të një historie.",
+      "exampleEn": "It turned out that we had taken the wrong bus.",
+      "exampleSq": "Doli se kishim marrë autobusin e gabuar.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-nick-of-time",
+      "textEn": "In the nick of time",
+      "meaningSq": "Në momentin e fundit / Fiks në sekondën e duhur",
+      "register": "informal",
+      "contextSq": "Kur arrin diçka pikërisht para se të jetë tepër vonë.",
+      "exampleEn": "We reached the gate in the nick of time before boarding closed.",
+      "exampleSq": "Arritëm te porta në sekondën e fundit para se të mbyllej imbarkimi.",
+      "cefr": "B1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u03-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje do të thotë 'Doli se / Rezultoi që'?",
+      "options": [
+        "In the nick of time",
+        "It turned out that...",
+        "Easier said than done"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'It turned out that...' përdoret shumë shpesh kur zbulohet e vërteta."
+    },
+    {
+      "id": "b1-u03-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "By the time...",
+          "sq": "Derisa / Kur..."
+        },
+        {
+          "id": "p2",
+          "en": "It turned out that...",
+          "sq": "Doli se / Rezultoi që..."
+        },
+        {
+          "id": "p3",
+          "en": "Before I knew it",
+          "sq": "Sa hap e mbyll sytë"
+        },
+        {
+          "id": "p4",
+          "en": "In the nick of time",
+          "sq": "Në sekondën e fundit"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje të shkëlqyera lidhëse në nivelin B1."
+    },
+    {
+      "id": "b1-u03-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "It turned out that the meeting had been moved to Friday.",
+      "options": [
+        "Doli se takimi ishte shtyrë për të premten.",
+        "Mbërritëm në sekondën e fundit.",
+        "Askush nuk e kuptoi arsyen."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Had been moved' = ishte zhvendosur më parë."
+    },
+    {
+      "id": "b1-u03-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "We arrived in the nick of time.",
+      "acceptedSq": [
+        "Mbërritëm në momentin e fundit.",
+        "Arritëm fiks në momentin e fundit.",
+        "Mbërritëm në sekondën e fundit."
+      ],
+      "hintSq": "'In the nick of time' = fiks para se të mbyllej/ikë.",
+      "errorTags": [],
+      "explanationSq": "Idiomë klasike e rrëfimeve."
+    },
+    {
+      "id": "b1-u03-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Kur mbërritëm ne, filmi kishte filluar.",
+      "tokens": [
+        "By",
+        "the",
+        "time",
+        "we",
+        "arrived,",
+        "it",
+        "had",
+        "started."
+      ],
+      "acceptedEn": [
+        "By the time we arrived, it had started."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'By the time + Past Simple, Past Perfect'."
+    }
+  ]
+}

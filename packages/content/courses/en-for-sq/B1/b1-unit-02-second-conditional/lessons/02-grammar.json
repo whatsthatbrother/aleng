@@ -1,0 +1,123 @@
+{
+  "id": "b1-u02-l02-grammar",
+  "unitId": "b1-u02-second-conditional",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Kushtorja e dytë (If + Past Simple, would)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-second-conditional",
+    "slug": "b1-second-conditional",
+    "titleSq": "Kushtorja e dytë: 'If + Past Simple, would + folje'",
+    "explanationSq": "Përdor Kushtoren e Dytë për situata imagjinare ose të pamundura tani dhe në të ardhmen: 'If + Past Simple, ... would + folje bazë' ('If I spoke Japanese, I would move to Tokyo'). Te folja 'to be', forma më e preferuar me çdo kryefjalë është 'were' ('If I were you, I would accept the offer').",
+    "albanianContrastSq": "Shqipja thotë 'Sikur të kisha kohë, do të vija', kurse në anglisht shumë nxënës gabojnë duke vënë 'would' pas 'if': 'If I would have time'. Kurrë mos vendos 'would' brenda pjesës me 'if'! Pas 'if' vihet Past Simple ('If I had time').",
+    "commonErrors": [
+      {
+        "wrong": "If I would have more money, I would travel.",
+        "right": "If I had more money, I would travel.",
+        "noteSq": "Kurrë mos përdor 'would' pas 'if'; përdor 'had' (Past Simple).",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "If I am you, I wouldn't worry.",
+        "right": "If I were you, I wouldn't worry.",
+        "noteSq": "Për këshillat imagjinare thuhet 'If I were you' (jo 'If I am you').",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u02-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "If she would know English, she got the job.",
+        "If she knew English, she would get the job.",
+        "If she knows English, she would get the job."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'If + Past Simple (knew), would + folje bazë (would get)'."
+    },
+    {
+      "id": "b1-u02-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso këshillën standarde:",
+      "sentenceWithBlank": "If I ___ you, I would apply for that scholarship.",
+      "accepted": [
+        "were",
+        "was"
+      ],
+      "options": [
+        "were",
+        "am",
+        "would be",
+        "will be"
+      ],
+      "errorTags": [],
+      "explanationSq": "'If I were you' është forma e artë për këshilla."
+    },
+    {
+      "id": "b1-u02-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Sikur të kisha kohë, do të mësoja kitarë.",
+      "tokens": [
+        "If",
+        "I",
+        "had",
+        "time,",
+        "I",
+        "would",
+        "learn",
+        "guitar."
+      ],
+      "acceptedEn": [
+        "If I had time, I would learn guitar."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'If I had' (Past Simple) + 'I would learn'."
+    },
+    {
+      "id": "b1-u02-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "What",
+        "would",
+        "you",
+        "do",
+        "if",
+        "you",
+        "won?"
+      ],
+      "acceptedEn": [
+        "What would you do if you won?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetja: What + would + you + do + if + Past Simple."
+    },
+    {
+      "id": "b1-u02-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Në vendin tënd, unë do të prisja.",
+      "acceptedEn": [
+        "If I were you, I would wait.",
+        "If I were you, I'd wait."
+      ],
+      "hintSq": "Përdor 'If I were you...'",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'If I were you, I would wait.'"
+    }
+  ]
+}

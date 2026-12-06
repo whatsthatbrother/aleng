@@ -1,0 +1,116 @@
+{
+  "id": "b1-u02-l04-checkpoint",
+  "unitId": "b1-u02-second-conditional",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Situata hipotetike dhe ëndrrat (Second Conditional)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u02-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "If I would be rich, I'd travel.",
+        "If I were rich, I would travel.",
+        "If I was rich, I will travel."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kushtorja e dytë: 'If + were/Past Simple, would + folje'."
+    },
+    {
+      "id": "b1-u02-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me parafjalën e duhur:",
+      "sentenceWithBlank": "Good companies invest ___ their employees' training.",
+      "accepted": [
+        "in"
+      ],
+      "options": [
+        "in",
+        "on",
+        "to",
+        "for"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Gjithmonë 'invest in'."
+    },
+    {
+      "id": "b1-u02-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Po ta dija përgjigjen, do të ta thoja.",
+      "tokens": [
+        "If",
+        "I",
+        "knew",
+        "the",
+        "answer,",
+        "I",
+        "would",
+        "tell",
+        "you."
+      ],
+      "acceptedEn": [
+        "If I knew the answer, I would tell you."
+      ],
+      "errorTags": [
+        "ALB_SAY_TELL",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Tell you' pa 'to'."
+    },
+    {
+      "id": "b1-u02-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk po vendos dot.",
+      "acceptedEn": [
+        "I can't make up my mind.",
+        "I cannot make up my mind.",
+        "I can't decide."
+      ],
+      "hintSq": "Përdor idiomën 'make up my mind'.",
+      "errorTags": [],
+      "explanationSq": "'I can't make up my mind.'"
+    },
+    {
+      "id": "b1-u02-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Having remote work gives me the freedom to travel.",
+      "options": [
+        "Puna në distancë më jep lirinë të udhëtoj.",
+        "Nuk kam kohë të udhëtoj.",
+        "Sfida ishte shumë e madhe."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Freedom to travel' = liria për të udhëtuar."
+    },
+    {
+      "id": "b1-u02-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Imagine",
+        "having",
+        "your",
+        "own",
+        "business",
+        "someday."
+      ],
+      "acceptedEn": [
+        "Imagine having your own business someday."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'imagine' vjen folja me '-ing'."
+    }
+  ]
+}

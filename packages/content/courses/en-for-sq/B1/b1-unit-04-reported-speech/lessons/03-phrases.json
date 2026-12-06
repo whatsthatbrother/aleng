@@ -1,0 +1,143 @@
+{
+  "id": "b1-u04-l03-phrases",
+  "unitId": "b1-u04-reported-speech",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje B1 për përcjelljen e lajmeve",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b1-word-has-it",
+      "textEn": "Word has it that...",
+      "meaningSq": "Flitet se / Thuhet që...",
+      "register": "informal",
+      "contextSq": "Kur përcjell një lajm ose thashethem që po qarkullon.",
+      "exampleEn": "Word has it that the company is opening a new branch.",
+      "exampleSq": "Flitet se kompania po hap një degë të re.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-cut-long-story-short",
+      "textEn": "To cut a long story short...",
+      "meaningSq": "Për ta prerë shkurt...",
+      "register": "neutral",
+      "contextSq": "Varianti pak më i plotë B1 kur përmbledh një bisedë ose raport.",
+      "exampleEn": "To cut a long story short, she persuaded them to agree.",
+      "exampleSq": "Për ta prerë shkurt, ajo i bindi të pajtoheshin.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-let-me-remind",
+      "textEn": "Let me remind you that...",
+      "meaningSq": "Më lejo të të kujtoj se...",
+      "register": "formal",
+      "contextSq": "Shumë e dobishme në emaila dhe takime profesionale.",
+      "exampleEn": "Let me remind you that the deadline is tomorrow at noon.",
+      "exampleSq": "Më lejo t'ju kujtoj se afati i fundit është nesër në mesditë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-between-you-and-me",
+      "textEn": "Between you and me...",
+      "meaningSq": "Mes nesh / Të mbetet mes nesh...",
+      "register": "informal",
+      "contextSq": "Kur ndan diçka konfidenciale me një mik ose koleg.",
+      "exampleEn": "Between you and me, I think the rumor is false.",
+      "exampleSq": "Të mbetet mes nesh, mendoj se thashethemi është i rremë.",
+      "cefr": "B1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u04-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua në mënyrë natyrale 'Të mbetet mes nesh'?",
+      "options": [
+        "Between you and me...",
+        "Word has it...",
+        "Let me confirm you..."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Pas parafjalës 'between' përdoret gjithmonë 'me' (kurrë 'I')."
+    },
+    {
+      "id": "b1-u04-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Word has it that...",
+          "sq": "Flitet se..."
+        },
+        {
+          "id": "p2",
+          "en": "Between you and me...",
+          "sq": "Të mbetet mes nesh..."
+        },
+        {
+          "id": "p3",
+          "en": "Let me remind you",
+          "sq": "Më lejo të të kujtoj"
+        },
+        {
+          "id": "p4",
+          "en": "To cut a long story short",
+          "sq": "Për ta prerë shkurt"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza të natyrshme për komunikim B1."
+    },
+    {
+      "id": "b1-u04-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Between you and me, he wasn't very happy with the salary.",
+      "options": [
+        "Të mbetet mes nesh, ai nuk ishte shumë i kënaqur me pagën.",
+        "Ai e konfirmoi takimin për nesër.",
+        "Flitet se po hapet një degë e re."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Between you and me' = mes nesh."
+    },
+    {
+      "id": "b1-u04-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Word has it that she got promoted.",
+      "acceptedSq": [
+        "Flitet se ajo u ngrit në detyrë.",
+        "Thuhet se ajo mori promovim.",
+        "Flitet se u promovua."
+      ],
+      "hintSq": "'Word has it that...' = Flitet se...",
+      "errorTags": [],
+      "explanationSq": "Shprehje idiomatike për lajmet që qarkullojnë."
+    },
+    {
+      "id": "b1-u04-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën profesionale: Më lejo të të kujtoj afatin.",
+      "tokens": [
+        "Let",
+        "me",
+        "remind",
+        "you",
+        "about",
+        "the",
+        "deadline."
+      ],
+      "acceptedEn": [
+        "Let me remind you about the deadline."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Remind someone about something'."
+    }
+  ]
+}

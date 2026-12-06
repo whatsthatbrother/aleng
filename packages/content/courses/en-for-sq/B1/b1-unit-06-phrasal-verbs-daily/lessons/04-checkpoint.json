@@ -1,0 +1,113 @@
+{
+  "id": "b1-u06-l04-checkpoint",
+  "unitId": "b1-u06-phrasal-verbs-daily",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Foljet frazore të përditshme (Phrasal Verbs)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u06-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "The TV is loud, turn down it.",
+        "The TV is loud, turn it down.",
+        "The TV is loud, turn off it."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përemri 'it' futet gjithmonë në mes: 'turn it down'."
+    },
+    {
+      "id": "b1-u06-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë:",
+      "sentenceWithBlank": "We ran out ___ printer paper this morning.",
+      "accepted": [
+        "of"
+      ],
+      "options": [
+        "of",
+        "from",
+        "in",
+        "by"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Run out of' + sendi."
+    },
+    {
+      "id": "b1-u06-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ajo kujdeset për motrën e vogël.",
+      "tokens": [
+        "She",
+        "looks",
+        "after",
+        "her",
+        "little",
+        "sister."
+      ],
+      "acceptedEn": [
+        "She looks after her little sister."
+      ],
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Veta e tretë njëjës: 'looks after'."
+    },
+    {
+      "id": "b1-u06-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Do t'ia gjejmë zgjidhjen (përdor 'figure').",
+      "acceptedEn": [
+        "We will figure it out.",
+        "We'll figure it out."
+      ],
+      "hintSq": "Përdor 'figure it out'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'It' shkon në mes të 'figure' dhe 'out'."
+    },
+    {
+      "id": "b1-u06-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "He turned down the offer because he wanted to work from home.",
+      "options": [
+        "Ai e refuzoi ofertën sepse donte të punonte nga shtëpia.",
+        "Ai e pranoi ofertën menjëherë.",
+        "Ai mbeti pa bateri gjatë telefonatës."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Turn down an offer' = refuzoj një ofertë."
+    },
+    {
+      "id": "b1-u06-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Never",
+        "give",
+        "up",
+        "on",
+        "your",
+        "dreams."
+      ],
+      "acceptedEn": [
+        "Never give up on your dreams."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Mbyllje e shkëlqyer e njësisë së parë gjysmë të B1!"
+    }
+  ]
+}

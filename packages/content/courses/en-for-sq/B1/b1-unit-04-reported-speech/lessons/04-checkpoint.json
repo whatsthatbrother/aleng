@@ -1,0 +1,114 @@
+{
+  "id": "b1-u04-l04-checkpoint",
+  "unitId": "b1-u04-reported-speech",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Ligjërata e zhdrejtë (Reported Speech)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u04-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "He told that he could come.",
+        "He told me that he could come.",
+        "He said me that he could come."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "'Told me' (me person); 'said' (pa person ose me 'to me')."
+    },
+    {
+      "id": "b1-u04-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen e zhdrejtë (pa 'did'):",
+      "sentenceWithBlank": "The manager asked me when I ___ start.",
+      "accepted": [
+        "could",
+        "would"
+      ],
+      "options": [
+        "could",
+        "can",
+        "will",
+        "did"
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "'Can' zhvendoset në 'could' në ligjëratën e zhdrejtë."
+    },
+    {
+      "id": "b1-u04-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ajo e konfirmoi që kishte mbërritur.",
+      "tokens": [
+        "She",
+        "confirmed",
+        "that",
+        "she",
+        "had",
+        "arrived."
+      ],
+      "acceptedEn": [
+        "She confirmed that she had arrived."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kombinim i raportimit me Past Perfect."
+    },
+    {
+      "id": "b1-u04-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Më kujto të telefonoj nënën.",
+      "acceptedEn": [
+        "Remind me to call my mother.",
+        "Remind me to call mom."
+      ],
+      "hintSq": "Përdor 'Remind me to...'",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "Kujdes: 'Remind me', jo 'Remember me'!"
+    },
+    {
+      "id": "b1-u04-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "They warned us not to trust that strange website.",
+      "options": [
+        "Ata na paralajmëruan të mos i besojmë asaj faqeje të çuditshme.",
+        "Ata na bindën ta blejmë produktin.",
+        "Ata përmendën një lajm të mirë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Warned us not to...' = na paralajmëruan të mos..."
+    },
+    {
+      "id": "b1-u04-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Did",
+        "she",
+        "mention",
+        "why",
+        "she",
+        "left?"
+      ],
+      "acceptedEn": [
+        "Did she mention why she left?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pjesa e dytë pas 'why' mban rendin pohues ('she left')."
+    }
+  ]
+}
