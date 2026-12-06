@@ -1,0 +1,86 @@
+{
+  "id": "a1-speak-01-cafe",
+  "cefr": "A1",
+  "titleSq": "Porosit në kafene",
+  "settingSq": "Je në një kafene në mëngjes dhe po flet me baristin.",
+  "aiPersonaName": "Liam",
+  "aiPersonaRoleSq": "Barist në kafene",
+  "xp": 25,
+  "goalsSq": [
+    "Përshëndetu dhe porosit pijen tënde me 'please'",
+    "Trego nëse e do kafen për këtu apo me vete",
+    "Pyet sa kushton dhe paguaj me kartë"
+  ],
+  "targetPhrases": [
+    "I'd like a coffee, please.",
+    "To go, please.",
+    "How much is that?"
+  ],
+  "turns": [
+    {
+      "id": "t1",
+      "aiTextEn": "Good morning! Welcome to Green Cafe. What can I get for you today?",
+      "aiTranslationSq": "Mirëmëngjes! Mirë se vini te Green Cafe. Çfarë mund t'ju sjell sot?",
+      "goalSq": "Porosit një kafe ose ujë duke përdorur 'please'.",
+      "hintEn": "I'd like a black coffee, please.",
+      "acceptedKeywords": [
+        "coffee",
+        "water",
+        "tea",
+        "juice",
+        "please",
+        "like",
+        "have",
+        "get"
+      ],
+      "sampleReplyEn": "Good morning! I'd like a black coffee, please."
+    },
+    {
+      "id": "t2",
+      "aiTextEn": "Sure! Is that for here or to go?",
+      "aiTranslationSq": "Patjetër! Për këtu apo me vete?",
+      "goalSq": "Thuaj nëse e do 'for here' apo 'to go'.",
+      "hintEn": "To go, please.",
+      "acceptedKeywords": [
+        "here",
+        "go",
+        "takeaway"
+      ],
+      "sampleReplyEn": "To go, please."
+    },
+    {
+      "id": "t3",
+      "aiTextEn": "No problem. Anything else? Maybe some fresh bread or a sandwich?",
+      "aiTranslationSq": "Asnjë problem. Ndonjë gjë tjetër? Ndoshta pak bukë të freskët ose një sanduiç?",
+      "goalSq": "Përgjigju me mirësjellje (p.sh. 'No, thank you' ose 'Yes, a sandwich, please') dhe pyet për çmimin.",
+      "hintEn": "No, thank you. How much is that?",
+      "acceptedKeywords": [
+        "no",
+        "thank",
+        "yes",
+        "sandwich",
+        "bread",
+        "much",
+        "price",
+        "bill"
+      ],
+      "sampleReplyEn": "No, thank you. How much is that?"
+    },
+    {
+      "id": "t4",
+      "aiTextEn": "That is three euros, please. Would you like to pay by card or cash?",
+      "aiTranslationSq": "Janë tre euro, ju lutem. A dëshironi të paguani me kartë apo kesh?",
+      "goalSq": "Zgjidh kartën ose para kesh dhe falëndero baristin.",
+      "hintEn": "By card, please. Thank you!",
+      "acceptedKeywords": [
+        "card",
+        "cash",
+        "thank",
+        "please",
+        "bye",
+        "one"
+      ],
+      "sampleReplyEn": "By card, please. Thank you, have a good one!"
+    }
+  ]
+}

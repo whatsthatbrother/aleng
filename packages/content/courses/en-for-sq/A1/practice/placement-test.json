@@ -1,0 +1,182 @@
+{
+  "id": "test-placement-v1",
+  "kind": "placement",
+  "titleSq": "Testi Diagnostikues i Nivelit (A1 → B2)",
+  "descriptionSq": "12 pyetje të shpejta (Fjalor, Gramatikë, Lexim, Dëgjim) për të zbuluar nivelin tënd të saktë CEFR në anglisht.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "pl-01",
+      "cefr": "A1",
+      "skill": "grammar",
+      "promptSq": "Zgjidh fjalinë e saktë në anglisht:",
+      "options": [
+        "Am from Tirana.",
+        "I am teacher.",
+        "I am a student from Tirana.",
+        "I have 22 years old."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Duhet përemri 'I', forma 'am', nyja 'a' para profesionit dhe 'to be' për moshën."
+    },
+    {
+      "id": "pl-02",
+      "cefr": "A1",
+      "skill": "vocab",
+      "promptSq": "Çfarë do të thotë 'library' në anglisht?",
+      "options": [
+        "Librari (dyqan ku blen libra)",
+        "Bibliotekë (ku lexon dhe merr libra hua)",
+        "Gjimnaz",
+        "Fabrikë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Library' është bibliotekë (mik i rremë me fjalën 'librari' = bookshop)."
+    },
+    {
+      "id": "pl-03",
+      "cefr": "A1",
+      "skill": "listening",
+      "promptSq": "Dëgjo audion dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "The meeting is on Monday at nine o'clock.",
+      "options": [
+        "Takimi është të martën në dhjetë.",
+        "Takimi është të hënën në orën nëntë.",
+        "Takimi u anulua.",
+        "Kam një mbledhje çdo mëngjes."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'On Monday at nine o'clock' = të hënën në orën nëntë."
+    },
+    {
+      "id": "pl-04",
+      "cefr": "A2",
+      "skill": "grammar",
+      "promptSq": "Zgjidh fjalinë e saktë me mohim:",
+      "options": [
+        "I didn't see nothing.",
+        "I don't know nobody here.",
+        "She didn't go anywhere yesterday.",
+        "She doesn't works on Sunday."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Anglishtja nuk lejon mohim të dyfishtë ('didn't ... anywhere') dhe pas doesn't folja s'merr '-s'."
+    },
+    {
+      "id": "pl-05",
+      "cefr": "A2",
+      "skill": "reading",
+      "promptSq": "Lexo mesazhin dhe zgjidh përgjigjen e saktë:",
+      "contextEn": "Hi Driton, my train was delayed by twenty minutes, so I'm running late. Please order your coffee and don't wait for me!",
+      "options": [
+        "Autori ka arritur tashmë në kafene.",
+        "Treni i autorit ka 20 minuta vonesë.",
+        "Dritoni nuk pi kafe.",
+        "Treni u anulua plotësisht."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'My train was delayed by twenty minutes' = treni im ka 20 minuta vonesë."
+    },
+    {
+      "id": "pl-06",
+      "cefr": "A2",
+      "skill": "vocab",
+      "promptSq": "Plotëso fjalinë: 'My luggage ___ very heavy, so could you help me?'",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Luggage' është emër i panumërueshëm dhe merr gjithmonë foljen në njëjës ('is')."
+    },
+    {
+      "id": "pl-07",
+      "cefr": "B1",
+      "skill": "grammar",
+      "promptSq": "Cila fjali përdor saktë Present Perfect për përvojën?",
+      "options": [
+        "I live in London since 2021.",
+        "I am living in London since three years.",
+        "I have lived in London since 2021.",
+        "I lived in London since 2021."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për një veprim që nisi në të shkuarën dhe vazhdon tani me 'since', përdoret Present Perfect ('have lived')."
+    },
+    {
+      "id": "pl-08",
+      "cefr": "B1",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe zgjidh çfarë vendosi folësi:",
+      "audioTextEn": "Actually, I was going to take the bus, but it started raining, so I took a taxi instead.",
+      "options": [
+        "Shkoi me autobus sepse ishte diell.",
+        "Eci në këmbë në shi.",
+        "Mori taksi sepse filloi shiu.",
+        "Qëndroi në shtëpi."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'It started raining, so I took a taxi instead' = mori taksi në vend të autobusit."
+    },
+    {
+      "id": "pl-09",
+      "cefr": "B1",
+      "skill": "reading",
+      "promptSq": "Lexo njoftimin dhe gjej kuptimin e saktë:",
+      "contextEn": "Notice: Customers who wish to exchange items must bring their receipt within 14 days of purchase. Refunds are issued to the original payment card.",
+      "options": [
+        "Mund t'i kthesh produktet edhe pa faturë.",
+        "Ndërrimi bëhet brenda 14 ditëve me faturë.",
+        "Paratë kthehen vetëm kesh në dorë.",
+        "Dyqani nuk pranon kthime."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Must bring their receipt within 14 days of purchase.'"
+    },
+    {
+      "id": "pl-10",
+      "cefr": "B2",
+      "skill": "vocab",
+      "promptSq": "Çfarë do të thotë 'eventually' në fjalinë: 'After hours of negotiation, they eventually reached an agreement'?",
+      "options": [
+        "Ndoshta / eventualisht",
+        "Menjëherë në fillim",
+        "Më në fund / pas gjithë asaj kohe",
+        "Përkohësisht"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Eventually' është mik i rremë: do të thotë 'më në fund', jo 'ndoshta'."
+    },
+    {
+      "id": "pl-11",
+      "cefr": "B2",
+      "skill": "grammar",
+      "promptSq": "Zgjidh strukturën e saktë të Third Conditional:",
+      "options": [
+        "If I would have known earlier, I would help you.",
+        "If I had known earlier, I would have helped you.",
+        "If I knew earlier, I would have helped you.",
+        "If I had knew earlier, I had helped you."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Third Conditional (pendesë/hipotezë në të shkuarën): If + Past Perfect ('had known'), ... 'would have' + Past Participle ('helped')."
+    },
+    {
+      "id": "pl-12",
+      "cefr": "B2",
+      "skill": "reading",
+      "promptSq": "Lexo paragrafin dhe nxirr përfundimin e saktë:",
+      "contextEn": "While remote work eliminates daily commuting and boosts flexibility, researchers note that spontaneous collaboration among new team members tends to decline unless intentional check-ins are scheduled.",
+      "options": [
+        "Puna nga distanca e rrit komunikimin spontan pa pasur nevojë për takime.",
+        "Studimi thotë se punonjësit duhet të kthehen 100% në zyrë.",
+        "Edhe pse shmang udhëtimin ditor, puna nga distanca ul bashkëpunimin spontan pa takime të planifikuara.",
+        "Punonjësit e rinj punojnë më ngadalë nga shtëpia."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Teksti balancon përfitimin (eliminates commuting) me sfidën (spontaneous collaboration declines without intentional check-ins)."
+    }
+  ]
+}

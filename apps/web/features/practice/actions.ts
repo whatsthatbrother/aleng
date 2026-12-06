@@ -172,3 +172,287 @@ export async function saveGlossaryWordToSrsAction(
 
   return { saved: true };
 }
+
+const submitWritingSchema = z.object({
+  promptId: z.string().min(1),
+  text: z.string().min(1),
+  score: z.number().min(0).max(1),
+  feedback: z.unknown(),
+  xp: z.number().int().positive(),
+});
+
+export async function submitWritingAction(
+  raw: z.infer<typeof submitWritingSchema>
+): Promise<CompletePracticeResult> {
+  const input = submitWritingSchema.parse(raw);
+
+  const supabase = await createServerSupabaseClient();
+  if (!supabase) {
+    return { savedToCloud: false, xpEarned: input.xp, streakCurrent: 0 };
+  }
+
+  const { data: claimsData } = await supabase.auth.getClaims();
+  const userId = claimsData?.claims?.sub;
+  if (!userId) {
+    return { savedToCloud: false, xpEarned: input.xp, streakCurrent: 0 };
+  }
+
+  const email =
+    typeof claimsData.claims.email === "string"
+      ? claimsData.claims.email
+      : "nxenes";
+  await supabase.from("profiles").upsert(
+    { user_id: userId, display_name: email.split("@")[0] || "Nxënës" },
+    { onConflict: "user_id", ignoreDuplicates: true }
+  );
+
+  await supabase.from("writing_submissions").insert({
+    user_id: userId,
+    prompt_id: input.promptId,
+    text: input.text,
+    ai_feedback: input.feedback ?? {},
+    score: input.score,
+  });
+
+  await supabase.from("xp_events").insert({
+    user_id: userId,
+    source: `practice:writing:${input.promptId}`,
+    amount: input.xp,
+  });
+
+  const { data: streakRow } = await supabase
+    .from("streaks")
+    .select("current, longest, last_active_date, freezes")
+    .eq("user_id", userId)
+    .maybeSingle();
+
+  const today = new Date().toISOString().slice(0, 10);
+  const nextStreak = updateStreak(
+    {
+      current: streakRow?.current ?? 0,
+      longest: streakRow?.longest ?? 0,
+      lastActiveDate: streakRow?.last_active_date ?? null,
+      freezes: streakRow?.freezes ?? 0,
+    },
+    today
+  );
+
+  await supabase.from("streaks").upsert(
+    {
+      user_id: userId,
+      current: nextStreak.current,
+      longest: nextStreak.longest,
+      last_active_date: nextStreak.lastActiveDate,
+      freezes: nextStreak.freezes,
+    },
+    { onConflict: "user_id" }
+  );
+
+  await supabase.from("skill_scores").upsert(
+    {
+      user_id: userId,
+      skill: "writing",
+      cefr_estimate: "A1",
+      score: input.score,
+      updated_at: new Date().toISOString(),
+    },
+    { onConflict: "user_id,skill" }
+  );
+
+  revalidatePath("/practice");
+  revalidatePath("/profile");
+  revalidatePath("/learn");
+
+  return {
+    savedToCloud: true,
+    xpEarned: input.xp,
+    streakCurrent: nextStreak.current,
+  };
+}
+
+const completeSpeakingSchema = z.object({
+  scenarioId: z.string().min(1),
+  transcript: z.unknown(),
+  feedback: z.unknown(),
+  durationSeconds: z.number().int().nonnegative(),
+  xp: z.number().int().positive(),
+  score: z.number().min(0).max(1),
+});
+
+export async function completeSpeakingScenarioAction(
+  raw: z.infer<typeof completeSpeakingSchema>
+): Promise<CompletePracticeResult> {
+  const input = completeSpeakingSchema.parse(raw);
+
+  const supabase = await createServerSupabaseClient();
+  if (!supabase) {
+    return { savedToCloud: false, xpEarned: input.xp, streakCurrent: 0 };
+  }
+
+  const { data: claimsData } = await supabase.auth.getClaims();
+  const userId = claimsData?.claims?.sub;
+  if (!userId) {
+    return { savedToCloud: false, xpEarned: input.xp, streakCurrent: 0 };
+  }
+
+  const email =
+    typeof claimsData.claims.email === "string"
+      ? claimsData.claims.email
+      : "nxenes";
+  await supabase.from("profiles").upsert(
+    { user_id: userId, display_name: email.split("@")[0] || "Nxënës" },
+    { onConflict: "user_id", ignoreDuplicates: true }
+  );
+
+  await supabase.from("speaking_sessions").insert({
+    user_id: userId,
+    scenario_id: input.scenarioId,
+    transcript: input.transcript ?? [],
+    feedback: input.feedback ?? {},
+    duration_s: input.durationSeconds,
+  });
+
+  await supabase.from("xp_events").insert({
+    user_id: userId,
+    source: `practice:speaking:${input.scenarioId}`,
+    amount: input.xp,
+  });
+
+  const { data: streakRow } = await supabase
+    .from("streaks")
+    .select("current, longest, last_active_date, freezes")
+    .eq("user_id", userId)
+    .maybeSingle();
+
+  const today = new Date().toISOString().slice(0, 10);
+  const nextStreak = updateStreak(
+    {
+      current: streakRow?.current ?? 0,
+      longest: streakRow?.longest ?? 0,
+      lastActiveDate: streakRow?.last_active_date ?? null,
+      freezes: streakRow?.freezes ?? 0,
+    },
+    today
+  );
+
+  await supabase.from("streaks").upsert(
+    {
+      user_id: userId,
+      current: nextStreak.current,
+      longest: nextStreak.longest,
+      last_active_date: nextStreak.lastActiveDate,
+      freezes: nextStreak.freezes,
+    },
+    { onConflict: "user_id" }
+  );
+
+  await supabase.from("skill_scores").upsert(
+    {
+      user_id: userId,
+      skill: "speaking",
+      cefr_estimate: "A1",
+      score: input.score,
+      updated_at: new Date().toISOString(),
+    },
+    { onConflict: "user_id,skill" }
+  );
+
+  revalidatePath("/practice");
+  revalidatePath("/profile");
+  revalidatePath("/learn");
+
+  return {
+    savedToCloud: true,
+    xpEarned: input.xp,
+    streakCurrent: nextStreak.current,
+  };
+}
+
+const submitPlacementSchema = z.object({
+  testId: z.string().min(1),
+  estimatedCefr: z.enum(["A1", "A2", "B1", "B2"]),
+  perSkillScores: z.record(z.string(), z.number()),
+  passed: z.boolean(),
+  xp: z.number().int().positive(),
+});
+
+export async function submitPlacementTestAction(
+  raw: z.infer<typeof submitPlacementSchema>
+): Promise<CompletePracticeResult> {
+  const input = submitPlacementSchema.parse(raw);
+
+  const supabase = await createServerSupabaseClient();
+  if (!supabase) {
+    return { savedToCloud: false, xpEarned: input.xp, streakCurrent: 0 };
+  }
+
+  const { data: claimsData } = await supabase.auth.getClaims();
+  const userId = claimsData?.claims?.sub;
+  if (!userId) {
+    return { savedToCloud: false, xpEarned: input.xp, streakCurrent: 0 };
+  }
+
+  const email =
+    typeof claimsData.claims.email === "string"
+      ? claimsData.claims.email
+      : "nxenes";
+  await supabase.from("profiles").upsert(
+    {
+      user_id: userId,
+      display_name: email.split("@")[0] || "Nxënës",
+      current_level: input.estimatedCefr,
+    },
+    { onConflict: "user_id" }
+  );
+
+  await supabase.from("test_attempts").insert({
+    user_id: userId,
+    test_id: input.testId,
+    per_skill_scores: input.perSkillScores,
+    passed: input.passed,
+  });
+
+  await supabase.from("xp_events").insert({
+    user_id: userId,
+    source: `placement:${input.testId}`,
+    amount: input.xp,
+  });
+
+  const { data: streakRow } = await supabase
+    .from("streaks")
+    .select("current, longest, last_active_date, freezes")
+    .eq("user_id", userId)
+    .maybeSingle();
+
+  const today = new Date().toISOString().slice(0, 10);
+  const nextStreak = updateStreak(
+    {
+      current: streakRow?.current ?? 0,
+      longest: streakRow?.longest ?? 0,
+      lastActiveDate: streakRow?.last_active_date ?? null,
+      freezes: streakRow?.freezes ?? 0,
+    },
+    today
+  );
+
+  await supabase.from("streaks").upsert(
+    {
+      user_id: userId,
+      current: nextStreak.current,
+      longest: nextStreak.longest,
+      last_active_date: nextStreak.lastActiveDate,
+      freezes: nextStreak.freezes,
+    },
+    { onConflict: "user_id" }
+  );
+
+  revalidatePath("/practice");
+  revalidatePath("/profile");
+  revalidatePath("/learn");
+
+  return {
+    savedToCloud: true,
+    xpEarned: input.xp,
+    streakCurrent: nextStreak.current,
+  };
+}

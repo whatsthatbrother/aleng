@@ -4,6 +4,7 @@ import { createServerSupabaseClient } from "@/lib/supabase/server";
 import {
   ProfileView,
   type CheckpointSpec,
+  type PracticeCounts,
   type ProfileSummary,
 } from "@/features/profile/profile-view";
 
@@ -15,8 +16,7 @@ export default async function ProfilePage() {
   );
   const checkpointSpecs: CheckpointSpec[] = unitsWithLessons.map((u) => ({
     unitId: u.unit.id,
-    checkpointId:
-      u.lessons.find((l) => l.type === "checkpoint")?.id ?? "",
+    checkpointId: u.lessons.find((l) => l.type === "checkpoint")?.id ?? "",
     minScore: u.unit.unlockRule.minCheckpointScore ?? DEFAULT_UNIT_UNLOCK_SCORE,
   }));
 
@@ -38,7 +38,7 @@ export default async function ProfilePage() {
         supabase
           .from("profiles")
           .select(
-            "display_name, native_dialect, goal, accent_pref, daily_goal_xp"
+            "display_name, native_dialect, goal, accent_pref, daily_goal_xp, current_level"
           )
           .eq("user_id", userId)
           .maybeSingle(),
@@ -49,7 +49,7 @@ export default async function ProfilePage() {
           .maybeSingle(),
         supabase
           .from("xp_events")
-          .select("amount, created_at")
+          .select("amount, created_at, source")
           .eq("user_id", userId),
         supabase
           .from("user_lesson_progress")
@@ -73,6 +73,40 @@ export default async function ProfilePage() {
         return sum;
       }, 0);
 
+      const readingIds = new Set<string>();
+      const dialogueIds = new Set<string>();
+      const pronIds = new Set<string>();
+      const writingOrSpeakingIds = new Set<string>();
+      let todayActivities = 0;
+
+      for (const r of xpRows ?? []) {
+        const src = typeof r.source === "string" ? r.source : "";
+        if (
+          typeof r.created_at === "string" &&
+          r.created_at.startsWith(todayIso) &&
+          (src.startsWith("lesson:") || src.startsWith("practice:"))
+        ) {
+          todayActivities += 1;
+        }
+        if (src.startsWith("practice:reading:")) readingIds.add(src);
+        else if (src.startsWith("practice:dialogue:")) dialogueIds.add(src);
+        else if (src.startsWith("practice:pron:")) pronIds.add(src);
+        else if (
+          src.startsWith("practice:writing:") ||
+          src.startsWith("practice:speaking:")
+        ) {
+          writingOrSpeakingIds.add(src);
+        }
+      }
+
+      const practiceCounts: PracticeCounts = {
+        readingsDone: readingIds.size,
+        dialoguesDone: dialogueIds.size,
+        pronDone: pronIds.size,
+        writingOrSpeakingDone: writingOrSpeakingIds.size,
+        todayActivities,
+      };
+
       const scoreByLesson = new Map<string, number>();
       for (const row of lessonProgressRows ?? []) {
         scoreByLesson.set(row.lesson_id, row.best_score);
@@ -88,6 +122,15 @@ export default async function ProfilePage() {
           ? claimsData.claims.email
           : undefined;
 
+      const currentLevel =
+        profile?.current_level === "A2" ||
+        profile?.current_level === "B1" ||
+        profile?.current_level === "B2" ||
+        profile?.current_level === "C1" ||
+        profile?.current_level === "C2"
+          ? profile.current_level
+          : "A1";
+
       serverProfile = {
         displayName:
           profile?.display_name ?? email?.split("@")[0] ?? "Nxënës",
@@ -101,6 +144,7 @@ export default async function ProfilePage() {
             : "work",
         accentPref: profile?.accent_pref === "UK" ? "UK" : "US",
         dailyGoalXp: profile?.daily_goal_xp ?? 20,
+        currentLevel,
         totalXp,
         todayXp,
         streakCurrent: streak?.current ?? 0,
@@ -108,6 +152,7 @@ export default async function ProfilePage() {
         streakFreezes: streak?.freezes ?? 0,
         completedLessonsCount: scoreByLesson.size,
         completedUnitsCount,
+        practiceCounts,
       };
     }
   }

@@ -1,0 +1,88 @@
+{
+  "id": "a1-speak-02-job-intro",
+  "cefr": "A1",
+  "titleSq": "Intervistë e shkurtër pune",
+  "settingSq": "Po njihesh në anglisht me drejtuesen e burimeve njerëzore.",
+  "aiPersonaName": "Anna",
+  "aiPersonaRoleSq": "Menaxhere HR",
+  "xp": 25,
+  "goalsSq": [
+    "Prezanto veten me emër dhe nga je",
+    "Trego çfarë pune bën ose çfarë di të bësh me 'can'",
+    "Përmend një orar ose ditë pune"
+  ],
+  "targetPhrases": [
+    "Nice to meet you!",
+    "I am from...",
+    "I can speak English."
+  ],
+  "turns": [
+    {
+      "id": "t1",
+      "aiTextEn": "Hello! Welcome to our office. I am Anna. Nice to meet you!",
+      "aiTranslationSq": "Përshëndetje! Mirë se vini në zyrën tonë. Unë jam Anna. Gëzohem që u njohëm!",
+      "goalSq": "Përshëndetu, thuaj 'Nice to meet you' dhe trego emrin tënd.",
+      "hintEn": "Nice to meet you too! My name is Ardit.",
+      "acceptedKeywords": [
+        "hello",
+        "hi",
+        "nice",
+        "meet",
+        "name",
+        "am",
+        "i'm"
+      ],
+      "sampleReplyEn": "Nice to meet you, Anna! My name is Ardit."
+    },
+    {
+      "id": "t2",
+      "aiTextEn": "Great! Where are you from, and what do you do for a living?",
+      "aiTranslationSq": "Shkëlqyeshëm! Nga jeni dhe çfarë pune bëni?",
+      "goalSq": "Thuaj nga je ('I am from...') dhe profesionin ose studimet.",
+      "hintEn": "I am from Kosovo and I am a student.",
+      "acceptedKeywords": [
+        "from",
+        "albania",
+        "kosovo",
+        "tirana",
+        "prishtina",
+        "work",
+        "student",
+        "engineer",
+        "teacher",
+        "am"
+      ],
+      "sampleReplyEn": "I am from Prishtina and I am a software student."
+    },
+    {
+      "id": "t3",
+      "aiTextEn": "That sounds awesome! Which languages can you speak?",
+      "aiTranslationSq": "Duket super! Cilat gjuhë dini të flisni?",
+      "goalSq": "Përdor 'I can speak...' (pa 'to').",
+      "hintEn": "I can speak Albanian and English.",
+      "acceptedKeywords": [
+        "can",
+        "speak",
+        "english",
+        "albanian"
+      ],
+      "sampleReplyEn": "I can speak Albanian and English."
+    },
+    {
+      "id": "t4",
+      "aiTextEn": "Perfect! Can you start on Monday morning at nine o'clock?",
+      "aiTranslationSq": "Perfekt! A mund të filloni të hënën në mëngjes në orën nëntë?",
+      "goalSq": "Konfirmo dhe falëndero.",
+      "hintEn": "Yes, I can! Thank you very much.",
+      "acceptedKeywords": [
+        "yes",
+        "sure",
+        "can",
+        "monday",
+        "thank",
+        "see"
+      ],
+      "sampleReplyEn": "Yes, I can! Thank you, see you on Monday!"
+    }
+  ]
+}

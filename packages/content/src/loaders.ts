@@ -10,17 +10,23 @@ import {
   type LessonData,
   type LevelData,
   type PhraseItem,
+  type PlacementTestData,
   type PronDrillData,
   type ReadingData,
+  type SpeakingScenarioData,
   type UnitData,
   type VocabItem,
+  type WritingPromptData,
   dialogueSchema,
   falseFriendSchema,
   lessonSchema,
   levelSchema,
+  placementTestSchema,
   pronDrillSchema,
   readingSchema,
+  speakingScenarioSchema,
   unitSchema,
+  writingPromptSchema,
 } from "./schemas";
 
 function resolveCourseRoot(): string {
@@ -361,4 +367,37 @@ export function getAllGrammarTopics(): GrammarTopicEntry[] {
   }
 
   return topics;
+}
+
+export function getAllWritingPrompts(): WritingPromptData[] {
+  return readPracticeCollection("writing", writingPromptSchema);
+}
+
+export function getWritingPrompt(id: string): WritingPromptData {
+  const item = getAllWritingPrompts().find((w) => w.id === id);
+  if (!item) {
+    throw new Error(`WritingPrompt "${id}" not found`);
+  }
+  return item;
+}
+
+export function getAllSpeakingScenarios(): SpeakingScenarioData[] {
+  return readPracticeCollection("speaking", speakingScenarioSchema);
+}
+
+export function getSpeakingScenario(id: string): SpeakingScenarioData {
+  const item = getAllSpeakingScenarios().find((s) => s.id === id);
+  if (!item) {
+    throw new Error(`SpeakingScenario "${id}" not found`);
+  }
+  return item;
+}
+
+export function getPlacementTest(): PlacementTestData {
+  const root = resolveCourseRoot();
+  const filePath = path.join(root, "A1", "practice", "placement-test.json");
+  if (!fs.existsSync(filePath)) {
+    throw new Error(`Placement test not found at ${filePath}`);
+  }
+  return placementTestSchema.parse(readJson(filePath));
 }

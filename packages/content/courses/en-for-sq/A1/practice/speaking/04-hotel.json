@@ -1,0 +1,68 @@
+{
+  "id": "a1-speak-04-hotel",
+  "cefr": "A1",
+  "titleSq": "Recepsioni i hotelit",
+  "settingSq": "Sapo ke mbërritur në hotel dhe po flet me recepsionin.",
+  "aiPersonaName": "Claire",
+  "aiPersonaRoleSq": "Recepsioniste hoteli",
+  "xp": 25,
+  "goalsSq": [
+    "Thuaj që ke një rezervim",
+    "Pyet sa është ora e mëngjesit",
+    "Kërko informacion për Wi-Fi ose qytetin"
+  ],
+  "targetPhrases": [
+    "I have a reservation.",
+    "What time is breakfast?",
+    "Thank you for your help!"
+  ],
+  "turns": [
+    {
+      "id": "t1",
+      "aiTextEn": "Good evening! Welcome to Horizon Hotel. Do you have a reservation?",
+      "aiTranslationSq": "Mirëmbrëma! Mirë se vini te Horizon Hotel. A keni një rezervim?",
+      "goalSq": "Konfirmo që ke një rezervim dhe thuaj emrin tënd.",
+      "hintEn": "Yes, I have a reservation. My name is Era.",
+      "acceptedKeywords": [
+        "yes",
+        "reservation",
+        "check",
+        "name",
+        "room"
+      ],
+      "sampleReplyEn": "Yes, I have a reservation under Ardit."
+    },
+    {
+      "id": "t2",
+      "aiTextEn": "Found it! Here is your room key on the second floor. Do you have any questions?",
+      "aiTranslationSq": "E gjeta! Ja çelësi i dhomës suaj në katin e dytë. A keni ndonjë pyetje?",
+      "goalSq": "Pyet në çfarë ore është mëngjesi ('What time is breakfast?').",
+      "hintEn": "What time is breakfast?",
+      "acceptedKeywords": [
+        "breakfast",
+        "time",
+        "morning",
+        "when",
+        "what"
+      ],
+      "sampleReplyEn": "Thank you! What time is breakfast in the morning?"
+    },
+    {
+      "id": "t3",
+      "aiTextEn": "Breakfast is from seven to ten o'clock in the kitchen on the first floor.",
+      "aiTranslationSq": "Mëngjesi është nga ora shtatë deri në dhjetë në kuzhinën e katit të parë.",
+      "goalSq": "Falëndero dhe thuaj 'Good night' ose 'Take care'.",
+      "hintEn": "Thank you for your help! Good night!",
+      "acceptedKeywords": [
+        "thank",
+        "thanks",
+        "night",
+        "care",
+        "bye",
+        "ok",
+        "great"
+      ],
+      "sampleReplyEn": "Sounds great, thank you for your help!"
+    }
+  ]
+}

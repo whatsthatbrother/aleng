@@ -378,3 +378,71 @@ export const falseFriendSchema = z.object({
   noteSq: z.string().min(1),
 });
 export type FalseFriendData = z.infer<typeof falseFriendSchema>;
+
+export const writingPromptSchema = z.object({
+  id: z.string().min(1),
+  cefr: cefrEnum,
+  genre: z.enum(["intro", "routine", "message", "email"]),
+  titleSq: z.string().min(1),
+  instructionsSq: z.string().min(1),
+  minWords: z.number().int().positive(),
+  xp: z.number().int().positive().default(25),
+  requiredKeywords: z
+    .array(
+      z.object({
+        word: z.string().min(1),
+        labelSq: z.string().min(1),
+      })
+    )
+    .min(2),
+  checklistSq: z.array(z.string().min(1)).min(2),
+  modelAnswerEn: z.string().min(1),
+  modelAnswerSq: z.string().min(1),
+});
+export type WritingPromptData = z.infer<typeof writingPromptSchema>;
+
+export const speakingTurnSchema = z.object({
+  id: z.string().min(1),
+  aiTextEn: z.string().min(1),
+  aiTranslationSq: z.string().min(1),
+  goalSq: z.string().min(1),
+  hintEn: z.string().min(1),
+  acceptedKeywords: z.array(z.string().min(1)).min(1),
+  sampleReplyEn: z.string().min(1),
+});
+
+export const speakingScenarioSchema = z.object({
+  id: z.string().min(1),
+  cefr: cefrEnum,
+  titleSq: z.string().min(1),
+  settingSq: z.string().min(1),
+  aiPersonaName: z.string().min(1),
+  aiPersonaRoleSq: z.string().min(1),
+  xp: z.number().int().positive().default(25),
+  goalsSq: z.array(z.string().min(1)).min(2),
+  targetPhrases: z.array(z.string().min(1)).min(2),
+  turns: z.array(speakingTurnSchema).min(3),
+});
+export type SpeakingScenarioData = z.infer<typeof speakingScenarioSchema>;
+
+export const placementQuestionSchema = z.object({
+  id: z.string().min(1),
+  cefr: z.enum(["A1", "A2", "B1", "B2"]),
+  skill: z.enum(["vocab", "grammar", "reading", "listening"]),
+  promptSq: z.string().min(1),
+  contextEn: z.string().optional(),
+  audioTextEn: z.string().optional(),
+  options: z.array(z.string().min(1)).min(2),
+  correctIndex: z.number().int().nonnegative(),
+  explanationSq: z.string().min(1),
+});
+
+export const placementTestSchema = z.object({
+  id: z.string().min(1),
+  kind: z.literal("placement"),
+  titleSq: z.string().min(1),
+  descriptionSq: z.string().min(1),
+  xp: z.number().int().positive().default(30),
+  questions: z.array(placementQuestionSchema).length(12),
+});
+export type PlacementTestData = z.infer<typeof placementTestSchema>;

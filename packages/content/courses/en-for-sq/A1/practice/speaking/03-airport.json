@@ -1,0 +1,82 @@
+{
+  "id": "a1-speak-03-airport",
+  "cefr": "A1",
+  "titleSq": "Te sporteli i aeroportit",
+  "settingSq": "Po dorëzon bagazhin dhe merr biletën e imbarkimit.",
+  "aiPersonaName": "David",
+  "aiPersonaRoleSq": "Punonjës aeroporti",
+  "xp": 25,
+  "goalsSq": [
+    "Thuaj që do të bësh check-in",
+    "Trego pasaportën dhe pyet për portën (Gate)",
+    "Zgjidh vendin te dritarja ose korridori"
+  ],
+  "targetPhrases": [
+    "I'd like to check in, please.",
+    "Here is my passport.",
+    "Window seat, please."
+  ],
+  "turns": [
+    {
+      "id": "t1",
+      "aiTextEn": "Hello! How can I help you today?",
+      "aiTranslationSq": "Përshëndetje! Si mund t'ju ndihmoj sot?",
+      "goalSq": "Thuaj që dëshiron të bësh check-in.",
+      "hintEn": "Hi! I'd like to check in, please.",
+      "acceptedKeywords": [
+        "check",
+        "flight",
+        "ticket",
+        "please",
+        "hello",
+        "hi"
+      ],
+      "sampleReplyEn": "Hello! I'd like to check in for my flight, please."
+    },
+    {
+      "id": "t2",
+      "aiTextEn": "Of course! May I see your passport and do you have any luggage?",
+      "aiTranslationSq": "Sigurisht! A mund ta shoh pasaportën dhe a keni bagazh?",
+      "goalSq": "Dorëzo pasaportën dhe përmend 'my luggage is...' (pa '-s').",
+      "hintEn": "Here is my passport. My luggage is here.",
+      "acceptedKeywords": [
+        "passport",
+        "luggage",
+        "bag",
+        "here",
+        "yes",
+        "no"
+      ],
+      "sampleReplyEn": "Here is my passport. Yes, my luggage is here."
+    },
+    {
+      "id": "t3",
+      "aiTextEn": "Thank you. Would you like a window seat or an aisle seat?",
+      "aiTranslationSq": "Faleminderit. A doni vend te dritarja apo te korridori?",
+      "goalSq": "Zgjidh 'window seat' ose 'aisle seat'.",
+      "hintEn": "A window seat, please.",
+      "acceptedKeywords": [
+        "window",
+        "aisle",
+        "seat",
+        "please"
+      ],
+      "sampleReplyEn": "A window seat, please."
+    },
+    {
+      "id": "t4",
+      "aiTextEn": "Here is your boarding ticket. Your flight leaves from Gate 7 at five o'clock. Have a safe flight!",
+      "aiTranslationSq": "Ja bileta juaj e imbarkimit. Fluturimi niset nga Porta 7 në orën pesë. Fluturim të mbarë!",
+      "goalSq": "Falëndero dhe përshëndetu.",
+      "hintEn": "Thank you very much! Goodbye!",
+      "acceptedKeywords": [
+        "thank",
+        "thanks",
+        "bye",
+        "goodbye",
+        "great"
+      ],
+      "sampleReplyEn": "Thank you very much! Have a good day!"
+    }
+  ]
+}

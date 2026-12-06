@@ -7,9 +7,12 @@ import {
   getCourseRoot,
   lessonSchema,
   levelSchema,
+  placementTestSchema,
   pronDrillSchema,
   readingSchema,
+  speakingScenarioSchema,
   unitSchema,
+  writingPromptSchema,
 } from "../src/index";
 
 const errors: string[] = [];
@@ -25,6 +28,9 @@ const seenIds = {
   dialogue: new Set<string>(),
   pronDrill: new Set<string>(),
   falseFriend: new Set<string>(),
+  writingPrompt: new Set<string>(),
+  speakingScenario: new Set<string>(),
+  placementTest: new Set<string>(),
 };
 
 function recordUnique(
@@ -308,6 +314,66 @@ for (const levelDir of levelDirs) {
         }
       }
     }
+
+    const writingDir = path.join(practiceDir, "writing");
+    if (fs.existsSync(writingDir)) {
+      for (const file of fs.readdirSync(writingDir).filter((f) => f.endsWith(".json"))) {
+        const filePath = path.join(writingDir, file);
+        const raw = readJsonSafe(filePath);
+        if (!raw) continue;
+        const parsed = writingPromptSchema.safeParse(raw);
+        if (!parsed.success) {
+          errors.push(
+            `Schema error in ${filePath}:\n${parsed.error.issues
+              .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
+              .join("\n")}`
+          );
+          continue;
+        }
+        recordUnique("writingPrompt", parsed.data.id, filePath);
+      }
+    }
+
+    const speakingDir = path.join(practiceDir, "speaking");
+    if (fs.existsSync(speakingDir)) {
+      for (const file of fs.readdirSync(speakingDir).filter((f) => f.endsWith(".json"))) {
+        const filePath = path.join(speakingDir, file);
+        const raw = readJsonSafe(filePath);
+        if (!raw) continue;
+        const parsed = speakingScenarioSchema.safeParse(raw);
+        if (!parsed.success) {
+          errors.push(
+            `Schema error in ${filePath}:\n${parsed.error.issues
+              .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
+              .join("\n")}`
+          );
+          continue;
+        }
+        recordUnique("speakingScenario", parsed.data.id, filePath);
+      }
+    }
+
+    const placementPath = path.join(practiceDir, "placement-test.json");
+    if (fs.existsSync(placementPath)) {
+      const raw = readJsonSafe(placementPath);
+      if (raw) {
+        const parsed = placementTestSchema.safeParse(raw);
+        if (!parsed.success) {
+          errors.push(
+            `Schema error in ${placementPath}:\n${parsed.error.issues
+              .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
+              .join("\n")}`
+          );
+        } else {
+          recordUnique("placementTest", parsed.data.id, placementPath);
+          for (const q of parsed.data.questions) {
+            if (q.correctIndex >= q.options.length) {
+              errors.push(`Placement question "${q.id}" has invalid correctIndex`);
+            }
+          }
+        }
+      }
+    }
   }
 }
 
@@ -321,5 +387,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `Content valid: ${seenIds.level.size} level(s), ${seenIds.unit.size} unit(s), ${seenIds.lesson.size} lesson(s), ${seenIds.exercise.size} exercise(s), ${seenIds.reading.size} reading(s), ${seenIds.dialogue.size} dialogue(s), ${seenIds.pronDrill.size} pron drill(s), ${seenIds.falseFriend.size} false friend(s).`
+  `Content valid: ${seenIds.level.size} level(s), ${seenIds.unit.size} unit(s), ${seenIds.lesson.size} lesson(s), ${seenIds.exercise.size} exercise(s), ${seenIds.reading.size} reading(s), ${seenIds.dialogue.size} dialogue(s), ${seenIds.pronDrill.size} pron drill(s), ${seenIds.falseFriend.size} false friend(s), ${seenIds.writingPrompt.size} writing prompt(s), ${seenIds.speakingScenario.size} speaking scenario(s), ${seenIds.placementTest.size} placement test(s).`
 );

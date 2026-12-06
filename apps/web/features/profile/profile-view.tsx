@@ -3,10 +3,16 @@
 import { useState, useTransition } from "react";
 import Link from "next/link";
 import {
+  Award,
+  BookOpen,
   CheckCircle2,
   Flame,
+  Headphones,
+  Lock,
   LogIn,
   LogOut,
+  Mic,
+  PenLine,
   Settings2,
   Shield,
   Sparkles,
@@ -14,6 +20,11 @@ import {
   Trophy,
   User,
 } from "lucide-react";
+import {
+  ACHIEVEMENT_DEFS,
+  evaluateAchievements,
+} from "@aleng/core";
+import { Badge } from "@/components/ui/badge";
 import {
   getTodayGuestXp,
   saveGuestPrefs,
@@ -36,6 +47,14 @@ import {
 import { Progress } from "@/components/ui/progress";
 import { cn } from "@/lib/utils";
 
+export interface PracticeCounts {
+  readingsDone: number;
+  dialoguesDone: number;
+  pronDone: number;
+  writingOrSpeakingDone: number;
+  todayActivities: number;
+}
+
 export interface ProfileSummary {
   displayName: string;
   email?: string;
@@ -43,6 +62,7 @@ export interface ProfileSummary {
   goal: "work" | "travel" | "study" | "diaspora";
   accentPref: AccentPref;
   dailyGoalXp: number;
+  currentLevel: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
   totalXp: number;
   todayXp: number;
   streakCurrent: number;
@@ -50,6 +70,7 @@ export interface ProfileSummary {
   streakFreezes: number;
   completedLessonsCount: number;
   completedUnitsCount: number;
+  practiceCounts: PracticeCounts;
 }
 
 export interface CheckpointSpec {
@@ -108,6 +129,81 @@ export function ProfileView({
 
   const goal = serverProfile?.goal ?? guest.goal;
   const dialect = serverProfile?.nativeDialect ?? guest.nativeDialect;
+  const currentLevel =
+    serverProfile?.currentLevel ?? guest.placementResult?.estimatedCefr ?? "A1";
+
+  const guestPracticeValues = Object.values(guest.completedPractice);
+  const guestLessonValues = Object.values(guest.completedLessons);
+
+  const practiceCounts: PracticeCounts = serverProfile
+    ? serverProfile.practiceCounts
+    : {
+        readingsDone: guestPracticeValues.filter((p) => p.kind === "reading")
+          .length,
+        dialoguesDone: guestPracticeValues.filter((p) => p.kind === "dialogue")
+          .length,
+        pronDone: guestPracticeValues.filter((p) => p.kind === "pron").length,
+        writingOrSpeakingDone: guestPracticeValues.filter(
+          (p) => p.kind === "writing" || p.kind === "speaking"
+        ).length,
+        todayActivities:
+          guestPracticeValues.filter((p) =>
+            p.completedAt.startsWith(todayIso)
+          ).length +
+          guestLessonValues.filter((l) => l.completedAt.startsWith(todayIso))
+            .length,
+      };
+
+  const unlockedSlugs = new Set(
+    evaluateAchievements({
+      totalXp,
+      streakLongest: Math.max(streakCurrent, streakLongest),
+      completedLessonsCount: completedCount,
+      passedUnitsCount: completedUnitsCount,
+      readingsDone: practiceCounts.readingsDone,
+      dialoguesDone: practiceCounts.dialoguesDone,
+      pronDone: practiceCounts.pronDone,
+      writingOrSpeakingDone: practiceCounts.writingOrSpeakingDone,
+    })
+  );
+
+  const dailyQuests = [
+    {
+      id: "quest-xp-20",
+      titleSq: "Fito 20 XP sot",
+      current: Math.min(20, todayXp),
+      target: 20,
+      xpReward: 10,
+    },
+    {
+      id: "quest-lesson-1",
+      titleSq: "Përfundo 1 mësim ose praktikë",
+      current: Math.min(1, practiceCounts.todayActivities),
+      target: 1,
+      xpReward: 15,
+    },
+    {
+      id: "quest-practice-1",
+      titleSq: "Praktiko Lexim, Shkrim ose Bisedë",
+      current: Math.min(
+        1,
+        practiceCounts.readingsDone + practiceCounts.writingOrSpeakingDone
+      ),
+      target: 1,
+      xpReward: 15,
+    },
+  ];
+
+  const badgeIconMap: Record<string, typeof Award> = {
+    award: Award,
+    sparkles: Sparkles,
+    flame: Flame,
+    trophy: Trophy,
+    book: BookOpen,
+    headphones: Headphones,
+    mic: Mic,
+    pen: PenLine,
+  };
 
   const dailyGoalPercent = Math.min(
     100,
@@ -251,6 +347,118 @@ export function ProfileView({
             </span>
             <span className="font-bold text-foreground">{streakFreezes}</span>
           </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-500/30 bg-emerald-50/50 dark:bg-emerald-950/20 px-3 py-2.5">
+            <div className="flex items-center gap-2">
+              <Badge className="bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950 font-bold">
+                Niveli CEFR: {currentLevel}
+              </Badge>
+              <span className="text-xs text-muted-foreground">
+                {guest.placementResult || serverProfile
+                  ? "Vlerësuar nga kursi / testi"
+                  : "Fillestar A1"}
+              </span>
+            </div>
+            <Link
+              href="/placement"
+              className={cn(
+                buttonVariants({ size: "sm", variant: "outline" }),
+                "text-xs font-semibold"
+              )}
+            >
+              Bëj Testin e Nivelit
+            </Link>
+          </div>
+        </CardContent>
+      </Card>
+
+      {/* Daily Quests */}
+      <Card className="border-border/70">
+        <CardHeader className="pb-3">
+          <CardTitle className="text-base flex items-center gap-2">
+            <Target className="h-4 w-4 text-amber-600 dark:text-amber-400" />
+            Sfida ditore
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="space-y-3">
+          {dailyQuests.map((q) => {
+            const done = q.current >= q.target;
+            const pct = Math.min(100, Math.round((q.current / q.target) * 100));
+            return (
+              <div key={q.id} className="space-y-1.5">
+                <div className="flex items-center justify-between text-xs">
+                  <span
+                    className={cn(
+                      "font-semibold",
+                      done && "text-emerald-700 dark:text-emerald-400"
+                    )}
+                  >
+                    {done ? "✓ " : ""}
+                    {q.titleSq}
+                  </span>
+                  <span className="text-muted-foreground font-semibold">
+                    {q.current}/{q.target} • +{q.xpReward} XP
+                  </span>
+                </div>
+                <Progress value={pct} className="h-1.5" />
+              </div>
+            );
+          })}
+        </CardContent>
+      </Card>
+
+      {/* Achievements */}
+      <Card className="border-border/70">
+        <CardHeader className="pb-3">
+          <div className="flex items-center justify-between">
+            <CardTitle className="text-base flex items-center gap-2">
+              <Award className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
+              Arritjet
+            </CardTitle>
+            <span className="text-xs font-semibold text-muted-foreground">
+              {unlockedSlugs.size} / {ACHIEVEMENT_DEFS.length}
+            </span>
+          </div>
+        </CardHeader>
+        <CardContent className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          {ACHIEVEMENT_DEFS.map((ach) => {
+            const unlocked = unlockedSlugs.has(ach.slug);
+            const Icon = badgeIconMap[ach.icon] ?? Award;
+            return (
+              <div
+                key={ach.id}
+                className={cn(
+                  "rounded-xl border p-3 flex items-start gap-2.5",
+                  unlocked
+                    ? "border-emerald-500/45 bg-emerald-50/60 dark:bg-emerald-950/25"
+                    : "border-border/60 bg-background/40 opacity-70"
+                )}
+              >
+                <div
+                  className={cn(
+                    "flex h-9 w-9 shrink-0 items-center justify-center rounded-lg",
+                    unlocked
+                      ? "bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950"
+                      : "bg-muted text-muted-foreground"
+                  )}
+                >
+                  {unlocked ? (
+                    <Icon className="h-4 w-4" />
+                  ) : (
+                    <Lock className="h-4 w-4" />
+                  )}
+                </div>
+                <div className="min-w-0">
+                  <p className="text-xs font-bold leading-snug">
+                    {ach.titleSq}
+                  </p>
+                  <p className="text-[11px] text-muted-foreground leading-snug mt-0.5">
+                    {ach.descriptionSq}
+                  </p>
+                </div>
+              </div>
+            );
+          })}
         </CardContent>
       </Card>
 

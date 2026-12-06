@@ -22,9 +22,15 @@ export interface GuestLessonCompletion {
 }
 
 export interface GuestPracticeCompletion {
-  kind: "reading" | "dialogue" | "pron";
+  kind: "reading" | "dialogue" | "pron" | "writing" | "speaking";
   bestScore: number;
   attempts: number;
+  completedAt: string;
+}
+
+export interface GuestPlacementResult {
+  estimatedCefr: "A1" | "A2" | "B1" | "B2";
+  overallScore: number;
   completedAt: string;
 }
 
@@ -63,6 +69,7 @@ export interface GuestPrefs {
 export interface GuestState extends GuestPrefs {
   completedLessons: Record<string, GuestLessonCompletion>;
   completedPractice: Record<string, GuestPracticeCompletion>;
+  placementResult: GuestPlacementResult | null;
   totalXp: number;
   dailyXpLog: Record<string, number>;
   streak: StreakState;
@@ -82,6 +89,7 @@ export const DEFAULT_GUEST_STATE: GuestState = {
   accentPref: "US",
   completedLessons: {},
   completedPractice: {},
+  placementResult: null,
   totalXp: 0,
   dailyXpLog: {},
   streak: {
@@ -168,6 +176,7 @@ function normalizeLoadedState(parsed: Partial<GuestState>): GuestState {
     },
     completedLessons: parsed.completedLessons ?? {},
     completedPractice: parsed.completedPractice ?? {},
+    placementResult: parsed.placementResult ?? null,
     dailyXpLog: parsed.dailyXpLog ?? {},
     mistakes,
     srsItemIds: parsed.srsItemIds ?? [],
@@ -419,7 +428,7 @@ export function resolveGuestMistake(
 
 export function recordGuestPracticeCompletion(input: {
   id: string;
-  kind: "reading" | "dialogue" | "pron";
+  kind: "reading" | "dialogue" | "pron" | "writing" | "speaking";
   score: number;
   xp: number;
   now?: Date;
@@ -478,6 +487,41 @@ export function addGuestSrsVocabItem(
   });
 
   return { added: true };
+}
+
+export function recordGuestPlacementResult(input: {
+  estimatedCefr: "A1" | "A2" | "B1" | "B2";
+  overallScore: number;
+  xp: number;
+  now?: Date;
+}): { xpEarned: number; streakCurrent: number } {
+  const now = input.now ?? new Date();
+  const current = getGuestState();
+  const todayKey = getLocalIsoDate(now);
+  const nextStreak = updateStreak(current.streak, todayKey);
+  const xpEarned = input.xp;
+
+  writeGuestState({
+    ...current,
+    placementResult: {
+      estimatedCefr: input.estimatedCefr,
+      overallScore: input.overallScore,
+      completedAt: now.toISOString(),
+    },
+    totalXp: current.totalXp + xpEarned,
+    dailyXpLog: {
+      ...current.dailyXpLog,
+      [todayKey]: (current.dailyXpLog[todayKey] ?? 0) + xpEarned,
+    },
+    streak: {
+      current: nextStreak.current,
+      longest: nextStreak.longest,
+      lastActiveDate: nextStreak.lastActiveDate,
+      freezes: nextStreak.freezes,
+    },
+  });
+
+  return { xpEarned, streakCurrent: nextStreak.current };
 }
 
 function subscribe(callback: () => void): () => void {

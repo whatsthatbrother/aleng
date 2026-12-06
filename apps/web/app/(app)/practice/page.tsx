@@ -4,6 +4,8 @@ import {
   getAllGrammarTopics,
   getAllPronDrills,
   getAllReadings,
+  getAllSpeakingScenarios,
+  getAllWritingPrompts,
   getSrsCatalog,
 } from "@aleng/content";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
@@ -13,6 +15,8 @@ export default async function PracticePage() {
   const readings = getAllReadings();
   const dialogues = getAllDialogues();
   const pronDrills = getAllPronDrills();
+  const writingPrompts = getAllWritingPrompts();
+  const speakingScenarios = getAllSpeakingScenarios();
   const falseFriends = getAllFalseFriends();
   const grammarTopics = getAllGrammarTopics();
   const catalog = getSrsCatalog();
@@ -52,6 +56,8 @@ export default async function PracticePage() {
       readings={readings}
       dialogues={dialogues}
       pronDrills={pronDrills}
+      writingPrompts={writingPrompts}
+      speakingScenarios={speakingScenarios}
       libraryCounts={{
         vocab: vocabCount,
         phrases: phraseCount,
