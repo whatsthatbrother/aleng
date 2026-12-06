@@ -1,0 +1,124 @@
+{
+  "id": "b1-u09-l02-grammar",
+  "unitId": "b1-u09-gerunds-infinitives",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Kur vihet -ing dhe kur vihet to + folje?",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-gerunds-infinitives",
+    "slug": "b1-gerunds-infinitives",
+    "titleSq": "Folje + -ing (avoid, suggest) vs Folje + to (manage, afford)",
+    "explanationSq": "1) Përdor '-ing' pas parafjalëve ('interested IN learning', 'good AT speaking', 'look forward TO seeing you'), si kryefjalë ('Reading every day helps'), dhe pas: enjoy, avoid, finish, mind, suggest, consider, admit. 2) Përdor 'to + folje' pas: want, decide, hope, plan, promise, manage, afford, refuse, agree.",
+    "albanianContrastSq": "Në shqip lidhorja 'të' ('sugjeroj të shkojmë', 'shmang të flas') të bën ta përkthesh çdo gjë me 'to' në anglisht! Prandaj dëgjohet shpesh gabimi 'I suggest to go' ose 'I enjoy to read'. Kujto rregullin: 'suggest / avoid / enjoy / consider' marrin VETËM '-ing', kurrë 'to'!",
+    "commonErrors": [
+      {
+        "wrong": "I suggest to take the morning bus.",
+        "right": "I suggest taking the morning bus.",
+        "noteSq": "Folja 'suggest' ndiqet nga '-ing' (ose 'suggest that we take'), kurrë 'suggest to do'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "I look forward to meet you in Tirana.",
+        "right": "I look forward to meeting you in Tirana.",
+        "noteSq": "Këtu 'to' është parafjalë, ndaj folja pas saj merr '-ing' ('meeting').",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u09-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "He always avoids to speak in public.",
+        "He always avoids speaking in public.",
+        "He always avoids speak in public."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Avoid + -ing' ('avoids speaking')."
+    },
+    {
+      "id": "b1-u09-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur pas 'interested in':",
+      "sentenceWithBlank": "Are you interested in ___ a new language next year?",
+      "accepted": [
+        "learning"
+      ],
+      "options": [
+        "learning",
+        "to learn",
+        "learn",
+        "learned"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas parafjalës 'in' vjen gjithmonë '-ing'."
+    },
+    {
+      "id": "b1-u09-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ai ia doli të gjente punë shpejt.",
+      "tokens": [
+        "He",
+        "managed",
+        "to",
+        "find",
+        "a",
+        "job",
+        "quickly."
+      ],
+      "acceptedEn": [
+        "He managed to find a job quickly."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Manage + to + folje bazë'."
+    },
+    {
+      "id": "b1-u09-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "We",
+        "can't",
+        "afford",
+        "to",
+        "miss",
+        "this",
+        "flight."
+      ],
+      "acceptedEn": [
+        "We can't afford to miss this flight."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Afford + to + folje bazë'."
+    },
+    {
+      "id": "b1-u09-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Mezi pres të të takoj. (përdor 'look forward to')",
+      "acceptedEn": [
+        "I look forward to meeting you.",
+        "I'm looking forward to meeting you.",
+        "I look forward to seeing you."
+      ],
+      "hintSq": "Kujdes: 'to' këtu kërkon '-ing' ('meeting/seeing')!",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Look forward to + -ing' është formë e artë në emaila dhe biseda."
+    }
+  ]
+}

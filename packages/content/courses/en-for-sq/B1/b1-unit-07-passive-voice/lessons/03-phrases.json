@@ -1,0 +1,142 @@
+{
+  "id": "b1-u07-l03-phrases",
+  "unitId": "b1-u07-passive-voice",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje pësore të përditshme",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b1-under-construction",
+      "textEn": "The road is under construction.",
+      "meaningSq": "Rruga është në ndërtim e sipër / po punohet.",
+      "register": "neutral",
+      "contextSq": "Tabelë dhe shprehje standarde kur po ndërtohet ose rregullohet diçka.",
+      "exampleEn": "Take the side street because the main avenue is under construction.",
+      "exampleSq": "Merr rrugën anësore sepse bulevardi kryesor është në punime.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-taken-care-of",
+      "textEn": "It's already been taken care of.",
+      "meaningSq": "Është zgjidhur / Është marrë masa tashmë.",
+      "register": "neutral",
+      "contextSq": "Shprehje profesionale kur dikush pyet për një detyrë që ti e ke kryer.",
+      "exampleEn": "Don't worry about the hotel booking—it's already been taken care of.",
+      "exampleSq": "Mos u shqetëso për rezervimin e hotelit — është zgjidhur tashmë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-supposed-to",
+      "textEn": "You're supposed to check in online.",
+      "meaningSq": "Supozohet / Duhet të bësh check-in online.",
+      "register": "neutral",
+      "contextSq": "Shprehje shumë e përdorur për rregullat ose pritshmëritë e buta.",
+      "exampleEn": "Aren't we supposed to submit the slides today?",
+      "exampleSq": "A nuk supozohet t'i dorëzojmë slajdet sot?",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-made-from-scratch",
+      "textEn": "Everything is made from scratch.",
+      "meaningSq": "Gjithçka përgatitet nga e para (me dorë / jo e gatshme).",
+      "register": "informal",
+      "contextSq": "Përdoret për ushqim shtëpie, kod ose projekte të nisura nga zero.",
+      "exampleEn": "At my grandmother's table, every pie is made from scratch.",
+      "exampleSq": "Në tryezën e gjyshes sime, çdo byrek gatuhet nga e para.",
+      "cefr": "B1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u07-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Kolegu të pyet a u dërgua emaili i rëndësishëm, dhe ti e ke kryer. Çfarë i thua?",
+      "options": [
+        "It's already been taken care of.",
+        "It's under construction.",
+        "It's made from scratch."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'It's already been taken care of' = është rregulluar/kryer tashmë."
+    },
+    {
+      "id": "b1-u07-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat pësore me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "under construction",
+          "sq": "në punime / në ndërtim"
+        },
+        {
+          "id": "p2",
+          "en": "taken care of",
+          "sq": "u rregullua / u mor masa"
+        },
+        {
+          "id": "p3",
+          "en": "supposed to",
+          "sq": "supozohet të / duhet të"
+        },
+        {
+          "id": "p4",
+          "en": "made from scratch",
+          "sq": "bërë nga zero / nga e para"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje shumë praktike për nivelin B1."
+    },
+    {
+      "id": "b1-u07-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "We are supposed to arrive at the office by nine.",
+      "options": [
+        "Supozohet të mbërrijmë në zyrë deri në orën nëntë.",
+        "Zyra është ende në ndërtim.",
+        "Ushqimi u gatua nga e para."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Be supposed to' tregon detyrim ose pritshmëri të rregullt."
+    },
+    {
+      "id": "b1-u07-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "The bread here is made from scratch.",
+      "acceptedSq": [
+        "Buka këtu bëhet nga e para.",
+        "Buka këtu përgatitet nga e para.",
+        "Buka këtu gatuhet nga zeroja."
+      ],
+      "hintSq": "'Made from scratch' = e përgatitur nga e para.",
+      "errorTags": [],
+      "explanationSq": "Shprehje klasike në restorante dhe punë kreative."
+    },
+    {
+      "id": "b1-u07-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Kjo zgjidhje është marrë parasysh / është rregulluar.",
+      "tokens": [
+        "It",
+        "has",
+        "been",
+        "taken",
+        "care",
+        "of."
+      ],
+      "acceptedEn": [
+        "It has been taken care of."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Present Perfect Passive: 'has been taken care of'."
+    }
+  ]
+}

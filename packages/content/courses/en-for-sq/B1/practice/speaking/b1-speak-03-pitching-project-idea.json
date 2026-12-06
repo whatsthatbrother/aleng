@@ -1,0 +1,74 @@
+{
+  "id": "b1-speak-03-pitching-project-idea",
+  "cefr": "B1",
+  "titleSq": "Prezantimi i një ideje në ekip (Pros & Cons)",
+  "settingSq": "Po i propozon bashkëpunëtores një kurs trajnimi ose projekt të ri në grup.",
+  "aiPersonaName": "Elona",
+  "aiPersonaRoleSq": "Drejtuese Ekipi",
+  "xp": 30,
+  "goalsSq": [
+    "Sugjeron një ide duke përdorur 'suggest + -ing' ose 'worth trying'",
+    "Përmend anët pozitive dhe sfidat duke përdorur 'although / despite'",
+    "Mbështet planin me një fjali hipotetike ose përfundim bindës"
+  ],
+  "targetPhrases": [
+    "I suggest starting...",
+    "It's definitely worth trying.",
+    "Although it takes effort...",
+    "All things considered..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Hey! We want our team to communicate faster in English with clients. What would you suggest doing first?",
+      "aiTranslationSq": "Përshëndetje! Duam që ekipi ynë të komunikojë më shpejt në anglisht me klientët. Çfarë do të sugjeroje të bënim së pari?",
+      "goalSq": "Bëj një sugjerim duke përdorur 'suggest + -ing' ose 'worth trying'.",
+      "hintEn": "I suggest organizing short weekly speaking practice; it's worth trying!",
+      "acceptedKeywords": [
+        "suggest",
+        "trying",
+        "practice",
+        "weekly",
+        "speaking",
+        "course",
+        "think"
+      ],
+      "sampleReplyEn": "I suggest organizing a short twenty-minute English coffee chat every Wednesday—it is definitely worth trying."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "That sounds promising! Some teammates feel shy about making mistakes, though. What's your perspective?",
+      "aiTranslationSq": "Tingëllon premtuese! Mirëpo disa kolegë kanë turp mos bëjnë gabime. Cili është këndvështrimi yt?",
+      "goalSq": "Përdor 'although / despite / gradually' për t'i qetësuar.",
+      "hintEn": "Although people feel nervous at first, they will get used to speaking gradually.",
+      "acceptedKeywords": [
+        "although",
+        "despite",
+        "gradually",
+        "used",
+        "confident",
+        "mistakes",
+        "nervous"
+      ],
+      "sampleReplyEn": "Although everyone feels shy at first, they will gradually get used to speaking and become more confident."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "True—if we create a friendly atmosphere, everyone will participate. Should we send an invite today?",
+      "aiTranslationSq": "E vërtetë — po të krijojmë një atmosferë miqësore, do të marrin pjesë të gjithë. A ta dërgojmë ftesën sot?",
+      "goalSq": "Mbylle me vendosmëri duke përdorur 'All things considered / Don't put it off'.",
+      "hintEn": "Yes, let's not put it off! All things considered, the whole team will benefit.",
+      "acceptedKeywords": [
+        "yes",
+        "sure",
+        "considered",
+        "put",
+        "send",
+        "benefit",
+        "great",
+        "now"
+      ],
+      "sampleReplyEn": "Yes, let's not put it off! All things considered, it's a small effort that will really pay off."
+    }
+  ]
+}

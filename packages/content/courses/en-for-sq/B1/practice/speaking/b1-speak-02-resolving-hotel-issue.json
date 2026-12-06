@@ -1,0 +1,73 @@
+{
+  "id": "b1-speak-02-resolving-hotel-issue",
+  "cefr": "B1",
+  "titleSq": "Zgjidhja e një keqkuptimi në hotel me qetësi",
+  "settingSq": "Dhoma jote nuk ka rezervimin e duhur dhe po bisedon me recepsionistin për një kompromis.",
+  "aiPersonaName": "Daniel",
+  "aiPersonaRoleSq": "Menaxher turni në hotel",
+  "xp": 30,
+  "goalsSq": [
+    "Shpjegon se rezervimi u konfirmua më parë (Past Perfect / Passive)",
+    "Përdor shprehje të sjellshme B1 për zgjidhje dhe kompromis",
+    "Pranon marrëveshjen me mirësjellje"
+  ],
+  "targetPhrases": [
+    "I realized my booking had been...",
+    "We are supposed to...",
+    "Could we figure something out?",
+    "That makes sense, thank you."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Good evening! Welcome to Horizon Hotel. You look worried—did something go wrong with your reservation?",
+      "aiTranslationSq": "Mirëmbrëma! Mirë se vini në Hotel Horizon. Dukeni i/e shqetësuar — a shkoi diçka keq me rezervimin tuaj?",
+      "goalSq": "Shpjego qartë se konfirmove një dhomë të qetë, por pate një surprizë.",
+      "hintEn": "Yes, I realized my room was marked for one night instead of three.",
+      "acceptedKeywords": [
+        "booking",
+        "reservation",
+        "room",
+        "confirmed",
+        "realized",
+        "nights",
+        "booked"
+      ],
+      "sampleReplyEn": "Yes, when I checked in I realized my booking had been listed for one night even though I confirmed three."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "Oh, I'm truly sorry about that! Our system was updated yesterday. Do you still have the confirmation number?",
+      "aiTranslationSq": "Oh, më vjen vërtet keq për këtë! Sistemi ynë u përditësua dje. A e keni ende numrin e konfirmimit?",
+      "goalSq": "Përgjigju pozitivisht dhe pyet si mund të gjendet një zgjidhje.",
+      "hintEn": "Yes, here it is. Do you think we can figure it out tonight?",
+      "acceptedKeywords": [
+        "here",
+        "yes",
+        "confirmation",
+        "figure",
+        "email",
+        "number",
+        "please"
+      ],
+      "sampleReplyEn": "Yes, here is the confirmation email from last week. Can we figure out a solution for the weekend?"
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Everything is clear on your email. Standard rooms are full tomorrow, but I can offer a free upgrade to a quiet suite as a compromise.",
+      "aiTranslationSq": "Gjithçka është e qartë në emailin tuaj. Dhomat standarde janë plot nesër, por mund t'ju ofroj kalim falas në një suitë të qetë si kompromis.",
+      "goalSq": "Falëndero për fleksibilitetin dhe konfirmo që kjo ka kuptim e mjafton.",
+      "hintEn": "That makes total sense! I really appreciate your help.",
+      "acceptedKeywords": [
+        "sense",
+        "thank",
+        "grateful",
+        "compromise",
+        "great",
+        "perfect",
+        "helpful"
+      ],
+      "sampleReplyEn": "That makes total sense and sounds great. I'm really grateful for taking care of it so quickly!"
+    }
+  ]
+}

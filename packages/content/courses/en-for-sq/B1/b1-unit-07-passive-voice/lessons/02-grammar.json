@@ -1,0 +1,117 @@
+{
+  "id": "b1-u07-l02-grammar",
+  "unitId": "b1-u07-passive-voice",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Forma pësore (is / was / will be + V3)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-passive-voice",
+    "slug": "b1-passive-voice",
+    "titleSq": "Forma pësore: am/is/are/was/will be + pjesorja V3",
+    "explanationSq": "Përdor Formën Pësore kur fokusi është te VEPRIMI ose OBJEKTI, jo te kush e kreu: 'Kryefjala + be (në kohën e duhur) + V3'. E tashme: 'English is spoken here'; E shkuar: 'This castle was built in 1400'; E ardhme: 'The results will be published soon'. Kur do të thuash prej kujt u bë, përdor 'by' ('written by Ismail Kadare').",
+    "albanianContrastSq": "Në shqip themi 'Ky libër u shkrua NGA Kadareja', prandaj shqipfolësit shpesh shkruajnë gabimisht 'from Kadare'. Në anglisht vepruesi në pësore futet GJITHMONË me 'by' ('written BY Kadare') — 'from' tregon origjinën/dërguesin, kurrë vepruesin e formës pësore!",
+    "commonErrors": [
+      {
+        "wrong": "This museum was designed from a famous architect.",
+        "right": "This museum was designed by a famous architect.",
+        "noteSq": "Para autorit/vepruesit në formën pësore përdoret 'by', jo 'from'.",
+        "errorTag": "ALB_PREPOSITION"
+      },
+      {
+        "wrong": "The package was deliver yesterday.",
+        "right": "The package was delivered yesterday.",
+        "noteSq": "Pas 'was/is/were' në pësore përdoret gjithmonë pjesorja e tretë V3 ('delivered', 'written', 'built').",
+        "errorTag": "ALB_SPELLING_PRONUNCIATION"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u07-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "The article was written from a journalist in Tirana.",
+        "The article was written by a journalist in Tirana.",
+        "The article written by a journalist in Tirana."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Duhet folja 'was' + V3 ('written') + parafjala 'by'."
+    },
+    {
+      "id": "b1-u07-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën V3 të foljes 'speak' (flitet):",
+      "sentenceWithBlank": "English is ___ in dozens of countries.",
+      "accepted": [
+        "spoken"
+      ],
+      "options": [
+        "spoken",
+        "spoke",
+        "speak",
+        "speaking"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Speak → spoke → spoken'."
+    },
+    {
+      "id": "b1-u07-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Kjo shtëpi u ndërtua në vitin 1998.",
+      "tokens": [
+        "This",
+        "house",
+        "was",
+        "built",
+        "in",
+        "1998."
+      ],
+      "acceptedEn": [
+        "This house was built in 1998."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Was built' = u ndërtua."
+    },
+    {
+      "id": "b1-u07-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "The",
+        "winners",
+        "will",
+        "be",
+        "announced",
+        "soon."
+      ],
+      "acceptedEn": [
+        "The winners will be announced soon."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Will be + V3' formon të ardhmen në pësore."
+    },
+    {
+      "id": "b1-u07-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Kërkesa u miratua.",
+      "acceptedEn": [
+        "The request was approved.",
+        "The application was approved."
+      ],
+      "hintSq": "Përdor 'The request was approved.'",
+      "errorTags": [],
+      "explanationSq": "Past Simple Passive: 'was approved'."
+    }
+  ]
+}

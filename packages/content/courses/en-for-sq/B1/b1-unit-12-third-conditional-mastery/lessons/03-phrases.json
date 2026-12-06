@@ -1,0 +1,141 @@
+{
+  "id": "b1-u12-l03-phrases",
+  "unitId": "b1-u12-third-conditional-mastery",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza përmbyllëse dhe reflektimi B1",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b1-if-only",
+      "textEn": "If only I had listened earlier!",
+      "meaningSq": "Ah, sikur të kisha dëgjuar më herët!",
+      "register": "informal",
+      "contextSq": "Më emocionale se 'I wish I had...' kur shpreh pendim të fortë.",
+      "exampleEn": "If only we had booked the ferry tickets a day earlier!",
+      "exampleSq": "Ah, sikur t'i kishim rezervuar biletat e tragetit një ditë më herët!",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-hindsight",
+      "textEn": "In hindsight, it was the right call.",
+      "meaningSq": "Duke parë pas, ishte vendimi i duhur.",
+      "register": "neutral",
+      "contextSq": "Shprehje e zgjuar B1 kur vlerëson një vendim pasi ka kaluar koha.",
+      "exampleEn": "In hindsight, turning down that job led to a better opportunity.",
+      "exampleSq": "Duke e parë me syrin e kohës, refuzimi i asaj pune solli një mundësi më të mirë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-lesson-learned",
+      "textEn": "Lesson learned!",
+      "meaningSq": "Mësim i nxënë! (Nuk e përsëris më)",
+      "register": "informal",
+      "contextSq": "Reagim pozitiv pas një gabimi të vogël që të mëson diçka.",
+      "exampleEn": "I forgot my charger on the train—lesson learned, always double-check!",
+      "exampleSq": "Harrova karikuesin në tren — mësim i nxënë, kontrollo dy herë gjithmonë!",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-all-things-considered",
+      "textEn": "All things considered, we did great.",
+      "meaningSq": "Duke marrë parasysh gjithçka, ia dolëm shkëlqyeshëm.",
+      "register": "neutral",
+      "contextSq": "Mbyllje e balancuar dhe e pjekur e një bisede ose projekti.",
+      "exampleEn": "All things considered, our first year abroad was a huge success.",
+      "exampleSq": "Duke marrë parasysh gjithçka, viti ynë i parë jashtë ishte sukses i madh.",
+      "cefr": "B1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u12-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje do të thotë 'Duke marrë parasysh gjithçka'?",
+      "options": [
+        "Lesson learned!",
+        "All things considered,",
+        "If only!"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'All things considered' = duke i marrë parasysh të gjitha."
+    },
+    {
+      "id": "b1-u12-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat reflektuese me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "If only I had...",
+          "sq": "Ah sikur të kisha..."
+        },
+        {
+          "id": "p2",
+          "en": "In hindsight",
+          "sq": "Duke parë prapa në kohë"
+        },
+        {
+          "id": "p3",
+          "en": "Lesson learned!",
+          "sq": "Mësim i nxënë!"
+        },
+        {
+          "id": "p4",
+          "en": "All things considered",
+          "sq": "Duke marrë parasysh gjithçka"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza që e mbyllin nivelin B1 me nivel të lartë shprehjeje."
+    },
+    {
+      "id": "b1-u12-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "In hindsight, moving to Tirana for that course was the best decision.",
+      "options": [
+        "Duke parë pas, shpërngulja në Tiranë për atë kurs ishte vendimi më i mirë.",
+        "Nuk jam mirënjohës për asgjë.",
+        "Pendohem që nuk mësova më shpejt."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'In hindsight' = tani që e shoh prapa në kohë."
+    },
+    {
+      "id": "b1-u12-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "All things considered, you made huge progress.",
+      "acceptedSq": [
+        "Duke marrë parasysh gjithçka, ke bërë progres të madh.",
+        "Duke pasur parasysh gjithçka, bëre përparim të madh."
+      ],
+      "hintSq": "'Made huge progress' = bëre progres të madh.",
+      "errorTags": [],
+      "explanationSq": "Urime për progresin deri këtu!"
+    },
+    {
+      "id": "b1-u12-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Ah sikur t'i kishim kontrolluar emailet më herët!",
+      "tokens": [
+        "If",
+        "only",
+        "we",
+        "had",
+        "checked",
+        "earlier!"
+      ],
+      "acceptedEn": [
+        "If only we had checked earlier!"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'If only + had + V3'."
+    }
+  ]
+}

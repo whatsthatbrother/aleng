@@ -1,0 +1,119 @@
+{
+  "id": "b1-u11-l04-checkpoint",
+  "unitId": "b1-u11-work-debate",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Argumentimi dhe kontrastet (Although, Despite, Whereas)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u11-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "Although he studied late, but he felt energized.",
+        "Despite he studied late, he felt energized.",
+        "Even though he studied late, he felt energized."
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Even though + fjali e plotë' pa 'but'."
+    },
+    {
+      "id": "b1-u11-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pa 'of' pas 'despite':",
+      "sentenceWithBlank": "We enjoyed the hike despite the ___ weather.",
+      "accepted": [
+        "cold",
+        "rainy",
+        "windy",
+        "bad"
+      ],
+      "options": [
+        "cold",
+        "of cold",
+        "because",
+        "although"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Despite' ndiqet direkt nga emri ('the cold weather')."
+    },
+    {
+      "id": "b1-u11-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Nga njëra anë, është fleksibël.",
+      "tokens": [
+        "On",
+        "the",
+        "one",
+        "hand,",
+        "it",
+        "is",
+        "flexible."
+      ],
+      "acceptedEn": [
+        "On the one hand, it is flexible."
+      ],
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'On the one hand' + kryefjala 'it'."
+    },
+    {
+      "id": "b1-u11-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Pavarësisht vonesës, takimi shkoi shkëlqyeshëm.",
+      "acceptedEn": [
+        "Despite the delay, the meeting went great.",
+        "Despite the delay, the meeting went very well.",
+        "In spite of the delay, the meeting went great."
+      ],
+      "hintSq": "Përdor 'Despite the delay...'",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Despite' pa 'of'!"
+    },
+    {
+      "id": "b1-u11-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Remote work saves time, whereas office work makes quick chats easier.",
+      "options": [
+        "Puna në distancë kursen kohë, ndërsa puna në zyrë i lehtëson bisedat e shpejta.",
+        "Asnjë nga opsionet nuk ka avantazhe.",
+        "Negocimi i pagës është i pamundur."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Whereas' = ndërsa / kurse."
+    },
+    {
+      "id": "b1-u11-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Both",
+        "sides",
+        "reached",
+        "a",
+        "fair",
+        "compromise."
+      ],
+      "acceptedEn": [
+        "Both sides reached a fair compromise."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Reach a compromise' = arrij një kompromis."
+    }
+  ]
+}

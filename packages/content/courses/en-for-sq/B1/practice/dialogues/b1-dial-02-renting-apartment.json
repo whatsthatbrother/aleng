@@ -1,0 +1,94 @@
+{
+  "id": "b1-dial-02-renting-apartment",
+  "cefr": "B1",
+  "titleEn": "Asking Questions About a Flat",
+  "titleSq": "Pyetje për marrjen e një apartamenti me qira",
+  "settingSq": "Vizitë në një apartament të mobiluar me pronaren.",
+  "estMinutes": 4,
+  "xp": 25,
+  "speakers": [
+    {
+      "id": "lorik",
+      "name": "Lorik",
+      "roleSq": "Qiramarrës i mundshëm"
+    },
+    {
+      "id": "donika",
+      "name": "Donika",
+      "roleSq": "Pronare"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "t1",
+      "speakerId": "lorik",
+      "textEn": "The living room is really bright. Was this building renovated recently?",
+      "translationSq": "Dhoma e ndenjjes është vërtet e ndriçuar. A u rinovua kjo ndërtesë kohët e fundit?"
+    },
+    {
+      "id": "t2",
+      "speakerId": "donika",
+      "textEn": "Yes, the windows and heating system were replaced two years ago, so winter bills stay low.",
+      "translationSq": "Po, dritaret dhe sistemi i ngrohjes u zëvendësuan para dy vitesh, ndaj faturat e dimrit mbeten të ulëta."
+    },
+    {
+      "id": "t3",
+      "speakerId": "lorik",
+      "textEn": "That's a big plus. I work remotely, so reliable internet matters a lot. Is fiber installed?",
+      "translationSq": "Kjo është një anë shumë e mirë. Unë punoj në distancë, ndaj interneti i besueshëm ka shumë rëndësi. A është instaluar fibra?"
+    },
+    {
+      "id": "t4",
+      "speakerId": "donika",
+      "textEn": "Yes, the tenant who lived here before was a designer and had fast fiber installed.",
+      "translationSq": "Po, qiramarrësi që jetonte këtu më parë ishte dizajner dhe kishte instaluar fibër të shpejtë."
+    },
+    {
+      "id": "t5",
+      "speakerId": "lorik",
+      "textEn": "Perfect. If I decided to rent it from the first of next month, how much would the deposit be?",
+      "translationSq": "Perfekt. Sikur të vendosja ta merrja nga data 1 e muajit tjetër, sa do të ishte garancia?"
+    },
+    {
+      "id": "t6",
+      "speakerId": "donika",
+      "textEn": "Usually one month's rent. Take your time to think it over and let me know by Monday.",
+      "translationSq": "Zakonisht një qira mujore. Merre kohën tënde ta mendosh dhe më njofto deri të hënën."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dq1",
+      "promptSq": "Pse mbeten të ulëta faturat e dimrit në këtë apartament?",
+      "options": [
+        "Sepse dritaret dhe sistemi i ngrohjes u zëvendësuan para dy vitesh.",
+        "Sepse nuk ka ngrohje fare.",
+        "Sepse pronarja paguan faturat."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'the windows and heating system were replaced two years ago'."
+    },
+    {
+      "id": "dq2",
+      "promptSq": "Pse pyet Loriku për internetin me fibër?",
+      "options": [
+        "Sepse punon në distancë.",
+        "Sepse do të shikojë vetëm filma natën.",
+        "Sepse interneti është falas."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'I work remotely, so reliable internet matters a lot.'"
+    },
+    {
+      "id": "dq3",
+      "promptSq": "Sa është garancia (deposit) e apartamentit?",
+      "options": [
+        "Tre muaj qira.",
+        "Një muaj qira.",
+        "Pa garanci."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Usually one month's rent.'"
+    }
+  ]
+}

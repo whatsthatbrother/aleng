@@ -1,0 +1,142 @@
+{
+  "id": "b1-u11-l03-phrases",
+  "unitId": "b1-u11-work-debate",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza për diskutime dhe opinione të balancuara",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b1-on-the-other-hand",
+      "textEn": "On the one hand..., on the other hand...",
+      "meaningSq": "Nga njëra anë..., nga ana tjetër...",
+      "register": "neutral",
+      "contextSq": "Struktura klasike B1 për të krahasuar dy anë të një argumenti.",
+      "exampleEn": "On the one hand it pays well; on the other hand, the commute is long.",
+      "exampleSq": "Nga njëra anë paguan mirë; nga ana tjetër, rruga është e gjatë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-to-be-honest",
+      "textEn": "To be honest with you...",
+      "meaningSq": "Të jem i sinqertë me ty...",
+      "register": "neutral",
+      "contextSq": "Zbut mendimin e kundërt ose kritik para se ta thuash drejtpërdrejt.",
+      "exampleEn": "To be honest with you, I'd rather work in a smaller team.",
+      "exampleSq": "Të jem i sinqertë me ty, preferoj të punoj në një ekip më të vogël.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-point-of-view",
+      "textEn": "From my point of view...",
+      "meaningSq": "Nga pikëpamja ime...",
+      "register": "neutral",
+      "contextSq": "Më e pjekur dhe më e larmishme se 'I think'.",
+      "exampleEn": "From my point of view, flexible hours increase trust.",
+      "exampleSq": "Nga pikëpamja ime, oraret fleksibël rrisin besimin.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-pros-and-cons",
+      "textEn": "Let's weigh the pros and cons.",
+      "meaningSq": "Le të peshojmë anët e mira dhe të këqija.",
+      "register": "neutral",
+      "contextSq": "Shprehje e shkëlqyer kur merr një vendim të rëndësishëm.",
+      "exampleEn": "Before accepting the offer, weigh the pros and cons carefully.",
+      "exampleSq": "Para se ta pranosh ofertën, pesho me kujdes të mirat dhe të këqijat.",
+      "cefr": "B1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u11-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua në anglisht të natyrshme 'të mirat dhe të këqijat' e një vendimi?",
+      "options": [
+        "pros and cons",
+        "more and less",
+        "say and tell"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Pros and cons' = avantazhet dhe disavantazhet."
+    },
+    {
+      "id": "b1-u11-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "On the other hand",
+          "sq": "Nga ana tjetër"
+        },
+        {
+          "id": "p2",
+          "en": "To be honest",
+          "sq": "Të jem i sinqertë"
+        },
+        {
+          "id": "p3",
+          "en": "From my point of view",
+          "sq": "Nga pikëpamja ime"
+        },
+        {
+          "id": "p4",
+          "en": "Pros and cons",
+          "sq": "Anët e mira dhe të këqija"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje të arta për debate, punë dhe provime."
+    },
+    {
+      "id": "b1-u11-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "From my point of view, reaching a compromise benefits everyone.",
+      "options": [
+        "Nga pikëpamja ime, arritja e një kompromisi u sjell dobi të gjithëve.",
+        "Oraret fleksibël janë një disavantazh.",
+        "Të jem i sinqertë, nuk më pëlqen kafeja."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'From my point of view' = nga pikëpamja ime."
+    },
+    {
+      "id": "b1-u11-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "We listed all the pros and cons.",
+      "acceptedSq": [
+        "Listuam të gjitha anët e mira dhe të këqija.",
+        "Ne listuam të mirat dhe të këqijat."
+      ],
+      "hintSq": "'Pros and cons' = anët e mira dhe të këqija.",
+      "errorTags": [],
+      "explanationSq": "Përdoret shumë në vendimmarrje."
+    },
+    {
+      "id": "b1-u11-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Të jem i sinqertë, preferoj takimet e shkurtra.",
+      "tokens": [
+        "To",
+        "be",
+        "honest,",
+        "I",
+        "prefer",
+        "short",
+        "meetings."
+      ],
+      "acceptedEn": [
+        "To be honest, I prefer short meetings."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Hapje shumë e natyrshme."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "b1-u12-l02-grammar",
+  "unitId": "b1-u12-third-conditional-mastery",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Kushtorja e Tretë (If + had V3, would have V3) & Wish",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-third-conditional-wish",
+    "slug": "b1-third-conditional-wish",
+    "titleSq": "Third Conditional dhe 'I wish I had...' për të shkuarën",
+    "explanationSq": "Përdor Kushtoren e Tretë për të imagjinuar të kundërtën e diçkaje që NDODHI TASHMË në të shkuarën: 'If + Past Perfect (had + V3), ... would have + V3': 'If I had checked the weather, I would have brought a jacket'. Për të shprehur pendim të shkurtër: 'I wish I had studied earlier' (Ah sikur të kisha studiuar më herët!).",
+    "albanianContrastSq": "Dy gabime të shpeshta të shqipfolësve: 1) Vënia e 'would have' brenda pjesës me 'if' ('If I would have known' -> GABIM! Duhet 'If I HAD known'); 2) Përdorimi i formës së thjeshtë pas 'I wish' për të shkuarën ('I wish I knew yesterday' -> duhet 'I wish I HAD known').",
+    "commonErrors": [
+      {
+        "wrong": "If you would have told me earlier, I would have helped.",
+        "right": "If you had told me earlier, I would have helped.",
+        "noteSq": "Në pjesën me 'if' shkon gjithmonë 'had + V3', kurrë 'would have'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "I wish I bring my umbrella this morning.",
+        "right": "I wish I had brought my umbrella this morning.",
+        "noteSq": "Pendimi për të shkuarën formohet me 'I wish + kryefjalë + had + V3'.",
+        "errorTag": "ALB_PRESENT_PERFECT"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u12-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë në Third Conditional:",
+      "options": [
+        "If I would have seen your message, I would reply.",
+        "If I had seen your message, I would have replied.",
+        "If I saw your message, I would have replied."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'If + had seen, ... would have replied'."
+    },
+    {
+      "id": "b1-u12-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pendimin për të shkuarën ('Ah sikur ta kisha ruajtur'):",
+      "sentenceWithBlank": "I wish I ___ saved a backup of the document.",
+      "accepted": [
+        "had"
+      ],
+      "options": [
+        "had",
+        "have",
+        "would",
+        "was"
+      ],
+      "errorTags": [],
+      "explanationSq": "'I wish I had saved...' = ah sikur ta kisha ruajtur."
+    },
+    {
+      "id": "b1-u12-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Po ta kisha ditur, nuk do të kisha ardhur.",
+      "tokens": [
+        "If",
+        "I",
+        "had",
+        "known,",
+        "I",
+        "wouldn't",
+        "have",
+        "come."
+      ],
+      "acceptedEn": [
+        "If I had known, I wouldn't have come."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Shembulli klasik i Third Conditional."
+    },
+    {
+      "id": "b1-u12-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "wishes",
+        "she",
+        "had",
+        "started",
+        "sooner."
+      ],
+      "acceptedEn": [
+        "She wishes she had started sooner."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Wishes + had + V3'."
+    },
+    {
+      "id": "b1-u12-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ah sikur të kisha pasur më shumë kohë.",
+      "acceptedEn": [
+        "I wish I had had more time.",
+        "I wish I'd had more time.",
+        "If only I had had more time."
+      ],
+      "hintSq": "Përdor 'I wish I had had...' (e para 'had' ndihmëse, e dyta V3!).",
+      "errorTags": [],
+      "explanationSq": "'I wish I'd had more time' është krejt natyrale."
+    }
+  ]
+}

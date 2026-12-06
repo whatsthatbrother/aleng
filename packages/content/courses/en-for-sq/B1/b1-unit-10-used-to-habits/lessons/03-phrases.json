@@ -1,0 +1,143 @@
+{
+  "id": "b1-u10-l03-phrases",
+  "unitId": "b1-u10-used-to-habits",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza për zakonet dhe ndryshimet",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b1-back-in-the-day",
+      "textEn": "Back in the day, we used to...",
+      "meaningSq": "Dikur / Në atë kohë, ne zakonisht...",
+      "register": "informal",
+      "contextSq": "Hapje nostalgjike kur kujton vitet e shkollës ose fillimet.",
+      "exampleEn": "Back in the day, we used to send postcards instead of photos.",
+      "exampleSq": "Dikur, ne dërgonim kartolina në vend të fotove.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-get-the-hang-of",
+      "textEn": "You'll soon get the hang of it.",
+      "meaningSq": "Do ta marrësh shpejt dorën / Do ta kuptosh si funksionon.",
+      "register": "informal",
+      "contextSq": "Idiomë B1 kur dikush po mëson një aftësi a program të ri.",
+      "exampleEn": "Driving on the left feels weird now, but you'll get the hang of it.",
+      "exampleSq": "Ngarja në të majtë duket e çuditshme tani, por do ta marrësh dorën.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-sooner-or-later",
+      "textEn": "Sooner or later, you get used to it.",
+      "meaningSq": "Herët a vonë, mësohesh me të.",
+      "register": "neutral",
+      "contextSq": "Shprehje qetësuese për këdo që po kalon një periudhë përshtatjeje.",
+      "exampleEn": "Sooner or later, the new routine starts feeling natural.",
+      "exampleSq": "Herët a vonë, rutina e re fillon të duket e natyrshme.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-takes-getting-used-to",
+      "textEn": "It takes a bit of getting used to.",
+      "meaningSq": "Do pak kohë sa të mësohesh me të.",
+      "register": "neutral",
+      "contextSq": "Shprehje shumë elegante britanike dhe amerikane për ndryshimet.",
+      "exampleEn": "Working night shifts takes some getting used to.",
+      "exampleSq": "Puna me turnin e natës do pak kohë sa të mësohesh.",
+      "cefr": "B1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u10-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Kolegu i ri duket pak i hutuar me programin e zyrës. Si e inkurajon?",
+      "options": [
+        "You'll soon get the hang of it.",
+        "Back in the day, you used to know.",
+        "It's under construction."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Get the hang of it' = do ta marrësh dorën / do ta mësosh shpejt."
+    },
+    {
+      "id": "b1-u10-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Back in the day",
+          "sq": "Dikur / në kohët e vjetra"
+        },
+        {
+          "id": "p2",
+          "en": "Get the hang of it",
+          "sq": "Ia marr dorën"
+        },
+        {
+          "id": "p3",
+          "en": "Sooner or later",
+          "sq": "Herët a vonë"
+        },
+        {
+          "id": "p4",
+          "en": "Takes getting used to",
+          "sq": "Do kohë të mësohesh"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje shumë natyrale për ndryshimet."
+    },
+    {
+      "id": "b1-u10-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Living in a busy city takes some getting used to at first.",
+      "options": [
+        "Jetesa në një qytet të zhurmshëm do pak kohë sa të mësohesh në fillim.",
+        "Dikur udhëtoja çdo ditë me tren.",
+        "S'kam më asnjë dyshim."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Takes some getting used to' = kërkon kohë për t'u mësuar."
+    },
+    {
+      "id": "b1-u10-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Sooner or later, everyone adapts.",
+      "acceptedSq": [
+        "Herët a vonë, të gjithë përshtaten.",
+        "Herët a vonë, secili përshtatet."
+      ],
+      "hintSq": "'Sooner or later' = herët a vonë.",
+      "errorTags": [],
+      "explanationSq": "'Adapt' = përshtatem."
+    },
+    {
+      "id": "b1-u10-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Dikur nuk kishim telefona inteligjentë.",
+      "tokens": [
+        "Back",
+        "in",
+        "the",
+        "day,",
+        "we",
+        "used",
+        "to",
+        "wait."
+      ],
+      "acceptedEn": [
+        "Back in the day, we used to wait."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Back in the day, ... used to'."
+    }
+  ]
+}

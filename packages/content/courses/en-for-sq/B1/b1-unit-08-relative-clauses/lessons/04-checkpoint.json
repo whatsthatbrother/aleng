@@ -1,0 +1,111 @@
+{
+  "id": "b1-u08-l04-checkpoint",
+  "unitId": "b1-u08-relative-clauses",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Fjalitë lidhore (Relative Clauses)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u08-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "The restaurant where we had dinner it was amazing.",
+        "The restaurant where we had dinner was amazing.",
+        "The restaurant whose we had dinner was amazing."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pa 'it' pas 'dinner'!"
+    },
+    {
+      "id": "b1-u08-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso lidhëzen e duhur për pronësi:",
+      "sentenceWithBlank": "I work with a colleague ___ brother is a pilot.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "where"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Whose brother' = vëllai i të cilit/cës."
+    },
+    {
+      "id": "b1-u08-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ky është libri që më rekomandove.",
+      "tokens": [
+        "This",
+        "is",
+        "the",
+        "book",
+        "that",
+        "you",
+        "recommended."
+      ],
+      "acceptedEn": [
+        "This is the book that you recommended."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pa 'it' në fund."
+    },
+    {
+      "id": "b1-u08-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Me sa di unë, ata mbërritën.",
+      "acceptedEn": [
+        "As far as I know, they arrived.",
+        "As far as I know, they have arrived."
+      ],
+      "hintSq": "Përdor 'As far as I know...'",
+      "errorTags": [],
+      "explanationSq": "Frazë kyçe bisedore."
+    },
+    {
+      "id": "b1-u08-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "We visited the landmark that appears on every postcard.",
+      "options": [
+        "Ne vizituam monumentin që shfaqet në çdo kartolinë.",
+        "Ne humbëm trenin para se të fillonte.",
+        "Kolegu im është themeluesi i ri."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Landmark that appears' = monumenti që shfaqet."
+    },
+    {
+      "id": "b1-u08-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "He",
+        "is",
+        "the",
+        "founder",
+        "who",
+        "hired",
+        "me."
+      ],
+      "acceptedEn": [
+        "He is the founder who hired me."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Who' për njerëz."
+    }
+  ]
+}

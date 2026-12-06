@@ -1,0 +1,143 @@
+{
+  "id": "b1-u08-l03-phrases",
+  "unitId": "b1-u08-relative-clauses",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza lidhëse për biseda të gjalla",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b1-as-far-as-i-know",
+      "textEn": "As far as I know...",
+      "meaningSq": "Me sa di unë...",
+      "register": "neutral",
+      "contextSq": "Kur jep një informacion duke treguar me modesti kufirin e sigurisë sate.",
+      "exampleEn": "As far as I know, the office stays open until six.",
+      "exampleSq": "Me sa di unë, zyra rri hapur deri në gjashtë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-speaking-of",
+      "textEn": "Speaking of which...",
+      "meaningSq": "Meqë ra fjala (për këtë)...",
+      "register": "informal",
+      "contextSq": "Kalim shumë elegant te një temë që sapo u përmend në bisedë.",
+      "exampleEn": "We need a venue. Speaking of which, did Ana call the hotel?",
+      "exampleSq": "Na duhet një sallë. Meqë ra fjala, a e mori Ana hotelin?",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-by-the-way-b1",
+      "textEn": "The person I mentioned earlier...",
+      "meaningSq": "Personi që përmenda më parë...",
+      "register": "neutral",
+      "contextSq": "Përdorim natyral i fjalisë lidhore pa përemrin 'who/whom' (relative clause pa lidhëze).",
+      "exampleEn": "Here is the report I mentioned earlier.",
+      "exampleSq": "Ja raporti që përmenda më parë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-the-thing-is",
+      "textEn": "The thing is...",
+      "meaningSq": "Puna është se... / Çështja është se...",
+      "register": "informal",
+      "contextSq": "Hapje shumë e natyrshme para se të shpjegosh arsyen kryesore.",
+      "exampleEn": "I'd love to join, but the thing is, I already promised my brother.",
+      "exampleSq": "Do të doja shumë të vija, por çështja është se i premtova vëllait.",
+      "cefr": "B1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u08-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Shoku po flet për dizajnerët, dhe ti kujtohesh të pyesësh për intervistën. Si e hap fjalinë?",
+      "options": [
+        "Speaking of which, how did the interview go?",
+        "Under construction, how did the interview go?",
+        "As far as I know, how did it go?"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Speaking of which' = meqë ra fjala për këtë."
+    },
+    {
+      "id": "b1-u08-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat lidhëse me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "As far as I know",
+          "sq": "Me sa di unë"
+        },
+        {
+          "id": "p2",
+          "en": "Speaking of which",
+          "sq": "Meqë ra fjala"
+        },
+        {
+          "id": "p3",
+          "en": "The thing is...",
+          "sq": "Çështja është se..."
+        },
+        {
+          "id": "p4",
+          "en": "the person I mentioned",
+          "sq": "personi që përmenda"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje B1 që e bëjnë bisedën të rrjedhshme."
+    },
+    {
+      "id": "b1-u08-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "As far as I know, the founder still lives in Prishtina.",
+      "options": [
+        "Me sa di unë, themeluesi jeton ende në Prishtinë.",
+        "Meqë ra fjala, nuk kam qenë kurrë atje.",
+        "Çështja është se selia u mbyll."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'As far as I know' = me sa di unë."
+    },
+    {
+      "id": "b1-u08-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "The thing is, we need a reliable partner.",
+      "acceptedSq": [
+        "Çështja është se na duhet një partner i besueshëm.",
+        "Puna është se na duhet një partner i besueshëm."
+      ],
+      "hintSq": "'The thing is' = puna / çështja është se...",
+      "errorTags": [],
+      "explanationSq": "Hapje natyrale kur sqaron një nevojë."
+    },
+    {
+      "id": "b1-u08-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Me sa di unë, ajo është shumë e talentuar.",
+      "tokens": [
+        "As",
+        "far",
+        "as",
+        "I",
+        "know,",
+        "she",
+        "is",
+        "talented."
+      ],
+      "acceptedEn": [
+        "As far as I know, she is talented."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Struktura fikse: 'As far as I know,'."
+    }
+  ]
+}

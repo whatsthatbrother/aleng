@@ -1,0 +1,111 @@
+{
+  "id": "b1-u09-l04-checkpoint",
+  "unitId": "b1-u09-gerunds-infinitives",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Pjesorja -ing dhe paskajorja (Gerunds & Infinitives)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u09-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "They suggested to meet at the new coffee shop.",
+        "They suggested meeting at the new coffee shop.",
+        "They avoided to meet at the new coffee shop."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Suggest' dhe 'avoid' marrin '-ing'."
+    },
+    {
+      "id": "b1-u09-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë pas 'worth':",
+      "sentenceWithBlank": "Berat is worth ___ if you enjoy historic architecture.",
+      "accepted": [
+        "visiting",
+        "seeing"
+      ],
+      "options": [
+        "visiting",
+        "to visit",
+        "visit",
+        "visited"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Worth + -ing'."
+    },
+    {
+      "id": "b1-u09-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ajo pranoi se kishte bërë një gabim.",
+      "tokens": [
+        "She",
+        "admitted",
+        "making",
+        "a",
+        "mistake."
+      ],
+      "acceptedEn": [
+        "She admitted making a mistake."
+      ],
+      "errorTags": [
+        "ALB_MAKE_DO",
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'Admit + making a mistake'."
+    },
+    {
+      "id": "b1-u09-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk mund ta përballojmë ta humbasim këtë mundësi.",
+      "acceptedEn": [
+        "We can't afford to miss this opportunity.",
+        "We cannot afford to miss this opportunity.",
+        "We can't afford to lose this opportunity."
+      ],
+      "hintSq": "'Afford' merr 'to + folje'.",
+      "errorTags": [],
+      "explanationSq": "'Can't afford to miss...'"
+    },
+    {
+      "id": "b1-u09-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "She managed to convince the whole committee in five minutes.",
+      "options": [
+        "Ajo ia doli ta bindte gjithë komitetin brenda pesë minutash.",
+        "Ajo refuzoi të fliste në takim.",
+        "Nuk ka kuptim të vazhdojmë më tej."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Managed to convince' = ia doli të bindte."
+    },
+    {
+      "id": "b1-u09-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Thank",
+        "you",
+        "for",
+        "helping",
+        "us",
+        "today."
+      ],
+      "acceptedEn": [
+        "Thank you for helping us today."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas parafjalës 'for' vjen 'helping' (-ing)."
+    }
+  ]
+}

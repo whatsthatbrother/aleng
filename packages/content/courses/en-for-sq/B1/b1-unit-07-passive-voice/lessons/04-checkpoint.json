@@ -1,0 +1,113 @@
+{
+  "id": "b1-u07-l04-checkpoint",
+  "unitId": "b1-u07-passive-voice",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Forma pësore (Passive Voice)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u07-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "The film was directed from a young Albanian director.",
+        "The film was directed by a young Albanian director.",
+        "The film was direct by a young Albanian director."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pësore: 'was directed by' (jo 'from')."
+    },
+    {
+      "id": "b1-u07-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e saktë V3:",
+      "sentenceWithBlank": "Over two thousand bikes are ___ in this factory each week.",
+      "accepted": [
+        "manufactured",
+        "produced",
+        "made",
+        "repaired"
+      ],
+      "options": [
+        "manufactured",
+        "manufacture",
+        "announced",
+        "approved"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Are manufactured' = prodhohen."
+    },
+    {
+      "id": "b1-u07-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Këtu supozohet të mbajmë qetësi.",
+      "tokens": [
+        "We",
+        "are",
+        "supposed",
+        "to",
+        "be",
+        "quiet",
+        "here."
+      ],
+      "acceptedEn": [
+        "We are supposed to be quiet here."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Are supposed to' + folje bazë."
+    },
+    {
+      "id": "b1-u07-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Paketa u dorëzua dje.",
+      "acceptedEn": [
+        "The package was delivered yesterday.",
+        "The parcel was delivered yesterday."
+      ],
+      "hintSq": "Përdor 'was delivered'.",
+      "errorTags": [],
+      "explanationSq": "Past Simple Passive."
+    },
+    {
+      "id": "b1-u07-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "The updated schedule was announced early this morning.",
+      "options": [
+        "Orari i përditësuar u njoftua herët këtë mëngjes.",
+        "Orari nuk është miratuar ende.",
+        "Rruga kryesore është në ndërtim."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Was announced' = u shpall / u njoftua."
+    },
+    {
+      "id": "b1-u07-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "The",
+        "website",
+        "is",
+        "currently",
+        "under",
+        "construction."
+      ],
+      "acceptedEn": [
+        "The website is currently under construction."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Shprehje shumë e zakonshme në faqe interneti."
+    }
+  ]
+}

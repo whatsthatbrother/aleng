@@ -1,0 +1,121 @@
+{
+  "id": "b1-u10-l02-grammar",
+  "unitId": "b1-u10-used-to-habits",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Used to do vs Be/Get used to doing",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-used-to-vs-be-used-to",
+    "slug": "b1-used-to-vs-be-used-to",
+    "titleSq": "Dallimi mes used to + folje dhe be used to + -ing",
+    "explanationSq": "1) 'used to + folje bazë' tregon zakon të VJETËR që nuk ekziston më: 'I used to drink three coffees a day' (dikur po, tani jo). Pyetja dhe mohimi: 'Did you USE to...? / didn't USE to...' (pa -d). 2) 'be used to + -ing / emër' do të thotë 'jam mësuar me': 'I am used to waking up early' (nuk më duket më e vështirë). 'Get used to + -ing' = po mësohem gradualisht.",
+    "albanianContrastSq": "Këtu ka dy kurthe të mëdha: 1) Shqipfolësit thonë gabimisht 'I am used to go' kur duan të thonë 'dikur shkoja' (duhet 'I used to go', pa 'am'!); 2) Kur thua 'jam mësuar të zgjohem herët', 'to' te 'be used to' është parafjalë, ndaj duhet '-ing' ('I'm used to waking up', JO 'wake up')!",
+    "commonErrors": [
+      {
+        "wrong": "When I was a child, I am used to play football outside.",
+        "right": "When I was a child, I used to play football outside.",
+        "noteSq": "Për zakonet e dikurshme nuk vihet 'am/was': thuhet thjesht 'I used to play'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Don't worry, I'm used to drive in heavy traffic.",
+        "right": "Don't worry, I'm used to driving in heavy traffic.",
+        "noteSq": "Pas 'be used to / get used to' vjen gjithmonë '-ing' ose emër ('driving').",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u10-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali do të thotë 'Jam mësuar me zgjimin herët tani'?",
+      "options": [
+        "I used to wake up early.",
+        "I'm used to waking up early.",
+        "I'm used to wake up early."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Be used to + -ing' tregon që je mësuar tashmë."
+    },
+    {
+      "id": "b1-u10-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e saktë pas 'getting used to':",
+      "sentenceWithBlank": "She is slowly getting used to ___ from home.",
+      "accepted": [
+        "working"
+      ],
+      "options": [
+        "working",
+        "work",
+        "worked",
+        "to work"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Get used to + -ing' ('getting used to working')."
+    },
+    {
+      "id": "b1-u10-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Unë dikur luaja basketboll pas shkolle.",
+      "tokens": [
+        "I",
+        "used",
+        "to",
+        "play",
+        "basketball",
+        "after",
+        "school."
+      ],
+      "acceptedEn": [
+        "I used to play basketball after school."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Used to + play' për zakonin e së shkuarës."
+    },
+    {
+      "id": "b1-u10-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë (kujdes 'did ... use to'):",
+      "tokens": [
+        "Did",
+        "you",
+        "use",
+        "to",
+        "live",
+        "nearby?"
+      ],
+      "acceptedEn": [
+        "Did you use to live nearby?"
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Me 'Did' në pyetje hiqet '-d' te 'use to'."
+    },
+    {
+      "id": "b1-u10-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Dikur pija shumë sheqer, por tani jo.",
+      "acceptedEn": [
+        "I used to take a lot of sugar, not anymore.",
+        "I used to eat a lot of sugar, but not anymore.",
+        "I used to have a lot of sugar."
+      ],
+      "hintSq": "Përdor 'I used to ...'",
+      "errorTags": [],
+      "explanationSq": "'Used to' tregon diçka që ka ndryshuar."
+    }
+  ]
+}

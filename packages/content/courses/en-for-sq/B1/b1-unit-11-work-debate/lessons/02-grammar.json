@@ -1,0 +1,125 @@
+{
+  "id": "b1-u11-l02-grammar",
+  "unitId": "b1-u11-work-debate",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Although / Whereas vs Despite / In spite of",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-contrast-linkers",
+    "slug": "b1-contrast-linkers",
+    "titleSq": "Lidhëzat e kontrastit: Although (+ fjali) vs Despite (+ emër/-ing)",
+    "explanationSq": "1) Pas 'although / even though / though' vjen FJALI E PLOTË (kryefjalë + folje): 'Although it rained, we walked' (KURRË 'although... but'!). 2) Pas 'despite / in spite of' vjen EMËR ose FOLJE ME -ING: 'Despite the rain, we walked' ose 'Despite feeling tired, he finished'. (Kurrë 'despite OF'!). 3) 'Whereas' krahason dy gjëra: 'Summer is hot, whereas winter is mild'.",
+    "albanianContrastSq": "Shqipja thotë 'Megjithëse ra shi, POR ne dolëm' (me 'por' në mes!) dhe 'pavarësisht NGA shiu'. Prandaj shqipfolësit bëjnë dy gabime tipike: 1) 'Although it rained, BUT we went out' (hiqe 'but' — një lidhëz mjafton!); 2) 'Despite OF the rain' (hiqe 'of' pas 'despite': vetëm 'despite' ose 'in spite of').",
+    "commonErrors": [
+      {
+        "wrong": "Although he was tired, but he stayed to help.",
+        "right": "Although he was tired, he stayed to help.",
+        "noteSq": "Kur përdor 'although', mos shto kurrë 'but' në pjesën e dytë!",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Despite of the traffic, we arrived on time.",
+        "right": "Despite the traffic, we arrived on time.",
+        "noteSq": "'Despite' nuk merr kurrë 'of' ('in spite of' po, 'despite' jo).",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u11-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "Although the rent was high, but they took the flat.",
+        "Despite the high rent, they took the flat.",
+        "Despite of the high rent, they took the flat."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Despite + emër' (pa 'of' dhe pa 'but')."
+    },
+    {
+      "id": "b1-u11-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso lidhëzën para një fjalie të plotë (kryefjalë + folje):",
+      "sentenceWithBlank": "___ the task was challenging, everyone finished on time.",
+      "accepted": [
+        "Although",
+        "Even though",
+        "Though"
+      ],
+      "options": [
+        "Although",
+        "Despite",
+        "In spite of",
+        "Whereas"
+      ],
+      "errorTags": [],
+      "explanationSq": "Para kryefjalës + foljes në fillim përdoret 'Although / Even though'."
+    },
+    {
+      "id": "b1-u11-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Pavarësisht lodhjes, ajo vazhdoi.",
+      "tokens": [
+        "Despite",
+        "feeling",
+        "tired,",
+        "she",
+        "kept",
+        "going."
+      ],
+      "acceptedEn": [
+        "Despite feeling tired, she kept going."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Despite + -ing' ('feeling tired')."
+    },
+    {
+      "id": "b1-u11-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "I",
+        "prefer",
+        "tea,",
+        "whereas",
+        "she",
+        "drinks",
+        "coffee."
+      ],
+      "acceptedEn": [
+        "I prefer tea, whereas she drinks coffee."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Whereas' krahason dy preferenca të kundërta."
+    },
+    {
+      "id": "b1-u11-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Edhe pse ishte ftohtë, dolëm jashtë.",
+      "acceptedEn": [
+        "Although it was cold, we went out.",
+        "Even though it was cold, we went out.",
+        "Although it was cold, we went outside."
+      ],
+      "hintSq": "Kujdes: pa 'but' pas presjes!",
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Mos përdor 'but' kur fillon me 'although'."
+    }
+  ]
+}

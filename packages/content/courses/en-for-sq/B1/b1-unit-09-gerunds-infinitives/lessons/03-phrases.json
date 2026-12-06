@@ -1,0 +1,144 @@
+{
+  "id": "b1-u09-l03-phrases",
+  "unitId": "b1-u09-gerunds-infinitives",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje të fiksuara me -ing",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b1-worth-trying",
+      "textEn": "It's definitely worth trying.",
+      "meaningSq": "Ia vlen patjetër ta provosh.",
+      "register": "neutral",
+      "contextSq": "Pas 'worth' vjen gjithmonë folja me '-ing' ('worth seeing', 'worth reading').",
+      "exampleEn": "Even if the recipe looks hard, it's definitely worth trying.",
+      "exampleSq": "Edhe nëse receta duket e vështirë, ia vlen patjetër ta provosh.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-cant-help",
+      "textEn": "I can't help smiling when I hear that song.",
+      "meaningSq": "Nuk mund të mos buzëqesh kur e dëgjoj atë këngë.",
+      "register": "informal",
+      "contextSq": "'Can't help + -ing' tregon diçka që e bën instinktivisht.",
+      "exampleEn": "Whenever he tells that story, I can't help laughing.",
+      "exampleSq": "Sa herë e tregon atë histori, s'mund të mos qesh.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-look-forward-to",
+      "textEn": "I'm looking forward to hearing from you.",
+      "meaningSq": "Pres me padurim lajme / përgjigje nga ju.",
+      "register": "formal",
+      "contextSq": "Mbyllja më klasike e një emaili profesional në nivelin B1.",
+      "exampleEn": "Thank you for your time. I look forward to hearing from you soon.",
+      "exampleSq": "Faleminderit për kohën tuaj. Pres me padurim përgjigjen tuaj.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-no-point-in",
+      "textEn": "There's no point in worrying now.",
+      "meaningSq": "Nuk ka kuptim / s'ka dobi të shqetësohesh tani.",
+      "register": "neutral",
+      "contextSq": "Pas 'no point in' vjen gjithmonë '-ing'.",
+      "exampleEn": "The train already left, so there's no point in rushing.",
+      "exampleSq": "Treni iku tashmë, kështu që s'ka kuptim të nxitojmë.",
+      "cefr": "B1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u09-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Si mbyllet në mënyrë perfekte një email pune?",
+      "options": [
+        "I look forward to hearing from you.",
+        "I look forward to hear from you.",
+        "I suggest to hear from you."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Look forward to + hearing' (-ing pas parafjalës 'to')."
+    },
+    {
+      "id": "b1-u09-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet me '-ing' dhe kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "It's worth trying.",
+          "sq": "Ia vlen ta provosh."
+        },
+        {
+          "id": "p2",
+          "en": "I can't help smiling.",
+          "sq": "S'mund të mos buzëqesh."
+        },
+        {
+          "id": "p3",
+          "en": "There's no point in waiting.",
+          "sq": "S'ka kuptim të presësh."
+        },
+        {
+          "id": "p4",
+          "en": "Look forward to seeing",
+          "sq": "Pres me padurim të shoh"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje shumë të shpeshta në nivelin B1."
+    },
+    {
+      "id": "b1-u09-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "There is no point in arguing about a small delay.",
+      "options": [
+        "Nuk ka kuptim të debatojmë për një vonesë të vogël.",
+        "Ia vlen të presim dy orë të tjera.",
+        "Ai pranoi se kishte gabuar."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'No point in arguing' = s'ka kuptim të debatojmë."
+    },
+    {
+      "id": "b1-u09-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "That museum is definitely worth visiting.",
+      "acceptedSq": [
+        "Ai muze ia vlen patjetër të vizitohet.",
+        "Vlen patjetër të vizitohet ai muze.",
+        "Ai muze vlen të vizitohet."
+      ],
+      "hintSq": "'Worth visiting' = ia vlen të vizitohet.",
+      "errorTags": [],
+      "explanationSq": "'Worth + -ing' nuk përdor 'to'."
+    },
+    {
+      "id": "b1-u09-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: S'mund të mos qeshja me shakanë e tij.",
+      "tokens": [
+        "I",
+        "couldn't",
+        "help",
+        "laughing",
+        "at",
+        "that."
+      ],
+      "acceptedEn": [
+        "I couldn't help laughing at that."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Couldn't help + -ing'."
+    }
+  ]
+}

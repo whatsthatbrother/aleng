@@ -1,0 +1,90 @@
+{
+  "id": "b1-speak-01-job-interview",
+  "cefr": "B1",
+  "titleSq": "Intervistë pune: Përvoja, pikat e forta dhe situata hipotetike",
+  "settingSq": "Je në intervistë online për një pozicion koordinimi me një menaxhere në Londër.",
+  "aiPersonaName": "Claire",
+  "aiPersonaRoleSq": "Menaxhere Rekrutimi",
+  "xp": 30,
+  "goalsSq": [
+    "Tregon prej sa kohësh punon ose studion me Present Perfect Continuous",
+    "Përshkruan si ia del nën presion me shprehje B1",
+    "Jep një përgjigje hipotetike me Second Conditional ('If I joined...')"
+  ],
+  "targetPhrases": [
+    "I have been working / studying for...",
+    "We figured it out.",
+    "If I joined your team, I would...",
+    "From my perspective..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Thanks for joining today! Could you tell me what you have been working on or studying lately?",
+      "aiTranslationSq": "Faleminderit që u bashkove sot! A mund të më tregosh me çfarë ke punuar ose çfarë ke studiuar kohët e fundit?",
+      "goalSq": "Trego me 'have been + -ing' sa kohë po punon ose studion.",
+      "hintEn": "Lately, I have been working/studying ... for two years.",
+      "acceptedKeywords": [
+        "been",
+        "working",
+        "studying",
+        "learning",
+        "for",
+        "since",
+        "lately"
+      ],
+      "sampleReplyEn": "Recently, I have been working in customer operations for two years and improving my English daily."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "Great. Imagine you ran out of time before an important client call—what would you do?",
+      "aiTranslationSq": "Shkëlqyeshëm. Imagjino sikur të mbaronte koha para një telefonate të rëndësishme me klientin — çfarë do të bëje?",
+      "goalSq": "Përdor Second Conditional ('I would...') dhe folje frazore ose kompromis.",
+      "hintEn": "If that happened, I would inform the client early and prioritize...",
+      "acceptedKeywords": [
+        "would",
+        "i'd",
+        "if",
+        "figure",
+        "inform",
+        "prioritize",
+        "call"
+      ],
+      "sampleReplyEn": "If that happened, I would inform the client immediately and focus on the most urgent items first."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Smart approach. Although remote work has clear advantages, what do you think is its biggest drawback?",
+      "aiTranslationSq": "Qasje e zgjuar. Edhe pse puna në distancë ka avantazhe të qarta, cili mendon se është disavantazhi i saj më i madh?",
+      "goalSq": "Shpreh një pikëpamje me 'From my perspective / Although / Despite' pa gabime.",
+      "hintEn": "From my perspective, the main drawback is..., although I'm used to staying connected.",
+      "acceptedKeywords": [
+        "perspective",
+        "drawback",
+        "although",
+        "despite",
+        "team",
+        "communication",
+        "used"
+      ],
+      "sampleReplyEn": "From my perspective, missing casual team chats is the main drawback, although daily video calls really help."
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "Thank you! Before we finish, when would you be available to start if we offered you the role?",
+      "aiTranslationSq": "Faleminderit! Para se ta mbyllim, kur do të ishe i/e lirë të nisje nëse ta ofronim rolin?",
+      "goalSq": "Konfirmo gatishmërinë ose thuaj se pret me padurim me 'look forward to + -ing'.",
+      "hintEn": "I could start in two weeks, and I look forward to hearing from you!",
+      "acceptedKeywords": [
+        "start",
+        "weeks",
+        "month",
+        "forward",
+        "hearing",
+        "available",
+        "thank"
+      ],
+      "sampleReplyEn": "I could start in two weeks after handing over my tasks, and I look forward to hearing from you!"
+    }
+  ]
+}

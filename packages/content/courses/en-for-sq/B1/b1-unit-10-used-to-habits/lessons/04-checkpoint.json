@@ -1,0 +1,116 @@
+{
+  "id": "b1-u10-l04-checkpoint",
+  "unitId": "b1-u10-used-to-habits",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Zakonet e dikurshme dhe përshtatja (used to / be used to)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b1-u10-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "I didn't used to like green tea.",
+        "I didn't use to like green tea.",
+        "I'm didn't use to like green tea."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Me 'didn't' përdoret 'use to' (pa -d)."
+    },
+    {
+      "id": "b1-u10-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur pas 'be used to':",
+      "sentenceWithBlank": "Doctors are used to ___ long hours.",
+      "accepted": [
+        "working"
+      ],
+      "options": [
+        "working",
+        "work",
+        "worked",
+        "to work"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Be used to + -ing'."
+    },
+    {
+      "id": "b1-u10-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Po mësohem me klimën e ftohtë.",
+      "tokens": [
+        "I'm",
+        "getting",
+        "used",
+        "to",
+        "the",
+        "cold",
+        "weather."
+      ],
+      "acceptedEn": [
+        "I'm getting used to the cold weather."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Getting used to + emër'."
+    },
+    {
+      "id": "b1-u10-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ai dikur udhëtonte me autobus.",
+      "acceptedEn": [
+        "He used to commute by bus.",
+        "He used to travel by bus.",
+        "He used to go by bus."
+      ],
+      "hintSq": "Përdor 'He used to...'",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ],
+      "explanationSq": "'Used to' për zakone të kaluara."
+    },
+    {
+      "id": "b1-u10-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "You'll get the hang of English phrasal verbs soon enough.",
+      "options": [
+        "Do t'ua marrësh shpejt dorën foljeve frazore në anglisht.",
+        "Qyteti më dukej i panjohur në fillim.",
+        "Nuk jam mësuar me zhurmën."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Get the hang of' = ia marr dorën."
+    },
+    {
+      "id": "b1-u10-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "We",
+        "used",
+        "to",
+        "commute",
+        "together",
+        "every",
+        "day."
+      ],
+      "acceptedEn": [
+        "We used to commute together every day."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Used to + folje bazë'."
+    }
+  ]
+}

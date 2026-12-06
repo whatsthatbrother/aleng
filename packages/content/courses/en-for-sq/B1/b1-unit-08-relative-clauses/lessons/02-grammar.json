@@ -1,0 +1,122 @@
+{
+  "id": "b1-u08-l02-grammar",
+  "unitId": "b1-u08-relative-clauses",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Përemrat lidhorë (who, which, that, where, whose)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b1-relative-clauses",
+    "slug": "b1-relative-clauses",
+    "titleSq": "Who, which, that, where, whose pa përsëritur përemrin",
+    "explanationSq": "Përdor: 'who' (ose 'that') për njerëz ('the friend who lives in Gjirokastra'); 'which' ose 'that' për sende/ide ('the laptop that broke'); 'where' për vende ku ndodh diçka ('the café where we studied'); 'whose' për pronësi ('the student whose phone rang'). Mos e përsërit përemrin kundrinor ('the film that we watched', JO 'the film that we watched it').",
+    "albanianContrastSq": "Shqipja e ka lidhëzen 'që' me trajtë të shkurtër: 'Libri që e bleva' ose 'Shoku që e takova'. Prandaj shqipfolësit thonë gabimisht 'The book that I bought IT' ose 'The friend who I met HIM'. Në anglisht 'that/which/who' e ka rolin e kundrinorit — hiqe gjithmonë 'it / him / her' në fund!",
+    "commonErrors": [
+      {
+        "wrong": "That is the movie that I watched it yesterday.",
+        "right": "That is the movie that I watched yesterday.",
+        "noteSq": "Mos shto 'it' në fund kur ke përdorur 'that/which'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Tirana is the city which I live.",
+        "right": "Tirana is the city where I live.",
+        "noteSq": "Për një vend ku bën diçka (pa parafjalë tjetër) përdoret 'where' (ose 'in which').",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u08-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë (kujdes mos përsërit 'it'):",
+      "options": [
+        "Here is the email that I sent it this morning.",
+        "Here is the email that I sent this morning.",
+        "Here is the email who I sent this morning."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'That I sent' — nuk vihet 'it' pas 'sent'."
+    },
+    {
+      "id": "b1-u08-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me përemrin lidhor për pronësi ('laptopi i të cilit'):",
+      "sentenceWithBlank": "That's the developer ___ code passed every test.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "where"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Whose + emër' tregon pronësi ('kodi i të cilit')."
+    },
+    {
+      "id": "b1-u08-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ky është qyteti ku u rrita.",
+      "tokens": [
+        "This",
+        "is",
+        "the",
+        "city",
+        "where",
+        "I",
+        "grew",
+        "up."
+      ],
+      "acceptedEn": [
+        "This is the city where I grew up."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Where I grew up' për vendin."
+    },
+    {
+      "id": "b1-u08-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "is",
+        "the",
+        "neighbor",
+        "who",
+        "helped",
+        "us."
+      ],
+      "acceptedEn": [
+        "She is the neighbor who helped us."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Who' lidh njerëz."
+    },
+    {
+      "id": "b1-u08-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Kjo është kafeneja ku u takuam.",
+      "acceptedEn": [
+        "This is the café where we met.",
+        "This is the cafe where we met."
+      ],
+      "hintSq": "Përdor 'where we met'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Where we met' = ku u takuam."
+    }
+  ]
+}

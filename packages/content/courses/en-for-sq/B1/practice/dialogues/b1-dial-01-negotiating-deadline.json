@@ -1,0 +1,94 @@
+{
+  "id": "b1-dial-01-negotiating-deadline",
+  "cefr": "B1",
+  "titleEn": "Negotiating a Project Deadline",
+  "titleSq": "Negocimi i afatit të projektit",
+  "settingSq": "Një takim i shkurtër në zyrë mes menaxheres dhe zhvilluesit për një afat të ngjeshur.",
+  "estMinutes": 4,
+  "xp": 25,
+  "speakers": [
+    {
+      "id": "mira",
+      "name": "Mira",
+      "roleSq": "Menaxhere Projekti"
+    },
+    {
+      "id": "gent",
+      "name": "Gent",
+      "roleSq": "Zhvillues Softueri"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "t1",
+      "speakerId": "mira",
+      "textEn": "Gent, have you been working on the analytics dashboard since Monday?",
+      "translationSq": "Gent, a ke punuar te paneli i statistikave që të hënën?"
+    },
+    {
+      "id": "t2",
+      "speakerId": "gent",
+      "textEn": "Yes, I have. To be honest, the new data filter turned out to be trickier than we expected.",
+      "translationSq": "Po, kam punuar. Të jem i sinqertë, filtri i ri i të dhënave doli më i ndërlikuar nga sa prisnim."
+    },
+    {
+      "id": "t3",
+      "speakerId": "mira",
+      "textEn": "I see. Do you think you can manage to finish it before Thursday afternoon?",
+      "translationSq": "Kuptoj. A mendon se ia del ta përfundosh para të enjtes pasdite?"
+    },
+    {
+      "id": "t4",
+      "speakerId": "gent",
+      "textEn": "If I rushed it today, I might leave small bugs. What if we release the core charts tomorrow and deliver the filter on Friday?",
+      "translationSq": "Po ta nxitoja sot, mund të lija gabime të vogla. Po sikur t'i nxjerrim grafikët bazë nesër dhe ta dorëzojmë filtrin të premten?"
+    },
+    {
+      "id": "t5",
+      "speakerId": "mira",
+      "textEn": "That makes total sense. Let's go with that compromise so the quality stays high.",
+      "translationSq": "Ka plotësisht kuptim. Ta bëjmë kështu me këtë kompromis që cilësia të mbetet e lartë."
+    },
+    {
+      "id": "t6",
+      "speakerId": "gent",
+      "textEn": "Great—I'll keep you updated as soon as the core charts are approved.",
+      "translationSq": "Shkëlqyeshëm — do të të mbaj të përditësuar sapo të miratohen grafikët bazë."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dq1",
+      "promptSq": "Pse nuk do Genti ta dorëzojë filtrin e ri sot me ngut?",
+      "options": [
+        "Sepse mund të lërë gabime (bugs) në kod.",
+        "Sepse nuk ka punuar që të hënën.",
+        "Sepse nuk i pëlqejnë grafikët bazë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Genti thotë: 'If I rushed it today, I might leave small bugs.'"
+    },
+    {
+      "id": "dq2",
+      "promptSq": "Cilin kompromis bien dakord Mira dhe Genti?",
+      "options": [
+        "Grafikët bazë nesër, kurse filtri të premten.",
+        "Ta shtyjnë projektin për muajin tjetër.",
+        "Ta fshijnë filtrin krejtësisht."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'release the core charts tomorrow and deliver the filter on Friday.'"
+    },
+    {
+      "id": "dq3",
+      "promptSq": "Si reagon Mira ndaj propozimit të Gentit?",
+      "options": [
+        "E pranon sepse ruan cilësinë e lartë.",
+        "E refuzon menjëherë.",
+        "Thotë që s'ka kuptim."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Mira thotë: 'That makes total sense. Let's go with that compromise...'"
+    }
+  ]
+}
