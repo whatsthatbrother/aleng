@@ -16,6 +16,7 @@ import {
 import { getTodayGuestXp, useGuestState } from "@/lib/progress/guest-store";
 import { signOutAction } from "@/features/auth/actions";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { AiVoiceToggle } from "@/components/ai-voice-toggle";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { cn } from "@/lib/utils";
@@ -135,6 +136,7 @@ export function AppShell({
         </nav>
 
         <div className="p-4 border-t border-border/60 space-y-3">
+          <AiVoiceToggle />
           <div className="rounded-xl border border-border/70 bg-background/60 p-3 space-y-2">
             <div className="flex items-center justify-between text-xs">
               <span className="inline-flex items-center gap-1.5 text-amber-600 dark:text-amber-400 font-semibold">
@@ -207,6 +209,7 @@ export function AppShell({
               <Sparkles className="h-3.5 w-3.5" />
               {totalXp} XP
             </span>
+            <AiVoiceToggle compact />
             <ThemeToggle className="h-8 w-8 rounded-full" />
             {!initialUser && (
               <Link

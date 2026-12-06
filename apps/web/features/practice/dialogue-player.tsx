@@ -22,9 +22,11 @@ import {
   type AccentPref,
 } from "@/lib/progress/guest-store";
 import {
+  prefetchEnglishAudio,
   speakEnglish,
   speakEnglishAsync,
   stopSpeaking,
+  type VoicePersona,
 } from "@/lib/speech/tts";
 import { completePracticeAction } from "@/features/practice/actions";
 import { Badge } from "@/components/ui/badge";
@@ -103,10 +105,27 @@ export function DialoguePlayer({
     cancelledRef.current = false;
     setIsPlayingAll(true);
     try {
-      for (const line of dialogue.transcript) {
+      for (let i = 0; i < dialogue.transcript.length; i++) {
         if (cancelledRef.current) break;
+        const line = dialogue.transcript[i]!;
+        const isSecond =
+          dialogue.speakers[1]?.id === line.speakerId || i % 2 === 1;
+        const voice: VoicePersona = isSecond ? "male" : "female";
+
+        const nextLine = dialogue.transcript[i + 1];
+        if (nextLine) {
+          const nextIsSecond =
+            dialogue.speakers[1]?.id === nextLine.speakerId ||
+            (i + 1) % 2 === 1;
+          prefetchEnglishAudio(nextLine.textEn, {
+            accent,
+            rate,
+            voice: nextIsSecond ? "male" : "female",
+          });
+        }
+
         setActiveLineId(line.id);
-        await speakEnglishAsync(line.textEn, { accent, rate });
+        await speakEnglishAsync(line.textEn, { accent, rate, voice });
       }
     } finally {
       setIsPlayingAll(false);
@@ -284,7 +303,13 @@ export function DialoguePlayer({
                 </span>
                 <button
                   type="button"
-                  onClick={() => speakEnglish(line.textEn, { accent, rate })}
+                  onClick={() =>
+                    speakEnglish(line.textEn, {
+                      accent,
+                      rate,
+                      voice: isSecondSpeaker ? "male" : "female",
+                    })
+                  }
                   className="rounded-lg border border-border/70 bg-background p-1.5 text-sky-700 dark:text-sky-400"
                   aria-label={`Dëgjo replikën ${idx + 1}`}
                 >
