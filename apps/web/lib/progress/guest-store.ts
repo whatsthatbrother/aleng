@@ -34,6 +34,16 @@ export interface GuestPlacementResult {
   completedAt: string;
 }
 
+export interface GuestExamResult {
+  testId: string;
+  cefr: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
+  bestScore: number;
+  passed: boolean;
+  attempts: number;
+  perSkillScores: Record<string, number>;
+  completedAt: string;
+}
+
 export interface GuestMistake {
   id: string;
   exerciseId: string;
@@ -70,6 +80,7 @@ export interface GuestState extends GuestPrefs {
   completedLessons: Record<string, GuestLessonCompletion>;
   completedPractice: Record<string, GuestPracticeCompletion>;
   placementResult: GuestPlacementResult | null;
+  examResults: Record<string, GuestExamResult>;
   totalXp: number;
   dailyXpLog: Record<string, number>;
   streak: StreakState;
@@ -90,6 +101,7 @@ export const DEFAULT_GUEST_STATE: GuestState = {
   completedLessons: {},
   completedPractice: {},
   placementResult: null,
+  examResults: {},
   totalXp: 0,
   dailyXpLog: {},
   streak: {
@@ -177,6 +189,7 @@ function normalizeLoadedState(parsed: Partial<GuestState>): GuestState {
     completedLessons: parsed.completedLessons ?? {},
     completedPractice: parsed.completedPractice ?? {},
     placementResult: parsed.placementResult ?? null,
+    examResults: parsed.examResults ?? {},
     dailyXpLog: parsed.dailyXpLog ?? {},
     mistakes,
     srsItemIds: parsed.srsItemIds ?? [],
@@ -507,6 +520,54 @@ export function recordGuestPlacementResult(input: {
       estimatedCefr: input.estimatedCefr,
       overallScore: input.overallScore,
       completedAt: now.toISOString(),
+    },
+    totalXp: current.totalXp + xpEarned,
+    dailyXpLog: {
+      ...current.dailyXpLog,
+      [todayKey]: (current.dailyXpLog[todayKey] ?? 0) + xpEarned,
+    },
+    streak: {
+      current: nextStreak.current,
+      longest: nextStreak.longest,
+      lastActiveDate: nextStreak.lastActiveDate,
+      freezes: nextStreak.freezes,
+    },
+  });
+
+  return { xpEarned, streakCurrent: nextStreak.current };
+}
+
+export function recordGuestExamResult(input: {
+  testId: string;
+  cefr: GuestExamResult["cefr"];
+  overallScore: number;
+  passed: boolean;
+  perSkillScores: Record<string, number>;
+  xp: number;
+  now?: Date;
+}): { xpEarned: number; streakCurrent: number } {
+  const now = input.now ?? new Date();
+  const current = getGuestState();
+  const todayKey = getLocalIsoDate(now);
+  const nextStreak = updateStreak(current.streak, todayKey);
+  const prev = current.examResults[input.cefr];
+  const xpEarned = input.passed
+    ? input.xp
+    : Math.max(15, Math.round(input.xp * 0.25));
+
+  writeGuestState({
+    ...current,
+    examResults: {
+      ...current.examResults,
+      [input.cefr]: {
+        testId: input.testId,
+        cefr: input.cefr,
+        bestScore: Math.max(prev?.bestScore ?? 0, input.overallScore),
+        passed: Boolean(prev?.passed || input.passed),
+        attempts: (prev?.attempts ?? 0) + 1,
+        perSkillScores: input.perSkillScores,
+        completedAt: now.toISOString(),
+      },
     },
     totalXp: current.totalXp + xpEarned,
     dailyXpLog: {

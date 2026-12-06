@@ -4,5 +4,6 @@ export * from "./streak";
 export * from "./unlock";
 export * from "./writing";
 export * from "./placement";
+export * from "./exam";
 export * from "./achievements";
 export * from "./graders/index";

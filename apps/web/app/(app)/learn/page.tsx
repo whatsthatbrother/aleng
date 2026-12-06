@@ -17,6 +17,7 @@ export default async function LearnPage({
 
   let isAuthenticated = false;
   const serverCompletedLessons: Record<string, { bestScore: number }> = {};
+  const serverPassedExams: Record<string, boolean> = {};
   let serverTodayXp = 0;
   let serverDailyGoalXp = 20;
   let profileLevel: string | undefined;
@@ -28,29 +29,43 @@ export default async function LearnPage({
 
     if (userId) {
       isAuthenticated = true;
-      const [{ data: progressRows }, { data: profile }, { data: todayXpRows }] =
-        await Promise.all([
-          supabase
-            .from("user_lesson_progress")
-            .select("lesson_id, best_score, status")
-            .eq("user_id", userId)
-            .eq("status", "completed"),
-          supabase
-            .from("profiles")
-            .select("daily_goal_xp, current_level")
-            .eq("user_id", userId)
-            .maybeSingle(),
-          supabase
-            .from("xp_events")
-            .select("amount")
-            .eq("user_id", userId)
-            .gte("created_at", `${todayIso}T00:00:00.000Z`),
-        ]);
+      const [
+        { data: progressRows },
+        { data: profile },
+        { data: todayXpRows },
+        { data: passedExamRows },
+      ] = await Promise.all([
+        supabase
+          .from("user_lesson_progress")
+          .select("lesson_id, best_score, status")
+          .eq("user_id", userId)
+          .eq("status", "completed"),
+        supabase
+          .from("profiles")
+          .select("daily_goal_xp, current_level")
+          .eq("user_id", userId)
+          .maybeSingle(),
+        supabase
+          .from("xp_events")
+          .select("amount")
+          .eq("user_id", userId)
+          .gte("created_at", `${todayIso}T00:00:00.000Z`),
+        supabase
+          .from("test_attempts")
+          .select("test_id")
+          .eq("user_id", userId)
+          .eq("passed", true)
+          .like("test_id", "exam-final-%"),
+      ]);
 
       for (const row of progressRows ?? []) {
         serverCompletedLessons[row.lesson_id] = {
           bestScore: row.best_score,
         };
+      }
+      for (const row of passedExamRows ?? []) {
+        const suffix = row.test_id.replace("exam-final-", "").toUpperCase();
+        serverPassedExams[suffix] = true;
       }
       if (profile?.daily_goal_xp) {
         serverDailyGoalXp = profile.daily_goal_xp;
@@ -91,6 +106,7 @@ export default async function LearnPage({
         serverCompletedLessons={serverCompletedLessons}
         serverTodayXp={serverTodayXp}
         serverDailyGoalXp={serverDailyGoalXp}
+        serverPassedExams={serverPassedExams}
       />
     </div>
   );

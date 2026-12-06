@@ -72,6 +72,7 @@ export interface ProfileSummary {
   completedUnitsCount: number;
   lessonScores: Record<string, number>;
   practiceCounts: PracticeCounts;
+  examResults?: Record<string, { bestScore: number; passed: boolean }>;
 }
 
 export interface CheckpointSpec {
@@ -349,6 +350,9 @@ export function ProfileView({
                   lvl.totalLessons > 0
                     ? Math.round((lvlCompletedLessons / lvl.totalLessons) * 100)
                     : 0;
+                const examEntry = serverProfile
+                  ? serverProfile.examResults?.[lvl.code]
+                  : guest.examResults[lvl.code];
 
                 return (
                   <div
@@ -380,6 +384,30 @@ export function ProfileView({
                       </span>
                     </div>
                     <Progress value={lvlPct} className="h-2" />
+                    <div className="flex items-center justify-between pt-0.5 text-[11px]">
+                      {examEntry?.passed ? (
+                        <Link
+                          href={`/exams/${lvl.code}`}
+                          className="font-bold text-emerald-700 dark:text-emerald-400 hover:underline"
+                        >
+                          Provimi: Kaloi {Math.round(examEntry.bestScore * 100)}%
+                        </Link>
+                      ) : examEntry ? (
+                        <Link
+                          href={`/exams/${lvl.code}`}
+                          className="font-semibold text-amber-700 dark:text-amber-400 hover:underline"
+                        >
+                          Provimi: {Math.round(examEntry.bestScore * 100)}% • Riprovo
+                        </Link>
+                      ) : (
+                        <Link
+                          href={`/exams/${lvl.code}`}
+                          className="font-semibold text-muted-foreground hover:text-foreground hover:underline"
+                        >
+                          Bëj Provimin {lvl.code} →
+                        </Link>
+                      )}
+                    </div>
                   </div>
                 );
               })}
@@ -405,15 +433,26 @@ export function ProfileView({
                   : "Fillestar A1"}
               </span>
             </div>
-            <Link
-              href="/placement"
-              className={cn(
-                buttonVariants({ size: "sm", variant: "outline" }),
-                "text-xs font-semibold"
-              )}
-            >
-              Bëj Testin e Nivelit
-            </Link>
+            <div className="flex flex-wrap items-center gap-2">
+              <Link
+                href="/exams"
+                className={cn(
+                  buttonVariants({ size: "sm", variant: "outline" }),
+                  "text-xs font-semibold"
+                )}
+              >
+                Provimet Finale
+              </Link>
+              <Link
+                href="/placement"
+                className={cn(
+                  buttonVariants({ size: "sm", variant: "outline" }),
+                  "text-xs font-semibold"
+                )}
+              >
+                Bëj Testin e Nivelit
+              </Link>
+            </div>
           </div>
         </CardContent>
       </Card>

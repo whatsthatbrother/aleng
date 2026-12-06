@@ -4,10 +4,12 @@ import { useState } from "react";
 import Link from "next/link";
 import { motion } from "motion/react";
 import {
+  ArrowRight,
   BookOpen,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
+  GraduationCap,
   Lock,
   MessageCircle,
   Play,
@@ -43,6 +45,7 @@ interface UnitPathMapProps {
   serverCompletedLessons?: Record<string, { bestScore: number }>;
   serverTodayXp?: number;
   serverDailyGoalXp?: number;
+  serverPassedExams?: Record<string, boolean>;
 }
 
 const lessonIconByType: Record<string, typeof BookOpen> = {
@@ -67,6 +70,7 @@ export function UnitPathMap({
   serverCompletedLessons = {},
   serverTodayXp = 0,
   serverDailyGoalXp = 20,
+  serverPassedExams = {},
 }: UnitPathMapProps) {
   const guestState = useGuestState();
   const [selectedLevelCode, setSelectedLevelCode] =
@@ -563,6 +567,59 @@ export function UnitPathMap({
             </motion.div>
           );
         })}
+
+        {/* Final Exam Milestone Card */}
+        <div className="relative pl-10">
+          <div
+            className={cn(
+              "absolute left-0 top-5 flex h-7 w-7 items-center justify-center rounded-full border-2 text-xs font-bold shadow-sm",
+              (isAuthenticated
+                ? Boolean(serverPassedExams[level.code])
+                : Boolean(guestState.examResults[level.code]?.passed))
+                ? "border-amber-500 bg-amber-500 text-zinc-950"
+                : "border-indigo-500/70 bg-indigo-600 text-white dark:bg-indigo-500 dark:text-zinc-950"
+            )}
+          >
+            <GraduationCap className="h-4 w-4" />
+          </div>
+
+          <Card className="border-indigo-500/40 bg-gradient-to-br from-indigo-50/70 via-card to-card dark:from-indigo-950/30 shadow-sm">
+            <CardHeader className="pb-2">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-400">
+                  Mbyllja e Nivelit {level.code} • Certifikim
+                </span>
+                {(isAuthenticated
+                  ? Boolean(serverPassedExams[level.code])
+                  : Boolean(guestState.examResults[level.code]?.passed)) && (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2 py-0.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
+                    <CheckCircle2 className="h-3 w-3" />
+                    Certifikuar
+                  </span>
+                )}
+              </div>
+              <CardTitle className="text-base sm:text-lg">
+                Provimi Final {level.code}
+              </CardTitle>
+              <CardDescription className="text-xs sm:text-sm">
+                Njësi të përfunduara: {completedUnitsCount}/{unitsWithLessons.length} •
+                Vlerësim në 5 aftësi (≥ 75%) për certifikatën {level.code}.
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="pt-1">
+              <Link
+                href={`/exams/${level.code}`}
+                className={cn(
+                  buttonVariants({ size: "sm" }),
+                  "inline-flex items-center gap-1.5 bg-indigo-600 text-white hover:bg-indigo-500 dark:bg-indigo-500 dark:text-zinc-950 font-bold"
+                )}
+              >
+                <span>Hap Provimin {level.code}</span>
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </CardContent>
+          </Card>
+        </div>
       </div>
     </div>
   );

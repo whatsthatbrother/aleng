@@ -1,0 +1,238 @@
+{
+  "id": "exam-final-a1",
+  "kind": "level_exam",
+  "cefr": "A1",
+  "titleSq": "Provimi Final A1: Themeli i Anglishtes",
+  "subtitleSq": "Vlerësim i plotë mbi njësitë 1–12 të A1: fjalori i përditshëm, koha e tashme & e shkuara bazë, lexim, dëgjim dhe prezantim me shkrim.",
+  "certificateTitleSq": "Certifikatë e Nivelit A1 — Themeli (Beginner)",
+  "durationMinutes": 20,
+  "passingScore": 0.75,
+  "xp": 80,
+  "readingPassage": {
+    "titleEn": "A Saturday Morning in Shkodër",
+    "titleSq": "Një mëngjes e shtunë në Shkodër",
+    "textEn": "Hello! My name is Era, and I am twenty-four years old. I work at a small clinic near the lake, so on weekdays I wake up at seven o'clock and walk for fifteen minutes. On Saturdays, however, I never set an alarm. I usually meet my brother Besi at a quiet bakery on Rruga Kolë Idromeno. We drink fresh coffee, eat warm burek, and plan our afternoon. In the afternoon, Besi goes to the library to read history books, while I visit our grandparents and cook dinner with them. Yesterday was Friday, and it rained all day, so we stayed at home and watched an old film together."
+  },
+  "questions": [
+    {
+      "id": "ex-a1-v1",
+      "skill": "vocab",
+      "promptSq": "Çfarë do të thotë fjala 'library' në anglisht?",
+      "options": [
+        "Librari (dyqan librash)",
+        "Bibliotekë (ku lexon ose merr libra hua)",
+        "Shkollë e mesme"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Library' është bibliotekë (mik i rremë me shqipen 'librari', që në anglisht është 'bookshop')."
+    },
+    {
+      "id": "ex-a1-v2",
+      "skill": "vocab",
+      "promptSq": "Çfarë kuptimi ka 'actually' në një fjali si 'Actually, I live in Durrës'?",
+      "options": [
+        "Aktualisht / këto ditë",
+        "Në fakt / në të vërtetë",
+        "Zakonisht"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Actually' është mik i rremë: do të thotë 'në fakt / në të vërtetë', jo 'aktualisht' ('currently')."
+    },
+    {
+      "id": "ex-a1-v3",
+      "skill": "vocab",
+      "promptSq": "Zgjidh fjalën e saktë për 'faturojë / llogaria në restorant':",
+      "options": [
+        "receipt",
+        "menu",
+        "bill"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Në restorant kërkon 'the bill' (llogaria për të paguar); 'menu' është lista e ushqimeve dhe 'receipt' është kuponi pas pagesës."
+    },
+    {
+      "id": "ex-a1-v4",
+      "skill": "vocab",
+      "promptSq": "Cila fjalë përshkruan të kundërtën e 'cheap' (i lirë)?",
+      "options": [
+        "expensive",
+        "crowded",
+        "hungry"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Expensive' = i shtrenjtë, e kundërta e 'cheap'."
+    },
+    {
+      "id": "ex-a1-g1",
+      "skill": "grammar",
+      "promptSq": "Zgjidh fjalinë 100% të saktë për prezantim dhe moshë:",
+      "options": [
+        "I have 25 years old and I am engineer.",
+        "I am 25 years old and I am an engineer.",
+        "Am 25 years old and I am a engineer."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Përemri 'I' nuk hiqet, mosha merr 'to be' ('I am 25 years old'), dhe profesioni me zanore merr 'an' ('an engineer')."
+    },
+    {
+      "id": "ex-a1-g2",
+      "skill": "grammar",
+      "promptSq": "Zgjidh fjalinë pa mohim të dyfishtë dhe me zgjedhim të saktë:",
+      "options": [
+        "She doesn't have any brothers.",
+        "She don't have no brothers.",
+        "She doesn't has any brothers."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Veta III njëjës merr 'doesn't + have' dhe pa dy mohime ('any', jo 'no')."
+    },
+    {
+      "id": "ex-a1-g3",
+      "skill": "grammar",
+      "promptSq": "Plotëso parafjalën e saktë të kohës: 'The train arrives ___ Monday morning.'",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Ditët e javës ('Monday', 'Monday morning') marrin gjithmonë 'on', jo 'in'."
+    },
+    {
+      "id": "ex-a1-g4",
+      "skill": "grammar",
+      "promptSq": "Cila fjali në të shkuarën e thjeshtë (Past Simple) është e saktë?",
+      "options": [
+        "We went to Korçë last weekend.",
+        "We goed to Korçë last weekend.",
+        "We did went to Korçë last weekend."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "E shkuara e 'go' është e parregullt: 'went' (jo 'goed' dhe jo 'did went')."
+    },
+    {
+      "id": "ex-a1-r1",
+      "skill": "reading",
+      "promptSq": "Sa vjeç është Era dhe ku punon ajo?",
+      "options": [
+        "24 vjeç dhe punon në një klinikë të vogël pranë liqenit.",
+        "25 vjeç dhe punon në një bibliotekë.",
+        "24 vjeç dhe punon në një furrë buke."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Teksti thotë: 'I am twenty-four years old. I work at a small clinic near the lake'."
+    },
+    {
+      "id": "ex-a1-r2",
+      "skill": "reading",
+      "promptSq": "Çfarë bën Era të shtunave në mëngjes me vëllanë e saj Besin?",
+      "options": [
+        "Shkon në punë në orën shtatë.",
+        "Takohen në një furrë të qetë, pinë kafe dhe hanë byrek të ngrohtë.",
+        "Shkojnë direkt në kinema."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Teksti thotë: 'I usually meet my brother Besi at a quiet bakery... We drink fresh coffee, eat warm burek'."
+    },
+    {
+      "id": "ex-a1-r3",
+      "skill": "reading",
+      "promptSq": "Ku shkon Besi pasdite?",
+      "options": [
+        "Te gjyshërit për të gatuar darkën.",
+        "Në klinikë.",
+        "Në bibliotekë për të lexuar libra historie."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Teksti thotë: 'In the afternoon, Besi goes to the library to read history books'."
+    },
+    {
+      "id": "ex-a1-r4",
+      "skill": "reading",
+      "promptSq": "Pse qëndruan në shtëpi të premten?",
+      "options": [
+        "Sepse ra shi gjithë ditën.",
+        "Sepse ishin të sëmurë.",
+        "Sepse furra e bukës ishte e mbyllur."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Teksti thotë: 'Yesterday was Friday, and it rained all day, so we stayed at home'."
+    },
+    {
+      "id": "ex-a1-l1",
+      "skill": "listening",
+      "promptSq": "Dëgjo audion dhe zgjidh orarin e saktë:",
+      "audioTextEn": "Excuse me, the pharmacy opens at half past eight and closes at six.",
+      "options": [
+        "Farmacia hapet në 8:00 dhe mbyllet në 7:00.",
+        "Farmacia hapet në 8:30 dhe mbyllet në 6:00.",
+        "Farmacia është e mbyllur sot."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Half past eight' = 8:30 dhe 'at six' = në orën 6:00."
+    },
+    {
+      "id": "ex-a1-l2",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe trego sa kushtojnë dy biletat:",
+      "audioTextEn": "Two bus tickets to Vlorë cost twelve euros altogether.",
+      "options": [
+        "Njëzet euro.",
+        "Dymbëdhjetë euro gjithsej.",
+        "Dhjetë euro secila."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Twelve euros altogether' = dymbëdhjetë euro gjithsej."
+    },
+    {
+      "id": "ex-a1-l3",
+      "skill": "listening",
+      "promptSq": "Dëgjo udhëzimin dhe zgjidh ku ndodhet stacioni:",
+      "audioTextEn": "Go straight ahead and turn left; the train station is next to the park.",
+      "options": [
+        "Prapa muzeut.",
+        "Kthehu djathtas pas bankës.",
+        "Shko drejt dhe kthehu majtas; stacioni është ngjitur me parkun."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Go straight ahead and turn left' + 'next to the park'."
+    },
+    {
+      "id": "ex-a1-l4",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe trego çfarë porositi klienti:",
+      "audioTextEn": "I would like some water and a cheese sandwich, please.",
+      "options": [
+        "Ujë dhe një sanduiç me djathë.",
+        "Kafe dhe një supë të ngrohtë.",
+        "Çaj me limon."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Some water and a cheese sandwich' (kujdes: 'water' është i panumërueshëm, me 'some')."
+    }
+  ],
+  "writingTask": {
+    "titleSq": "Prezantimi im dhe rutina e përditshme (A1)",
+    "promptSq": "Shkruaj një paragraf të shkurtër në anglisht (të paktën 25 fjalë) ku prezanton veten, qytetin ku jeton, punën ose studimet e tua dhe çfarë bën zakonisht në mëngjes apo në fundjavë.",
+    "minWords": 25,
+    "requiredKeywords": [
+      {
+        "word": "name",
+        "labelSq": "Përdor 'name' (My name is...)"
+      },
+      {
+        "word": "live",
+        "labelSq": "Përdor 'live' (I live in...)"
+      },
+      {
+        "word": "morning",
+        "labelSq": "Përmend 'morning'"
+      },
+      {
+        "word": "coffee",
+        "labelSq": "Përmend 'coffee' ose rutinën e mëngjesit"
+      }
+    ],
+    "modelAnswerEn": "Hello! My name is Ardit, and I am twenty-six years old. I live in Tirana and work in an office. Every morning I wake up at seven o'clock and drink black coffee before work."
+  }
+}

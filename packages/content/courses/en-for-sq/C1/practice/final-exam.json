@@ -1,0 +1,238 @@
+{
+  "id": "exam-final-c1",
+  "kind": "level_exam",
+  "cefr": "C1",
+  "titleSq": "Provimi Final C1: Zotërimi Akademik & Ekzekutiv",
+  "subtitleSq": "Vlerësim mbi njësitë 1–12 të C1: Përmbysja negative, fjalitë e çara (Cleft), lidhësorja formale, emërzimi, diskursi akademik dhe memorandumi ekzekutiv.",
+  "certificateTitleSq": "Certifikatë e Nivelit C1 — I Avancuar (Effective Operational Proficiency)",
+  "durationMinutes": 30,
+  "passingScore": 0.75,
+  "xp": 125,
+  "readingPassage": {
+    "titleEn": "Reclaiming Public Urban Transit Through Quiet Incentives",
+    "titleSq": "Rikthimi i transportit publik urban përmes nxitësve të qetë",
+    "textEn": "Seldom do municipal transit reforms fail for want of ambitious blueprints; more often, they falter because planners neglect everyday commuter psychology. Not only must bus lanes run unobstructed during peak hours, but transfer timetables must also prove predictable to the minute. It is reliability—far more than discounted fares—that persuades drivers to leave private vehicles at home. When Ljubljana and several mid-sized European cities paired real-time bay displays with shaded pedestrian corridors, boarding speeds rose measurably within six months. Crucially, traffic engineers recommended that delivery windows be shifted prior to dawn, thereby mitigating congestion without penalizing small retailers. Were neighboring capitals to adopt comparable phased audits, commuting stress would plausibly decline."
+  },
+  "questions": [
+    {
+      "id": "ex-c1-v1",
+      "skill": "vocab",
+      "promptSq": "Çfarë do të thotë folja formale 'mitigate' (si te 'mitigating congestion')?",
+      "options": [
+        "Rris tensionin dhe zhurmën",
+        "Zbus ose pakësoj ashpërsinë e një problemi",
+        "Shtyj pa afat"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Mitigate' = zbus / lehtësoj dëmin ose barrën e diçkaje."
+    },
+    {
+      "id": "ex-c1-v2",
+      "skill": "vocab",
+      "promptSq": "Çfarë kuptimi ka mbiemri 'plausibly' në gjuhën akademike C1?",
+      "options": [
+        "Me gjasa të arsyeshme e të besueshme",
+        "Në mënyrë të pamundur",
+        "Vetëm për duartrokitje publike"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Plausible / plausibly' = i besueshëm në logjikë (mos e ngatërro me 'applause'!)."
+    },
+    {
+      "id": "ex-c1-v3",
+      "skill": "vocab",
+      "promptSq": "Zgjidh parafjalën e saktë C1 pas 'attribute': 'Economists attribute the drop ___ better scheduling.'",
+      "options": [
+        "with",
+        "to",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Kolokacioni i fiksuar është 'attribute X TO Y' (ia vesh X-in Y-it)."
+    },
+    {
+      "id": "ex-c1-v4",
+      "skill": "vocab",
+      "promptSq": "Cila formë emërzimi (Nominalization) shpreh më mirë stilin C1 për 'Because traffic slowed down, freight arrived late'?",
+      "options": [
+        "Because slow traffic, freight arrived late.",
+        "Severe traffic congestion resulted in delayed freight arrivals.",
+        "Slowness of traffic made lateness."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Emërzimi akademik shndërron veprimet në grupe emërore kompakte ('Severe traffic congestion resulted in...')."
+    },
+    {
+      "id": "ex-c1-g1",
+      "skill": "grammar",
+      "promptSq": "Zgjidh fjalinë me përmbysje negative (Negative Inversion) 100% të saktë:",
+      "options": [
+        "Not only the report lacked dates, but it also omitted costs.",
+        "Not only did the report lack dates, but it also omitted costs.",
+        "Seldom I have seen such clear data."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'Not only / Seldom' në krye të fjalisë vendoset folja ndihmëse para kryefjalës ('did the report lack')."
+    },
+    {
+      "id": "ex-c1-g2",
+      "skill": "grammar",
+      "promptSq": "Zgjidh lidhësoren formale (Mandative Subjunctive) pas 'recommended that':",
+      "options": [
+        "The panel recommended that each clinic submits weekly logs.",
+        "The panel recommended that each clinic submit weekly logs.",
+        "The panel recommended each clinic to submitting logs."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'recommend / insist / require that', lidhësorja formale përdor foljen bazë pa '-s' ('submit')."
+    },
+    {
+      "id": "ex-c1-g3",
+      "skill": "grammar",
+      "promptSq": "Cila fjali përdor saktë strukturën e çarë (Cleft Sentence) për theks?",
+      "options": [
+        "What commuters value most is consistent arrival times.",
+        "What commuters value most are that buses arrive.",
+        "It is reliability who matters."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia e çarë 'What ... is ...' veçon elementin kryesor me njëjës ('is')."
+    },
+    {
+      "id": "ex-c1-g4",
+      "skill": "grammar",
+      "promptSq": "Interpreto kuptimin e saktë të 'Were the board to approve the grant...':",
+      "options": [
+        "Është kushtore e dytë formale me përmbysje (në vend të 'If the board approved/were to approve').",
+        "Është pyetje në të shkuarën.",
+        "Bordi e ka miratuar tashmë grantin."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Were + kryefjalë + to + folje' është përmbysje elegante e kushtores së dytë formale."
+    },
+    {
+      "id": "ex-c1-r1",
+      "skill": "reading",
+      "promptSq": "Sipas tekstit, pse dështojnë zakonisht reformat e transportit urban?",
+      "options": [
+        "Sepse planifikuesit shpërfillin psikologjinë e përditshme të udhëtarëve.",
+        "Sepse mungojnë gjithmonë planet vizionare në letër.",
+        "Sepse biletat janë shumë të shtrenjta."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia hapëse: 'Seldom do municipal transit reforms fail for want of ambitious blueprints; more often, they falter because planners neglect everyday commuter psychology.'"
+    },
+    {
+      "id": "ex-c1-r2",
+      "skill": "reading",
+      "promptSq": "Çfarë i bind më shumë shoferët ta lënë makinën në shtëpi?",
+      "options": [
+        "Thjesht zbritjet e biletave.",
+        "Besueshmëria e orarit, shumë më tepër se biletat e lira.",
+        "Reklamat televizive."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjalia e çarë: 'It is reliability—far more than discounted fares—that persuades drivers...'."
+    },
+    {
+      "id": "ex-c1-r3",
+      "skill": "reading",
+      "promptSq": "Çfarë rekomanduan inxhinierët e trafikut për dërgesat e mallrave?",
+      "options": [
+        "Të ndalohen plotësisht dyqanet e vogla.",
+        "Që oraret e furnizimit të zhvendoseshin para agimit.",
+        "Që kamionët të hynin në orën e pikut."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Teksti përdor pësoren lidhësore: 'recommended that delivery windows be shifted prior to dawn'."
+    },
+    {
+      "id": "ex-c1-r4",
+      "skill": "reading",
+      "promptSq": "Çfarë tregon fjalia e fundit me 'Were neighboring capitals to adopt...'?",
+      "options": [
+        "Nëse kryeqytetet fqinje do të miratonin auditime të krahasueshme me faza, stresi i udhëtimit do të ulej me gjasë.",
+        "Kryeqytetet fqinje e kanë refuzuar planin me votim.",
+        "Stresi u rrit në Lubjanë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Përmbysje kushtore formale + hedging 'plausibly'."
+    },
+    {
+      "id": "ex-c1-l1",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe zgjidh mesazhin e saktë me përmbysje:",
+      "audioTextEn": "Never before had the central archive released regional census tables so promptly.",
+      "options": [
+        "Kurrë më parë arkivi qendror s'i kishte publikuar kaq shpejt tabelat e regjistrimit rajonal.",
+        "Arkivi qendror refuzoi të publikonte tabelat.",
+        "Tabelat ishin plot gabime."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Never before had + subject + V3' shpreh veçanti historike me theks retorik."
+    },
+    {
+      "id": "ex-c1-l2",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe identifiko strukturën e lidhësores:",
+      "audioTextEn": "Legal counsel insisted that the revised clause be circulated forty-eight hours in advance.",
+      "options": [
+        "Këshilltarja ligjore insistoi që neni i rishikuar të shpërndahej 48 orë përpara.",
+        "Neni u fshi 48 orë më parë.",
+        "Askush s'e pa nenin."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Insisted that the revised clause be circulated' (mandative subjunctive passive)."
+    },
+    {
+      "id": "ex-c1-l3",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe trego cili është shkaku sipas folësit:",
+      "audioTextEn": "What triggered the sudden resignation was not wages, but chronic lack of clarity.",
+      "options": [
+        "Pagat e ulëta shkaktuan dorëheqjen.",
+        "Ajo që shkaktoi dorëheqjen s'ishin pagat, por mungesa kronike e qartësisë.",
+        "Askush nuk dha dorëheqje."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Wh-cleft sentence kontraston shkakun e vërtetë ('not wages, but chronic lack of clarity')."
+    },
+    {
+      "id": "ex-c1-l4",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe trego nuancën e 'regardless of':",
+      "audioTextEn": "Regardless of initial skepticism, solar microgrids reduced winter outages by forty percent.",
+      "options": [
+        "Pavarësisht skepticizmit fillestar, mikrorrjetet diellore i ulën ndërprerjet e dimrit me 40%.",
+        "Skepticizmi e ndali projektin.",
+        "Ndërprerjet u rritën me 40%."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Regardless of' = pavarësisht nga..."
+    }
+  ],
+  "writingTask": {
+    "titleSq": "Memorandum ekzekutiv C1: Rekomandim politikash me përmbysje & lidhësore",
+    "promptSq": "Shkruaj një përmbledhje ekzekutive (të paktën 95 fjalë) ku rekomandon një reformë arsimore ose urbane. Përdor përmbysjen negative ('not only'), lidhësoren formale ('recommend/insist that'), dhe shprehje zbutëse/diskursive C1.",
+    "minWords": 95,
+    "requiredKeywords": [
+      {
+        "word": "not only",
+        "labelSq": "Përdor përmbysjen me 'not only'"
+      },
+      {
+        "word": "moreover",
+        "labelSq": "Lidho argumentet me 'moreover'"
+      },
+      {
+        "word": "mitigate",
+        "labelSq": "Përdor foljen C1 'mitigate'"
+      },
+      {
+        "word": "recommend",
+        "labelSq": "Përdor 'recommend' + that-clause"
+      }
+    ],
+    "modelAnswerEn": "To improve urban air quality without hurting daily commuters, municipalities must treat transit predictability as core infrastructure. Not only does dedicated bus priority accelerate morning commutes, but it also encourages families to rethink second-car ownership. Moreover, phased pedestrian zones help mitigate peak-hour emissions around primary schools. What matters most is measurable enforcement rather than vague slogans. Accordingly, I recommend that the city council publish monthly punctuality audits and allocate maintenance reserves prior to winter."
+  }
+}

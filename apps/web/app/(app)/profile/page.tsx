@@ -52,6 +52,7 @@ export default async function ProfilePage() {
         { data: streak },
         { data: xpRows },
         { data: lessonProgressRows },
+        { data: examAttemptRows },
       ] = await Promise.all([
         supabase
           .from("profiles")
@@ -74,6 +75,11 @@ export default async function ProfilePage() {
           .select("lesson_id, best_score")
           .eq("user_id", userId)
           .eq("status", "completed"),
+        supabase
+          .from("test_attempts")
+          .select("test_id, per_skill_scores, passed")
+          .eq("user_id", userId)
+          .like("test_id", "exam-final-%"),
       ]);
 
       const totalXp = (xpRows ?? []).reduce(
@@ -130,6 +136,26 @@ export default async function ProfilePage() {
         scoreByLesson[row.lesson_id] = row.best_score;
       }
 
+      const examResults: Record<string, { bestScore: number; passed: boolean }> =
+        {};
+      for (const row of examAttemptRows ?? []) {
+        const suffix = row.test_id.replace("exam-final-", "").toUpperCase();
+        const scores = row.per_skill_scores ?? {};
+        const overall =
+          typeof scores.overall === "number"
+            ? scores.overall
+            : ["vocab", "grammar", "reading", "listening", "writing"].reduce(
+                (sum, k) =>
+                  sum + (typeof scores[k] === "number" ? scores[k] : 0),
+                0
+              ) / 5;
+        const prev = examResults[suffix];
+        examResults[suffix] = {
+          bestScore: Math.max(prev?.bestScore ?? 0, Number(overall.toFixed(2))),
+          passed: Boolean(prev?.passed || row.passed),
+        };
+      }
+
       const completedUnitsCount = allCheckpointSpecs.filter((spec) => {
         const sc = scoreByLesson[spec.checkpointId];
         return sc !== undefined && sc >= spec.minScore;
@@ -172,6 +198,7 @@ export default async function ProfilePage() {
         completedUnitsCount,
         lessonScores: scoreByLesson,
         practiceCounts,
+        examResults,
       };
     }
   }

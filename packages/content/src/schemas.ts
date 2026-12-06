@@ -446,3 +446,52 @@ export const placementTestSchema = z.object({
   questions: z.array(placementQuestionSchema).length(12),
 });
 export type PlacementTestData = z.infer<typeof placementTestSchema>;
+
+export const finalExamQuestionSchema = z.object({
+  id: z.string().min(1),
+  skill: z.enum(["vocab", "grammar", "reading", "listening"]),
+  promptSq: z.string().min(1),
+  contextEn: z.string().optional(),
+  audioTextEn: z.string().optional(),
+  options: z.array(z.string().min(1)).min(3),
+  correctIndex: z.number().int().nonnegative(),
+  explanationSq: z.string().min(1),
+});
+export type FinalExamQuestion = z.infer<typeof finalExamQuestionSchema>;
+
+export const finalExamReadingPassageSchema = z.object({
+  titleEn: z.string().min(1),
+  titleSq: z.string().min(1),
+  textEn: z.string().min(1),
+});
+
+export const finalExamWritingTaskSchema = z.object({
+  titleSq: z.string().min(1),
+  promptSq: z.string().min(1),
+  minWords: z.number().int().positive(),
+  requiredKeywords: z
+    .array(
+      z.object({
+        word: z.string().min(1),
+        labelSq: z.string().min(1),
+      })
+    )
+    .min(3),
+  modelAnswerEn: z.string().min(1),
+});
+
+export const finalExamSchema = z.object({
+  id: z.string().min(1),
+  kind: z.literal("level_exam"),
+  cefr: cefrEnum,
+  titleSq: z.string().min(1),
+  subtitleSq: z.string().min(1),
+  certificateTitleSq: z.string().min(1),
+  durationMinutes: z.number().int().positive(),
+  passingScore: z.number().min(0.5).max(1).default(0.75),
+  xp: z.number().int().positive(),
+  readingPassage: finalExamReadingPassageSchema,
+  questions: z.array(finalExamQuestionSchema).length(16),
+  writingTask: finalExamWritingTaskSchema,
+});
+export type FinalExamData = z.infer<typeof finalExamSchema>;

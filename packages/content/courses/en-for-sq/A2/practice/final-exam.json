@@ -1,0 +1,238 @@
+{
+  "id": "exam-final-a2",
+  "kind": "level_exam",
+  "cefr": "A2",
+  "titleSq": "Provimi Final A2: Pavarësia e Përditshme",
+  "subtitleSq": "Vlerësim mbi njësitë 1–12 të A2: Past Continuous, Present Perfect ('since/for'), krahasoret, shëndeti, puna dhe mesazhi praktik me shkrim.",
+  "certificateTitleSq": "Certifikatë e Nivelit A2 — Elementar i Përparuar (Pre-Intermediate)",
+  "durationMinutes": 20,
+  "passingScore": 0.75,
+  "xp": 90,
+  "readingPassage": {
+    "titleEn": "A Rainy Flight Delay in Rome",
+    "titleSq": "Një vonesë me shi në aeroportin e Romës",
+    "textEn": "Last Tuesday, Luan flew to Milan for a two-day logistics workshop. While he was waiting at the departure gate in Rome, a heavy thunderstorm delayed his evening flight for three hours. At first he felt frustrated because he had already booked dinner with his Italian clients. Fortunately, the airline staff gave every passenger a meal voucher and clear updates on a digital board. Luan has worked with European partners since 2021, so he quickly sent an email to move dinner to the next afternoon. By the time he arrived at his hotel near Central Station, the rain had stopped and the street looked calmer than before."
+  },
+  "questions": [
+    {
+      "id": "ex-a2-v1",
+      "skill": "vocab",
+      "promptSq": "Çfarë është një 'voucher' (si te 'a meal voucher' në tekst)?",
+      "options": [
+        "Valixhe e humbur",
+        "Kupon ose biletë kompensimi për ushqim/shërbim",
+        "Kartë bankare e bllokuar"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Meal voucher' është kupon i dhënë nga linja ajrore për ushqim falas gjatë vonesës."
+    },
+    {
+      "id": "ex-a2-v2",
+      "skill": "vocab",
+      "promptSq": "Çfarë do të thotë miku i rremë 'sensible' në anglisht?",
+      "options": [
+        "I arsyeshëm dhe praktik",
+        "Shumë i ndjeshëm emocionalisht",
+        "I mërzitshëm"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Sensible' = i arsyeshëm/praktik (ndërsa 'i ndjeshëm' në anglisht është 'sensitive')."
+    },
+    {
+      "id": "ex-a2-v3",
+      "skill": "vocab",
+      "promptSq": "Cila shprehje përshkruan simptomat kur ke temperaturë dhe dhimbje fyti?",
+      "options": [
+        "I have a high fever and a sore throat.",
+        "I have a heavy receipt and a tight schedule.",
+        "I am full of luggage."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'A high fever' = temperaturë e lartë; 'a sore throat' = dhimbje fyti."
+    },
+    {
+      "id": "ex-a2-v4",
+      "skill": "vocab",
+      "promptSq": "Zgjidh fjalën e duhur për 'bagazh' në anglisht (gjithmonë njëjës!):",
+      "options": [
+        "luggages",
+        "luggage",
+        "package"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Luggage' është emër i panumërueshëm në anglisht — nuk merr kurrë '-s'."
+    },
+    {
+      "id": "ex-a2-g1",
+      "skill": "grammar",
+      "promptSq": "Plotëso zgjedhjen e saktë: 'She has lived in Berat ___ 2019.'",
+      "options": [
+        "for",
+        "since",
+        "from"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me pikë nisjeje fikse ('2019') përdoret 'since', kurse me kohëzgjatje ('six years') përdoret 'for'."
+    },
+    {
+      "id": "ex-a2-g2",
+      "skill": "grammar",
+      "promptSq": "Zgjidh ndërprerjen e saktë me Past Continuous + Past Simple:",
+      "options": [
+        "I was cooking dinner when the phone rang.",
+        "I cooked dinner while the phone was ring.",
+        "I was cook dinner when the phone was ringing."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Veprimi në sfond ('was cooking') ndërpritet nga veprimi i shkurtër ('when the phone rang')."
+    },
+    {
+      "id": "ex-a2-g3",
+      "skill": "grammar",
+      "promptSq": "Zgjidh formën e saktë krahasore (Comparative):",
+      "options": [
+        "This route is more fast than the coastal road.",
+        "This route is faster than the coastal road.",
+        "This route is the most faster than the coastal road."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Mbiemrat e shkurtër njërrokësh formojnë krahasoren me '-er' ('faster'), jo me 'more'."
+    },
+    {
+      "id": "ex-a2-g4",
+      "skill": "grammar",
+      "promptSq": "Cila fjali përdor saktë 'too / enough' ose planin 'going to'?",
+      "options": [
+        "We are going to leave early because the box is heavy enough not to carry.",
+        "We are going to take a taxi because it is too dark to walk.",
+        "We going take a taxi because is very dark."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Are going to + verb' për plan + 'too + adj + to + verb' (= tepër errët për të ecur)."
+    },
+    {
+      "id": "ex-a2-r1",
+      "skill": "reading",
+      "promptSq": "Sa zgjati vonesa e fluturimit të Luanit në Romë?",
+      "options": [
+        "Dy ditë.",
+        "Tre orë.",
+        "Gjysmë ore."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Teksti thotë: 'a heavy thunderstorm delayed his evening flight for three hours'."
+    },
+    {
+      "id": "ex-a2-r2",
+      "skill": "reading",
+      "promptSq": "Pse u mërzit Luan në fillim?",
+      "options": [
+        "Sepse kishte rezervuar tashmë darkë me klientët italianë.",
+        "Sepse i humbi valixhja në stacion.",
+        "Sepse punon në Romë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Teksti thotë: 'At first he felt frustrated because he had already booked dinner with his Italian clients.'"
+    },
+    {
+      "id": "ex-a2-r3",
+      "skill": "reading",
+      "promptSq": "Që kur punon Luani me partnerë europianë?",
+      "options": [
+        "Që nga viti 2021.",
+        "Që të martën e kaluar.",
+        "Vetëm këtë vit."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Teksti thotë: 'Luan has worked with European partners since 2021'."
+    },
+    {
+      "id": "ex-a2-r4",
+      "skill": "reading",
+      "promptSq": "Çfarë kishte ndodhur kur ai mbërriti në hotel?",
+      "options": [
+        "Shiu po binte edhe më fort.",
+        "Shiu kishte pushuar dhe rruga dukej më e qetë.",
+        "Hoteli ishte i mbyllur."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Teksti thotë: 'By the time he arrived at his hotel... the rain had stopped and the street looked calmer'."
+    },
+    {
+      "id": "ex-a2-l1",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe trego çfarë këshille dha mjeku:",
+      "audioTextEn": "You don't need antibiotics, just drink warm tea and rest for two days.",
+      "options": [
+        "Duhet të marrësh antibiotikë për një javë.",
+        "Nuk ke nevojë për antibiotikë; pi çaj të ngrohtë dhe pusho dy ditë.",
+        "Mos pi asnjë lëng të ngrohtë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Don't need antibiotics, just drink warm tea and rest for two days'."
+    },
+    {
+      "id": "ex-a2-l2",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe trego vendimin e folësit për fundjavën:",
+      "audioTextEn": "I have never visited Pogradec, so we are going to drive there on Sunday morning.",
+      "options": [
+        "Ka qenë në Pogradec tre herë.",
+        "Nuk ka qenë kurrë në Pogradec dhe do të shkojnë me makinë të dielën në mëngjes.",
+        "Do të shkojnë me tren të shtunën."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Have never visited Pogradec' + 'going to drive there on Sunday morning'."
+    },
+    {
+      "id": "ex-a2-l3",
+      "skill": "listening",
+      "promptSq": "Dëgjo ankesën e klientit në dyqan:",
+      "audioTextEn": "These shoes look nice, but they aren't big enough for my feet.",
+      "options": [
+        "Këpucët janë shumë të shtrenjta.",
+        "Këpucët duken bukur, por nuk janë mjaftueshëm të mëdha.",
+        "Këpucët janë tepër të gjera."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'They aren't big enough for my feet' = nuk janë mjaft të mëdha."
+    },
+    {
+      "id": "ex-a2-l4",
+      "skill": "listening",
+      "promptSq": "Dëgjo bisedën në zyrë dhe trego kush po e dërgon raportin:",
+      "audioTextEn": "While Sara was checking the numbers, I sent the updated invoice by email.",
+      "options": [
+        "Folësi e dërgoi faturën e përditësuar me email ndërsa Sara kontrollonte shifrat.",
+        "Sara fshiu faturën.",
+        "Askush s'e kontrolloi raportin."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'While Sara was checking..., I sent the updated invoice by email'."
+    }
+  ],
+  "writingTask": {
+    "titleSq": "Email praktik A2: Shtyrja e një takimi ose udhëtimi",
+    "promptSq": "Shkruaj një email të shkurtër kolegëve ose një shoku (të paktën 40 fjalë) duke shpjeguar se ke pasur një vonesë ose ke planifikuar një udhëtim të ri për nesër, duke përdorur të shkuarën dhe planet e së ardhmes.",
+    "minWords": 40,
+    "requiredKeywords": [
+      {
+        "word": "yesterday",
+        "labelSq": "Përmend 'yesterday' (e shkuara)"
+      },
+      {
+        "word": "sorry",
+        "labelSq": "Përdor 'sorry' për vonesën/ndryshimin"
+      },
+      {
+        "word": "tomorrow",
+        "labelSq": "Përmend 'tomorrow' për planin e ri"
+      },
+      {
+        "word": "meeting",
+        "labelSq": "Përmend 'meeting'"
+      }
+    ],
+    "modelAnswerEn": "Hi Elena, I am very sorry about the delay. Yesterday my bus arrived late because of heavy rain, so I could not finish the slides on time. I am going to check everything tonight and meet you tomorrow morning at nine for our meeting."
+  }
+}

@@ -4,6 +4,7 @@ import { z } from "zod";
 import {
   dialogueSchema,
   falseFriendSchema,
+  finalExamSchema,
   getCourseRoot,
   lessonSchema,
   levelSchema,
@@ -31,6 +32,7 @@ const seenIds = {
   writingPrompt: new Set<string>(),
   speakingScenario: new Set<string>(),
   placementTest: new Set<string>(),
+  finalExam: new Set<string>(),
 };
 
 function recordUnique(
@@ -374,6 +376,51 @@ for (const levelDir of levelDirs) {
         }
       }
     }
+
+    const finalExamPath = path.join(practiceDir, "final-exam.json");
+    if (fs.existsSync(finalExamPath)) {
+      const raw = readJsonSafe(finalExamPath);
+      if (raw) {
+        const parsed = finalExamSchema.safeParse(raw);
+        if (!parsed.success) {
+          errors.push(
+            `Schema error in ${finalExamPath}:\n${parsed.error.issues
+              .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
+              .join("\n")}`
+          );
+        } else {
+          const exam = parsed.data;
+          recordUnique("finalExam", exam.id, finalExamPath);
+          if (exam.cefr !== level.code) {
+            errors.push(
+              `Final exam "${exam.id}" has cefr "${exam.cefr}", expected "${level.code}"`
+            );
+          }
+          const qIds = new Set<string>();
+          const skillCounts = { vocab: 0, grammar: 0, reading: 0, listening: 0 };
+          for (const q of exam.questions) {
+            if (qIds.has(q.id)) {
+              errors.push(`Final exam "${exam.id}" has duplicate question id "${q.id}"`);
+            }
+            qIds.add(q.id);
+            if (q.correctIndex >= q.options.length) {
+              errors.push(`Final exam "${exam.id}" question "${q.id}" has invalid correctIndex`);
+            }
+            if (q.skill === "listening" && !q.audioTextEn) {
+              errors.push(`Final exam "${exam.id}" listening question "${q.id}" missing audioTextEn`);
+            }
+            skillCounts[q.skill] += 1;
+          }
+          for (const sk of ["vocab", "grammar", "reading", "listening"] as const) {
+            if (skillCounts[sk] !== 4) {
+              errors.push(
+                `Final exam "${exam.id}" expected 4 "${sk}" questions, got ${skillCounts[sk]}`
+              );
+            }
+          }
+        }
+      }
+    }
   }
 }
 
@@ -387,5 +434,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `Content valid: ${seenIds.level.size} level(s), ${seenIds.unit.size} unit(s), ${seenIds.lesson.size} lesson(s), ${seenIds.exercise.size} exercise(s), ${seenIds.reading.size} reading(s), ${seenIds.dialogue.size} dialogue(s), ${seenIds.pronDrill.size} pron drill(s), ${seenIds.falseFriend.size} false friend(s), ${seenIds.writingPrompt.size} writing prompt(s), ${seenIds.speakingScenario.size} speaking scenario(s), ${seenIds.placementTest.size} placement test(s).`
+  `Content valid: ${seenIds.level.size} level(s), ${seenIds.unit.size} unit(s), ${seenIds.lesson.size} lesson(s), ${seenIds.exercise.size} exercise(s), ${seenIds.reading.size} reading(s), ${seenIds.dialogue.size} dialogue(s), ${seenIds.pronDrill.size} pron drill(s), ${seenIds.falseFriend.size} false friend(s), ${seenIds.writingPrompt.size} writing prompt(s), ${seenIds.speakingScenario.size} speaking scenario(s), ${seenIds.placementTest.size} placement test(s), ${seenIds.finalExam.size} final exam(s).`
 );

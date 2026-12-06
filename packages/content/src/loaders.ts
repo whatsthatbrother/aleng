@@ -6,6 +6,7 @@ import {
   type DialogueData,
   type Exercise,
   type FalseFriendData,
+  type FinalExamData,
   type GrammarTopic,
   type LessonData,
   type LevelData,
@@ -19,6 +20,7 @@ import {
   type WritingPromptData,
   dialogueSchema,
   falseFriendSchema,
+  finalExamSchema,
   lessonSchema,
   levelSchema,
   placementTestSchema,
@@ -400,4 +402,27 @@ export function getPlacementTest(): PlacementTestData {
     throw new Error(`Placement test not found at ${filePath}`);
   }
   return placementTestSchema.parse(readJson(filePath));
+}
+
+const CEFR_SEQUENCE: CefrLevel[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
+
+export function getAllFinalExams(): FinalExamData[] {
+  const root = resolveCourseRoot();
+  const exams: FinalExamData[] = [];
+
+  for (const code of CEFR_SEQUENCE) {
+    const filePath = path.join(root, code, "practice", "final-exam.json");
+    if (!fs.existsSync(filePath)) continue;
+    exams.push(finalExamSchema.parse(readJson(filePath)));
+  }
+
+  return exams;
+}
+
+export function getFinalExam(cefrOrId: string): FinalExamData | null {
+  const needle = cefrOrId.toLowerCase();
+  const match = getAllFinalExams().find(
+    (e) => e.cefr.toLowerCase() === needle || e.id.toLowerCase() === needle
+  );
+  return match ?? null;
 }

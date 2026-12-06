@@ -1,0 +1,238 @@
+{
+  "id": "exam-final-c2",
+  "kind": "level_exam",
+  "cefr": "C2",
+  "titleSq": "Provimi Final C2: Kurora e Mjeshtërisë Gjuhësore",
+  "subtitleSq": "Vlerësim mbi njësitë 1–12 të C2: 'Lest' pa mohim, 'albeit' pa folje, 'tantamount to', ekstrapozimi me 'it', pikësimi botues ('; however,'), aluzionet dhe kundërargumenti filozofik.",
+  "certificateTitleSq": "Certifikatë e Nivelit C2 — Mjeshtëri e Plotë (Mastery)",
+  "durationMinutes": 30,
+  "passingScore": 0.75,
+  "xp": 150,
+  "readingPassage": {
+    "titleEn": "The Cost of Hollow Brevity in Civic Institutions",
+    "titleSq": "Kostoja e shkurtësisë boshe në institucionet qytetare",
+    "textEn": "Discerning observers rarely conflate concise prose with shallow thought; on the contrary, genuine brevity is often the fruit of rigorous editing. In public administration, however, leaders frequently face a Catch-22: terse press releases risk omitting crucial nuance, while bloated sixty-page dossiers remain unread. Ignoring local compliance warnings merely to deliver a headline on schedule often proves tantamount to securing a Pyrrhic victory. Far be it from any serious auditor to fetishize complexity for its own sake; nevertheless, oversimplifying structural risks does citizens a disservice. It behooves editorial and legal teams alike to err on the side of lucid transparency—preserving dissenting footnotes lest uncomfortable trade-offs disappear behind polished slogans."
+  },
+  "questions": [
+    {
+      "id": "ex-c2-v1",
+      "skill": "vocab",
+      "promptSq": "Çfarë do të thotë miku i rremë C2 'disinterested' në një gjykim etik?",
+      "options": [
+        "Apatik dhe krejt i painteresuar",
+        "I paanshëm dhe objektiv (pa interes personal/financiar në lojë)",
+        "I mërzitur nga takimi"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Disinterested' = i paanshëm/objektiv (ndërsa 'i painteresuar/mërzi' është 'uninterested')."
+    },
+    {
+      "id": "ex-c2-v2",
+      "skill": "vocab",
+      "promptSq": "Pse quhet fjalë auto-antonime (me dy kuptime të kundërta) fjala 'sanction'?",
+      "options": [
+        "Sepse mund të thotë si 'ndëshkim/sanksion' ashtu edhe 'miratim zyrtar'.",
+        "Sepse përdoret vetëm në mjekësi.",
+        "Sepse nuk ka asnjë kuptim ligjor."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Sanction' = 1) ndëshkim/ndalim; 2) autorizim ose miratim zyrtar."
+    },
+    {
+      "id": "ex-c2-v3",
+      "skill": "vocab",
+      "promptSq": "Plotëso parafjalën e detyrueshme dhe formën e foljes: 'Silence here is tantamount ___ admitting error.'",
+      "options": [
+        "to",
+        "of",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Tantamount TO + emër / -ing' (= i barasvlershëm në efekt me)."
+    },
+    {
+      "id": "ex-c2-v4",
+      "skill": "vocab",
+      "promptSq": "Çfarë kuptimi ka 'ingenuous' (mos e ngatërro me 'ingenious'!)?",
+      "options": [
+        "I çiltër, naiv e pa dredhi",
+        "Shumë dinak dhe i pashpirt",
+        "Inxhinierik"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Ingenuous' = i çiltër/naiv pa dredhi; 'ingenious' = gjenial e shpikës."
+    },
+    {
+      "id": "ex-c2-g1",
+      "skill": "grammar",
+      "promptSq": "Zgjidh përdorimin 100% të saktë të lidhëzës C2 'lest':",
+      "options": [
+        "Auditors signed every page, lest vital records do not vanish.",
+        "Auditors verified every ledger, lest crucial context vanish.",
+        "Auditors left early, lest they would miss traffic."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Lest' bart vetë kuptimin mohues ('që të mos...') dhe ndiqet nga forma bazë pa 'not' ('lest context vanish')."
+    },
+    {
+      "id": "ex-c2-g2",
+      "skill": "grammar",
+      "promptSq": "Cila fjali zbaton saktë rregullat e 'albeit', ekstrapozimit me 'it' dhe pikëpresjes?",
+      "options": [
+        "We deemed it prudent to defer the vote, albeit briefly; nevertheless, tensions persisted.",
+        "We deemed prudent to defer the vote, albeit it was brief, nevertheless, tensions stayed.",
+        "Deemed it prudent albeit briefly, however tensions persisted."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Ekstrapozimi kërkon 'it' ('deemed it prudent'), 'albeit' s'merr folje ('albeit briefly'), dhe '; nevertheless,' parandalon comma splice."
+    },
+    {
+      "id": "ex-c2-g3",
+      "skill": "grammar",
+      "promptSq": "Zgjidh fjalinë e saktë ku nuk ngatërrohet 'beg the question' me 'raise the question':",
+      "options": [
+        "Unequal staffing raises the question of oversight bias.",
+        "Unequal staffing begs the question of oversight bias.",
+        "To conflate speed between mastery sets up a false dichotomy."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Beg the question' është sofizëm rrethor (circular reasoning); kur do të thuash thjesht 'ngre pyetjen', thuhet 'RAISES the question'. Po ashtu 'conflate' merr 'with', jo 'between'."
+    },
+    {
+      "id": "ex-c2-g4",
+      "skill": "grammar",
+      "promptSq": "Zgjidh fjalinë me vendosjen e saktë të dy pikave (Colon) dhe 'notwithstanding':",
+      "options": [
+        "Initial skepticism notwithstanding, one lesson holds: clarity outlasts jargon.",
+        "Our checklist relies on: speed, charm, and haste.",
+        "Notwithstanding that skepticism, clarity relies upon: brevity."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Notwithstanding' shpesh vjen pas emrit ('Initial skepticism notwithstanding') dhe dy pikat ':' hapin listë/shpjegim vetëm pas një fjalie të plotë ('one lesson holds:')."
+    },
+    {
+      "id": "ex-c2-r1",
+      "skill": "reading",
+      "promptSq": "Çfarë dileme ('Catch-22') përshkruan teksti në administratën publike?",
+      "options": [
+        "Komunikatat e shkurtra rrezikojnë të lënë jashtë nuancat, ndërsa dosjet 60-faqëshe mbeten të palexuara.",
+        "Gazetarët shkruajnë vetëm komunikata njëfjalëshe.",
+        "Asnjë institucion s'ka këshilltarë ligjorë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Teksti: 'terse press releases risk omitting crucial nuance, while bloated sixty-page dossiers remain unread.'"
+    },
+    {
+      "id": "ex-c2-r2",
+      "skill": "reading",
+      "promptSq": "Çfarë nënkupton autori duke e quajtur shpejtimin pa paralajmërimet vendore 'a Pyrrhic victory'?",
+      "options": [
+        "Një sukses sipërfaqësor afatshkurtër (një titull në afat) me kosto dëmtuese afatgjatë.",
+        "Një triumf të plotë e pa asnjë humbje.",
+        "Një traditë muzikore korçare."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Pyrrhic victory' = fitore e kushtueshme që barazohet me humbje reale."
+    },
+    {
+      "id": "ex-c2-r3",
+      "skill": "reading",
+      "promptSq": "Cilin konstatim hedh poshtë hapja me 'on the contrary'?",
+      "options": [
+        "Supozimin e gabuar se proza koncize do të thotë mendim i cekët.",
+        "Se redaktimi kërkon punë rigoroze.",
+        "Se transparenca ka rëndësi."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Discerning observers rarely conflate concise prose with shallow thought; on the contrary, genuine brevity is often the fruit of rigorous editing.'"
+    },
+    {
+      "id": "ex-c2-r4",
+      "skill": "reading",
+      "promptSq": "Pse duhet të ruhen shënimet kundërshtuese sipas fjalisë së fundit?",
+      "options": [
+        "Që kompromiset e sikletshme të mos zhduken prapa slloganeve të lëmuara.",
+        "Për ta bërë dokumentin sa më të paqartë.",
+        "Që lexuesit të mos kuptojnë kontekstin."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia e fundit: 'lest uncomfortable trade-offs disappear behind polished slogans.'"
+    },
+    {
+      "id": "ex-c2-l1",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe dekodo tonin e hollë kritik britanik:",
+      "audioTextEn": "Her counterproposal is not entirely without merit, albeit its budget stays wide of the mark.",
+      "options": [
+        "Kundërpropozimi ka disa elemente të vlefshme, ndonëse buxheti është larg realitetit.",
+        "Buxheti është llogaritur me saktësi të përkryer.",
+        "Propozimi s'ka absolutisht asnjë vlerë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Not entirely without merit' (litotes i kulturuar) + 'wide of the mark' (= jo i saktë)."
+    },
+    {
+      "id": "ex-c2-l2",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe zgjidh fjalinë me kuptim të saktë të 'conflate' e 'boil down to':",
+      "audioTextEn": "Ultimately, everything boils down to avoiding conflating speed with rigor.",
+      "options": [
+        "Në fund të fundit, gjithçka reduktohet te shmangia e ngatërrimit të shpejtësisë me rigorozitetin.",
+        "Shpejtësia është gjithmonë më e mirë se saktësia.",
+        "Rigoroziteti pengon çdo sukses."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Boil down to' (= reduktohet në thelb te) + 'conflate A with B'."
+    },
+    {
+      "id": "ex-c2-l3",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe trego rolin e 'even granting that' dhe 'it does not follow':",
+      "audioTextEn": "Even granting early inconvenience, it does not follow that safeguards are obsolete.",
+      "options": [
+        "Edhe sikur të pranojmë bezdinë fillestare, nuk rrjedh se masat mbrojtëse janë të vjetëruara.",
+        "Masat mbrojtëse duhen hequr menjëherë.",
+        "Bezdia fillestare i bën rregullat të pavlefshme."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kundërargumentim klasik C2 pa sofizëm 'non sequitur'."
+    },
+    {
+      "id": "ex-c2-l4",
+      "skill": "listening",
+      "promptSq": "Dëgjo zhvendosjen e theksit te heteronimet (noun vs verb) dhe 'epitome':",
+      "audioTextEn": "Critics attribute that terse editorial's success to its epitome of lucid restraint.",
+      "options": [
+        "Kritikët ia atribuojnë suksesin e editorialit të prerë mishërimit të vetëpërmbajtjes së kthjellët.",
+        "Kritikët thonë se editoriali ishte tepër fjalëshumë.",
+        "Teksti s'kishte asnjë përmbajtje."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'atTRIBute' (folje) + 'epitome' (/ɪˈpɪtəmi/) + 'terse' + 'lucid restraint'."
+    }
+  ],
+  "writingTask": {
+    "titleSq": "Kundërpërgjigje e kulturuar C2: Nuanca, regjistri dhe kohezioni botues",
+    "promptSq": "Shkruaj një parashtresë ose kundërargument formal (të paktën 110 fjalë) mbi pse gjykimi i hollë njerëzor mbetet jetik në institucione e redaksi. Përdor 'conflate', 'albeit', 'lest' (pa mohim!), dhe '; however,'.",
+    "minWords": 110,
+    "requiredKeywords": [
+      {
+        "word": "conflate",
+        "labelSq": "Përdor foljen 'conflate'"
+      },
+      {
+        "word": "albeit",
+        "labelSq": "Përdor 'albeit' pa folje të zgjedhuar"
+      },
+      {
+        "word": "lest",
+        "labelSq": "Përdor lidhësoren 'lest' pa mohim"
+      },
+      {
+        "word": "however",
+        "labelSq": "Lidho me '; however,'"
+      }
+    ],
+    "modelAnswerEn": "Public commentary often presents efficiency and thoroughness as mutually exclusive, yet such framing sets up a false dichotomy. To conflate instant summaries with genuine discernment is to mistake fluency for judgment. Automated tools assist drafting admirably, albeit within narrow statistical bounds; however, they remain devoid of civic accountability. Even granting that brisk turnaround eases bottlenecks, it behooves discerning editors to scrutinize primary sources diligently, lest subtle errors harden into accepted truth. Ultimately, institutional credibility hinges on scrupulous transparency—not merely what gets published quickly, but what endures beyond reproach."
+  }
+}

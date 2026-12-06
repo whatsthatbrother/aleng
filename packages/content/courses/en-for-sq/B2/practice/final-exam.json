@@ -1,0 +1,238 @@
+{
+  "id": "exam-final-b2",
+  "kind": "level_exam",
+  "cefr": "B2",
+  "titleSq": "Provimi Final B2: Rrjedhshmëria Profesionale",
+  "subtitleSq": "Vlerësim mbi njësitë 1–12 të B2: Kushtoret 3 & të përziera, 'wish/if only', Future Perfect, klauzolat pjesore, 'hedging' dhe emaili profesional.",
+  "certificateTitleSq": "Certifikatë e Nivelit B2 — Mesatar i Lartë (Upper-Intermediate)",
+  "durationMinutes": 25,
+  "passingScore": 0.75,
+  "xp": 110,
+  "readingPassage": {
+    "titleEn": "Why Quiet Pilot Programs Outperform Big Rewrites",
+    "titleSq": "Pse projektet pilot të qeta ia kalojnë rishkrimeve të bujshme",
+    "textEn": "Across fast-growing European tech teams, leaders frequently feel tempted to replace legacy software all at once. Yet seasoned engineering managers know that sweeping rewrites tend to underestimate hidden business rules built over years. Had one Bratislava bank tested its new billing engine with a single regional branch first, it might have caught a currency-rounding bug before thousands of customers noticed. Instead, the team rolled out the overhaul nationwide on a Monday morning, leaving support lines overwhelmed. By contrast, disciplined teams run side-by-side pilot cohorts for six weeks. By the time a broader launch begins next quarter, staff will already have documented edge cases, refined onboarding guides, and built confidence through real evidence rather than guesswork."
+  },
+  "questions": [
+    {
+      "id": "ex-b2-v1",
+      "skill": "vocab",
+      "promptSq": "Çfarë do të thotë 'underestimate' në paragrafin e parë?",
+      "options": [
+        "Nënvlerësoj vështirësinë ose vëllimin e vërtetë",
+        "Ekzagjeroj koston",
+        "Anuloj projektin menjëherë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Underestimate' = nënvlerësoj (e kundërta e 'overestimate')."
+    },
+    {
+      "id": "ex-b2-v2",
+      "skill": "vocab",
+      "promptSq": "Çfarë kuptimi ka miku i rremë 'pretend' në anglisht?",
+      "options": [
+        "Pretendoj / kërkoj me forcë",
+        "Shtirem sikur (bëj sikur diçka është e vërtetë)",
+        "Mërzitem shpejt"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Pretend' = shtirem sikur (ndërsa 'pretendoj/pohoj' është 'claim')."
+    },
+    {
+      "id": "ex-b2-v3",
+      "skill": "vocab",
+      "promptSq": "Cila shprehje zëvendëson saktë 'make' te '___ a decision' dhe '___ research'?",
+      "options": [
+        "make a decision / do research",
+        "do a decision / make research",
+        "make a decision / make research"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kolokacionet e fiksuara B2 janë 'make a decision', por 'do research'."
+    },
+    {
+      "id": "ex-b2-v4",
+      "skill": "vocab",
+      "promptSq": "Çfarë tregon shprehja e maturisë ('hedging') 'tend to'?",
+      "options": [
+        "Zbut përgjithësimin: 'kanë prirje të / zakonisht priren të...'",
+        "Shpreh ndalim absolut 100%.",
+        "Shpreh habitje në të shkuarën."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Tend to' shmang pohimet absolute në gjuhën akademike dhe profesionale B2."
+    },
+    {
+      "id": "ex-b2-g1",
+      "skill": "grammar",
+      "promptSq": "Zgjidh kushtoren e përzier (Mixed Conditional) me kuptim të saktë:",
+      "options": [
+        "If I had accepted that scholarship, I would be studying in Vienna now.",
+        "If I accepted that scholarship, I would have study in Vienna now.",
+        "If I had accepted that scholarship, I will study now."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Shkak i shkuar ('had accepted') + pasojë e tashme ('would be studying now')."
+    },
+    {
+      "id": "ex-b2-g2",
+      "skill": "grammar",
+      "promptSq": "Cila fjali përdor saktë 'wish / if only' për keqardhje në të shkuarën?",
+      "options": [
+        "I wish we backed up the folder yesterday.",
+        "I wish we had backed up the folder yesterday.",
+        "I wish we would have backed up yesterday."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Keqardhja për të shkuarën pas 'wish / if only' merr Past Perfect ('had + V3')."
+    },
+    {
+      "id": "ex-b2-g3",
+      "skill": "grammar",
+      "promptSq": "Plotëso me Future Perfect: 'By 6 p.m., the auditors ___ reviewing all files.'",
+      "options": [
+        "will have finished",
+        "will be finish",
+        "are finished"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Me 'By + pikë kohore në të ardhmen' përdoret 'will have + V3'."
+    },
+    {
+      "id": "ex-b2-g4",
+      "skill": "grammar",
+      "promptSq": "Zgjidh klauzolën pjesore (Participle Clause) me kryefjalë të saktë:",
+      "options": [
+        "Exhausted by the sprint, the team welcomed a quiet Friday.",
+        "Exhausted by the sprint, a quiet Friday was welcomed.",
+        "Exhausting by the sprint, the team rested."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kryefjala e pjesës kryesore ('the team') duhet të përputhet me pjesoren pësore ('Exhausted')."
+    },
+    {
+      "id": "ex-b2-r1",
+      "skill": "reading",
+      "promptSq": "Çfarë gabimi bëri banka në Bratislavë?",
+      "options": [
+        "Lansoi sistemin e ri në gjithë vendin pa e testuar më parë në një degë të vetme.",
+        "Pranoi vetëm pagesa me para në dorë.",
+        "Punoi me grupe pilot për gjashtë javë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Teksti shpjegon se banka e lëshoi ndryshimin në gjithë vendin dhe kapi vonesa në linjat e suportit."
+    },
+    {
+      "id": "ex-b2-r2",
+      "skill": "reading",
+      "promptSq": "Çfarë bën forma 'Had one Bratislava bank tested...' në tekst?",
+      "options": [
+        "Është kushtore e tretë me përmbysje (nënkupton 'If one bank had tested...').",
+        "Është pyetje e thjeshtë në të tashmen.",
+        "Është gabim drejtshkrimor."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Heqja e 'if' dhe vendosja e 'Had' në krye krijon kushtore formale të tretë."
+    },
+    {
+      "id": "ex-b2-r3",
+      "skill": "reading",
+      "promptSq": "Sa kohë zgjasin zakonisht grupet pilot paralele të ekipeve të disiplinuara?",
+      "options": [
+        "Një ditë.",
+        "Gjashtë javë.",
+        "Dy vjet."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Teksti thotë: 'run side-by-side pilot cohorts for six weeks.'"
+    },
+    {
+      "id": "ex-b2-r4",
+      "skill": "reading",
+      "promptSq": "Çfarë do të kenë realizuar ekipet deri në fillim të lansimit të gjerë?",
+      "options": [
+        "Do të kenë dokumentuar rastet kufitare dhe përmirësuar udhëzuesit.",
+        "Do ta kenë anuluar softuerin.",
+        "Do të kenë larguar klientët."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia e fundit me Future Perfect liston dokumentimin, udhëzuesit dhe besimin mbi prova reale."
+    },
+    {
+      "id": "ex-b2-l1",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të kushtores së tretë:",
+      "audioTextEn": "If we had checked the shipping address twice, the parcel wouldn't have returned.",
+      "options": [
+        "Ne e kontrolluam dy herë adresën dhe pakoja mbërriti.",
+        "Po ta kishim kontrolluar dy herë adresën, pakoja s'do të ishte kthyer mbrapsht.",
+        "Pakoja do të niset nesër."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "3rd Conditional ('had checked ... wouldn't have returned') për pendesë në të shkuarën."
+    },
+    {
+      "id": "ex-b2-l2",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe trego çfarë rezultati pritet deri të premten:",
+      "audioTextEn": "By Friday noon, our designers will have tested all three mobile prototypes.",
+      "options": [
+        "Deri të premten në mesditë, dizajnerët do t'i kenë testuar të tre prototipet celulare.",
+        "Dizajnerët nisin punën të premten.",
+        "Prototipet u anuluan."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Future Perfect ('will have tested') tregon veprim të përfunduar para së premtes."
+    },
+    {
+      "id": "ex-b2-l3",
+      "skill": "listening",
+      "promptSq": "Dëgjo reagimin diplomatik në takim:",
+      "audioTextEn": "While the pricing tier is appealing, it tends to confuse first-time subscribers.",
+      "options": [
+        "Ndonëse çmimi është tërheqës, ka prirje t'i ngatërrojë abonentët e rinj.",
+        "Çmimi është tepër i lartë për këdo.",
+        "Abonentët e rinj e kuptojnë menjëherë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kombinim B2 i 'while + concession' dhe 'tends to' (hedging)."
+    },
+    {
+      "id": "ex-b2-l4",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe trego ndryshimin mes 'used to' dhe 'be used to':",
+      "audioTextEn": "When I moved to London, I wasn't used to commuting an hour underground.",
+      "options": [
+        "Më parë udhëtoja me makinë private.",
+        "Kur u shpërngula në Londër, nuk isha mësuar ende të udhëtoja një orë me metro.",
+        "Nuk kam jetuar kurrë në Londër."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Wasn't used to + -ing' = nuk isha mësuar / ambientuar me..."
+    }
+  ],
+  "writingTask": {
+    "titleSq": "Email formal B2: Propozim për përmirësimin e procesit në punë",
+    "promptSq": "Shkruaj një email formal (të paktën 80 fjalë) drejtuar menaxherit ku sugjeron një program pilot 4-javor para një ndryshimi të madh, duke përdorur zbutjen gjuhësore ('hedging') dhe një kushtore.",
+    "minWords": 80,
+    "requiredKeywords": [
+      {
+        "word": "pilot",
+        "labelSq": "Përmend programin 'pilot'"
+      },
+      {
+        "word": "suggest",
+        "labelSq": "Përdor foljen 'suggest'"
+      },
+      {
+        "word": "likely",
+        "labelSq": "Zbut parashikimin me 'likely'"
+      },
+      {
+        "word": "despite",
+        "labelSq": "Përdor kundërshtimin 'despite'"
+      }
+    ],
+    "modelAnswerEn": "Dear Director, despite the clear benefits of upgrading our client portal, rolling it out to everyone at once seems likely to create avoidable delays. Therefore, I would suggest launching a four-week pilot program with two volunteer departments first. Had we done this during last year's billing transition, several minor bugs would have been solved early. By the end of the trial, our team will have gathered feedback and updated all guides so that the full migration runs smoothly."
+  }
+}

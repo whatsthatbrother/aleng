@@ -2,7 +2,12 @@
 
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { newCard, updateStreak } from "@aleng/core";
+import {
+  getNextCefrLevel,
+  isHigherCefr,
+  newCard,
+  updateStreak,
+} from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 
 const completePracticeSchema = z.object({
@@ -464,6 +469,145 @@ export async function submitPlacementTestAction(
   return {
     savedToCloud: true,
     xpEarned: input.xp,
+    streakCurrent: nextStreak.current,
+  };
+}
+
+const submitFinalExamSchema = z.object({
+  testId: z.string().min(1),
+  cefr: z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]),
+  overallScore: z.number().min(0).max(1),
+  perSkillScores: z.record(z.string(), z.number()),
+  passed: z.boolean(),
+  xp: z.number().int().positive(),
+});
+
+export async function submitFinalExamAction(
+  raw: z.infer<typeof submitFinalExamSchema>
+): Promise<CompletePracticeResult> {
+  const input = submitFinalExamSchema.parse(raw);
+  const xpEarned = input.passed
+    ? input.xp
+    : Math.max(15, Math.round(input.xp * 0.25));
+
+  const supabase = await createServerSupabaseClient();
+  if (!supabase) {
+    return { savedToCloud: false, xpEarned, streakCurrent: 0 };
+  }
+
+  const { data: claimsData } = await supabase.auth.getClaims();
+  const userId = claimsData?.claims?.sub;
+  if (!userId) {
+    return { savedToCloud: false, xpEarned, streakCurrent: 0 };
+  }
+
+  const email =
+    typeof claimsData.claims.email === "string"
+      ? claimsData.claims.email
+      : "nxenes";
+
+  const { data: existingProfile } = await supabase
+    .from("profiles")
+    .select("current_level")
+    .eq("user_id", userId)
+    .maybeSingle();
+
+  const existingLevel =
+    existingProfile?.current_level === "A2" ||
+    existingProfile?.current_level === "B1" ||
+    existingProfile?.current_level === "B2" ||
+    existingProfile?.current_level === "C1" ||
+    existingProfile?.current_level === "C2"
+      ? existingProfile.current_level
+      : "A1";
+
+  let nextProfileLevel = existingLevel;
+  if (input.passed) {
+    const promoted = getNextCefrLevel(input.cefr) ?? input.cefr;
+    if (isHigherCefr(promoted, existingLevel)) {
+      nextProfileLevel = promoted;
+    }
+  }
+
+  await supabase.from("profiles").upsert(
+    {
+      user_id: userId,
+      display_name: email.split("@")[0] || "Nxënës",
+      current_level: nextProfileLevel,
+    },
+    { onConflict: "user_id" }
+  );
+
+  await supabase.from("test_attempts").insert({
+    user_id: userId,
+    test_id: input.testId,
+    per_skill_scores: {
+      ...input.perSkillScores,
+      overall: input.overallScore,
+    },
+    passed: input.passed,
+  });
+
+  await supabase.from("xp_events").insert({
+    user_id: userId,
+    source: `exam:${input.testId}`,
+    amount: xpEarned,
+  });
+
+  const { data: streakRow } = await supabase
+    .from("streaks")
+    .select("current, longest, last_active_date, freezes")
+    .eq("user_id", userId)
+    .maybeSingle();
+
+  const today = new Date().toISOString().slice(0, 10);
+  const nextStreak = updateStreak(
+    {
+      current: streakRow?.current ?? 0,
+      longest: streakRow?.longest ?? 0,
+      lastActiveDate: streakRow?.last_active_date ?? null,
+      freezes: streakRow?.freezes ?? 0,
+    },
+    today
+  );
+
+  await supabase.from("streaks").upsert(
+    {
+      user_id: userId,
+      current: nextStreak.current,
+      longest: nextStreak.longest,
+      last_active_date: nextStreak.lastActiveDate,
+      freezes: nextStreak.freezes,
+    },
+    { onConflict: "user_id" }
+  );
+
+  const skillKeys = ["vocab", "grammar", "reading", "listening", "writing"] as const;
+  const nowIso = new Date().toISOString();
+  await Promise.all(
+    skillKeys.map((skill) =>
+      supabase.from("skill_scores").upsert(
+        {
+          user_id: userId,
+          skill,
+          cefr_estimate: input.cefr,
+          score: input.perSkillScores[skill] ?? 0,
+          updated_at: nowIso,
+        },
+        { onConflict: "user_id,skill" }
+      )
+    )
+  );
+
+  revalidatePath("/exams");
+  revalidatePath(`/exams/${input.cefr}`);
+  revalidatePath("/learn");
+  revalidatePath("/practice");
+  revalidatePath("/profile");
+
+  return {
+    savedToCloud: true,
+    xpEarned,
     streakCurrent: nextStreak.current,
   };
 }

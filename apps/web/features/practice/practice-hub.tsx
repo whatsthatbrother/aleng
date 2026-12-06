@@ -9,6 +9,7 @@ import {
   BookText,
   CheckCircle2,
   Clock,
+  GraduationCap,
   Headphones,
   Library,
   MessageSquare,
@@ -234,8 +235,8 @@ export function PracticeHub({
         </button>
       </div>
 
-      {/* Banners: Reference Library + Placement Test */}
-      <div className="grid gap-2.5 sm:grid-cols-2">
+      {/* Banners: Reference Library + Placement Test + Final Exams */}
+      <div className="grid gap-2.5 sm:grid-cols-3">
         <Link href="/practice/library" className="block group">
           <Card className="h-full border-emerald-500/35 bg-gradient-to-br from-emerald-50 via-card to-card dark:from-emerald-950/40 transition-shadow group-hover:shadow-md">
             <CardHeader className="p-3.5">
@@ -278,6 +279,29 @@ export function PracticeHub({
                   </div>
                 </div>
                 <ArrowRight className="h-4 w-4 shrink-0 text-amber-700 dark:text-amber-400" />
+              </div>
+            </CardHeader>
+          </Card>
+        </Link>
+
+        <Link href="/exams" className="block group">
+          <Card className="h-full border-indigo-500/35 bg-gradient-to-br from-indigo-50 via-card to-card dark:from-indigo-950/40 transition-shadow group-hover:shadow-md">
+            <CardHeader className="p-3.5">
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-indigo-600 text-white dark:bg-indigo-500 dark:text-zinc-950">
+                    <GraduationCap className="h-4 w-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <CardTitle className="text-sm">
+                      Provimet Finale (A1–C2)
+                    </CardTitle>
+                    <CardDescription className="text-[11px] truncate">
+                      6 provime me 5 aftësi &amp; certifikatë
+                    </CardDescription>
+                  </div>
+                </div>
+                <ArrowRight className="h-4 w-4 shrink-0 text-indigo-700 dark:text-indigo-400" />
               </div>
             </CardHeader>
           </Card>
