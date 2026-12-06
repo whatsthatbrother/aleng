@@ -188,12 +188,11 @@ export function ReadingPlayer({
         const res = await completePracticeAction({
           id: reading.id,
           kind: "reading",
-          score,
-          xp: reading.xp,
+          answers,
         });
         setCompletedResult({
           xpEarned: res.xpEarned,
-          accuracyPercent,
+          accuracyPercent: res.accuracyPercent ?? accuracyPercent,
           savedToCloud: res.savedToCloud,
         });
       } else {

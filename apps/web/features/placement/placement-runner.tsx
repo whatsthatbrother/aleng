@@ -65,6 +65,7 @@ export function PlacementRunner({
   const [pickedIndex, setPickedIndex] = useState<number | null>(null);
   const [isChecked, setIsChecked] = useState(false);
   const [answers, setAnswers] = useState<PlacementAnswerItem[]>([]);
+  const [selectedIndices, setSelectedIndices] = useState<number[]>([]);
   const [result, setResult] = useState<{
     diagnosis: PlacementResult;
     xpEarned: number;
@@ -101,7 +102,9 @@ export function PlacementRunner({
         correct: pickedIndex === currentQ.correctIndex,
       },
     ];
+    const nextSelectedIndices = [...selectedIndices, pickedIndex];
     setAnswers(nextAnswers);
+    setSelectedIndices(nextSelectedIndices);
 
     if (qIndex < test.questions.length - 1) {
       setQIndex((i) => i + 1);
@@ -110,23 +113,20 @@ export function PlacementRunner({
       return;
     }
 
-    const diagnosis = scorePlacementTest(nextAnswers);
     setIsSaving(true);
     try {
       if (isAuthenticated) {
         const res = await submitPlacementTestAction({
           testId: test.id,
-          estimatedCefr: diagnosis.estimatedCefr,
-          perSkillScores: diagnosis.perSkillScores,
-          passed: diagnosis.overallScore >= 0.45,
-          xp: test.xp,
+          selectedIndices: nextSelectedIndices,
         });
         setResult({
-          diagnosis,
+          diagnosis: res.diagnosis,
           xpEarned: res.xpEarned,
           savedToCloud: res.savedToCloud,
         });
       } else {
+        const diagnosis = scorePlacementTest(nextAnswers);
         const res = recordGuestPlacementResult({
           estimatedCefr: diagnosis.estimatedCefr,
           overallScore: diagnosis.overallScore,

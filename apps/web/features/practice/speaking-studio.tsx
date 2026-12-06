@@ -163,14 +163,11 @@ export function SpeakingStudio({
           const res = await completeSpeakingScenarioAction({
             scenarioId: scenario.id,
             transcript: nextHistory,
-            feedback: { goalsCount: scenario.goalsSq.length },
             durationSeconds: nextHistory.length * 25,
-            xp: scenario.xp,
-            score,
           });
           setCompletedResult({
             xpEarned: res.xpEarned,
-            scorePercent,
+            scorePercent: res.scorePercent ?? scorePercent,
             savedToCloud: res.savedToCloud,
           });
         } else {

@@ -11,48 +11,26 @@ import {
 import {
   calculateLessonXp,
   DEFAULT_UNIT_UNLOCK_SCORE,
-  newCard,
-  updateStreak,
+  gradeExercise,
 } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 
 const completeLessonSchema = z.object({
   lessonId: z.string().min(1),
-  score: z.number().min(0).max(1),
-  baseXp: z.number().int().positive(),
-  mistakes: z
-    .array(
-      z.object({
-        exerciseId: z.string().min(1),
-        errorTag: z.string().min(1),
-        userAnswer: z.unknown(),
-      })
-    )
-    .default([]),
-  srsItems: z
-    .array(
-      z.object({
-        itemType: z.enum(["vocab", "phrase"]),
-        itemId: z.string().min(1),
-      })
-    )
-    .default([]),
+  answers: z.record(z.string(), z.unknown()).default({}),
 });
 
 export type CompleteLessonInput = z.infer<typeof completeLessonSchema>;
 
 export interface CompleteLessonResult {
   savedToCloud: boolean;
+  accuracyPercent: number;
   xpEarned: number;
   perfectBonus: number;
   streakCurrent: number;
   isCheckpoint: boolean;
   checkpointPassed: boolean;
   nextUnitTitleSq?: string;
-}
-
-function getTodayUtcDate(): string {
-  return new Date().toISOString().slice(0, 10);
 }
 
 function findUnitContext(unitId: string): {
@@ -80,23 +58,65 @@ export async function completeLessonAction(
   const lesson = getLesson(input.lessonId);
   const { currentUnitEntry, nextUnitEntry } = findUnitContext(lesson.unitId);
 
+  let correctCount = 0;
+  const serverMistakes: Array<{
+    exerciseId: string;
+    errorTag: string;
+    userAnswer: unknown;
+  }> = [];
+
+  for (const exercise of lesson.exercises) {
+    const userAnswer = input.answers[exercise.id];
+    const result = gradeExercise(exercise, userAnswer);
+    if (result.correct) {
+      correctCount += 1;
+    } else {
+      const tags =
+        exercise.errorTags.length > 0 ? exercise.errorTags : ["GENERAL"];
+      for (const tag of tags) {
+        serverMistakes.push({
+          exerciseId: exercise.id,
+          errorTag: tag,
+          userAnswer: userAnswer ?? null,
+        });
+      }
+    }
+  }
+
+  const total = lesson.exercises.length;
+  const score = total > 0 ? correctCount / total : 1;
+  const accuracyPercent = Math.round(score * 100);
+
+  const srsItems = [
+    ...(lesson.vocabItems ?? []).map((v) => ({
+      itemType: "vocab" as const,
+      itemId: v.id,
+    })),
+    ...(lesson.phrases ?? []).map((p) => ({
+      itemType: "phrase" as const,
+      itemId: p.id,
+    })),
+  ];
+
   const minScore =
     currentUnitEntry?.unit.unlockRule.minCheckpointScore ??
     DEFAULT_UNIT_UNLOCK_SCORE;
   const isCheckpoint = lesson.type === "checkpoint";
-  const checkpointPassed = isCheckpoint ? input.score >= minScore : false;
+  const checkpointPassed = isCheckpoint ? score >= minScore : false;
   const nextUnitTitleSq = nextUnitEntry?.unit.titleSq;
+
+  const fallbackXp = calculateLessonXp({
+    baseXp: lesson.xp,
+    score,
+  });
 
   const supabase = await createServerSupabaseClient();
   if (!supabase) {
-    const xp = calculateLessonXp({
-      baseXp: input.baseXp,
-      score: input.score,
-    });
     return {
       savedToCloud: false,
-      xpEarned: xp.totalXp,
-      perfectBonus: xp.perfectBonus,
+      accuracyPercent,
+      xpEarned: fallbackXp.totalXp,
+      perfectBonus: fallbackXp.perfectBonus,
       streakCurrent: 0,
       isCheckpoint,
       checkpointPassed,
@@ -107,14 +127,11 @@ export async function completeLessonAction(
   const { data: claimsData } = await supabase.auth.getClaims();
   const userId = claimsData?.claims?.sub;
   if (!userId) {
-    const xp = calculateLessonXp({
-      baseXp: input.baseXp,
-      score: input.score,
-    });
     return {
       savedToCloud: false,
-      xpEarned: xp.totalXp,
-      perfectBonus: xp.perfectBonus,
+      accuracyPercent,
+      xpEarned: fallbackXp.totalXp,
+      perfectBonus: fallbackXp.perfectBonus,
       streakCurrent: 0,
       isCheckpoint,
       checkpointPassed,
@@ -122,155 +139,59 @@ export async function completeLessonAction(
     };
   }
 
-  // Ensure profile exists so user_* FK constraints always succeed
   const email =
     typeof claimsData.claims.email === "string"
       ? claimsData.claims.email
       : "nxenes";
-  await supabase.from("profiles").upsert(
+  const fallbackName = email.split("@")[0] || "Nxënës";
+
+  const { data: rpcData, error: rpcError } = await supabase.rpc(
+    "complete_lesson",
     {
-      user_id: userId,
-      display_name: email.split("@")[0] || "Nxënës",
-    },
-    { onConflict: "user_id", ignoreDuplicates: true }
-  );
-
-  const { data: existingProgress } = await supabase
-    .from("user_lesson_progress")
-    .select("best_score, attempts")
-    .eq("user_id", userId)
-    .eq("lesson_id", input.lessonId)
-    .maybeSingle();
-
-  const isReview = Boolean(existingProgress);
-  const xp = calculateLessonXp({
-    baseXp: input.baseXp,
-    score: input.score,
-    isReview,
-  });
-
-  const bestScore = Math.max(existingProgress?.best_score ?? 0, input.score);
-  const attempts = (existingProgress?.attempts ?? 0) + 1;
-
-  await supabase.from("user_lesson_progress").upsert(
-    {
-      user_id: userId,
-      lesson_id: input.lessonId,
-      status: "completed",
-      best_score: bestScore,
-      attempts,
-      completed_at: new Date().toISOString(),
-    },
-    { onConflict: "user_id,lesson_id" }
-  );
-
-  await supabase.from("xp_events").insert({
-    user_id: userId,
-    source: `lesson:${input.lessonId}`,
-    amount: xp.totalXp,
-  });
-
-  const { data: streakRow } = await supabase
-    .from("streaks")
-    .select("current, longest, last_active_date, freezes")
-    .eq("user_id", userId)
-    .maybeSingle();
-
-  const today = getTodayUtcDate();
-  const nextStreak = updateStreak(
-    {
-      current: streakRow?.current ?? 0,
-      longest: streakRow?.longest ?? 0,
-      lastActiveDate: streakRow?.last_active_date ?? null,
-      freezes: streakRow?.freezes ?? 0,
-    },
-    today
-  );
-
-  await supabase.from("streaks").upsert(
-    {
-      user_id: userId,
-      current: nextStreak.current,
-      longest: nextStreak.longest,
-      last_active_date: nextStreak.lastActiveDate,
-      freezes: nextStreak.freezes,
-    },
-    { onConflict: "user_id" }
-  );
-
-  if (input.mistakes.length > 0) {
-    await supabase.from("mistakes").insert(
-      input.mistakes.map((m) => ({
-        user_id: userId,
-        exercise_id: m.exerciseId,
-        error_tag: m.errorTag,
-        user_answer: m.userAnswer ?? null,
-      }))
-    );
-  }
-
-  if (input.srsItems.length > 0) {
-    const empty = newCard();
-    await supabase.from("srs_cards").upsert(
-      input.srsItems.map((item) => ({
-        user_id: userId,
-        item_type: item.itemType,
-        item_id: item.itemId,
-        due: empty.due.toISOString(),
-        stability: empty.stability,
-        difficulty: empty.difficulty,
-        elapsed_days: 0,
-        scheduled_days: empty.scheduled_days,
-        reps: empty.reps,
-        lapses: empty.lapses,
-        state: empty.state,
-      })),
-      { onConflict: "user_id,item_type,item_id", ignoreDuplicates: true }
-    );
-  }
-
-  if (isCheckpoint && checkpointPassed) {
-    await supabase.from("user_unit_progress").upsert(
-      {
-        user_id: userId,
-        unit_id: lesson.unitId,
-        status: input.score >= 1 ? "mastered" : "done",
-        crowns: 1,
-      },
-      { onConflict: "user_id,unit_id" }
-    );
-
-    if (nextUnitEntry) {
-      const { data: existingNext } = await supabase
-        .from("user_unit_progress")
-        .select("status")
-        .eq("user_id", userId)
-        .eq("unit_id", nextUnitEntry.unit.id)
-        .maybeSingle();
-
-      if (!existingNext || existingNext.status === "locked") {
-        await supabase.from("user_unit_progress").upsert(
-          {
-            user_id: userId,
-            unit_id: nextUnitEntry.unit.id,
-            status: "active",
-          },
-          { onConflict: "user_id,unit_id" }
-        );
-      }
+      p_lesson_id: lesson.id,
+      p_score: score,
+      p_mistakes: serverMistakes,
+      p_srs_items: srsItems,
+      p_next_unit_id: nextUnitEntry?.unit.id ?? null,
+      p_min_checkpoint_score: minScore,
+      p_fallback_name: fallbackName,
     }
+  );
+
+  if (rpcError || !rpcData) {
+    console.error("complete_lesson RPC failed:", rpcError);
+    return {
+      savedToCloud: false,
+      accuracyPercent,
+      xpEarned: fallbackXp.totalXp,
+      perfectBonus: fallbackXp.perfectBonus,
+      streakCurrent: 0,
+      isCheckpoint,
+      checkpointPassed,
+      nextUnitTitleSq,
+    };
   }
+
+  const payload = rpcData as {
+    xp_earned?: number;
+    perfect_bonus?: number;
+    streak_current?: number;
+    is_checkpoint?: boolean;
+    checkpoint_passed?: boolean;
+  };
 
   revalidatePath("/learn");
   revalidatePath("/profile");
+  revalidatePath("/review");
 
   return {
     savedToCloud: true,
-    xpEarned: xp.totalXp,
-    perfectBonus: xp.perfectBonus,
-    streakCurrent: nextStreak.current,
-    isCheckpoint,
-    checkpointPassed,
+    accuracyPercent,
+    xpEarned: payload.xp_earned ?? fallbackXp.totalXp,
+    perfectBonus: payload.perfect_bonus ?? fallbackXp.perfectBonus,
+    streakCurrent: payload.streak_current ?? 0,
+    isCheckpoint: payload.is_checkpoint ?? isCheckpoint,
+    checkpointPassed: payload.checkpoint_passed ?? checkpointPassed,
     nextUnitTitleSq,
   };
 }

@@ -111,6 +111,7 @@ export function LessonPlayer({
   const [gradeResult, setGradeResult] = useState<GradeResult | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
   const [mistakes, setMistakes] = useState<RecordedMistake[]>([]);
+  const [answersById, setAnswersById] = useState<Record<string, unknown>>({});
   const [isSaving, setIsSaving] = useState(false);
   const [summaryData, setSummaryData] = useState<{
     accuracyPercent: number;
@@ -143,6 +144,10 @@ export function LessonPlayer({
 
   const handleCheck = () => {
     if (!hasAnswer(currentExercise, userAnswer) || gradeResult) return;
+    setAnswersById((prev) => ({
+      ...prev,
+      [currentExercise.id]: userAnswer,
+    }));
     const result = gradeExercise(currentExercise, userAnswer);
     setGradeResult(result);
 
@@ -194,13 +199,10 @@ export function LessonPlayer({
       if (isAuthenticated) {
         const res = await completeLessonAction({
           lessonId: lesson.id,
-          score,
-          baseXp: lesson.xp,
-          mistakes,
-          srsItems,
+          answers: answersById,
         });
         setSummaryData({
-          accuracyPercent,
+          accuracyPercent: res.accuracyPercent,
           xpEarned: res.xpEarned,
           perfectBonus: res.perfectBonus,
           streakCurrent: res.streakCurrent,
@@ -241,6 +243,7 @@ export function LessonPlayer({
     setGradeResult(null);
     setCorrectCount(0);
     setMistakes([]);
+    setAnswersById({});
     setSummaryData(null);
   };
 

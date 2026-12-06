@@ -131,12 +131,11 @@ export function DialoguePlayer({
         const res = await completePracticeAction({
           id: dialogue.id,
           kind: "dialogue",
-          score,
-          xp: dialogue.xp,
+          answers,
         });
         setCompletedResult({
           xpEarned: res.xpEarned,
-          accuracyPercent,
+          accuracyPercent: res.accuracyPercent ?? accuracyPercent,
           savedToCloud: res.savedToCloud,
         });
       } else {

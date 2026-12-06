@@ -31,7 +31,51 @@ import {
   writingPromptSchema,
 } from "./schemas";
 
+let cachedCourseRoot: string | null = null;
+let cachedCourse: CourseOverview | null = null;
+const cachedLevels = new Map<CefrLevel, LevelData>();
+const cachedUnits = new Map<string, UnitData>();
+const cachedLessonsByUnit = new Map<string, LessonData[]>();
+const cachedUnitsForLevel = new Map<CefrLevel, UnitWithLessons[]>();
+let cachedAllLessons: LessonData[] | null = null;
+let cachedLessonById: Map<string, LessonData> | null = null;
+let cachedSrsCatalog: SrsCatalog | null = null;
+let cachedReadings: ReadingData[] | null = null;
+let cachedDialogues: DialogueData[] | null = null;
+let cachedPronDrills: PronDrillData[] | null = null;
+let cachedFalseFriends: FalseFriendData[] | null = null;
+let cachedGrammarTopics: GrammarTopicEntry[] | null = null;
+let cachedWritingPrompts: WritingPromptData[] | null = null;
+let cachedSpeakingScenarios: SpeakingScenarioData[] | null = null;
+let cachedPlacementTest: PlacementTestData | null = null;
+let cachedFinalExams: FinalExamData[] | null = null;
+
+export function clearContentCache(): void {
+  cachedCourseRoot = null;
+  cachedCourse = null;
+  cachedLevels.clear();
+  cachedUnits.clear();
+  cachedLessonsByUnit.clear();
+  cachedUnitsForLevel.clear();
+  cachedAllLessons = null;
+  cachedLessonById = null;
+  cachedSrsCatalog = null;
+  cachedReadings = null;
+  cachedDialogues = null;
+  cachedPronDrills = null;
+  cachedFalseFriends = null;
+  cachedGrammarTopics = null;
+  cachedWritingPrompts = null;
+  cachedSpeakingScenarios = null;
+  cachedPlacementTest = null;
+  cachedFinalExams = null;
+}
+
 function resolveCourseRoot(): string {
+  if (cachedCourseRoot) {
+    return cachedCourseRoot;
+  }
+
   const candidates = [
     path.resolve(
       path.dirname(fileURLToPath(import.meta.url)),
@@ -43,6 +87,7 @@ function resolveCourseRoot(): string {
 
   for (const candidate of candidates) {
     if (fs.existsSync(candidate)) {
+      cachedCourseRoot = candidate;
       return candidate;
     }
   }
@@ -68,6 +113,10 @@ export function getCourseRoot(): string {
 }
 
 export function getCourse(): CourseOverview {
+  if (cachedCourse) {
+    return cachedCourse;
+  }
+
   const root = resolveCourseRoot();
   const entries = fs.readdirSync(root, { withFileTypes: true });
   const levels: LevelData[] = [];
@@ -76,28 +125,43 @@ export function getCourse(): CourseOverview {
     if (!entry.isDirectory()) continue;
     const levelFile = path.join(root, entry.name, "level.json");
     if (!fs.existsSync(levelFile)) continue;
-    levels.push(levelSchema.parse(readJson(levelFile)));
+    const parsed = levelSchema.parse(readJson(levelFile));
+    cachedLevels.set(parsed.code, parsed);
+    levels.push(parsed);
   }
 
   levels.sort((a, b) => a.order - b.order);
 
-  return {
+  cachedCourse = {
     courseId: "en-for-sq",
     titleSq: "Anglisht për shqipfolës (A1 → C2)",
     levels,
   };
+  return cachedCourse;
 }
 
 export function getLevel(code: CefrLevel): LevelData {
+  const hit = cachedLevels.get(code);
+  if (hit) {
+    return hit;
+  }
+
   const root = resolveCourseRoot();
   const levelFile = path.join(root, code, "level.json");
   if (!fs.existsSync(levelFile)) {
     throw new Error(`Level "${code}" not found at ${levelFile}`);
   }
-  return levelSchema.parse(readJson(levelFile));
+  const parsed = levelSchema.parse(readJson(levelFile));
+  cachedLevels.set(code, parsed);
+  return parsed;
 }
 
 export function getUnit(slug: string): UnitData {
+  const hit = cachedUnits.get(slug);
+  if (hit) {
+    return hit;
+  }
+
   const root = resolveCourseRoot();
   const levelDirs = fs.readdirSync(root, { withFileTypes: true });
 
@@ -105,7 +169,9 @@ export function getUnit(slug: string): UnitData {
     if (!dir.isDirectory()) continue;
     const unitFile = path.join(root, dir.name, slug, "unit.json");
     if (fs.existsSync(unitFile)) {
-      return unitSchema.parse(readJson(unitFile));
+      const parsed = unitSchema.parse(readJson(unitFile));
+      cachedUnits.set(slug, parsed);
+      return parsed;
     }
   }
 
@@ -113,6 +179,11 @@ export function getUnit(slug: string): UnitData {
 }
 
 export function getLessonsForUnit(slug: string): LessonData[] {
+  const hit = cachedLessonsByUnit.get(slug);
+  if (hit) {
+    return hit;
+  }
+
   const root = resolveCourseRoot();
   const levelDirs = fs.readdirSync(root, { withFileTypes: true });
 
@@ -126,41 +197,32 @@ export function getLessonsForUnit(slug: string): LessonData[] {
       .filter((file) => file.endsWith(".json"))
       .sort();
 
-    return files
+    const parsed = files
       .map((file) => lessonSchema.parse(readJson(path.join(lessonsDir, file))))
       .sort((a, b) => a.order - b.order);
+
+    cachedLessonsByUnit.set(slug, parsed);
+    return parsed;
   }
 
   throw new Error(`Lessons directory for unit "${slug}" not found`);
 }
 
 export function getLesson(id: string): LessonData {
-  const root = resolveCourseRoot();
-  const levelDirs = fs.readdirSync(root, { withFileTypes: true });
-
-  for (const levelDir of levelDirs) {
-    if (!levelDir.isDirectory()) continue;
-    const levelPath = path.join(root, levelDir.name);
-    const unitDirs = fs.readdirSync(levelPath, { withFileTypes: true });
-
-    for (const unitDir of unitDirs) {
-      if (!unitDir.isDirectory()) continue;
-      const lessonsDir = path.join(levelPath, unitDir.name, "lessons");
-      if (!fs.existsSync(lessonsDir)) continue;
-
-      for (const file of fs.readdirSync(lessonsDir)) {
-        if (!file.endsWith(".json")) continue;
-        const lesson = lessonSchema.parse(
-          readJson(path.join(lessonsDir, file))
-        );
-        if (lesson.id === id) {
-          return lesson;
-        }
-      }
+  if (!cachedLessonById) {
+    const all = getAllLessons();
+    const map = new Map<string, LessonData>();
+    for (const lesson of all) {
+      map.set(lesson.id, lesson);
     }
+    cachedLessonById = map;
   }
 
-  throw new Error(`Lesson "${id}" not found`);
+  const lesson = cachedLessonById.get(id);
+  if (!lesson) {
+    throw new Error(`Lesson "${id}" not found`);
+  }
+  return lesson;
 }
 
 export interface ExerciseCatalogEntry {
@@ -181,17 +243,29 @@ export interface UnitWithLessons {
 }
 
 export function getUnitsForLevel(code: CefrLevel): UnitWithLessons[] {
+  const hit = cachedUnitsForLevel.get(code);
+  if (hit) {
+    return hit;
+  }
+
   const level = getLevel(code);
-  return level.units
+  const res = level.units
     .slice()
     .sort((a, b) => a.order - b.order)
     .map((u) => ({
       unit: getUnit(u.slug),
       lessons: getLessonsForUnit(u.slug),
     }));
+
+  cachedUnitsForLevel.set(code, res);
+  return res;
 }
 
 export function getAllLessons(): LessonData[] {
+  if (cachedAllLessons) {
+    return cachedAllLessons;
+  }
+
   const root = resolveCourseRoot();
   const levelDirs = fs.readdirSync(root, { withFileTypes: true });
   const lessons: LessonData[] = [];
@@ -213,10 +287,15 @@ export function getAllLessons(): LessonData[] {
     }
   }
 
+  cachedAllLessons = lessons;
   return lessons;
 }
 
 export function getSrsCatalog(): SrsCatalog {
+  if (cachedSrsCatalog) {
+    return cachedSrsCatalog;
+  }
+
   const lessons = getAllLessons();
   const readings = getAllReadings();
   const vocabById: Record<string, VocabItem> = {};
@@ -262,7 +341,8 @@ export function getSrsCatalog(): SrsCatalog {
     }
   }
 
-  return { vocabById, phrasesById, exercisesById };
+  cachedSrsCatalog = { vocabById, phrasesById, exercisesById };
+  return cachedSrsCatalog;
 }
 
 function readPracticeCollection<T>(
@@ -288,7 +368,10 @@ function readPracticeCollection<T>(
 }
 
 export function getAllReadings(): ReadingData[] {
-  return readPracticeCollection("readings", readingSchema);
+  if (!cachedReadings) {
+    cachedReadings = readPracticeCollection("readings", readingSchema);
+  }
+  return cachedReadings;
 }
 
 export function getReading(id: string): ReadingData {
@@ -300,7 +383,10 @@ export function getReading(id: string): ReadingData {
 }
 
 export function getAllDialogues(): DialogueData[] {
-  return readPracticeCollection("dialogues", dialogueSchema);
+  if (!cachedDialogues) {
+    cachedDialogues = readPracticeCollection("dialogues", dialogueSchema);
+  }
+  return cachedDialogues;
 }
 
 export function getDialogue(id: string): DialogueData {
@@ -312,7 +398,10 @@ export function getDialogue(id: string): DialogueData {
 }
 
 export function getAllPronDrills(): PronDrillData[] {
-  return readPracticeCollection("pron-drills", pronDrillSchema);
+  if (!cachedPronDrills) {
+    cachedPronDrills = readPracticeCollection("pron-drills", pronDrillSchema);
+  }
+  return cachedPronDrills;
 }
 
 export function getPronDrill(id: string): PronDrillData {
@@ -324,13 +413,22 @@ export function getPronDrill(id: string): PronDrillData {
 }
 
 export function getAllFalseFriends(): FalseFriendData[] {
+  if (cachedFalseFriends) {
+    return cachedFalseFriends;
+  }
+
   const root = resolveCourseRoot();
   const levelDirs = fs.readdirSync(root, { withFileTypes: true });
   const results: FalseFriendData[] = [];
 
   for (const levelDir of levelDirs) {
     if (!levelDir.isDirectory()) continue;
-    const filePath = path.join(root, levelDir.name, "practice", "false-friends.json");
+    const filePath = path.join(
+      root,
+      levelDir.name,
+      "practice",
+      "false-friends.json"
+    );
     if (!fs.existsSync(filePath)) continue;
     const raw = readJson(filePath);
     if (Array.isArray(raw)) {
@@ -340,6 +438,7 @@ export function getAllFalseFriends(): FalseFriendData[] {
     }
   }
 
+  cachedFalseFriends = results;
   return results;
 }
 
@@ -350,11 +449,17 @@ export interface GrammarTopicEntry {
 }
 
 export function getAllGrammarTopics(): GrammarTopicEntry[] {
+  if (cachedGrammarTopics) {
+    return cachedGrammarTopics;
+  }
+
   const course = getCourse();
   const topics: GrammarTopicEntry[] = [];
 
   for (const level of course.levels) {
-    for (const unitSummary of level.units.slice().sort((a, b) => a.order - b.order)) {
+    for (const unitSummary of level.units
+      .slice()
+      .sort((a, b) => a.order - b.order)) {
       const lessons = getLessonsForUnit(unitSummary.slug);
       for (const lesson of lessons) {
         if (lesson.grammarTopic) {
@@ -368,11 +473,18 @@ export function getAllGrammarTopics(): GrammarTopicEntry[] {
     }
   }
 
+  cachedGrammarTopics = topics;
   return topics;
 }
 
 export function getAllWritingPrompts(): WritingPromptData[] {
-  return readPracticeCollection("writing", writingPromptSchema);
+  if (!cachedWritingPrompts) {
+    cachedWritingPrompts = readPracticeCollection(
+      "writing",
+      writingPromptSchema
+    );
+  }
+  return cachedWritingPrompts;
 }
 
 export function getWritingPrompt(id: string): WritingPromptData {
@@ -384,7 +496,13 @@ export function getWritingPrompt(id: string): WritingPromptData {
 }
 
 export function getAllSpeakingScenarios(): SpeakingScenarioData[] {
-  return readPracticeCollection("speaking", speakingScenarioSchema);
+  if (!cachedSpeakingScenarios) {
+    cachedSpeakingScenarios = readPracticeCollection(
+      "speaking",
+      speakingScenarioSchema
+    );
+  }
+  return cachedSpeakingScenarios;
 }
 
 export function getSpeakingScenario(id: string): SpeakingScenarioData {
@@ -396,17 +514,26 @@ export function getSpeakingScenario(id: string): SpeakingScenarioData {
 }
 
 export function getPlacementTest(): PlacementTestData {
+  if (cachedPlacementTest) {
+    return cachedPlacementTest;
+  }
+
   const root = resolveCourseRoot();
   const filePath = path.join(root, "A1", "practice", "placement-test.json");
   if (!fs.existsSync(filePath)) {
     throw new Error(`Placement test not found at ${filePath}`);
   }
-  return placementTestSchema.parse(readJson(filePath));
+  cachedPlacementTest = placementTestSchema.parse(readJson(filePath));
+  return cachedPlacementTest;
 }
 
 const CEFR_SEQUENCE: CefrLevel[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
 export function getAllFinalExams(): FinalExamData[] {
+  if (cachedFinalExams) {
+    return cachedFinalExams;
+  }
+
   const root = resolveCourseRoot();
   const exams: FinalExamData[] = [];
 
@@ -416,6 +543,7 @@ export function getAllFinalExams(): FinalExamData[] {
     exams.push(finalExamSchema.parse(readJson(filePath)));
   }
 
+  cachedFinalExams = exams;
   return exams;
 }
 

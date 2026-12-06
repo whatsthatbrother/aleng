@@ -148,7 +148,6 @@ export function PronunciationLab({
           id: drill.id,
           kind: "pron",
           score,
-          xp: drill.xp,
           phonemeScores: { [drill.phoneme]: scorePercent },
         });
         setCompletedResult({

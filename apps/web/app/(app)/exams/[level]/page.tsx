@@ -92,9 +92,22 @@ export default async function FinalExamLevelPage({
     }
   }
 
+  const sanitizedExam = {
+    ...exam,
+    questions: exam.questions.map(
+      ({ correctIndex: _c, explanationSq: _e, ...rest }) => rest
+    ),
+    writingTask: {
+      titleSq: exam.writingTask.titleSq,
+      promptSq: exam.writingTask.promptSq,
+      minWords: exam.writingTask.minWords,
+      requiredKeywords: exam.writingTask.requiredKeywords,
+    },
+  };
+
   return (
     <FinalExamRunner
-      exam={exam}
+      exam={sanitizedExam}
       isAuthenticated={isAuthenticated}
       displayName={displayName}
       initialAccent={initialAccent}

@@ -51,7 +51,7 @@ export function AiTutorPanel({
       ? "AI Tutor · Gemini"
       : feedback.provider === "openai"
         ? "AI Tutor · OpenAI"
-        : "AI Tutor · Lokal";
+        : "Analizë lokale (pa AI)";
 
   return (
     <Card className="border-indigo-500/40 bg-gradient-to-br from-indigo-50/60 via-card to-card dark:from-indigo-950/30">

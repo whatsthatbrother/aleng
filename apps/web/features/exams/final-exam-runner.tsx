@@ -28,7 +28,6 @@ import type { FinalExamData } from "@aleng/content";
 import {
   evaluateWritingSubmission,
   getNextCefrLevel,
-  scoreFinalExam,
   type FinalExamResult,
   type FinalExamSkill,
   type WritingEvalResult,
@@ -40,7 +39,10 @@ import {
   type AccentPref,
 } from "@/lib/progress/guest-store";
 import { speakEnglish } from "@/lib/speech/tts";
-import { submitFinalExamAction } from "@/features/practice/actions";
+import {
+  submitFinalExamAction,
+  type ExamReviewItem,
+} from "@/features/practice/actions";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
@@ -53,6 +55,19 @@ import {
 import { Progress } from "@/components/ui/progress";
 import { cn } from "@/lib/utils";
 
+export type ClientFinalExamQuestion = Omit<
+  FinalExamData["questions"][number],
+  "correctIndex" | "explanationSq"
+>;
+
+export type ClientFinalExamData = Omit<
+  FinalExamData,
+  "questions" | "writingTask"
+> & {
+  questions: ClientFinalExamQuestion[];
+  writingTask: Omit<FinalExamData["writingTask"], "modelAnswerEn">;
+};
+
 export interface PreviousExamSnapshot {
   bestScore: number;
   passed: boolean;
@@ -62,7 +77,7 @@ export interface PreviousExamSnapshot {
 }
 
 interface FinalExamRunnerProps {
-  exam: FinalExamData;
+  exam: ClientFinalExamData;
   isAuthenticated: boolean;
   displayName: string;
   initialAccent?: AccentPref;
@@ -193,6 +208,8 @@ export function FinalExamRunner({
     savedToCloud: boolean;
     issuedDateIso: string;
     isPreviewOnly: boolean;
+    reviewItems?: ExamReviewItem[];
+    modelAnswerEn?: string;
   } | null>(null);
 
   useEffect(() => {
@@ -298,57 +315,46 @@ export function FinalExamRunner({
     setIsSaving(true);
 
     try {
-      const writingEval = evaluateWritingSubmission({
-        text: writingText,
-        minWords: exam.writingTask.minWords,
-        requiredKeywords: exam.writingTask.requiredKeywords.map((k) => k.word),
-      });
+      const stringSelectedOptions: Record<string, number> = {};
+      for (const [k, v] of Object.entries(selectedOptions)) {
+        stringSelectedOptions[String(k)] = v;
+      }
 
-      const objectiveAnswers = exam.questions.map((q, idx) => ({
-        skill: q.skill,
-        correct: selectedOptions[idx] === q.correctIndex,
-      }));
-
-      const scored = scoreFinalExam({
-        cefr: exam.cefr,
-        passingScore: exam.passingScore,
-        objectiveAnswers,
-        writingScore: writingEval.score,
+      const res = await submitFinalExamAction({
+        testId: exam.id,
+        selectedOptions: stringSelectedOptions,
+        writingText,
       });
 
       if (isAuthenticated) {
-        const res = await submitFinalExamAction({
-          testId: exam.id,
-          cefr: exam.cefr,
-          overallScore: scored.overallScore,
-          perSkillScores: scored.perSkillScores,
-          passed: scored.passed,
-          xp: exam.xp,
-        });
         setOutcome({
-          result: scored,
-          writingEval,
+          result: res.result,
+          writingEval: res.writingEval,
           xpEarned: res.xpEarned,
           savedToCloud: res.savedToCloud,
           issuedDateIso: todayIso,
           isPreviewOnly: false,
+          reviewItems: res.reviewItems,
+          modelAnswerEn: res.modelAnswerEn,
         });
       } else {
-        const res = recordGuestExamResult({
+        const guestRes = recordGuestExamResult({
           testId: exam.id,
           cefr: exam.cefr,
-          overallScore: scored.overallScore,
-          passed: scored.passed,
-          perSkillScores: scored.perSkillScores,
+          overallScore: res.result.overallScore,
+          passed: res.result.passed,
+          perSkillScores: res.result.perSkillScores,
           xp: exam.xp,
         });
         setOutcome({
-          result: scored,
-          writingEval,
-          xpEarned: res.xpEarned,
+          result: res.result,
+          writingEval: res.writingEval,
+          xpEarned: guestRes.xpEarned,
           savedToCloud: false,
           issuedDateIso: todayIso,
           isPreviewOnly: false,
+          reviewItems: res.reviewItems,
+          modelAnswerEn: res.modelAnswerEn,
         });
       }
       setPhase("results");
@@ -896,9 +902,9 @@ export function FinalExamRunner({
                   )}
                 </button>
 
-                {showModelAnswer && (
+                {showModelAnswer && outcome.modelAnswerEn && (
                   <div className="rounded-xl border border-border/70 bg-muted/40 p-3 text-xs leading-relaxed">
-                    {exam.writingTask.modelAnswerEn}
+                    {outcome.modelAnswerEn}
                   </div>
                 )}
               </CardContent>
@@ -928,8 +934,9 @@ export function FinalExamRunner({
               {showQuestionReview && (
                 <CardContent className="space-y-2.5 pt-0">
                   {exam.questions.map((q, idx) => {
-                    const picked = selectedOptions[idx];
-                    const ok = picked === q.correctIndex;
+                    const rev = outcome.reviewItems?.[idx];
+                    const picked = rev?.pickedIndex ?? selectedOptions[idx];
+                    const ok = rev?.correct ?? false;
                     return (
                       <div
                         key={q.id}
@@ -955,12 +962,16 @@ export function FinalExamRunner({
                             Zgjedhja jote: {q.options[picked]}
                           </p>
                         )}
-                        <p className="font-semibold text-emerald-800 dark:text-emerald-300">
-                          E saktë: {q.options[q.correctIndex]}
-                        </p>
-                        <p className="text-muted-foreground">
-                          {q.explanationSq}
-                        </p>
+                        {rev && (
+                          <>
+                            <p className="font-semibold text-emerald-800 dark:text-emerald-300">
+                              E saktë: {q.options[rev.correctIndex]}
+                            </p>
+                            <p className="text-muted-foreground">
+                              {rev.explanationSq}
+                            </p>
+                          </>
+                        )}
                       </div>
                     );
                   })}

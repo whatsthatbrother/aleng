@@ -214,41 +214,18 @@ export async function saveOnboardingAction(
     redirect("/login");
   }
 
-  const { error: profileError } = await supabase.from("profiles").upsert(
-    {
-      user_id: userId,
-      display_name: parsed.data.displayName,
-      native_dialect: parsed.data.nativeDialect,
-      goal: parsed.data.goal,
-      accent_pref: parsed.data.accentPref,
-      daily_goal_xp: parsed.data.dailyGoalXp,
-    },
-    { onConflict: "user_id" }
-  );
+  const { error: onboardingError } = await supabase.rpc("init_user_onboarding", {
+    p_display_name: parsed.data.displayName,
+    p_native_dialect: parsed.data.nativeDialect,
+    p_goal: parsed.data.goal,
+    p_accent_pref: parsed.data.accentPref,
+    p_daily_goal_xp: parsed.data.dailyGoalXp,
+  });
 
-  if (profileError) {
-    return { error: `Gabim gjatë ruajtjes së profilit: ${profileError.message}` };
+  if (onboardingError) {
+    console.error("saveOnboardingAction failed:", onboardingError);
+    return { error: "Gabim gjatë ruajtjes së profilit. Provo sërish." };
   }
-
-  await supabase.from("streaks").upsert(
-    {
-      user_id: userId,
-      current: 0,
-      longest: 0,
-      freezes: 0,
-    },
-    { onConflict: "user_id", ignoreDuplicates: true }
-  );
-
-  await supabase.from("user_unit_progress").upsert(
-    {
-      user_id: userId,
-      unit_id: "a1-u01-hello",
-      status: "active",
-      crowns: 0,
-    },
-    { onConflict: "user_id,unit_id", ignoreDuplicates: true }
-  );
 
   redirect("/learn");
 }
@@ -290,7 +267,8 @@ export async function updateProfilePrefsAction(
     .eq("user_id", userId);
 
   if (error) {
-    return { error: `Nuk u ruajt: ${error.message}` };
+    console.error("updateProfilePrefsAction failed:", error);
+    return { error: "Nuk u arrit të ruheshin preferencat. Provo sërish." };
   }
 
   revalidatePath("/profile");

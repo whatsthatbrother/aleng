@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { reviewCard, updateStreak, type Grade } from "@aleng/core";
+import { reviewCard, type Grade } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import type { SrsCardRecord } from "./types";
 
@@ -14,52 +14,6 @@ const submitReviewSchema = z.object({
 const resolveMistakeSchema = z.object({
   exerciseId: z.string().min(1),
 });
-
-function getTodayUtcDate(): string {
-  return new Date().toISOString().slice(0, 10);
-}
-
-async function bumpStreakAndXp(
-  supabase: NonNullable<Awaited<ReturnType<typeof createServerSupabaseClient>>>,
-  userId: string,
-  xpAmount: number,
-  source: string
-): Promise<number> {
-  await supabase.from("xp_events").insert({
-    user_id: userId,
-    source,
-    amount: xpAmount,
-  });
-
-  const { data: streakRow } = await supabase
-    .from("streaks")
-    .select("current, longest, last_active_date, freezes")
-    .eq("user_id", userId)
-    .maybeSingle();
-
-  const nextStreak = updateStreak(
-    {
-      current: streakRow?.current ?? 0,
-      longest: streakRow?.longest ?? 0,
-      lastActiveDate: streakRow?.last_active_date ?? null,
-      freezes: streakRow?.freezes ?? 0,
-    },
-    getTodayUtcDate()
-  );
-
-  await supabase.from("streaks").upsert(
-    {
-      user_id: userId,
-      current: nextStreak.current,
-      longest: nextStreak.longest,
-      last_active_date: nextStreak.lastActiveDate,
-      freezes: nextStreak.freezes,
-    },
-    { onConflict: "user_id" }
-  );
-
-  return nextStreak.current;
-}
 
 export async function submitSrsReviewAction(rawInput: {
   cardId: string;
@@ -94,6 +48,7 @@ export async function submitSrsReviewAction(rawInput: {
   }
 
   const now = new Date();
+  const isDue = new Date(row.due).getTime() <= now.getTime();
   const elapsedDays = row.last_review
     ? Math.max(
         0,
@@ -139,10 +94,11 @@ export async function submitSrsReviewAction(rawInput: {
     .eq("user_id", userId);
 
   if (updateError) {
-    throw new Error(`Gabim gjatë ruajtjes: ${updateError.message}`);
+    console.error("srs_cards update failed:", updateError);
+    throw new Error("Nuk u arrit të ruhej përsëritja.");
   }
 
-  await supabase.from("srs_review_logs").insert({
+  const { error: logError } = await supabase.from("srs_review_logs").insert({
     card_id: input.cardId,
     rating: input.rating,
     reviewed_at: nowIso,
@@ -150,13 +106,28 @@ export async function submitSrsReviewAction(rawInput: {
     scheduled_days: card.scheduled_days,
   });
 
-  const xpEarned = 2;
-  const streakCurrent = await bumpStreakAndXp(
-    supabase,
-    userId,
-    xpEarned,
-    "srs_review"
+  if (logError) {
+    console.error("srs_review_logs insert failed:", logError);
+  }
+
+  const { data: xpRpc, error: xpError } = await supabase.rpc(
+    "record_srs_review_xp",
+    {
+      p_award_xp: isDue,
+    }
   );
+
+  if (xpError) {
+    console.error("record_srs_review_xp RPC failed:", xpError);
+    throw new Error("Nuk u arrit të përditësoheshin pikët e përsëritjes.");
+  }
+
+  const payload = (xpRpc ?? {}) as {
+    xp_earned?: number;
+    streak_current?: number;
+  };
+  const xpEarned = payload.xp_earned ?? (isDue ? 2 : 0);
+  const streakCurrent = payload.streak_current ?? 0;
 
   revalidatePath("/review");
   revalidatePath("/learn");
@@ -202,24 +173,29 @@ export async function resolveMistakeAction(rawInput: {
     throw new Error("Duhet të jesh i kyçur.");
   }
 
-  await supabase
-    .from("mistakes")
-    .update({ resolved: true })
-    .eq("user_id", userId)
-    .eq("exercise_id", input.exerciseId)
-    .eq("resolved", false);
-
-  const xpEarned = 3;
-  const streakCurrent = await bumpStreakAndXp(
-    supabase,
-    userId,
-    xpEarned,
-    "mistake_resolved"
+  const { data: resData, error: resError } = await supabase.rpc(
+    "resolve_mistake_and_award",
+    {
+      p_exercise_id: input.exerciseId,
+    }
   );
+
+  if (resError) {
+    console.error("resolve_mistake_and_award RPC failed:", resError);
+    throw new Error("Nuk u arrit të mbyllej gabimi.");
+  }
+
+  const payload = (resData ?? {}) as {
+    xp_earned?: number;
+    streak_current?: number;
+  };
 
   revalidatePath("/review");
   revalidatePath("/learn");
   revalidatePath("/profile");
 
-  return { xpEarned, streakCurrent };
+  return {
+    xpEarned: payload.xp_earned ?? 0,
+    streakCurrent: payload.streak_current ?? 0,
+  };
 }

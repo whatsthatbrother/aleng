@@ -123,13 +123,10 @@ export function WritingLab({
         const res = await submitWritingAction({
           promptId: prompt.id,
           text,
-          score: evaluation.score,
-          feedback: evaluation,
-          xp: prompt.xp,
         });
         setCompletedResult({
           xpEarned: res.xpEarned,
-          scorePercent,
+          scorePercent: res.scorePercent,
           savedToCloud: res.savedToCloud,
         });
       } else {
