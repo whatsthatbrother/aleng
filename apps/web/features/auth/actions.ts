@@ -178,6 +178,33 @@ export async function signInWithMagicLinkAction(
   };
 }
 
+export async function signInWithGoogleAction(
+  _prev: AuthActionState
+): Promise<AuthActionState> {
+  const supabase = await createServerSupabaseClient();
+  if (!supabase) {
+    return { error: "Supabase nuk është konfiguruar ende në mjedis." };
+  }
+
+  const baseUrl = await getAppBaseUrl();
+  const { data, error } = await supabase.auth.signInWithOAuth({
+    provider: "google",
+    options: {
+      redirectTo: `${baseUrl}/auth/callback?next=/learn`,
+    },
+  });
+
+  if (error || !data.url) {
+    return {
+      error: translateAuthError(
+        error?.message ?? "Nuk u arrit lidhja me Google."
+      ),
+    };
+  }
+
+  redirect(data.url);
+}
+
 export async function signOutAction(): Promise<void> {
   const supabase = await createServerSupabaseClient();
   if (supabase) {

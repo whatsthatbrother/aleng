@@ -157,10 +157,11 @@ export async function completePracticeAction(
 
 const saveGlossarySchema = z.object({
   itemId: z.string().min(1),
+  itemType: z.enum(["vocab", "phrase"]).default("vocab"),
 });
 
 export async function saveGlossaryWordToSrsAction(
-  raw: z.infer<typeof saveGlossarySchema>
+  raw: z.input<typeof saveGlossarySchema>
 ): Promise<{ saved: boolean }> {
   const input = saveGlossarySchema.parse(raw);
 
@@ -173,7 +174,7 @@ export async function saveGlossaryWordToSrsAction(
   const { error } = await supabase.from("srs_cards").upsert(
     {
       user_id: userId,
-      item_type: "vocab",
+      item_type: input.itemType,
       item_id: input.itemId,
       due: empty.due.toISOString(),
       stability: empty.stability,

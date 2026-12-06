@@ -480,12 +480,13 @@ export function recordGuestPracticeCompletion(input: {
   return { xpEarned, streakCurrent: nextStreak.current };
 }
 
-export function addGuestSrsVocabItem(
+export function addGuestSrsItem(
+  itemType: "vocab" | "phrase",
   itemId: string,
   now: Date = new Date()
 ): { added: boolean } {
   const current = getGuestState();
-  const cardKey = makeSrsCardKey("vocab", itemId);
+  const cardKey = makeSrsCardKey(itemType, itemId);
   if (current.srsCards[cardKey]) {
     return { added: false };
   }
@@ -495,11 +496,18 @@ export function addGuestSrsVocabItem(
     srsItemIds: Array.from(new Set([...current.srsItemIds, itemId])),
     srsCards: {
       ...current.srsCards,
-      [cardKey]: createGuestSrsCard("vocab", itemId, now),
+      [cardKey]: createGuestSrsCard(itemType, itemId, now),
     },
   });
 
   return { added: true };
+}
+
+export function addGuestSrsVocabItem(
+  itemId: string,
+  now: Date = new Date()
+): { added: boolean } {
+  return addGuestSrsItem("vocab", itemId, now);
 }
 
 export function recordGuestPlacementResult(input: {

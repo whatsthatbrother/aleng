@@ -6,10 +6,11 @@ import { createServerSupabaseClient } from "@/lib/supabase/server";
 const DAILY_TUTOR_LIMIT = 30;
 
 const tutorRequestSchema = z.object({
-  mode: z.enum(["writing", "speaking"]),
+  mode: z.enum(["writing", "speaking", "explain_mistake"]),
   cefr: z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]),
   promptSq: z.string().min(1).max(2000),
   userText: z.string().min(1).max(4000),
+  expectedEn: z.string().max(2000).optional(),
   contextEn: z.string().max(2000).optional(),
 });
 
@@ -42,6 +43,21 @@ function sanitizeLearnerText(text: string): string {
 }
 
 function buildUserEvaluationPrompt(input: z.infer<typeof tutorRequestSchema>) {
+  if (input.mode === "explain_mistake") {
+    return [
+      `Mode: explain_mistake | Target CEFR: ${input.cefr}`,
+      `Exercise prompt (Albanian): ${input.promptSq}`,
+      input.expectedEn ? `Expected answer: ${input.expectedEn}` : "",
+      input.contextEn ? `Exercise context / rule: ${input.contextEn}` : "",
+      "<learner_response>",
+      sanitizeLearnerText(input.userText),
+      "</learner_response>",
+      "Explain clearly in Albanian why the learner's response is incorrect compared to the expected answer, and give a short memory tip.",
+    ]
+      .filter(Boolean)
+      .join("\n");
+  }
+
   return [
     `Mode: ${input.mode} | Target CEFR: ${input.cefr}`,
     `Task prompt (Albanian): ${input.promptSq}`,
@@ -57,7 +73,7 @@ function buildUserEvaluationPrompt(input: z.infer<typeof tutorRequestSchema>) {
 function buildLocalTutorReply(input: z.infer<typeof tutorRequestSchema>) {
   const evalRes = evaluateWritingSubmission({
     text: input.userText,
-    minWords: input.mode === "writing" ? 20 : 4,
+    minWords: input.mode === "writing" ? 20 : input.mode === "explain_mistake" ? 1 : 4,
     requiredKeywords: [],
   });
 
@@ -69,6 +85,27 @@ function buildLocalTutorReply(input: z.infer<typeof tutorRequestSchema>) {
   const correctedEn = /[.!?]$/.test(normalizedSentence)
     ? normalizedSentence
     : `${normalizedSentence}.`;
+
+  if (input.mode === "explain_mistake") {
+    const targetEn = input.expectedEn?.trim() || correctedEn;
+    const mistakeTips: string[] = [];
+    for (const issue of evalRes.issues) {
+      mistakeTips.push(issue.suggestionSq);
+    }
+    if (input.contextEn?.trim()) {
+      mistakeTips.push(input.contextEn.trim());
+    }
+    mistakeTips.push(
+      `Krahaso "${normalizedSentence}" me formën e pritur "${targetEn}". Kushtoji vëmendje rendit të fjalëve, nyjave (a/an/the) dhe kohës së foljes.`
+    );
+    return {
+      provider: "local" as TutorProvider,
+      praiseSq: `Përpjekje e mirë! Ja pse "${targetEn}" është forma e duhur në këtë rast:`,
+      correctedEn: targetEn,
+      naturalUpgradeEn: targetEn,
+      tipsSq: Array.from(new Set(mistakeTips)).slice(0, 3),
+    };
+  }
 
   const tipsSq: string[] = [];
   for (const issue of evalRes.issues) {

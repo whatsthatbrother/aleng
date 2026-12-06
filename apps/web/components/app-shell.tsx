@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
+  BookMarked,
   Flame,
   LogIn,
   LogOut,
@@ -33,6 +34,7 @@ const navItems = [
   { href: "/learn", label: "Mëso", icon: Map },
   { href: "/review", label: "Përsërit", icon: RotateCcw },
   { href: "/practice", label: "Praktiko", icon: Mic },
+  { href: "/library", label: "Biblioteka", icon: BookMarked },
   { href: "/profile", label: "Profili", icon: User },
 ] as const;
 
@@ -228,7 +230,7 @@ export function AppShell({
         aria-label="Navigimi në mobile"
         className="fixed inset-x-0 bottom-0 z-30 border-t border-border/70 bg-background/95 backdrop-blur-md md:hidden print:hidden"
       >
-        <div className="grid grid-cols-4 h-16">
+        <div className="grid grid-cols-5 h-16">
           {navItems.map((item) => {
             const Icon = item.icon;
             const active =

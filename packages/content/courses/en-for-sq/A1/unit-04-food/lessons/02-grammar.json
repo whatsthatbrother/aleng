@@ -6,6 +6,94 @@
   "titleSq": "Nyjat a / an dhe emrat e panumërueshëm",
   "estMinutes": 5,
   "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "a / an për njëjës vs. some për të panumërueshmet",
+      "en": "a + bashkëtingëllore • an + tingull zanor • some + ushqim i panumërueshëm / shumës",
+      "noteSq": "Lëngjet dhe lëndët (water, coffee, milk, bread, sugar, rice) NUK marrin 'a/an' dhe NUK marrin '-s' në shumës."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Emrat e numërueshëm dhe të panumërueshëm",
+      "headers": [
+        "Kategoria",
+        "Shembuj",
+        "Si porositet",
+        "Gabim tipik"
+      ],
+      "rows": [
+        [
+          "Numërueshëm (bashkëtingëllore)",
+          "sandwich, coffee cup, menu",
+          "a sandwich",
+          "sandwich (pa nyjë)"
+        ],
+        [
+          "Numërueshëm (zanore)",
+          "apple, orange, egg",
+          "an apple, an egg",
+          "a apple"
+        ],
+        [
+          "Të panumërueshëm",
+          "water, bread, milk, sugar",
+          "some water / a bottle of water",
+          "a bread / two waters"
+        ],
+        [
+          "Shumës",
+          "apples, menus, glasses",
+          "some apples, two menus",
+          "some apple"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "I would like a sandwich and some water, please.",
+          "sq": "Do të doja një sanduiç dhe pak ujë, ju lutem.",
+          "tokens": [
+            "I",
+            "would",
+            "like",
+            "a",
+            "sandwich",
+            "and",
+            "some",
+            "water",
+            "please"
+          ]
+        },
+        {
+          "en": "Can I have an apple and two cups of coffee?",
+          "sq": "A mund të marr një mollë dhe dy filxhanë kafe?",
+          "tokens": [
+            "Can",
+            "I",
+            "have",
+            "an",
+            "apple",
+            "and",
+            "two",
+            "cups",
+            "of",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "I want a bread and two waters. / Give me a apple.",
+      "right": "I would like some bread and two bottles of water. / Give me an apple.",
+      "whySq": "Përdor 'some' ose një njësi matëse (a slice of bread, a bottle of water) për lëngjet e drithërat, dhe 'an' para zanores."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-a1-u04-articles-uncountable",
     "slug": "a-an-some-uncountable",

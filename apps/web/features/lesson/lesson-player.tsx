@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
-import { CheckCircle2, RotateCcw, X, XCircle } from "lucide-react";
+import { Bot, CheckCircle2, RotateCcw, Sparkles, X, XCircle } from "lucide-react";
 import type { CefrLevel, Exercise, LessonData } from "@aleng/content";
 import {
   DEFAULT_UNIT_UNLOCK_SCORE,
@@ -17,6 +17,10 @@ import {
   type AccentPref,
 } from "@/lib/progress/guest-store";
 import { completeLessonAction } from "./actions";
+import {
+  requestAiTutorFeedback,
+  type AiTutorFeedback,
+} from "@/features/practice/ai-tutor-panel";
 import { getErrorTagLabel } from "./error-tag-labels";
 import { IntroDeck } from "./intro-deck";
 import { LessonSummary } from "./lesson-summary";
@@ -91,6 +95,25 @@ function formatExpectedAnswer(exercise: Exercise, expected: unknown): string {
   return String(expected ?? "");
 }
 
+function formatUserAnswerText(exercise: Exercise, answer: unknown): string {
+  if (
+    (exercise.kind === "multiple_choice" ||
+      exercise.kind === "listen_select") &&
+    typeof answer === "number"
+  ) {
+    return exercise.options[answer] ?? String(answer);
+  }
+  if (Array.isArray(answer)) {
+    return answer.join(" ");
+  }
+  if (answer && typeof answer === "object") {
+    return Object.entries(answer as Record<string, string>)
+      .map(([k, v]) => `${k} = ${v}`)
+      .join(" • ");
+  }
+  return String(answer ?? "");
+}
+
 export function LessonPlayer({
   lesson,
   levelCode = "A1",
@@ -127,6 +150,9 @@ export function LessonPlayer({
   const [mistakes, setMistakes] = useState<RecordedMistake[]>([]);
   const [answersById, setAnswersById] = useState<Record<string, unknown>>({});
   const [isSaving, setIsSaving] = useState(false);
+  const [aiExplain, setAiExplain] = useState<AiTutorFeedback | null>(null);
+  const [aiExplainError, setAiExplainError] = useState<string | null>(null);
+  const [isAiExplainLoading, setIsAiExplainLoading] = useState(false);
   const [summaryData, setSummaryData] = useState<{
     accuracyPercent: number;
     xpEarned: number;
@@ -197,6 +223,33 @@ export function LessonPlayer({
     }
   };
 
+  const handleExplainMistake = async () => {
+    if (!gradeResult || gradeResult.correct || isAiExplainLoading) return;
+    setIsAiExplainLoading(true);
+    setAiExplainError(null);
+    const promptSq =
+      "promptSq" in currentExercise && typeof currentExercise.promptSq === "string"
+        ? currentExercise.promptSq
+        : lesson.titleSq;
+    const expectedEn = formatExpectedAnswer(currentExercise, gradeResult.expected);
+    const userText =
+      formatUserAnswerText(currentExercise, userAnswer) || "(bosh)";
+    const res = await requestAiTutorFeedback({
+      mode: "explain_mistake",
+      cefr: levelCode,
+      promptSq,
+      userText,
+      expectedEn,
+      contextEn: gradeResult.explanationSq,
+    });
+    if ("error" in res) {
+      setAiExplainError(res.error);
+    } else {
+      setAiExplain(res);
+    }
+    setIsAiExplainLoading(false);
+  };
+
   const handleContinue = async () => {
     if (!gradeResult) return;
 
@@ -204,6 +257,9 @@ export function LessonPlayer({
       setExIndex((i) => i + 1);
       setUserAnswer(null);
       setGradeResult(null);
+      setAiExplain(null);
+      setAiExplainError(null);
+      setIsAiExplainLoading(false);
       return;
     }
 
@@ -276,6 +332,9 @@ export function LessonPlayer({
     setExIndex(0);
     setUserAnswer(null);
     setGradeResult(null);
+    setAiExplain(null);
+    setAiExplainError(null);
+    setIsAiExplainLoading(false);
     setCorrectCount(0);
     setMistakes([]);
     setAnswersById({});
@@ -511,6 +570,63 @@ export function LessonPlayer({
                             ))}
                           </div>
                         )}
+
+                      {!gradeResult.correct && (
+                        <div className="pt-2 space-y-2">
+                          {isAuthenticated ? (
+                            !aiExplain && (
+                              <Button
+                                type="button"
+                                variant="outline"
+                                size="sm"
+                                disabled={isAiExplainLoading}
+                                onClick={handleExplainMistake}
+                                className="h-8 gap-1.5 border-rose-500/40 bg-background/80 text-xs font-semibold hover:bg-background"
+                              >
+                                <Sparkles className="size-3.5 text-emerald-600 dark:text-emerald-400" />
+                                {isAiExplainLoading
+                                  ? "Duke pyetur AI Tutor..."
+                                  : "Pse gabova? (AI)"}
+                              </Button>
+                            )
+                          ) : (
+                            <p className="text-[11px] text-muted-foreground">
+                              <Link
+                                href="/login"
+                                className="underline font-medium text-foreground"
+                              >
+                                Hyr me llogari
+                              </Link>{" "}
+                              për shpjegimin &ldquo;Pse gabova? (AI)&rdquo;.
+                            </p>
+                          )}
+
+                          {aiExplainError && (
+                            <p className="text-xs text-rose-700 dark:text-rose-300">
+                              {aiExplainError}
+                            </p>
+                          )}
+
+                          {aiExplain && (
+                            <div className="rounded-xl border border-emerald-500/35 bg-background/90 p-3 text-xs space-y-1.5">
+                              <div className="flex items-center gap-1.5 font-semibold text-emerald-700 dark:text-emerald-300">
+                                <Bot className="size-3.5" />
+                                Shpjegimi i AI Tutor
+                              </div>
+                              <p className="text-foreground/90">
+                                {aiExplain.praiseSq}
+                              </p>
+                              {aiExplain.tipsSq.length > 0 && (
+                                <ul className="list-disc pl-4 space-y-0.5 text-muted-foreground">
+                                  {aiExplain.tipsSq.map((tip, i) => (
+                                    <li key={i}>{tip}</li>
+                                  ))}
+                                </ul>
+                              )}
+                            </div>
+                          )}
+                        </div>
+                      )}
                     </div>
                   </div>
 

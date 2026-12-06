@@ -10,7 +10,10 @@ const nextConfig: NextConfig = {
   basePath,
   transpilePackages: ["@aleng/content", "@aleng/core", "@aleng/db"],
   outputFileTracingIncludes: {
-    "/**": ["../../packages/content/courses/en-for-sq/**/*"],
+    "/**": [
+      "../../packages/content/courses/en-for-sq/**/*",
+      "../../packages/content/library/**/*",
+    ],
   },
   turbopack: {
     rules: {

@@ -16,10 +16,11 @@ export interface AiTutorFeedback {
 }
 
 export async function requestAiTutorFeedback(input: {
-  mode: "writing" | "speaking";
+  mode: "writing" | "speaking" | "explain_mistake";
   cefr: string;
   promptSq: string;
   userText: string;
+  expectedEn?: string;
   contextEn?: string;
 }): Promise<AiTutorFeedback | { error: string }> {
   try {

@@ -8,9 +8,13 @@ import {
   type FalseFriendData,
   type FinalExamData,
   type GrammarTopic,
+  type IdiomEntry,
+  type IrregularVerbEntry,
   type LessonData,
   type LevelData,
+  type LibraryVocabEntry,
   type PhraseItem,
+  type PhrasalVerbEntry,
   type PlacementTestData,
   type PronDrillData,
   type ReadingData,
@@ -21,8 +25,12 @@ import {
   dialogueSchema,
   falseFriendSchema,
   finalExamSchema,
+  idiomEntrySchema,
+  irregularVerbEntrySchema,
   lessonSchema,
   levelSchema,
+  libraryVocabEntrySchema,
+  phrasalVerbEntrySchema,
   placementTestSchema,
   pronDrillSchema,
   readingSchema,
@@ -32,6 +40,7 @@ import {
 } from "./schemas";
 
 let cachedCourseRoot: string | null = null;
+let cachedLibraryRoot: string | null = null;
 let cachedCourse: CourseOverview | null = null;
 const cachedLevels = new Map<CefrLevel, LevelData>();
 const cachedUnits = new Map<string, UnitData>();
@@ -49,9 +58,14 @@ let cachedWritingPrompts: WritingPromptData[] | null = null;
 let cachedSpeakingScenarios: SpeakingScenarioData[] | null = null;
 let cachedPlacementTest: PlacementTestData | null = null;
 let cachedFinalExams: FinalExamData[] | null = null;
+let cachedLibraryVocab: LibraryVocabEntry[] | null = null;
+let cachedIrregularVerbs: IrregularVerbEntry[] | null = null;
+let cachedPhrasalVerbs: PhrasalVerbEntry[] | null = null;
+let cachedIdioms: IdiomEntry[] | null = null;
 
 export function clearContentCache(): void {
   cachedCourseRoot = null;
+  cachedLibraryRoot = null;
   cachedCourse = null;
   cachedLevels.clear();
   cachedUnits.clear();
@@ -69,6 +83,31 @@ export function clearContentCache(): void {
   cachedSpeakingScenarios = null;
   cachedPlacementTest = null;
   cachedFinalExams = null;
+  cachedLibraryVocab = null;
+  cachedIrregularVerbs = null;
+  cachedPhrasalVerbs = null;
+  cachedIdioms = null;
+}
+
+function resolveLibraryRoot(): string | null {
+  if (cachedLibraryRoot) {
+    return cachedLibraryRoot;
+  }
+
+  const candidates = [
+    path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../library"),
+    path.resolve(process.cwd(), "packages/content/library"),
+    path.resolve(process.cwd(), "../../packages/content/library"),
+  ];
+
+  for (const candidate of candidates) {
+    if (fs.existsSync(candidate)) {
+      cachedLibraryRoot = candidate;
+      return candidate;
+    }
+  }
+
+  return null;
 }
 
 function resolveCourseRoot(): string {
@@ -341,6 +380,82 @@ export function getSrsCatalog(): SrsCatalog {
     }
   }
 
+  for (const lv of getLibraryVocab()) {
+    if (!vocabById[lv.id]) {
+      vocabById[lv.id] = {
+        id: lv.id,
+        lemma: lv.lemma,
+        pos: lv.pos,
+        ipaUs: lv.ipaUs,
+        ipaUk: lv.ipaUk,
+        cefr: lv.cefr,
+        senses: [
+          {
+            meaningSq: lv.meaningSq,
+            exampleEn: lv.exampleEn,
+            exampleSq: lv.exampleSq,
+            collocations: [],
+          },
+        ],
+      };
+    }
+  }
+
+  for (const iv of getIrregularVerbs()) {
+    if (!vocabById[iv.id]) {
+      vocabById[iv.id] = {
+        id: iv.id,
+        lemma: `${iv.base} — ${iv.past} — ${iv.participle}`,
+        pos: "verb",
+        ipaUs: iv.ipaBase,
+        ipaUk: iv.ipaPast,
+        cefr: iv.cefr,
+        senses: [
+          {
+            meaningSq: iv.meaningSq,
+            exampleEn: iv.exampleEn,
+            exampleSq: iv.exampleSq,
+            collocations: [],
+          },
+        ],
+      };
+    }
+  }
+
+  for (const pv of getPhrasalVerbs()) {
+    if (!phrasesById[pv.id]) {
+      phrasesById[pv.id] = {
+        id: pv.id,
+        textEn: pv.textEn,
+        meaningSq: pv.meaningSq,
+        register: "neutral",
+        contextSq:
+          pv.noteSq ??
+          (pv.separable
+            ? "Phrasal verb i ndashëm"
+            : "Phrasal verb i pandashëm"),
+        exampleEn: pv.exampleEn,
+        exampleSq: pv.exampleSq,
+        cefr: pv.cefr,
+      };
+    }
+  }
+
+  for (const idm of getIdioms()) {
+    if (!phrasesById[idm.id]) {
+      phrasesById[idm.id] = {
+        id: idm.id,
+        textEn: idm.textEn,
+        meaningSq: idm.meaningSq,
+        register: idm.register,
+        contextSq: idm.albanianEquivalentSq ?? "Idiomë / shprehje native",
+        exampleEn: idm.exampleEn,
+        exampleSq: idm.exampleSq,
+        cefr: idm.cefr,
+      };
+    }
+  }
+
   cachedSrsCatalog = { vocabById, phrasesById, exercisesById };
   return cachedSrsCatalog;
 }
@@ -553,4 +668,51 @@ export function getFinalExam(cefrOrId: string): FinalExamData | null {
     (e) => e.cefr.toLowerCase() === needle || e.id.toLowerCase() === needle
   );
   return match ?? null;
+}
+
+function readLibraryArray<T>(
+  filename: string,
+  parser: { parse: (val: unknown) => T }
+): T[] {
+  const root = resolveLibraryRoot();
+  if (!root) return [];
+  const filePath = path.join(root, filename);
+  if (!fs.existsSync(filePath)) return [];
+  const raw = readJson(filePath);
+  if (!Array.isArray(raw)) return [];
+  return raw.map((item) => parser.parse(item));
+}
+
+export function getLibraryVocab(): LibraryVocabEntry[] {
+  if (!cachedLibraryVocab) {
+    cachedLibraryVocab = readLibraryArray("vocab.json", libraryVocabEntrySchema);
+  }
+  return cachedLibraryVocab;
+}
+
+export function getIrregularVerbs(): IrregularVerbEntry[] {
+  if (!cachedIrregularVerbs) {
+    cachedIrregularVerbs = readLibraryArray(
+      "irregular-verbs.json",
+      irregularVerbEntrySchema
+    );
+  }
+  return cachedIrregularVerbs;
+}
+
+export function getPhrasalVerbs(): PhrasalVerbEntry[] {
+  if (!cachedPhrasalVerbs) {
+    cachedPhrasalVerbs = readLibraryArray(
+      "phrasal-verbs.json",
+      phrasalVerbEntrySchema
+    );
+  }
+  return cachedPhrasalVerbs;
+}
+
+export function getIdioms(): IdiomEntry[] {
+  if (!cachedIdioms) {
+    cachedIdioms = readLibraryArray("idioms.json", idiomEntrySchema);
+  }
+  return cachedIdioms;
 }

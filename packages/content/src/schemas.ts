@@ -545,3 +545,71 @@ export const finalExamSchema = z.object({
   writingTask: finalExamWritingTaskSchema,
 });
 export type FinalExamData = z.infer<typeof finalExamSchema>;
+
+// ─── Biblioteka e Anglishtes (Library) Schemas ──────────────────────────────
+
+export const libraryVocabEntrySchema = z.object({
+  id: z.string().min(1),
+  lemma: z.string().min(1),
+  pos: z.enum([
+    "noun",
+    "verb",
+    "adjective",
+    "adverb",
+    "pronoun",
+    "preposition",
+    "conjunction",
+    "interjection",
+    "phrase",
+  ]),
+  cefr: cefrEnum,
+  topic: z.string().min(1),
+  ipaUs: z.string().min(1),
+  ipaUk: z.string().min(1),
+  meaningSq: z.string().min(1),
+  exampleEn: z.string().min(1),
+  exampleSq: z.string().min(1),
+});
+export type LibraryVocabEntry = z.infer<typeof libraryVocabEntrySchema>;
+
+export const irregularVerbEntrySchema = z.object({
+  id: z.string().min(1),
+  base: z.string().min(1),
+  past: z.string().min(1),
+  participle: z.string().min(1),
+  cefr: cefrEnum,
+  group: z.enum(["A-A-A", "A-B-B", "A-B-C", "A-B-A", "i-a-u"]),
+  meaningSq: z.string().min(1),
+  ipaBase: z.string().min(1),
+  ipaPast: z.string().min(1),
+  ipaParticiple: z.string().min(1),
+  exampleEn: z.string().min(1),
+  exampleSq: z.string().min(1),
+  commonTrapSq: z.string().optional(),
+});
+export type IrregularVerbEntry = z.infer<typeof irregularVerbEntrySchema>;
+
+export const phrasalVerbEntrySchema = z.object({
+  id: z.string().min(1),
+  verb: z.string().min(1),
+  textEn: z.string().min(1),
+  cefr: cefrEnum,
+  separable: z.boolean(),
+  meaningSq: z.string().min(1),
+  exampleEn: z.string().min(1),
+  exampleSq: z.string().min(1),
+  noteSq: z.string().optional(),
+});
+export type PhrasalVerbEntry = z.infer<typeof phrasalVerbEntrySchema>;
+
+export const idiomEntrySchema = z.object({
+  id: z.string().min(1),
+  textEn: z.string().min(1),
+  cefr: cefrEnum,
+  register: z.enum(["formal", "neutral", "informal", "slang"]),
+  meaningSq: z.string().min(1),
+  albanianEquivalentSq: z.string().optional(),
+  exampleEn: z.string().min(1),
+  exampleSq: z.string().min(1),
+});
+export type IdiomEntry = z.infer<typeof idiomEntrySchema>;
