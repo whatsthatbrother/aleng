@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   type CefrLevel,
+  type CuratedResource,
   type DialogueData,
   type Exercise,
   type FalseFriendData,
@@ -19,9 +20,12 @@ import {
   type PronDrillData,
   type ReadingData,
   type SpeakingScenarioData,
+  type StudyGuideEntry,
+  type TechJargonEntry,
   type UnitData,
   type VocabItem,
   type WritingPromptData,
+  curatedResourceSchema,
   dialogueSchema,
   falseFriendSchema,
   finalExamSchema,
@@ -35,6 +39,8 @@ import {
   pronDrillSchema,
   readingSchema,
   speakingScenarioSchema,
+  studyGuideSchema,
+  techJargonEntrySchema,
   unitSchema,
   writingPromptSchema,
 } from "./schemas";
@@ -62,6 +68,9 @@ let cachedLibraryVocab: LibraryVocabEntry[] | null = null;
 let cachedIrregularVerbs: IrregularVerbEntry[] | null = null;
 let cachedPhrasalVerbs: PhrasalVerbEntry[] | null = null;
 let cachedIdioms: IdiomEntry[] | null = null;
+let cachedTechJargon: TechJargonEntry[] | null = null;
+let cachedCuratedResources: CuratedResource[] | null = null;
+let cachedStudyGuides: StudyGuideEntry[] | null = null;
 
 export function clearContentCache(): void {
   cachedCourseRoot = null;
@@ -87,6 +96,9 @@ export function clearContentCache(): void {
   cachedIrregularVerbs = null;
   cachedPhrasalVerbs = null;
   cachedIdioms = null;
+  cachedTechJargon = null;
+  cachedCuratedResources = null;
+  cachedStudyGuides = null;
 }
 
 function resolveLibraryRoot(): string | null {
@@ -456,6 +468,27 @@ export function getSrsCatalog(): SrsCatalog {
     }
   }
 
+  for (const tj of getTechJargon()) {
+    if (!vocabById[tj.id]) {
+      vocabById[tj.id] = {
+        id: tj.id,
+        lemma: tj.term,
+        pos: tj.term.includes(" ") ? "phrase" : "noun",
+        ipaUs: tj.ipaUs,
+        ipaUk: tj.ipaUk,
+        cefr: tj.cefr,
+        senses: [
+          {
+            meaningSq: `${tj.meaningSq} — Gabim i shpeshtë: ${tj.commonMistakeSq}`,
+            exampleEn: tj.exampleEn,
+            exampleSq: tj.exampleSq,
+            collocations: [],
+          },
+        ],
+      };
+    }
+  }
+
   cachedSrsCatalog = { vocabById, phrasesById, exercisesById };
   return cachedSrsCatalog;
 }
@@ -715,4 +748,28 @@ export function getIdioms(): IdiomEntry[] {
     cachedIdioms = readLibraryArray("idioms.json", idiomEntrySchema);
   }
   return cachedIdioms;
+}
+
+export function getTechJargon(): TechJargonEntry[] {
+  if (!cachedTechJargon) {
+    cachedTechJargon = readLibraryArray("tech-jargon.json", techJargonEntrySchema);
+  }
+  return cachedTechJargon;
+}
+
+export function getCuratedResources(): CuratedResource[] {
+  if (!cachedCuratedResources) {
+    cachedCuratedResources = readLibraryArray(
+      "resources.json",
+      curatedResourceSchema
+    );
+  }
+  return cachedCuratedResources;
+}
+
+export function getStudyGuides(): StudyGuideEntry[] {
+  if (!cachedStudyGuides) {
+    cachedStudyGuides = readLibraryArray("study-guides.json", studyGuideSchema);
+  }
+  return cachedStudyGuides;
 }

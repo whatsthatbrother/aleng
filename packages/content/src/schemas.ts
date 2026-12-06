@@ -613,3 +613,70 @@ export const idiomEntrySchema = z.object({
   exampleSq: z.string().min(1),
 });
 export type IdiomEntry = z.infer<typeof idiomEntrySchema>;
+
+export const techJargonEntrySchema = z.object({
+  id: z.string().min(1),
+  term: z.string().min(1),
+  category: z.enum(["Tech & IT", "Biznes & Zyrë", "Akademike"]),
+  cefr: cefrEnum,
+  ipaUs: z.string().min(1),
+  ipaUk: z.string().min(1),
+  commonMistakeSq: z.string().min(1),
+  meaningSq: z.string().min(1),
+  exampleEn: z.string().min(1),
+  exampleSq: z.string().min(1),
+});
+export type TechJargonEntry = z.infer<typeof techJargonEntrySchema>;
+
+export const curatedResourceSchema = z.object({
+  id: z.string().min(1),
+  title: z.string().min(1),
+  url: z.string().url(),
+  category: z.enum([
+    "methods",
+    "podcasts",
+    "radio",
+    "listening",
+    "speaking",
+    "watching",
+    "reading",
+    "writing",
+    "ai",
+    "grammar",
+    "vocabulary",
+    "tools",
+    "tests",
+    "classes",
+    "faq",
+  ]),
+  subCategorySq: z.string().min(1),
+  descriptionSq: z.string().min(1),
+  howToUseSq: z.string().min(1),
+  cefrMin: cefrEnum,
+  cefrMax: cefrEnum,
+  mediaType: z.enum([
+    "podcast",
+    "radio",
+    "youtube",
+    "tv",
+    "book",
+    "article",
+    "tool",
+    "app",
+    "guide",
+    "course",
+    "test",
+  ]),
+  featured: z.boolean().default(false),
+});
+export type CuratedResource = z.infer<typeof curatedResourceSchema>;
+
+export const studyGuideSchema = z.object({
+  id: z.string().min(1),
+  kind: z.enum(["method", "faq"]),
+  titleSq: z.string().min(1),
+  summarySq: z.string().min(1),
+  stepsSq: z.array(z.string().min(1)).min(2),
+  alengTipSq: z.string().min(1),
+});
+export type StudyGuideEntry = z.infer<typeof studyGuideSchema>;

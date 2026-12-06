@@ -10,19 +10,26 @@ import {
   CheckCircle2,
   ChevronDown,
   ChevronUp,
+  Compass,
+  ExternalLink,
+  Lightbulb,
   Play,
   RotateCcw,
   Search,
   Sparkles,
+  Star,
   Volume2,
   XCircle,
 } from "lucide-react";
 import type {
+  CuratedResource,
   GrammarTopicEntry,
   IdiomEntry,
   IrregularVerbEntry,
   LibraryVocabEntry,
   PhrasalVerbEntry,
+  StudyGuideEntry,
+  TechJargonEntry,
 } from "@aleng/content";
 import { saveGlossaryWordToSrsAction } from "@/features/practice/actions";
 import {
@@ -39,9 +46,18 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 
-type MainTab = "vocab" | "verbs" | "phrasal" | "idioms" | "grammar";
-type CefrFilter = "all" | "A1" | "A2" | "B1" | "B2" | "C1";
+type MainTab =
+  | "vocab"
+  | "verbs"
+  | "phrasal"
+  | "idioms"
+  | "grammar"
+  | "tech"
+  | "resources";
+type CefrFilter = "all" | "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 type VerbGroupFilter = "all" | "A-A-A" | "A-B-B" | "A-B-C" | "A-B-A" | "i-a-u";
+type TechCategoryFilter = "all" | "Tech & IT" | "Biznes & Zyrë" | "Akademike";
+type ResourceView = "catalog" | "guides";
 
 interface EnglishLibraryProps {
   vocab: LibraryVocabEntry[];
@@ -49,6 +65,9 @@ interface EnglishLibraryProps {
   phrasalVerbs: PhrasalVerbEntry[];
   idioms: IdiomEntry[];
   grammarTopics: GrammarTopicEntry[];
+  techJargon: TechJargonEntry[];
+  resources: CuratedResource[];
+  studyGuides: StudyGuideEntry[];
   isAuthenticated: boolean;
   initialAccent?: AccentPref;
   serverSavedItems: Array<{ itemType: "vocab" | "phrase"; itemId: string }>;
@@ -63,7 +82,58 @@ const VERB_GROUPS: VerbGroupFilter[] = [
   "i-a-u",
 ];
 
-const CEFR_FILTERS: CefrFilter[] = ["all", "A1", "A2", "B1", "B2", "C1"];
+const CEFR_FILTERS: CefrFilter[] = ["all", "A1", "A2", "B1", "B2", "C1", "C2"];
+const CEFR_ORDER = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
+const TECH_CATEGORIES: TechCategoryFilter[] = [
+  "all",
+  "Tech & IT",
+  "Biznes & Zyrë",
+  "Akademike",
+];
+
+const RESOURCE_CATEGORIES: Array<{
+  id: string;
+  label: string;
+}> = [
+  { id: "all", label: "Të gjitha" },
+  { id: "podcasts", label: "Podkaste" },
+  { id: "radio", label: "Radio Live" },
+  { id: "listening", label: "Dëgjim" },
+  { id: "speaking", label: "Të folur" },
+  { id: "watching", label: "Video & TV" },
+  { id: "reading", label: "Lexim & Libra" },
+  { id: "writing", label: "Shkrim" },
+  { id: "ai", label: "AI" },
+  { id: "grammar", label: "Gramatikë" },
+  { id: "vocabulary", label: "Fjalor & Kartat" },
+  { id: "tools", label: "Mjete" },
+  { id: "tests", label: "Ushtrime & Teste" },
+  { id: "classes", label: "Klasa Online" },
+  { id: "methods", label: "Metoda" },
+  { id: "faq", label: "FAQ" },
+];
+
+function getYouGlishUrl(term: string, accent: AccentPref): string {
+  const clean = term.trim().split("—")[0]?.trim() ?? term.trim();
+  const variant = accent === "UK" ? "uk" : "us";
+  return `https://youglish.com/pronounce/${encodeURIComponent(clean)}/${variant}`;
+}
+
+function getCambridgeUrl(term: string): string {
+  const clean = term.trim().toLowerCase();
+  return `https://dictionary.cambridge.org/dictionary/english/${encodeURIComponent(clean)}`;
+}
+
+function resourceMatchesCefr(
+  resource: CuratedResource,
+  filter: CefrFilter
+): boolean {
+  if (filter === "all") return true;
+  const targetIdx = CEFR_ORDER.indexOf(filter);
+  const minIdx = CEFR_ORDER.indexOf(resource.cefrMin);
+  const maxIdx = CEFR_ORDER.indexOf(resource.cefrMax);
+  return targetIdx >= minIdx && targetIdx <= maxIdx;
+}
 
 function normalizeVerbAnswer(value: string): string {
   return value.trim().toLowerCase().replace(/\s+/g, " ");
@@ -84,6 +154,9 @@ export function EnglishLibrary({
   phrasalVerbs,
   idioms,
   grammarTopics,
+  techJargon,
+  resources,
+  studyGuides,
   isAuthenticated,
   initialAccent,
   serverSavedItems,
@@ -98,6 +171,13 @@ export function EnglishLibrary({
   const [cefrFilter, setCefrFilter] = useState<CefrFilter>("all");
   const [topicFilter, setTopicFilter] = useState<string>("all");
   const [groupFilter, setGroupFilter] = useState<VerbGroupFilter>("all");
+  const [techCategoryFilter, setTechCategoryFilter] =
+    useState<TechCategoryFilter>("all");
+  const [resourceView, setResourceView] = useState<ResourceView>("catalog");
+  const [resourceCategoryFilter, setResourceCategoryFilter] =
+    useState<string>("all");
+  const [featuredOnly, setFeaturedOnly] = useState(false);
+  const [vocabLimit, setVocabLimit] = useState(60);
   const [query, setQuery] = useState("");
   const [expandedGrammar, setExpandedGrammar] = useState<
     Record<string, boolean>
@@ -233,6 +313,60 @@ export function EnglishLibrary({
     [grammarTopics, cefrFilter, q]
   );
 
+  const filteredTechJargon = useMemo(
+    () =>
+      techJargon.filter((item) => {
+        if (cefrFilter !== "all" && item.cefr !== cefrFilter) return false;
+        if (
+          techCategoryFilter !== "all" &&
+          item.category !== techCategoryFilter
+        )
+          return false;
+        if (!q) return true;
+        return (
+          item.term.toLowerCase().includes(q) ||
+          item.meaningSq.toLowerCase().includes(q) ||
+          item.commonMistakeSq.toLowerCase().includes(q) ||
+          item.exampleEn.toLowerCase().includes(q)
+        );
+      }),
+    [techJargon, cefrFilter, techCategoryFilter, q]
+  );
+
+  const filteredResources = useMemo(
+    () =>
+      resources.filter((res) => {
+        if (featuredOnly && !res.featured) return false;
+        if (
+          resourceCategoryFilter !== "all" &&
+          res.category !== resourceCategoryFilter
+        )
+          return false;
+        if (!resourceMatchesCefr(res, cefrFilter)) return false;
+        if (!q) return true;
+        return (
+          res.title.toLowerCase().includes(q) ||
+          res.descriptionSq.toLowerCase().includes(q) ||
+          res.subCategorySq.toLowerCase().includes(q) ||
+          res.howToUseSq.toLowerCase().includes(q)
+        );
+      }),
+    [resources, featuredOnly, resourceCategoryFilter, cefrFilter, q]
+  );
+
+  const filteredGuides = useMemo(
+    () =>
+      studyGuides.filter((g) => {
+        if (!q) return true;
+        return (
+          g.titleSq.toLowerCase().includes(q) ||
+          g.summarySq.toLowerCase().includes(q) ||
+          g.stepsSq.some((s) => s.toLowerCase().includes(q))
+        );
+      }),
+    [studyGuides, q]
+  );
+
   const startVerbDrill = () => {
     const pool = filteredVerbs.length >= 10 ? filteredVerbs : irregularVerbs;
     const shuffled = [...pool].sort(() => Math.random() - 0.5).slice(0, 10);
@@ -279,13 +413,14 @@ export function EnglishLibrary({
             Biblioteka e Anglishtes
           </div>
           <h1 className="text-2xl font-bold tracking-tight">
-            Referencë e plotë për A1–C1
+            Referencë e plotë për A1–C2
           </h1>
           <p className="text-sm text-muted-foreground mt-0.5">
-            {vocab.length} fjalë tematike, {irregularVerbs.length} folje të
-            parregullta, {phrasalVerbs.length} phrasal verbs, {idioms.length}{" "}
-            idioma dhe {grammarTopics.length} tema gramatikore — ruaji me 1 klik
-            në SRS.
+            {vocab.length} fjalë bazë & tematike, {irregularVerbs.length} folje
+            të parregullta, {phrasalVerbs.length} phrasal verbs, {idioms.length}{" "}
+            idioma, {techJargon.length} terma tech & pune,{" "}
+            {grammarTopics.length} tema gramatikore dhe {resources.length}{" "}
+            burime të kuruara.
           </p>
         </div>
 
@@ -325,6 +460,14 @@ export function EnglishLibrary({
             { id: "phrasal", label: `Phrasal Verbs (${phrasalVerbs.length})` },
             { id: "idioms", label: `Idioma (${idioms.length})` },
             { id: "grammar", label: `Gramatika (${grammarTopics.length})` },
+            {
+              id: "tech",
+              label: `Shqiptim Tech & Punë (${techJargon.length})`,
+            },
+            {
+              id: "resources",
+              label: `Burime & Media (${resources.length})`,
+            },
           ] as const
         ).map((item) => (
           <button
@@ -349,7 +492,10 @@ export function EnglishLibrary({
           <Search className="size-4 text-muted-foreground absolute left-3 top-1/2 -translate-y-1/2" />
           <Input
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setVocabLimit(60);
+            }}
             placeholder="Kërko anglisht ose shqip..."
             className="pl-9"
           />
@@ -360,7 +506,10 @@ export function EnglishLibrary({
             <button
               key={level}
               type="button"
-              onClick={() => setCefrFilter(level)}
+              onClick={() => {
+                setCefrFilter(level);
+                setVocabLimit(60);
+              }}
               className={cn(
                 "px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors",
                 cefrFilter === level
@@ -380,7 +529,10 @@ export function EnglishLibrary({
           <div className="flex flex-wrap gap-1.5">
             <button
               type="button"
-              onClick={() => setTopicFilter("all")}
+              onClick={() => {
+                setTopicFilter("all");
+                setVocabLimit(60);
+              }}
               className={cn(
                 "px-2.5 py-1 rounded-full text-xs border transition-colors",
                 topicFilter === "all"
@@ -394,7 +546,10 @@ export function EnglishLibrary({
               <button
                 key={topicName}
                 type="button"
-                onClick={() => setTopicFilter(topicName)}
+                onClick={() => {
+                  setTopicFilter(topicName);
+                  setVocabLimit(60);
+                }}
                 className={cn(
                   "px-2.5 py-1 rounded-full text-xs border transition-colors",
                   topicFilter === topicName
@@ -408,11 +563,12 @@ export function EnglishLibrary({
           </div>
 
           <p className="text-xs text-muted-foreground">
-            Duke shfaqur {filteredVocab.length} nga {vocab.length} fjalë
+            Duke shfaqur {Math.min(vocabLimit, filteredVocab.length)} nga{" "}
+            {filteredVocab.length} fjalë (gjithsej {vocab.length})
           </p>
 
           <div className="grid gap-3 md:grid-cols-2">
-            {filteredVocab.map((v) => {
+            {filteredVocab.slice(0, vocabLimit).map((v) => {
               const saved = isSaved("vocab", v.id);
               const ipa = accent === "UK" ? v.ipaUk : v.ipaUs;
               return (
@@ -477,11 +633,46 @@ export function EnglishLibrary({
                       </p>
                       <p className="text-muted-foreground">{v.exampleSq}</p>
                     </div>
+
+                    <div className="flex flex-wrap items-center gap-2 pt-0.5">
+                      <a
+                        href={getYouGlishUrl(v.lemma, accent)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[11px] font-medium text-sky-700 dark:text-sky-300 hover:underline"
+                      >
+                        <Play className="size-3" />
+                        YouGlish ({accent})
+                      </a>
+                      <span className="text-muted-foreground/40 text-xs">•</span>
+                      <a
+                        href={getCambridgeUrl(v.lemma)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[11px] font-medium text-muted-foreground hover:text-foreground hover:underline"
+                      >
+                        <ExternalLink className="size-3" />
+                        Cambridge
+                      </a>
+                    </div>
                   </CardContent>
                 </Card>
               );
             })}
           </div>
+
+          {filteredVocab.length > vocabLimit && (
+            <div className="flex justify-center pt-2">
+              <Button
+                type="button"
+                variant="outline"
+                onClick={() => setVocabLimit((prev) => prev + 60)}
+              >
+                Shfaq 60 fjalë të tjera ({filteredVocab.length - vocabLimit} të
+                mbetura)
+              </Button>
+            </div>
+          )}
         </div>
       )}
 
@@ -840,6 +1031,17 @@ export function EnglishLibrary({
                       <p>&ldquo;{pv.exampleEn}&rdquo;</p>
                       <p className="text-muted-foreground">{pv.exampleSq}</p>
                     </div>
+                    <div className="flex items-center gap-2 pt-0.5">
+                      <a
+                        href={getYouGlishUrl(pv.textEn, accent)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[11px] font-medium text-sky-700 dark:text-sky-300 hover:underline"
+                      >
+                        <Play className="size-3" />
+                        YouGlish ({accent})
+                      </a>
+                    </div>
                   </CardContent>
                 </Card>
               );
@@ -920,6 +1122,17 @@ export function EnglishLibrary({
                     <div className="rounded-lg bg-muted/50 px-3 py-2 text-xs space-y-0.5">
                       <p>&ldquo;{item.exampleEn}&rdquo;</p>
                       <p className="text-muted-foreground">{item.exampleSq}</p>
+                    </div>
+                    <div className="flex items-center gap-2 pt-0.5">
+                      <a
+                        href={getYouGlishUrl(item.textEn, accent)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[11px] font-medium text-sky-700 dark:text-sky-300 hover:underline"
+                      >
+                        <Play className="size-3" />
+                        YouGlish ({accent})
+                      </a>
                     </div>
                   </CardContent>
                 </Card>
@@ -1014,6 +1227,358 @@ export function EnglishLibrary({
               );
             })}
           </div>
+        </div>
+      )}
+
+      {/* TAB 6: TECH & WORK PRONUNCIATION TRAPS */}
+      {tab === "tech" && (
+        <div className="space-y-4">
+          <div className="flex flex-wrap gap-1.5">
+            {TECH_CATEGORIES.map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => setTechCategoryFilter(cat)}
+                className={cn(
+                  "px-3 py-1 rounded-full text-xs border transition-colors",
+                  techCategoryFilter === cat
+                    ? "bg-amber-500/15 border-amber-500/40 text-amber-800 dark:text-amber-300 font-semibold"
+                    : "bg-card border-border text-muted-foreground hover:bg-muted"
+                )}
+              >
+                {cat === "all" ? `Të gjitha (${techJargon.length})` : cat}
+              </button>
+            ))}
+          </div>
+
+          <p className="text-xs text-muted-foreground">
+            Duke shfaqur {filteredTechJargon.length} nga {techJargon.length}{" "}
+            terma teknologjikë, biznesi dhe akademikë me shqiptim shpesh të
+            gabuar
+          </p>
+
+          <div className="grid gap-3 md:grid-cols-2">
+            {filteredTechJargon.map((item) => {
+              const saved = isSaved("vocab", item.id);
+              const ipa = accent === "UK" ? item.ipaUk : item.ipaUs;
+              return (
+                <Card key={item.id} className="bg-card/80">
+                  <CardContent className="p-4 space-y-2.5">
+                    <div className="flex items-start justify-between gap-2">
+                      <div>
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="font-bold text-base">
+                            {item.term}
+                          </span>
+                          <span className="text-xs font-mono text-muted-foreground">
+                            {ipa}
+                          </span>
+                          <Badge variant="outline" className="text-[10px]">
+                            {item.cefr}
+                          </Badge>
+                          <Badge variant="secondary" className="text-[10px]">
+                            {item.category}
+                          </Badge>
+                        </div>
+                        <p className="text-sm font-medium text-emerald-700 dark:text-emerald-300 mt-0.5">
+                          {item.meaningSq}
+                        </p>
+                      </div>
+
+                      <div className="flex items-center gap-1 shrink-0">
+                        <Button
+                          type="button"
+                          variant="ghost"
+                          size="icon"
+                          aria-label={`Dëgjo ${item.term}`}
+                          onClick={() =>
+                            speakEnglish(item.term, { accent, rate: 0.92 })
+                          }
+                        >
+                          <Volume2 className="size-4" />
+                        </Button>
+                        <Button
+                          type="button"
+                          variant={saved ? "secondary" : "outline"}
+                          size="sm"
+                          disabled={saved || isSavingSrs}
+                          onClick={() => handleAddSrs("vocab", item.id)}
+                          className="gap-1 h-8 px-2.5 text-xs"
+                        >
+                          {saved ? (
+                            <>
+                              <BookmarkCheck className="size-3.5 text-emerald-600" />
+                              Në SRS
+                            </>
+                          ) : (
+                            <>
+                              <BookmarkPlus className="size-3.5" />+ SRS
+                            </>
+                          )}
+                        </Button>
+                      </div>
+                    </div>
+
+                    <div className="rounded-lg border border-amber-500/35 bg-amber-50/70 dark:bg-amber-950/25 px-3 py-2 text-xs">
+                      <span className="font-bold text-amber-800 dark:text-amber-300">
+                        Kujdes në shqiptim:{" "}
+                      </span>
+                      <span className="text-foreground/90">
+                        {item.commonMistakeSq}
+                      </span>
+                    </div>
+
+                    <div className="rounded-lg bg-muted/50 px-3 py-2 text-xs space-y-0.5">
+                      <p className="text-foreground">
+                        &ldquo;{item.exampleEn}&rdquo;
+                      </p>
+                      <p className="text-muted-foreground">{item.exampleSq}</p>
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-2 pt-0.5">
+                      <a
+                        href={getYouGlishUrl(item.term, accent)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[11px] font-medium text-sky-700 dark:text-sky-300 hover:underline"
+                      >
+                        <Play className="size-3" />
+                        YouGlish ({accent})
+                      </a>
+                      <span className="text-muted-foreground/40 text-xs">•</span>
+                      <a
+                        href={getCambridgeUrl(item.term)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[11px] font-medium text-muted-foreground hover:text-foreground hover:underline"
+                      >
+                        <ExternalLink className="size-3" />
+                        Cambridge
+                      </a>
+                    </div>
+                  </CardContent>
+                </Card>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {/* TAB 7: CURATED RESOURCES + METHODS & FAQ */}
+      {tab === "resources" && (
+        <div className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="inline-flex rounded-xl border border-border bg-muted/40 p-1 gap-1">
+              <button
+                type="button"
+                onClick={() => setResourceView("catalog")}
+                className={cn(
+                  "px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors inline-flex items-center gap-1.5",
+                  resourceView === "catalog"
+                    ? "bg-background text-foreground shadow-sm"
+                    : "text-muted-foreground hover:text-foreground"
+                )}
+              >
+                <Compass className="size-3.5" />
+                Katalogu ({filteredResources.length})
+              </button>
+              <button
+                type="button"
+                onClick={() => setResourceView("guides")}
+                className={cn(
+                  "px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors inline-flex items-center gap-1.5",
+                  resourceView === "guides"
+                    ? "bg-background text-foreground shadow-sm"
+                    : "text-muted-foreground hover:text-foreground"
+                )}
+              >
+                <Lightbulb className="size-3.5" />
+                Metoda & FAQ ({filteredGuides.length})
+              </button>
+            </div>
+
+            {resourceView === "catalog" && (
+              <button
+                type="button"
+                onClick={() => setFeaturedOnly((prev) => !prev)}
+                className={cn(
+                  "px-3 py-1.5 rounded-xl text-xs font-medium border transition-colors inline-flex items-center gap-1.5",
+                  featuredOnly
+                    ? "bg-amber-500/15 border-amber-500/40 text-amber-800 dark:text-amber-300"
+                    : "bg-card border-border text-muted-foreground hover:bg-muted"
+                )}
+              >
+                <Star className="size-3.5" />
+                Vetëm të rekomanduarat
+              </button>
+            )}
+          </div>
+
+          {resourceView === "catalog" ? (
+            <div className="space-y-4">
+              <div className="flex flex-wrap gap-1.5">
+                {RESOURCE_CATEGORIES.map((cat) => (
+                  <button
+                    key={cat.id}
+                    type="button"
+                    onClick={() => setResourceCategoryFilter(cat.id)}
+                    className={cn(
+                      "px-2.5 py-1 rounded-full text-xs border transition-colors",
+                      resourceCategoryFilter === cat.id
+                        ? "bg-emerald-500/15 border-emerald-500/40 text-emerald-700 dark:text-emerald-300 font-medium"
+                        : "bg-card border-border text-muted-foreground hover:bg-muted"
+                    )}
+                  >
+                    {cat.label}
+                  </button>
+                ))}
+              </div>
+
+              <p className="text-xs text-muted-foreground">
+                Duke shfaqur {filteredResources.length} nga {resources.length}{" "}
+                burime të kuruara (Spotify, podkaste, radio, YouTube, libra dhe
+                mjete)
+              </p>
+
+              <div className="grid gap-3 md:grid-cols-2">
+                {filteredResources.map((res) => (
+                  <Card key={res.id} className="bg-card/80 flex flex-col">
+                    <CardContent className="p-4 flex-1 flex flex-col justify-between gap-3">
+                      <div className="space-y-2">
+                        <div className="flex items-start justify-between gap-2">
+                          <div className="space-y-1">
+                            <div className="flex flex-wrap items-center gap-1.5">
+                              <span className="font-bold text-base">
+                                {res.title}
+                              </span>
+                              {res.featured && (
+                                <Star className="size-3.5 fill-amber-400 text-amber-500" />
+                              )}
+                            </div>
+                            <div className="flex flex-wrap items-center gap-1.5">
+                              <Badge variant="outline" className="text-[10px]">
+                                {res.cefrMin === res.cefrMax
+                                  ? res.cefrMin
+                                  : `${res.cefrMin}–${res.cefrMax}`}
+                              </Badge>
+                              <Badge variant="secondary" className="text-[10px]">
+                                {res.subCategorySq}
+                              </Badge>
+                              <span className="text-[10px] uppercase tracking-wide text-muted-foreground">
+                                {res.mediaType}
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <p className="text-xs sm:text-sm text-foreground/90 leading-relaxed">
+                          {res.descriptionSq}
+                        </p>
+
+                        <div className="rounded-lg bg-emerald-500/5 border border-emerald-500/20 px-3 py-2 text-xs">
+                          <span className="font-semibold text-emerald-700 dark:text-emerald-300">
+                            Si ta përdorësh:{" "}
+                          </span>
+                          <span className="text-muted-foreground">
+                            {res.howToUseSq}
+                          </span>
+                        </div>
+                      </div>
+
+                      <div className="pt-1">
+                        <a
+                          href={res.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={cn(
+                            buttonVariants({ variant: "outline", size: "sm" }),
+                            "gap-1.5 w-full sm:w-auto text-xs"
+                          )}
+                        >
+                          Hap burimin
+                          <ExternalLink className="size-3.5" />
+                        </a>
+                      </div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <div className="space-y-6">
+              <div className="space-y-3">
+                <h2 className="text-base font-bold flex items-center gap-2">
+                  <Sparkles className="size-4 text-emerald-600" />
+                  Metodat Kryesore të të Mësuarit
+                </h2>
+                <div className="grid gap-3 md:grid-cols-2">
+                  {filteredGuides
+                    .filter((g) => g.kind === "method")
+                    .map((g) => (
+                      <Card key={g.id} className="bg-card/80">
+                        <CardHeader className="pb-2">
+                          <CardTitle className="text-sm sm:text-base">
+                            {g.titleSq}
+                          </CardTitle>
+                        </CardHeader>
+                        <CardContent className="space-y-3 text-xs sm:text-sm">
+                          <p className="text-muted-foreground leading-relaxed">
+                            {g.summarySq}
+                          </p>
+                          <ul className="space-y-1.5 list-disc pl-4 text-foreground/90">
+                            {g.stepsSq.map((step, i) => (
+                              <li key={i}>{step}</li>
+                            ))}
+                          </ul>
+                          <div className="rounded-lg bg-emerald-500/10 border border-emerald-500/25 px-3 py-2 text-xs">
+                            <span className="font-semibold text-emerald-700 dark:text-emerald-300">
+                              Këshillë në AlEng:{" "}
+                            </span>
+                            <span>{g.alengTipSq}</span>
+                          </div>
+                        </CardContent>
+                      </Card>
+                    ))}
+                </div>
+              </div>
+
+              <div className="space-y-3">
+                <h2 className="text-base font-bold flex items-center gap-2">
+                  <Lightbulb className="size-4 text-amber-500" />
+                  Pyetjet më të Shpeshta (FAQ)
+                </h2>
+                <div className="grid gap-3 md:grid-cols-2">
+                  {filteredGuides
+                    .filter((g) => g.kind === "faq")
+                    .map((g) => (
+                      <Card key={g.id} className="bg-card/80">
+                        <CardHeader className="pb-2">
+                          <CardTitle className="text-sm sm:text-base">
+                            {g.titleSq}
+                          </CardTitle>
+                        </CardHeader>
+                        <CardContent className="space-y-3 text-xs sm:text-sm">
+                          <p className="text-muted-foreground leading-relaxed">
+                            {g.summarySq}
+                          </p>
+                          <ul className="space-y-1.5 list-disc pl-4 text-foreground/90">
+                            {g.stepsSq.map((step, i) => (
+                              <li key={i}>{step}</li>
+                            ))}
+                          </ul>
+                          <div className="rounded-lg bg-sky-500/10 border border-sky-500/25 px-3 py-2 text-xs">
+                            <span className="font-semibold text-sky-700 dark:text-sky-300">
+                              Si ndihmon AlEng:{" "}
+                            </span>
+                            <span>{g.alengTipSq}</span>
+                          </div>
+                        </CardContent>
+                      </Card>
+                    ))}
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       )}
     </div>
