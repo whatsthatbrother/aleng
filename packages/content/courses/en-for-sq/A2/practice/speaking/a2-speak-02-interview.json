@@ -1,0 +1,92 @@
+{
+  "id": "a2-speak-02-interview",
+  "cefr": "A2",
+  "titleSq": "Intervistë e shkurtër pune",
+  "settingSq": "Po prezanton përvojën dhe pikat e forta para një menaxhereje pune.",
+  "aiPersonaName": "Claire",
+  "aiPersonaRoleSq": "Menaxherja HR",
+  "xp": 30,
+  "goalsSq": [
+    "Trego përvojën tënde të mëparshme me 'have worked / worked'",
+    "Përdor 'good at + -ing' ose 'enjoy + -ing'",
+    "Pyet me mirësjellje për orarin ose punën nga shtëpia"
+  ],
+  "targetPhrases": [
+    "I have worked for...",
+    "I enjoy working with people",
+    "Can we work from home?",
+    "Looking forward to hearing from you"
+  ],
+  "turns": [
+    {
+      "id": "turn1",
+      "aiTextEn": "Good afternoon! Thanks for applying for this position. Could you tell me about your work experience?",
+      "aiTranslationSq": "Mirëdita! Faleminderit që aplikuat për këtë pozicion. A mund të më tregoni për përvojën tuaj të punës?",
+      "goalSq": "Trego shkurt ku ke punuar ose çfarë ke studiuar.",
+      "hintEn": "I have worked in... for two years.",
+      "acceptedKeywords": [
+        "work",
+        "worked",
+        "experience",
+        "study",
+        "studied",
+        "year",
+        "years",
+        "office"
+      ],
+      "sampleReplyEn": "Thank you! I have worked part-time in customer support for two years."
+    },
+    {
+      "id": "turn2",
+      "aiTextEn": "Nice! What skills make you a good match for our team?",
+      "aiTranslationSq": "Bukuri! Cilat aftësi ju bëjnë të përshtatshëm për ekipin tonë?",
+      "goalSq": "Përmend një pikë të fortë me 'enjoy + -ing' ose 'good at + -ing'.",
+      "hintEn": "I enjoy working in a team and I'm good at learning quickly.",
+      "acceptedKeywords": [
+        "enjoy",
+        "good",
+        "skill",
+        "skills",
+        "team",
+        "deadline",
+        "fast",
+        "english"
+      ],
+      "sampleReplyEn": "I enjoy working in a team, and I am good at meeting deadlines."
+    },
+    {
+      "id": "turn3",
+      "aiTextEn": "That's great to hear. Do you have any questions for me about the schedule or salary?",
+      "aiTranslationSq": "Shumë mirë ta dëgjoj këtë. A keni ndonjë pyetje për mua rreth orarit ose pagës?",
+      "goalSq": "Bëj një pyetje për orarin, punën nga shtëpia ose ekipin.",
+      "hintEn": "Could we work from home sometimes? / What is the schedule?",
+      "acceptedKeywords": [
+        "home",
+        "schedule",
+        "salary",
+        "hours",
+        "team",
+        "when",
+        "start",
+        "training"
+      ],
+      "sampleReplyEn": "Yes, is it possible to work from home one day a week?"
+    },
+    {
+      "id": "turn4",
+      "aiTextEn": "Yes, once a week is included after the first month. We'll reply by Friday!",
+      "aiTranslationSq": "Po, një herë në javë përfshihet pas muajit të parë. Do t'ju përgjigjemi deri të premten!",
+      "goalSq": "Falëndero dhe thuaj se pret me kënaqësi përgjigjen.",
+      "hintEn": "Thank you! I look forward to hearing from you.",
+      "acceptedKeywords": [
+        "thank",
+        "thanks",
+        "forward",
+        "touch",
+        "friday",
+        "great"
+      ],
+      "sampleReplyEn": "That sounds great, thank you! I look forward to hearing from you."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "a2-u08-l02-grammar",
+  "unitId": "a2-u08-technology",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Kushtorja e parë (If + Present Simple, will)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-a2-first-conditional",
+    "slug": "a2-first-conditional",
+    "titleSq": "Kushtorja e parë: 'If + e tashme, will + e ardhme'",
+    "explanationSq": "Për situata reale e të mundshme në të ardhmen përdoret formula: 'If + Present Simple, ... will + folje bazë'. Shembull: 'If you charge your phone now, it will last all day.' Pjesa e kushtit me 'If' merr gjithmonë kohën e tashme, kurrë 'will'.",
+    "albanianContrastSq": "Në shqip mund të themi 'Nëse do të bjerë shi...' (me 'do të' pas 'nëse'). Në anglisht kjo është rreptësisht e gabuar! Pas 'if' përdor kohën e tashme ('If it rains', kurrë 'If it will rain').",
+    "commonErrors": [
+      {
+        "wrong": "If you will click the link, it will open.",
+        "right": "If you click the link, it will open.",
+        "noteSq": "Mos vendos kurrë 'will' në pjesën e fjalisë ku është 'if'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "If it rain tomorrow, we stay home.",
+        "right": "If it rains tomorrow, we will stay home.",
+        "noteSq": "Te 'it' në kohën e tashme mos harro '-s' ('rains') dhe 'will' në pjesën kryesore.",
+        "errorTag": "ALB_3RD_PERSON_S"
+      }
+    ],
+    "cefr": "A2"
+  },
+  "exercises": [
+    {
+      "id": "a2-u08-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë në Kushtoren e Parë:",
+      "options": [
+        "If it will rain, I will take a taxi.",
+        "If it rains, I will take a taxi.",
+        "If it raining, I take a taxi."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER",
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Pas 'If' përdorim Present Simple ('it rains'), pastaj 'will take'."
+    },
+    {
+      "id": "a2-u08-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso kushtin në kohën e tashme:",
+      "sentenceWithBlank": "If she ___ the file now, I will check it tonight.",
+      "accepted": [
+        "sends",
+        "attaches"
+      ],
+      "options": [
+        "sends",
+        "will send",
+        "sent",
+        "send"
+      ],
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Me 'she' në Present Simple duhet '-s': 'sends'."
+    },
+    {
+      "id": "a2-u08-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Nëse harron fjalëkalimin, mund ta rivendosësh.",
+      "tokens": [
+        "If",
+        "you",
+        "forget",
+        "your",
+        "password,",
+        "you",
+        "can",
+        "reset",
+        "it."
+      ],
+      "acceptedEn": [
+        "If you forget your password, you can reset it."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Në kushtore mund të përdorim edhe 'can' në rezultatin kryesor."
+    },
+    {
+      "id": "a2-u08-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "We",
+        "will",
+        "miss",
+        "the",
+        "meeting",
+        "if",
+        "the",
+        "Wi-Fi",
+        "stops."
+      ],
+      "acceptedEn": [
+        "We will miss the meeting if the Wi-Fi stops."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kur 'if' vjen në mes të fjalisë, nuk vendoset presje para saj."
+    },
+    {
+      "id": "a2-u08-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nëse telefonon, do të përgjigjem.",
+      "acceptedEn": [
+        "If you call, I will answer.",
+        "If you call, I'll answer."
+      ],
+      "hintSq": "Përdor 'If you call, I will...'",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Kryefjalët 'you' dhe 'I' janë të detyrueshme."
+    }
+  ]
+}

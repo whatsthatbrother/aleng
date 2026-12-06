@@ -21,6 +21,10 @@ export interface CompletePracticeResult {
   streakCurrent: number;
 }
 
+function inferCefrFromId(id: string): "A1" | "A2" {
+  return id.startsWith("a2-") ? "A2" : "A1";
+}
+
 export async function completePracticeAction(
   rawInput: CompletePracticeInput
 ): Promise<CompletePracticeResult> {
@@ -111,7 +115,7 @@ export async function completePracticeAction(
     {
       user_id: userId,
       skill: skillName,
-      cefr_estimate: "A1",
+      cefr_estimate: inferCefrFromId(input.id),
       score: input.score,
       updated_at: new Date().toISOString(),
     },
@@ -252,7 +256,7 @@ export async function submitWritingAction(
     {
       user_id: userId,
       skill: "writing",
-      cefr_estimate: "A1",
+      cefr_estimate: inferCefrFromId(input.promptId),
       score: input.score,
       updated_at: new Date().toISOString(),
     },
@@ -350,7 +354,7 @@ export async function completeSpeakingScenarioAction(
     {
       user_id: userId,
       skill: "speaking",
-      cefr_estimate: "A1",
+      cefr_estimate: inferCefrFromId(input.scenarioId),
       score: input.score,
       updated_at: new Date().toISOString(),
     },

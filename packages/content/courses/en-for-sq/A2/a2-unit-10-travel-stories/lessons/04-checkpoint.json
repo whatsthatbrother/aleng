@@ -1,0 +1,109 @@
+{
+  "id": "a2-u10-l04-checkpoint",
+  "unitId": "a2-u10-travel-stories",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Udhëtimet, problemet dhe zgjidhjet",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u10-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "Where is my luggages?",
+        "Where is my luggage?",
+        "Where are my luggage?"
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Luggage' nuk merr '-s' dhe përdoret me 'is'."
+    },
+    {
+      "id": "a2-u10-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur të 'be':",
+      "sentenceWithBlank": "Our bags ___ checked at the airport counter.",
+      "accepted": [
+        "were",
+        "are"
+      ],
+      "options": [
+        "were",
+        "was",
+        "did",
+        "has"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Bags' është në shumës, kështu që përdoret 'were' (pësore)."
+    },
+    {
+      "id": "a2-u10-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Kam një rezervim për sonte.",
+      "tokens": [
+        "I",
+        "have",
+        "a",
+        "reservation",
+        "for",
+        "tonight."
+      ],
+      "acceptedEn": [
+        "I have a reservation for tonight."
+      ],
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'Make / have a reservation'."
+    },
+    {
+      "id": "a2-u10-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Treni u vonua.",
+      "acceptedEn": [
+        "The train was delayed.",
+        "The train was late."
+      ],
+      "hintSq": "Përdor 'The train was delayed.'",
+      "errorTags": [],
+      "explanationSq": "Pësorja: 'was delayed'."
+    },
+    {
+      "id": "a2-u10-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "All passengers need a boarding pass and a valid passport.",
+      "options": [
+        "Të gjithë pasagjerët kanë nevojë për kartë imbarkimi dhe pasaportë të vlefshme.",
+        "Fluturimi u anulua për shkak të shiut.",
+        "Mëngjesi shërbehet në orën shtatë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Boarding pass' = kartë imbarkimi."
+    },
+    {
+      "id": "a2-u10-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "This",
+        "information",
+        "was",
+        "very",
+        "helpful."
+      ],
+      "acceptedEn": [
+        "This information was very helpful."
+      ],
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Information' është e panumërueshme: 'This information was...'"
+    }
+  ]
+}

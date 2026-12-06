@@ -1,0 +1,111 @@
+{
+  "id": "a2-u08-l04-checkpoint",
+  "unitId": "a2-u08-technology",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Teknologjia dhe komunikimi online",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u08-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "If you will update it, it works better.",
+        "If you update it, it will work better.",
+        "If you updating it, it will work."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kushtorja e parë: 'If + Present Simple, will + folje bazë'."
+    },
+    {
+      "id": "a2-u08-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë për emailin:",
+      "sentenceWithBlank": "I forgot to ___ the PDF file to my email.",
+      "accepted": [
+        "attach"
+      ],
+      "options": [
+        "attach",
+        "battery",
+        "signal",
+        "screen"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Attach a file' = bashkëngjit një skedar."
+    },
+    {
+      "id": "a2-u08-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Nëse ka sinjal, do të telefonoj.",
+      "tokens": [
+        "If",
+        "there",
+        "is",
+        "signal,",
+        "I",
+        "will",
+        "call."
+      ],
+      "acceptedEn": [
+        "If there is signal, I will call."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'There is' tregon ekzistencën e sinjalit."
+    },
+    {
+      "id": "a2-u08-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Më ra bateria.",
+      "acceptedEn": [
+        "My battery died.",
+        "My battery died"
+      ],
+      "hintSq": "Përdor shprehjen 'My battery died.'",
+      "errorTags": [],
+      "explanationSq": "Shprehja idiomatike për baterinë e mbaruar."
+    },
+    {
+      "id": "a2-u08-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "If you download the file, you won't need internet later.",
+      "options": [
+        "Nëse e shkarkon skedarin, s'do të të duhet internet më vonë.",
+        "Nuk mund ta shkarkosh pa fjalëkalim.",
+        "Të dërgova linkun dje."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Won't need' = will not need (nuk do të kesh nevojë)."
+    },
+    {
+      "id": "a2-u08-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "You",
+        "should",
+        "change",
+        "your",
+        "password",
+        "every",
+        "month."
+      ],
+      "acceptedEn": [
+        "You should change your password every month."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'should' vjen folja bazë pa 'to'."
+    }
+  ]
+}

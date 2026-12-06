@@ -1,0 +1,89 @@
+{
+  "id": "a2-speak-03-flight-delay",
+  "cefr": "A2",
+  "titleSq": "Zgjidhja e një fluturimi të vonuar",
+  "settingSq": "Fluturimi yt u vonua në aeroport dhe po rregullon biletën tjetër e hotelin.",
+  "aiPersonaName": "Mark",
+  "aiPersonaRoleSq": "Agjenti në sportelin e aeroportit",
+  "xp": 30,
+  "goalsSq": [
+    "Shpjego që fluturimi u vonua ('My flight was delayed')",
+    "Pyet për bagazhin ('luggage') pa e vënë në shumës",
+    "Kërko një hotel ose rimbursim me 'Could I...?'"
+  ],
+  "targetPhrases": [
+    "My flight was delayed",
+    "Is my luggage safe?",
+    "Is breakfast included?",
+    "Could I get a refund?"
+  ],
+  "turns": [
+    {
+      "id": "turn1",
+      "aiTextEn": "Good evening! How can I assist you today?",
+      "aiTranslationSq": "Mirëmbrëma! Si mund t'ju ndihmoj sot?",
+      "goalSq": "Shpjego se fluturimi yt u vonua ose u anulua.",
+      "hintEn": "My flight was delayed, and I missed my connection.",
+      "acceptedKeywords": [
+        "flight",
+        "delayed",
+        "late",
+        "canceled",
+        "cancelled",
+        "missed",
+        "plane"
+      ],
+      "sampleReplyEn": "Good evening. My flight was delayed by two hours, and I missed my next plane."
+    },
+    {
+      "id": "turn2",
+      "aiTextEn": "I'm sorry about that. Let me check your reservation. The next flight leaves tomorrow morning at 8 AM.",
+      "aiTranslationSq": "Më vjen keq për këtë. Më lër të kontrolloj rezervimin. Fluturimi tjetër niset nesër në 8 të mëngjesit.",
+      "goalSq": "Pyet për bagazhin tënd ('luggage') ose nëse ka hotel për sonte.",
+      "hintEn": "Where is my luggage? Could I get a hotel room?",
+      "acceptedKeywords": [
+        "luggage",
+        "bag",
+        "hotel",
+        "tonight",
+        "breakfast",
+        "refund",
+        "morning"
+      ],
+      "sampleReplyEn": "Okay, where is my luggage now, and can I get a hotel room for tonight?"
+    },
+    {
+      "id": "turn3",
+      "aiTextEn": "Your luggage is safe with us, and yes, we have reserved a hotel room near the terminal.",
+      "aiTranslationSq": "Bagazhi juaj është i sigurt te ne, dhe po, kemi rezervuar një dhomë hoteli pranë terminalit.",
+      "goalSq": "Pyet nëse mëngjesi është i përfshirë.",
+      "hintEn": "Thank you! Is breakfast included?",
+      "acceptedKeywords": [
+        "breakfast",
+        "included",
+        "thank",
+        "thanks",
+        "boarding",
+        "pass"
+      ],
+      "sampleReplyEn": "Great, thank you! Is breakfast included at the hotel?"
+    },
+    {
+      "id": "turn4",
+      "aiTextEn": "Yes, breakfast is included! Here is your new boarding pass for tomorrow. Safe travels!",
+      "aiTranslationSq": "Po, mëngjesi është i përfshirë! Ja karta e re e imbarkimit për nesër. Udhëtim të mbarë!",
+      "goalSq": "Falëndero agjentin dhe thuaj natën e mirë.",
+      "hintEn": "Thanks a lot for your help! Have a nice evening.",
+      "acceptedKeywords": [
+        "thank",
+        "thanks",
+        "help",
+        "bye",
+        "night",
+        "evening",
+        "great"
+      ],
+      "sampleReplyEn": "Thank you so much for your help! Have a good evening."
+    }
+  ]
+}

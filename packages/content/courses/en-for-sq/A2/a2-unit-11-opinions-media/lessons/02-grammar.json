@@ -1,0 +1,126 @@
+{
+  "id": "a2-u11-l02-grammar",
+  "unitId": "a2-u11-opinions-media",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Mbiemrat -ed vs -ing & Lidhëzat (although / because)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-a2-ed-ing-adjectives",
+    "slug": "a2-ed-ing-adjectives",
+    "titleSq": "Mbiemrat me '-ed' kundrejt '-ing' (bored vs boring) & Although",
+    "explanationSq": "Mbiemrat me '-ed' tregojnë si ndihet njeriu ('I am bored / excited / interested / tired'). Mbiemrat me '-ing' përshkruajnë gjënë ose situatën që e shkakton ndjenjën ('The lecture was boring / interesting / tiring'). Për kontrast përdorim 'although + fjali' ('Although it rained, we went out') ose 'however' në fillim të fjalisë së dytë.",
+    "albanianContrastSq": "Në shqip themi 'Jam i mërzitur' dhe shumë nxënës thonë gabimisht 'I am boring' — që në anglisht do të thotë 'Unë jam njeri i mërzitshëm për të tjerët'! Për ndjenjën tënde thuaj gjithmonë 'I am bored'.",
+    "commonErrors": [
+      {
+        "wrong": "I am boring in this class.",
+        "right": "I am bored in this class.",
+        "noteSq": "Për ndjenjën e personit përdor '-ed' ('bored'); klasa është 'boring'.",
+        "errorTag": "ALB_ADJ_POSITION"
+      },
+      {
+        "wrong": "I am agree with you.",
+        "right": "I agree with you.",
+        "noteSq": "'Agree' është folje, jo mbiemër! Mos vendos kurrë 'am' para 'agree' ose 'disagree'.",
+        "errorTag": "ALB_FALSE_FRIEND"
+      }
+    ],
+    "cefr": "A2"
+  },
+  "exercises": [
+    {
+      "id": "a2-u11-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "I am agree with you.",
+        "I agree with you.",
+        "I am very interesting in music."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND",
+        "ALB_ADJ_POSITION"
+      ],
+      "explanationSq": "'Agree' është folje (pa 'am'), dhe 'interested in' përdoret për njerëz."
+    },
+    {
+      "id": "a2-u11-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Përshkruaj ndeshjen (ishte shumë emocionuese):",
+      "sentenceWithBlank": "Yesterday's football match was really ___.",
+      "accepted": [
+        "exciting"
+      ],
+      "options": [
+        "exciting",
+        "excited",
+        "bored",
+        "tired"
+      ],
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ],
+      "explanationSq": "Për ndeshjen (situatën) përdoret mbiemri me '-ing': 'exciting'."
+    },
+    {
+      "id": "a2-u11-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Edhe pse ishte vonë, ne pamë lajmet.",
+      "tokens": [
+        "Although",
+        "it",
+        "was",
+        "late,",
+        "we",
+        "watched",
+        "the",
+        "news."
+      ],
+      "acceptedEn": [
+        "Although it was late, we watched the news."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "'Although' = edhe pse."
+    },
+    {
+      "id": "a2-u11-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "is",
+        "interested",
+        "in",
+        "learning",
+        "Spanish."
+      ],
+      "acceptedEn": [
+        "She is interested in learning Spanish."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_ADJ_POSITION"
+      ],
+      "explanationSq": "'Interested in + -ing'."
+    },
+    {
+      "id": "a2-u11-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Jam i mërzitur (s'kam ç'bëj).",
+      "acceptedEn": [
+        "I am bored.",
+        "I'm bored."
+      ],
+      "hintSq": "Kujdes: '-ed', jo '-ing'!",
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ],
+      "explanationSq": "'I am bored' = ndihem i mërzitur."
+    }
+  ]
+}

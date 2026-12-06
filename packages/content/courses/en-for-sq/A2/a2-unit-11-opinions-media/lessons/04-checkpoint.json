@@ -1,0 +1,115 @@
+{
+  "id": "a2-u11-l04-checkpoint",
+  "unitId": "a2-u11-opinions-media",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Opinionet, lajmet dhe filmat",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u11-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "I am agree that the news is exciting.",
+        "I agree that the news is exciting.",
+        "I agree with that the news are excited."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND",
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'I agree' (pa 'am'), dhe 'the news is exciting' (njëjës + '-ing')."
+    },
+    {
+      "id": "a2-u11-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me mbiemrin e duhur:",
+      "sentenceWithBlank": "We left early because the lecture was ___.",
+      "accepted": [
+        "boring"
+      ],
+      "options": [
+        "boring",
+        "bored",
+        "excited",
+        "interested"
+      ],
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ],
+      "explanationSq": "Ligjërata (sendi) ishte 'boring'."
+    },
+    {
+      "id": "a2-u11-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ky qytet ia vlen të vizitohet.",
+      "tokens": [
+        "This",
+        "city",
+        "is",
+        "worth",
+        "visiting."
+      ],
+      "acceptedEn": [
+        "This city is worth visiting."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Worth + visiting'."
+    },
+    {
+      "id": "a2-u11-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk pajtohem me të (atë mashkull).",
+      "acceptedEn": [
+        "I disagree with him.",
+        "I don't agree with him."
+      ],
+      "hintSq": "Përdor 'I disagree with him.'",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_GENDER_PRONOUN"
+      ],
+      "explanationSq": "'Disagree with + him'."
+    },
+    {
+      "id": "a2-u11-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Although the ticket was expensive, the concert was amazing.",
+      "options": [
+        "Edhe pse bileta ishte e shtrenjtë, koncerti ishte i mrekullueshëm.",
+        "Koncerti u anulua mbrëmë.",
+        "Nuk më pëlqeu fare muzika."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Although' lidh dy fakte të kundërta."
+    },
+    {
+      "id": "a2-u11-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Can",
+        "you",
+        "recommend",
+        "a",
+        "good",
+        "review",
+        "site?"
+      ],
+      "acceptedEn": [
+        "Can you recommend a good review site?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Recommend a good...' pa 'to'."
+    }
+  ]
+}

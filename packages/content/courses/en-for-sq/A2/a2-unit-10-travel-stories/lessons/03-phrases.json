@@ -1,0 +1,140 @@
+{
+  "id": "a2-u10-l03-phrases",
+  "unitId": "a2-u10-travel-stories",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale në hotel dhe aeroport",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-breakfast-included",
+      "textEn": "Is breakfast included?",
+      "meaningSq": "A është i përfshirë mëngjesi?",
+      "register": "neutral",
+      "contextSq": "Pyetja më praktike kur bën check-in në hotel.",
+      "exampleEn": "Our room looks great! Is breakfast included?",
+      "exampleSq": "Dhoma jonë duket shkëlqyeshëm! A është i përfshirë mëngjesi?",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-flight-delayed",
+      "textEn": "My flight was delayed.",
+      "meaningSq": "Fluturimi im u vonua.",
+      "register": "neutral",
+      "contextSq": "Kur njofton hotelin ose personin që po të pret në aeroport.",
+      "exampleEn": "I'll arrive after midnight because my flight was delayed.",
+      "exampleSq": "Do të mbërrij pas mesnate sepse fluturimi im u vonua.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-get-refund",
+      "textEn": "Could I get a refund?",
+      "meaningSq": "A mund të marr rimbursim (paratë mbrapsht)?",
+      "register": "formal",
+      "contextSq": "Kërkesë e sjellshme kur shërbimi anulohet ose nuk funksionon.",
+      "exampleEn": "The train was canceled. Could I get a refund, please?",
+      "exampleSq": "Treni u anulua. A mund të marr rimbursim, ju lutem?",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-safe-travels",
+      "textEn": "Safe travels!",
+      "meaningSq": "Udhëtim të mbarë!",
+      "register": "neutral",
+      "contextSq": "Urim i ngrohtë dhe modern kur dikush niset për udhëtim.",
+      "exampleEn": "See you next month! Have fun and safe travels!",
+      "exampleSq": "Shihemi muajin tjetër! Kalo bukur dhe udhëtim të mbarë!",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u10-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Mikja jote po niset për në aeroport. Çfarë i uron?",
+      "options": [
+        "Safe travels!",
+        "Get a refund!",
+        "Is breakfast included?"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Safe travels!' = Udhëtim të mbarë / të sigurt!"
+    },
+    {
+      "id": "a2-u10-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Is breakfast included?",
+          "sq": "A është mëngjesi i përfshirë?"
+        },
+        {
+          "id": "p2",
+          "en": "My flight was delayed.",
+          "sq": "Fluturimi im u vonua."
+        },
+        {
+          "id": "p3",
+          "en": "Could I get a refund?",
+          "sq": "A mund të marr rimbursim?"
+        },
+        {
+          "id": "p4",
+          "en": "Safe travels!",
+          "sq": "Udhëtim të mbarë!"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje praktike udhëtimi."
+    },
+    {
+      "id": "a2-u10-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "Excuse me, is breakfast included in this rate?",
+      "options": [
+        "Më falni, a është mëngjesi i përfshirë në këtë tarifë?",
+        "Ku mund ta marr kartën e imbarkimit?",
+        "Bagazhi im nuk ka mbërritur ende."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Included in this rate' = e përfshirë në këtë çmim/tarifë."
+    },
+    {
+      "id": "a2-u10-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Safe travels!",
+      "acceptedSq": [
+        "Udhëtim të mbarë!",
+        "Rrugë të mbarë!"
+      ],
+      "hintSq": "Urim për udhëtarët.",
+      "errorTags": [],
+      "explanationSq": "Urim standard në anglisht."
+    },
+    {
+      "id": "a2-u10-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo kërkesën e sjellshme: A mund të marr rimbursim?",
+      "tokens": [
+        "Could",
+        "I",
+        "get",
+        "a",
+        "refund?"
+      ],
+      "acceptedEn": [
+        "Could I get a refund?"
+      ],
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'A refund' është e numërueshme në njëjës, ndaj merr nyjën 'a'."
+    }
+  ]
+}

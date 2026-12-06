@@ -1,0 +1,119 @@
+{
+  "id": "a2-u10-l02-grammar",
+  "unitId": "a2-u10-travel-stories",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Forma Pësore (Passive) & Emrat e panumërueshëm",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-a2-passive-intro",
+    "slug": "a2-passive-intro",
+    "titleSq": "Forma pësore ('is/was + V3') dhe emrat e panumërueshëm",
+    "explanationSq": "Kur nuk na intereson kush e bëri veprimin, por çfarë ndodhi me objektin, përdorim Pësoren: 'am/is/are + V3' për të tashmen ('Breakfast is included') dhe 'was/were + V3' për të shkuarën ('The flight was delayed'). Gjithashtu kujto emrat e panumërueshëm në anglisht: 'luggage, information, advice, news' — nuk marrin kurrë '-s' dhe ndiqen nga folja në njëjës ('is', 'was').",
+    "albanianContrastSq": "Në shqip themi 'Këto informacione janë të dobishme' ose 'Bagazhet e mia humbën' (në shumës!). Në anglisht, 'informations' dhe 'luggages' janë gabime klasike — duhet 'This information is helpful' dhe 'My luggage was lost'.",
+    "commonErrors": [
+      {
+        "wrong": "The hotel gave us useful informations.",
+        "right": "The hotel gave us useful information.",
+        "noteSq": "'Information' është e panumërueshme; kurrë mos shto '-s'.",
+        "errorTag": "ALB_UNCOUNTABLE"
+      },
+      {
+        "wrong": "The flight delayed yesterday.",
+        "right": "The flight was delayed yesterday.",
+        "noteSq": "Fluturimi u vonua nga kushtet/kompania, prandaj duhet forma pësore 'was delayed'.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "A2"
+  },
+  "exercises": [
+    {
+      "id": "a2-u10-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "These advices are great.",
+        "This advice is great.",
+        "Those luggages were heavy."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Advice', 'information' dhe 'luggage' përdoren vetëm në njëjës pa '-s'."
+    },
+    {
+      "id": "a2-u10-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën pësore në të tashmen:",
+      "sentenceWithBlank": "Free Wi-Fi ___ included in the room price.",
+      "accepted": [
+        "is"
+      ],
+      "options": [
+        "is",
+        "are",
+        "does",
+        "has"
+      ],
+      "errorTags": [],
+      "explanationSq": "Pësorja: 'is included' (është i përfshirë)."
+    },
+    {
+      "id": "a2-u10-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Biletat u dërguan me email.",
+      "tokens": [
+        "The",
+        "tickets",
+        "were",
+        "sent",
+        "by",
+        "email."
+      ],
+      "acceptedEn": [
+        "The tickets were sent by email."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Shumës në të shkuarën pësore: 'The tickets were sent'."
+    },
+    {
+      "id": "a2-u10-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "English",
+        "is",
+        "spoken",
+        "at",
+        "the",
+        "reception."
+      ],
+      "acceptedEn": [
+        "English is spoken at the reception."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pësorja e së tashmes: 'is spoken'."
+    },
+    {
+      "id": "a2-u10-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Fluturimi u anulua.",
+      "acceptedEn": [
+        "The flight was canceled.",
+        "The flight was cancelled."
+      ],
+      "hintSq": "Përdor formën pësore 'was canceled'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pësorja e së shkuarës: 'was canceled'."
+    }
+  ]
+}

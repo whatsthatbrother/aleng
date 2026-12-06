@@ -1,0 +1,117 @@
+{
+  "id": "a2-u07-l04-checkpoint",
+  "unitId": "a2-u07-past-continuous",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Tregime dhe ndodhi (Past Continuous)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u07-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "You was talking on the phone.",
+        "You were talking on the phone.",
+        "You were talk on the phone."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Me 'you' përdoret gjithmonë 'were + -ing'."
+    },
+    {
+      "id": "a2-u07-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso veprimin që po vazhdonte:",
+      "sentenceWithBlank": "I was ___ breakfast when you knocked on the door.",
+      "accepted": [
+        "making",
+        "having",
+        "eating",
+        "cooking"
+      ],
+      "options": [
+        "making",
+        "make",
+        "made",
+        "makes"
+      ],
+      "errorTags": [],
+      "explanationSq": "Pas 'was' vjen folja me '-ing': 'making'."
+    },
+    {
+      "id": "a2-u07-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ndërsa po ecnim, filloi të binte shi.",
+      "tokens": [
+        "While",
+        "we",
+        "were",
+        "walking,",
+        "it",
+        "started",
+        "to",
+        "rain."
+      ],
+      "acceptedEn": [
+        "While we were walking, it started to rain."
+      ],
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'While + Past Continuous', pastaj 'Past Simple'."
+    },
+    {
+      "id": "a2-u07-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk e vura re mesazhin.",
+      "acceptedEn": [
+        "I didn't notice the message.",
+        "I did not notice the message."
+      ],
+      "hintSq": "Përdor 'I didn't notice...'",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Pas 'didn't' përdoret forma bazë 'notice'."
+    },
+    {
+      "id": "a2-u07-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Suddenly, the stranger dropped his bag.",
+      "options": [
+        "Papritur, të panjohurit i ra çanta nga dora.",
+        "I panjohuri qeshi me zë të lartë.",
+        "Ne po pinim kafe së bashku."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Suddenly' = papritur; 'dropped' = i ra."
+    },
+    {
+      "id": "a2-u07-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "To",
+        "be",
+        "honest,",
+        "I",
+        "wasn't",
+        "listening."
+      ],
+      "acceptedEn": [
+        "To be honest, I wasn't listening."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Mohimi i Past Continuous: 'wasn't + -ing'."
+    }
+  ]
+}

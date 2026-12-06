@@ -1,0 +1,142 @@
+{
+  "id": "a2-u09-l03-phrases",
+  "unitId": "a2-u09-work-career",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale në punë dhe zyrë",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-in-charge-of",
+      "textEn": "I'm in charge of the project.",
+      "meaningSq": "Jam përgjegjës / në krye të projektit.",
+      "register": "neutral",
+      "contextSq": "Shprehje e shkëlqyer për të treguar rolin tënd në CV ose intervistë.",
+      "exampleEn": "In my last job, I was in charge of customer support.",
+      "exampleSq": "Në punën e fundit, isha përgjegjës për mbështetjen e klientëve.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-meet-deadline",
+      "textEn": "Meet the deadline",
+      "meaningSq": "Respektoj / kap afatin në kohë",
+      "register": "formal",
+      "contextSq": "Bashkëvajtja e saktë në anglisht është 'meet a deadline' (jo 'catch').",
+      "exampleEn": "We worked extra hours to meet the deadline.",
+      "exampleSq": "Punuam orë shtesë për ta kapur afatin.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-work-from-home",
+      "textEn": "Work from home",
+      "meaningSq": "Punoj nga shtëpia (remote)",
+      "register": "neutral",
+      "contextSq": "Shprehje e përditshme për punën në distancë.",
+      "exampleEn": "Our team can work from home twice a week.",
+      "exampleSq": "Ekipi ynë mund të punojë nga shtëpia dy herë në javë.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-keep-in-touch",
+      "textEn": "Keep in touch!",
+      "meaningSq": "Mbetemi në kontakt!",
+      "register": "neutral",
+      "contextSq": "Përdoret me kolegë, miq ose pas një interviste/takimi.",
+      "exampleEn": "It was great meeting you. Let's keep in touch!",
+      "exampleSq": "Ishte kënaqësi që u takuam. Le të mbetemi në kontakt!",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u09-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila folje shkon natyrshëm para 'the deadline'?",
+      "options": [
+        "meet the deadline",
+        "do the deadline",
+        "say the deadline"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "'Meet the deadline' = e dorëzoj punën brenda afatit."
+    },
+    {
+      "id": "a2-u09-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "In charge of...",
+          "sq": "Përgjegjës për..."
+        },
+        {
+          "id": "p2",
+          "en": "Meet the deadline",
+          "sq": "Kap afatin në kohë"
+        },
+        {
+          "id": "p3",
+          "en": "Work from home",
+          "sq": "Punoj nga shtëpia"
+        },
+        {
+          "id": "p4",
+          "en": "Keep in touch",
+          "sq": "Mbetemi në kontakt"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje kyçe për mjedisin profesional."
+    },
+    {
+      "id": "a2-u09-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "I'm in charge of training new colleagues.",
+      "options": [
+        "Jam përgjegjës për trajnimin e kolegëve të rinj.",
+        "Punoj nga shtëpia çdo ditë.",
+        "Kërkoj një punë me orar të pjesshëm."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'In charge of + -ing' = përgjegjës për..."
+    },
+    {
+      "id": "a2-u09-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Let's keep in touch!",
+      "acceptedSq": [
+        "Le të mbetemi në kontakt!",
+        "Mbetemi në kontakt!"
+      ],
+      "hintSq": "Shprehje e ngrohtë në mbyllje të takimit.",
+      "errorTags": [],
+      "explanationSq": "'Keep in touch' = mbajmë lidhjet."
+    },
+    {
+      "id": "a2-u09-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: A mund të punosh nga shtëpia?",
+      "tokens": [
+        "Can",
+        "you",
+        "work",
+        "from",
+        "home?"
+      ],
+      "acceptedEn": [
+        "Can you work from home?"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Work from home' = punoj nga shtëpia."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "a2-u12-l02-grammar",
+  "unitId": "a2-u12-goals-review",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Used to & Fjalitë lidhore (who / which / where)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-a2-used-to-relative",
+    "slug": "a2-used-to-relative",
+    "titleSq": "Zakonet e dikurshme ('used to') & Përemrat lidhorë (who / which / where)",
+    "explanationSq": "'Used to + folje bazë' përdoret vetëm për zakone ose gjendje të së kaluarës që nuk janë më sot ('I used to drink too much coffee, but now I drink tea'). Kujdes: për zakone të tashme përdoret 'usually', kurrë 'use to'. Për të lidhur fjalitë përdorim 'who' për njerëz ('The teacher who helped me'), 'which/that' për gjëra ('The book which I read') dhe 'where' për vende.",
+    "albanianContrastSq": "Shqipfolësit shpesh ngatërrojnë 'used to' me 'usually' (duke thënë gabimisht 'I use to wake up at 7' për të sotmen), si dhe përdorin 'which' për njerëz ('The friend which lives...'). Për njerëzit përdor gjithmonë 'who' (ose 'that').",
+    "commonErrors": [
+      {
+        "wrong": "The friend which called me lives in Berlin.",
+        "right": "The friend who called me lives in Berlin.",
+        "noteSq": "Për njerëzit përdoret 'who' (jo 'which').",
+        "errorTag": "ALB_GENDER_PRONOUN"
+      },
+      {
+        "wrong": "Now I use to study every morning.",
+        "right": "Now I usually study every morning.",
+        "noteSq": "'Used to' është vetëm për të kaluarën; për zakonet e sotme përdoret 'usually'.",
+        "errorTag": "ALB_FALSE_FRIEND"
+      }
+    ],
+    "cefr": "A2"
+  },
+  "exercises": [
+    {
+      "id": "a2-u12-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë përemrin lidhor për personin?",
+      "options": [
+        "The woman which works here speaks four languages.",
+        "The woman who works here speaks four languages.",
+        "The woman where works here speaks four languages."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ],
+      "explanationSq": "Për njerëz përdoret 'who'."
+    },
+    {
+      "id": "a2-u12-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me përemrin lidhor për vendin:",
+      "sentenceWithBlank": "That is the café ___ we met last summer.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "where",
+        "who",
+        "which",
+        "when"
+      ],
+      "errorTags": [],
+      "explanationSq": "Për vende ku ndodh një veprim përdoret 'where'."
+    },
+    {
+      "id": "a2-u12-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë për zakonin e dikurshëm: Dikur jetoja në Shkodër.",
+      "tokens": [
+        "I",
+        "used",
+        "to",
+        "live",
+        "in",
+        "Shkodër."
+      ],
+      "acceptedEn": [
+        "I used to live in Shkodër."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Used to + live' tregon gjendje të mëparshme."
+    },
+    {
+      "id": "a2-u12-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Did",
+        "you",
+        "use",
+        "to",
+        "play",
+        "football",
+        "at",
+        "school?"
+      ],
+      "acceptedEn": [
+        "Did you use to play football at school?"
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'Did' në pyetje, '-d' hiqet: 'Did you use to...?'"
+    },
+    {
+      "id": "a2-u12-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ky është aplikacioni që më ndihmon.",
+      "acceptedEn": [
+        "This is the app that helps me.",
+        "This is the app which helps me."
+      ],
+      "hintSq": "Përdor 'which' ose 'that' për gjëra.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Për sende përdorim 'which / that'."
+    }
+  ]
+}

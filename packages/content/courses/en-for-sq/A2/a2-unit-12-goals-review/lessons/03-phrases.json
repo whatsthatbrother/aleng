@@ -1,0 +1,140 @@
+{
+  "id": "a2-u12-l03-phrases",
+  "unitId": "a2-u12-goals-review",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje motivuese dhe përmbyllëse A2",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-step-by-step",
+      "textEn": "Step by step.",
+      "meaningSq": "Hap pas hapi.",
+      "register": "neutral",
+      "contextSq": "Për çdo proces mësimi ose projekti që ndërtohet me qetësi.",
+      "exampleEn": "Don't rush—your English will improve step by step.",
+      "exampleSq": "Mos u ngut — anglishtja jote do të përmirësohet hap pas hapi.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-practice-perfect",
+      "textEn": "Practice makes perfect.",
+      "meaningSq": "Praktika të bën të përsosur.",
+      "register": "neutral",
+      "contextSq": "Shprehja klasike kur gabon dhe vazhdon ushtrimin.",
+      "exampleEn": "Keep speaking every day; practice makes perfect!",
+      "exampleSq": "Vazhdo fol çdo ditë; praktika të bën të përsosur!",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-proud-of-myself",
+      "textEn": "I'm proud of myself.",
+      "meaningSq": "Jam krenar / krenare me veten.",
+      "register": "neutral",
+      "contextSq": "Kur përfundon një objektiv si niveli A2.",
+      "exampleEn": "I finished all twelve units of A2—I'm proud of myself!",
+      "exampleSq": "Përfundova të dymbëdhjetë njësitë e A2 — jam krenar me veten!",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-time-flies",
+      "textEn": "Time flies!",
+      "meaningSq": "Koha fluturon!",
+      "register": "informal",
+      "contextSq": "Kur sheh sa shpejt kanë kaluar muajt ose biseda.",
+      "exampleEn": "Have we already been studying for an hour? Time flies!",
+      "exampleSq": "A kemi një orë që po studiojmë? Koha fluturon!",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u12-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua në anglisht 'Jam krenar me veten'?",
+      "options": [
+        "I am proud for me.",
+        "I'm proud of myself.",
+        "Time flies of me."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Gjithmonë thuhet 'proud of + myself / someone'."
+    },
+    {
+      "id": "a2-u12-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Step by step.",
+          "sq": "Hap pas hapi."
+        },
+        {
+          "id": "p2",
+          "en": "Practice makes perfect.",
+          "sq": "Praktika të bën të përsosur."
+        },
+        {
+          "id": "p3",
+          "en": "I'm proud of myself.",
+          "sq": "Jam krenar me veten."
+        },
+        {
+          "id": "p4",
+          "en": "Time flies!",
+          "sq": "Koha fluturon!"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Katër shprehje pozitive për ta mbyllur nivelin A2."
+    },
+    {
+      "id": "a2-u12-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "You improved step by step and reached A2!",
+      "options": [
+        "U përmirësove hap pas hapi dhe arrite nivelin A2!",
+        "Koha fluturoi pa mësuar gjë.",
+        "Dikur jetoja në fshat."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Improved step by step' = u përmirësove hap pas hapi."
+    },
+    {
+      "id": "a2-u12-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Time flies!",
+      "acceptedSq": [
+        "Koha fluturon!",
+        "Sa shpejt kalon koha!"
+      ],
+      "hintSq": "Shprehje shumë e njohur kur koha kalon shpejt.",
+      "errorTags": [],
+      "explanationSq": "'Time flies!' = Koha fluturon!"
+    },
+    {
+      "id": "a2-u12-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Praktika të bën të përsosur.",
+      "tokens": [
+        "Practice",
+        "makes",
+        "perfect."
+      ],
+      "acceptedEn": [
+        "Practice makes perfect."
+      ],
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "'Practice' është në njëjës, ndaj folja merr '-s': 'makes'."
+    }
+  ]
+}

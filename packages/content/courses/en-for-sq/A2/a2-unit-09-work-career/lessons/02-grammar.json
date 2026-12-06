@@ -1,0 +1,124 @@
+{
+  "id": "a2-u09-l02-grammar",
+  "unitId": "a2-u09-work-career",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Foljet me -ing (Gerund) vs to + folje",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-a2-gerund-infinitive",
+    "slug": "a2-gerund-infinitive",
+    "titleSq": "Kur përdorim '-ing' (enjoy, finish) kundrejt 'to + folje' (want, decide)",
+    "explanationSq": "Pas foljeve si 'enjoy, finish, mind, suggest, avoid', folja tjetër merr patjetër '-ing' ('I enjoy working in a team'). Pas foljeve si 'want, hope, decide, plan, need, promise', përdoret 'to + folje' ('I want to apply'). Gjithashtu pas çdo parafjale ('good at speaking', 'interested in learning') vjen gjithmonë '-ing'.",
+    "albanianContrastSq": "Në shqip të gjitha këto lidhen me 'të': 'Më pëlqen të punoj', 'Dua të punoj'. Prandaj shqipfolësit shpesh thonë gabimisht 'I enjoy to work' ose 'I finished to read'. Mbaj mend: 'enjoy / finish / suggest / good at' + '-ing'!",
+    "commonErrors": [
+      {
+        "wrong": "I enjoy to work with friendly colleagues.",
+        "right": "I enjoy working with friendly colleagues.",
+        "noteSq": "'Enjoy' ndiqet gjithmonë nga '-ing', kurrë nga 'to'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "She is good at speak English.",
+        "right": "She is good at speaking English.",
+        "noteSq": "Pas parafjalës 'at' (dhe 'in, for, about') folja merr '-ing'.",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "A2"
+  },
+  "exercises": [
+    {
+      "id": "a2-u09-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "I finished to write the report.",
+        "I finished writing the report.",
+        "I enjoy to write reports."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Finish' dhe 'enjoy' kërkojnë gjithmonë '-ing'."
+    },
+    {
+      "id": "a2-u09-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e saktë të 'learn':",
+      "sentenceWithBlank": "I am interested in ___ new computer skills.",
+      "accepted": [
+        "learning"
+      ],
+      "options": [
+        "learning",
+        "to learn",
+        "learn",
+        "learned"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas parafjalës 'in' vjen folja me '-ing': 'learning'."
+    },
+    {
+      "id": "a2-u09-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Shpresoj të gjej një punë të mirë.",
+      "tokens": [
+        "I",
+        "hope",
+        "to",
+        "find",
+        "a",
+        "good",
+        "job."
+      ],
+      "acceptedEn": [
+        "I hope to find a good job."
+      ],
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'hope' përdoret 'to + folje': 'hope to find'."
+    },
+    {
+      "id": "a2-u09-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "He",
+        "suggested",
+        "taking",
+        "a",
+        "short",
+        "break."
+      ],
+      "acceptedEn": [
+        "He suggested taking a short break."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Suggest' ndiqet nga '-ing' ('suggested taking')."
+    },
+    {
+      "id": "a2-u09-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Më pëlqen të punoj me njerëz.",
+      "acceptedEn": [
+        "I enjoy working with people.",
+        "I like working with people.",
+        "I like to work with people."
+      ],
+      "hintSq": "Përdor 'I enjoy working...'",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Enjoy + working'."
+    }
+  ]
+}

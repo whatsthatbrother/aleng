@@ -40,6 +40,7 @@ type PracticeTab =
   | "pronunciation"
   | "writing"
   | "speaking";
+type CefrFilter = "all" | "A1" | "A2";
 
 const genreLabelSq: Record<ReadingData["genre"], string> = {
   story: "Tregim",
@@ -82,6 +83,7 @@ export function PracticeHub({
   serverCompletedPractice,
 }: PracticeHubProps) {
   const [tab, setTab] = useState<PracticeTab>("reading");
+  const [cefrFilter, setCefrFilter] = useState<CefrFilter>("all");
   const guest = useGuestState();
 
   const isCompleted = (id: string) =>
@@ -95,11 +97,34 @@ export function PracticeHub({
     return entry ? Math.round(entry.bestScore * 100) : null;
   };
 
-  const readingDone = readings.filter((r) => isCompleted(r.id)).length;
-  const dialogueDone = dialogues.filter((d) => isCompleted(d.id)).length;
-  const pronDone = pronDrills.filter((p) => isCompleted(p.id)).length;
-  const writingDone = writingPrompts.filter((w) => isCompleted(w.id)).length;
-  const speakingDone = speakingScenarios.filter((s) => isCompleted(s.id)).length;
+  const filteredReadings =
+    cefrFilter === "all"
+      ? readings
+      : readings.filter((r) => r.cefr === cefrFilter);
+  const filteredDialogues =
+    cefrFilter === "all"
+      ? dialogues
+      : dialogues.filter((d) => d.cefr === cefrFilter);
+  const filteredPronDrills =
+    cefrFilter === "all"
+      ? pronDrills
+      : pronDrills.filter((p) => p.cefr === cefrFilter);
+  const filteredWritingPrompts =
+    cefrFilter === "all"
+      ? writingPrompts
+      : writingPrompts.filter((w) => w.cefr === cefrFilter);
+  const filteredSpeakingScenarios =
+    cefrFilter === "all"
+      ? speakingScenarios
+      : speakingScenarios.filter((s) => s.cefr === cefrFilter);
+
+  const readingDone = filteredReadings.filter((r) => isCompleted(r.id)).length;
+  const dialogueDone = filteredDialogues.filter((d) => isCompleted(d.id)).length;
+  const pronDone = filteredPronDrills.filter((p) => isCompleted(p.id)).length;
+  const writingDone = filteredWritingPrompts.filter((w) => isCompleted(w.id)).length;
+  const speakingDone = filteredSpeakingScenarios.filter((s) =>
+    isCompleted(s.id)
+  ).length;
 
   return (
     <div className="space-y-5">
@@ -125,7 +150,7 @@ export function PracticeHub({
         >
           <BookText className="h-4 w-4 text-emerald-600 dark:text-emerald-400 mb-1" />
           <div className="text-sm font-extrabold">
-            {readingDone}/{readings.length}
+            {readingDone}/{filteredReadings.length}
           </div>
           <div className="text-[11px] font-medium text-muted-foreground">
             Lexim
@@ -144,7 +169,7 @@ export function PracticeHub({
         >
           <Headphones className="h-4 w-4 text-sky-600 dark:text-sky-400 mb-1" />
           <div className="text-sm font-extrabold">
-            {dialogueDone}/{dialogues.length}
+            {dialogueDone}/{filteredDialogues.length}
           </div>
           <div className="text-[11px] font-medium text-muted-foreground">
             Dëgjim
@@ -163,7 +188,7 @@ export function PracticeHub({
         >
           <Mic className="h-4 w-4 text-amber-600 dark:text-amber-400 mb-1" />
           <div className="text-sm font-extrabold">
-            {pronDone}/{pronDrills.length}
+            {pronDone}/{filteredPronDrills.length}
           </div>
           <div className="text-[11px] font-medium text-muted-foreground">
             Shqiptim
@@ -182,7 +207,7 @@ export function PracticeHub({
         >
           <PenLine className="h-4 w-4 text-emerald-600 dark:text-emerald-400 mb-1" />
           <div className="text-sm font-extrabold">
-            {writingDone}/{writingPrompts.length}
+            {writingDone}/{filteredWritingPrompts.length}
           </div>
           <div className="text-[11px] font-medium text-muted-foreground">
             Shkrim
@@ -201,7 +226,7 @@ export function PracticeHub({
         >
           <MessageSquare className="h-4 w-4 text-sky-600 dark:text-sky-400 mb-1" />
           <div className="text-sm font-extrabold">
-            {speakingDone}/{speakingScenarios.length}
+            {speakingDone}/{filteredSpeakingScenarios.length}
           </div>
           <div className="text-[11px] font-medium text-muted-foreground">
             Biseda
@@ -259,6 +284,37 @@ export function PracticeHub({
         </Link>
       </div>
 
+      {/* CEFR Level Filter Pills */}
+      <div
+        role="group"
+        aria-label="Filtro sipas nivelit CEFR"
+        className="flex flex-wrap items-center gap-1.5"
+      >
+        {(
+          [
+            ["all", "Të gjitha"],
+            ["A1", "A1"],
+            ["A2", "A2"],
+          ] as const
+        ).map(([val, label]) => (
+          <button
+            key={val}
+            type="button"
+            onClick={() => setCefrFilter(val)}
+            className={cn(
+              "rounded-lg border px-2.5 py-1 text-xs font-bold transition-colors",
+              cefrFilter === val
+                ? val === "A2"
+                  ? "border-sky-500 bg-sky-500/15 text-sky-800 dark:text-sky-300"
+                  : "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
+                : "border-border text-muted-foreground hover:text-foreground"
+            )}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
       {/* 5 Tabs Bar */}
       <div
         role="tablist"
@@ -267,11 +323,11 @@ export function PracticeHub({
       >
         {(
           [
-            ["reading", `Lexim (${readings.length})`],
-            ["listening", `Dëgjim (${dialogues.length})`],
-            ["pronunciation", `Shqiptim (${pronDrills.length})`],
-            ["writing", `Shkrim (${writingPrompts.length})`],
-            ["speaking", `Biseda (${speakingScenarios.length})`],
+            ["reading", `Lexim (${filteredReadings.length})`],
+            ["listening", `Dëgjim (${filteredDialogues.length})`],
+            ["pronunciation", `Shqiptim (${filteredPronDrills.length})`],
+            ["writing", `Shkrim (${filteredWritingPrompts.length})`],
+            ["speaking", `Biseda (${filteredSpeakingScenarios.length})`],
           ] as const
         ).map(([val, label]) => (
           <button
@@ -295,7 +351,7 @@ export function PracticeHub({
       {/* Tab Content */}
       {tab === "reading" && (
         <div className="space-y-3">
-          {readings.map((reading) => {
+          {filteredReadings.map((reading) => {
             const done = isCompleted(reading.id);
             const scorePct = getScorePercent(reading.id);
             return (
@@ -359,7 +415,7 @@ export function PracticeHub({
 
       {tab === "listening" && (
         <div className="space-y-3">
-          {dialogues.map((dial) => {
+          {filteredDialogues.map((dial) => {
             const done = isCompleted(dial.id);
             const scorePct = getScorePercent(dial.id);
             return (
@@ -420,7 +476,7 @@ export function PracticeHub({
 
       {tab === "pronunciation" && (
         <div className="space-y-3">
-          {pronDrills.map((drill) => {
+          {filteredPronDrills.map((drill) => {
             const done = isCompleted(drill.id);
             const scorePct = getScorePercent(drill.id);
             return (
@@ -439,6 +495,12 @@ export function PracticeHub({
                   <CardContent className="p-4 flex items-start justify-between gap-3">
                     <div className="space-y-1.5 min-w-0">
                       <div className="flex flex-wrap items-center gap-1.5">
+                        <Badge
+                          variant="secondary"
+                          className="text-[10px] font-bold"
+                        >
+                          {drill.cefr}
+                        </Badge>
                         <Badge
                           variant="outline"
                           className="border-amber-500/40 bg-amber-500/10 text-amber-800 dark:text-amber-300 font-mono text-[11px]"
@@ -477,7 +539,7 @@ export function PracticeHub({
 
       {tab === "writing" && (
         <div className="space-y-3">
-          {writingPrompts.map((prompt) => {
+          {filteredWritingPrompts.map((prompt) => {
             const done = isCompleted(prompt.id);
             const scorePct = getScorePercent(prompt.id);
             return (
@@ -534,7 +596,7 @@ export function PracticeHub({
 
       {tab === "speaking" && (
         <div className="space-y-3">
-          {speakingScenarios.map((scenario) => {
+          {filteredSpeakingScenarios.map((scenario) => {
             const done = isCompleted(scenario.id);
             const scorePct = getScorePercent(scenario.id);
             return (

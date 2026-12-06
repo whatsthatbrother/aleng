@@ -1,0 +1,117 @@
+{
+  "id": "a2-u09-l04-checkpoint",
+  "unitId": "a2-u09-work-career",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Puna, CV-ja dhe intervistat",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u09-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "I enjoy to learn new skills.",
+        "I enjoy learning new skills.",
+        "I want learning new skills."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Enjoy + -ing', kurse 'want + to + folje'."
+    },
+    {
+      "id": "a2-u09-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën pas 'good':",
+      "sentenceWithBlank": "Besa is very good ___ solving difficult problems.",
+      "accepted": [
+        "at"
+      ],
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Gjithmonë 'good at + -ing' (jo 'good in')."
+    },
+    {
+      "id": "a2-u09-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ne duhet ta kapim afatin të premten.",
+      "tokens": [
+        "We",
+        "must",
+        "meet",
+        "the",
+        "deadline",
+        "on",
+        "Friday."
+      ],
+      "acceptedEn": [
+        "We must meet the deadline on Friday."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Para ditëve të javës përdoret 'on Friday'."
+    },
+    {
+      "id": "a2-u09-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Aplikova për punë dje.",
+      "acceptedEn": [
+        "I applied for a job yesterday.",
+        "I applied for the job yesterday."
+      ],
+      "hintSq": "Përdor 'applied for a job'.",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "'Apply for' + 'a job' + 'yesterday'."
+    },
+    {
+      "id": "a2-u09-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "They offered me a great salary after the interview.",
+      "options": [
+        "Ata më ofruan një pagë të shkëlqyer pas intervistës.",
+        "Unë nuk shkova në intervistë.",
+        "Intervista u shty për javën tjetër."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Salary' = pagë; 'interview' = intervistë."
+    },
+    {
+      "id": "a2-u09-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "I",
+        "am",
+        "in",
+        "charge",
+        "of",
+        "the",
+        "schedule."
+      ],
+      "acceptedEn": [
+        "I am in charge of the schedule."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'In charge of' = përgjegjës për."
+    }
+  ]
+}

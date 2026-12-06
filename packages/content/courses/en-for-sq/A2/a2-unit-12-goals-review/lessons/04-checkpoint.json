@@ -1,0 +1,116 @@
+{
+  "id": "a2-u12-l04-checkpoint",
+  "unitId": "a2-u12-goals-review",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Qëllimet, zakonet e dikurshme dhe Përsëritja A2",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u12-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Përsëritje A2 — Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "If it will rain, I stayed home.",
+        "I have lived here since 2021.",
+        "My phone is better from yours."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Have lived since 2021' (Present Perfect), jo 'will' pas 'if' dhe jo 'from' te krahasimi."
+    },
+    {
+      "id": "a2-u12-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin lidhor për personin:",
+      "sentenceWithBlank": "The teacher ___ explained this rule was very patient.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "what"
+      ],
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ],
+      "explanationSq": "Për personin ('teacher') përdoret 'who'."
+    },
+    {
+      "id": "a2-u12-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Më pëlqen të praktikohem çdo ditë.",
+      "tokens": [
+        "I",
+        "enjoy",
+        "practicing",
+        "every",
+        "day."
+      ],
+      "acceptedEn": [
+        "I enjoy practicing every day."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'enjoy' vjen '-ing'."
+    },
+    {
+      "id": "a2-u12-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Jam krenar me veten.",
+      "acceptedEn": [
+        "I am proud of myself.",
+        "I'm proud of myself."
+      ],
+      "hintSq": "Përdor 'proud of myself'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Proud of myself'."
+    },
+    {
+      "id": "a2-u12-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "I used to be shy, but now I feel confident speaking English.",
+      "options": [
+        "Dikur isha i turpshëm, por tani ndihem me vetëbesim duke folur anglisht.",
+        "Duhet të ndryshosh zakonin e punës.",
+        "Fluturimi u vonua dy orë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'I used to be shy' = Dikur isha i turpshëm."
+    },
+    {
+      "id": "a2-u12-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "With",
+        "good",
+        "habits,",
+        "you",
+        "will",
+        "achieve",
+        "your",
+        "goals."
+      ],
+      "acceptedEn": [
+        "With good habits, you will achieve your goals."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kombinim i qartë i fjalorit A2."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "a2-dial-03-flight-delay",
+  "cefr": "A2",
+  "titleEn": "At the Airport Help Desk",
+  "titleSq": "Fluturimi i vonuar në aeroport",
+  "settingSq": "Një udhëtar pyet në sportelin e linjës ajrore pasi fluturimi i tij u vonua.",
+  "estMinutes": 4,
+  "xp": 25,
+  "speakers": [
+    {
+      "id": "agent",
+      "name": "Mark",
+      "roleSq": "Agjenti i aeroportit"
+    },
+    {
+      "id": "luan",
+      "name": "Luan",
+      "roleSq": "Udhëtari"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "t1",
+      "speakerId": "luan",
+      "textEn": "Excuse me. My flight to Frankfurt was delayed, and I might miss my connecting plane.",
+      "translationSq": "Më falni. Fluturimi im për në Frankfurt u vonua dhe ndoshta e humbas avionin tjetër lidhës."
+    },
+    {
+      "id": "t2",
+      "speakerId": "agent",
+      "textEn": "I apologize for the inconvenience. May I see your passport and boarding pass, please?",
+      "translationSq": "Kërkoj falje për shqetësimin. A mund ta shoh pasaportën dhe kartën e imbarkimit, ju lutem?"
+    },
+    {
+      "id": "t3",
+      "speakerId": "luan",
+      "textEn": "Sure, here you go. Will my luggage move automatically to the next plane?",
+      "translationSq": "Sigurisht, ja ku i keni. A do të kalojë bagazhi im automatikisht në avionin tjetër?"
+    },
+    {
+      "id": "t4",
+      "speakerId": "agent",
+      "textEn": "Yes, if we book you on the evening flight, your luggage will be transferred automatically.",
+      "translationSq": "Po, nëse ju rezervojmë në fluturimin e mbrëmjes, bagazhi juaj do të transferohet automatikisht."
+    },
+    {
+      "id": "t5",
+      "speakerId": "luan",
+      "textEn": "What if I prefer traveling tomorrow morning instead? Could I get a hotel voucher?",
+      "translationSq": "Po sikur të preferoj të udhëtoj nesër në mëngjes? A mund të marr kupon hoteli?"
+    },
+    {
+      "id": "t6",
+      "speakerId": "agent",
+      "textEn": "Let me check. Yes, a hotel room near the airport and breakfast are included for tonight.",
+      "translationSq": "Më lër të kontrolloj. Po, një dhomë hoteli pranë aeroportit dhe mëngjesi janë të përfshira për sonte."
+    },
+    {
+      "id": "t7",
+      "speakerId": "luan",
+      "textEn": "That's much more convenient! Let's choose tomorrow morning's flight then.",
+      "translationSq": "Kjo është shumë më praktike! Le ta zgjedhim fluturimin e nesërm në mëngjes atëherë."
+    },
+    {
+      "id": "t8",
+      "speakerId": "agent",
+      "textEn": "All done! Here is your new boarding pass and voucher. Safe travels!",
+      "translationSq": "Gjithçka gati! Ja karta e re e imbarkimit dhe kuponi. Udhëtim të mbarë!"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "promptSq": "Pse është i shqetësuar Luani në fillim?",
+      "options": [
+        "Ndoshta humbet avionin lidhës sepse fluturimi u vonua.",
+        "Harroi pasaportën në shtëpi.",
+        "Nuk gjen kafenenë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'I might miss my connecting plane.'"
+    },
+    {
+      "id": "q2",
+      "promptSq": "Çfarë përfshihet me dhomën e hotelit për sonte?",
+      "options": [
+        "Vetëm parkimi",
+        "Mëngjesi ('breakfast')",
+        "Asgjë tjetër"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'A hotel room near the airport and breakfast are included.'"
+    },
+    {
+      "id": "q3",
+      "promptSq": "Cilin fluturim zgjodhi Luani në fund?",
+      "options": [
+        "Fluturimin e mbrëmjes",
+        "Fluturimin e nesërm në mëngjes",
+        "U kthye në shtëpi me tren"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Let's choose tomorrow morning's flight then.'"
+    }
+  ]
+}

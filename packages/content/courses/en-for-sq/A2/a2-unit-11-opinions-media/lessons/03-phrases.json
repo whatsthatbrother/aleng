@@ -1,0 +1,143 @@
+{
+  "id": "a2-u11-l03-phrases",
+  "unitId": "a2-u11-opinions-media",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale për mendime dhe diskutime",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-in-my-opinion",
+      "textEn": "In my opinion...",
+      "meaningSq": "Sipas mendimit tim...",
+      "register": "neutral",
+      "contextSq": "Mënyra më e qartë dhe më e përdorur për të hapur opinionin tënd.",
+      "exampleEn": "In my opinion, the book is much better than the movie.",
+      "exampleSq": "Sipas mendimit tim, libri është shumë më i mirë se filmi.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-couldnt-agree-more",
+      "textEn": "I couldn't agree more.",
+      "meaningSq": "Pajtohem plotësisht! (Nuk mund të pajtohesha më shumë).",
+      "register": "neutral",
+      "contextSq": "Kur je 100% dakord me dikë.",
+      "exampleEn": "Good sleep improves focus. — I couldn't agree more!",
+      "exampleSq": "Gjumi i mirë përmirëson përqendrimin. — Pajtohem plotësisht!",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-worth-watching",
+      "textEn": "It's worth watching.",
+      "meaningSq": "Ia vlen ta shohësh.",
+      "register": "neutral",
+      "contextSq": "Pas 'worth' vjen gjithmonë folja me '-ing' ('worth reading / visiting').",
+      "exampleEn": "That documentary is short, and it's definitely worth watching.",
+      "exampleSq": "Ai dokumentar është i shkurtër dhe ia vlen patjetër ta shohësh.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-fair-enough",
+      "textEn": "Fair enough.",
+      "meaningSq": "E drejtë / E kuptoj arsyen.",
+      "register": "informal",
+      "contextSq": "Kur pranon argumentin ose zgjedhjen e tjetrit me qetësi.",
+      "exampleEn": "I prefer staying in tonight because I'm tired. — Fair enough!",
+      "exampleSq": "Preferoj të rri në shtëpi sonte se jam i lodhur. — E drejtë!",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u11-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Dikush të rekomandon një serial të mirë dhe thotë 'Ia vlen ta shohësh'. Si thuhet?",
+      "options": [
+        "It's worth to watch.",
+        "It's worth watching.",
+        "It's boring watching."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'worth' vjen gjithmonë folja me '-ing': 'worth watching'."
+    },
+    {
+      "id": "a2-u11-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "In my opinion...",
+          "sq": "Sipas mendimit tim..."
+        },
+        {
+          "id": "p2",
+          "en": "I couldn't agree more.",
+          "sq": "Pajtohem plotësisht."
+        },
+        {
+          "id": "p3",
+          "en": "It's worth watching.",
+          "sq": "Ia vlen ta shohësh."
+        },
+        {
+          "id": "p4",
+          "en": "Fair enough.",
+          "sq": "E drejtë / E kuptoj."
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje elegante për biseda e debate të qeta."
+    },
+    {
+      "id": "a2-u11-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "In my opinion, that article is really worth reading.",
+      "options": [
+        "Sipas mendimit tim, ai artikull ia vlen vërtet të lexohet.",
+        "Nuk pajtohem me artikullin.",
+        "Filmi ishte shumë i gjatë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Worth reading' = ia vlen të lexohet."
+    },
+    {
+      "id": "a2-u11-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "I couldn't agree more.",
+      "acceptedSq": [
+        "Pajtohem plotësisht.",
+        "Jam plotësisht dakord.",
+        "Nuk mund të pajtohesha më shumë."
+      ],
+      "hintSq": "Do të thotë pajtim 100%, jo mosmarrëveshje!",
+      "errorTags": [],
+      "explanationSq": "Edhe pse ka 'couldn't', kuptimi është 'jam 100% dakord'."
+    },
+    {
+      "id": "a2-u11-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo shprehjen: Sipas mendimit tim, është i shkëlqyer.",
+      "tokens": [
+        "In",
+        "my",
+        "opinion,",
+        "it's",
+        "great."
+      ],
+      "acceptedEn": [
+        "In my opinion, it's great."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'In my opinion' (jo 'by my opinion')."
+    }
+  ]
+}

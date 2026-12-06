@@ -1,0 +1,142 @@
+{
+  "id": "a2-u07-l03-phrases",
+  "unitId": "a2-u07-past-continuous",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale kur tregon një histori",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-all-of-sudden",
+      "textEn": "All of a sudden...",
+      "meaningSq": "Papritmas / Krejt papritur...",
+      "register": "neutral",
+      "contextSq": "Shprehje shumë ekspresive në vend të 'suddenly' kur tregon një histori.",
+      "exampleEn": "We were walking quietly when, all of a sudden, it started to snow.",
+      "exampleSq": "Po ecnim qetë kur, krejt papritur, filloi të bjerë borë.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-guess-what",
+      "textEn": "Guess what!",
+      "meaningSq": "Gjeje çfarë ndodhi! / Merre me mend!",
+      "register": "informal",
+      "contextSq": "Kur ke një lajm të papritur ose interesant për ta ndarë me dikë.",
+      "exampleEn": "Guess what! I found my lost wallet on the train.",
+      "exampleSq": "Merre me mend! E gjeta portofolin e humbur në tren.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-no-way",
+      "textEn": "No way!",
+      "meaningSq": "S'ka mundësi! / Mos më thuaj!",
+      "register": "informal",
+      "contextSq": "Reagim i natyrshëm habie kur dëgjon diçka të pabesueshme.",
+      "exampleEn": "You met your favorite actor at the airport? No way!",
+      "exampleSq": "E takove aktorin tënd të preferuar në aeroport? S'ka mundësi!",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-to-be-honest",
+      "textEn": "To be honest...",
+      "meaningSq": "Të jem i sinqertë / Me thënë të drejtën...",
+      "register": "neutral",
+      "contextSq": "Kur jep mendimin tënd të vërtetë me mirësjellje.",
+      "exampleEn": "To be honest, I didn't notice anyone behind me.",
+      "exampleSq": "Me thënë të drejtën, nuk vura re askënd pas meje.",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u07-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Shoku të tregon një lajm të çuditshëm dhe ti habitesh shumë. Çfarë thua?",
+      "options": [
+        "No way!",
+        "All of a sudden!",
+        "Get well soon!"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'No way!' është reagimi klasik i habisë në anglisht."
+    },
+    {
+      "id": "a2-u07-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Guess what!",
+          "sq": "Merre me mend!"
+        },
+        {
+          "id": "p2",
+          "en": "No way!",
+          "sq": "S'ka mundësi!"
+        },
+        {
+          "id": "p3",
+          "en": "All of a sudden",
+          "sq": "Krejt papritur"
+        },
+        {
+          "id": "p4",
+          "en": "To be honest",
+          "sq": "Me thënë të drejtën"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Këto shprehje e bëjnë rrëfimin shumë të gjallë."
+    },
+    {
+      "id": "a2-u07-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "To be honest, I was feeling nervous at first.",
+      "options": [
+        "Të jem i sinqertë, po ndihesha nervoz në fillim.",
+        "Krejt papritur ndaloi shiu.",
+        "S'ka mundësi të ndodhë kjo!"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'To be honest' = me thënë të drejtën."
+    },
+    {
+      "id": "a2-u07-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Guess what! I passed the exam!",
+      "acceptedSq": [
+        "Merre me mend! E kalova provimin!",
+        "Gjeje çfarë! E kalova provimin!",
+        "Merre me mend, kalova provimin!"
+      ],
+      "hintSq": "'Guess what!' = Merre me mend!",
+      "errorTags": [],
+      "explanationSq": "Përdoret para lajmeve të gëzueshme."
+    },
+    {
+      "id": "a2-u07-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo shprehjen: Krejt papritur, të gjithë qeshën.",
+      "tokens": [
+        "All",
+        "of",
+        "a",
+        "sudden,",
+        "everyone",
+        "laughed."
+      ],
+      "acceptedEn": [
+        "All of a sudden, everyone laughed."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'All of a sudden' hap fjalinë dramatike."
+    }
+  ]
+}

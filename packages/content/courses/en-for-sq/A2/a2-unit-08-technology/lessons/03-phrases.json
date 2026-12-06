@@ -1,0 +1,142 @@
+{
+  "id": "a2-u08-l03-phrases",
+  "unitId": "a2-u08-technology",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale për thirrje dhe mesazhe",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-battery-died",
+      "textEn": "My battery died.",
+      "meaningSq": "Më vdiq bateria / M'u fik telefoni.",
+      "register": "informal",
+      "contextSq": "Shprehja më natyrale kur telefoni fiket pa bateri.",
+      "exampleEn": "Sorry I couldn't reply earlier—my battery died.",
+      "exampleSq": "Më fal që s'u përgjigja më herët — më ra bateria.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-send-link",
+      "textEn": "I'll send you the link.",
+      "meaningSq": "Do të ta dërgoj linkun.",
+      "register": "neutral",
+      "contextSq": "Kur ndan një takim online, artikull ose dokument.",
+      "exampleEn": "Wait a second, I'll send you the link right now.",
+      "exampleSq": "Prit një sekondë, po ta dërgoj linkun tani.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-hear-me-now",
+      "textEn": "Can you hear me now?",
+      "meaningSq": "A po më dëgjon tani?",
+      "register": "neutral",
+      "contextSq": "Pyetja më e shpeshtë në telefonata ose video-takime kur ikën zëri.",
+      "exampleEn": "Hello? I switched to Wi-Fi. Can you hear me now?",
+      "exampleSq": "Alo? Kalova në Wi-Fi. A po më dëgjon tani?",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-give-it-a-try",
+      "textEn": "Give it a try.",
+      "meaningSq": "Provoje një herë.",
+      "register": "informal",
+      "contextSq": "Kur inkurajon dikë të testojë një aplikacion ose zgjidhje të re.",
+      "exampleEn": "This English app is really helpful. Give it a try!",
+      "exampleSq": "Ky aplikacion për anglisht është shumë i dobishëm. Provoje!",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u08-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Telefoni t'u fik sepse mbeti me 0% karikim. Si e thua në anglisht?",
+      "options": [
+        "My screen attached.",
+        "My battery died.",
+        "Give it a try."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'My battery died' është shprehja standarde."
+    },
+    {
+      "id": "a2-u08-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "My battery died.",
+          "sq": "M'u fik bateria."
+        },
+        {
+          "id": "p2",
+          "en": "Can you hear me now?",
+          "sq": "A më dëgjon tani?"
+        },
+        {
+          "id": "p3",
+          "en": "I'll send you the link.",
+          "sq": "Do të ta dërgoj linkun."
+        },
+        {
+          "id": "p4",
+          "en": "Give it a try.",
+          "sq": "Provoje një herë."
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje të domosdoshme për komunikimin online."
+    },
+    {
+      "id": "a2-u08-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "Can you hear me now? The signal is weak here.",
+      "options": [
+        "A më dëgjon tani? Sinjali është i dobët këtu.",
+        "A mund ta shkarkosh dokumentin?",
+        "Ekrani im është i thyer."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Weak signal' = sinjal i dobët."
+    },
+    {
+      "id": "a2-u08-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Give it a try!",
+      "acceptedSq": [
+        "Provoje!",
+        "Provoje një herë!",
+        "Bëji një provë!"
+      ],
+      "hintSq": "Inkurajim miqësor për të provuar diçka.",
+      "errorTags": [],
+      "explanationSq": "'Give it a try' = provoje."
+    },
+    {
+      "id": "a2-u08-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Do të ta dërgoj dokumentin më vonë.",
+      "tokens": [
+        "I'll",
+        "send",
+        "you",
+        "the",
+        "file",
+        "later."
+      ],
+      "acceptedEn": [
+        "I'll send you the file later."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Send you the file' nuk ka nevojë për 'to' kur personi vjen i pari."
+    }
+  ]
+}

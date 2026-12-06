@@ -1,0 +1,106 @@
+{
+  "id": "a2-dial-01-doctor-visit",
+  "cefr": "A2",
+  "titleEn": "At the Doctor's Clinic",
+  "titleSq": "Vizita te mjeku",
+  "settingSq": "Një pacient flet me doktoreshën për simptomat e gripit dhe recetën.",
+  "estMinutes": 4,
+  "xp": 25,
+  "speakers": [
+    {
+      "id": "doctor",
+      "name": "Dr. Sarah",
+      "roleSq": "Doktoresha"
+    },
+    {
+      "id": "genti",
+      "name": "Genti",
+      "roleSq": "Pacienti"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "t1",
+      "speakerId": "doctor",
+      "textEn": "Good morning, Genti. Thank you for making an appointment. How have you been feeling?",
+      "translationSq": "Mirëmëngjes, Genti. Faleminderit që caktove terminin. Si je ndier?"
+    },
+    {
+      "id": "t2",
+      "speakerId": "genti",
+      "textEn": "Not great, doctor. I've felt under the weather since Tuesday, and I have a bad headache.",
+      "translationSq": "Jo shumë mirë, doktoreshë. Jam ndier pa qejf që nga e marta dhe kam dhimbje të fortë koke."
+    },
+    {
+      "id": "t3",
+      "speakerId": "doctor",
+      "textEn": "Do you have a fever or any other symptoms?",
+      "translationSq": "A ke temperaturë apo ndonjë simptomë tjetër?"
+    },
+    {
+      "id": "t4",
+      "speakerId": "genti",
+      "textEn": "Yes, I had a mild fever last night, and my throat hurts a little.",
+      "translationSq": "Po, mbrëmë kisha pak temperaturë dhe më dhemb pak fyti."
+    },
+    {
+      "id": "t5",
+      "speakerId": "doctor",
+      "textEn": "Let me check your temperature. Hmm, it looks like a seasonal cold. You should stay home and rest.",
+      "translationSq": "Më lër të të mas temperaturën. Hmm, duket si ftohje sezonale. Duhet të rrish në shtëpi dhe të pushosh."
+    },
+    {
+      "id": "t6",
+      "speakerId": "genti",
+      "textEn": "Do I need a prescription for antibiotics?",
+      "translationSq": "A më duhet recetë për antibiotikë?"
+    },
+    {
+      "id": "t7",
+      "speakerId": "doctor",
+      "textEn": "No, you don't have to take antibiotics. Just drink warm tea and take these vitamins for five days.",
+      "translationSq": "Jo, nuk ke pse të marrësh antibiotikë. Vetëm pi çaj të ngrohtë dhe merr këto vitamina për pesë ditë."
+    },
+    {
+      "id": "t8",
+      "speakerId": "genti",
+      "textEn": "Thank you very much, doctor! I'll take it easy for the next two days.",
+      "translationSq": "Faleminderit shumë, doktoreshë! Do ta marr shtruar këto dy ditët e ardhshme."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "promptSq": "Që kur nuk është ndier mirë Genti?",
+      "options": [
+        "Që nga e marta",
+        "Vetëm këtë mëngjes",
+        "Që nga muaji i kaluar"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'I've felt under the weather since Tuesday.'"
+    },
+    {
+      "id": "q2",
+      "promptSq": "Çfarë thotë doktoresha për antibiotikët?",
+      "options": [
+        "Duhet t'i marrë patjetër për 10 ditë.",
+        "Nuk ka nevojë t'i marrë ('don't have to take antibiotics').",
+        "Duhet të shkojë në spital."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'You don't have to take antibiotics.'"
+    },
+    {
+      "id": "q3",
+      "promptSq": "Çfarë këshille i jep doktoresha?",
+      "options": [
+        "Të shkojë në punë normalisht.",
+        "Të rrijë në shtëpi, të pushojë dhe të pijë çaj të ngrohtë.",
+        "Të vrapojë në park."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'You should stay home and rest... drink warm tea.'"
+    }
+  ]
+}

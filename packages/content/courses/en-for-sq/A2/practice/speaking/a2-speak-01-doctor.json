@@ -1,0 +1,90 @@
+{
+  "id": "a2-speak-01-doctor",
+  "cefr": "A2",
+  "titleSq": "Te mjeku për temperaturë dhe dhimbje koke",
+  "settingSq": "Po i shpjegon mjekes simptomat e tua dhe po pyet për ilaçet.",
+  "aiPersonaName": "Dr. Sarah",
+  "aiPersonaRoleSq": "Doktoresha e klinikës",
+  "xp": 30,
+  "goalsSq": [
+    "Përshkruaj dy simptoma me nyjën 'a' ('a headache, a fever')",
+    "Trego që kur kanë filluar me 'since'",
+    "Pyet nëse të duhet recetë mjekësore"
+  ],
+  "targetPhrases": [
+    "I have a headache and a fever",
+    "Since yesterday",
+    "Should I take medicine?",
+    "Thank you, doctor"
+  ],
+  "turns": [
+    {
+      "id": "turn1",
+      "aiTextEn": "Hello! Come in and have a seat. What brings you to the clinic today?",
+      "aiTranslationSq": "Përshëndetje! Hyni dhe uluni. Çfarë ju sjell në klinikë sot?",
+      "goalSq": "Trego se ndihesh keq dhe ke dhimbje koke ose temperaturë.",
+      "hintEn": "I have a bad headache and a fever.",
+      "acceptedKeywords": [
+        "headache",
+        "fever",
+        "sick",
+        "weather",
+        "hurt",
+        "cold"
+      ],
+      "sampleReplyEn": "Hello doctor, I feel under the weather. I have a bad headache and a fever."
+    },
+    {
+      "id": "turn2",
+      "aiTextEn": "I'm sorry to hear that. When did these symptoms start?",
+      "aiTranslationSq": "Më vjen keq ta dëgjoj këtë. Kur filluan këto simptoma?",
+      "goalSq": "Përdor 'since' ose 'yesterday / two days ago'.",
+      "hintEn": "They started two days ago / since Monday.",
+      "acceptedKeywords": [
+        "yesterday",
+        "ago",
+        "since",
+        "day",
+        "days",
+        "night",
+        "monday",
+        "tuesday"
+      ],
+      "sampleReplyEn": "I have had the headache since yesterday morning."
+    },
+    {
+      "id": "turn3",
+      "aiTextEn": "Okay, it looks like a mild flu. You should rest at home and drink plenty of water.",
+      "aiTranslationSq": "Në rregull, duket si grip i lehtë. Duhet të pushoni në shtëpi dhe të pini shumë ujë.",
+      "goalSq": "Pyet nëse të duhet recetë ose sa ditë duhet të pushosh.",
+      "hintEn": "Do I need a prescription? / Should I stay home?",
+      "acceptedKeywords": [
+        "prescription",
+        "medicine",
+        "work",
+        "days",
+        "should",
+        "thank",
+        "water"
+      ],
+      "sampleReplyEn": "Should I get a prescription or take any medicine?"
+    },
+    {
+      "id": "turn4",
+      "aiTextEn": "You don't have to take strong medicine—just vitamins from the pharmacy. Get well soon!",
+      "aiTranslationSq": "Nuk ke pse të marrësh ilaçe të forta — vetëm vitamina nga farmacia. Shërim të shpejtë!",
+      "goalSq": "Falëndero mjeken dhe mbyll vizitën me mirësjellje.",
+      "hintEn": "Thank you very much, doctor! Have a nice day.",
+      "acceptedKeywords": [
+        "thank",
+        "thanks",
+        "goodbye",
+        "bye",
+        "easy",
+        "nice",
+        "good"
+      ],
+      "sampleReplyEn": "Thank you very much, doctor! I will take it easy. Have a good day!"
+    }
+  ]
+}

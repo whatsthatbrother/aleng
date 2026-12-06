@@ -1,0 +1,123 @@
+{
+  "id": "a2-u07-l02-grammar",
+  "unitId": "a2-u07-past-continuous",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Past Continuous (was/were + -ing) vs Past Simple",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-a2-past-continuous",
+    "slug": "a2-past-continuous",
+    "titleSq": "Past Continuous ('was/were + -ing') dhe ndërprerja me 'when'",
+    "explanationSq": "Përdor 'was/were + folje-ing' (Past Continuous) për një veprim që po vazhdonte në sfond në të shkuarën ('I was walking home'). Kur një veprim i shpejtë e ndërpret, veprimi ndërprerës vihet në Past Simple pas 'when' ('...when I met Arben'). Me 'I/he/she/it' përdoret 'was', ndërsa me 'you/we/they' përdoret 'were'.",
+    "albanianContrastSq": "Shqipja e dallon natyrshëm: 'Po ecja në rrugë' (Past Continuous: I was walking) vs 'kur takova Arbenin' (Past Simple: when I met Arben). Kujdes të mos përdorësh 'was' me 'you/we/they' ('They was waiting' -> gabim; duhet 'They were waiting').",
+    "commonErrors": [
+      {
+        "wrong": "They was waiting for the bus.",
+        "right": "They were waiting for the bus.",
+        "noteSq": "Me 'you / we / they' përdoret gjithmonë 'were'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "I was walk when it rained.",
+        "right": "I was walking when it started to rain.",
+        "noteSq": "Pas 'was/were' folja kryesore duhet të marrë '-ing'.",
+        "errorTag": "ALB_SPELLING_PRONUNCIATION"
+      }
+    ],
+    "cefr": "A2"
+  },
+  "exercises": [
+    {
+      "id": "a2-u07-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë me veprim të vazhduar + ndërprerje:",
+      "options": [
+        "We was sleeping when the phone rang.",
+        "We were sleeping when the phone rang.",
+        "We were sleep when the phone was ring."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'We were sleeping' (sfondi) + 'when the phone rang' (ndërprerja)."
+    },
+    {
+      "id": "a2-u07-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me fjalën e duhur lidhëse para veprimit të vazhduar:",
+      "sentenceWithBlank": "___ I was driving home, I saw a beautiful rainbow.",
+      "accepted": [
+        "While",
+        "while"
+      ],
+      "options": [
+        "While",
+        "During",
+        "Until",
+        "Why"
+      ],
+      "errorTags": [],
+      "explanationSq": "Pas 'while' vjen fjali me kryefjalë + folje ('While I was driving...')."
+    },
+    {
+      "id": "a2-u07-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Po binte shi kur dola jashtë.",
+      "tokens": [
+        "It",
+        "was",
+        "raining",
+        "when",
+        "I",
+        "went",
+        "outside."
+      ],
+      "acceptedEn": [
+        "It was raining when I went outside."
+      ],
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'It was raining' (sfond) + 'when I went outside'."
+    },
+    {
+      "id": "a2-u07-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "What",
+        "were",
+        "you",
+        "doing",
+        "at",
+        "eight",
+        "o'clock?"
+      ],
+      "acceptedEn": [
+        "What were you doing at eight o'clock?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetja: What + were + you + doing."
+    },
+    {
+      "id": "a2-u07-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo po lexonte një libër.",
+      "acceptedEn": [
+        "She was reading a book.",
+        "She was reading a book"
+      ],
+      "hintSq": "Përdor 'She was reading...'",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "Mos harro nyjën 'a' para 'book'."
+    }
+  ]
+}

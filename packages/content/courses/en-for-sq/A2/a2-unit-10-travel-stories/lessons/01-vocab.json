@@ -1,0 +1,217 @@
+{
+  "id": "a2-u10-l01-vocab",
+  "unitId": "a2-u10-travel-stories",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Fluturimet, bagazhet dhe rezervimet",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-a2-delayed",
+      "lemma": "delayed",
+      "pos": "adjective",
+      "ipaUs": "/dɪˈleɪd/",
+      "ipaUk": "/dɪˈleɪd/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "me vonesë / i vonuar",
+          "exampleEn": "Our flight to Vienna was delayed by two hours.",
+          "exampleSq": "Fluturimi ynë për në Vjenë u vonua me dy orë.",
+          "collocations": [
+            "flight is delayed",
+            "delayed train"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-a2-luggage",
+      "lemma": "luggage",
+      "pos": "noun",
+      "ipaUs": "/ˈlʌɡɪdʒ/",
+      "ipaUk": "/ˈlʌɡɪdʒ/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "bagazhe (e panumërueshme në anglisht!)",
+          "exampleEn": "My luggage is heavy, so I need a trolley.",
+          "exampleSq": "Bagazhi im është i rëndë, ndaj më duhet një karrocë.",
+          "collocations": [
+            "hand luggage",
+            "lost luggage",
+            "check your luggage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-a2-boarding-pass",
+      "lemma": "boarding pass",
+      "pos": "noun",
+      "ipaUs": "/ˈbɔːrdɪŋ pæs/",
+      "ipaUk": "/ˈbɔːdɪŋ pɑːs/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "karta e imbarkimit (biletë hyrjeje në avion)",
+          "exampleEn": "Show your passport and boarding pass at the gate.",
+          "exampleSq": "Trego pasaportën dhe kartën e imbarkimit te porta.",
+          "collocations": [
+            "print a boarding pass",
+            "mobile boarding pass"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-a2-cancel",
+      "lemma": "cancel",
+      "pos": "verb",
+      "ipaUs": "/ˈkænsəl/",
+      "ipaUk": "/ˈkænsəl/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "anuloj",
+          "exampleEn": "They had to cancel the flight because of fog.",
+          "exampleSq": "U desh ta anulonin fluturimin për shkak të mjegullës.",
+          "collocations": [
+            "cancel a flight",
+            "cancel a reservation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-a2-refund",
+      "lemma": "refund",
+      "pos": "noun",
+      "ipaUs": "/ˈriːfʌnd/",
+      "ipaUk": "/ˈriːfʌnd/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "rimbursim (kthim parash)",
+          "exampleEn": "Could I get a full refund for this ticket?",
+          "exampleSq": "A mund të marr rimbursim të plotë për këtë biletë?",
+          "collocations": [
+            "full refund",
+            "ask for a refund"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-a2-reservation",
+      "lemma": "reservation",
+      "pos": "noun",
+      "ipaUs": "/ˌrɛzərˈveɪʃən/",
+      "ipaUk": "/ˌrɛzəˈveɪʃən/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "rezervim",
+          "exampleEn": "I have a reservation under the name Krasniqi.",
+          "exampleSq": "Kam një rezervim nën emrin Krasniqi.",
+          "collocations": [
+            "make a reservation",
+            "confirm a reservation"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u10-l1-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë me fjalën 'luggage' (bagazh)?",
+      "options": [
+        "My luggages are lost.",
+        "My luggage is lost.",
+        "I have two luggages."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Luggage' (dhe 'baggage') është e panumërueshme: merr vetëm njëjës ('is') dhe kurrë '-s'!"
+    },
+    {
+      "id": "a2-u10-l1-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "delayed",
+          "sq": "i vonuar"
+        },
+        {
+          "id": "p2",
+          "en": "cancel",
+          "sq": "anuloj"
+        },
+        {
+          "id": "p3",
+          "en": "refund",
+          "sq": "rimbursim"
+        },
+        {
+          "id": "p4",
+          "en": "boarding pass",
+          "sq": "kartë imbarkimi"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalët më të nevojshme në aeroport dhe hotel."
+    },
+    {
+      "id": "a2-u10-l1-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "I have a reservation for two nights.",
+      "options": [
+        "Kam një rezervim për dy net.",
+        "Dua ta anuloj kartën.",
+        "Bagazhi im është vonuar."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Reservation' = rezervim."
+    },
+    {
+      "id": "a2-u10-l1-ex4",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me fjalën e duhur:",
+      "sentenceWithBlank": "Since the train was canceled, I asked for a ___.",
+      "accepted": [
+        "refund"
+      ],
+      "options": [
+        "refund",
+        "luggage",
+        "boarding",
+        "delayed"
+      ],
+      "errorTags": [],
+      "explanationSq": "Kur anulohet bileta, kërkojmë 'a refund' (kthim parash)."
+    },
+    {
+      "id": "a2-u10-l1-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Bagazhi im është këtu.",
+      "acceptedEn": [
+        "My luggage is here.",
+        "My luggage is here"
+      ],
+      "hintSq": "Kujdes: 'luggage' merr 'is' (jo 'are'!).",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Luggage' sillet si emër në njëjës."
+    }
+  ]
+}
