@@ -181,6 +181,7 @@ export async function signInWithMagicLinkAction(
 export async function signInWithGoogleAction(
   _prev: AuthActionState
 ): Promise<AuthActionState> {
+  void _prev;
   const supabase = await createServerSupabaseClient();
   if (!supabase) {
     return { error: "Supabase nuk është konfiguruar ende në mjedis." };

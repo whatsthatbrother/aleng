@@ -6,6 +6,91 @@
   "titleSq": "Pikëpresja (';'), Dy Pikat (':'), Viza e Gjatë ('—') dhe Comma Splice",
   "estMinutes": 5,
   "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Pikëpresja (;), Dy Pikat (:) & Shmangia e Comma Splice",
+      "en": "Fjali 1 + ; however, + Fjali 2 (kurrë presje para however!) • Fjali e plotë + : + lista (kurrë pas foljes/parafjalës!)",
+      "noteSq": "Dy fjali të plota të lidhura me 'however / moreover / consequently' ndahen me PIKËPRESJE (';'). Dy pikat (':') hapen vetëm pas një fjalie të plotë!"
+    },
+    {
+      "kind": "table",
+      "titleSq": "Pikësimi i nivelit botues C2",
+      "headers": [
+        "Shenja",
+        "Rregulla e artë",
+        "Shembull i saktë",
+        "Gabim tipik"
+      ],
+      "rows": [
+        [
+          "; (Semicolon)",
+          "bashkon 2 fjali të plota / para however",
+          "Draft 1 lagged; however, Draft 2 shone.",
+          "Draft 1 lagged, however, ..."
+        ],
+        [
+          ": (Colon)",
+          "vetëm pas klauzolës së plotë",
+          "Three habits help: sleep, notes, focus.",
+          "The habits are: sleep, ..."
+        ],
+        [
+          "— (Em-dash)",
+          "ndërhyrje dramatike / sqarim",
+          "That single choice—quiet yet bold—won.",
+          "Ngatërrimi me vizë ndarëse"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "Initial prototypes struggled under heavy load; however, caching cut latency in half.",
+          "sq": "Prototipet fillestare hasën vështirësi nën ngarkesë të lartë; megjithatë, memorja cache e përgjysmoi vonesën.",
+          "tokens": [
+            "Initial",
+            "prototypes",
+            "struggled",
+            "under",
+            "heavy",
+            "load",
+            "however",
+            "caching",
+            "cut",
+            "latency",
+            "in",
+            "half"
+          ]
+        },
+        {
+          "en": "Clean engineering rests on three commitments: clarity, verifiability, and restraint.",
+          "sq": "Inxhinieria e pastër mbështetet në tri zotime: qartësinë, verifikueshmërinë dhe maturinë.",
+          "tokens": [
+            "Clean",
+            "engineering",
+            "rests",
+            "on",
+            "three",
+            "commitments",
+            "clarity",
+            "verifiability",
+            "and",
+            "restraint"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "Revenue rose, however, costs grew. / Strategy relies on: speed and care.",
+      "right": "Revenue rose; however, costs grew. / Strategy relies on two habits: speed and care.",
+      "whySq": "Zëvendëso presjen para 'however' me ';' dhe mbylle fjalinë ('on two habits') para se të vendosësh ':'."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-c2-punctuation-rhythm",
     "slug": "c2-punctuation-and-prose-rhythm",

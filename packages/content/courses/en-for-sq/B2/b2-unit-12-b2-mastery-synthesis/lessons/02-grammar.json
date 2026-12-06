@@ -6,6 +6,93 @@
   "titleSq": "Sinteza B2: Lidhja e 6 shtyllave të nivelit (B2 Synthesis)",
   "estMinutes": 5,
   "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Sinteza B2: Kombinimi i Kushtoreve, Përmbysjes & Pjesoreve",
+      "en": "Had + S + V3, ... would + V1 • Not only did + S + V1, but... • Having + V3, S + V...",
+      "noteSq": "Në tekstet e pjekura B2: 1) Mos harro përmbysjen pas 'Not only'; 2) Ruaj të njëjtën kryefjalë pas pjesoreve; 3) Hiq 'of' pas 'despite'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Kontrolli i 4 strukturave kryesore të B2",
+      "headers": [
+        "Shtylla B2",
+        "Shembull i saktë",
+        "Kurthi që shmanget"
+      ],
+      "rows": [
+        [
+          "Kushtorja e përzier",
+          "Had we invested earlier, we would lead now.",
+          "would have been now"
+        ],
+        [
+          "Përmbysja negative",
+          "Not only did the team save time, but it cut costs.",
+          "Not only the team saved"
+        ],
+        [
+          "Pjesorja në krye",
+          "Having reviewed the audit, the board voted.",
+          "the audit, the vote happened"
+        ],
+        [
+          "Hedging / Pësorja e së shkuarës",
+          "They must have foreseen the seasonal bottleneck.",
+          "mustn't have foreseen"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "Not only did the new clinic cut waiting times, but it also improved care.",
+          "sq": "Klinika e re jo vetëm që shkurtoi kohët e pritjes, por përmirësoi edhe kujdesin.",
+          "tokens": [
+            "Not",
+            "only",
+            "did",
+            "the",
+            "new",
+            "clinic",
+            "cut",
+            "waiting",
+            "times",
+            "but",
+            "it",
+            "also",
+            "improved",
+            "care"
+          ]
+        },
+        {
+          "en": "Having examined all proposals, the committee selected two finalists.",
+          "sq": "Pasi shqyrtoi të gjitha propozimet, komisioni zgjodhi dy finalistë.",
+          "tokens": [
+            "Having",
+            "examined",
+            "all",
+            "proposals",
+            "the",
+            "committee",
+            "selected",
+            "two",
+            "finalists"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "Not only the city planted trees, also built parks. / Having finished, the report was sent.",
+      "right": "Not only did the city plant trees, but it also built parks. / Having finished, she sent the report.",
+      "whySq": "'Not only' në krye kërkon përmbysjen me 'did', dhe pjesorja kërkon kryefjalën që e kreu veprimin ('she')."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-b2-synthesis",
     "slug": "b2-mastery-synthesis",

@@ -6,6 +6,101 @@
   "titleSq": "Used to & Fjalitë lidhore (who / which / where)",
   "estMinutes": 5,
   "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Used to (dikur) vs. Usually (tani) & Who / Which / Where",
+      "en": "used to + V1 (vetëm e shkuar!) • usually + Present • who (njerëz) / which (sende) / where (vende)",
+      "noteSq": "Për zakonet që i bën SOT përdor 'usually', jo 'used to'. Për njerëzit përdor gjithmonë 'who' (jo 'which')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Zakonet e së shkuarës dhe përemrat lidhorë",
+      "headers": [
+        "Forma",
+        "Përdorimi",
+        "Shembull",
+        "Gabim tipik"
+      ],
+      "rows": [
+        [
+          "used to + V1",
+          "zakon i dikurshëm (tani jo)",
+          "I used to live in a small village.",
+          "I use to live there now"
+        ],
+        [
+          "usually + V1",
+          "zakon i sotëm",
+          "Now I usually wake up at 6:30.",
+          "Now I use to wake up at 6:30"
+        ],
+        [
+          "who / that",
+          "për njerëz",
+          "The mentor who helped me works here.",
+          "The mentor which helped me"
+        ],
+        [
+          "which / where",
+          "për gjëra / për vende",
+          "The café where we study is quiet.",
+          "The café which we study"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "I used to drink three coffees a day, but now I usually drink tea.",
+          "sq": "Dikur pija tri kafe në ditë, por tani zakonisht pi çaj.",
+          "tokens": [
+            "I",
+            "used",
+            "to",
+            "drink",
+            "three",
+            "coffees",
+            "a",
+            "day",
+            "but",
+            "now",
+            "I",
+            "usually",
+            "drink",
+            "tea"
+          ]
+        },
+        {
+          "en": "The colleague who trained me showed me the office where I work.",
+          "sq": "Kolegu që më trajnoi më tregoi zyrën ku punoj.",
+          "tokens": [
+            "The",
+            "colleague",
+            "who",
+            "trained",
+            "me",
+            "showed",
+            "me",
+            "the",
+            "office",
+            "where",
+            "I",
+            "work"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "Now I use to run daily. / The friend which called me.",
+      "right": "Now I usually run daily. / The friend who called me.",
+      "whySq": "'Used to' tregon vetëm të shkuarën që ka ndryshuar, dhe për njerëzit përdoret 'who'."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-a2-used-to-relative",
     "slug": "a2-used-to-relative",

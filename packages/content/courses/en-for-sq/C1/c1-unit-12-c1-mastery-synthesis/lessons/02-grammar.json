@@ -6,6 +6,95 @@
   "titleSq": "Sinteza e 12 shtyllave C1: Kontrolli përfundimtar i saktësisë",
   "estMinutes": 5,
   "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Sinteza C1: Përmbysja + Pësorja Distancuese + Lidhoret pa Comma Splice",
+      "en": "Not until [kushti], DID/SHOULD + S + V • is purported to have V3 • ten studies, NONE OF WHICH...",
+      "noteSq": "Me 'Not until / Only when' në fillim, përmbysja ('did / should') bëhet te fjalia E DYTË kryesore, jo te fjalia menjëherë pas 'Not until'!"
+    },
+    {
+      "kind": "table",
+      "titleSq": "Kontrolli përfundimtar i saktësisë C1",
+      "headers": [
+        "Shtylla",
+        "Forma e saktë",
+        "Kurthi tipik"
+      ],
+      "rows": [
+        [
+          "Not until + përmbysje",
+          "Not until tests pass should we deploy.",
+          "Not until should tests pass..."
+        ],
+        [
+          "Lidhëse sasiore",
+          "Five drafts, none of which passed.",
+          "Five drafts, none of them passed."
+        ],
+        [
+          "Raportim i së shkuarës",
+          "is alleged to have omitted data",
+          "is alleged to omit data yesterday"
+        ],
+        [
+          "Emërzimi me 'of'",
+          "The verification of records took hours.",
+          "Verification of records (pa The)"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "Not until the audit closed did the board realize the extent of the delay.",
+          "sq": "Vetëm pasi u mbyll auditi, bordi e kuptoi shkallën e vonesës.",
+          "tokens": [
+            "Not",
+            "until",
+            "the",
+            "audit",
+            "closed",
+            "did",
+            "the",
+            "board",
+            "realize",
+            "the",
+            "extent",
+            "of",
+            "the",
+            "delay"
+          ]
+        },
+        {
+          "en": "Twenty reports were examined, none of which supported the initial rumor.",
+          "sq": "U shqyrtuan njëzet raporte, asnjëri prej të cilëve nuk e mbështeti thashethemin fillestar.",
+          "tokens": [
+            "Twenty",
+            "reports",
+            "were",
+            "examined",
+            "none",
+            "of",
+            "which",
+            "supported",
+            "the",
+            "initial",
+            "rumor"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "Not until did they check they saw it. / Ten files, none of them opened.",
+      "right": "Not until they checked did they see it. / Ten files, none of which opened.",
+      "whySq": "Përmbysja ('did they see') vjen te fjalia kryesore pas 'Not until...', dhe 'none of which' shmang comma splice."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-c1-mastery-synthesis",
     "slug": "c1-mastery-synthesis",

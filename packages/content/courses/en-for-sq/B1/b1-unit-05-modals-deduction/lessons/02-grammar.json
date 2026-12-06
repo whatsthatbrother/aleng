@@ -6,6 +6,91 @@
   "titleSq": "Supozimet: must be / might be / can't be",
   "estMinutes": 5,
   "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Supozimet e së tashmes: must / might / can't + V1",
+      "en": "95% PO: must be • 50%: might / could be • 95% JO: can't be (KURRË mustn't be!)",
+      "noteSq": "E kundërta e 'must be' për supozim logjik është GJITHMONË 'can't be'. 'Mustn't' do të thotë vetëm ndalim ('ndalohet')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Shkalla e sigurisë kur supozon",
+      "headers": [
+        "Modali",
+        "Siguria",
+        "Shembull",
+        "Shqip"
+      ],
+      "rows": [
+        [
+          "must + be / verb",
+          "~95% e sigurt që PO",
+          "She has dark circles—she must be tired.",
+          "Duhet të jetë e lodhur."
+        ],
+        [
+          "might / may / could",
+          "~50% ndoshta po",
+          "He might be stuck in traffic.",
+          "Ndoshta ka ngecur në trafik."
+        ],
+        [
+          "can't + be / verb",
+          "~95% e sigurt që JO",
+          "That can't be Besa—she's in Berlin!",
+          "S'ka mundësi të jetë Besa!"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "He just ate a huge lunch, so he can't be hungry already.",
+          "sq": "Ai sapo hëngri një drekë të madhe, kështu që s'ka mundësi të jetë i uritur kaq shpejt.",
+          "tokens": [
+            "He",
+            "just",
+            "ate",
+            "a",
+            "huge",
+            "lunch",
+            "so",
+            "he",
+            "can't",
+            "be",
+            "hungry",
+            "already"
+          ]
+        },
+        {
+          "en": "The lights are on inside—someone must be working late.",
+          "sq": "Dritat janë ndezur brenda — dikush duhet të jetë duke punuar vonë.",
+          "tokens": [
+            "The",
+            "lights",
+            "are",
+            "on",
+            "inside",
+            "someone",
+            "must",
+            "be",
+            "working",
+            "late"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "That mustn't be true! / He must to be at the office.",
+      "right": "That can't be true! / He must be at the office.",
+      "whySq": "Për pamundësi logjike thuhet 'can't be' (jo 'mustn't'), dhe pas 'must' nuk vihet kurrë 'to'."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-b1-modals-deduction",
     "slug": "b1-modals-deduction",

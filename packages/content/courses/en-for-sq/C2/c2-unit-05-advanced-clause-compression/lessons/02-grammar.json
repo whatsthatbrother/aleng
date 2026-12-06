@@ -6,6 +6,90 @@
   "titleSq": "Fjalitë pa Folje (Verbless Clauses), Apozicioni dhe Rregulli i 'Albeit'",
   "estMinutes": 5,
   "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Ngjeshja pa Folje & Rregulli i 'Albeit' (PA folje të zgjedhuar!)",
+      "en": "albeit + mbiemër / ndajfolje / tog parafjalor (KURRË albeit + S + V!) • If / Once + V3, S + V...",
+      "noteSq": "'Albeit' nuk është zëvendësues i 'although': pas 'albeit' NUK vihet kryefjalë + folje ('albeit two days late', kurrë 'albeit it arrived late')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Kompresimi sintaksor i prozës elitare",
+      "headers": [
+        "Struktura",
+        "Forma e ngjeshur",
+        "Forma e gabuar (për të shmangur)"
+      ],
+      "rows": [
+        [
+          "albeit + tog",
+          "The update worked well, albeit somewhat slowly.",
+          "albeit it worked slowly"
+        ],
+        [
+          "If / When + V3 (pasive)",
+          "If left unchecked, small bugs cascade.",
+          "If leaving unchecked, bugs..."
+        ],
+        [
+          "Once + V3",
+          "Once signed, the lease binds both sides.",
+          "Once signing (pa kryefjalë)"
+        ],
+        [
+          "Apozicioni",
+          "Korça, a highland hub of culture, hosted...",
+          "Korça, which is... (më e gjatë)"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "The bilingual curriculum launched smoothly, albeit later than originally projected.",
+          "sq": "Kurrikula dygjuhëshe u lançua mbarë, ndonëse më vonë sesa ishte parashikuar fillimisht.",
+          "tokens": [
+            "The",
+            "bilingual",
+            "curriculum",
+            "launched",
+            "smoothly",
+            "albeit",
+            "later",
+            "than",
+            "originally",
+            "projected"
+          ]
+        },
+        {
+          "en": "If left unaddressed, minor thermal stress gradually weakens steel bridges.",
+          "sq": "Po të lihet pa u trajtuar, stresi i vogël termik dobëson gradualisht urat prej çeliku.",
+          "tokens": [
+            "If",
+            "left",
+            "unaddressed",
+            "minor",
+            "thermal",
+            "stress",
+            "gradually",
+            "weakens",
+            "steel",
+            "bridges"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "Helpful, albeit it cost plenty. / If leaving unchecked, inflation grows.",
+      "right": "Helpful, albeit costly. / If left unchecked, inflation grows.",
+      "whySq": "Hiq kryefjalën e foljen pas 'albeit', dhe përdor V3 pasive ('left') kur kryefjala kryesore e pëson veprimin."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-c2-verbless-apposition",
     "slug": "c2-verbless-clauses-and-apposition",

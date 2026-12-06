@@ -6,6 +6,97 @@
   "titleSq": "Forma Pësore (Passive) & Emrat e panumërueshëm",
   "estMinutes": 5,
   "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Forma Pësore (be + V3) & Të panumërueshmet",
+      "en": "am/is/are + V3 (tani) • was/were + V3 (e shkuar) • luggage/information + IS (pa -s!)",
+      "noteSq": "Kur veprimi i bëhet subjektit (fluturimi U vonua), përdor 'was/were + V3'. 'Information, advice, luggage, news' nuk marrin kurrë '-s'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Pësore e thjeshtë dhe emra të panumërueshëm",
+      "headers": [
+        "Struktura / Emri",
+        "Forma e saktë",
+        "Shembull",
+        "Gabim tipik"
+      ],
+      "rows": [
+        [
+          "Pësore e tashme",
+          "is / are + V3",
+          "Breakfast is included in the price.",
+          "Breakfast includes in price"
+        ],
+        [
+          "Pësore e shkuar",
+          "was / were + V3",
+          "The flight was delayed by fog.",
+          "The flight delayed yesterday"
+        ],
+        [
+          "information / advice",
+          "gjithmonë njëjës, pa -s",
+          "They gave us helpful information.",
+          "helpful informations"
+        ],
+        [
+          "luggage / news",
+          "me 'is / was'",
+          "My luggage was found at Gate 4.",
+          "My luggages were found"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "Our flight was delayed for two hours because of heavy snow.",
+          "sq": "Fluturimi ynë u vonua dy orë për shkak të borës së dendur.",
+          "tokens": [
+            "Our",
+            "flight",
+            "was",
+            "delayed",
+            "for",
+            "two",
+            "hours",
+            "because",
+            "of",
+            "heavy",
+            "snow"
+          ]
+        },
+        {
+          "en": "The staff gave us very clear information about the new train.",
+          "sq": "Stafi na dha informacion shumë të qartë për trenin e ri.",
+          "tokens": [
+            "The",
+            "staff",
+            "gave",
+            "us",
+            "very",
+            "clear",
+            "information",
+            "about",
+            "the",
+            "new",
+            "train"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "The flight delayed yesterday. / Useful informations.",
+      "right": "The flight was delayed yesterday. / Useful information.",
+      "whySq": "Përdor 'was/were + V3' kur objekti e pëson veprimin, dhe mos shto kurrë '-s' te 'information / luggage / advice'."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-a2-passive-intro",
     "slug": "a2-passive-intro",

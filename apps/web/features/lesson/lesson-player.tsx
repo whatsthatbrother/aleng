@@ -609,9 +609,18 @@ export function LessonPlayer({
 
                           {aiExplain && (
                             <div className="rounded-xl border border-emerald-500/35 bg-background/90 p-3 text-xs space-y-1.5">
-                              <div className="flex items-center gap-1.5 font-semibold text-emerald-700 dark:text-emerald-300">
-                                <Bot className="size-3.5" />
-                                Shpjegimi i AI Tutor
+                              <div className="flex items-center justify-between gap-2">
+                                <div className="flex items-center gap-1.5 font-semibold text-emerald-700 dark:text-emerald-300">
+                                  <Bot className="size-3.5" />
+                                  Shpjegimi i AI Tutor
+                                </div>
+                                <Badge variant="outline" className="text-[10px]">
+                                  {aiExplain.provider === "gemini"
+                                    ? "Gemini"
+                                    : aiExplain.provider === "openai"
+                                      ? "OpenAI"
+                                      : "Lokale"}
+                                </Badge>
                               </div>
                               <p className="text-foreground/90">
                                 {aiExplain.praiseSq}

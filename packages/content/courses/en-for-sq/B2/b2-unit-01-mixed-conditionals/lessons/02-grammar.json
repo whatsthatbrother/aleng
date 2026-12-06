@@ -6,6 +6,96 @@
   "titleSq": "Kushtoret e përziera (If + had V3, ... would + folje tani)",
   "estMinutes": 5,
   "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Kushtoret e Përziera: E kaluar ↔ E tashme",
+      "en": "If + had V3, ... would + V1 (NOW) • If + V2/weren't, ... would have + V3 (YESTERDAY)",
+      "noteSq": "Kur pasoja vlen SOT ('now'), mos përdor 'would have' — thuaj 'would + folje'. Kur pasoja ndodhi DJE ('yesterday'), duhet 'would have + V3'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Dy kombinimet kryesore të përziera",
+      "headers": [
+        "Lloji",
+        "Pjesa me IF",
+        "Pjesa kryesore",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "E kaluar → Pasojë tani",
+          "If + had + V3",
+          "would + V1 (now)",
+          "If I had studied law, I would practice now."
+        ],
+        [
+          "Gjendje e përhershme → Dje",
+          "If + V2 / weren't",
+          "would have + V3 (yesterday)",
+          "If she weren't busy, she would have come yesterday."
+        ],
+        [
+          "Përmbysje formale (pa If)",
+          "Had + S + V3...",
+          "would + V1",
+          "Had I booked earlier, I would be in Rome now."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "If I had bought the train ticket earlier, I would be at the coast now.",
+          "sq": "Po ta kisha blerë biletën e trenit më herët, do të isha në bregdet tani.",
+          "tokens": [
+            "If",
+            "I",
+            "had",
+            "bought",
+            "the",
+            "train",
+            "ticket",
+            "earlier",
+            "I",
+            "would",
+            "be",
+            "at",
+            "the",
+            "coast",
+            "now"
+          ]
+        },
+        {
+          "en": "If he spoke French well, he would have led yesterday's client call.",
+          "sq": "Sikur ta fliste mirë frëngjishten, do ta kishte drejtuar telefonatën e djeshme me klientin.",
+          "tokens": [
+            "If",
+            "he",
+            "spoke",
+            "French",
+            "well",
+            "he",
+            "would",
+            "have",
+            "led",
+            "yesterday's",
+            "client",
+            "call"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "If I had saved money, I would have been rich now.",
+      "right": "If I had saved money, I would be rich now.",
+      "whySq": "Fjala 'now' tregon rezultat të tanishëm, prandaj përdoret 'would be' (jo 'would have been')."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-b2-mixed-conditionals",
     "slug": "b2-mixed-conditionals",

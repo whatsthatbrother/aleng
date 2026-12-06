@@ -6,6 +6,88 @@
   "titleSq": "Paralelizmi i rreptë, Trikoloni dhe Përmbysja Retorike C2",
   "estMinutes": 5,
   "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Paralelizmi i Rreptë (Strict Parallelism) & Përmbysja Retorike C2",
+      "en": "Not only DID + S + V1, but S + also + V2 • A, B, and C (kategori e njëjtë gramatikore!)",
+      "noteSq": "Çdo element në një listë ose pas 'both...and / neither...nor / not only...but also' duhet të ruajë të njëjtën formë gramatikore."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Rregullat e ekuilibrit retorik C2",
+      "headers": [
+        "Parimi",
+        "Shembull i saktë",
+        "Thyerja e paralelizmit (Gabim)"
+      ],
+      "rows": [
+        [
+          "Seri me -ing / Trikolon",
+          "requires listening, weighing evidence, and acting.",
+          "requires listening, patience, and to act."
+        ],
+        [
+          "Not only... but also",
+          "Not only does it save funds, but it also builds trust.",
+          "Not only it saves funds, builds trust."
+        ],
+        [
+          "Neither... nor",
+          "neither to rush judgment nor to ignore facts.",
+          "neither rushing nor to ignore"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "Good governance demands clear mandates, rigorous oversight, and honest accountability.",
+          "sq": "Qeverisja e mirë kërkon mandate të qarta, mbikëqyrje rigoroze dhe llogaridhënie të ndershme.",
+          "tokens": [
+            "Good",
+            "governance",
+            "demands",
+            "clear",
+            "mandates",
+            "rigorous",
+            "oversight",
+            "and",
+            "honest",
+            "accountability"
+          ]
+        },
+        {
+          "en": "Not only did the reform lower administrative friction, but it also restored confidence.",
+          "sq": "Reforma jo vetëm që uli fërkimet administrative, por riktheu edhe besimin.",
+          "tokens": [
+            "Not",
+            "only",
+            "did",
+            "the",
+            "reform",
+            "lower",
+            "administrative",
+            "friction",
+            "but",
+            "it",
+            "also",
+            "restored",
+            "confidence"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "Leadership requires listening, patience, and to act fairly. / Not only the plan saves...",
+      "right": "Leadership requires listening, showing patience, and acting fairly. / Not only does the plan save...",
+      "whySq": "Ruaj simetrinë e njëjtë në të gjitha krahët e serisë dhe vendos ndihmësen ('does') pas 'Not only' në krye."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-c2-parallelism-rhetoric",
     "slug": "c2-parallelism-and-rhetorical-syntax",
