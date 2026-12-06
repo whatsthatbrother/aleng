@@ -4,8 +4,39 @@
   "order": 1,
   "type": "vocab",
   "titleSq": "Fjalët e para: Përshëndetjet",
-  "estMinutes": 4,
+  "estMinutes": 5,
   "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Formula e prezantimit të parë",
+      "en": "Hello / Hi + My name is [Emri] + Nice to meet you!",
+      "noteSq": "Kjo është radha më e natyrshme në anglisht kur takon dikë për herë të parë — si në punë, ashtu edhe në shoqëri."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko çdo fjalë për të dëgjuar shqiptimin",
+      "items": [
+        {
+          "en": "Hello! My name is Ardit.",
+          "sq": "Përshëndetje! Unë quhem Ardit.",
+          "tokens": ["Hello", "My", "name", "is", "Ardit"]
+        },
+        {
+          "en": "One coffee, please. Thank you!",
+          "sq": "Një kafe, ju lutem. Faleminderit!",
+          "tokens": ["One", "coffee", "please", "Thank", "you"]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim klasik shqip–anglisht",
+      "wrong": "Good night, Sara! (kur takon dikë në mbrëmje)",
+      "right": "Good evening, Sara!",
+      "whySq": "'Good night' përdoret VETËM kur ndahesh vonë ose kur shkon të flesh. Kur takon dikë në mbrëmje thuaj 'Good evening'."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-hello",
@@ -248,6 +279,39 @@
       "acceptedSq": ["Mirupafshim, shihemi", "Mirupafshim shihemi"],
       "hintSq": "'see you' = shihemi",
       "explanationSq": "'Goodbye' është mirupafshim; shpesh pasohet nga 'see you' (shihemi).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l01-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Kur kërkon ndjesë sepse je vonë, çfarë thua?",
+      "options": [
+        "Please, I am late.",
+        "Sorry, I am late.",
+        "Goodbye, I am late.",
+        "Nice, I am late."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Për të kërkuar falje kur bën një gabim ose vonohesh përdor 'Sorry' / 'I am sorry'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l01-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: 'Përshëndetje! Emri im është Era.'",
+      "tokens": ["Hello!", "is", "name", "My", "Era."],
+      "acceptedEn": ["Hello My name is Era", "Hello! My name is Era."],
+      "explanationSq": "Rendi është gjithmonë: My + name + is + Emri.",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u01-l01-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur:",
+      "sentenceWithBlank": "What is your ___?",
+      "accepted": ["name"],
+      "options": ["name", "sorry", "friend", "please"],
+      "explanationSq": "'What is your name?' = Si quhesh? (fjalë për fjalë: Cili është emri yt?).",
       "errorTags": []
     }
   ]

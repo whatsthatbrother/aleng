@@ -1,0 +1,182 @@
+{
+  "id": "a1-u01-l02b-grammar-practice",
+  "unitId": "a1-u01-hello",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Folja 'to be': Mohore dhe Pyetëse",
+  "estMinutes": 5,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-to-be-neg-questions",
+    "slug": "to-be-negatives-and-questions",
+    "cefr": "A1",
+    "titleSq": "Mohimi dhe pyetjet me 'to be' (I'm not / Are you...?)",
+    "explanationSq": "Për mohimin me 'to be' shtojmë 'not' menjëherë pas foljes: I am not (I'm not), he is not (he isn't / he's not), you are not (you aren't / you're not). Për pyetjet, folja 'am / is / are' kalon PARA kryefjalës: 'Are you from Shkodra?', 'Is she a student?'.",
+    "albanianContrastSq": "Në shqip pyetjen e bëjmë vetëm me intonacion ose 'A...' ('Ti je nga Tirana?' / 'A je mësues?'). Në anglisht KJO NUK MJAFTON: folja duhet të dalë patjetër para kryefjalës ('Are you from Tirana?', jo 'You are from Tirana?').",
+    "commonErrors": [
+      {
+        "wrong": "You are a student?",
+        "right": "Are you a student?",
+        "noteSq": "Në pyetje vendos gjithmonë 'Are / Is / Am' në fillim para kryefjalës.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "I no am from London.",
+        "right": "I am not from London.",
+        "noteSq": "Në anglisht mohimi vjen PAS foljes 'to be' ('am not'), jo para saj.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "kind": "table",
+      "titleSq": "Mohimi dhe pyetja me 'to be'",
+      "headers": ["Pohore", "Mohore", "Pyetëse"],
+      "rows": [
+        ["I am late.", "I'm not late.", "Am I late?"],
+        ["You are a student.", "You aren't a student.", "Are you a student?"],
+        ["He is from Peja.", "He isn't from Peja.", "Is he from Peja?"],
+        ["They are ready.", "They aren't ready.", "Are they ready?"]
+      ]
+    },
+    {
+      "kind": "formula",
+      "titleSq": "Formula e pyetjes",
+      "en": "Am / Is / Are + Subject + ... ?",
+      "noteSq": "Përgjigjja e shkurtër pozitive NUK shkurtohet: 'Yes, I am.' (jo 'Yes, I'm.'), ndërsa mohoja shkurtohet lirshëm: 'No, I'm not.' / 'No, she isn't.'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Pyetje dhe përgjigje reale",
+      "items": [
+        {
+          "en": "Are you from Prishtina? — No, I'm not. I'm from Prizren.",
+          "sq": "A je nga Prishtina? — Jo, nuk jam. Jam nga Prizreni.",
+          "tokens": ["Are", "you", "from", "Prishtina", "I'm", "from", "Prizren"]
+        },
+        {
+          "en": "Is she your colleague? — Yes, she is.",
+          "sq": "A është ajo kolegia jote? — Po, është.",
+          "tokens": ["Is", "she", "your", "colleague", "Yes", "she", "is"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l02b-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila është pyetja e saktë në anglisht?",
+      "options": [
+        "You are from Tirana?",
+        "Are you from Tirana?",
+        "Is you from Tirana?",
+        "From Tirana you are?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në pyetje folja 'Are' del para kryefjalës 'you': 'Are you from Tirana?'.",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u01-l02b-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso mohimin e saktë:",
+      "sentenceWithBlank": "I ___ tired today, I am ready to work.",
+      "accepted": ["am not", "'m not"],
+      "options": ["am not", "no am", "isn't", "not am"],
+      "explanationSq": "Me 'I' përdorim 'am not' ose 'I'm not' (kurrë 'no am').",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u01-l02b-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Si i përgjigjesh shkurt e saktë pyetjes 'Are you a teacher?'",
+      "options": [
+        "Yes, I'm.",
+        "Yes, I am.",
+        "Yes, am.",
+        "Yes, I is."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Përgjigjja e shkurtër pozitive nuk shkurtohet kurrë: thuhet 'Yes, I am.', jo 'Yes, I'm.'.",
+      "errorTags": ["ALB_SUBJECT_DROP"]
+    },
+    {
+      "id": "a1-u01-l02b-ex04",
+      "kind": "word_bank",
+      "promptSq": "Formo pyetjen: 'A është ajo studente?'",
+      "tokens": ["Is", "she", "a", "student?", "are", "teacher"],
+      "acceptedEn": ["Is she a student", "Is she a student?"],
+      "explanationSq": "Is + she + a + student?",
+      "errorTags": ["ALB_WORD_ORDER", "ALB_ARTICLE_OMISSION"]
+    },
+    {
+      "id": "a1-u01-l02b-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën mohore për një send:",
+      "sentenceWithBlank": "My phone ___ old; it is brand new.",
+      "accepted": ["is not", "isn't"],
+      "options": ["isn't", "aren't", "am not", "not is"],
+      "explanationSq": "'My phone' zëvendësohet me 'it', prandaj merr 'is not / isn't'.",
+      "errorTags": ["ALB_GENDER_PRONOUN"]
+    },
+    {
+      "id": "a1-u01-l02b-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Are they your colleagues from London?",
+      "options": [
+        "Ata janë kolegët e tu nga Londra.",
+        "A janë ata kolegët e tu nga Londra?",
+        "A je ti kolegu im në Londër?",
+        "Ata nuk janë nga Londra."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Are they...' është pyetje në shumës: 'A janë ata...?'.",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u01-l02b-ex07",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: 'Ne nuk jemi vonë.'",
+      "tokens": ["late.", "not", "We", "are"],
+      "acceptedEn": ["We are not late", "We are not late."],
+      "explanationSq": "Kryefjala (We) + folja (are) + not + mbiemri (late).",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u01-l02b-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "A je nga Shkodra?",
+      "acceptedEn": ["Are you from Shkodra", "Are you from Shkodra?"],
+      "hintSq": "Nis pyetjen me 'Are you...'.",
+      "explanationSq": "Pyetja me 'you' nis me 'Are': 'Are you from Shkodra?'.",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u01-l02b-ex09",
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjen me përgjigjen e shkurtër të saktë:",
+      "pairs": [
+        { "id": "p1", "en": "Am I right?", "sq": "Yes, you are." },
+        { "id": "p2", "en": "Is Driton here?", "sq": "No, he isn't." },
+        { "id": "p3", "en": "Is the café open?", "sq": "Yes, it is." },
+        { "id": "p4", "en": "Are they students?", "sq": "No, they aren't." }
+      ],
+      "explanationSq": "Përgjigjja e shkurtër ruan të njëjtin përemër dhe folje.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l02b-ex10",
+      "kind": "translate_en_sq",
+      "promptEn": "No, she isn't from Berat.",
+      "acceptedSq": [
+        "Jo, ajo nuk është nga Berati",
+        "Jo ajo nuk eshte nga Berati"
+      ],
+      "explanationSq": "'isn't' = nuk është.",
+      "errorTags": []
+    }
+  ]
+}

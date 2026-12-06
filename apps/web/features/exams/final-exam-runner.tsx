@@ -11,6 +11,7 @@ import {
   ChevronDown,
   ChevronUp,
   Clock,
+  ExternalLink,
   Eye,
   EyeOff,
   FileText,
@@ -74,6 +75,7 @@ export interface PreviousExamSnapshot {
   attempts: number;
   perSkillScores: Record<string, number>;
   completedAt: string;
+  certificateId?: string;
 }
 
 interface FinalExamRunnerProps {
@@ -210,6 +212,7 @@ export function FinalExamRunner({
     isPreviewOnly: boolean;
     reviewItems?: ExamReviewItem[];
     modelAnswerEn?: string;
+    certificateId?: string;
   } | null>(null);
 
   useEffect(() => {
@@ -306,6 +309,7 @@ export function FinalExamRunner({
       savedToCloud: isAuthenticated,
       issuedDateIso: effectivePrevious.completedAt.slice(0, 10) || todayIso,
       isPreviewOnly: true,
+      certificateId: effectivePrevious.certificateId,
     });
     setPhase("results");
   };
@@ -336,6 +340,7 @@ export function FinalExamRunner({
           isPreviewOnly: false,
           reviewItems: res.reviewItems,
           modelAnswerEn: res.modelAnswerEn,
+          certificateId: res.certificateId,
         });
       } else {
         const guestRes = recordGuestExamResult({
@@ -355,6 +360,7 @@ export function FinalExamRunner({
           isPreviewOnly: false,
           reviewItems: res.reviewItems,
           modelAnswerEn: res.modelAnswerEn,
+          certificateId: res.certificateId,
         });
       }
       setPhase("results");
@@ -763,7 +769,7 @@ export function FinalExamRunner({
                   <ShieldCheck className="h-8 w-8" />
                 </div>
                 <p className="text-[11px] font-extrabold uppercase tracking-widest text-amber-700 dark:text-amber-400">
-                  CERTIFIKATË ZYRTARE ALENG
+                  CERTIFIKATË PËRFUNDIMI ALENG
                 </p>
                 <CardTitle className="text-xl font-extrabold leading-snug">
                   {exam.certificateTitleSq}
@@ -777,7 +783,9 @@ export function FinalExamRunner({
                     {Math.round(outcome.result.overallScore * 100)}%
                   </Badge>
                   <Badge variant="outline" className="font-mono text-[11px]">
-                    ALENG-{exam.cefr}-{outcome.issuedDateIso.replace(/-/g, "")}
+                    {outcome.certificateId
+                      ? `ID: ${outcome.certificateId.slice(0, 8).toUpperCase()}`
+                      : `ALENG-${exam.cefr}-${outcome.issuedDateIso.replace(/-/g, "")}`}
                   </Badge>
                 </div>
               </CardHeader>
@@ -791,7 +799,7 @@ export function FinalExamRunner({
                     {outcome.savedToCloud ? "Ruajtur në llogari" : "Ruajtur lokalisht"}
                   </div>
                 )}
-                <div className="pt-1 print:hidden">
+                <div className="flex flex-wrap items-center justify-center gap-2 pt-1 print:hidden">
                   <Button
                     type="button"
                     variant="outline"
@@ -802,6 +810,18 @@ export function FinalExamRunner({
                     <Printer className="mr-1.5 h-3.5 w-3.5" />
                     Printo / Ruaj PDF
                   </Button>
+                  {outcome.certificateId && (
+                    <Link
+                      href={`/verify/${outcome.certificateId}`}
+                      className={cn(
+                        buttonVariants({ variant: "secondary", size: "sm" }),
+                        "font-semibold"
+                      )}
+                    >
+                      <ExternalLink className="mr-1.5 h-3.5 w-3.5" />
+                      Verifiko online
+                    </Link>
+                  )}
                 </div>
               </CardContent>
             </Card>

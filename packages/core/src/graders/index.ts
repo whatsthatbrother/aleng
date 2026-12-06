@@ -1,5 +1,11 @@
 import type { ErrorTag, Exercise } from "@aleng/content";
-import { normalizeAnswer } from "./normalize";
+import {
+  expandEnglishContractions,
+  foldAlbanianDiacritics,
+  hasDroppedContractionApostrophe,
+  levenshteinDistance,
+  normalizeAnswer,
+} from "./normalize";
 
 export interface GradeResult {
   correct: boolean;
@@ -7,6 +13,8 @@ export interface GradeResult {
   expected: unknown;
   errorTags: ErrorTag[];
   explanationSq: string;
+  almostCorrect?: boolean;
+  typoNoticeSq?: string;
 }
 
 function asTokenString(answer: unknown): string {
@@ -16,10 +24,102 @@ function asTokenString(answer: unknown): string {
   return typeof answer === "string" ? answer : String(answer ?? "");
 }
 
-function matchesAnyAccepted(answer: unknown, accepted: string[]): boolean {
+function wordCount(str: string): number {
+  const trimmed = str.trim();
+  return trimmed ? trimmed.split(/\s+/).length : 0;
+}
+
+function matchAccepted(
+  answer: unknown,
+  accepted: string[],
+  mode: "en" | "sq"
+): { matched: boolean; almostCorrect: boolean; bestCandidate?: string } {
   const normalizedUser = normalizeAnswer(asTokenString(answer));
-  if (!normalizedUser) return false;
-  return accepted.some((candidate) => normalizeAnswer(candidate) === normalizedUser);
+  if (!normalizedUser) {
+    return { matched: false, almostCorrect: false };
+  }
+
+  for (const candidate of accepted) {
+    if (normalizeAnswer(candidate) === normalizedUser) {
+      return { matched: true, almostCorrect: false };
+    }
+  }
+
+  if (mode === "en") {
+    const expandedUser = expandEnglishContractions(normalizedUser);
+    const droppedApos = hasDroppedContractionApostrophe(normalizedUser);
+
+    for (const candidate of accepted) {
+      const expandedCandidate = expandEnglishContractions(candidate);
+      if (expandedUser === expandedCandidate) {
+        return {
+          matched: true,
+          almostCorrect: droppedApos,
+          bestCandidate: droppedApos ? candidate : undefined,
+        };
+      }
+    }
+
+    const userWords = wordCount(expandedUser);
+    for (const candidate of accepted) {
+      const expandedCandidate = expandEnglishContractions(candidate);
+      if (
+        expandedUser.length >= 5 &&
+        expandedCandidate.length >= 5 &&
+        userWords === wordCount(expandedCandidate) &&
+        levenshteinDistance(expandedUser, expandedCandidate) === 1
+      ) {
+        return {
+          matched: true,
+          almostCorrect: true,
+          bestCandidate: candidate,
+        };
+      }
+    }
+  } else {
+    const foldedUser = foldAlbanianDiacritics(normalizedUser);
+    for (const candidate of accepted) {
+      if (foldedUser === foldAlbanianDiacritics(candidate)) {
+        return {
+          matched: true,
+          almostCorrect: true,
+          bestCandidate: candidate,
+        };
+      }
+    }
+
+    const userWords = wordCount(foldedUser);
+    for (const candidate of accepted) {
+      const foldedCandidate = foldAlbanianDiacritics(candidate);
+      if (
+        foldedUser.length >= 5 &&
+        foldedCandidate.length >= 5 &&
+        userWords === wordCount(foldedCandidate) &&
+        levenshteinDistance(foldedUser, foldedCandidate) === 1
+      ) {
+        return {
+          matched: true,
+          almostCorrect: true,
+          bestCandidate: candidate,
+        };
+      }
+    }
+  }
+
+  return { matched: false, almostCorrect: false };
+}
+
+function buildAlmostFields(match: {
+  almostCorrect: boolean;
+  bestCandidate?: string;
+}): { almostCorrect?: boolean; typoNoticeSq?: string } {
+  if (!match.almostCorrect || !match.bestCandidate) {
+    return {};
+  }
+  return {
+    almostCorrect: true,
+    typoNoticeSq: `Pothuajse e saktë! Forma e saktë me drejtshkrim të plotë: "${match.bestCandidate}".`,
+  };
 }
 
 export function gradeExercise(
@@ -46,32 +146,35 @@ export function gradeExercise(
     case "translate_sq_en":
     case "word_bank":
     case "reorder_sentence": {
-      const correct = matchesAnyAccepted(userAnswer, exercise.acceptedEn);
+      const match = matchAccepted(userAnswer, exercise.acceptedEn, "en");
       return {
         ...base,
-        correct,
-        score: correct ? 1 : 0,
+        correct: match.matched,
+        score: match.matched ? 1 : 0,
         expected: exercise.acceptedEn[0],
+        ...buildAlmostFields(match),
       };
     }
 
     case "translate_en_sq": {
-      const correct = matchesAnyAccepted(userAnswer, exercise.acceptedSq);
+      const match = matchAccepted(userAnswer, exercise.acceptedSq, "sq");
       return {
         ...base,
-        correct,
-        score: correct ? 1 : 0,
+        correct: match.matched,
+        score: match.matched ? 1 : 0,
         expected: exercise.acceptedSq[0],
+        ...buildAlmostFields(match),
       };
     }
 
     case "fill_blank": {
-      const correct = matchesAnyAccepted(userAnswer, exercise.accepted);
+      const match = matchAccepted(userAnswer, exercise.accepted, "en");
       return {
         ...base,
-        correct,
-        score: correct ? 1 : 0,
+        correct: match.matched,
+        score: match.matched ? 1 : 0,
         expected: exercise.accepted[0],
+        ...buildAlmostFields(match),
       };
     }
 
@@ -104,4 +207,9 @@ export function gradeExercise(
   }
 }
 
-export { normalizeAnswer };
+export {
+  expandEnglishContractions,
+  foldAlbanianDiacritics,
+  levenshteinDistance,
+  normalizeAnswer,
+};

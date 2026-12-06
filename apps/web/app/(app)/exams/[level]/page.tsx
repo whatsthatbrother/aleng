@@ -36,19 +36,26 @@ export default async function FinalExamLevelPage({
           : "nxenes";
       displayName = email.split("@")[0] || "Nxënës";
 
-      const [{ data: profile }, { data: attemptRows }] = await Promise.all([
-        supabase
-          .from("profiles")
-          .select("display_name, accent_pref")
-          .eq("user_id", userId)
-          .maybeSingle(),
-        supabase
-          .from("test_attempts")
-          .select("per_skill_scores, passed, created_at")
-          .eq("user_id", userId)
-          .eq("test_id", exam.id)
-          .order("created_at", { ascending: false }),
-      ]);
+      const [{ data: profile }, { data: attemptRows }, { data: certRow }] =
+        await Promise.all([
+          supabase
+            .from("profiles")
+            .select("display_name, accent_pref")
+            .eq("user_id", userId)
+            .maybeSingle(),
+          supabase
+            .from("test_attempts")
+            .select("per_skill_scores, passed, created_at")
+            .eq("user_id", userId)
+            .eq("test_id", exam.id)
+            .order("created_at", { ascending: false }),
+          supabase
+            .from("certificates")
+            .select("id")
+            .eq("user_id", userId)
+            .eq("test_id", exam.id)
+            .maybeSingle(),
+        ]);
 
       if (profile?.display_name) {
         displayName = profile.display_name;
@@ -87,6 +94,7 @@ export default async function FinalExamLevelPage({
           attempts: attemptRows.length,
           perSkillScores: bestSkillMap,
           completedAt: bestDate,
+          certificateId: certRow?.id,
         };
       }
     }

@@ -112,4 +112,45 @@ describe("gradeExercise", () => {
     expect(partial.correct).toBe(false);
     expect(partial.score).toBe(0.5);
   });
+
+  it("supports Albanian diacritic folding, English contractions, and single-typo tolerance while rejecting grammar errors", () => {
+    const sqEx: Exercise = {
+      id: "tol-sq",
+      kind: "translate_en_sq",
+      promptEn: "Nice to meet you.",
+      acceptedSq: ["Gëzohem që u njohëm"],
+      explanationSq: "Shqip me ë.",
+      errorTags: [],
+    };
+    const sqFold = gradeExercise(sqEx, "Gezohem qe u njohem");
+    expect(sqFold.correct).toBe(true);
+    expect(sqFold.almostCorrect).toBe(true);
+
+    const enEx: Exercise = {
+      id: "tol-en",
+      kind: "translate_sq_en",
+      promptSq: "Jam mësues.",
+      acceptedEn: ["I am a teacher"],
+      explanationSq: "Me I dhe a.",
+      errorTags: ["ALB_SUBJECT_DROP", "ALB_ARTICLE_OMISSION"],
+    };
+    const contraction = gradeExercise(enEx, "I'm a teacher");
+    expect(contraction.correct).toBe(true);
+    expect(contraction.almostCorrect).toBeFalsy();
+
+    const droppedApostrophe = gradeExercise(enEx, "Im a teacher");
+    expect(droppedApostrophe.correct).toBe(true);
+    expect(droppedApostrophe.almostCorrect).toBe(true);
+
+    const typo = gradeExercise(enEx, "I am a techr");
+    expect(typo.correct).toBe(false);
+
+    const oneTypo = gradeExercise(enEx, "I am a teachr");
+    expect(oneTypo.correct).toBe(true);
+    expect(oneTypo.almostCorrect).toBe(true);
+
+    // Real Albanian contrast errors must still fail
+    expect(gradeExercise(enEx, "am a teacher").correct).toBe(false);
+    expect(gradeExercise(enEx, "I am teacher").correct).toBe(false);
+  });
 });

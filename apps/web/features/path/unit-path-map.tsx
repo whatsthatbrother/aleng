@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
 import {
   ArrowRight,
@@ -10,17 +11,22 @@ import {
   ChevronDown,
   ChevronUp,
   GraduationCap,
+  Headphones,
   Lock,
   MessageCircle,
+  Mic,
+  PenLine,
   Play,
   RotateCcw,
   Sparkles,
   Target,
   Trophy,
+  Volume2,
 } from "lucide-react";
 import type { CefrLevel, LevelData, UnitWithLessons } from "@aleng/content";
 import { DEFAULT_UNIT_UNLOCK_SCORE, isUnitUnlocked } from "@aleng/core";
 import { getTodayGuestXp, useGuestState } from "@/lib/progress/guest-store";
+import { migrateGuestProgressAction } from "@/features/auth/actions";
 import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
@@ -73,11 +79,42 @@ export function UnitPathMap({
   serverPassedExams = {},
 }: UnitPathMapProps) {
   const guestState = useGuestState();
+  const router = useRouter();
   const [selectedLevelCode, setSelectedLevelCode] =
     useState<CefrLevel>(initialLevelCode);
   const [expandedOverrides, setExpandedOverrides] = useState<
     Record<string, boolean>
   >({});
+
+  useEffect(() => {
+    if (!isAuthenticated) return;
+    const migratedKey = "aleng_guest_migrated_v1";
+    try {
+      if (localStorage.getItem(migratedKey) === "1") return;
+      const completedLessons = Object.entries(guestState.completedLessons).map(
+        ([lessonId, info]) => ({
+          lessonId,
+          bestScore: info.bestScore,
+        })
+      );
+      const srsItems = Object.values(guestState.srsCards).map((card) => ({
+        itemType: card.itemType,
+        itemId: card.itemId,
+      }));
+      if (completedLessons.length === 0 && srsItems.length === 0) return;
+      localStorage.setItem(migratedKey, "1");
+      void migrateGuestProgressAction({
+        completedLessons: completedLessons.slice(0, 30),
+        srsItems: srsItems.slice(0, 50),
+      }).then((res) => {
+        if (res.migratedLessons > 0 || res.migratedSrs > 0) {
+          router.refresh();
+        }
+      });
+    } catch {
+      // Ignore storage failures
+    }
+  }, [isAuthenticated, guestState.completedLessons, guestState.srsCards, router]);
 
   const completedMap = isAuthenticated
     ? serverCompletedLessons
@@ -561,6 +598,71 @@ export function UnitPathMap({
                         </div>
                       );
                     })}
+
+                    {isUnlocked &&
+                      ((unit.dialogueIds?.length ?? 0) > 0 ||
+                        (unit.readingIds?.length ?? 0) > 0 ||
+                        (unit.pronDrillIds?.length ?? 0) > 0 ||
+                        (unit.speakingIds?.length ?? 0) > 0 ||
+                        (unit.writingIds?.length ?? 0) > 0) && (
+                        <div className="mt-2 rounded-xl border border-dashed border-border/80 bg-muted/25 p-3 space-y-2">
+                          <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                            Praktika e kësaj njësie
+                          </p>
+                          <div className="flex flex-wrap gap-1.5">
+                            {(unit.dialogueIds ?? []).map((id) => (
+                              <Link
+                                key={id}
+                                href={`/practice/listening/${id}`}
+                                className="inline-flex items-center gap-1 rounded-lg border border-border/80 bg-background px-2.5 py-1 text-xs font-semibold hover:border-emerald-500/50"
+                              >
+                                <Headphones className="h-3.5 w-3.5 text-sky-600 dark:text-sky-400" />
+                                Dialog dëgjimi
+                              </Link>
+                            ))}
+                            {(unit.readingIds ?? []).map((id) => (
+                              <Link
+                                key={id}
+                                href={`/practice/reading/${id}`}
+                                className="inline-flex items-center gap-1 rounded-lg border border-border/80 bg-background px-2.5 py-1 text-xs font-semibold hover:border-emerald-500/50"
+                              >
+                                <BookOpen className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
+                                Histori leximi
+                              </Link>
+                            ))}
+                            {(unit.pronDrillIds ?? []).map((id) => (
+                              <Link
+                                key={id}
+                                href={`/practice/pronunciation/${id}`}
+                                className="inline-flex items-center gap-1 rounded-lg border border-border/80 bg-background px-2.5 py-1 text-xs font-semibold hover:border-emerald-500/50"
+                              >
+                                <Volume2 className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" />
+                                Shqiptim
+                              </Link>
+                            ))}
+                            {(unit.speakingIds ?? []).map((id) => (
+                              <Link
+                                key={id}
+                                href={`/practice/speaking/${id}`}
+                                className="inline-flex items-center gap-1 rounded-lg border border-border/80 bg-background px-2.5 py-1 text-xs font-semibold hover:border-emerald-500/50"
+                              >
+                                <Mic className="h-3.5 w-3.5 text-violet-600 dark:text-violet-400" />
+                                Bisedë (Speaking)
+                              </Link>
+                            ))}
+                            {(unit.writingIds ?? []).map((id) => (
+                              <Link
+                                key={id}
+                                href={`/practice/writing/${id}`}
+                                className="inline-flex items-center gap-1 rounded-lg border border-border/80 bg-background px-2.5 py-1 text-xs font-semibold hover:border-emerald-500/50"
+                              >
+                                <PenLine className="h-3.5 w-3.5 text-rose-600 dark:text-rose-400" />
+                                Detyrë shkrimi
+                              </Link>
+                            ))}
+                          </div>
+                        </div>
+                      )}
                   </CardContent>
                 )}
               </Card>

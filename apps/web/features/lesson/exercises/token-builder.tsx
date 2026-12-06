@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { RotateCcw } from "lucide-react";
 import type { Exercise } from "@aleng/content";
 import { Button } from "@/components/ui/button";
@@ -17,6 +17,42 @@ interface TokenBuilderExerciseProps {
   onChange: (tokens: string[]) => void;
 }
 
+function cleanTokenText(token: string): string {
+  return token.replace(/[.!?]+$/g, "");
+}
+
+function hashSeed(str: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i += 1) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function buildShuffledIndices(length: number, seedId: string): number[] {
+  const order = Array.from({ length }, (_, idx) => idx);
+  if (length < 2) return order;
+
+  let s = hashSeed(seedId) || 1;
+  for (let i = order.length - 1; i > 0; i -= 1) {
+    s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+    const j = s % (i + 1);
+    const tmp = order[i]!;
+    order[i] = order[j]!;
+    order[j] = tmp;
+  }
+
+  const unchanged = order.every((v, idx) => v === idx);
+  if (unchanged && order.length >= 2) {
+    const tmp = order[0]!;
+    order[0] = order[order.length - 1]!;
+    order[order.length - 1] = tmp;
+  }
+
+  return order;
+}
+
 export function TokenBuilderExercise({
   exercise,
   disabled,
@@ -24,9 +60,19 @@ export function TokenBuilderExercise({
 }: TokenBuilderExerciseProps) {
   const [selectedIndices, setSelectedIndices] = useState<number[]>([]);
 
+  const cleanedTokens = useMemo(
+    () => exercise.tokens.map(cleanTokenText),
+    [exercise.tokens]
+  );
+
+  const bankOrder = useMemo(
+    () => buildShuffledIndices(cleanedTokens.length, exercise.id),
+    [cleanedTokens.length, exercise.id]
+  );
+
   const updateSelection = (next: number[]) => {
     setSelectedIndices(next);
-    onChange(next.map((idx) => exercise.tokens[idx]!));
+    onChange(next.map((idx) => cleanedTokens[idx]!));
   };
 
   const addToken = (idx: number) => {
@@ -79,22 +125,23 @@ export function TokenBuilderExercise({
               onClick={() => removeAt(pos)}
               className="rounded-xl border border-emerald-500/50 bg-emerald-500/15 px-3.5 py-2 text-sm font-semibold text-emerald-800 dark:text-emerald-200 transition-transform active:scale-95"
             >
-              {exercise.tokens[tokenIdx]}
+              {cleanedTokens[tokenIdx]}
             </button>
           ))
         )}
       </div>
 
-      {/* Token bank */}
+      {/* Shuffled Token bank (punctuation stripped so endings are never leaked) */}
       <div className="flex flex-wrap gap-2 justify-center pt-1">
-        {exercise.tokens.map((token, idx) => {
-          const used = selectedIndices.includes(idx);
+        {bankOrder.map((origIdx) => {
+          const token = cleanedTokens[origIdx]!;
+          const used = selectedIndices.includes(origIdx);
           return (
             <button
-              key={`${token}-${idx}`}
+              key={`${token}-${origIdx}`}
               type="button"
               disabled={disabled || used}
-              onClick={() => addToken(idx)}
+              onClick={() => addToken(origIdx)}
               className={cn(
                 "rounded-xl border px-4 py-2.5 text-sm font-semibold transition-all",
                 used

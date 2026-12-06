@@ -455,6 +455,7 @@ export interface SubmitFinalExamResult extends CompletePracticeResult {
   writingEval: WritingEvalResult;
   reviewItems: ExamReviewItem[];
   modelAnswerEn: string;
+  certificateId?: string;
 }
 
 export async function submitFinalExamAction(
@@ -535,7 +536,11 @@ export async function submitFinalExamAction(
     };
   }
 
-  const payload = rpcData as { xp_earned?: number; streak_current?: number };
+  const payload = rpcData as {
+    xp_earned?: number;
+    streak_current?: number;
+    certificate_id?: string | null;
+  };
 
   revalidatePath("/exams");
   revalidatePath(`/exams/${exam.cefr}`);
@@ -551,5 +556,6 @@ export async function submitFinalExamAction(
     writingEval,
     reviewItems,
     modelAnswerEn: exam.writingTask.modelAnswerEn,
+    certificateId: payload.certificate_id ?? undefined,
   };
 }

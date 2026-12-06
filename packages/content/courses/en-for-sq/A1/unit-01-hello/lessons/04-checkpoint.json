@@ -1,10 +1,10 @@
 {
   "id": "a1-u01-l04-checkpoint",
   "unitId": "a1-u01-hello",
-  "order": 4,
+  "order": 6,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Përshëndetjet dhe prezantimi",
-  "estMinutes": 5,
+  "estMinutes": 6,
   "xp": 30,
   "exercises": [
     {
@@ -76,6 +76,79 @@
       "hintSq": "Përdor 'I am' (ose 'I'm') + 'your friend'.",
       "explanationSq": "Mos e harro përemrin 'I' para foljes 'am'.",
       "errorTags": ["ALB_SUBJECT_DROP"]
+    },
+    {
+      "id": "a1-u01-l04-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje është e saktë në anglisht?",
+      "options": [
+        "She is a teacher?",
+        "Is she a teacher?",
+        "Are she a teacher?",
+        "Is she teacher?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në pyetje folja 'Is' del para kryefjalës 'she', dhe para profesionit 'teacher' vendoset 'a'.",
+      "errorTags": ["ALB_WORD_ORDER", "ALB_ARTICLE_OMISSION"]
+    },
+    {
+      "id": "a1-u01-l04-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Do të pyesësh dikë me edukatë në aeroport. Plotëso:",
+      "sentenceWithBlank": "___, where is Gate 4?",
+      "accepted": ["Excuse me"],
+      "options": ["Excuse me", "Good night", "You're welcome", "Long time"],
+      "explanationSq": "'Excuse me' përdoret për të pyetur dikë me edukatë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l04-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh përgjigjen e duhur:",
+      "audioTextEn": "Good evening! Welcome to our hotel.",
+      "options": [
+        "Mirëmbrëma! Mirë se vini në hotelin tonë.",
+        "Natën e mirë! Shihemi nesër në hotel.",
+        "Mirëmëngjes! Hoteli është i mbyllur.",
+        "Më falni, nuk jam në hotel."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Good evening' = Mirëmbrëma; 'Welcome to...' = Mirë se vini në...",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l04-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: 'A je nga Kosova?'",
+      "tokens": ["from", "you", "Kosovo?", "Are"],
+      "acceptedEn": ["Are you from Kosovo", "Are you from Kosovo?"],
+      "explanationSq": "Pyetja nis me 'Are' + kryefjalën 'you'.",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u01-l04-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Unë nuk jam i lodhur; jam gati.",
+      "acceptedEn": [
+        "I am not tired; I am ready",
+        "I'm not tired; I'm ready",
+        "I am not tired, I am ready",
+        "I'm not tired, I'm ready"
+      ],
+      "hintSq": "Përdor 'I'm not tired' dhe 'I'm ready'.",
+      "explanationSq": "Mohimi i 'I am' bëhet duke shtuar 'not' pas 'am': 'I am not / I'm not'.",
+      "errorTags": ["ALB_SUBJECT_DROP"]
+    },
+    {
+      "id": "a1-u01-l04-ex12",
+      "kind": "translate_en_sq",
+      "promptEn": "She is an engineer, not a teacher.",
+      "acceptedSq": [
+        "Ajo është inxhiniere, jo mësuese",
+        "Ajo eshte inxhiniere, jo mesuese"
+      ],
+      "explanationSq": "Para fjalës 'engineer' vendoset 'an' sepse nis me tingull zanore.",
+      "errorTags": []
     }
   ]
 }

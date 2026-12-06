@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
-import { CheckCircle2, X, XCircle } from "lucide-react";
+import { CheckCircle2, RotateCcw, X, XCircle } from "lucide-react";
 import type { CefrLevel, Exercise, LessonData } from "@aleng/content";
 import {
   DEFAULT_UNIT_UNLOCK_SCORE,
@@ -46,6 +46,12 @@ interface RecordedMistake {
   exerciseId: string;
   errorTag: string;
   userAnswer: unknown;
+}
+
+interface QueueEntry {
+  exercise: Exercise;
+  attempt: number;
+  isRetry: boolean;
 }
 
 function hasAnswer(exercise: Exercise, answer: unknown): boolean {
@@ -101,11 +107,19 @@ export function LessonPlayer({
   const accent: AccentPref = accentOverride ?? guestState.accentPref;
 
   const hasIntro =
+    Boolean(lesson.learn?.length) ||
     Boolean(lesson.vocabItems?.length) ||
     Boolean(lesson.phrases?.length) ||
     Boolean(lesson.grammarTopic);
 
   const [stage, setStage] = useState<Stage>(hasIntro ? "intro" : "exercises");
+  const [queue, setQueue] = useState<QueueEntry[]>(() =>
+    lesson.exercises.map((exercise) => ({
+      exercise,
+      attempt: 1,
+      isRetry: false,
+    }))
+  );
   const [exIndex, setExIndex] = useState(0);
   const [userAnswer, setUserAnswer] = useState<unknown>(null);
   const [gradeResult, setGradeResult] = useState<GradeResult | null>(null);
@@ -122,8 +136,8 @@ export function LessonPlayer({
     checkpointPassed: boolean;
   } | null>(null);
 
-  const exercises = lesson.exercises;
-  const currentExercise = exercises[exIndex]!;
+  const currentEntry = queue[exIndex]!;
+  const currentExercise = currentEntry.exercise;
 
   const progressValue =
     stage === "intro"
@@ -131,7 +145,8 @@ export function LessonPlayer({
       : stage === "summary"
         ? 100
         : Math.round(
-            ((exIndex + (gradeResult ? 1 : 0)) / exercises.length) * 100
+            ((exIndex + (gradeResult ? 1 : 0)) / Math.max(1, queue.length)) *
+              100
           );
 
   const toggleAccent = () => {
@@ -144,27 +159,40 @@ export function LessonPlayer({
 
   const handleCheck = () => {
     if (!hasAnswer(currentExercise, userAnswer) || gradeResult) return;
-    setAnswersById((prev) => ({
-      ...prev,
-      [currentExercise.id]: userAnswer,
-    }));
     const result = gradeExercise(currentExercise, userAnswer);
     setGradeResult(result);
 
-    if (result.correct) {
-      setCorrectCount((c) => c + 1);
-    } else {
-      const tags =
-        currentExercise.errorTags.length > 0
-          ? currentExercise.errorTags
-          : ["GENERAL"];
-      setMistakes((prev) => [
+    if (!currentEntry.isRetry) {
+      setAnswersById((prev) => ({
         ...prev,
-        ...tags.map((tag) => ({
-          exerciseId: currentExercise.id,
-          errorTag: tag,
-          userAnswer,
-        })),
+        [currentExercise.id]: userAnswer,
+      }));
+      if (result.correct) {
+        setCorrectCount((c) => c + 1);
+      } else {
+        const tags =
+          currentExercise.errorTags.length > 0
+            ? currentExercise.errorTags
+            : ["GENERAL"];
+        setMistakes((prev) => [
+          ...prev,
+          ...tags.map((tag) => ({
+            exerciseId: currentExercise.id,
+            errorTag: tag,
+            userAnswer,
+          })),
+        ]);
+      }
+    }
+
+    if (!result.correct && currentEntry.attempt < 3) {
+      setQueue((prev) => [
+        ...prev,
+        {
+          exercise: currentExercise,
+          attempt: currentEntry.attempt + 1,
+          isRetry: true,
+        },
       ]);
     }
   };
@@ -172,14 +200,14 @@ export function LessonPlayer({
   const handleContinue = async () => {
     if (!gradeResult) return;
 
-    if (exIndex < exercises.length - 1) {
+    if (exIndex < queue.length - 1) {
       setExIndex((i) => i + 1);
       setUserAnswer(null);
       setGradeResult(null);
       return;
     }
 
-    const total = exercises.length;
+    const total = lesson.exercises.length;
     const score = total > 0 ? correctCount / total : 1;
     const accuracyPercent = Math.round(score * 100);
 
@@ -238,6 +266,13 @@ export function LessonPlayer({
 
   const handleRetry = () => {
     setStage(hasIntro ? "intro" : "exercises");
+    setQueue(
+      lesson.exercises.map((exercise) => ({
+        exercise,
+        attempt: 1,
+        isRetry: false,
+      }))
+    );
     setExIndex(0);
     setUserAnswer(null);
     setGradeResult(null);
@@ -273,7 +308,7 @@ export function LessonPlayer({
 
           {stage === "exercises" && (
             <span className="shrink-0 font-mono text-xs font-semibold text-muted-foreground">
-              {exIndex + 1}/{exercises.length}
+              {exIndex + 1}/{queue.length}
             </span>
           )}
         </div>
@@ -290,11 +325,23 @@ export function LessonPlayer({
         )}
 
         {stage === "exercises" && (
-          <div className="flex-1 flex flex-col justify-center py-2">
+          <div className="flex-1 flex flex-col justify-center py-2 space-y-3">
+            {currentEntry.isRetry && (
+              <div>
+                <Badge
+                  variant="outline"
+                  className="border-amber-500/50 bg-amber-500/15 text-amber-800 dark:text-amber-300 text-xs font-bold gap-1"
+                >
+                  <RotateCcw className="h-3 w-3" />
+                  Përsëritje e gabimit (prova {currentEntry.attempt}/3)
+                </Badge>
+              </div>
+            )}
+
             {currentExercise.kind === "multiple_choice" ||
             currentExercise.kind === "listen_select" ? (
               <MultipleChoiceExercise
-                key={currentExercise.id}
+                key={`${currentExercise.id}-${currentEntry.attempt}`}
                 exercise={currentExercise}
                 accent={accent}
                 selectedIndex={
@@ -307,14 +354,14 @@ export function LessonPlayer({
             ) : currentExercise.kind === "word_bank" ||
               currentExercise.kind === "reorder_sentence" ? (
               <TokenBuilderExercise
-                key={currentExercise.id}
+                key={`${currentExercise.id}-${currentEntry.attempt}`}
                 exercise={currentExercise}
                 disabled={Boolean(gradeResult)}
                 onChange={(tokens) => setUserAnswer(tokens)}
               />
             ) : currentExercise.kind === "fill_blank" ? (
               <FillBlankExercise
-                key={currentExercise.id}
+                key={`${currentExercise.id}-${currentEntry.attempt}`}
                 exercise={currentExercise}
                 value={typeof userAnswer === "string" ? userAnswer : ""}
                 disabled={Boolean(gradeResult)}
@@ -324,7 +371,7 @@ export function LessonPlayer({
             ) : currentExercise.kind === "translate_sq_en" ||
               currentExercise.kind === "translate_en_sq" ? (
               <TranslateExercise
-                key={currentExercise.id}
+                key={`${currentExercise.id}-${currentEntry.attempt}`}
                 exercise={currentExercise}
                 accent={accent}
                 value={typeof userAnswer === "string" ? userAnswer : ""}
@@ -334,7 +381,7 @@ export function LessonPlayer({
               />
             ) : (
               <MatchPairsExercise
-                key={currentExercise.id}
+                key={`${currentExercise.id}-${currentEntry.attempt}`}
                 exercise={currentExercise}
                 disabled={Boolean(gradeResult)}
                 onChange={(mapping) => setUserAnswer(mapping)}
@@ -407,12 +454,26 @@ export function LessonPlayer({
                         className={cn(
                           "font-extrabold text-base",
                           gradeResult.correct
-                            ? "text-emerald-800 dark:text-emerald-300"
+                            ? gradeResult.almostCorrect
+                              ? "text-amber-700 dark:text-amber-300"
+                              : "text-emerald-800 dark:text-emerald-300"
                             : "text-rose-800 dark:text-rose-300"
                         )}
                       >
-                        {gradeResult.correct ? "Shkëlqyeshëm!" : "Jo saktë"}
+                        {gradeResult.correct
+                          ? gradeResult.almostCorrect
+                            ? "Pothuajse e saktë!"
+                            : "Shkëlqyeshëm!"
+                          : "Jo saktë"}
                       </p>
+
+                      {gradeResult.correct &&
+                        gradeResult.almostCorrect &&
+                        gradeResult.typoNoticeSq && (
+                          <p className="text-xs sm:text-sm font-medium text-amber-800 dark:text-amber-200">
+                            {gradeResult.typoNoticeSq}
+                          </p>
+                        )}
 
                       {!gradeResult.correct && (
                         <p className="text-xs sm:text-sm text-rose-900 dark:text-rose-100 font-medium">
@@ -423,6 +484,12 @@ export function LessonPlayer({
                               gradeResult.expected
                             )}
                           </span>
+                        </p>
+                      )}
+
+                      {!gradeResult.correct && currentEntry.attempt < 3 && (
+                        <p className="text-[11px] font-semibold text-rose-700 dark:text-rose-300">
+                          Ky ushtrim do të rikthehet në fund të mësimit për ta përforcuar.
                         </p>
                       )}
 
@@ -460,7 +527,7 @@ export function LessonPlayer({
                   >
                     {isSaving
                       ? "Duke ruajtur..."
-                      : exIndex < exercises.length - 1
+                      : exIndex < queue.length - 1
                         ? "Vazhdo"
                         : "Përfundo mësimin"}
                   </Button>

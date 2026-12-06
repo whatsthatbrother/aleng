@@ -1,11 +1,53 @@
 {
   "id": "a1-u01-l02-grammar",
   "unitId": "a1-u01-hello",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Folja 'to be' dhe përemrat vetorë",
-  "estMinutes": 5,
+  "estMinutes": 6,
   "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Formula e detyrueshme në anglisht",
+      "en": "Subject (I / You / He / She / It / We / They) + am / is / are + ...",
+      "noteSq": "Ndryshe nga shqipja ('Jam student'), në anglisht kryefjala NUK hiqet kurrë, dhe para profesioneve në njëjës vendoset gjithmonë 'a / an'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Zgjedhimi i plotë i foljes 'to be'",
+      "headers": ["Përemri", "Forma e plotë", "Forma e shkurtër", "Shembull"],
+      "rows": [
+        ["I", "I am", "I'm", "I'm a student."],
+        ["you", "you are", "you're", "You're my friend."],
+        ["he / she / it", "he is / she is / it is", "he's / she's / it's", "It's a new phone."],
+        ["we / they", "we are / they are", "we're / they're", "We're from Kosovo."]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin",
+      "items": [
+        {
+          "en": "I am a teacher from Tirana.",
+          "sq": "Unë jam mësues nga Tirana.",
+          "tokens": ["I", "am", "a", "teacher", "from", "Tirana"]
+        },
+        {
+          "en": "The coffee is hot. It is great.",
+          "sq": "Kafeja është e nxehtë. Është e shkëlqyer.",
+          "tokens": ["The", "coffee", "is", "hot", "It", "is", "great"]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 gabime që duhen shmangur",
+      "wrong": "Am teacher. / Phone is new, he is fast.",
+      "right": "I am a teacher. / The phone is new, it is fast.",
+      "whySq": "Vendos 'I' + 'a/an' para profesionit, dhe përdor 'it' (jo he/she) për sende e kafshë."
+    }
+  ],
   "grammarTopic": {
     "id": "gr-a1-to-be",
     "slug": "to-be-subject-pronouns",
@@ -110,6 +152,38 @@
       "correctIndex": 0,
       "explanationSq": "'They are' përdoret për shumës (ata / ato).",
       "errorTags": []
+    },
+    {
+      "id": "a1-u01-l02-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso nyjën e duhur para profesionit:",
+      "sentenceWithBlank": "My brother is ___ engineer.",
+      "accepted": ["an"],
+      "options": ["a", "an", "the", "is"],
+      "explanationSq": "Para fjalëve që fillojnë me tingull zanore (engineer) përdoret 'an', jo 'a'.",
+      "errorTags": ["ALB_ARTICLE_OMISSION"]
+    },
+    {
+      "id": "a1-u01-l02-ex09",
+      "kind": "match_pairs",
+      "promptSq": "Lidh përemrin me formën e duhur të 'to be':",
+      "pairs": [
+        { "id": "p1", "en": "I", "sq": "am" },
+        { "id": "p2", "en": "She", "sq": "is" },
+        { "id": "p3", "en": "We", "sq": "are" },
+        { "id": "p4", "en": "It", "sq": "is (për sende)" }
+      ],
+      "explanationSq": "I am; he/she/it is; you/we/they are.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l02-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Ne jemi kolegë.",
+      "acceptedEn": ["We are colleagues", "We're colleagues"],
+      "hintSq": "Përdor 'We are' + 'colleagues' (në shumës s'ka 'a').",
+      "explanationSq": "Në shumës ('colleagues') nuk vendoset nyja 'a/an'.",
+      "errorTags": ["ALB_SUBJECT_DROP"]
     }
   ]
 }

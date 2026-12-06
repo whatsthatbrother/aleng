@@ -64,7 +64,8 @@ export async function submitSrsReviewAction(rawInput: {
       stability: row.stability,
       difficulty: row.difficulty,
       scheduled_days: row.scheduled_days,
-      learning_steps: 0,
+      learning_steps:
+        typeof row.learning_steps === "number" ? row.learning_steps : 0,
       reps: row.reps,
       lapses: row.lapses,
       state: row.state,
@@ -85,6 +86,7 @@ export async function submitSrsReviewAction(rawInput: {
       difficulty: card.difficulty,
       elapsed_days: elapsedDays,
       scheduled_days: card.scheduled_days,
+      learning_steps: card.learning_steps,
       reps: card.reps,
       lapses: card.lapses,
       state: card.state,

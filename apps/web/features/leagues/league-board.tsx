@@ -76,10 +76,17 @@ export function LeagueBoard({
   return (
     <div className="space-y-5">
       <div>
-        <h1 className="text-2xl font-bold tracking-tight">Ligat Javore</h1>
+        <div className="flex flex-wrap items-center gap-2">
+          <h1 className="text-2xl font-bold tracking-tight">Sfida Javore</h1>
+          <Badge variant="outline" className="text-xs font-semibold">
+            Rivalë të simuluar
+          </Badge>
+        </div>
         <p className="text-sm text-muted-foreground">
           Grumbullo XP gjatë javës ({startIso} – {endIso}) për t&apos;u ngjitur
-          në ligat më të larta.
+          në ligat më të larta. Renditja e mëposhtme përdor rivalë të simuluar
+          sipas nivelit tënd për motivim javor (ligat live mes përdoruesve
+          vijnë së shpejti).
         </p>
       </div>
 
@@ -139,16 +146,16 @@ export function LeagueBoard({
       <Card className="border-border/80">
         <CardHeader className="pb-3">
           <div className="flex items-center justify-between gap-2">
-            <CardTitle className="text-base flex items-center gap-2">
-              <Crown className="h-4 w-4 text-amber-600 dark:text-amber-400" />
-              Renditja e Javës
-            </CardTitle>
-            <Badge
-              variant="secondary"
-              className="text-[11px] bg-emerald-500/15 text-emerald-800 dark:text-emerald-300 font-semibold"
-            >
-              Top 3 • Zona e ngjitjes
-            </Badge>
+              <CardTitle className="text-base flex items-center gap-2">
+                <Crown className="h-4 w-4 text-amber-600 dark:text-amber-400" />
+                Renditja e Javës
+              </CardTitle>
+              <Badge
+                variant="secondary"
+                className="text-[11px] bg-emerald-500/15 text-emerald-800 dark:text-emerald-300 font-semibold"
+              >
+                Top 3 • Zona e ngjitjes
+              </Badge>
           </div>
         </CardHeader>
 

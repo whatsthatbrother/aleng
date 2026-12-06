@@ -6,6 +6,7 @@ import {
   integer,
   jsonb,
   pgTable,
+  primaryKey,
   smallint,
   text,
   timestamp,
@@ -92,6 +93,7 @@ export const srsCards = pgTable(
     difficulty: doublePrecision("difficulty").default(0).notNull(),
     elapsedDays: integer("elapsed_days").default(0).notNull(),
     scheduledDays: integer("scheduled_days").default(0).notNull(),
+    learningSteps: integer("learning_steps").default(0).notNull(),
     reps: integer("reps").default(0).notNull(),
     lapses: integer("lapses").default(0).notNull(),
     state: smallint("state").default(0).notNull(),
@@ -304,3 +306,37 @@ export const speakingSessions = pgTable("speaking_sessions", {
   durationS: integer("duration_s").notNull(),
   createdAt: timestamp("created_at", { withTimezone: true }).defaultNow().notNull(),
 });
+
+export const aiUsage = pgTable(
+  "ai_usage",
+  {
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => profiles.userId, { onDelete: "cascade" }),
+    usageDate: date("usage_date").defaultNow().notNull(),
+    requestCount: integer("request_count").default(0).notNull(),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).defaultNow().notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.usageDate] })]
+);
+
+export const certificates = pgTable(
+  "certificates",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => profiles.userId, { onDelete: "cascade" }),
+    testId: text("test_id")
+      .notNull()
+      .references(() => tests.id, { onDelete: "cascade" }),
+    cefr: cefrCodeEnum("cefr").notNull(),
+    overallScore: doublePrecision("overall_score").notNull(),
+    perSkillScores: jsonb("per_skill_scores")
+      .$type<Record<string, number>>()
+      .notNull(),
+    holderName: text("holder_name").notNull(),
+    issuedAt: timestamp("issued_at", { withTimezone: true }).defaultNow().notNull(),
+  },
+  (t) => [uniqueIndex("certificates_user_test_unique").on(t.userId, t.testId)]
+);

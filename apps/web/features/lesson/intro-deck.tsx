@@ -8,10 +8,11 @@ import {
   BookOpen,
   MessageCircle,
   Sparkles,
+  Table2,
   Turtle,
   Volume2,
 } from "lucide-react";
-import type { LessonData } from "@aleng/content";
+import type { LearnBlock, LessonData } from "@aleng/content";
 import type { AccentPref } from "@/lib/progress/guest-store";
 import { speakEnglish } from "@/lib/speech/tts";
 import { getErrorTagLabel } from "./error-tag-labels";
@@ -26,11 +27,185 @@ interface IntroDeckProps {
 }
 
 const registerLabels: Record<string, { label: string; color: string }> = {
-  formal: { label: "Formale", color: "bg-sky-500/15 text-sky-700 border-sky-500/30 dark:text-sky-300" },
-  neutral: { label: "Neutrale", color: "bg-emerald-500/15 text-emerald-700 border-emerald-500/30 dark:text-emerald-300" },
-  informal: { label: "E përditshme", color: "bg-amber-500/15 text-amber-800 border-amber-500/30 dark:text-amber-300" },
-  slang: { label: "Slang / Mes miqsh", color: "bg-purple-500/15 text-purple-700 border-purple-500/30 dark:text-purple-300" },
+  formal: {
+    label: "Formale",
+    color: "bg-sky-500/15 text-sky-700 border-sky-500/30 dark:text-sky-300",
+  },
+  neutral: {
+    label: "Neutrale",
+    color:
+      "bg-emerald-500/15 text-emerald-700 border-emerald-500/30 dark:text-emerald-300",
+  },
+  informal: {
+    label: "E përditshme",
+    color:
+      "bg-amber-500/15 text-amber-800 border-amber-500/30 dark:text-amber-300",
+  },
+  slang: {
+    label: "Slang / Mes miqsh",
+    color:
+      "bg-purple-500/15 text-purple-700 border-purple-500/30 dark:text-purple-300",
+  },
 };
+
+function LearnBlocksView({
+  blocks,
+  accent,
+}: {
+  blocks: LearnBlock[];
+  accent: AccentPref;
+}) {
+  return (
+    <div className="space-y-3">
+      {blocks.map((block, idx) => {
+        if (block.kind === "formula") {
+          return (
+            <Card
+              key={idx}
+              className="border-emerald-500/35 bg-emerald-50/40 dark:bg-emerald-950/20"
+            >
+              <CardContent className="p-4 space-y-1.5">
+                {block.titleSq && (
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+                    {block.titleSq}
+                  </p>
+                )}
+                <p className="font-mono text-sm sm:text-base font-extrabold text-foreground">
+                  {block.en}
+                </p>
+                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                  {block.noteSq}
+                </p>
+              </CardContent>
+            </Card>
+          );
+        }
+
+        if (block.kind === "table") {
+          return (
+            <Card key={idx} className="border-border/80 bg-card/90 overflow-hidden">
+              <CardContent className="p-0">
+                {block.titleSq && (
+                  <div className="flex items-center gap-1.5 px-4 pt-3 pb-2 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+                    <Table2 className="h-3.5 w-3.5" />
+                    {block.titleSq}
+                  </div>
+                )}
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left text-xs sm:text-sm">
+                    <thead className="border-y border-border/70 bg-muted/50">
+                      <tr>
+                        {block.headers.map((header, hIdx) => (
+                          <th
+                            key={hIdx}
+                            className="px-3.5 py-2 font-bold text-foreground"
+                          >
+                            {header}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-border/50">
+                      {block.rows.map((row, rIdx) => (
+                        <tr key={rIdx} className="hover:bg-muted/30">
+                          {row.map((cell, cIdx) => (
+                            <td
+                              key={cIdx}
+                              className="px-3.5 py-2 font-medium text-foreground/90"
+                            >
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </CardContent>
+            </Card>
+          );
+        }
+
+        if (block.kind === "examples") {
+          return (
+            <Card key={idx} className="border-border/80 bg-card/90">
+              <CardContent className="p-4 space-y-2.5">
+                {block.titleSq && (
+                  <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                    {block.titleSq}
+                  </p>
+                )}
+                {block.items.map((ex, itemIdx) => (
+                  <div
+                    key={itemIdx}
+                    className="rounded-xl border border-border/70 bg-background/60 p-3 space-y-2"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <p className="text-sm font-bold text-foreground">
+                        {ex.en}
+                      </p>
+                      <button
+                        type="button"
+                        onClick={() => speakEnglish(ex.en, { accent, rate: 0.95 })}
+                        className="shrink-0 rounded-lg p-1.5 text-emerald-600 dark:text-emerald-400 hover:bg-muted"
+                        aria-label="Dëgjo shembullin"
+                      >
+                        <Volume2 className="h-4 w-4" />
+                      </button>
+                    </div>
+                    <p className="text-xs text-muted-foreground">{ex.sq}</p>
+                    {ex.tokens && ex.tokens.length > 0 && (
+                      <div className="flex flex-wrap gap-1.5 pt-0.5">
+                        {ex.tokens.map((tok, tIdx) => (
+                          <button
+                            key={tIdx}
+                            type="button"
+                            onClick={() => speakEnglish(tok, { accent, rate: 0.85 })}
+                            className="rounded-lg border border-border/80 bg-card px-2 py-0.5 text-xs font-semibold hover:border-emerald-500/50 hover:text-emerald-700 dark:hover:text-emerald-300"
+                            title="Kliko për të dëgjuar fjalën"
+                          >
+                            {tok}
+                          </button>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </CardContent>
+            </Card>
+          );
+        }
+
+        return (
+          <Card
+            key={idx}
+            className="border-amber-500/40 bg-amber-50/70 dark:bg-amber-950/20"
+          >
+            <CardContent className="p-4 space-y-1.5">
+              {block.titleSq && (
+                <p className="text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">
+                  {block.titleSq}
+                </p>
+              )}
+              <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm">
+                <span className="text-rose-600 dark:text-rose-400 line-through font-medium">
+                  {block.wrong}
+                </span>
+                <span className="text-muted-foreground">→</span>
+                <span className="font-bold text-emerald-700 dark:text-emerald-400">
+                  {block.right}
+                </span>
+              </div>
+              <p className="text-xs text-muted-foreground leading-relaxed">
+                {block.whySq}
+              </p>
+            </CardContent>
+          </Card>
+        );
+      })}
+    </div>
+  );
+}
 
 export function IntroDeck({
   lesson,
@@ -38,6 +213,44 @@ export function IntroDeck({
   onStartExercises,
 }: IntroDeckProps) {
   const [cardIndex, setCardIndex] = useState(0);
+  const [showLearnOverview, setShowLearnOverview] = useState(
+    Boolean(
+      lesson.learn?.length &&
+        ((lesson.vocabItems?.length ?? 0) > 0 ||
+          (lesson.phrases?.length ?? 0) > 0)
+    )
+  );
+
+  if (showLearnOverview && lesson.learn && lesson.learn.length > 0) {
+    const hasVocab = (lesson.vocabItems?.length ?? 0) > 0;
+    return (
+      <div className="space-y-4">
+        <div className="flex items-center gap-2 text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+          <BookOpen className="h-4 w-4" />
+          Mëso strukturën (para fjalëve)
+        </div>
+
+        <LearnBlocksView blocks={lesson.learn} accent={accent} />
+
+        <Button
+          type="button"
+          onClick={() => setShowLearnOverview(false)}
+          className="w-full h-12 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold text-base"
+        >
+          {hasVocab ? "Vazhdo te fjalët" : "Vazhdo te frazat"}
+          <ArrowRight className="ml-2 h-4 w-4" />
+        </Button>
+
+        <button
+          type="button"
+          onClick={onStartExercises}
+          className="w-full text-center text-xs font-medium text-muted-foreground hover:text-foreground py-1"
+        >
+          Kalo direkt te ushtrimet →
+        </button>
+      </div>
+    );
+  }
 
   if (lesson.vocabItems && lesson.vocabItems.length > 0) {
     const items = lesson.vocabItems;
@@ -238,6 +451,10 @@ export function IntroDeck({
           </CardContent>
         </Card>
 
+        {lesson.learn && lesson.learn.length > 0 && (
+          <LearnBlocksView blocks={lesson.learn} accent={accent} />
+        )}
+
         <Button
           type="button"
           onClick={onStartExercises}
@@ -353,6 +570,22 @@ export function IntroDeck({
             </Button>
           )}
         </div>
+      </div>
+    );
+  }
+
+  if (lesson.learn && lesson.learn.length > 0) {
+    return (
+      <div className="space-y-4">
+        <LearnBlocksView blocks={lesson.learn} accent={accent} />
+        <Button
+          type="button"
+          onClick={onStartExercises}
+          className="w-full h-12 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400 font-semibold"
+        >
+          Fillo ushtrimet
+          <ArrowRight className="ml-2 h-4 w-4" />
+        </Button>
       </div>
     );
   }

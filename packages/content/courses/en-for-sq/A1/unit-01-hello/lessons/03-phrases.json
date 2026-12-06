@@ -1,11 +1,40 @@
 {
   "id": "a1-u01-l03-phrases",
   "unitId": "a1-u01-hello",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Fraza reale: Si flitet në rrugë",
-  "estMinutes": 4,
-  "xp": 15,
+  "estMinutes": 5,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "table",
+      "titleSq": "Niveli i formalitetit në përshëndetje",
+      "headers": ["Fraza", "Regjistri", "Kur përdoret"],
+      "rows": [
+        ["How are you?", "Formale / Neutrale", "Në zyrë, takim pune, me të panjohur"],
+        ["How's it going?", "E përditshme", "Me shokë, kolegë, fqinjë"],
+        ["What's up?", "Slang / Mes miqsh", "Mes shokësh — përgjigju 'Not much!'"],
+        ["Have a good one!", "E përditshme", "Kur ndahesh në dyqan ose kafene"]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Mini-dialogje të shkurtra",
+      "items": [
+        {
+          "en": "Hey, how's it going? — Pretty good, thanks!",
+          "sq": "Hej, si po shkon? — Shumë mirë, faleminderit!",
+          "tokens": ["Hey", "how's", "it", "going", "Pretty", "good", "thanks"]
+        },
+        {
+          "en": "Long time no see! Take care!",
+          "sq": "Sa kohë pa u parë! Kujdesu për veten!",
+          "tokens": ["Long", "time", "no", "see", "Take", "care"]
+        }
+      ]
+    }
+  ],
   "phrases": [
     {
       "id": "ph-hows-it-going",
@@ -142,6 +171,48 @@
         "Kalo mire"
       ],
       "explanationSq": "'Take care!' është një shprehje e ngrohtë kur ndahesh me dikë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l03-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Je duke dalë nga kafeneja. Çfarë i thua kamerierit me mirësjellje?",
+      "options": [
+        "Long time no see!",
+        "Thanks! Have a good one!",
+        "What's up?",
+        "Nice to meet you!"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Have a good one!' përdoret shumë shpesh kur largohesh nga një dyqan ose kafene.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l03-ex08",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit frazën: 'Sa kohë pa u parë!'",
+      "tokens": ["see!", "time", "Long", "no"],
+      "acceptedEn": ["Long time no see", "Long time no see!"],
+      "explanationSq": "'Long time no see!' është shprehje fikse shumë popullore.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l03-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Gëzohem që u njohëm!",
+      "acceptedEn": ["Nice to meet you", "Nice to meet you!"],
+      "hintSq": "Frazë fikse 4-fjalëshe: Nice...",
+      "explanationSq": "Thuhet menjëherë kur prezantohesh me dikë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l03-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen mes shokësh:",
+      "sentenceWithBlank": "Yo, ___ up?",
+      "accepted": ["what's", "whats"],
+      "options": ["what's", "how's", "who's", "where's"],
+      "explanationSq": "'What's up?' = Ç'kemi? / Çka ka të re?",
       "errorTags": []
     }
   ]

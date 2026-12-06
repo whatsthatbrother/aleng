@@ -54,7 +54,8 @@ export default async function ReviewPage() {
         difficulty: row.difficulty,
         elapsedDays: row.elapsed_days,
         scheduledDays: row.scheduled_days,
-        learningSteps: 0,
+        learningSteps:
+          typeof row.learning_steps === "number" ? row.learning_steps : 0,
         reps: row.reps,
         lapses: row.lapses,
         state: row.state,

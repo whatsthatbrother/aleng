@@ -236,6 +236,11 @@ export const unitSchema = z.object({
   descriptionSq: z.string().min(1),
   canDoSq: z.array(z.string().min(1)).min(1),
   lessonIds: z.array(z.string().min(1)).min(1),
+  dialogueIds: z.array(z.string().min(1)).optional(),
+  readingIds: z.array(z.string().min(1)).optional(),
+  speakingIds: z.array(z.string().min(1)).optional(),
+  writingIds: z.array(z.string().min(1)).optional(),
+  pronDrillIds: z.array(z.string().min(1)).optional(),
   unlockRule: z
     .object({
       minCheckpointScore: z.number().min(0).max(1).default(0.8),
@@ -243,6 +248,50 @@ export const unitSchema = z.object({
     .default({ minCheckpointScore: 0.8 }),
 });
 export type UnitData = z.infer<typeof unitSchema>;
+
+export const learnFormulaBlockSchema = z.object({
+  kind: z.literal("formula"),
+  titleSq: z.string().min(1).optional(),
+  en: z.string().min(1),
+  noteSq: z.string().min(1),
+});
+
+export const learnTableBlockSchema = z.object({
+  kind: z.literal("table"),
+  titleSq: z.string().min(1).optional(),
+  headers: z.array(z.string().min(1)).min(1),
+  rows: z.array(z.array(z.string().min(1))).min(1),
+});
+
+export const learnExamplesBlockSchema = z.object({
+  kind: z.literal("examples"),
+  titleSq: z.string().min(1).optional(),
+  items: z
+    .array(
+      z.object({
+        en: z.string().min(1),
+        sq: z.string().min(1),
+        tokens: z.array(z.string().min(1)).optional(),
+      })
+    )
+    .min(1),
+});
+
+export const learnContrastBlockSchema = z.object({
+  kind: z.literal("contrast"),
+  titleSq: z.string().min(1).optional(),
+  wrong: z.string().min(1),
+  right: z.string().min(1),
+  whySq: z.string().min(1),
+});
+
+export const learnBlockSchema = z.discriminatedUnion("kind", [
+  learnFormulaBlockSchema,
+  learnTableBlockSchema,
+  learnExamplesBlockSchema,
+  learnContrastBlockSchema,
+]);
+export type LearnBlock = z.infer<typeof learnBlockSchema>;
 
 export const lessonSchema = z.object({
   id: z.string().min(1),
@@ -252,6 +301,7 @@ export const lessonSchema = z.object({
   titleSq: z.string().min(1),
   estMinutes: z.number().int().positive().default(4),
   xp: z.number().int().positive().default(15),
+  learn: z.array(learnBlockSchema).optional(),
   vocabItems: z.array(vocabItemSchema).optional(),
   phrases: z.array(phraseSchema).optional(),
   grammarTopic: grammarTopicSchema.optional(),

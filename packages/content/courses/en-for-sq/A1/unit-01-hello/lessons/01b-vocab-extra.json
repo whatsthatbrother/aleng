@@ -1,0 +1,335 @@
+{
+  "id": "a1-u01-l01b-vocab-extra",
+  "unitId": "a1-u01-hello",
+  "order": 2,
+  "type": "vocab",
+  "titleSq": "Fjalor i zgjeruar: Kohët e ditës dhe njerëzit",
+  "estMinutes": 5,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "table",
+      "titleSq": "Përshëndetjet sipas orës së ditës",
+      "headers": ["Anglisht", "Shqip", "Kur përdoret"],
+      "rows": [
+        ["Good morning", "Mirëmëngjes", "05:00 – 12:00 (kur takohesh)"],
+        ["Good afternoon", "Mirëdita", "12:00 – 17:00 (pasdite herët)"],
+        ["Good evening", "Mirëmbrëma", "17:00+ (kur takohesh në mbrëmje)"],
+        ["Good night", "Natën e mirë", "Vetëm kur ndahesh ose shkon të flesh"]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjalë kyçe në kontekst",
+      "items": [
+        {
+          "en": "Excuse me, are you a teacher here?",
+          "sq": "Më falni, a jeni mësues këtu?",
+          "tokens": ["Excuse", "me", "are", "you", "a", "teacher", "here"]
+        },
+        {
+          "en": "Welcome to Prishtina, our favorite city!",
+          "sq": "Mirë se vini në Prishtinë, qyteti ynë i preferuar!",
+          "tokens": ["Welcome", "to", "Prishtina", "our", "favorite", "city"]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Excuse me vs Sorry",
+      "wrong": "Sorry, where is the bus station? (për të pyetur dikë në rrugë)",
+      "right": "Excuse me, where is the bus station?",
+      "whySq": "Për të tërhequr vëmendjen ose për të pyetur dikë me edukatë përdorim 'Excuse me'. 'Sorry' përdoret pasi ke bërë një gabim."
+    }
+  ],
+  "vocabItems": [
+    {
+      "id": "v-u01-good-afternoon",
+      "lemma": "good afternoon",
+      "pos": "phrase",
+      "ipaUs": "/ɡʊd ˌæftərˈnuːn/",
+      "ipaUk": "/ɡʊd ˌɑːftəˈnuːn/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "mirëdita (nga ora 12:00 deri në 17:00)",
+          "exampleEn": "Good afternoon! How can I help you?",
+          "exampleSq": "Mirëdita! Si mund t'ju ndihmoj?",
+          "collocations": ["good afternoon everyone"]
+        }
+      ]
+    },
+    {
+      "id": "v-u01-good-evening",
+      "lemma": "good evening",
+      "pos": "phrase",
+      "ipaUs": "/ɡʊd ˈiːvnɪŋ/",
+      "ipaUk": "/ɡʊd ˈiːvnɪŋ/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "mirëmbrëma (kur takon dikë pas orës 17:00)",
+          "exampleEn": "Good evening, welcome to our restaurant.",
+          "exampleSq": "Mirëmbrëma, mirë se vini në restorantin tonë.",
+          "collocations": ["good evening ladies and gentlemen"]
+        }
+      ]
+    },
+    {
+      "id": "v-u01-good-night",
+      "lemma": "good night",
+      "pos": "phrase",
+      "ipaUs": "/ɡʊd ˈnaɪt/",
+      "ipaUk": "/ɡʊd ˈnaɪt/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "natën e mirë (vetëm kur ndahesh ose para gjumit)",
+          "exampleEn": "It is late. Good night and sleep well!",
+          "exampleSq": "Është vonë. Natën e mirë dhe gjumë të mbarë!",
+          "collocations": ["say good night"]
+        }
+      ]
+    },
+    {
+      "id": "v-u01-excuse-me",
+      "lemma": "excuse me",
+      "pos": "phrase",
+      "ipaUs": "/ɪkˈskjuːz miː/",
+      "ipaUk": "/ɪkˈskjuːz miː/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "më falni / më lejoni (kur pyet ose kalon)",
+          "exampleEn": "Excuse me, is this seat free?",
+          "exampleSq": "Më falni, a është e lirë kjo ulëse?",
+          "collocations": ["excuse me please"]
+        }
+      ]
+    },
+    {
+      "id": "v-u01-welcome",
+      "lemma": "welcome",
+      "pos": "interjection",
+      "ipaUs": "/ˈwelkəm/",
+      "ipaUk": "/ˈwelkəm/",
+      "cefr": "A1",
+      "freqRank": 210,
+      "senses": [
+        {
+          "meaningSq": "mirë se vini / s'ka përse ('You're welcome')",
+          "exampleEn": "Welcome to Tirana! — Thank you! — You're welcome.",
+          "exampleSq": "Mirë se vini në Tiranë! — Faleminderit! — S'ka përse.",
+          "collocations": ["you're welcome", "welcome to"]
+        }
+      ]
+    },
+    {
+      "id": "v-u01-teacher",
+      "lemma": "teacher",
+      "pos": "noun",
+      "ipaUs": "/ˈtiːtʃər/",
+      "ipaUk": "/ˈtiːtʃə/",
+      "cefr": "A1",
+      "freqRank": 190,
+      "senses": [
+        {
+          "meaningSq": "mësues / mësuese / profesor",
+          "exampleEn": "She is an English teacher.",
+          "exampleSq": "Ajo është mësuese e anglishtes.",
+          "collocations": ["English teacher", "high school teacher"]
+        }
+      ]
+    },
+    {
+      "id": "v-u01-student",
+      "lemma": "student",
+      "pos": "noun",
+      "ipaUs": "/ˈstuːdnt/",
+      "ipaUk": "/ˈstjuːdnt/",
+      "cefr": "A1",
+      "freqRank": 175,
+      "senses": [
+        {
+          "meaningSq": "nxënës / student",
+          "exampleEn": "Besa is a new student in our class.",
+          "exampleSq": "Besa është studente e re në klasën tonë.",
+          "collocations": ["new student", "university student"]
+        }
+      ]
+    },
+    {
+      "id": "v-u01-colleague",
+      "lemma": "colleague",
+      "pos": "noun",
+      "ipaUs": "/ˈkɑːliːɡ/",
+      "ipaUk": "/ˈkɒliːɡ/",
+      "cefr": "A1",
+      "freqRank": 320,
+      "senses": [
+        {
+          "meaningSq": "koleg / kolege pune",
+          "exampleEn": "Meet Arben, my colleague from the office.",
+          "exampleSq": "Njihu me Arbenin, kolegun tim nga zyra.",
+          "collocations": ["work colleague", "team colleague"]
+        }
+      ]
+    },
+    {
+      "id": "v-u01-country",
+      "lemma": "country",
+      "pos": "noun",
+      "ipaUs": "/ˈkʌntri/",
+      "ipaUk": "/ˈkʌntri/",
+      "cefr": "A1",
+      "freqRank": 130,
+      "senses": [
+        {
+          "meaningSq": "vend / shtet",
+          "exampleEn": "Albania is a beautiful country.",
+          "exampleSq": "Shqipëria është një vend i bukur.",
+          "collocations": ["home country", "neighboring country"]
+        }
+      ]
+    },
+    {
+      "id": "v-u01-city",
+      "lemma": "city",
+      "pos": "noun",
+      "ipaUs": "/ˈsɪti/",
+      "ipaUk": "/ˈsɪti/",
+      "cefr": "A1",
+      "freqRank": 125,
+      "senses": [
+        {
+          "meaningSq": "qytet",
+          "exampleEn": "Prishtina is a lively city.",
+          "exampleSq": "Prishtina është një qytet i gjallë.",
+          "collocations": ["big city", "capital city", "city center"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l01b-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Kur hyn në një takim pune në orën 18:30, çfarë thua?",
+      "options": [
+        "Good night!",
+        "Good evening!",
+        "Good morning!",
+        "Goodbye!"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Kur takohesh pas orës 17:00 thua 'Good evening!', ndërsa 'Good night!' thuhet vetëm kur ndahesh.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l01b-ex02",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët me kuptimin e tyre në shqip:",
+      "pairs": [
+        { "id": "p1", "en": "teacher", "sq": "mësues" },
+        { "id": "p2", "en": "student", "sq": "student" },
+        { "id": "p3", "en": "country", "sq": "shtet" },
+        { "id": "p4", "en": "city", "sq": "qytet" }
+      ],
+      "explanationSq": "Fjalët bazë për rolet dhe vendet.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l01b-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Një koleg të thotë 'Thank you!'. Si i përgjigjesh me edukatë?",
+      "options": [
+        "Excuse me.",
+        "You're welcome.",
+        "Good afternoon.",
+        "Sorry."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'You're welcome' do të thotë 'S'ka përse / Ju lutem' si përgjigje ndaj falënderimit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l01b-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Do të pyesësh një të huaj në rrugë për orën. Si nis?",
+      "sentenceWithBlank": "___, what time is it?",
+      "accepted": ["Excuse me"],
+      "options": ["Excuse me", "Welcome", "Good night", "Goodbye"],
+      "explanationSq": "Për të pyetur dikë në rrugë me edukatë përdoret 'Excuse me'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l01b-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "He is my colleague from the office.",
+      "options": [
+        "Ai është mësuesi im nga shkolla.",
+        "Ai është kolegu im nga zyra.",
+        "Ai është studenti ynë i ri.",
+        "Ai është miku im nga qyteti."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Colleague' = koleg/e pune.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l01b-ex06",
+      "kind": "word_bank",
+      "promptSq": "Formo fjalinë: 'Mirë se vini në Tiranë!'",
+      "tokens": ["Welcome", "to", "Tirana!", "from", "hello"],
+      "acceptedEn": ["Welcome to Tirana", "Welcome to Tirana!"],
+      "explanationSq": "Pas 'Welcome' për një vend përdoret parafjala 'to': Welcome to Albania / Tirana.",
+      "errorTags": ["ALB_PREPOSITION"]
+    },
+    {
+      "id": "a1-u01-l01b-ex07",
+      "kind": "translate_sq_en",
+      "promptSq": "Mirëdita! Jam mësues.",
+      "acceptedEn": [
+        "Good afternoon! I am a teacher.",
+        "Good afternoon! I'm a teacher.",
+        "Good afternoon, I am a teacher",
+        "Good afternoon, I'm a teacher"
+      ],
+      "hintSq": "Përdor 'Good afternoon', 'I am' dhe nyjën 'a' para 'teacher'.",
+      "explanationSq": "Mos harro kryefjalën 'I' dhe nyjën 'a' para profesionit 'teacher'.",
+      "errorTags": ["ALB_SUBJECT_DROP", "ALB_ARTICLE_OMISSION"]
+    },
+    {
+      "id": "a1-u01-l01b-ex08",
+      "kind": "translate_en_sq",
+      "promptEn": "Kosovo is a young country.",
+      "acceptedSq": [
+        "Kosova është një vend i ri",
+        "Kosova është një shtet i ri",
+        "Kosova eshte nje vend i ri"
+      ],
+      "explanationSq": "'Country' = vend / shtet.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l01b-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me fjalën e saktë:",
+      "sentenceWithBlank": "Durrës is an old ___ by the sea.",
+      "accepted": ["city"],
+      "options": ["city", "country", "teacher", "student"],
+      "explanationSq": "Durrësi është qytet ('city').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l01b-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: 'Natën e mirë, shoku im!'",
+      "tokens": ["friend!", "my", "night,", "Good"],
+      "acceptedEn": ["Good night, my friend", "Good night my friend"],
+      "explanationSq": "'Good night, my friend!' thuhet kur ndahesh vonë në mbrëmje.",
+      "errorTags": []
+    }
+  ]
+}

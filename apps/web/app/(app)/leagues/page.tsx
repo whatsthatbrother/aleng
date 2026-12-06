@@ -1,8 +1,4 @@
-import {
-  computeWeeklyLeague,
-  getIsoWeekKey,
-  getWeekDateRange,
-} from "@aleng/core";
+import { getIsoWeekKey, getWeekDateRange } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import { LeagueBoard } from "@/features/leagues/league-board";
 
@@ -49,22 +45,6 @@ export default async function LeaguesPage() {
       serverWeeklyXp = (weekXpRows ?? []).reduce(
         (sum, r) => sum + (typeof r.amount === "number" ? r.amount : 0),
         0
-      );
-
-      const summary = computeWeeklyLeague({
-        weeklyXp: serverWeeklyXp,
-        displayName: serverDisplayName,
-        weekKey,
-      });
-
-      await supabase.from("league_memberships").upsert(
-        {
-          user_id: userId,
-          league_id: summary.tier.id,
-          week: weekKey,
-          xp: serverWeeklyXp,
-        },
-        { onConflict: "user_id,week" }
       );
     }
   }
