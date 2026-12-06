@@ -2,6 +2,7 @@
 
 import { Bot, CheckCircle2, Sparkles, Volume2 } from "lucide-react";
 import type { AccentPref } from "@/lib/progress/guest-store";
+import { getBasePath } from "@/lib/base-path";
 import { speakEnglish } from "@/lib/speech/tts";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -22,7 +23,7 @@ export async function requestAiTutorFeedback(input: {
   contextEn?: string;
 }): Promise<AiTutorFeedback | { error: string }> {
   try {
-    const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "/aleng";
+    const basePath = getBasePath();
     const res = await fetch(`${basePath}/api/ai/tutor`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },

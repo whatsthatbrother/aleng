@@ -5,6 +5,7 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { getBasePath } from "@/lib/base-path";
 
 export interface AuthActionState {
   error?: string;
@@ -55,7 +56,7 @@ async function getAppBaseUrl(): Promise<string> {
   const hdrs = await headers();
   const host = hdrs.get("x-forwarded-host") ?? hdrs.get("host") ?? "localhost:3000";
   const proto = hdrs.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "/aleng";
+  const basePath = getBasePath();
   return `${proto}://${host}${basePath}`;
 }
 

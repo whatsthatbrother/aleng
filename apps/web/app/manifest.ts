@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
+import { getBasePath } from "@/lib/base-path";
 
 export default function manifest(): MetadataRoute.Manifest {
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "/aleng";
+  const basePath = getBasePath();
 
   return {
     name: "AlEng — Kursi i Anglishtes për Shqipfolës",
