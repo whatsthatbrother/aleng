@@ -1,0 +1,113 @@
+{
+  "id": "c2-u05-l04-checkpoint",
+  "unitId": "c2-u05-advanced-clause-compression",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Ngjeshja sintaksore, apozicioni dhe fjalitë pa folje (Compression & Verbless Clauses)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c2-u05-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë në stilin e ngjeshur C2:",
+      "options": [
+        "Once deemed obsolete, analog synths returned strongly, albeit at steep prices.",
+        "Once deeming obsolete, analog synths returned, albeit prices were steep.",
+        "If leaving unchecked, minor flaws widen."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Once deemed + adj' + 'albeit + tog parafjalor'."
+    },
+    {
+      "id": "c2-u05-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën C2 që do të thotë 'i dalë jashtë përdorimit':",
+      "sentenceWithBlank": "Cloud backups quickly made physical floppy disks completely ___.",
+      "accepted": [
+        "obsolete"
+      ],
+      "options": [
+        "obsolete",
+        "pivotal",
+        "intrinsic",
+        "concise"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Make / render obsolete'."
+    },
+    {
+      "id": "c2-u05-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Saktësia mbetet e pandashme nga shkrimi konciz (me 'intrinsic to' dhe 'concise').",
+      "acceptedEn": [
+        "Accuracy remains intrinsic to concise writing.",
+        "Precision remains intrinsic to concise writing.",
+        "Accuracy is intrinsic to concise writing."
+      ],
+      "hintSq": "'Intrinsic to concise writing'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Intrinsic TO'."
+    },
+    {
+      "id": "c2-u05-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Po të lihet pa kontroll, kjo prirje dëmton besimin.",
+      "tokens": [
+        "If",
+        "left",
+        "unchecked,",
+        "this",
+        "trend",
+        "hurts",
+        "trust."
+      ],
+      "acceptedEn": [
+        "If left unchecked, this trend hurts trust."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'If left unchecked,...'."
+    },
+    {
+      "id": "c2-u05-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "She drafted a concise reform, playing a pivotal role in regional recovery.",
+      "options": [
+        "Ajo hartoi një reformë koncize, duke luajtur një rol kyç në rimëkëmbjen rajonale.",
+        "Reforma e saj ishte kaq e gjatë sa u refuzua.",
+        "Ajo nuk mori pjesë në rimëkëmbje."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Concise' + 'pivotal role'."
+    },
+    {
+      "id": "c2-u05-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "The",
+        "ill-conceived",
+        "rule",
+        "passed,",
+        "albeit",
+        "narrowly."
+      ],
+      "acceptedEn": [
+        "The ill-conceived rule passed, albeit narrowly."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Albeit + ndajfolje'."
+    }
+  ]
+}

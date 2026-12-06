@@ -40,7 +40,7 @@ type PracticeTab =
   | "pronunciation"
   | "writing"
   | "speaking";
-type CefrFilter = "all" | "A1" | "A2" | "B1" | "B2" | "C1";
+type CefrFilter = "all" | "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 
 const genreLabelSq: Record<ReadingData["genre"], string> = {
   story: "Tregim",
@@ -246,7 +246,7 @@ export function PracticeHub({
                   </div>
                   <div className="min-w-0">
                     <CardTitle className="text-sm">
-                      Biblioteka &amp; Fjalori (A1–C1)
+                      Biblioteka &amp; Fjalori (A1–C2)
                     </CardTitle>
                     <CardDescription className="text-[11px] truncate">
                       {libraryCounts.vocab} fjalë • {libraryCounts.phrases} fraza
@@ -298,6 +298,7 @@ export function PracticeHub({
             ["B1", "B1"],
             ["B2", "B2"],
             ["C1", "C1"],
+            ["C2", "C2"],
           ] as const
         ).map(([val, label]) => (
           <button
@@ -307,15 +308,17 @@ export function PracticeHub({
             className={cn(
               "rounded-lg border px-2.5 py-1 text-xs font-bold transition-colors",
               cefrFilter === val
-                ? val === "C1"
-                  ? "border-rose-500 bg-rose-500/15 text-rose-800 dark:text-rose-300"
-                  : val === "B2"
-                    ? "border-amber-500 bg-amber-500/15 text-amber-800 dark:text-amber-300"
-                    : val === "B1"
-                      ? "border-violet-500 bg-violet-500/15 text-violet-800 dark:text-violet-300"
-                      : val === "A2"
-                        ? "border-sky-500 bg-sky-500/15 text-sky-800 dark:text-sky-300"
-                        : "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
+                ? val === "C2"
+                  ? "border-indigo-500 bg-indigo-500/15 text-indigo-800 dark:text-indigo-300"
+                  : val === "C1"
+                    ? "border-rose-500 bg-rose-500/15 text-rose-800 dark:text-rose-300"
+                    : val === "B2"
+                      ? "border-amber-500 bg-amber-500/15 text-amber-800 dark:text-amber-300"
+                      : val === "B1"
+                        ? "border-violet-500 bg-violet-500/15 text-violet-800 dark:text-violet-300"
+                        : val === "A2"
+                          ? "border-sky-500 bg-sky-500/15 text-sky-800 dark:text-sky-300"
+                          : "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
                 : "border-border text-muted-foreground hover:text-foreground"
             )}
           >

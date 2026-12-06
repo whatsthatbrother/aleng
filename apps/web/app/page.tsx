@@ -122,7 +122,7 @@ export default function LandingPage() {
                   "w-full sm:w-auto h-12 px-6 text-base"
                 )}
               >
-                Shiko hartën e kurseve (A1–C1)
+                Shiko hartën e kurseve (A1–C2)
               </Link>
             </div>
 

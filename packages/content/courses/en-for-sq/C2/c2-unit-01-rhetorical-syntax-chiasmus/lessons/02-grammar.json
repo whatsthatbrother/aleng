@@ -1,0 +1,123 @@
+{
+  "id": "c2-u01-l02-grammar",
+  "unitId": "c2-u01-rhetorical-syntax-chiasmus",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Paralelizmi i rreptë, Trikoloni dhe Përmbysja Retorike C2",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-parallelism-rhetoric",
+    "slug": "c2-parallelism-and-rhetorical-syntax",
+    "titleSq": "Paralelizmi korrelativ, Trikoloni dhe Përmbysja C2",
+    "explanationSq": "1) Paralelizmi i rreptë (Strict Parallelism): lidhëzat korrelative ('not only... but also', 'neither... nor', 'both... and', 'either... or') kërkojnë formë gramatikore IDENTIKE në të dy krahët! P.sh. 'Not only did she draft the bill, but she also defended it' (jo 'she not only drafted... but also did she...'), ose dy emra ('discipline, clarity, and restraint'). 2) Trikoloni (grupi tresh) krijon ritëm oratorik. 3) Përmbysja letrare me 'Never before in...', 'Such is + emër + that...', 'Little wonder that...'.",
+    "albanianContrastSq": "Një gabim i hollë që ul pikët në esetë C2 është thyerja e paralelizmit (faulty parallelism): p.sh. 'The policy aims to cut waste, improving speed, and transparency' (përzien paskajore + -ing + emër!). Duhet të gjitha në të njëjtën kategori: '...cutting waste, improving speed, and ensuring transparency' ose '...cut waste, improve speed, and boost transparency'. Po ashtu, kur 'Not only' hap fjalinë, vetë krahu i parë përmbyset ('Not only DOES it save time, but it also cuts risk').",
+    "commonErrors": [
+      {
+        "wrong": "True leadership requires listening carefully, patience, and to act fairly.",
+        "right": "True leadership requires listening carefully, showing patience, and acting fairly.",
+        "noteSq": "Gjitha elementet e serisë duhet të mbajnë të njëjtën formë gramatikore (-ing me -ing, ose emër me emër).",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Not only the plan saves money, it creates jobs.",
+        "right": "Not only does the plan save money, but it also creates jobs.",
+        "noteSq": "'Not only' në krye të fjalisë kërkon përmbysjen 'does the plan save'.",
+        "errorTag": "ALB_DO_SUPPORT"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u01-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ruan paralelizmin 100% të pastër C2?",
+      "options": [
+        "Her address was neither overly brief nor needlessly verbose.",
+        "Her address was neither too brief nor did it lack clarity.",
+        "Success stems from bold vision, steady work, and adapting quickly."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Neither [adv+adj] nor [adv+adj]' ka simetri perfekte të të dy krahëve."
+    },
+    {
+      "id": "c2-u01-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën përmbysëse në krye për shprehjen 'S'është çudi që...':",
+      "sentenceWithBlank": "___ wonder that seasoned editors treat unverified leaks skeptically.",
+      "accepted": [
+        "Little"
+      ],
+      "options": [
+        "Little",
+        "Small",
+        "Few",
+        "Hardly"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Shprehja idiomatike C2 është gjithmonë 'Little wonder (that)...' (= s'është çudi që)."
+    },
+    {
+      "id": "c2-u01-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto me përmbysje: E tillë është ndërlikueshmëria e kësaj çështjeje sa fjalët e thjeshta dështojnë.",
+      "tokens": [
+        "Such",
+        "is",
+        "the",
+        "complexity",
+        "that",
+        "slogans",
+        "fail."
+      ],
+      "acceptedEn": [
+        "Such is the complexity that slogans fail."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Such + is + noun + that...'."
+    },
+    {
+      "id": "c2-u01-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë me përmbysje 'Not merely':",
+      "tokens": [
+        "Not",
+        "merely",
+        "did",
+        "she",
+        "criticize,",
+        "she",
+        "rebuilt."
+      ],
+      "acceptedEn": [
+        "Not merely did she criticize, she rebuilt."
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "'Not merely + did + kryefjalë + folje bazë'."
+    },
+    {
+      "id": "c2-u01-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke ruajtur paralelizmin: Kurrë më parë në histori nuk kemi pasur mjete kaq të sakta.",
+      "acceptedEn": [
+        "Never before in history have we had such precise tools.",
+        "Never before in history did we have such precise tools."
+      ],
+      "hintSq": "Nis me 'Never before in history have we...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përmbysja me 'Never before' vendos 'have' para 'we'."
+    }
+  ]
+}

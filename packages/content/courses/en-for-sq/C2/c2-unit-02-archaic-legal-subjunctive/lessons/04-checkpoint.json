@@ -1,0 +1,113 @@
+{
+  "id": "c2-u02-l04-checkpoint",
+  "unitId": "c2-u02-archaic-legal-subjunctive",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Formulaike, ligjore dhe lidhësorja e lartë (Formulaic Subjunctive & Legal Prose)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c2-u02-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë ligjore dhe formulaike 100% të saktë:",
+      "options": [
+        "Inspectors preserved the server logs lest vital evidence be lost.",
+        "Inspectors preserved the server logs lest vital evidence isn't lost.",
+        "Suffices it to say the precedent was binding."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ],
+      "explanationSq": "'Lest + subject + bare verb ('be lost')' pa mohim të dyfishtë!"
+    },
+    {
+      "id": "c2-u02-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën C2 që do të thotë 'fajtor ligjërisht për dëm':",
+      "sentenceWithBlank": "Courts found the contractor ___ for ignoring safety warnings.",
+      "accepted": [
+        "culpable",
+        "liable"
+      ],
+      "options": [
+        "culpable",
+        "precedent",
+        "redress",
+        "eloquent"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Culpable for' = fajtor për..."
+    },
+    {
+      "id": "c2-u02-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Pavarësisht kundërshtimeve, rregulli mbeti në fuqi (me 'Notwithstanding').",
+      "acceptedEn": [
+        "Notwithstanding the objections, the rule remained in force.",
+        "The objections notwithstanding, the rule remained in force.",
+        "Notwithstanding objections, the rule stayed in effect."
+      ],
+      "hintSq": "Nis me 'Notwithstanding...'.",
+      "errorTags": [],
+      "explanationSq": "'Notwithstanding + emër' ose 'Emër + notwithstanding'."
+    },
+    {
+      "id": "c2-u02-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Viktimat kërkuan dëmshpërblim në zbatim të precedentit të ri.",
+      "tokens": [
+        "Claimants",
+        "sought",
+        "redress",
+        "pursuant",
+        "to",
+        "new",
+        "precedent."
+      ],
+      "acceptedEn": [
+        "Claimants sought redress pursuant to new precedent."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Seek redress pursuant to...'."
+    },
+    {
+      "id": "c2-u02-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh interpretimin e saktë:",
+      "audioTextEn": "Inasmuch as both parties signed electronically, the court upheld jurisdiction.",
+      "options": [
+        "Duke qenë se të dyja palët firmosën elektronikisht, gjykata e mbajti në fuqi juridiksionin.",
+        "Gjykata refuzoi firmat elektronike.",
+        "Asnjë palë nuk kishte firmosur."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Inasmuch as' = duke qenë se / për aq sa."
+    },
+    {
+      "id": "c2-u02-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Suffice",
+        "it",
+        "to",
+        "say,",
+        "precedent",
+        "mattered",
+        "here."
+      ],
+      "acceptedEn": [
+        "Suffice it to say, precedent mattered here."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Suffice it to say,...'."
+    }
+  ]
+}

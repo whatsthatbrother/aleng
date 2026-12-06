@@ -1,0 +1,114 @@
+{
+  "id": "c2-u04-l04-checkpoint",
+  "unitId": "c2-u04-precision-collocations-verbs",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Kolokacionet e larta dhe saktësia leksikore (High-Register Collocations & Precision)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c2-u04-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë me kolokacion dhe parafjalë 100% të saktë:",
+      "options": [
+        "Deleting logs is tantamount to obscuring facts, a path fraught with peril.",
+        "Deleting logs is tantamount to obscure facts, a path fraught of peril.",
+        "Our plan is devoid from errors."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Tantamount to + -ing' ('obscuring') + 'fraught WITH'."
+    },
+    {
+      "id": "c2-u04-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso mbiemrin që do të thotë 'besnik dhe mbështetës i vendosur':",
+      "sentenceWithBlank": "For twenty years, Professor Kola was a ___ defender of open science.",
+      "accepted": [
+        "staunch"
+      ],
+      "options": [
+        "staunch",
+        "devoid",
+        "ubiquitous",
+        "woeful"
+      ],
+      "errorTags": [],
+      "explanationSq": "'A staunch defender / ally / critic'."
+    },
+    {
+      "id": "c2-u04-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Kushtet e qeta janë të favorshme për të menduar thellë (me 'conducive to').",
+      "acceptedEn": [
+        "Quiet conditions are conducive to deep thinking.",
+        "Calm conditions are conducive to deep thinking.",
+        "Quiet environments are conducive to deep thinking."
+      ],
+      "hintSq": "'Conducive to deep thinking'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Conducive TO + -ing/noun'."
+    },
+    {
+      "id": "c2-u04-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Përgjigjja mjerisht e pamjaftueshme ngjalli kritika të mprehta.",
+      "tokens": [
+        "The",
+        "woefully",
+        "inadequate",
+        "reply",
+        "sparked",
+        "sharp",
+        "criticism."
+      ],
+      "acceptedEn": [
+        "The woefully inadequate reply sparked sharp criticism."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Woefully inadequate'."
+    },
+    {
+      "id": "c2-u04-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "Painfully aware of tight budgets, she refused proposals devoid of clear impact.",
+      "options": [
+        "Thellësisht e vetëdijshme për buxhetet e ngushta, ajo refuzoi propozimet pa ndikim të qartë.",
+        "Ajo i miratoi të gjitha propozimet pa lexuar buxhetin.",
+        "Buxhetet ishin të pakufizuara."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Painfully aware' + 'devoid of'."
+    },
+    {
+      "id": "c2-u04-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Delay",
+        "is",
+        "tantamount",
+        "to",
+        "accepting",
+        "preventable",
+        "loss."
+      ],
+      "acceptedEn": [
+        "Delay is tantamount to accepting preventable loss."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Tantamount to + accepting (-ing)'."
+    }
+  ]
+}

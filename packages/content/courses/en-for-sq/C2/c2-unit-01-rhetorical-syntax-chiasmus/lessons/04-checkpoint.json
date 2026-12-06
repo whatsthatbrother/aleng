@@ -1,0 +1,115 @@
+{
+  "id": "c2-u01-l04-checkpoint",
+  "unitId": "c2-u01-rhetorical-syntax-chiasmus",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Sintaksa retorike, paralelizmi dhe kiazmi (Parallelism & Rhetorical Devices)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c2-u01-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë me simetri dhe përmbysje retorike 100% të saktë:",
+      "options": [
+        "Not only did the essay juxtapose eras gracefully, but it also maintained cogent logic.",
+        "Not only did the essay juxtapose eras gracefully, but also maintaining cogent logic.",
+        "Such was her eloquence so everyone applauded."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Dy klauzola paralele me 'but it also + folje në të shkuarën'."
+    },
+    {
+      "id": "c2-u01-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen që do të thotë 'vendos dy gjëra pranë për kontrast':",
+      "sentenceWithBlank": "Curators deliberately ___ medieval manuscripts with digital installations.",
+      "accepted": [
+        "juxtapose",
+        "juxtaposed"
+      ],
+      "options": [
+        "juxtapose",
+        "antithesis",
+        "resonate",
+        "cadence"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Juxtapose X with Y'."
+    },
+    {
+      "id": "c2-u01-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me frazën C2: Aspak çudi që argumenti dukej bindës (me 'Little wonder' dhe 'cogent').",
+      "acceptedEn": [
+        "Little wonder that the argument seemed cogent.",
+        "Little wonder the argument seemed cogent.",
+        "Little wonder that her argument sounded cogent."
+      ],
+      "hintSq": "'Little wonder that... cogent.'",
+      "errorTags": [],
+      "explanationSq": "'Little wonder (that)...'."
+    },
+    {
+      "id": "c2-u01-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë me kiazëm retorik (struktura A-B : B-A):",
+      "tokens": [
+        "Ask",
+        "not",
+        "what",
+        "speech",
+        "gives,",
+        "ask",
+        "what",
+        "silence",
+        "costs."
+      ],
+      "acceptedEn": [
+        "Ask not what speech gives, ask what silence costs."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kiazmi e bën fjalinë të kumbueshme dhe të paharrueshme."
+    },
+    {
+      "id": "c2-u01-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh vlerësimin e duhur:",
+      "audioTextEn": "Careless repetition is the exact antithesis of resonant prose.",
+      "options": [
+        "Përsëritja e pakujdesshme është e kundërta e plotë e prozës kumbuese.",
+        "Përsëritja e pakujdesshme e përmirëson prozën.",
+        "Proza kumbuese kërkon sa më shumë përsëritje."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Antithesis of' = e kundërta e plotë e..."
+    },
+    {
+      "id": "c2-u01-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Never",
+        "before",
+        "has",
+        "clarity",
+        "felt",
+        "so",
+        "resonant."
+      ],
+      "acceptedEn": [
+        "Never before has clarity felt so resonant."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Never before + has + kryefjalë + felt...'."
+    }
+  ]
+}

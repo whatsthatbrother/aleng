@@ -1,0 +1,112 @@
+{
+  "id": "c2-u03-l04-checkpoint",
+  "unitId": "c2-u03-nuanced-modality-hedging",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Modaliteti i hollë dhe diplomacia akademike (Nuanced Modality & Epistemic Hedging)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c2-u03-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë me modalitet të saktë C2:",
+      "options": [
+        "You needn't have stayed late; the courier already collected the files.",
+        "You needn't to have stayed late yesterday.",
+        "Since it's raining, we may well stay inside and chat."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Needn't have + V3' pa 'to', dhe 'might as well' përdoret për alternativë në shi."
+    },
+    {
+      "id": "c2-u03-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso emrin që do të thotë 'hamendësim pa prova të plota':",
+      "sentenceWithBlank": "Historians avoid treating unverified rumors as fact, not mere ___.",
+      "accepted": [
+        "conjecture"
+      ],
+      "options": [
+        "conjecture",
+        "corroboration",
+        "candor",
+        "eloquence"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Mere conjecture' = hamendësim i thjeshtë."
+    },
+    {
+      "id": "c2-u03-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo teori u bë plotësisht e pambrojtshme (me 'untenable').",
+      "acceptedEn": [
+        "That theory became utterly untenable.",
+        "That theory became completely untenable.",
+        "The theory became untenable."
+      ],
+      "hintSq": "'Untenable'.",
+      "errorTags": [],
+      "explanationSq": "'Utterly untenable' është kolokacion i lartë C2."
+    },
+    {
+      "id": "c2-u03-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Çmimet ka shumë gjasa të rriten nëse mungon vërtetimi.",
+      "tokens": [
+        "Prices",
+        "may",
+        "well",
+        "rise",
+        "without",
+        "clear",
+        "corroboration."
+      ],
+      "acceptedEn": [
+        "Prices may well rise without clear corroboration."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'May well + verb'."
+    },
+    {
+      "id": "c2-u03-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh interpretimin e saktë:",
+      "audioTextEn": "An equivocal statement could conceivably render their neutral stance untenable.",
+      "options": [
+        "Një deklaratë dykuptimëshe mund ta bënte të pambrojtshëm qëndrimin e tyre neutral.",
+        "Një deklaratë dykuptimëshe e forcon neutralitetin.",
+        "Qëndrimi i tyre u miratua pa diskutim."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Could conceivably' + 'render untenable'."
+    },
+    {
+      "id": "c2-u03-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "It",
+        "offers",
+        "a",
+        "plausible,",
+        "though",
+        "inadvertent,",
+        "clue."
+      ],
+      "acceptedEn": [
+        "It offers a plausible, though inadvertent, clue."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Shprehje e bukur me ndërfutje koncesive."
+    }
+  ]
+}

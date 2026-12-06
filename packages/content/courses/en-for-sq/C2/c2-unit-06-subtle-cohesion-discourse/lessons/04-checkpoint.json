@@ -1,0 +1,114 @@
+{
+  "id": "c2-u06-l04-checkpoint",
+  "unitId": "c2-u06-subtle-cohesion-discourse",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Kohezioni i hollë, lidhja tematike dhe rrjedha e esesë (Advanced Discourse Flow)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c2-u06-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë me kohezion 100% të saktë:",
+      "options": [
+        "Urban clinics shortened queues; conversely, rural posts lacked evening staff.",
+        "Urban clinics shortened queues; on the contrary, rural posts lacked evening staff.",
+        "This inertia it stayed a bone of contention."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Conversely' krahason dy fakte të vërteta të kundërta (pa përgënjeshtrim)."
+    },
+    {
+      "id": "c2-u06-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me emrin abstrakt që do të thotë 'ngurtësim / mungesë lëvizjeje për ndryshim':",
+      "sentenceWithBlank": "Overcoming bureaucratic ___ takes steady incentives rather than slogans.",
+      "accepted": [
+        "inertia"
+      ],
+      "options": [
+        "inertia",
+        "parity",
+        "catalyst",
+        "eloquence"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Bureaucratic / institutional inertia'."
+    },
+    {
+      "id": "c2-u06-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo krizë e shkurtër shërbeu si katalizator për reformën (me 'catalyst').",
+      "acceptedEn": [
+        "That brief crisis served as a catalyst for reform.",
+        "That brief crisis acted as a catalyst for reform.",
+        "The brief crisis served as a catalyst for the reform."
+      ],
+      "hintSq": "'Acted / served as a catalyst for reform'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'A catalyst FOR change/reform'."
+    },
+    {
+      "id": "c2-u06-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Me të njëjtën logjikë, qartësia e pagave ndërton besim.",
+      "tokens": [
+        "By",
+        "the",
+        "same",
+        "token,",
+        "pay",
+        "parity",
+        "builds",
+        "trust."
+      ],
+      "acceptedEn": [
+        "By the same token, pay parity builds trust."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'By the same token' + 'pay parity'."
+    },
+    {
+      "id": "c2-u06-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh mesazhin e saktë:",
+      "audioTextEn": "Attendance did not dip after the price update; on the contrary, renewals climbed.",
+      "options": [
+        "Pjesëmarrja nuk ra pas ndryshimit të çmimit; përkundrazi, rinovimet u rritën.",
+        "Pjesëmarrja ra ndjeshëm pas çmimit të ri.",
+        "Askush nuk e rinovoi abonimin."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përdorim model i 'on the contrary' pas një mohimi."
+    },
+    {
+      "id": "c2-u06-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "This",
+        "predicament",
+        "remained",
+        "our",
+        "central",
+        "contention."
+      ],
+      "acceptedEn": [
+        "This predicament remained our central contention."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Shell nouns' në fillim dhe fund të fjalisë."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "c2-u05-l02-grammar",
+  "unitId": "c2-u05-advanced-clause-compression",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Fjalitë pa Folje (Verbless Clauses), Apozicioni dhe Rregulli i 'Albeit'",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-verbless-apposition",
+    "slug": "c2-verbless-clauses-and-apposition",
+    "titleSq": "Fjalitë pa folje (Verbless Clauses), Apozicioni dhe 'Albeit'",
+    "explanationSq": "1) Fjalia e ngjeshur pa kryefjalë e pa 'be': 'If left unchecked, small leaks ruin roofs' (= If THEY ARE left unchecked), 'Once approved, permits arrive within days', 'Whether by design or by accident, ...', 'Though brief, the speech landed well'. 2) 'Albeit' (= ndonëse) përdoret VETËM para një mbiemri, ndajfoljeje ose togu parafjalor — KURRË me folje të zgjedhuar ('useful, albeit costly', jo 'albeit it was costly'!). 3) Apozicioni jep përkufizim të ngjeshur mes dy presjesh ose vizash: 'Prishtina, the vibrant capital of Kosovo, hosted...'.",
+    "albanianContrastSq": "Shumë nxënës të avancuar përdorin 'albeit' si zëvendësues të thjeshtë të 'although', duke shkruar 'albeit it cost plenty' (GABIM!). Sepse 'albeit' vjen nga 'all be it', ai s'merr kurrë kryefjalë + folje pas vetes — duhet thjesht 'albeit costly' ose 'albeit at high cost'. Po ashtu, te 'If + V3' ('If ignored'), kryefjala pas presjes duhet të përputhet me gjënë që injorohet!",
+    "commonErrors": [
+      {
+        "wrong": "The update rolled out smoothly, albeit it arrived two days late.",
+        "right": "The update rolled out smoothly, albeit two days late.",
+        "noteSq": "Mos vendos kryefjalë + folje ('it arrived') pas 'albeit'; shkruaj drejtpërdrejt 'albeit two days late'!",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "If leaving unchecked, inflation erodes household savings.",
+        "right": "If left unchecked, inflation erodes household savings.",
+        "noteSq": "Inflacioni PËSON lënien pa kontroll (pasive -> 'If LEFT unchecked', jo 'leaving').",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u05-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e përdor saktë 'albeit' dhe ngjeshjen sintaksore?",
+      "options": [
+        "The summit reached agreement, albeit through tough midnight compromises.",
+        "The summit reached agreement, albeit delegates compromised at midnight.",
+        "If leaving unchecked, small glitches multiply."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Albeit + togu parafjalor' (pa folje të zgjedhuar!)."
+    },
+    {
+      "id": "c2-u05-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pjesoren pasive te shprehja fikse 'po të lihet pa kontroll':",
+      "sentenceWithBlank": "If ___ unchecked, minor formatting slips distract careful readers.",
+      "accepted": [
+        "left"
+      ],
+      "options": [
+        "left",
+        "leaving",
+        "leave",
+        "leaves"
+      ],
+      "errorTags": [],
+      "explanationSq": "'If left unchecked' = if they are left unchecked."
+    },
+    {
+      "id": "c2-u05-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Qoftë me qëllim ose rastësisht, koha u zgjodh mirë.",
+      "tokens": [
+        "Whether",
+        "by",
+        "design",
+        "or",
+        "by",
+        "accident,",
+        "timing",
+        "helped."
+      ],
+      "acceptedEn": [
+        "Whether by design or by accident, timing helped."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Fjali koncesive e shkurtuar me 'Whether ... or ...'."
+    },
+    {
+      "id": "c2-u05-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Once",
+        "considered",
+        "impossible,",
+        "solar",
+        "grids",
+        "now",
+        "thrive."
+      ],
+      "acceptedEn": [
+        "Once considered impossible, solar grids now thrive."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Once considered + adj' = Dikur e konsideruar..."
+    },
+    {
+      "id": "c2-u05-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pa folje pas 'albeit': Progresi ishte i qëndrueshëm, ndonëse i ngadaltë.",
+      "acceptedEn": [
+        "Progress was steady, albeit slow.",
+        "Progress remained steady, albeit slow."
+      ],
+      "hintSq": "'...albeit slow.'",
+      "errorTags": [],
+      "explanationSq": "Ngjeshja perfekte C2 me 'albeit + mbiemër'."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "c2-u03-l02-grammar",
+  "unitId": "c2-u03-nuanced-modality-hedging",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Modaliteti C2: May well vs Might as well, Needn't have + V3",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-epistemic-modality",
+    "slug": "c2-epistemic-modality-and-hedging",
+    "titleSq": "May well vs Might just as well, Could conceivably & Needn't have",
+    "explanationSq": "1) 'May / might WELL + verb' = ka shumë gjasa, është plotësisht e mundshme ('Costs may well rise' ≠ 'might as well'!). 2) 'May / might JUST AS WELL + verb' = po aq mirë mund ta bëjmë / s'kemi ç'bëjmë më mirë. 3) 'Needn't have + V3' = e bëre diçka në të shkuarën, por rezultoi e panevojshme (p.sh. 'You needn't have rushed—the flight was delayed'). Ndryshe nga 'didn't need to' (= s'patëm nevojë dhe zakonisht s'e bëmë fare). 4) Zbutja e lartë: 'would appear to have + V3', 'could conceivably'.",
+    "albanianContrastSq": "Shqipfolësit shpesh i ngatërrojnë 'may WELL' (shpreh gjasa të larta = 'ka shumë mundësi që...') me 'might AS WELL' (shpreh dorëzim pragmatik = 'më mirë t'ia nisim / po aq mirë mund të...'). Po ashtu, 'You needn't have bought milk' do të thotë 'E BLEVE qumështin kot (sepse kishim)', ndërsa 'You didn't need to buy milk' zakonisht do të thotë 'S'kishe pse e blije (dhe nuk e bleve)'.",
+    "commonErrors": [
+      {
+        "wrong": "Since nobody arrived yet, we may well start cleaning the desks while waiting.",
+        "right": "Since nobody arrived yet, we might as well start organizing notes while waiting.",
+        "noteSq": "Kur do të thuash 'meqë po presim, le të bëjmë diçka', përdoret 'might AS WELL' (jo 'may well').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "She needn't to have translated all forty pages before the meeting canceled.",
+        "right": "She needn't have translated all forty pages before the meeting was canceled.",
+        "noteSq": "Pas 'needn't' (si modale) NUK vendoset kurrë 'to': direkt 'needn't have + V3'!",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u03-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali tregon se folësi E BËRI punën kot (ishte e panevojshme)?",
+      "options": [
+        "We needn't have packed heavy coats; Milan turned out sunny.",
+        "We didn't need to pack heavy coats, so our bags stayed light.",
+        "We may well pack heavy coats tomorrow."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Needn't have packed' = i morëm palltot me vete kot!"
+    },
+    {
+      "id": "c2-u03-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kur thua 'ka shumë gjasa të ketë qenë' (gjykim i fortë):",
+      "sentenceWithBlank": "That anonymous memo may ___ have accelerated Tuesday's audit.",
+      "accepted": [
+        "well"
+      ],
+      "options": [
+        "well",
+        "as",
+        "just",
+        "rather"
+      ],
+      "errorTags": [],
+      "explanationSq": "'May WELL have + V3' = ka shumë gjasa të ketë..."
+    },
+    {
+      "id": "c2-u03-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto zbutjen diplomatike: Duket se ka ndodhur një gabim i paqëllimshëm.",
+      "tokens": [
+        "It",
+        "would",
+        "appear",
+        "to",
+        "have",
+        "been",
+        "an",
+        "inadvertent",
+        "slip."
+      ],
+      "acceptedEn": [
+        "It would appear to have been an inadvertent slip."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'It would appear to have been...'."
+    },
+    {
+      "id": "c2-u03-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Such",
+        "delays",
+        "could",
+        "conceivably",
+        "stall",
+        "ratification."
+      ],
+      "acceptedEn": [
+        "Such delays could conceivably stall ratification."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Could conceivably + folje bazë' = është e imagjinueshme që të..."
+    },
+    {
+      "id": "c2-u03-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk kishe pse të prisje në shi kot (e prite kot).",
+      "acceptedEn": [
+        "You needn't have waited in the rain.",
+        "You need not have waited in the rain."
+      ],
+      "hintSq": "'You needn't have + V3'.",
+      "errorTags": [],
+      "explanationSq": "Pa 'to' pas 'needn't'!"
+    }
+  ]
+}

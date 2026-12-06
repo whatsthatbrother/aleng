@@ -1,0 +1,118 @@
+{
+  "id": "c2-u06-l02-grammar",
+  "unitId": "c2-u06-subtle-cohesion-discourse",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Rrjedha Tematike, 'Shell Nouns' dhe 'On the contrary' vs 'Conversely'",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-discourse-cohesion",
+    "slug": "c2-discourse-cohesion-and-flow",
+    "titleSq": "Shell Nouns, Rrjedha 'E njohura -> E reja' dhe Lidhëzat e Larta",
+    "explanationSq": "1) Përsëritja pa mërzitje (Shell Nouns): në vend të 'This is hard', përdor 'This predicament', 'Such inertia', 'That contention' për ta kthyer gjithë paragrafin e mëparshëm në kryefjalën e re! 2) 'On the contrary' përdoret VETËM kur hedh poshtë një pohim të rremë/mohues dhe jep të kundërtën e vërtetë ('No, it didn't fail; on the contrary, it doubled output'). 3) Për të krahasuar dy fakte të vërteta por të kundërta (p.sh. Veriu u ftoh, ndërsa Jugu u ngroh), përdoret 'Conversely' ose 'By contrast' (kurrë 'On the contrary'!). 4) 'By the same token' (= me të njëjtën logjikë / po ashtu), 'To that end' (= për atë qëllim).",
+    "albanianContrastSq": "Një nga gabimet më të shpeshta edhe në nivelin C1/C2 të shqipfolësve është përdorimi i 'On the contrary' për çdo kontrast ('Në Kosovë pati borë; on the contrary, në Vlorë pati diell' = GABIM!). Kur të dyja faktet janë të vërteta e krahasohen mes tyre, duhet 'Conversely' ose 'By contrast'. 'On the contrary' hyn vetëm për të përgënjeshtruar: 'The town isn't sleepy; on the contrary, markets hum all night.'",
+    "commonErrors": [
+      {
+        "wrong": "Northern ports expanded shipping; on the contrary, southern rails cut routes.",
+        "right": "Northern ports expanded shipping; conversely, southern rails cut routes.",
+        "noteSq": "Kur krahason dy fakte të vërteta në drejtime të kundërta, përdor 'conversely / by contrast' (jo 'on the contrary'!).",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "To this end we should lower fares, that will bring commuters back.",
+        "right": "To that end, lowering fares could attract commuters back.",
+        "noteSq": "Përdor 'To that end' me presje + fjali normale (dhe shmang comma splice me 'that will').",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u06-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë dallimin mes 'On the contrary' dhe 'Conversely'?",
+      "options": [
+        "Solar subsidies didn't slow growth; on the contrary, they spurred private labs.",
+        "Morning traffic dropped sharply; on the contrary, evening delays worsened.",
+        "On the contrary, London rains often, while Lisbon enjoys sun."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia 1 përgënjeshtron një mohim ('didn't slow -> spurred'), ndaj aty shkon 'on the contrary'!"
+    },
+    {
+      "id": "c2-u06-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso lidhëzën kur krahason dy fakte të vërteta me kah të kundërt:",
+      "sentenceWithBlank": "Coastal cafes thrive in July; ___, ski resorts peak in January.",
+      "accepted": [
+        "conversely"
+      ],
+      "options": [
+        "conversely",
+        "on the contrary",
+        "to that end",
+        "inasmuch"
+      ],
+      "errorTags": [],
+      "explanationSq": "Dy fakte të vërteta simetrike/të kundërta -> 'conversely' (= anasjelltas)."
+    },
+    {
+      "id": "c2-u06-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Me të njëjtën logjikë, mungesa e reagimit i lodh ekipet.",
+      "tokens": [
+        "By",
+        "the",
+        "same",
+        "token,",
+        "silence",
+        "strains",
+        "teams."
+      ],
+      "acceptedEn": [
+        "By the same token, silence strains teams."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'By the same token' = me të njëjtën logjikë / arsyetim."
+    },
+    {
+      "id": "c2-u06-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "To",
+        "that",
+        "end,",
+        "we",
+        "need",
+        "transparent",
+        "parity."
+      ],
+      "acceptedEn": [
+        "To that end, we need transparent parity."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'To that end' = për arritjen e atij synimi."
+    },
+    {
+      "id": "c2-u06-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur një 'shell noun': Kjo situatë e ngatërruar kërkon qartësi.",
+      "acceptedEn": [
+        "This predicament demands clarity.",
+        "This predicament requires clarity.",
+        "Such a predicament demands clarity."
+      ],
+      "hintSq": "'This predicament...'.",
+      "errorTags": [],
+      "explanationSq": "'This predicament' e lidh direkt me fjalinë e mëparshme."
+    }
+  ]
+}

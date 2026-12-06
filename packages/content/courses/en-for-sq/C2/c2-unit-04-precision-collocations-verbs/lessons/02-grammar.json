@@ -1,0 +1,122 @@
+{
+  "id": "c2-u04-l02-grammar",
+  "unitId": "c2-u04-precision-collocations-verbs",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Kolokacionet e Ngurtësuara dhe Parafjalët C2 (Tantamount to + -ing)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-high-collocations",
+    "slug": "c2-high-register-collocations",
+    "titleSq": "Kolokacionet fikse ndajfolje–mbiemër dhe parafjalët C2",
+    "explanationSq": "1) Çiftet ndajfolje–mbiemër nuk zëvendësohen rastësisht: 'diametrically opposed' (krejt të kundërt), 'painfully aware' (thellësisht i vetëdijshëm me dhimbje), 'blissfully ignorant' (i paditur lumturisht), 'woefully inadequate' (mjerisht i pamjaftueshëm), 'utterly devoid of'. 2) Parafjalët e rrepta: 'fraught WITH' (jo 'of'), 'devoid OF' (jo 'from'), 'conducive TO + noun/-ing', dhe 'tantamount TO + noun/-ing' (jo paskajore me folje bazë!).",
+    "albanianContrastSq": "Shqipfolësit bien në dy kurthe me parafjalët e larta: së pari, pas 'tantamount to' dhe 'conducive to', fjala 'to' është PARAFJALË (jo pjesëz paskajore!), ndaj duhet emër ose folje me '-ing' ('tantamount to ADMITTING defeat', jo 'to admit'!); së dyti, te 'fraught', për shkak të shqipes 'i mbushur ME / plot ME', zgjidhet 'fraught WITH' (jo 'of'!).",
+    "commonErrors": [
+      {
+        "wrong": "Refusing to disclose test data is tantamount to hide the defect.",
+        "right": "Refusing to disclose test data is tantamount to hiding the defect.",
+        "noteSq": "Pas 'tantamount TO' duhet '-ing' ('hiding') ose emër, kurrë folje bazë!",
+        "errorTag": "ALB_PREPOSITION"
+      },
+      {
+        "wrong": "The hasty transition was fraught of technical bottlenecks.",
+        "right": "The hasty transition was fraught with technical bottlenecks.",
+        "noteSq": "Kolokacioni i saktë është gjithmonë 'fraught WITH' (jo 'of').",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u04-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë 'tantamount to' dhe kolokacionet?",
+      "options": [
+        "Ignoring whistleblower alerts is tantamount to endorsing misconduct.",
+        "Ignoring whistleblower alerts is tantamount to endorse misconduct.",
+        "Our current firewall is sadly inadequate; wait—fully devoid from merit."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Tantamount to + -ing' ('endorsing')."
+    },
+    {
+      "id": "c2-u04-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso ndajfoljen klasike para 'inadequate':",
+      "sentenceWithBlank": "Two clinics for ninety thousand residents proved ___ inadequate.",
+      "accepted": [
+        "woefully"
+      ],
+      "options": [
+        "woefully",
+        "painfully",
+        "blissfully",
+        "diametrically"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Woefully inadequate' = mjerisht i pamjaftueshëm."
+    },
+    {
+      "id": "c2-u04-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Raporti ishte krejt i zhveshur nga provat empirike.",
+      "tokens": [
+        "The",
+        "brief",
+        "was",
+        "utterly",
+        "devoid",
+        "of",
+        "empirical",
+        "proof."
+      ],
+      "acceptedEn": [
+        "The brief was utterly devoid of empirical proof."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Utterly devoid of...'."
+    },
+    {
+      "id": "c2-u04-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Their",
+        "views",
+        "stand",
+        "diametrically",
+        "opposed",
+        "on",
+        "tax."
+      ],
+      "acceptedEn": [
+        "Their views stand diametrically opposed on tax."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Diametrically opposed' = në pole krejt të kundërta."
+    },
+    {
+      "id": "c2-u04-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me kolokacionin e lartë: Ishim dhimbshëm të vetëdijshëm për afatin.",
+      "acceptedEn": [
+        "We were painfully aware of the deadline.",
+        "We were painfully conscious of the deadline."
+      ],
+      "hintSq": "'Painfully aware of...'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Painfully aware OF'."
+    }
+  ]
+}

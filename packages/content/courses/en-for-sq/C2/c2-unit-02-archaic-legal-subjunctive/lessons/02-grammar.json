@@ -1,0 +1,119 @@
+{
+  "id": "c2-u02-l02-grammar",
+  "unitId": "c2-u02-archaic-legal-subjunctive",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Lidhësorja Formulaike, 'Lest' dhe Proza Ligjore C2",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c2-formulaic-legal-subjunctive",
+    "slug": "c2-formulaic-and-legal-subjunctive",
+    "titleSq": "Lidhësorja formulaike (Suffice it to say / Lest) dhe sintaksa ligjore",
+    "explanationSq": "1) Lidhësorja arkaike/formulaike përdor formën bazë të foljes pa '-s': 'Suffice it to say (that)...' (= Mjafton të thuhet se...), 'Far be it from me to criticize' (= Larg meje qoftë të kritikoj), 'Come what may', 'Be that as it may', 'Heaven forbid'. 2) Lidhëza 'lest' (= që të mos) ndiqet nga forma bazë ose 'should' PA MOHIM: 'Lock the archive lest rumors spread' (ose 'lest rumors should spread'). 3) Parafjala 'notwithstanding' mund të vendoset edhe PAS emrit ('all objections notwithstanding').",
+    "albanianContrastSq": "Kurth klasik për shqipfolësit te 'lest': sepse në shqip thuhet 'Që TË MOS dështojë', nxënësi tenton të shkruajë 'lest it DOESN'T fail' (GABIM I RËNDË: mohim i dyfishtë!). Vetë fjala 'lest' mbart mohimin ('for fear that... not'), prandaj pas saj vjen vetëm folja pohore bazë ose 'should': 'lest it fail / lest it should fail'!",
+    "commonErrors": [
+      {
+        "wrong": "Inspectors verified every lock lest sensitive files do not leak.",
+        "right": "Inspectors verified every lock lest sensitive files leak.",
+        "noteSq": "'Lest' do të thotë 'që të mos', ndaj kurrë mos vendos 'do not / don't' pas tij!",
+        "errorTag": "ALB_DOUBLE_NEGATION"
+      },
+      {
+        "wrong": "Suffices it to say that delays hurt confidence.",
+        "right": "Suffice it to say that delays hurt confidence.",
+        "noteSq": "Formula fikse është në lidhësore pa '-s': 'Suffice it to say...'.",
+        "errorTag": "ALB_3RD_PERSON_S"
+      }
+    ],
+    "cefr": "C2"
+  },
+  "exercises": [
+    {
+      "id": "c2-u02-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton rregullin e 'lest' pa asnjë gabim?",
+      "options": [
+        "She saved an offline copy lest the cloud node fail overnight.",
+        "She saved an offline copy lest the cloud node doesn't fail overnight.",
+        "She saved an offline copy lest the cloud node fails not."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ],
+      "explanationSq": "'Lest + subject + bare infinitive' ('fail', pa '-s' dhe pa 'not'!)."
+    },
+    {
+      "id": "c2-u02-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen formulaike 'Larg meje qoftë të...':",
+      "sentenceWithBlank": "___ be it from me to second-guess seasoned engineers.",
+      "accepted": [
+        "Far"
+      ],
+      "options": [
+        "Far",
+        "Away",
+        "Long",
+        "Off"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Far be it from me to + verb'."
+    },
+    {
+      "id": "c2-u02-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto formulën fikse: Mjafton të thuhet se provat mungonin.",
+      "tokens": [
+        "Suffice",
+        "it",
+        "to",
+        "say",
+        "that",
+        "evidence",
+        "lacked."
+      ],
+      "acceptedEn": [
+        "Suffice it to say that evidence lacked."
+      ],
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "'Suffice it to say (that)...'."
+    },
+    {
+      "id": "c2-u02-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë me parafjalë ligjore:",
+      "tokens": [
+        "We",
+        "acted",
+        "pursuant",
+        "to",
+        "new",
+        "safety",
+        "law."
+      ],
+      "acceptedEn": [
+        "We acted pursuant to new safety law."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Pursuant to' = në zbatim të / sipas."
+    },
+    {
+      "id": "c2-u02-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me frazën formulaike: Qoftë si të dojë (çfarëdo që të ndodhë), ne mbajmë fjalën.",
+      "acceptedEn": [
+        "Come what may, we keep our word.",
+        "Come what may, we will keep our word."
+      ],
+      "hintSq": "'Come what may,...'.",
+      "errorTags": [],
+      "explanationSq": "'Come what may' = formë e lidhësores arkaike."
+    }
+  ]
+}
