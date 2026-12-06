@@ -722,3 +722,77 @@ export const shadowingClipSchema = z.object({
   xp: z.number().int().min(15).max(40).default(20),
 });
 export type ShadowingClip = z.infer<typeof shadowingClipSchema>;
+
+export const gradedLevelSchema = z.object({
+  cefrLabel: z.string().min(1),
+  paragraphs: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        textEn: z.string().min(1),
+        translationSq: z.string().min(1),
+      })
+    )
+    .min(2),
+  keyWords: z
+    .array(
+      z.object({
+        word: z.string().min(1),
+        meaningSq: z.string().min(1),
+      })
+    )
+    .min(3),
+});
+
+export const gradedArticleSchema = z.object({
+  id: z.string().min(1),
+  topicSq: z.string().min(1),
+  titleSq: z.string().min(1),
+  titleEn: z.string().min(1),
+  levels: z.object({
+    L1: gradedLevelSchema,
+    L2: gradedLevelSchema,
+    L3: gradedLevelSchema,
+  }),
+  quiz: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        questionSq: z.string().min(1),
+        options: z.array(z.string().min(1)).length(4),
+        correctIndex: z.number().int().min(0).max(3),
+        explanationSq: z.string().min(1),
+      })
+    )
+    .min(2),
+  xp: z.number().int().min(15).max(50).default(25),
+});
+export type GradedArticle = z.infer<typeof gradedArticleSchema>;
+
+export const intlExamQuestionSchema = z.object({
+  id: z.string().min(1),
+  promptEn: z.string().min(1),
+  options: z.array(z.string().min(1)).length(4),
+  correctIndex: z.number().int().min(0).max(3),
+  explanationSq: z.string().min(1),
+});
+
+export const intlExamSetSchema = z.object({
+  id: z.string().min(1),
+  examType: z.enum(["IELTS", "TOEFL"]),
+  titleSq: z.string().min(1),
+  targetBandSq: z.string().min(1),
+  timeMinutes: z.number().int().min(5).max(60).default(12),
+  readingPassageTitleEn: z.string().min(1),
+  readingPassageEn: z.string().min(1),
+  readingQuestions: z.array(intlExamQuestionSchema).min(2),
+  listeningContextSq: z.string().min(1),
+  listeningScriptEn: z.string().min(1),
+  listeningQuestions: z.array(intlExamQuestionSchema).min(2),
+  writingPromptEn: z.string().min(1),
+  writingTipsSq: z.string().min(1),
+  writingMinWords: z.number().int().min(20).max(250).default(45),
+  writingKeywords: z.array(z.string().min(1)).min(2),
+  xp: z.number().int().min(20).max(80).default(40),
+});
+export type IntlExamSet = z.infer<typeof intlExamSetSchema>;

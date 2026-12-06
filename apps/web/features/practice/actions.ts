@@ -6,6 +6,8 @@ import {
   getDialogue,
   getDictations,
   getFinalExam,
+  getGradedArticles,
+  getIntlExamSets,
   getNumberListeningItems,
   getPlacementTest,
   getPronDrill,
@@ -16,19 +18,23 @@ import {
   type CefrLevel,
 } from "@aleng/content";
 import {
+  analyzeWritingStyle,
   estimateVocabularySize,
   evaluateWritingSubmission,
   gradeDictationAnswer,
   gradeNumberAnswer,
   newCard,
   scoreFinalExam,
+  scoreIntlMiniExam,
   scorePlacementTest,
   type DictationGradeResult,
   type FinalExamResult,
+  type IntlMiniExamScoreResult,
   type PlacementAnswerItem,
   type PlacementResult,
   type VocabSizeEstimateResult,
   type WritingEvalResult,
+  type WritingStyleAnalysis,
 } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import { createAdminSupabaseClient } from "@/lib/supabase/admin";
@@ -938,5 +944,175 @@ export async function submitVocabTestAction(
     accuracyPercent: scorePercent,
     scorePercent,
     estimate,
+  };
+}
+
+const submitGradedArticleSchema = z.object({
+  articleId: z.string().min(1),
+  level: z.enum(["L1", "L2", "L3"]),
+  answers: z.record(z.string(), z.number().int().min(0).max(3)),
+});
+
+export interface SubmitGradedArticleResult extends CompletePracticeResult {
+  correctCount: number;
+  totalCount: number;
+  feedbacks: Array<{ id: string; correct: boolean; explanationSq: string }>;
+}
+
+export async function submitGradedArticleAction(
+  raw: z.input<typeof submitGradedArticleSchema>
+): Promise<SubmitGradedArticleResult> {
+  const input = submitGradedArticleSchema.parse(raw);
+  const article = getGradedArticles().find((a) => a.id === input.articleId);
+  if (!article) {
+    throw new Error(`Graded article not found: ${input.articleId}`);
+  }
+
+  let correctCount = 0;
+  const feedbacks = article.quiz.map((q) => {
+    const ok = input.answers[q.id] === q.correctIndex;
+    if (ok) correctCount += 1;
+    return {
+      id: q.id,
+      correct: ok,
+      explanationSq: q.explanationSq,
+    };
+  });
+
+  const totalCount = article.quiz.length;
+  const score = totalCount > 0 ? correctCount / totalCount : 1;
+  const scorePercent = Math.round(score * 100);
+  const cefrMap: Record<"L1" | "L2" | "L3", CefrLevel> = {
+    L1: "A2",
+    L2: "B2",
+    L3: "C1",
+  };
+
+  const saved = await recordInteractivePractice({
+    kind: "reading",
+    itemId: `graded-${article.id}-${input.level}`,
+    cefr: cefrMap[input.level],
+    score,
+    xp: article.xp,
+  });
+
+  return {
+    savedToCloud: saved.savedToCloud,
+    xpEarned: saved.xpEarned,
+    streakCurrent: saved.streakCurrent,
+    accuracyPercent: scorePercent,
+    scorePercent,
+    correctCount,
+    totalCount,
+    feedbacks,
+  };
+}
+
+const submitJournalSchema = z.object({
+  text: z.string().trim().min(5).max(8000),
+  cefr: z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]).default("B1"),
+});
+
+export interface SubmitJournalResult extends CompletePracticeResult {
+  analysis: WritingStyleAnalysis;
+}
+
+export async function submitJournalEntryAction(
+  raw: z.input<typeof submitJournalSchema>
+): Promise<SubmitJournalResult> {
+  const input = submitJournalSchema.parse(raw);
+  const analysis = analyzeWritingStyle(input.text);
+  const targetXp = analysis.wordCount >= 30 ? 20 : 10;
+  const todayIso = new Date().toISOString().slice(0, 10);
+
+  const saved = await recordInteractivePractice({
+    kind: "reading",
+    itemId: `journal-${todayIso}`,
+    cefr: input.cefr,
+    score: analysis.clarityScore / 100,
+    xp: targetXp,
+  });
+
+  return {
+    savedToCloud: saved.savedToCloud,
+    xpEarned: saved.xpEarned,
+    streakCurrent: saved.streakCurrent,
+    accuracyPercent: analysis.clarityScore,
+    scorePercent: analysis.clarityScore,
+    analysis,
+  };
+}
+
+const submitIntlMiniExamSchema = z.object({
+  examId: z.string().min(1),
+  readingAnswers: z.record(z.string(), z.number().int().min(0).max(3)),
+  listeningAnswers: z.record(z.string(), z.number().int().min(0).max(3)),
+  writingText: z.string().trim().max(8000),
+});
+
+export interface SubmitIntlMiniExamResult extends CompletePracticeResult {
+  scored: IntlMiniExamScoreResult;
+  style: WritingStyleAnalysis;
+  readingReview: Array<{ id: string; correct: boolean; explanationSq: string }>;
+  listeningReview: Array<{ id: string; correct: boolean; explanationSq: string }>;
+}
+
+export async function submitIntlMiniExamAction(
+  raw: z.input<typeof submitIntlMiniExamSchema>
+): Promise<SubmitIntlMiniExamResult> {
+  const input = submitIntlMiniExamSchema.parse(raw);
+  const exam = getIntlExamSets().find((e) => e.id === input.examId);
+  if (!exam) {
+    throw new Error(`Intl exam set not found: ${input.examId}`);
+  }
+
+  let readingCorrect = 0;
+  const readingReview = exam.readingQuestions.map((q) => {
+    const ok = input.readingAnswers[q.id] === q.correctIndex;
+    if (ok) readingCorrect += 1;
+    return { id: q.id, correct: ok, explanationSq: q.explanationSq };
+  });
+
+  let listeningCorrect = 0;
+  const listeningReview = exam.listeningQuestions.map((q) => {
+    const ok = input.listeningAnswers[q.id] === q.correctIndex;
+    if (ok) listeningCorrect += 1;
+    return { id: q.id, correct: ok, explanationSq: q.explanationSq };
+  });
+
+  const writingEval = evaluateWritingSubmission({
+    text: input.writingText,
+    minWords: exam.writingMinWords,
+    requiredKeywords: exam.writingKeywords,
+  });
+  const style = analyzeWritingStyle(input.writingText);
+
+  const scored = scoreIntlMiniExam({
+    examType: exam.examType,
+    readingCorrect,
+    readingTotal: exam.readingQuestions.length,
+    listeningCorrect,
+    listeningTotal: exam.listeningQuestions.length,
+    writingScore: writingEval.score,
+  });
+
+  const saved = await recordInteractivePractice({
+    kind: "reading",
+    itemId: `intl-${exam.id}`,
+    cefr: scored.cefrEquivalent,
+    score: scored.accuracyPercent / 100,
+    xp: exam.xp,
+  });
+
+  return {
+    savedToCloud: saved.savedToCloud,
+    xpEarned: saved.xpEarned,
+    streakCurrent: saved.streakCurrent,
+    accuracyPercent: scored.accuracyPercent,
+    scorePercent: scored.accuracyPercent,
+    scored,
+    style,
+    readingReview,
+    listeningReview,
   };
 }

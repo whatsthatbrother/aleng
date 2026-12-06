@@ -9,8 +9,10 @@ import {
   type Exercise,
   type FalseFriendData,
   type FinalExamData,
+  type GradedArticle,
   type GrammarTopic,
   type IdiomEntry,
+  type IntlExamSet,
   type IrregularVerbEntry,
   type LessonData,
   type LevelData,
@@ -33,7 +35,9 @@ import {
   dictationItemSchema,
   falseFriendSchema,
   finalExamSchema,
+  gradedArticleSchema,
   idiomEntrySchema,
+  intlExamSetSchema,
   irregularVerbEntrySchema,
   lessonSchema,
   levelSchema,
@@ -80,6 +84,8 @@ let cachedStudyGuides: StudyGuideEntry[] | null = null;
 let cachedDictations: DictationItem[] | null = null;
 let cachedNumberListening: NumberListeningItem[] | null = null;
 let cachedShadowingClips: ShadowingClip[] | null = null;
+let cachedGradedArticles: GradedArticle[] | null = null;
+let cachedIntlExamSets: IntlExamSet[] | null = null;
 
 export function clearContentCache(): void {
   cachedCourseRoot = null;
@@ -111,6 +117,8 @@ export function clearContentCache(): void {
   cachedDictations = null;
   cachedNumberListening = null;
   cachedShadowingClips = null;
+  cachedGradedArticles = null;
+  cachedIntlExamSets = null;
 }
 
 function resolveLibraryRoot(): string | null {
@@ -572,6 +580,32 @@ export function getSrsCatalog(): SrsCatalog {
     }
   }
 
+  const gradedCefrMap: Record<"L1" | "L2" | "L3", CefrLevel> = {
+    L1: "A2",
+    L2: "B2",
+    L3: "C1",
+  };
+  for (const article of getGradedArticles()) {
+    for (const lvlKey of ["L1", "L2", "L3"] as const) {
+      const lvlBlock = article.levels[lvlKey];
+      lvlBlock.paragraphs.forEach((p, idx) => {
+        const id = `sm-ga-${article.id}-${lvlKey}-${idx}`;
+        if (!phrasesById[id]) {
+          phrasesById[id] = {
+            id,
+            textEn: p.textEn,
+            meaningSq: p.translationSq,
+            register: "neutral",
+            contextSq: `Sentence Mining · Artikull (${lvlBlock.cefrLabel}): ${article.titleSq}`,
+            exampleEn: p.textEn,
+            exampleSq: p.translationSq,
+            cefr: gradedCefrMap[lvlKey],
+          };
+        }
+      });
+    }
+  }
+
   cachedSrsCatalog = { vocabById, phrasesById, exercisesById };
   return cachedSrsCatalog;
 }
@@ -879,4 +913,24 @@ export function getShadowingClips(): ShadowingClip[] {
     cachedShadowingClips = readLibraryArray("shadowing.json", shadowingClipSchema);
   }
   return cachedShadowingClips;
+}
+
+export function getGradedArticles(): GradedArticle[] {
+  if (!cachedGradedArticles) {
+    cachedGradedArticles = readLibraryArray(
+      "graded-articles.json",
+      gradedArticleSchema
+    );
+  }
+  return cachedGradedArticles;
+}
+
+export function getIntlExamSets(): IntlExamSet[] {
+  if (!cachedIntlExamSets) {
+    cachedIntlExamSets = readLibraryArray(
+      "intl-exams.json",
+      intlExamSetSchema
+    );
+  }
+  return cachedIntlExamSets;
 }

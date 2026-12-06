@@ -396,6 +396,93 @@ export function PracticeHub({
         </div>
       </div>
 
+      {/* Advanced AI & International Prep Labs (Phase 3) */}
+      <div className="space-y-2">
+        <div className="flex items-center gap-2">
+          <GraduationCap className="h-4 w-4 text-sky-600 dark:text-sky-400" />
+          <h2 className="text-sm font-bold tracking-tight">
+            Studio e Avancuar &amp; AI
+          </h2>
+        </div>
+        <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+          <Link href="/practice/graded" className="block group">
+            <Card className="h-full border-emerald-500/30 bg-card/85 transition-shadow group-hover:shadow-md">
+              <CardHeader className="p-3.5 space-y-1">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">
+                    <BookOpen className="h-4 w-4" />
+                  </div>
+                  <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-emerald-600 transition-colors" />
+                </div>
+                <CardTitle className="text-sm pt-1">
+                  Artikuj të Graduar (3 Nivele)
+                </CardTitle>
+                <CardDescription className="text-xs">
+                  12 tema reale në L1 (A1–A2), L2 (B1–B2) &amp; L3 (C1–C2).
+                </CardDescription>
+              </CardHeader>
+            </Card>
+          </Link>
+
+          <Link href="/practice/journal" className="block group">
+            <Card className="h-full border-amber-500/30 bg-card/85 transition-shadow group-hover:shadow-md">
+              <CardHeader className="p-3.5 space-y-1">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-500/15 text-amber-700 dark:text-amber-300">
+                    <PenLine className="h-4 w-4" />
+                  </div>
+                  <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-amber-600 transition-colors" />
+                </div>
+                <CardTitle className="text-sm pt-1">
+                  Ditari + Analizues Stili
+                </CardTitle>
+                <CardDescription className="text-xs">
+                  Zbulo kalket shqip–anglisht (BeLikeNative) &amp; thjeshto stilin.
+                </CardDescription>
+              </CardHeader>
+            </Card>
+          </Link>
+
+          <Link href="/practice/ai-chat" className="block group">
+            <Card className="h-full border-sky-500/30 bg-card/85 transition-shadow group-hover:shadow-md">
+              <CardHeader className="p-3.5 space-y-1">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-sky-500/15 text-sky-700 dark:text-sky-300">
+                    <MessageSquare className="h-4 w-4" />
+                  </div>
+                  <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-sky-600 transition-colors" />
+                </div>
+                <CardTitle className="text-sm pt-1">
+                  Free AI Voice Chat
+                </CardTitle>
+                <CardDescription className="text-xs">
+                  Bisedë e lirë me mikrofon + zë AI &amp; korrigjim në kohë reale.
+                </CardDescription>
+              </CardHeader>
+            </Card>
+          </Link>
+
+          <Link href="/practice/intl-exams" className="block group">
+            <Card className="h-full border-indigo-500/30 bg-card/85 transition-shadow group-hover:shadow-md">
+              <CardHeader className="p-3.5 space-y-1">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-500/15 text-indigo-700 dark:text-indigo-300">
+                    <GraduationCap className="h-4 w-4" />
+                  </div>
+                  <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-indigo-600 transition-colors" />
+                </div>
+                <CardTitle className="text-sm pt-1">
+                  IELTS &amp; TOEFL Mini-Prep
+                </CardTitle>
+                <CardDescription className="text-xs">
+                  6 simulime me Reading, Listening, Writing &amp; Band/Score.
+                </CardDescription>
+              </CardHeader>
+            </Card>
+          </Link>
+        </div>
+      </div>
+
       {/* CEFR Level Filter Pills */}
       <div
         role="group"
