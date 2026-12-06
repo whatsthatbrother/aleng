@@ -4,7 +4,7 @@ import {
   BookOpen,
   Brain,
   CheckCircle2,
-  Flame,
+  GraduationCap,
   Headphones,
   MessageSquare,
   Mic,
@@ -129,16 +129,32 @@ export default function LandingPage() {
             <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-muted-foreground sm:text-sm">
               <span className="inline-flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
-                9 module të integruara
+                72 njësi (A1–C2)
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Flame className="h-4 w-4 text-amber-600 dark:text-amber-400" />
-                Mësime 4-minutëshe
+                <GraduationCap className="h-4 w-4 text-amber-600 dark:text-amber-400" />
+                6 Provime Finale &amp; Certifikata
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Headphones className="h-4 w-4 text-sky-600 dark:text-sky-400" />
                 Audio US &amp; UK
               </span>
+            </div>
+
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-3 text-xs font-semibold">
+              <Link
+                href="/placement"
+                className="text-emerald-700 dark:text-emerald-400 hover:underline"
+              >
+                Testi i Nivelit (A1–C2) →
+              </Link>
+              <span className="text-border">•</span>
+              <Link
+                href="/exams"
+                className="text-indigo-700 dark:text-indigo-400 hover:underline"
+              >
+                Provimet Finale &amp; Certifikatat →
+              </Link>
             </div>
           </div>
         </section>

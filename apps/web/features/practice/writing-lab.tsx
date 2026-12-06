@@ -5,6 +5,7 @@ import Link from "next/link";
 import {
   AlertTriangle,
   ArrowLeft,
+  Bot,
   CheckCircle2,
   Eye,
   EyeOff,
@@ -25,6 +26,11 @@ import {
 } from "@/lib/progress/guest-store";
 import { speakEnglish } from "@/lib/speech/tts";
 import { submitWritingAction } from "@/features/practice/actions";
+import {
+  AiTutorPanel,
+  requestAiTutorFeedback,
+  type AiTutorFeedback,
+} from "@/features/practice/ai-tutor-panel";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
@@ -57,6 +63,9 @@ export function WritingLab({
   const [evaluation, setEvaluation] = useState<WritingEvalResult | null>(null);
   const [showModel, setShowModel] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
+  const [isTutorLoading, setIsTutorLoading] = useState(false);
+  const [tutorFeedback, setTutorFeedback] = useState<AiTutorFeedback | null>(null);
+  const [tutorError, setTutorError] = useState<string | null>(null);
   const [completedResult, setCompletedResult] = useState<{
     xpEarned: number;
     scorePercent: number;
@@ -85,6 +94,24 @@ export function WritingLab({
       requiredKeywords: keywordStrings,
     });
     setEvaluation(res);
+  };
+
+  const handleAskTutor = async () => {
+    if (!text.trim() || isTutorLoading) return;
+    setIsTutorLoading(true);
+    setTutorError(null);
+    const res = await requestAiTutorFeedback({
+      mode: "writing",
+      cefr: prompt.cefr,
+      promptSq: prompt.instructionsSq,
+      userText: text,
+    });
+    setIsTutorLoading(false);
+    if ("error" in res) {
+      setTutorError(res.error);
+      return;
+    }
+    setTutorFeedback(res);
   };
 
   const handleSave = async () => {
@@ -236,6 +263,17 @@ export function WritingLab({
             <Button
               type="button"
               variant="outline"
+              disabled={text.trim().length === 0 || isTutorLoading}
+              onClick={handleAskTutor}
+              className="border-indigo-500/40 text-indigo-700 hover:bg-indigo-50 dark:text-indigo-300 dark:hover:bg-indigo-950/30 font-semibold"
+            >
+              <Bot className="mr-1.5 h-4 w-4" />
+              {isTutorLoading ? "Duke analizuar..." : "AI Tutor"}
+            </Button>
+
+            <Button
+              type="button"
+              variant="outline"
               onClick={() => setShowModel((s) => !s)}
             >
               {showModel ? (
@@ -271,8 +309,18 @@ export function WritingLab({
               <p className="text-muted-foreground">{prompt.modelAnswerSq}</p>
             </div>
           )}
+
+          {tutorError && (
+            <p className="text-xs font-medium text-rose-600 dark:text-rose-400">
+              {tutorError}
+            </p>
+          )}
         </CardContent>
       </Card>
+
+      {tutorFeedback && (
+        <AiTutorPanel feedback={tutorFeedback} accent={accent} />
+      )}
 
       {/* Evaluation Feedback */}
       {evaluation && (

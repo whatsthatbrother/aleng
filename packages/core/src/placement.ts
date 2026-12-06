@@ -1,4 +1,4 @@
-export type PlacementCefr = "A1" | "A2" | "B1" | "B2";
+export type PlacementCefr = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 export type PlacementSkill = "vocab" | "grammar" | "reading" | "listening";
 
 export interface PlacementAnswerItem {
@@ -50,15 +50,23 @@ export function scorePlacementTest(
   let recommendationSq =
     "Niveli yt i diagnostikuar është A1 (Fillestar). Vazhdo njësitë e A1 me radhë për një bazë të fortë.";
 
-  if (overallScore >= 0.9) {
+  if (overallScore >= 0.92) {
+    estimatedCefr = "C2";
+    recommendationSq =
+      "Niveli yt është C2 (Mjeshtëri)! Zotëron nuancat stilistike, regjistrin e lartë dhe argumentimin; kalo te njësitë C2 dhe Provimi Final C2.";
+  } else if (overallScore >= 0.8) {
+    estimatedCefr = "C1";
+    recommendationSq =
+      "Niveli yt është C1 (I avancuar)! Kontrollon mirë përmbysjen, lidhësoren dhe diskursin akademik; sfido veten në C1–C2.";
+  } else if (overallScore >= 0.65) {
     estimatedCefr = "B2";
     recommendationSq =
-      "Niveli yt është B2 (Mesatar i lartë)! Ke zotëruar mirë gramatikën dhe kuptimin, ndaj shfrytëzo dialogjet dhe ushtrimet e avancuara.";
-  } else if (overallScore >= 0.7) {
+      "Niveli yt është B2 (Mesatar i lartë)! Ke zotëruar mirë gramatikën dhe kuptimin; shfrytëzo dialogjet, shkrimin formal dhe provimin B2.";
+  } else if (overallScore >= 0.5) {
     estimatedCefr = "B1";
     recommendationSq =
       "Niveli yt është B1 (Mesatar)! Kuptohesh mirë në situata reale; fokusohu te shpejtësia në Biseda (Roleplay) dhe shkrimi i strukturuar.";
-  } else if (overallScore >= 0.45) {
+  } else if (overallScore >= 0.3) {
     estimatedCefr = "A2";
     recommendationSq =
       "Niveli yt është A2 (Bazik i përparuar)! Kalo shpejt Checkpoint-et e A1 dhe praktiko rregullisht në Lexim dhe Dëgjim.";

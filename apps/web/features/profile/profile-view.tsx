@@ -435,6 +435,15 @@ export function ProfileView({
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <Link
+                href="/leagues"
+                className={cn(
+                  buttonVariants({ size: "sm", variant: "outline" }),
+                  "text-xs font-semibold"
+                )}
+              >
+                Liga Javore
+              </Link>
+              <Link
                 href="/exams"
                 className={cn(
                   buttonVariants({ size: "sm", variant: "outline" }),

@@ -335,7 +335,7 @@ export function PlacementRunner({
 
             <div className="grid gap-2">
               <Link
-                href="/learn"
+                href={`/learn?level=${result.diagnosis.estimatedCefr}`}
                 className={cn(
                   buttonVariants({ size: "lg" }),
                   "w-full h-11 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 font-semibold"

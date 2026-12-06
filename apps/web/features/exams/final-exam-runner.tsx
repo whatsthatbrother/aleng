@@ -17,6 +17,7 @@ import {
   GraduationCap,
   Headphones,
   PenLine,
+  Printer,
   RotateCcw,
   ShieldCheck,
   Sparkles,
@@ -360,7 +361,7 @@ export function FinalExamRunner({
 
   return (
     <div className="space-y-4">
-      <div className="flex items-center justify-between gap-2">
+      <div className="flex items-center justify-between gap-2 print:hidden">
         <Link
           href="/exams"
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground hover:text-foreground"
@@ -746,7 +747,7 @@ export function FinalExamRunner({
           {outcome.result.passed ? (
             <Card
               className={cn(
-                "border-2 bg-gradient-to-br shadow-md",
+                "border-2 bg-gradient-to-br shadow-md print:shadow-none print:border-2",
                 theme.cardBorder,
                 theme.certBg
               )}
@@ -774,7 +775,7 @@ export function FinalExamRunner({
                   </Badge>
                 </div>
               </CardHeader>
-              <CardContent className="pt-0 text-center space-y-2">
+              <CardContent className="pt-0 text-center space-y-3">
                 <p className="text-xs text-muted-foreground">
                   {outcome.result.feedbackSq}
                 </p>
@@ -784,6 +785,18 @@ export function FinalExamRunner({
                     {outcome.savedToCloud ? "Ruajtur në llogari" : "Ruajtur lokalisht"}
                   </div>
                 )}
+                <div className="pt-1 print:hidden">
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    onClick={() => window.print()}
+                    className="font-semibold"
+                  >
+                    <Printer className="mr-1.5 h-3.5 w-3.5" />
+                    Printo / Ruaj PDF
+                  </Button>
+                </div>
               </CardContent>
             </Card>
           ) : (
@@ -810,7 +823,7 @@ export function FinalExamRunner({
           )}
 
           {/* 5-Skill Breakdown */}
-          <Card className="border-border/80">
+          <Card className="border-border/80 print:hidden">
             <CardHeader className="pb-2">
               <CardTitle className="text-sm font-bold">
                 Pasqyra sipas 5 aftësive
@@ -836,7 +849,7 @@ export function FinalExamRunner({
 
           {/* Writing Feedback Card */}
           {outcome.writingEval && (
-            <Card className="border-border/80">
+            <Card className="border-border/80 print:hidden">
               <CardHeader className="pb-2">
                 <CardTitle className="text-sm font-bold">
                   Vlerësimi i Shkrimit ({Math.round(outcome.writingEval.score * 100)}%)
@@ -894,7 +907,7 @@ export function FinalExamRunner({
 
           {/* Full Answer Review */}
           {!outcome.isPreviewOnly && (
-            <Card className="border-border/80">
+            <Card className="border-border/80 print:hidden">
               <CardHeader className="p-3.5">
                 <button
                   type="button"
@@ -957,7 +970,7 @@ export function FinalExamRunner({
           )}
 
           {/* Footer CTAs */}
-          <div className="grid gap-2">
+          <div className="grid gap-2 print:hidden">
             {outcome.result.passed && outcome.result.nextCefr && (
               <Link
                 href={`/learn?level=${outcome.result.nextCefr}`}

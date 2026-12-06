@@ -271,10 +271,10 @@ export function PracticeHub({
                   </div>
                   <div className="min-w-0">
                     <CardTitle className="text-sm">
-                      Testi i Nivelit (A1 → B2)
+                      Testi i Nivelit (A1 → C2)
                     </CardTitle>
                     <CardDescription className="text-[11px] truncate">
-                      12 pyetje diagnostikuese • +30 XP
+                      18 pyetje diagnostikuese • +45 XP
                     </CardDescription>
                   </div>
                 </div>

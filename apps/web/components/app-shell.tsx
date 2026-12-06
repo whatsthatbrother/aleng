@@ -81,7 +81,7 @@ export function AppShell({
   return (
     <div className="min-h-screen flex flex-col md:flex-row bg-background text-foreground">
       {/* Desktop Sidebar */}
-      <aside className="hidden md:flex md:w-64 md:flex-col md:fixed md:inset-y-0 border-r border-border/70 bg-card/60 backdrop-blur-sm">
+      <aside className="hidden print:hidden md:flex md:w-64 md:flex-col md:fixed md:inset-y-0 border-r border-border/70 bg-card/60 backdrop-blur-sm">
         <div className="flex h-16 items-center justify-between px-6 border-b border-border/60">
           <Link href="/" className="flex items-center gap-2.5">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-600 font-bold text-white dark:bg-emerald-500 dark:text-zinc-950 shadow-sm">
@@ -186,9 +186,9 @@ export function AppShell({
       </aside>
 
       {/* Main Content Area */}
-      <div className="flex-1 flex flex-col md:pl-64">
+      <div className="flex-1 flex flex-col md:pl-64 print:pl-0">
         {/* Mobile Header */}
-        <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-border/60 bg-background/85 px-4 backdrop-blur-md md:hidden">
+        <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-border/60 bg-background/85 px-4 backdrop-blur-md md:hidden print:hidden">
           <Link href="/" className="flex items-center gap-2">
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-600 font-bold text-white dark:bg-emerald-500 dark:text-zinc-950 text-sm">
               AE
@@ -226,7 +226,7 @@ export function AppShell({
       {/* Mobile Bottom Tab Navigation */}
       <nav
         aria-label="Navigimi në mobile"
-        className="fixed inset-x-0 bottom-0 z-30 border-t border-border/70 bg-background/95 backdrop-blur-md md:hidden"
+        className="fixed inset-x-0 bottom-0 z-30 border-t border-border/70 bg-background/95 backdrop-blur-md md:hidden print:hidden"
       >
         <div className="grid grid-cols-4 h-16">
           {navItems.map((item) => {

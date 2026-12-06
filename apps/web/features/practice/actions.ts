@@ -386,7 +386,7 @@ export async function completeSpeakingScenarioAction(
 
 const submitPlacementSchema = z.object({
   testId: z.string().min(1),
-  estimatedCefr: z.enum(["A1", "A2", "B1", "B2"]),
+  estimatedCefr: z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]),
   perSkillScores: z.record(z.string(), z.number()),
   passed: z.boolean(),
   xp: z.number().int().positive(),

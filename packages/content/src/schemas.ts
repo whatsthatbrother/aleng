@@ -427,7 +427,7 @@ export type SpeakingScenarioData = z.infer<typeof speakingScenarioSchema>;
 
 export const placementQuestionSchema = z.object({
   id: z.string().min(1),
-  cefr: z.enum(["A1", "A2", "B1", "B2"]),
+  cefr: cefrEnum,
   skill: z.enum(["vocab", "grammar", "reading", "listening"]),
   promptSq: z.string().min(1),
   contextEn: z.string().optional(),
@@ -443,7 +443,7 @@ export const placementTestSchema = z.object({
   titleSq: z.string().min(1),
   descriptionSq: z.string().min(1),
   xp: z.number().int().positive().default(30),
-  questions: z.array(placementQuestionSchema).length(12),
+  questions: z.array(placementQuestionSchema).length(18),
 });
 export type PlacementTestData = z.infer<typeof placementTestSchema>;
 

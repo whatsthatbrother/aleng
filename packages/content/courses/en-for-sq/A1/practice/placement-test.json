@@ -1,9 +1,9 @@
 {
   "id": "test-placement-v1",
   "kind": "placement",
-  "titleSq": "Testi Diagnostikues i Nivelit (A1 → B2)",
-  "descriptionSq": "12 pyetje të shpejta (Fjalor, Gramatikë, Lexim, Dëgjim) për të zbuluar nivelin tënd të saktë CEFR në anglisht.",
-  "xp": 30,
+  "titleSq": "Testi Diagnostikues i Nivelit (A1 → C2)",
+  "descriptionSq": "18 pyetje të shpejta (Fjalor, Gramatikë, Lexim, Dëgjim) për të zbuluar nivelin tënd të saktë CEFR nga A1 deri në C2.",
+  "xp": 45,
   "questions": [
     {
       "id": "pl-01",
@@ -177,6 +177,92 @@
       ],
       "correctIndex": 2,
       "explanationSq": "Teksti balancon përfitimin (eliminates commuting) me sfidën (spontaneous collaboration declines without intentional check-ins)."
+    },
+    {
+      "id": "pl-13",
+      "cefr": "C1",
+      "skill": "grammar",
+      "promptSq": "Zgjidh fjalinë me përmbysje negative (Negative Inversion) të saktë në nivelin C1:",
+      "options": [
+        "Not only the audit uncovered delays, but it also proposed remedies.",
+        "Not only did the audit uncover delays, but it also proposed remedies.",
+        "Seldom I have read a cleaner policy brief.",
+        "Never before the committee has approved such terms."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Kur 'Not only', 'Seldom' ose 'Never before' hapin fjalinë, folja ndihmëse kalon para kryefjalës ('did the audit uncover')."
+    },
+    {
+      "id": "pl-14",
+      "cefr": "C1",
+      "skill": "vocab",
+      "promptSq": "Cila fjalë dhe parafjalë përshtaten saktë: 'Planners ___ lower congestion ___ staggered delivery hours'?",
+      "options": [
+        "attribute / to",
+        "mitigate / with",
+        "attribute / with",
+        "recommend / on"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kolokacioni i fiksuar C1 është 'attribute X TO Y' (= ia atribuon X-in Y-it); 'mitigate' do të thotë 'zbus'."
+    },
+    {
+      "id": "pl-15",
+      "cefr": "C1",
+      "skill": "listening",
+      "promptSq": "Dëgjo dhe zgjidh strukturën formale të përdorur në takim:",
+      "audioTextEn": "Legal counsel insisted that the draft policy be reviewed before Monday.",
+      "options": [
+        "Këshilltarja ligjore insistoi që drafti i politikës të rishikohej para së hënës.",
+        "Këshilltarja ligjore tha se politika s'duhet rishikuar më.",
+        "Takimi u shty pas së hënës.",
+        "Drafti u fshi gabimisht të premten."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Përdoret lidhësorja pësore formale pas 'insisted that': 'be reviewed' (pa '-s' dhe pa 'should' të detyruar)."
+    },
+    {
+      "id": "pl-16",
+      "cefr": "C2",
+      "skill": "grammar",
+      "promptSq": "Cila fjali zbaton saktë lidhëzën 'lest' dhe strukturën e ngjeshur me 'albeit'?",
+      "options": [
+        "Records were archived, lest subtle nuance don't vanish, albeit it was brief.",
+        "Records were archived, lest subtle nuance vanish—albeit briefly.",
+        "Records were archived, lest subtle nuance would vanish—albeit short.",
+        "Records stayed open, albeit it risked error, lest anyone won't check."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Lest' nuk merr mohim ('lest ... vanish') dhe 'albeit' në C2 bashkohet me ndajfolje/mbiemër pa folje të zgjedhuar ('albeit briefly')."
+    },
+    {
+      "id": "pl-17",
+      "cefr": "C2",
+      "skill": "vocab",
+      "promptSq": "Çfarë do të thotë me saktësi miku i rremë 'disinterested' në kontekstin: 'Panels require disinterested judges'?",
+      "options": [
+        "Gjyqtarë të mërzitur e apatikë",
+        "Gjyqtarë të paanshëm e objektivë pa interes personal",
+        "Gjyqtarë pa përvojë akademike",
+        "Gjyqtarë që refuzojnë të dëgjojnë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Disinterested' = i paanshëm/objektiv (ndërsa 'i painteresuar' është 'uninterested')."
+    },
+    {
+      "id": "pl-18",
+      "cefr": "C2",
+      "skill": "reading",
+      "promptSq": "Lexo fragmentin dhe dekodo qëndrimin e saktë të autorit:",
+      "contextEn": "Her fiscal memo isn't entirely without merit; however, pitting public speed against transparency sets up a false dichotomy.",
+      "options": [
+        "Shënimi pranon se ka ndonjë vlerë, por e kritikon sepse krijon zgjedhje të rreme bardh e zi mes shpejtësisë dhe transparencës.",
+        "Shënimi konsiderohet krejt perfekt dhe i paqortueshëm.",
+        "Autori beson se transparenca gjithmonë ngadalëson punën publike.",
+        "Autori refuzon pikëpresjen në prozën zyrtare."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Litotesi britanik 'not entirely without merit' njeh një farë vlere, ndërsa '; however, ... sets up a false dichotomy' çmonton ndarjen e rreme."
     }
   ]
 }

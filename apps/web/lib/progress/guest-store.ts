@@ -29,7 +29,7 @@ export interface GuestPracticeCompletion {
 }
 
 export interface GuestPlacementResult {
-  estimatedCefr: "A1" | "A2" | "B1" | "B2";
+  estimatedCefr: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
   overallScore: number;
   completedAt: string;
 }
@@ -503,7 +503,7 @@ export function addGuestSrsVocabItem(
 }
 
 export function recordGuestPlacementResult(input: {
-  estimatedCefr: "A1" | "A2" | "B1" | "B2";
+  estimatedCefr: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
   overallScore: number;
   xp: number;
   now?: Date;

@@ -4,6 +4,7 @@ import { useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
+  Bot,
   CheckCircle2,
   Lightbulb,
   MessageSquare,
@@ -26,6 +27,11 @@ import {
 } from "@/lib/speech/stt";
 import { speakEnglish } from "@/lib/speech/tts";
 import { completeSpeakingScenarioAction } from "@/features/practice/actions";
+import {
+  AiTutorPanel,
+  requestAiTutorFeedback,
+  type AiTutorFeedback,
+} from "@/features/practice/ai-tutor-panel";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
@@ -78,6 +84,9 @@ export function SpeakingStudio({
   const [isListening, setIsListening] = useState(false);
   const [micError, setMicError] = useState<string | null>(null);
   const [isSaving, setIsSaving] = useState(false);
+  const [isTutorLoading, setIsTutorLoading] = useState(false);
+  const [tutorFeedback, setTutorFeedback] = useState<AiTutorFeedback | null>(null);
+  const [tutorError, setTutorError] = useState<string | null>(null);
   const [completedResult, setCompletedResult] = useState<{
     xpEarned: number;
     scorePercent: number;
@@ -181,6 +190,26 @@ export function SpeakingStudio({
         setIsSaving(false);
       }
     }
+  };
+
+  const handleAnalyzeSpeaking = async () => {
+    const joinedReplies = history.map((h) => h.userReply).join(" ");
+    if (!joinedReplies.trim() || isTutorLoading) return;
+    setIsTutorLoading(true);
+    setTutorError(null);
+    const res = await requestAiTutorFeedback({
+      mode: "speaking",
+      cefr: scenario.cefr,
+      promptSq: `${scenario.titleSq}: ${scenario.settingSq}`,
+      userText: joinedReplies,
+      contextEn: scenario.targetPhrases.join(" | "),
+    });
+    setIsTutorLoading(false);
+    if ("error" in res) {
+      setTutorError(res.error);
+      return;
+    }
+    setTutorFeedback(res);
   };
 
   return (
@@ -389,29 +418,57 @@ export function SpeakingStudio({
 
       {/* Completion Summary */}
       {completedResult && (
-        <Card className="border-emerald-500 bg-emerald-50/80 dark:bg-emerald-950/40">
-          <CardContent className="p-5 text-center space-y-3">
-            <Sparkles className="mx-auto h-8 w-8 text-emerald-600 dark:text-emerald-400" />
-            <h3 className="text-xl font-extrabold">
-              Biseda u përfundua! +{completedResult.xpEarned} XP
-            </h3>
-            <p className="text-sm text-muted-foreground">
-              Komunikimi: {completedResult.scorePercent}%{" "}
-              {completedResult.savedToCloud
-                ? "• Ruajtur në Supabase"
-                : "• Ruajtur lokalisht"}
-            </p>
-            <Link
-              href="/practice"
-              className={cn(
-                buttonVariants({ size: "lg" }),
-                "w-full h-11 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 font-semibold"
+        <div className="space-y-4">
+          <Card className="border-emerald-500 bg-emerald-50/80 dark:bg-emerald-950/40">
+            <CardContent className="p-5 text-center space-y-3">
+              <Sparkles className="mx-auto h-8 w-8 text-emerald-600 dark:text-emerald-400" />
+              <h3 className="text-xl font-extrabold">
+                Biseda u përfundua! +{completedResult.xpEarned} XP
+              </h3>
+              <p className="text-sm text-muted-foreground">
+                Komunikimi: {completedResult.scorePercent}%{" "}
+                {completedResult.savedToCloud
+                  ? "• Ruajtur në Supabase"
+                  : "• Ruajtur lokalisht"}
+              </p>
+
+              <div className="grid gap-2">
+                <Button
+                  type="button"
+                  variant="outline"
+                  disabled={isTutorLoading}
+                  onClick={handleAnalyzeSpeaking}
+                  className="w-full h-11 border-indigo-500/40 text-indigo-700 hover:bg-indigo-50 dark:text-indigo-300 dark:hover:bg-indigo-950/30 font-semibold"
+                >
+                  <Bot className="mr-2 h-4 w-4" />
+                  {isTutorLoading
+                    ? "Duke analizuar bisedën..."
+                    : "Analizo bisedën me AI Tutor"}
+                </Button>
+
+                <Link
+                  href="/practice"
+                  className={cn(
+                    buttonVariants({ size: "lg" }),
+                    "w-full h-11 bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 font-semibold"
+                  )}
+                >
+                  Kthehu te Praktika
+                </Link>
+              </div>
+
+              {tutorError && (
+                <p className="text-xs font-medium text-rose-600 dark:text-rose-400">
+                  {tutorError}
+                </p>
               )}
-            >
-              Kthehu te Praktika
-            </Link>
-          </CardContent>
-        </Card>
+            </CardContent>
+          </Card>
+
+          {tutorFeedback && (
+            <AiTutorPanel feedback={tutorFeedback} accent={accent} />
+          )}
+        </div>
       )}
     </div>
   );
