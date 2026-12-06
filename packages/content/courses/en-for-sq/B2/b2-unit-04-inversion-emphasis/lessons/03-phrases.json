@@ -1,0 +1,142 @@
+{
+  "id": "b2-u04-l03-phrases",
+  "unitId": "b2-u04-inversion-emphasis",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje retorike B2 për të bindur publikun",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b2-not-only-but-also",
+      "textEn": "Not only did it save time, but it also cut costs.",
+      "meaningSq": "Jo vetëm që kurseu kohë, por uli edhe shpenzimet.",
+      "register": "formal",
+      "contextSq": "Strukturë e fuqishme për raporte pune dhe ese argumentuese.",
+      "exampleEn": "Not only did the app load faster, but it also used less battery.",
+      "exampleSq": "Jo vetëm që aplikacioni hapej më shpejt, por hante edhe më pak bateri.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-what-strikes-me",
+      "textEn": "What strikes me most is...",
+      "meaningSq": "Ajo që më bën më shumë përshtypje është...",
+      "register": "neutral",
+      "contextSq": "Më e pasur se 'I notice that...'.",
+      "exampleEn": "What strikes me most is how calm everyone stayed.",
+      "exampleSq": "Ajo që më bën më shumë përshtypje është sa të qetë qëndruan të gjithë.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-under-no-circumstances",
+      "textEn": "Under no circumstances should you share your password.",
+      "meaningSq": "Në asnjë rrethanë nuk duhet ta ndash fjalëkalimin.",
+      "register": "formal",
+      "contextSq": "Përmbysje zyrtare sigurie ose rregulloreje.",
+      "exampleEn": "Under no circumstances may guests enter the lab alone.",
+      "exampleSq": "Në asnjë rrethanë vizitorët nuk lejohen të hyjnë vetëm në laborator.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-goes-without-saying",
+      "textEn": "It goes without saying that...",
+      "meaningSq": "Nënkuptohet vetvetiu / S'do mend se...",
+      "register": "neutral",
+      "contextSq": "Për të pohuar diçka krejt të qartë para një argumenti kryesor.",
+      "exampleEn": "It goes without saying that safety always comes first.",
+      "exampleSq": "S'do mend se siguria vjen gjithmonë e para.",
+      "cefr": "B2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2-u04-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua në stil zyrtar 'S'do mend se cilësia ka rëndësi'?",
+      "options": [
+        "It goes without saying that quality matters.",
+        "Under no circumstances does quality matter.",
+        "Rarely did quality matter."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'It goes without saying' = s'ka nevojë as të thuhet / nënkuptohet."
+    },
+    {
+      "id": "b2-u04-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat retorike me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "What strikes me most",
+          "sq": "Ajo që më bën më shumë përshtypje"
+        },
+        {
+          "id": "p2",
+          "en": "Under no circumstances",
+          "sq": "Në asnjë rrethanë"
+        },
+        {
+          "id": "p3",
+          "en": "It goes without saying",
+          "sq": "S'do mend / Nënkuptohet"
+        },
+        {
+          "id": "p4",
+          "en": "Not only..., but also...",
+          "sq": "Jo vetëm..., por edhe..."
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje B2/C1 për të folur dhe shkruar me peshë."
+    },
+    {
+      "id": "b2-u04-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Under no circumstances should confidential client data be uploaded here.",
+      "options": [
+        "Në asnjë rrethanë nuk duhen ngarkuar këtu të dhënat konfidenciale të klientëve.",
+        "Të dhënat mund të ngarkohen çdo të premte.",
+        "Klientët theksuan nevojën për një uebsajt të ri."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Under no circumstances should...' kërkon përmbysje."
+    },
+    {
+      "id": "b2-u04-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "What strikes me is her energy.",
+      "acceptedSq": [
+        "Ajo që më bën përshtypje është energjia e saj.",
+        "Çfarë më çudit pozitivisht është energjia e saj."
+      ],
+      "hintSq": "'What strikes me' = ajo që më bie në sy / më bën përshtypje.",
+      "errorTags": [],
+      "explanationSq": "Strukturë Cleft."
+    },
+    {
+      "id": "b2-u04-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: S'do mend se praktika ndihmon.",
+      "tokens": [
+        "It",
+        "goes",
+        "without",
+        "saying",
+        "that",
+        "practice",
+        "helps."
+      ],
+      "acceptedEn": [
+        "It goes without saying that practice helps."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'It goes without saying that...'"
+    }
+  ]
+}

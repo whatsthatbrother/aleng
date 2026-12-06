@@ -1,0 +1,112 @@
+{
+  "id": "b2-u05-l04-checkpoint",
+  "unitId": "b2-u05-advanced-passive-causative",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Pësorja e avancuar dhe kauzativi (have/get something done)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u05-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "She had translated her diploma yesterday.",
+        "She had her diploma translated yesterday.",
+        "She got translated her diploma yesterday."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Objekti 'her diploma' vjen mes 'had' dhe 'translated'."
+    },
+    {
+      "id": "b2-u05-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe për llogaritjen zyrtare:",
+      "sentenceWithBlank": "Scientists ___ that this glacier has shrunk over two decades.",
+      "accepted": [
+        "estimate",
+        "speculate"
+      ],
+      "options": [
+        "estimate",
+        "renovate",
+        "delegate",
+        "outsource"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Estimate that...' = vlerësojnë se..."
+    },
+    {
+      "id": "b2-u05-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Thuhet se ajo është shumë e drejtë.",
+      "tokens": [
+        "She",
+        "is",
+        "said",
+        "to",
+        "be",
+        "very",
+        "fair."
+      ],
+      "acceptedEn": [
+        "She is said to be very fair."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Is said to be' = thuhet se është."
+    },
+    {
+      "id": "b2-u05-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: E rinovuam kuzhinën (e bënë mjeshtrit).",
+      "acceptedEn": [
+        "We had our kitchen renovated.",
+        "We got our kitchen renovated."
+      ],
+      "hintSq": "Përdor 'We had our kitchen renovated.'",
+      "errorTags": [],
+      "explanationSq": "Kauzativi me 'have + objekt + V3'."
+    },
+    {
+      "id": "b2-u05-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Many startups outsource payroll so founders can focus on product.",
+      "options": [
+        "Shumë startup-e i kontraktojnë pagat jashtë që themeluesit të fokusohen te produkti.",
+        "Themeluesit u shpërngulën jashtë vendit.",
+        "Reputacioni i tyre u dëmtua dje."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Outsource' = kontraktoj jashtë kompanisë."
+    },
+    {
+      "id": "b2-u05-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "I",
+        "need",
+        "to",
+        "get",
+        "my",
+        "eyes",
+        "tested."
+      ],
+      "acceptedEn": [
+        "I need to get my eyes tested."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Get + my eyes + tested'."
+    }
+  ]
+}

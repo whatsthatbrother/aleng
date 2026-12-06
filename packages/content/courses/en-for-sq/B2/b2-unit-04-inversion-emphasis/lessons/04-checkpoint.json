@@ -1,0 +1,110 @@
+{
+  "id": "b2-u04-l04-checkpoint",
+  "unitId": "b2-u04-inversion-emphasis",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Theksimi dhe përmbysja (Inversion & Cleft Sentences)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u04-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "Seldom I have seen such exceptional teamwork.",
+        "Seldom have I seen such exceptional teamwork.",
+        "Seldom did I seen such exceptional teamwork."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Seldom + have + I + seen'."
+    },
+    {
+      "id": "b2-u04-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe për zbulimin e madh:",
+      "sentenceWithBlank": "Clean battery recycling represents a crucial scientific ___.",
+      "accepted": [
+        "breakthrough"
+      ],
+      "options": [
+        "breakthrough",
+        "remarkable",
+        "compelling",
+        "undeniable"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Scientific breakthrough'."
+    },
+    {
+      "id": "b2-u04-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Në asnjë rrethanë nuk do ta pranojmë.",
+      "tokens": [
+        "Under",
+        "no",
+        "circumstances",
+        "will",
+        "we",
+        "accept",
+        "it."
+      ],
+      "acceptedEn": [
+        "Under no circumstances will we accept it."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Under no circumstances + will + we + accept'."
+    },
+    {
+      "id": "b2-u04-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo që na duhet është durimi.",
+      "acceptedEn": [
+        "What we need is patience.",
+        "All we need is patience."
+      ],
+      "hintSq": "Përdor 'What we need is...'",
+      "errorTags": [],
+      "explanationSq": "Cleft sentence me 'What'."
+    },
+    {
+      "id": "b2-u04-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Not only did the mentor encourage us, but she also reviewed every draft.",
+      "options": [
+        "Jo vetëm që mentorja na inkurajoi, por ajo rishikoi edhe çdo draft.",
+        "Mentorja nuk pati kohë të lexonte draftet.",
+        "Argumenti ishte tepër i dobët."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Not only did she...' = jo vetëm që..."
+    },
+    {
+      "id": "b2-u04-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Never",
+        "before",
+        "had",
+        "we",
+        "faced",
+        "that."
+      ],
+      "acceptedEn": [
+        "Never before had we faced that."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Never before + had + kryefjalë + V3'."
+    }
+  ]
+}

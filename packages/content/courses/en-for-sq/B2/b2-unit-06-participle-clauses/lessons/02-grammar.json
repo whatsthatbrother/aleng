@@ -1,0 +1,118 @@
+{
+  "id": "b2-u06-l02-grammar",
+  "unitId": "b2-u06-participle-clauses",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Pjesoret -ing, -ed dhe Having + V3",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-participle-clauses",
+    "slug": "b2-participle-clauses",
+    "titleSq": "Participle Clauses (-ing / -ed / Having done) pa gabim kryefjale",
+    "explanationSq": "1) '-ing' për veprim njëkohësh ose aktiv: 'Walking along the river, I met Arben'. 2) '-ed / V3' për kuptim pësor: 'Located near the port, the hotel offers great views' (= Because it is located...). 3) 'Having + V3' për një veprim që mbaroi MË PARË: 'Having signed the contract, we celebrated'. RREGULL I DETYRUESHËM: Kryefjala pas presjes DUHET të jetë e njëjta që kryen pjesoren!",
+    "albanianContrastSq": "Kujdes kur përkthen 'Duke ecur në rrugë, më ra zilja'! Nëse shkruan 'Walking down the street, my phone rang', në anglisht kjo fjalë për fjalë do të thotë 'Ndërsa telefoni im po ecte në rrugë'! Duhet që kryefjala pas presjes të jetë 'I' ('Walking down the street, I heard my phone ring').",
+    "commonErrors": [
+      {
+        "wrong": "Walking to work, the rain soaked my coat.",
+        "right": "Walking to work, I got caught in the rain.",
+        "noteSq": "Kryefjala pas presjes ('I') duhet të jetë personi që po ecte ('walking'), jo shiu!",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Having finish the exam, she left the room.",
+        "right": "Having finished the exam, she left the room.",
+        "noteSq": "Pas 'Having' vjen gjithmonë pjesorja e tretë V3 ('finished', 'seen', 'written').",
+        "errorTag": "ALB_SPELLING_PRONUNCIATION"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u06-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë ku kryefjala përkon logjikisht me pjesoren (pa 'dangling participle'):",
+      "options": [
+        "Looking out the window, the mountains looked snowy.",
+        "Looking out the window, we saw the snowy mountains.",
+        "Having look out the window, we saw snow."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'Looking out', kryefjala duhet të jetë 'we' (jo malet që s'kanë sy!)."
+    },
+    {
+      "id": "b2-u06-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pjesoren pësore ('E vendosur në qendër...'):",
+      "sentenceWithBlank": "___ in central Shkodra, the museum attracts thousands of visitors.",
+      "accepted": [
+        "Located",
+        "Situated"
+      ],
+      "options": [
+        "Located",
+        "Locating",
+        "Locate",
+        "Has located"
+      ],
+      "errorTags": [],
+      "explanationSq": "Sepse muzeu 'ndodhet / është vendosur' (kuptim pësor) -> 'Located'."
+    },
+    {
+      "id": "b2-u06-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Pasi lexoi kontratën, ajo firmosi.",
+      "tokens": [
+        "Having",
+        "read",
+        "the",
+        "contract,",
+        "she",
+        "signed."
+      ],
+      "acceptedEn": [
+        "Having read the contract, she signed."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Having read' = pasi kishte lexuar."
+    },
+    {
+      "id": "b2-u06-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Encouraged",
+        "by",
+        "her",
+        "teacher,",
+        "she",
+        "applied."
+      ],
+      "acceptedEn": [
+        "Encouraged by her teacher, she applied."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pjesorja '-ed' tregon shkakun pësor."
+    },
+    {
+      "id": "b2-u06-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Pasi mbaroi punën, ai shkoi në shtëpi. (përdor 'Having')",
+      "acceptedEn": [
+        "Having finished work, he went home.",
+        "Having finished his work, he went home."
+      ],
+      "hintSq": "'Having finished...' + 'he went home.'",
+      "errorTags": [],
+      "explanationSq": "'Having + V3' tregon radhën e qartë të veprimeve."
+    }
+  ]
+}

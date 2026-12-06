@@ -1,0 +1,122 @@
+{
+  "id": "b2-u05-l02-grammar",
+  "unitId": "b2-u05-advanced-passive-causative",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Have/Get something done & Raportimi jopersonal",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-causative-reporting-passive",
+    "slug": "b2-causative-reporting-passive",
+    "titleSq": "Kauzativi ('have/get + objekt + V3') & 'It is said / believed that...'",
+    "explanationSq": "1) Kur shërbimin ta bën një profesionist (berberi, mekaniku, fotografi): 'I had my hair cut' / 'She got her laptop repaired' (JO 'I cut my hair', që duket sikur e preve vetë me gërshërë!). Rendi është: 'have/get + OBJEKTI + V3'. 2) Raportim gazetarie: 'It is believed that the bridge is safe' ose 'The bridge is believed to be safe'.",
+    "albanianContrastSq": "Në shqip themi lirisht 'Preva flokët' ose 'Rregullova makinën' edhe kur shkuam te mekaniku! Në anglisht, 'I repaired my car' do të thotë që more vetë çelësat e punove nën makinë; po e bëri mekaniku, thuhet 'I had my car repaired'! Kujdes edhe rendin: objekti ('my hair') vjen PARA V3 ('cut').",
+    "commonErrors": [
+      {
+        "wrong": "I had cut my hair before the wedding.",
+        "right": "I had my hair cut before the wedding.",
+        "noteSq": "Te kauzativi, objekti ('my hair') hyn gjithmonë MES 'had' dhe foljes V3 ('cut').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Is believed that prices will stay stable.",
+        "right": "It is believed that prices will stay stable.",
+        "noteSq": "Mos e lë kryefjalën jopersonale 'It' jashtë ('It is believed...').",
+        "errorTag": "ALB_SUBJECT_DROP"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u05-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Shkove te dentisti për të kontrolluar dhëmbët. Si e thua saktë në anglisht?",
+      "options": [
+        "I had checked my teeth yesterday.",
+        "I had my teeth checked yesterday.",
+        "I checked my teeth myself at the dentist."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Have + my teeth + checked' (kauzativi)."
+    },
+    {
+      "id": "b2-u05-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso raportimin e avancuar me 'said':",
+      "sentenceWithBlank": "That medieval castle is ___ to be over seven hundred years old.",
+      "accepted": [
+        "said",
+        "believed",
+        "thought",
+        "estimated"
+      ],
+      "options": [
+        "said",
+        "say",
+        "saying",
+        "says"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Is said to be' = thuhet se është."
+    },
+    {
+      "id": "b2-u05-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Po e lyejmë (po paguajmë të na lyejnë) zyrën.",
+      "tokens": [
+        "We",
+        "are",
+        "having",
+        "our",
+        "office",
+        "painted."
+      ],
+      "acceptedEn": [
+        "We are having our office painted."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Are having + our office + painted'."
+    },
+    {
+      "id": "b2-u05-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "It",
+        "is",
+        "widely",
+        "believed",
+        "that",
+        "sleep",
+        "helps."
+      ],
+      "acceptedEn": [
+        "It is widely believed that sleep helps."
+      ],
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Raportim akademik me 'widely believed'."
+    },
+    {
+      "id": "b2-u05-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: E çova orën për t'u rregulluar. (përdor 'got')",
+      "acceptedEn": [
+        "I got my watch repaired.",
+        "I got my watch fixed."
+      ],
+      "hintSq": "Përdor 'got + my watch + fixed/repaired'.",
+      "errorTags": [],
+      "explanationSq": "'Get something fixed' përdoret shpesh në të folur."
+    }
+  ]
+}

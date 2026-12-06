@@ -1,0 +1,119 @@
+{
+  "id": "b2-u02-l02-grammar",
+  "unitId": "b2-u02-past-modals",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Must have / Can't have / Should have + V3",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-past-modals",
+    "slug": "b2-past-modals",
+    "titleSq": "Supozimet dhe kritikat për të shkuarën (modal + have + V3)",
+    "explanationSq": "1) 'must have + V3': jam gati i sigurt që ndodhi ('The street is wet—it must have rained'). 2) 'can't / couldn't have + V3': e pamundur të ketë ndodhur ('He can't have forgotten—I reminded him twice!'). 3) 'might / could have + V3': ndoshta ndodhi. 4) 'should have + V3': do të duhej ta kishe bërë, por nuk e bëre ('You should have called earlier').",
+    "albanianContrastSq": "Ashtu si te B1, gabimi nr. 1 është përdorimi i 'mustn't have' kur thua 's'ka mundësi të ketë ndodhur': përdor GJITHMONË 'can't have + V3'! Gjithashtu, mos thuaj 'He must left' — pas 'must/should/can't' për të shkuarën vjen patjetër 'HAVE + V3' ('He must HAVE left').",
+    "commonErrors": [
+      {
+        "wrong": "She mustn't have seen my email—she never ignores messages.",
+        "right": "She can't have seen my email—she never ignores messages.",
+        "noteSq": "Për pamundësi logjike në të shkuarën përdoret 'can't have + V3', kurrë 'mustn't have'.",
+        "errorTag": "ALB_FALSE_FRIEND"
+      },
+      {
+        "wrong": "You should verify the file before sending it yesterday.",
+        "right": "You should have verified the file before sending it yesterday.",
+        "noteSq": "Kur qorton/këshillon për një gabim TË DJESHËM, duhet 'should have + V3'.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u02-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "He mustn't have finished a 50-page report in ten minutes!",
+        "He can't have finished a 50-page report in ten minutes!",
+        "He can't finished a 50-page report in ten minutes!"
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "Pamundësi e së shkuarës: 'can't have + V3'."
+    },
+    {
+      "id": "b2-u02-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso këshillën për të shkuarën ('duhej të më kishe telefonuar'):",
+      "sentenceWithBlank": "You ___ have told me the flight had been moved!",
+      "accepted": [
+        "should"
+      ],
+      "options": [
+        "should",
+        "can't",
+        "mustn't",
+        "wouldn't"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Should have + V3' = duhej të kishe bërë diçka."
+    },
+    {
+      "id": "b2-u02-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ata me siguri e kanë lënë dritën ndezur.",
+      "tokens": [
+        "They",
+        "must",
+        "have",
+        "left",
+        "the",
+        "light",
+        "on."
+      ],
+      "acceptedEn": [
+        "They must have left the light on."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Must have left' = sigurisht e kanë lënë."
+    },
+    {
+      "id": "b2-u02-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "might",
+        "have",
+        "taken",
+        "an",
+        "earlier",
+        "bus."
+      ],
+      "acceptedEn": [
+        "She might have taken an earlier bus."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Might have + V3' = ndoshta ka marrë."
+    },
+    {
+      "id": "b2-u02-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk duhej ta kisha blerë këtë.",
+      "acceptedEn": [
+        "I shouldn't have bought this.",
+        "I should not have bought this."
+      ],
+      "hintSq": "Përdor 'shouldn't have + bought'.",
+      "errorTags": [],
+      "explanationSq": "Pendim klasik me 'shouldn't have + V3'."
+    }
+  ]
+}

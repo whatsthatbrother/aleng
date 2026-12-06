@@ -1,0 +1,111 @@
+{
+  "id": "b2-u01-l04-checkpoint",
+  "unitId": "b2-u01-mixed-conditionals",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Kushtoret e përziera (Mixed Conditionals)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u01-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "If we had saved more last year, we would afford this flat now.",
+        "If we saved more last year, we would have afforded this flat now.",
+        "If we would have saved more last year, we would afford it."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Had saved' (e shkuar) -> 'would afford now' (e tashme)."
+    },
+    {
+      "id": "b2-u01-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me fjalën kyçe për 'pikë kthese':",
+      "sentenceWithBlank": "Joining that design bootcamp was a real turning ___ for me.",
+      "accepted": [
+        "point"
+      ],
+      "options": [
+        "point",
+        "prospect",
+        "consequence",
+        "hesitate"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Turning point' = pikë kthese."
+    },
+    {
+      "id": "b2-u01-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë me përmbysje formale: Po ta kisha ditur, s'do të hezitoja.",
+      "tokens": [
+        "Had",
+        "I",
+        "known,",
+        "I",
+        "wouldn't",
+        "have",
+        "hesitated."
+      ],
+      "acceptedEn": [
+        "Had I known, I wouldn't have hesitated."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Had I known' zëvendëson 'If I had known'."
+    },
+    {
+      "id": "b2-u01-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Mos hezito të na kontaktosh.",
+      "acceptedEn": [
+        "Do not hesitate to contact us.",
+        "Don't hesitate to contact us.",
+        "Don't hesitate to reach out to us."
+      ],
+      "hintSq": "Përdor 'Don't hesitate to...'",
+      "errorTags": [],
+      "explanationSq": "Shumë e rëndësishme në komunikimin zyrtar."
+    },
+    {
+      "id": "b2-u01-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Every bold decision brings consequences, yet hesitation costs even more.",
+      "options": [
+        "Çdo vendim i guximshëm sjell pasoja, por hezitimi kushton edhe më shumë.",
+        "Askush nuk duhet të shpërngulet jashtë vendit.",
+        "Nuk ka asnjë perspektivë në këtë fushë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Hesitation costs even more' = hezitimi kushton edhe më tepër."
+    },
+    {
+      "id": "b2-u01-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Missing",
+        "that",
+        "flight",
+        "was",
+        "a",
+        "blessing."
+      ],
+      "acceptedEn": [
+        "Missing that flight was a blessing."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pjesorja si kryefjalë ('Missing that flight')."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "b2-u03-l04-checkpoint",
+  "unitId": "b2-u03-future-perfect-continuous",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: E ardhmja e kryer dhe e vazhduar (Future Perfect & Continuous)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u03-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "Until Monday, we will have tested every feature.",
+        "By Monday, we will have tested every feature.",
+        "By Monday, we will tested every feature."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'By Monday + will have tested'."
+    },
+    {
+      "id": "b2-u03-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë për zgjerimin:",
+      "sentenceWithBlank": "Next year, the tech hub will ___ into two regional offices.",
+      "accepted": [
+        "expand"
+      ],
+      "options": [
+        "expand",
+        "accomplish",
+        "forecast",
+        "overlook"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Expand into' = zgjerohem në..."
+    },
+    {
+      "id": "b2-u03-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Deri nesër, ata do ta kenë dorëzuar raportin.",
+      "tokens": [
+        "By",
+        "tomorrow,",
+        "they",
+        "will",
+        "have",
+        "delivered",
+        "it."
+      ],
+      "acceptedEn": [
+        "By tomorrow, they will have delivered it."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Future Perfect."
+    },
+    {
+      "id": "b2-u03-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Është thjesht çështje kohe.",
+      "acceptedEn": [
+        "It is only a matter of time.",
+        "It's only a matter of time.",
+        "It's just a matter of time."
+      ],
+      "hintSq": "Mos harro 'It is' dhe nyjën 'a'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'A matter of time'."
+    },
+    {
+      "id": "b2-u03-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "By next autumn, Elena will have been teaching here for a decade.",
+      "options": [
+        "Deri vjeshtën tjetër, Elena do të bëjë dhjetë vjet që jep mësim këtu.",
+        "Elena sapo ka filluar këtë semestër.",
+        "Parashikimi thotë se kursi mbyllet."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Future Perfect Continuous ('will have been teaching')."
+    },
+    {
+      "id": "b2-u03-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "We",
+        "will",
+        "be",
+        "working",
+        "from",
+        "Tirana."
+      ],
+      "acceptedEn": [
+        "We will be working from Tirana."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Future Continuous."
+    }
+  ]
+}

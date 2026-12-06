@@ -1,0 +1,125 @@
+{
+  "id": "b2-u03-l02-grammar",
+  "unitId": "b2-u03-future-perfect-continuous",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Will be + -ing vs Will have + V3",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-future-perfect-continuous",
+    "slug": "b2-future-perfect-continuous",
+    "titleSq": "Future Continuous & Future Perfect ('by the time / by 2030')",
+    "explanationSq": "1) Future Continuous ('will be + -ing'): veprim që do të jetë NË ZHVILLIM në një orë fikse të së ardhmes ('This time tomorrow, I'll be flying to Rome'). 2) Future Perfect ('will have + V3'): veprim që do të ketë PËRFUNDUAR tashmë PARA një pike të ardhshme ('By 6 PM, I will have finished the essay'). 3) 'will have been + -ing' tregon sa gjatë ('By July, I'll have been living here for five years').",
+    "albanianContrastSq": "Kujdes parafjalën e afatit! Shqipja thotë 'DERI të premten do ta kem mbaruar', dhe nxënësit shpesh shkruajnë 'UNTIL Friday I will have finished'. Gabim! Kur thua që një rezultat përfundon një herë e mirë brenda afatit, përdoret 'BY Friday' (jo 'until', sepse 'until' tregon vazhdimësi pa ndërprerje!).",
+    "commonErrors": [
+      {
+        "wrong": "Until next Monday, I will have sent all invitations.",
+        "right": "By next Monday, I will have sent all invitations.",
+        "noteSq": "Për afate përfundimi me Future Perfect përdoret 'by' ('by Monday', 'by 5 PM'), jo 'until'.",
+        "errorTag": "ALB_PREPOSITION"
+      },
+      {
+        "wrong": "At 9 AM tomorrow, I will fly over the Alps.",
+        "right": "At 9 AM tomorrow, I will be flying over the Alps.",
+        "noteSq": "Kur përshkruan një skenë në mes të veprimit në një orë të saktë të ardhshme, përdor 'will be + -ing'.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u03-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë (kujdes parafjalën e afatit 'by' vs 'until'):",
+      "options": [
+        "Until next June, my sister will have graduated.",
+        "By next June, my sister will have graduated.",
+        "By next June, my sister will graduated."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'By + afat + will have + V3'."
+    },
+    {
+      "id": "b2-u03-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso kohën në zhvillim nesër në këtë orë:",
+      "sentenceWithBlank": "This time tomorrow, we will be ___ across the Adriatic.",
+      "accepted": [
+        "sailing",
+        "flying",
+        "traveling"
+      ],
+      "options": [
+        "flying",
+        "flew",
+        "have flown",
+        "fly"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Will be flying' tregon procesin në zhvillim."
+    },
+    {
+      "id": "b2-u03-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Deri në orën gjashtë, do ta kemi përfunduar takimin.",
+      "tokens": [
+        "By",
+        "six,",
+        "we",
+        "will",
+        "have",
+        "finished",
+        "the",
+        "meeting."
+      ],
+      "acceptedEn": [
+        "By six, we will have finished the meeting."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'By six, ... will have finished'."
+    },
+    {
+      "id": "b2-u03-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "In",
+        "May,",
+        "I'll",
+        "have",
+        "lived",
+        "here",
+        "ten",
+        "years."
+      ],
+      "acceptedEn": [
+        "In May, I'll have lived here ten years."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Future Perfect për jubile kohe."
+    },
+    {
+      "id": "b2-u03-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nesër në orën tetë, unë do të jem duke studiuar.",
+      "acceptedEn": [
+        "Tomorrow at eight, I will be studying.",
+        "At eight tomorrow, I will be studying.",
+        "Tomorrow at eight, I'll be studying."
+      ],
+      "hintSq": "Përdor 'will be studying'.",
+      "errorTags": [],
+      "explanationSq": "Future Continuous."
+    }
+  ]
+}

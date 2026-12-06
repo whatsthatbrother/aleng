@@ -1,0 +1,122 @@
+{
+  "id": "b2-u04-l02-grammar",
+  "unitId": "b2-u04-inversion-emphasis",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Përmbysja (Not only / Never / Rarely + ndihmëse) & Cleft",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-b2-inversion-cleft",
+    "slug": "b2-inversion-cleft",
+    "titleSq": "Inversion pas shprehjeve negative & Cleft Sentences (What ... is)",
+    "explanationSq": "1) Kur një fjali nis me shprehje negative/kufizuese ('Never', 'Rarely', 'Seldom', 'Not only', 'Under no circumstances'), folja ndihmëse del PARA kryefjalës si në pyetje: 'Never HAVE I seen...', 'Rarely DO we meet...', 'Not only DID she solve it, but she also explained it.' 2) Cleft sentence me 'What': 'What I need is rest' (= I need rest, por me theks!).",
+    "albanianContrastSq": "Shqipja thotë 'Kurrë nuk kam parë...' me rend normal, ndaj nxënësit shkruajnë 'Never I have seen' ose 'Not only she helped'. Kujto rregullin e artë të B2: sapo vë 'Never / Rarely / Not only' në krye të fjalisë, duhet patjetër përmbysja me 'have/did/is/can' PARA kryefjalës ('Never HAVE I', 'Not only DID she') — dhe MOS shto 'not' të dytë!",
+    "commonErrors": [
+      {
+        "wrong": "Never I have heard such a clear explanation.",
+        "right": "Never have I heard such a clear explanation.",
+        "noteSq": "Kur 'Never' nis fjalinë, ndihmësja ('have') kalon para kryefjalës ('I').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Not only he finished early, but also helped everyone.",
+        "right": "Not only did he finish early, but he also helped everyone.",
+        "noteSq": "Pas 'Not only' në krye duhet 'did + kryefjalë + folje bazë'.",
+        "errorTag": "ALB_DO_SUPPORT"
+      }
+    ],
+    "cefr": "B2"
+  },
+  "exercises": [
+    {
+      "id": "b2-u04-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh përmbysjen 100% të saktë:",
+      "options": [
+        "Rarely we see such dedication nowadays.",
+        "Rarely do we see such dedication nowadays.",
+        "Rarely do we don't see such dedication."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_DOUBLE_NEGATION"
+      ],
+      "explanationSq": "'Rarely + do + kryefjalë + folje bazë'."
+    },
+    {
+      "id": "b2-u04-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen ndihmëse para 'she':",
+      "sentenceWithBlank": "Not only ___ she speak three languages, but she also codes.",
+      "accepted": [
+        "does"
+      ],
+      "options": [
+        "does",
+        "is",
+        "has",
+        "do"
+      ],
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Veta e tretë njëjës ('she speak') kërkon 'does'."
+    },
+    {
+      "id": "b2-u04-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Kurrë nuk kam provuar byrek më të shijshëm.",
+      "tokens": [
+        "Never",
+        "have",
+        "I",
+        "tasted",
+        "better",
+        "byrek."
+      ],
+      "acceptedEn": [
+        "Never have I tasted better byrek."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Never + have + I + V3'."
+    },
+    {
+      "id": "b2-u04-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë (Cleft Sentence):",
+      "tokens": [
+        "What",
+        "we",
+        "need",
+        "now",
+        "is",
+        "clarity."
+      ],
+      "acceptedEn": [
+        "What we need now is clarity."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'What + fjali + is + emër'."
+    },
+    {
+      "id": "b2-u04-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo që ka rëndësi është cilësia.",
+      "acceptedEn": [
+        "What matters is quality.",
+        "What really matters is quality.",
+        "What is important is quality."
+      ],
+      "hintSq": "Përdor 'What matters is...'",
+      "errorTags": [],
+      "explanationSq": "Cleft sentence e thjeshtë por shumë elegante."
+    }
+  ]
+}

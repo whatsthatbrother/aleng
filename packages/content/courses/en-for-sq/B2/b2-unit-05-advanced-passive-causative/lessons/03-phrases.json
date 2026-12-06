@@ -1,0 +1,142 @@
+{
+  "id": "b2-u05-l03-phrases",
+  "unitId": "b2-u05-advanced-passive-causative",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza shërbimi dhe lajmesh B2",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b2-widely-believed",
+      "textEn": "It is widely believed that...",
+      "meaningSq": "Besohet gjerësisht se...",
+      "register": "formal",
+      "contextSq": "Shprehje e shpeshtë në ese B2/IELTS dhe artikuj gazetash.",
+      "exampleEn": "It is widely believed that early reading builds empathy.",
+      "exampleSq": "Besohet gjerësisht se leximi i hershëm ndërton empati.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-get-it-sorted",
+      "textEn": "Let's get it sorted right away.",
+      "meaningSq": "Le ta rregullojmë/zgjidhim menjëherë.",
+      "register": "informal",
+      "contextSq": "Shprehje praktike kur merr përsipër të sistemosh një problem.",
+      "exampleEn": "If the printer jammed again, I'll call support and get it sorted.",
+      "exampleSq": "Nëse printeri ngeci prapë, thërras mbështetjen dhe e rregullojmë.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-up-and-running",
+      "textEn": "The new system is up and running.",
+      "meaningSq": "Sistemi i ri është gati dhe po punon normalisht.",
+      "register": "neutral",
+      "contextSq": "Pas instalimit, riparimit ose hapjes së një shërbimi.",
+      "exampleEn": "We had the server upgraded, and now everything is up and running.",
+      "exampleSq": "Përditësuam serverin dhe tani gjithçka punon normalisht.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-behind-the-scenes",
+      "textEn": "Behind the scenes, dozens of people helped.",
+      "meaningSq": "Prapa kuintave / Në prapaskenë, ndihmuan dhjetëra vetë.",
+      "register": "neutral",
+      "contextSq": "Kur flet për punën e padukshme pas një ngjarjeje.",
+      "exampleEn": "Preparing the festival took months of planning behind the scenes.",
+      "exampleSq": "Përgatitja e festivalit mori muaj planifikimi prapa kuintave.",
+      "cefr": "B2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2-u05-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Tekniku mbaroi rregullimin e uebsajtit dhe çdo gjë punon. Çfarë i shkruan ekipit?",
+      "options": [
+        "The site is up and running!",
+        "Behind the scenes, it broke.",
+        "It goes without saying."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Up and running' = aktiv e funksional."
+    },
+    {
+      "id": "b2-u05-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Widely believed",
+          "sq": "Besohet gjerësisht"
+        },
+        {
+          "id": "p2",
+          "en": "Get it sorted",
+          "sq": "Zgjidhe / Rregulloje"
+        },
+        {
+          "id": "p3",
+          "en": "Up and running",
+          "sq": "Në punë e sipër / Funksional"
+        },
+        {
+          "id": "p4",
+          "en": "Behind the scenes",
+          "sq": "Prapa kuintave"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje B2 për punë e media."
+    },
+    {
+      "id": "b2-u05-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "We'll get your internet connection sorted before tomorrow morning.",
+      "options": [
+        "Do ta zgjidhim lidhjen tënde të internetit para nesër në mëngjes.",
+        "Internetin duhet ta lidhësh vetë.",
+        "Sistemi është mbyllur prapa kuintave."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Get + objekt + sorted' = e sistemuar/zgjidhur."
+    },
+    {
+      "id": "b2-u05-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Everything is up and running now.",
+      "acceptedSq": [
+        "Gjithçka është funksionale tani.",
+        "Gjithçka po punon normalisht tani.",
+        "Gjithçka është gati e po punon tani."
+      ],
+      "hintSq": "'Up and running' = në punë e funksional.",
+      "errorTags": [],
+      "explanationSq": "Shprehje shumë praktike në zyrë."
+    },
+    {
+      "id": "b2-u05-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Do ta rregullojmë (zgjidhim) sot.",
+      "tokens": [
+        "We",
+        "will",
+        "get",
+        "it",
+        "sorted",
+        "today."
+      ],
+      "acceptedEn": [
+        "We will get it sorted today."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Get it sorted'."
+    }
+  ]
+}

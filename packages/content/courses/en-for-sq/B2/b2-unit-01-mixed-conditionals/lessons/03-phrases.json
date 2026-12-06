@@ -1,0 +1,143 @@
+{
+  "id": "b2-u01-l03-phrases",
+  "unitId": "b2-u01-mixed-conditionals",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Idioma B2 për vendime e kthesa jetësore",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b2-for-better-or-worse",
+      "textEn": "For better or worse, we made our choice.",
+      "meaningSq": "Për mirë a për keq, e bëmë zgjedhjen tonë.",
+      "register": "neutral",
+      "contextSq": "Shprehje e pjekur kur pranon një vendim të madh me gjithë pasojat.",
+      "exampleEn": "For better or worse, I resigned and started freelancing.",
+      "exampleSq": "Për mirë a për keq, dhashë dorëheqjen dhe nisa punën e pavarur.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-no-going-back",
+      "textEn": "Once you sign, there is no going back.",
+      "meaningSq": "Pasi të firmosësh, nuk ka më kthim pas.",
+      "register": "neutral",
+      "contextSq": "Përdoret kur një vendim është përfundimtar.",
+      "exampleEn": "After we sold our flat, there was no going back.",
+      "exampleSq": "Pasi shitëm apartamentin, s'kishte më kthim pas.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-had-it-not-been",
+      "textEn": "Had it not been for your advice...",
+      "meaningSq": "Po mos të kishte qenë për këshillën tënde...",
+      "register": "formal",
+      "contextSq": "Strukturë elegante B2/C1 për mirënjohje ose shkak-pasojë.",
+      "exampleEn": "Had it not been for her guidance, I wouldn't work here today.",
+      "exampleSq": "Po mos të kishte qenë udhëzimi i saj, nuk do të punoja këtu sot.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-blessing-in-disguise",
+      "textEn": "That rejection was a blessing in disguise.",
+      "meaningSq": "Ai refuzim ishte një e mirë e maskuar (doli për mirë).",
+      "register": "informal",
+      "contextSq": "Idiomë shumë e famshme për diçka që dukej e keqe në fillim, por solli fat.",
+      "exampleEn": "Losing that seasonal gig was a blessing in disguise.",
+      "exampleSq": "Humbja e asaj pune sezonale doli një e mirë e maskuar.",
+      "cefr": "B2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2-u01-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Nuk e fitove një vend pune, por falë saj gjete diçka dyfish më të mirë. Si e thua?",
+      "options": [
+        "It was a blessing in disguise.",
+        "There is no going back.",
+        "For better or worse, I forgot."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'A blessing in disguise' = një e mirë që fshihej pas një zhgënjimi."
+    },
+    {
+      "id": "b2-u01-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat B2 me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "For better or worse",
+          "sq": "Për mirë a për keq"
+        },
+        {
+          "id": "p2",
+          "en": "There is no going back",
+          "sq": "Nuk ka kthim pas"
+        },
+        {
+          "id": "p3",
+          "en": "Had it not been for...",
+          "sq": "Po mos të kishte qenë për..."
+        },
+        {
+          "id": "p4",
+          "en": "A blessing in disguise",
+          "sq": "Një e mirë e maskuar"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje shumë natyrale për ese dhe biseda të avancuara."
+    },
+    {
+      "id": "b2-u01-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Had it not been for that scholarship, she wouldn't live in Vienna today.",
+      "options": [
+        "Po mos të kishte qenë për atë bursë, ajo nuk do të jetonte në Vjenë sot.",
+        "Ajo refuzoi të aplikonte për bursë.",
+        "Nuk ka asnjë pasojë nga vendimi i saj."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Had it not been for' = 'If it hadn't been for'."
+    },
+    {
+      "id": "b2-u01-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "There is no going back now.",
+      "acceptedSq": [
+        "Nuk ka më kthim pas tani.",
+        "Tani nuk ka më kthim pas.",
+        "S'ka kthim prapa tani."
+      ],
+      "hintSq": "'Going back' = kthim prapa.",
+      "errorTags": [],
+      "explanationSq": "Shprehje e shpeshtë pas vendimeve të prera."
+    },
+    {
+      "id": "b2-u01-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Për mirë a për keq, po shpërngulemi.",
+      "tokens": [
+        "For",
+        "better",
+        "or",
+        "worse,",
+        "we",
+        "are",
+        "relocating."
+      ],
+      "acceptedEn": [
+        "For better or worse, we are relocating."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'For better or worse' hap fjalinë."
+    }
+  ]
+}

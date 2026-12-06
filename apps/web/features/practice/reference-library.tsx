@@ -34,7 +34,7 @@ import { cn } from "@/lib/utils";
 
 type LibraryTab = "vocab" | "phrases" | "grammar" | "false_friends";
 type RegisterFilter = "all" | "informal" | "neutral" | "slang" | "formal";
-type CefrFilter = "all" | "A1" | "A2" | "B1";
+type CefrFilter = "all" | "A1" | "A2" | "B1" | "B2";
 
 interface ReferenceLibraryProps {
   vocabItems: VocabItem[];
@@ -163,7 +163,7 @@ export function ReferenceLibrary({
         </h1>
         <p className="text-sm text-muted-foreground">
           Kërko fjalë, fraza të përditshme, rregulla gramatike dhe miqtë e rremë
-          shqip–anglisht (A1–B1).
+          shqip–anglisht (A1–B2).
         </p>
       </div>
 
@@ -187,6 +187,7 @@ export function ReferenceLibrary({
               ["A1", "A1"],
               ["A2", "A2"],
               ["B1", "B1"],
+              ["B2", "B2"],
             ] as const
           ).map(([val, label]) => (
             <button
@@ -196,11 +197,13 @@ export function ReferenceLibrary({
               className={cn(
                 "rounded-lg border px-2.5 py-1 text-xs font-bold transition-colors",
                 cefrFilter === val
-                  ? val === "B1"
-                    ? "border-violet-500 bg-violet-500/15 text-violet-800 dark:text-violet-300"
-                    : val === "A2"
-                      ? "border-sky-500 bg-sky-500/15 text-sky-800 dark:text-sky-300"
-                      : "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
+                  ? val === "B2"
+                    ? "border-amber-500 bg-amber-500/15 text-amber-800 dark:text-amber-300"
+                    : val === "B1"
+                      ? "border-violet-500 bg-violet-500/15 text-violet-800 dark:text-violet-300"
+                      : val === "A2"
+                        ? "border-sky-500 bg-sky-500/15 text-sky-800 dark:text-sky-300"
+                        : "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
                   : "border-border text-muted-foreground hover:text-foreground"
               )}
             >

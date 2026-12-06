@@ -1,0 +1,109 @@
+{
+  "id": "b2-u06-l04-checkpoint",
+  "unitId": "b2-u06-participle-clauses",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Fjalitë me pjesore (Participle Clauses)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u06-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "Written in plain English, the contract confused nobody.",
+        "Writing in plain English, the contract was easy.",
+        "Having write the contract, she smiled."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Written in plain English' përputhet me kryefjalën pësore 'the contract'."
+    },
+    {
+      "id": "b2-u06-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë me lidhëzen formale të zbatimit:",
+      "sentenceWithBlank": "___ next month, the new criteria should improve fairness.",
+      "accepted": [
+        "Implemented"
+      ],
+      "options": [
+        "Implemented",
+        "Implementing",
+        "Implement",
+        "To implement"
+      ],
+      "errorTags": [],
+      "explanationSq": "Kuptim pësor ('Kur të zbatohet muajin tjetër...')."
+    },
+    {
+      "id": "b2-u06-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Pasi përmblodhi raportin, ai doli.",
+      "tokens": [
+        "Having",
+        "summarized",
+        "the",
+        "report,",
+        "he",
+        "left."
+      ],
+      "acceptedEn": [
+        "Having summarized the report, he left."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Having + V3'."
+    },
+    {
+      "id": "b2-u06-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Duke u ndjerë i lodhur, ai bëri një pushim.",
+      "acceptedEn": [
+        "Feeling tired, he took a break.",
+        "Feeling tired, he had a break."
+      ],
+      "hintSq": "Përdor 'Feeling tired, he...'",
+      "errorTags": [],
+      "explanationSq": "Pjesore me '-ing' + kryefjala 'he'."
+    },
+    {
+      "id": "b2-u06-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Having evaluated every option, the team implemented the simplest solution.",
+      "options": [
+        "Pasi vlerësoi çdo opsion, ekipi zbatoi zgjidhjen më të thjeshtë.",
+        "Ekipi nuk i përmblodhi rezultatet.",
+        "Kriteret ishin tepër të paqarta."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Having evaluated... implemented'."
+    },
+    {
+      "id": "b2-u06-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "His",
+        "essay",
+        "is",
+        "coherent",
+        "and",
+        "concise."
+      ],
+      "acceptedEn": [
+        "His essay is coherent and concise."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Mbiemra kyç të shkrimit B2."
+    }
+  ]
+}

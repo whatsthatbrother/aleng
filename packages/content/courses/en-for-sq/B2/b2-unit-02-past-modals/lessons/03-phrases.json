@@ -1,0 +1,140 @@
+{
+  "id": "b2-u02-l03-phrases",
+  "unitId": "b2-u02-past-modals",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Fraza analitike dhe reagime të mençura",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-b2-should-have-known",
+      "textEn": "I should have known better.",
+      "meaningSq": "Duhej ta kisha kuptuar / Duhej të isha treguar më i zgjuar.",
+      "register": "neutral",
+      "contextSq": "Shprehje e sinqertë vetëkritike pas një gabimi që duhej ta parashikoje.",
+      "exampleEn": "Trusting an unverified link—I should have known better!",
+      "exampleSq": "T'i besoja një linku të paverifikuar — duhej ta dija më mirë!",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-jump-to-conclusions",
+      "textEn": "Let's not jump to conclusions.",
+      "meaningSq": "Le të mos nxjerrim përfundime të nxituara.",
+      "register": "neutral",
+      "contextSq": "Shumë e dobishme në takime dhe debate kur mungojnë provat e plota.",
+      "exampleEn": "We haven't heard her side yet, so let's not jump to conclusions.",
+      "exampleSq": "Nuk kemi dëgjuar ende versionin e saj, ndaj mos nxitojmë me përfundimet.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-benefit-of-the-doubt",
+      "textEn": "Give him the benefit of the doubt.",
+      "meaningSq": "Besoja fjalën për momentin / Ji mirëkuptues derisa të vërtetohet.",
+      "register": "neutral",
+      "contextSq": "Idiomë elegante kur zgjedh të mos dyshosh keq te dikush.",
+      "exampleEn": "He might have got stuck in traffic—give him the benefit of the doubt.",
+      "exampleSq": "Ndoshta ka ngecur në trafik — jepi besim për momentin.",
+      "cefr": "B2"
+    },
+    {
+      "id": "ph-b2-turns-out-b2",
+      "textEn": "As it turns out...",
+      "meaningSq": "Siç po del / Siç rezulton...",
+      "register": "neutral",
+      "contextSq": "Hapje B2 kur tregon një të vërtetë të papritur që sqaron misterin.",
+      "exampleEn": "As it turns out, the email had landed in the spam folder.",
+      "exampleSq": "Siç doli më pas, emaili kishte rënë te dosja spam.",
+      "cefr": "B2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2-u02-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Kolegët po fajësojnë një furnitor pa pasur ende prova. Çfarë u thua me maturi?",
+      "options": [
+        "Let's not jump to conclusions.",
+        "There is no going back.",
+        "It's only a matter of time."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Jump to conclusions' = nxjerr përfundime para kohe."
+    },
+    {
+      "id": "b2-u02-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat B2 me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "I should have known better",
+          "sq": "Duhej të tregohesha më mendjemprehtë"
+        },
+        {
+          "id": "p2",
+          "en": "Jump to conclusions",
+          "sq": "Nxjerr përfundime të nxituara"
+        },
+        {
+          "id": "p3",
+          "en": "Benefit of the doubt",
+          "sq": "Mirëkuptim derisa të ketë prova"
+        },
+        {
+          "id": "p4",
+          "en": "As it turns out",
+          "sq": "Siç rezulton / Siç doli"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje shumë të vlerësuara në nivelet B2–C1."
+    },
+    {
+      "id": "b2-u02-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "As it turns out, the report had already been verified yesterday.",
+      "options": [
+        "Siç rezulton, raporti ishte verifikuar tashmë dje.",
+        "Raporti nuk ka asnjë provë.",
+        "Ata duhej të kishin pyetur më parë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'As it turns out' + Past Perfect Passive."
+    },
+    {
+      "id": "b2-u02-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Don't jump to conclusions.",
+      "acceptedSq": [
+        "Mos nxirr përfundime të nxituara.",
+        "Mos nxito me përfundimet."
+      ],
+      "hintSq": "'Jump to conclusions' = nxjerr përfundime shpejt pa prova.",
+      "errorTags": [],
+      "explanationSq": "Idiomë bazë e analizës kritike."
+    },
+    {
+      "id": "b2-u02-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Duhej ta kisha ditur më mirë.",
+      "tokens": [
+        "I",
+        "should",
+        "have",
+        "known",
+        "better."
+      ],
+      "acceptedEn": [
+        "I should have known better."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Should have known better'."
+    }
+  ]
+}

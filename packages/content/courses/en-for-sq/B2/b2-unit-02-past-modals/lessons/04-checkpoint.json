@@ -1,0 +1,110 @@
+{
+  "id": "b2-u02-l04-checkpoint",
+  "unitId": "b2-u02-past-modals",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Modalet e së shkuarës (must have / can't have / should have)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "b2-u02-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "There are many evidences in that report.",
+        "There is strong evidence in that report.",
+        "She mustn't have written that message."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Evidence' është e panumërueshme ('strong evidence')."
+    },
+    {
+      "id": "b2-u02-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me modën e duhur të së shkuarës:",
+      "sentenceWithBlank": "You ___ have checked the spam folder—all three invites were there!",
+      "accepted": [
+        "could",
+        "should",
+        "might"
+      ],
+      "options": [
+        "should",
+        "can't",
+        "mustn't",
+        "did"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Should have checked' = duhej të kishe kontrolluar."
+    },
+    {
+      "id": "b2-u02-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ajo s'mund ta ketë harruar takimin.",
+      "tokens": [
+        "She",
+        "can't",
+        "have",
+        "forgotten",
+        "the",
+        "meeting."
+      ],
+      "acceptedEn": [
+        "She can't have forgotten the meeting."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Can't have + V3' shpreh pamundësi."
+    },
+    {
+      "id": "b2-u02-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ata me siguri e kanë verifikuar këtë.",
+      "acceptedEn": [
+        "They must have verified this.",
+        "They must have verified it."
+      ],
+      "hintSq": "Përdor 'must have verified'.",
+      "errorTags": [],
+      "explanationSq": "Siguri e lartë për të shkuarën."
+    },
+    {
+      "id": "b2-u02-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "We shouldn't have assumed the train ran on holidays without checking.",
+      "options": [
+        "Nuk duhej të kishim supozuar se treni punonte në festa pa kontrolluar.",
+        "Treni mbërriti në kohë sot.",
+        "Shpjegimi ishte krejt i besueshëm."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Shouldn't have assumed' = s'duhej të kishim supozuar."
+    },
+    {
+      "id": "b2-u02-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "His",
+        "story",
+        "sounds",
+        "quite",
+        "plausible."
+      ],
+      "acceptedEn": [
+        "His story sounds quite plausible."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Sound + mbiemër'."
+    }
+  ]
+}
