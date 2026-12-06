@@ -1,0 +1,124 @@
+{
+  "id": "c1-u09-l02-grammar",
+  "unitId": "c1-u09-nuanced-future-in-past",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Was to become vs Was to have become & On the verge of / Due to",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-future-in-past",
+    "slug": "c1-future-in-the-past",
+    "titleSq": "Si tregohet e ardhmja në të shkuarën dhe planet e parealizuara",
+    "explanationSq": "1) Fati që u realizua më vonë (biografi & histori): 'was / were to + folje' ose 'would + folje' ('That brief email was to reshape their company' = më vonë e ndryshoi). 2) Plan i caktuar që NUK u realizua: 'was / were to have + V3' ose 'was supposed to have + V3' ('The summit was to have opened in May, but floods delayed it'). 3) Çasti pak para veprimit: 'was about to + verb', 'was on the point / verge of + -ing', 'was due to + verb'.",
+    "albanianContrastSq": "Në shqip përdorim të pakryerën e së ardhmes ('do të bëhej', 'ishte gati të niste') për të dyja rastet; por në anglisht bëj kujdes të madh: 'was to open' zakonisht nënkupton se u hap me sukses më vonë, ndërsa 'was to have opened' tregon se NUK u hap (u prish plani)! Po ashtu, pas 'on the verge / brink of' duhet '-ing', kurrë paskajore me 'to'.",
+    "commonErrors": [
+      {
+        "wrong": "The bridge was on the verge to collapse before repairs started.",
+        "right": "The bridge was on the verge of collapsing before repairs started.",
+        "noteSq": "'On the verge / brink / point OF + -ing' (kurrë 'to + folje').",
+        "errorTag": "ALB_PREPOSITION"
+      },
+      {
+        "wrong": "The flight was to arrive yesterday morning, though fog canceled it.",
+        "right": "The flight was to have arrived / was supposed to arrive yesterday morning, though fog canceled it.",
+        "noteSq": "Kur plani u anulua dhe nuk ndodhi, përdor 'was to have + V3' ose 'was due to'.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u09-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali tregon se konferenca NUK u hap (plani u prish)?",
+      "options": [
+        "The summit was to have taken place in October, but travel strikes intervened.",
+        "In 2010 she met a mentor who was to transform her writing.",
+        "The ferry is due to depart at six."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Was to have + V3' = plan i parashikuar që dështoi."
+    },
+    {
+      "id": "c1-u09-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën e foljes pas 'on the point of':",
+      "sentenceWithBlank": "I was on the point of ___ the office when your email arrived.",
+      "accepted": [
+        "leaving"
+      ],
+      "options": [
+        "leaving",
+        "to leave",
+        "leave",
+        "left"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'On the point OF + -ing'."
+    },
+    {
+      "id": "c1-u09-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Ajo zgjidhje e vogël më vonë do të shpëtonte miliona euro.",
+      "tokens": [
+        "That",
+        "small",
+        "fix",
+        "was",
+        "to",
+        "save",
+        "millions",
+        "later."
+      ],
+      "acceptedEn": [
+        "That small fix was to save millions later."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Was to + folje bazë' për të treguar pasojën e mëvonshme historike."
+    },
+    {
+      "id": "c1-u09-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "An",
+        "announcement",
+        "was",
+        "due",
+        "to",
+        "follow",
+        "at",
+        "noon."
+      ],
+      "acceptedEn": [
+        "An announcement was due to follow at noon."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Was due to + folje' = pritej sipas orarit."
+    },
+    {
+      "id": "c1-u09-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Isha gati të telefonoja kur trokiti dera.",
+      "acceptedEn": [
+        "I was about to call when the door knocked.",
+        "I was just about to call when there was a knock on the door.",
+        "I was about to phone when there was a knock at the door."
+      ],
+      "hintSq": "Përdor 'I was about to...'.",
+      "errorTags": [],
+      "explanationSq": "'Was about to' = gati në sekondën e fundit."
+    }
+  ]
+}

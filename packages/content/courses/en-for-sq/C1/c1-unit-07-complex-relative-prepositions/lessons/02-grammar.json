@@ -1,0 +1,126 @@
+{
+  "id": "c1-u07-l02-grammar",
+  "unitId": "c1-u07-complex-relative-prepositions",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Preposition + which/whom & Sasi + of which/whom",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-complex-relatives",
+    "slug": "c1-preposition-relative-clauses",
+    "titleSq": "Fjalitë lidhore me parafjalë në krye dhe sasiorë",
+    "explanationSq": "1) Në anglishten formale C1, parafjala e foljes ose emrit vendoset PARA 'which / whom' (kurrë para 'that' ose 'who'!): 'the law under which we operate', 'the colleagues with whom I collaborated'. 2) Shprehja e sasisë pas presjes: 'twenty delegates, half of whom arrived early' / 'five drafts, none of which passed' (nuk thuhet 'none of them passed' pas presjes pa 'and', sepse krijon comma splice!). 3) 'Whereby' përdoret për sisteme/marrëveshje: 'a policy whereby workers vote'.",
+    "albanianContrastSq": "Shqipfolësit bëjnë 2 gabime klasike këtu: 1) Thonë 'the person with WHO I spoke' (pas parafjalës duhet patjetër 'WHOM', jo 'who'!); 2) Bashkojnë dy fjali me presje + përemër ('I read three books, all of them were helpful' = GABIM gramatikor comma splice!). Duhet ose '...all of WHICH were helpful', ose '...and all of them were helpful'.",
+    "commonErrors": [
+      {
+        "wrong": "She interviewed twelve founders, most of them expanded abroad.",
+        "right": "She interviewed twelve founders, most of whom expanded abroad.",
+        "noteSq": "Pas presjes pa lidhëzën 'and', përdor 'most of WHOM' (për njerëz) ose 'most of WHICH' (për gjëra).",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "The principle about that he spoke remains controversial.",
+        "right": "The principle about which he spoke remains controversial.",
+        "noteSq": "Pas një parafjale ('about / in / by / from') NUK përdoret kurrë 'that' — vetëm 'which' ose 'whom'.",
+        "errorTag": "ALB_PREPOSITION"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u07-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali shmang 'comma splice' dhe përdor lidhoren formale saktë?",
+      "options": [
+        "The panel assessed eight grants, three of which targeted rural schools.",
+        "The panel assessed eight grants, three of them targeted rural schools.",
+        "The panel assessed eight grants, three of whom targeted rural schools."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Grants' janë jofrymorë -> 'three of which'."
+    },
+    {
+      "id": "c1-u07-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin lidhor pas parafjalës për njerëz:",
+      "sentenceWithBlank": "The mentors to ___ we owe our progress attended Friday's gala.",
+      "accepted": [
+        "whom"
+      ],
+      "options": [
+        "whom",
+        "who",
+        "which",
+        "that"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas parafjalës 'to' për njerëz duhet gjithmonë 'whom'."
+    },
+    {
+      "id": "c1-u07-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Ata miratuan një plan përmes të cilit kostot ulen.",
+      "tokens": [
+        "They",
+        "adopted",
+        "a",
+        "plan",
+        "whereby",
+        "costs",
+        "drop."
+      ],
+      "acceptedEn": [
+        "They adopted a plan whereby costs drop."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'A plan whereby...' = një plan sipas të cilit..."
+    },
+    {
+      "id": "c1-u07-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "We",
+        "debated",
+        "the",
+        "extent",
+        "to",
+        "which",
+        "ai",
+        "helps."
+      ],
+      "acceptedEn": [
+        "We debated the extent to which ai helps.",
+        "We debated the extent to which AI helps."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'The extent to which...'."
+    },
+    {
+      "id": "c1-u07-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Salla në të cilën mbajtëm fjalimin ishte plot.",
+      "acceptedEn": [
+        "The hall in which we held the speech was full.",
+        "The hall in which we gave the speech was full.",
+        "The hall where we gave the speech was full."
+      ],
+      "hintSq": "Provo strukturën formale 'The hall in which...'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'In which' zëvendëson në stil formal fjalën 'where'."
+    }
+  ]
+}

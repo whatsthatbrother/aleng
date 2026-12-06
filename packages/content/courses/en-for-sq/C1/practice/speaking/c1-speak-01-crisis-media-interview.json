@@ -1,0 +1,73 @@
+{
+  "id": "c1-speak-01-crisis-media-interview",
+  "cefr": "C1",
+  "titleSq": "Intervistë krizash: Mbrojtja transparente përballë një gazetari skeptik",
+  "settingSq": "Je në transmetim të drejtpërdrejtë për një vonesë ose ndërprerje shërbimi dhe duhet të mbash qetësi profesionale, distancim nga thashethemet dhe premtime të matshme.",
+  "aiPersonaName": "Gentian",
+  "aiPersonaRoleSq": "Gazetar Investigativ",
+  "xp": 40,
+  "goalsSq": [
+    "Përdor distancimin dhe nënvlerësimin me maturi ('To put it mildly', 'unsubstantiated')",
+    "Refuzon spekulimet pa u treguar i ftohtë ('corroborate', 'it wasn't until')",
+    "Jep garanci të prerë duke përdorur lidhësoren ose përmbysjen ('on no account', 'imperative that')"
+  ],
+  "targetPhrases": [
+    "To put it mildly, that bottleneck...",
+    "We cannot corroborate unsubstantiated rumors.",
+    "It wasn't until noon that...",
+    "It is imperative that every node be..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Good evening. Thousands of commuters were stranded at stations for two hours today. Wouldn't calling this a 'minor scheduling hiccup' be an understatement?",
+      "aiTranslationSq": "Mirëmbrëma. Mijëra udhëtarë mbetën nëpër stacione për dy orë sot. A s'do të ishte nënvlerësim ta quaje këtë thjesht një pengesë të vogël orari?",
+      "goalSq": "Pranoje sinqerisht seriozitetin ('To put it mildly' / 'by no means ideal') dhe sqaro se çfarë e shkaktoi.",
+      "hintEn": "To put it mildly, today's disruption was far from ideal; it wasn't until power spiked that backup switches stalled.",
+      "acceptedKeywords": [
+        "mildly",
+        "ideal",
+        "until",
+        "candid",
+        "acceptable",
+        "disruption",
+        "understand"
+      ],
+      "sampleReplyEn": "To put it mildly, Gentian, today's disruption was far from ideal, and we understand commuters' frustration completely."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "An anonymous blog claims your maintenance team cut corners to save money last month. How do you respond to that allegation?",
+      "aiTranslationSq": "Një blog anonim pretendon se ekipi juaj kurseu mbi cilësinë muajin e shkuar. Si i përgjigjeni asaj akuze?",
+      "goalSq": "Kundërshto thashethemet e pabazuara duke kërkuar verifikim të pavarur ('unsubstantiated', 'corroborate', 'pinch of salt').",
+      "hintEn": "I would take unsubstantiated posts with a pinch of salt; independent audits found zero evidence to corroborate that claim.",
+      "acceptedKeywords": [
+        "unsubstantiated",
+        "corroborate",
+        "salt",
+        "evidence",
+        "audit",
+        "claim",
+        "reject"
+      ],
+      "sampleReplyEn": "Viewers should take unsubstantiated posts with a pinch of salt—independent safety records simply do not corroborate that claim."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Finally, why should travelers trust that next winter won't bring the exact same failure?",
+      "aiTranslationSq": "Së fundmi, pse duhet të besojnë udhëtarët se dimri tjetër s'do të sjellë të njëjtin dështim?",
+      "goalSq": "Mbylle me vendosmëri duke përdorur 'imperative that' ose 'on no account'.",
+      "hintEn": "It is imperative that every backup generator be tested weekly, and on no account will we compromise winter readiness.",
+      "acceptedKeywords": [
+        "imperative",
+        "account",
+        "circumstances",
+        "ensure",
+        "transparent",
+        "test",
+        "commit"
+      ],
+      "sampleReplyEn": "Because under no circumstances will unverified switches remain active—and it is imperative that every station test backups weekly."
+    }
+  ]
+}

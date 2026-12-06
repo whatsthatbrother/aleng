@@ -1,0 +1,126 @@
+{
+  "id": "c1-u12-l02-grammar",
+  "unitId": "c1-u12-c1-mastery-synthesis",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Sinteza e 12 shtyllave C1: Kontrolli përfundimtar i saktësisë",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-mastery-synthesis",
+    "slug": "c1-mastery-synthesis",
+    "titleSq": "Sinteza C1: Ndërthurja e stileve pa gabime strukturore",
+    "explanationSq": "Një komunikues i nivelit C1 kalon pa sforcim mes: 1) Përmbysjes retorike ('Not until every figure is verified should we publish'; 'Were such funding to vanish...'). 2) Emërzimit & pjesoreve absolute ('With audits completed, the board proceeded...'). 3) Lidhoreve me parafjalë pa comma splice ('ten papers, none of which agreed'). 4) Distancimit & elipsës ('is purported to have stalled'; 'We hoped to, though time ran out').",
+    "albanianContrastSq": "Para se të testosh veten në provimet finale ose nivelin më të lartë, mbaj mend tre kontrollet e shpejta C1: 1) Mos vendos 'that' pas parafjale ('in that' nuk është lidhor — duhet 'in which'); 2) Mos harro 'have + V3' pas 'is alleged to' për të shkuarën; 3) Te 'Only after / Only when / Not until' në fillim, përmbysja ('did / should / must') bëhet te fjalia e DYTË kryesore!",
+    "commonErrors": [
+      {
+        "wrong": "Not until did the team test the app they noticed the bug.",
+        "right": "Not until the team tested the app did they notice the bug.",
+        "noteSq": "Me 'Not until' në krye, përmbysja ('did they notice') ndodh te fjalia KRYESORE!",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Twenty studies reviewed, none of them confirmed the rumor.",
+        "right": "Twenty studies were reviewed, none of which confirmed the rumor.",
+        "noteSq": "Shmang comma splice me 'none of which' (dhe pësorja 'were reviewed').",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u12-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë strukturën 'Not until...'?",
+      "options": [
+        "Not until independent checks concluded did the agency lift the warning.",
+        "Not until did independent checks conclude the agency lifted the warning.",
+        "Not until independent checks concluded, the agency did lift the warning."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Not until + fjali e varur + did + kryefjalë + folje bazë'."
+    },
+    {
+      "id": "c1-u12-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso lidhësoren formale në sintezën C1:",
+      "sentenceWithBlank": "The charter mandates that every committee report ___ published openly.",
+      "accepted": [
+        "be"
+      ],
+      "options": [
+        "be",
+        "is",
+        "will be",
+        "being"
+      ],
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Mandative Subjunctive pas 'mandates that': 'be published'."
+    },
+    {
+      "id": "c1-u12-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Po të mos ishte mentorimi i saj, do të kishim ngecur.",
+      "tokens": [
+        "Had",
+        "it",
+        "not",
+        "been",
+        "for",
+        "her",
+        "mentoring,",
+        "we",
+        "would",
+        "have",
+        "stalled."
+      ],
+      "acceptedEn": [
+        "Had it not been for her mentoring, we would have stalled."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Had it not been for...'."
+    },
+    {
+      "id": "c1-u12-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "With",
+        "standards",
+        "clarified,",
+        "compliance",
+        "improved",
+        "across",
+        "branches."
+      ],
+      "acceptedEn": [
+        "With standards clarified, compliance improved across branches."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Konstrukt absolut pasiv + pasojë."
+    },
+    {
+      "id": "c1-u12-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: A e pranoi bordi propozimin? — Dyshoj se jo (me 'suspect').",
+      "acceptedEn": [
+        "Did the board approve the proposal? — I suspect not.",
+        "Did the board pass the proposal? — I suspect not.",
+        "I suspect not."
+      ],
+      "hintSq": "'I suspect not.'",
+      "errorTags": [],
+      "explanationSq": "Zëvendësimi elegant C1 me 'not'."
+    }
+  ]
+}

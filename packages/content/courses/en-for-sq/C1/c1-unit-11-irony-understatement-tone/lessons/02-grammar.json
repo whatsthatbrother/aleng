@@ -1,0 +1,120 @@
+{
+  "id": "c1-u11-l02-grammar",
+  "unitId": "c1-u11-irony-understatement-tone",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Litota (Mohimi i së kundërtës) & Zbutësit kritikë C1",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-understatement-litotes",
+    "slug": "c1-understatement-and-litotes",
+    "titleSq": "Si funksionon litota, nënvlerësimi dhe kritika e mprehtë në C1",
+    "explanationSq": "1) Litotes (Mohimi i dyfishtë me kuptim të matur): 'not uncommon' (= fairly common), 'not inconsiderable' (= quite large), 'not altogether surprising' (= expected). 2) Zbutësit me nënkuptim të rëndë: 'to put it mildly' (për ta thënë butë = e vërteta është shumë më e keqe!), 'leaves much to be desired' (= është mjaft i dobët), 'falls short of expectations' (= dështon të arrijë nivelin), 'far from straightforward' (= shumë i vështirë). 3) Ndajfolja 'altogether' (= në tërësi / gjithsej) vs 'all together' (= të gjithë bashkë në një vend!).",
+    "albanianContrastSq": "Shumë nxënës ngatërrojnë 'altogether' (një fjalë = krejtësisht / në total, si 'not altogether convinced') me 'all together' (dy fjalë = të gjithë së bashku, si 'we sang all together'). Gjithashtu, kujdes: 'not uninteresting' ka kuptim pozitiv të butë ('mjaft interesant'), jo negativ!",
+    "commonErrors": [
+      {
+        "wrong": "The guests arrived altogether at seven for dinner.",
+        "right": "The guests arrived all together at seven for dinner.",
+        "noteSq": "'Të gjithë bashkë' shkruhet ndaras ('all together'); 'altogether' (bashkë) = 'plotësisht / gjithsej'.",
+        "errorTag": "ALB_SPELLING_PRONUNCIATION"
+      },
+      {
+        "wrong": "The current software leaves a lot for wishing.",
+        "right": "The current software leaves much to be desired.",
+        "noteSq": "Shprehja fikse idiomatike në anglisht është 'leaves much / a lot to be desired'.",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u11-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë dallimin mes 'altogether' dhe 'all together'?",
+      "options": [
+        "Her reasoning wasn't altogether sound, though all together the team spotted the flaw.",
+        "Let's meet altogether in front of the cinema at eight.",
+        "This hotel leaves everything to wishing."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "'Not altogether sound' (= jo krejt e saktë); 'all together' (= të gjithë bashkë)."
+    },
+    {
+      "id": "c1-u11-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen fikse 'lë shumë për të dëshiruar':",
+      "sentenceWithBlank": "Parking signage near the ferry terminal leaves much to be ___.",
+      "accepted": [
+        "desired"
+      ],
+      "options": [
+        "desired",
+        "wished",
+        "wanted",
+        "hoped"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Leave much to be desired' = është mjaft i dobët / ka nevojë për përmirësim."
+    },
+    {
+      "id": "c1-u11-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Për ta thënë butë, orari ishte kaotik.",
+      "tokens": [
+        "To",
+        "put",
+        "it",
+        "mildly,",
+        "the",
+        "schedule",
+        "was",
+        "chaotic."
+      ],
+      "acceptedEn": [
+        "To put it mildly, the schedule was chaotic."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'To put it mildly' paralajmëron një kritikë të fortë."
+    },
+    {
+      "id": "c1-u11-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Such",
+        "delays",
+        "are",
+        "by",
+        "no",
+        "means",
+        "uncommon."
+      ],
+      "acceptedEn": [
+        "Such delays are by no means uncommon."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'By no means uncommon' = jo rrallë / ndodhin mjaft shpesh."
+    },
+    {
+      "id": "c1-u11-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Rezultati është larg të qenit ideal (me 'far from').",
+      "acceptedEn": [
+        "The outcome is far from ideal.",
+        "The result is far from ideal."
+      ],
+      "hintSq": "'Far from ideal'.",
+      "errorTags": [],
+      "explanationSq": "Shprehje e qetë dhe shumë e fuqishme C1."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "c1-u11-l04-checkpoint",
+  "unitId": "c1-u11-irony-understatement-tone",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Nënvlerësimi, ironia dhe toni kritik (Understatement & Tone)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c1-u11-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali shpreh nënvlerësim C1 pa gabime?",
+      "options": [
+        "That explanation sounds tenuous at best and leaves much to be desired.",
+        "Calling it broken is not an understatement altogether.",
+        "We would be hard-pressed for finding any flaws."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Tenuous at best' + 'leaves much to be desired'."
+    },
+    {
+      "id": "c1-u11-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me një ose dy fjalë ('në total / plotësisht' vs 'të gjithë bashkë'):",
+      "sentenceWithBlank": "Wait until everyone is seated ___ together before opening the slides.",
+      "accepted": [
+        "all"
+      ],
+      "options": [
+        "all",
+        "al",
+        "every",
+        "quite"
+      ],
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "'All together' (dy fjalë) = të gjithë së bashku."
+    },
+    {
+      "id": "c1-u11-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Do ta kishim të vështirë ta përligjnim këtë shpenzim.",
+      "acceptedEn": [
+        "We would be hard-pressed to justify this expense.",
+        "We'd be hard-pressed to justify this expense.",
+        "We would be hard-pressed to justify that expense."
+      ],
+      "hintSq": "'We would be hard-pressed to justify...'.",
+      "errorTags": [],
+      "explanationSq": "'Hard-pressed to + folje bazë'."
+    },
+    {
+      "id": "c1-u11-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Çmimi nuk është aspak i përballueshëm.",
+      "tokens": [
+        "The",
+        "price",
+        "is",
+        "by",
+        "no",
+        "means",
+        "affordable."
+      ],
+      "acceptedEn": [
+        "The price is by no means affordable."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'By no means + mbiemër'."
+    },
+    {
+      "id": "c1-u11-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe dekodo tonin e vërtetë të kritikës:",
+      "audioTextEn": "Security protocols on the legacy app leave much to be desired, to put it mildly.",
+      "options": [
+        "Siguria te aplikacioni i vjetër është mjaft e dobët.",
+        "Siguria te aplikacioni i vjetër është shembullore.",
+        "Aplikacioni i vjetër s'ka nevojë për ndryshime."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Leave much to be desired' + 'to put it mildly'."
+    },
+    {
+      "id": "c1-u11-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Critics",
+        "remained",
+        "deeply",
+        "skeptical",
+        "of",
+        "tenuous",
+        "claims."
+      ],
+      "acceptedEn": [
+        "Critics remained deeply skeptical of tenuous claims."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Skeptical OF + emër'."
+    }
+  ]
+}

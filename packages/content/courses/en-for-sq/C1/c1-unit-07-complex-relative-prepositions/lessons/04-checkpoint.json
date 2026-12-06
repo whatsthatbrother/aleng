@@ -1,0 +1,117 @@
+{
+  "id": "c1-u07-l04-checkpoint",
+  "unitId": "c1-u07-complex-relative-prepositions",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Fjalitë lidhore të avancuara (in which / whereby / most of whom)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c1-u07-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "options": [
+        "They surveyed fifty nurses, most of whom requested flexible night shifts.",
+        "They surveyed fifty nurses, most of them requested flexible night shifts.",
+        "This is the colleague with who I drafted the memo."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Most of whom' shmang comma splice dhe përdor rasën e duhur."
+    },
+    {
+      "id": "c1-u07-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e duhur pas 'benchmark':",
+      "sentenceWithBlank": "This audit sets the benchmark ___ which future releases will be measured.",
+      "accepted": [
+        "against",
+        "by"
+      ],
+      "options": [
+        "against",
+        "into",
+        "across",
+        "among"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Krahasimi bëhet 'measure against a benchmark' -> 'benchmark against which'."
+    },
+    {
+      "id": "c1-u07-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Një proces përmes të cilit gabimet kapen herët (me 'whereby').",
+      "acceptedEn": [
+        "A process whereby errors are caught early.",
+        "A process whereby mistakes are caught early."
+      ],
+      "hintSq": "'A process whereby...'.",
+      "errorTags": [],
+      "explanationSq": "'Whereby' lidh sistemin me mekanizmin funksional."
+    },
+    {
+      "id": "c1-u07-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Ky është kriteri kryesor sipas të cilit zgjedhim.",
+      "tokens": [
+        "This",
+        "is",
+        "the",
+        "main",
+        "criterion",
+        "by",
+        "which",
+        "we",
+        "select."
+      ],
+      "acceptedEn": [
+        "This is the main criterion by which we select."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Criterion by which'."
+    },
+    {
+      "id": "c1-u07-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe gjej si funksionoi korniza ligjore:",
+      "audioTextEn": "Consultations clarified the framework within which local clinics operate.",
+      "options": [
+        "Konsultimet qartësuan kornizën brenda së cilës operojnë klinikat vendore.",
+        "Klinikat vendore mbyllën konsultimet.",
+        "Korniza ligjore u shfuqizua."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'The framework within which... operate'."
+    },
+    {
+      "id": "c1-u07-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Subsequent",
+        "studies,",
+        "all",
+        "of",
+        "which",
+        "converged,",
+        "settled",
+        "it."
+      ],
+      "acceptedEn": [
+        "Subsequent studies, all of which converged, settled it."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'All of which' pas 'studies'."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "c1-u10-l02-grammar",
+  "unitId": "c1-u10-advanced-participles-absolutes",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Konstruktet absolute (With + emër + V3/-ing) & Participle Clauses C1",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-absolutes-participles",
+    "slug": "c1-absolute-constructions-participles",
+    "titleSq": "Si shtohet konteksti me konstrukte absolute pa mbingarkuar fjalinë",
+    "explanationSq": "1) Konstrukti absolut 'With + emër + pjesore': shton kryefjalë të VETËN në hyrje pa rrezikuar dangling participle! P.sh.: 'With borders reopened, exports jumped'; 'With demand soaring, staff doubled'. 2) Shprehje absolute fikse pa kryefjalë të përbashkët: 'Weather permitting' (nëse lejon moti), 'All things considered', 'Generally speaking', 'Given that...'. 3) Pjesorja pasive në krye: 'Viewed from above, the bay looks circular' (kryefjala pas presjes = 'the bay').",
+    "albanianContrastSq": "Nxënësit shpesh harrojnë dallimin mes formës aktive dhe pasive brenda 'With + emër + ...': kur emri e PËSON veprimin (p.sh. 'me fondet e siguruara', 'me kontratat e nënshkruara'), duhet V3 ('With funding SECURED', jo 'securing'!); kur emri e BËN veprimin ('me kostot që po rriten'), duhet '-ing' ('With costs RISING')!",
+    "commonErrors": [
+      {
+        "wrong": "With all contracts signing yesterday, construction starts tomorrow.",
+        "right": "With all contracts signed yesterday, construction starts tomorrow.",
+        "noteSq": "Kontratat u nënshkruan (pasive -> V3 'signed'), nuk nënshkruan vetë!",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Unless weather permits, we will cancel; weather allowed, we sail.",
+        "right": "Weather permitting, we sail at dawn.",
+        "noteSq": "Shprehja idiomatike fikse me pjesore aktive është 'Weather permitting' (kurrë 'Weather permitted').",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u10-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë konstruktin absolut pasiv ('With + emër + V3')?",
+      "options": [
+        "With key reforms implemented, investor confidence returned quickly.",
+        "With key reforms implementing, investor confidence returned quickly.",
+        "Implementing key reforms, investor confidence returned."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Reforms' u zbatuan (pasive -> 'implemented'); fjalia 3 ka dangling participle!"
+    },
+    {
+      "id": "c1-u10-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen fikse 'Moti duke lejuar...':",
+      "sentenceWithBlank": "Weather ___, the rooftop awards ceremony opens at seven.",
+      "accepted": [
+        "permitting"
+      ],
+      "options": [
+        "permitting",
+        "permitted",
+        "permits",
+        "to permit"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Weather permitting' = shprehje absolute klasike."
+    },
+    {
+      "id": "c1-u10-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Duke parë rrethanat, bordi shtyu votimin.",
+      "tokens": [
+        "Given",
+        "the",
+        "circumstances,",
+        "the",
+        "board",
+        "postponed",
+        "the",
+        "vote."
+      ],
+      "acceptedEn": [
+        "Given the circumstances, the board postponed the vote."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Given + noun phrase' = Duke pasur parasysh..."
+    },
+    {
+      "id": "c1-u10-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "All",
+        "things",
+        "considered,",
+        "the",
+        "merger",
+        "succeeded."
+      ],
+      "acceptedEn": [
+        "All things considered, the merger succeeded."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'All things considered' = konstrukt absolut fiks."
+    },
+    {
+      "id": "c1-u10-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me pjesore pasive: Duke u parë nga larg, ura duket e lehtë.",
+      "acceptedEn": [
+        "Seen from a distance, the bridge looks light.",
+        "Viewed from a distance, the bridge looks light.",
+        "Seen from afar, the bridge looks light."
+      ],
+      "hintSq": "Nis me 'Seen / Viewed from a distance,'.",
+      "errorTags": [],
+      "explanationSq": "'Seen from a distance, the bridge...' ka kryefjalë të përputhur ('the bridge')."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "c1-speak-02-boardroom-investment",
+  "cefr": "C1",
+  "titleSq": "Mbrojtja e projektit para bordit të investimeve (C1 Persuasion)",
+  "settingSq": "Po mbron një buxhet trevjeçar për transformim digjital përballë një drejtoreshe financiare skeptike.",
+  "aiPersonaName": "Teuta",
+  "aiPersonaRoleSq": "Drejtoreshë Financiare (CFO)",
+  "xp": 40,
+  "goalsSq": [
+    "Përdor përmbysje ose Wh-cleft ('What accounts for...', 'Were we to...')",
+    "Lidh kushtet me saktësi ('contingent on', 'extent to which', 'account for')",
+    "Përmbyll me vizion strategjik ('in the final analysis', 'stewardship')"
+  ],
+  "targetPhrases": [
+    "Were we to delay upgrades...",
+    "The extent to which this cuts waste...",
+    "Rolling out Phase 2 is contingent on...",
+    "In the final analysis, cost efficiency..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Capital is expensive this year. Why does modernizing internal analytics warrant nearly half a million euros right now?",
+      "aiTranslationSq": "Kapitali është i shtrenjtë sivjet. Pse e përligj modernizimi i analitikës së brendshme gati gjysmë milioni euro pikërisht tani?",
+      "goalSq": "Shpjego pse vonesa e përkeqëson problemin ('Were we to delay', 'exacerbate', 'account for').",
+      "hintEn": "Manual errors currently account for twenty percent of delays; were we to delay upgrading, losses would only grow.",
+      "acceptedKeywords": [
+        "were",
+        "account",
+        "exacerbate",
+        "mitigate",
+        "delay",
+        "warrant",
+        "losses"
+      ],
+      "sampleReplyEn": "Duplicated manual entries account for rising waste; were we to postpone modernizing, hidden compliance costs would exacerbate losses."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "I see the risk of inaction, yet what stops scope creep from turning this into another runaway IT cost?",
+      "aiTranslationSq": "E shoh rrezikun e mosveprimit, por çfarë e ndalon projektin të kthehet në një kosto tjetër IT jashtë kontrollit?",
+      "goalSq": "Kushtëzo fazat duke përdorur 'contingent on' dhe 'benchmark / criterion'.",
+      "hintEn": "Phase Two funding remains strictly contingent on hitting Q2 reliability benchmarks.",
+      "acceptedKeywords": [
+        "contingent",
+        "benchmark",
+        "criterion",
+        "criteria",
+        "phased",
+        "milestone",
+        "audit"
+      ],
+      "sampleReplyEn": "Every tranche of spending is contingent on clearing clear quarterly criteria and strict cost benchmarks."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "If the board approves Phase One today, what measurable outcome do you commit to delivering before December?",
+      "aiTranslationSq": "Nëse bordi miraton Fazën 1 sot, cilin rezultat të matshëm zotohesh të sjellësh para dhjetorit?",
+      "goalSq": "Përmbyll me 'In the final analysis' ose 'With ... implemented'.",
+      "hintEn": "In the final analysis, with Phase One implemented, reporting delays will drop by half before winter.",
+      "acceptedKeywords": [
+        "analysis",
+        "with",
+        "trajectory",
+        "cut",
+        "half",
+        "deliver",
+        "measurable"
+      ],
+      "sampleReplyEn": "In the final analysis, with Phase One implemented, we commit to cutting invoice turnaround times in half by November."
+    }
+  ]
+}

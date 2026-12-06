@@ -1,0 +1,94 @@
+{
+  "id": "c1-dial-01-crisis-press-briefing",
+  "cefr": "C1",
+  "titleEn": "Press Briefing: Responding to a Data Outage",
+  "titleSq": "Konferencë shtypi: Përgjigjja me maturi ndaj një ndërprerjeje digjitale",
+  "settingSq": "Drejtuesja e komunikimit Blerina pyetet nga gazetari investigativ Andi pas një ndërprerjeje dy-orëshe.",
+  "estMinutes": 6,
+  "xp": 35,
+  "speakers": [
+    {
+      "id": "andi",
+      "name": "Andi",
+      "roleSq": "Gazetar teknologjie"
+    },
+    {
+      "id": "blerina",
+      "name": "Blerina",
+      "roleSq": "Zëdhënëse Ekzekutive"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "t1",
+      "speakerId": "andi",
+      "textEn": "Blerina, internal logs purportedly show warnings about server capacity last Tuesday. Would regulators be hard-pressed to accept this as a random glitch?",
+      "translationSq": "Blerina, regjistrat e brendshëm pretendohet se tregojnë paralajmërime për kapacitetin e serverëve të martën e kaluar. A s'do ta kishin të vështirë rregullatorët ta pranonin si defekt të rastësishëm?"
+    },
+    {
+      "id": "t2",
+      "speakerId": "blerina",
+      "textEn": "Look, Andi—to put it mildly, Tuesday's bottleneck caught everyone off guard. Be that as it may, it wasn't until automated traffic spiked threefold at noon that redundancy nodes failed.",
+      "translationSq": "Shiko, Andi — për ta thënë butë, ngërçi i së martës i zuri të gjithë në befasi. Sidoqoftë, vetëm kur trafiku automatik u trefishua në mesditë dështuan nyjet rezervë."
+    },
+    {
+      "id": "t3",
+      "speakerId": "andi",
+      "textEn": "Yet rumors suggest private medical files may have leaked during those ninety minutes. Can you rule out an external breach unequivocally?",
+      "translationSq": "Megjithatë zërat thonë se skedarë mjekësorë mund të kenë rrjedhur gjatë atyre 90 minutave. A mund ta përjashtoni prerazi një ndërhyrje të jashtme?"
+    },
+    {
+      "id": "t4",
+      "speakerId": "blerina",
+      "textEn": "We urge journalists to treat unsubstantiated leaks with caution. Independent forensics have corroborated no outside intrusion; all encrypted vaults remained sealed.",
+      "translationSq": "I bëjmë thirrje gazetarëve t'i trajtojnë me kujdes zërat e pabazuar në prova. Ekspertiza e pavarur nuk ka vërtetuar asnjë ndërhyrje të jashtme; të gjitha kasafortat e enkriptuara mbetën të mbyllura."
+    },
+    {
+      "id": "t5",
+      "speakerId": "andi",
+      "textEn": "Fair enough. Still, what steps guarantee customers won't put up with a repeat next quarter?",
+      "translationSq": "E drejtë. Gjithsesi, çfarë hapash garantojnë që klientët të mos përballen me përsëritje tremujorin tjetër?"
+    },
+    {
+      "id": "t6",
+      "speakerId": "blerina",
+      "textEn": "It is imperative that every regional cluster undergo stress testing weekly from now on, and all findings will be published transparently.",
+      "translationSq": "Është e domosdoshme që çdo grup rajonal t'i nënshtrohet testimit nën ngarkesë çdo javë tani e tutje, dhe të gjitha gjetjet do të publikohen hapur."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dq1",
+      "promptSq": "Pse përmend Blerina frazën 'it wasn't until automated traffic spiked threefold...'?",
+      "options": [
+        "Për të saktësuar momentin kur dështuan realisht nyjet rezervë.",
+        "Për të mohuar se pati ndërprerje fare.",
+        "Për të fajësuar gazetarët."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'It wasn't until ... that ...' thekson çastin vendimtar teknik."
+    },
+    {
+      "id": "dq2",
+      "promptSq": "Çfarë konfirmoi ekspertiza e pavarur (independent forensics)?",
+      "options": [
+        "Nuk kishte asnjë ndërhyrje të jashtme dhe kasafortat e enkriptuara mbetën të mbyllura.",
+        "U vodhën dosje mjekësore për nëntëdhjetë minuta.",
+        "Serverët u fikin me qëllim."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "t4: 'Independent forensics have corroborated no outside intrusion; all encrypted vaults remained sealed.'"
+    },
+    {
+      "id": "dq3",
+      "promptSq": "Cila strukturë formale përdoret në përgjigjen e fundit (t6)?",
+      "options": [
+        "Mandative Subjunctive: 'It is imperative that every regional cluster undergo...'",
+        "Pjesore e së shkuarës.",
+        "Elipsë me 'I suspect not'."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'It is imperative that ... undergo' (pa '-s' te veta e tretë njëjës!)."
+    }
+  ]
+}

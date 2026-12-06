@@ -1,0 +1,111 @@
+{
+  "id": "c1-u08-l04-checkpoint",
+  "unitId": "c1-u08-idioms-metaphors-register",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Idiomat, metaforat e biznesit dhe regjistri (Idioms & Register)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "c1-u08-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka përdorim të saktë idiomatik dhe gramatikor?",
+      "options": [
+        "Never cut corners on encryption—any breach is the tip of the iceberg.",
+        "Never cut a corner on encryption—any breach is top of iceberg.",
+        "Don't move goalpost after signing."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Cut corners' (shumës) + 'the tip of the iceberg'."
+    },
+    {
+      "id": "c1-u08-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh sinonimin FORMAL të 'back to the drawing board' për raport zyrtar:",
+      "sentenceWithBlank": "Following negative test results, engineers must ___ the prototype.",
+      "accepted": [
+        "redesign"
+      ],
+      "options": [
+        "redesign",
+        "ballpark",
+        "elephant",
+        "silver"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në raport formal zyrtar zëvendësohet me folje precize si 'redesign / reconsider'."
+    },
+    {
+      "id": "c1-u08-l4-ex3",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Le ta adresojmë problemin kryesor që po shmangim (me 'elephant').",
+      "acceptedEn": [
+        "Let's address the elephant in the room.",
+        "Let us address the elephant in the room."
+      ],
+      "hintSq": "'The elephant in the room'.",
+      "errorTags": [],
+      "explanationSq": "Idiomë perfekte për mbledhje."
+    },
+    {
+      "id": "c1-u08-l4-ex4",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Çdo vështirësi sjell një anë pozitive (me 'silver lining').",
+      "tokens": [
+        "Every",
+        "setback",
+        "has",
+        "a",
+        "silver",
+        "lining."
+      ],
+      "acceptedEn": [
+        "Every setback has a silver lining."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Silver lining' = shpresa / ana pozitive brenda së keqes."
+    },
+    {
+      "id": "c1-u08-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh interpretimin e duhur:",
+      "audioTextEn": "Automation is a double-edged sword with far-reaching ramifications.",
+      "options": [
+        "Automatizimi është thikë me dy presa me pasoja komplekse afatgjata.",
+        "Automatizimi ka vetëm përfitime e zero rreziqe.",
+        "Automatizimi u ndalua në çdo industri."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Double-edged sword' + 'ramifications'."
+    },
+    {
+      "id": "c1-u08-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "They",
+        "stopped",
+        "moving",
+        "the",
+        "goalposts",
+        "once",
+        "contracts",
+        "clarified."
+      ],
+      "acceptedEn": [
+        "They stopped moving the goalposts once contracts clarified."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Stop + -ing' + 'moving the goalposts'."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "c1-u08-l02-grammar",
+  "unitId": "c1-u08-idioms-metaphors-register",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Idiomat fikse & Kontrolli i regjistrit (Bisedore vs Akademike)",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-c1-idioms-register",
+    "slug": "c1-idioms-and-register-control",
+    "titleSq": "Rregullat e formës së idiomave dhe përshtatja e regjistrit",
+    "explanationSq": "1) Idiomat janë blloqe fikse ku NUK ndryshohet numri a nyja: thuahet 'cut corners' (shumës), 'back to the drawing board' (pa 'a'), 'tip of the iceberg' (me 'the'), 'move the goalposts' (= ndryshon rregullat padrejtësisht pasi ka nisur loja), 'double-edged sword' (= shpatë me dy tehe). 2) Kontrolli i regjistrit (Register Control): idiomat gjallërojnë fjalimet dhe intervistat, por në akte ligjore a raporte formale zëvendësohen: 'tip of the iceberg' -> 'symptom of a wider issue'; 'cut corners' -> 'compromise standards'; 'move the goalposts' -> 'alter criteria mid-process'.",
+    "albanianContrastSq": "Shqipfolësit shpesh bëjnë dy gabime: së pari, përkthejnë fjalë për fjalë idiomën shqipe ('mos hidh benzinë zjarrit', 'i vuri pikat mbi i' nuk përkthehen literal!); së dyti, te 'cut corners' thonë njëjësin 'cut a corner' (GABIM!) ose futin një shprehje slengu në mes të një esesë akademike.",
+    "commonErrors": [
+      {
+        "wrong": "The supplier cut a corner on packaging to lower fees.",
+        "right": "The supplier cut corners on packaging to lower fees.",
+        "noteSq": "Idioma fikse është gjithmonë në shumës: 'cut corners'.",
+        "errorTag": "ALB_UNCOUNTABLE"
+      },
+      {
+        "wrong": "That minor complaint is just top of the iceberg.",
+        "right": "That minor complaint is just the tip of the iceberg.",
+        "noteSq": "Përdoret 'the TIP of the iceberg' (jo 'top').",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "C1"
+  },
+  "exercises": [
+    {
+      "id": "c1-u08-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë 'The client moved the goalposts'?",
+      "options": [
+        "Klienti ndryshoi padrejtësisht kriteret ose kërkesat pasi projekti kishte nisur.",
+        "Klienti e pëlqeu ndeshjen e futbollit.",
+        "Klienti uli çmimin e kontratës."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Move the goalposts' = ndryshon rregullat gjatë lojës."
+    },
+    {
+      "id": "c1-u08-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën fikse te 'double-edged ___':",
+      "sentenceWithBlank": "24/7 connectivity is a double-edged ___ for remote staff.",
+      "accepted": [
+        "sword"
+      ],
+      "options": [
+        "sword",
+        "knife",
+        "blade",
+        "edge"
+      ],
+      "errorTags": [],
+      "explanationSq": "'A double-edged sword' = diçka që ka njëkohësisht të mira dhe rreziqe."
+    },
+    {
+      "id": "c1-u08-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto: Duhet të kthehemi te tabela e vizatimit (të nisim nga e para).",
+      "tokens": [
+        "It's",
+        "time",
+        "to",
+        "go",
+        "back",
+        "to",
+        "the",
+        "drawing",
+        "board."
+      ],
+      "acceptedEn": [
+        "It's time to go back to the drawing board."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Go back to the drawing board' = rikonceptoj planin nga fillimi."
+    },
+    {
+      "id": "c1-u08-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Every",
+        "cloud",
+        "has",
+        "a",
+        "silver",
+        "lining."
+      ],
+      "acceptedEn": [
+        "Every cloud has a silver lining."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Shprehja e famshme për anën pozitive në çdo situatë të vështirë."
+    },
+    {
+      "id": "c1-u08-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Kjo është vetëm maja e ajsbergut.",
+      "acceptedEn": [
+        "This is just the tip of the iceberg.",
+        "That is just the tip of the iceberg.",
+        "This is only the tip of the iceberg."
+      ],
+      "hintSq": "'The tip of the iceberg'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "Kujdes: 'the tip', jo 'top'."
+    }
+  ]
+}
