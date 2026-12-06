@@ -1,0 +1,125 @@
+{
+  "id": "a2-u03-l02-grammar",
+  "unitId": "a2-u03-experiences",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Present Perfect vs Past Simple",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-a2-present-perfect",
+    "slug": "a2-present-perfect",
+    "titleSq": "Present Perfect (have/has + V3) kundrejt Past Simple",
+    "explanationSq": "Përdor Present Perfect ('have/has + pjesore V3') për përvoja deri tani pa kohë të caktuar ('I have been to Italy'), ose për gjendje që vazhdojnë nga e kaluara deri sot ('I have lived here since 2020'). Sapo përmend kohën e saktë të mbyllur ('yesterday, in 2019, last year'), përdor Past Simple ('I went to Italy in 2019').",
+    "albanianContrastSq": "Në shqip themi 'Jetoj këtu prej vitit 2020' (koha e tashme) ose 'E kam vizituar Romën dje'. Të dyja këto në anglisht janë gabim: gjendja që vazhdon kërkon 'have lived since 2020', ndërsa koha e saktë 'yesterday' kërkon 'visited' (pa 'have').",
+    "commonErrors": [
+      {
+        "wrong": "I live here since 2020.",
+        "right": "I have lived here since 2020.",
+        "noteSq": "Për veprimin që filloi në të shkuarën dhe vazhdon sot me 'since/for', anglishtja përdor Present Perfect.",
+        "errorTag": "ALB_PRESENT_PERFECT"
+      },
+      {
+        "wrong": "I have visited Rome yesterday.",
+        "right": "I visited Rome yesterday.",
+        "noteSq": "Me fjalë kohe të mbyllur ('yesterday, last week, in 2021') përdoret vetëm Past Simple.",
+        "errorTag": "ALB_PRESENT_PERFECT"
+      }
+    ],
+    "cefr": "A2"
+  },
+  "exercises": [
+    {
+      "id": "a2-u03-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "I have seen him yesterday.",
+        "I saw him yesterday.",
+        "I see him since 2020."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Sepse ka 'yesterday' (kohë e mbyllur), duhet Past Simple: 'I saw him'."
+    },
+    {
+      "id": "a2-u03-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur:",
+      "sentenceWithBlank": "Have you ___ tried Albanian byrek?",
+      "accepted": [
+        "ever"
+      ],
+      "options": [
+        "ever",
+        "yesterday",
+        "ago",
+        "since"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'Have you ever + V3?' është forma standarde për të pyetur për përvoja."
+    },
+    {
+      "id": "a2-u03-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ne kemi jetuar këtu për tre vjet.",
+      "tokens": [
+        "We",
+        "have",
+        "lived",
+        "here",
+        "for",
+        "three",
+        "years."
+      ],
+      "acceptedEn": [
+        "We have lived here for three years."
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'For + kohëzgjatje (three years)' shkon me Present Perfect."
+    },
+    {
+      "id": "a2-u03-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "They",
+        "haven't",
+        "arrived",
+        "at",
+        "the",
+        "airport",
+        "yet."
+      ],
+      "acceptedEn": [
+        "They haven't arrived at the airport yet."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Yet' shkon gjithmonë në fund të fjalisë mohore."
+    },
+    {
+      "id": "a2-u03-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: A ke qenë ndonjëherë në Londër?",
+      "acceptedEn": [
+        "Have you ever been to London?",
+        "Have you ever been to London"
+      ],
+      "hintSq": "Përdor 'Have you ever been to...?'",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Për vizita përdorim 'been to', jo 'been in'."
+    }
+  ]
+}

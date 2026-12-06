@@ -1,0 +1,141 @@
+{
+  "id": "a2-u03-l03-phrases",
+  "unitId": "a2-u03-experiences",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale për përvojat",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-have-you-ever",
+      "textEn": "Have you ever tried it?",
+      "meaningSq": "A e ke provuar ndonjëherë?",
+      "register": "neutral",
+      "contextSq": "Pyetje miqësore për ushqim, sport ose eksperiencë të re.",
+      "exampleEn": "It's a traditional dish. Have you ever tried it?",
+      "exampleSq": "Është pjatë tradicionale. A e ke provuar ndonjëherë?",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-so-far-so-good",
+      "textEn": "So far, so good.",
+      "meaningSq": "Deri tani, gjithçka mirë.",
+      "register": "informal",
+      "contextSq": "Kur dikush të pyet si po shkon puna e re ose kursi.",
+      "exampleEn": "How is your new job? — So far, so good!",
+      "exampleSq": "Si po shkon puna e re? — Deri tani, gjithçka mirë!",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-not-yet",
+      "textEn": "Not yet.",
+      "meaningSq": "Ende jo.",
+      "register": "neutral",
+      "contextSq": "Përgjigjja më e shkurtër dhe më natyrale kur s'e ke mbaruar diçka.",
+      "exampleEn": "Have you booked the tickets? — Not yet.",
+      "exampleSq": "A i ke rezervuar biletat? — Ende jo.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-been-there-done-that",
+      "textEn": "Been there, done that.",
+      "meaningSq": "E kam kaluar vetë atë / E njoh mirë atë situatë.",
+      "register": "informal",
+      "contextSq": "Përdoret me humor ose mirëkuptim kur ke pasur të njëjtën përvojë.",
+      "exampleEn": "Moving apartments is exhausting. — Tell me about it, been there, done that!",
+      "exampleSq": "Ndërrimi i banesës është i lodhshëm. — Mos më thuaj, e kam kaluar vetë!",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u03-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Kolegu të pyet: 'How is the project going?' Ti përgjigjesh pozitivisht:",
+      "options": [
+        "Not yet.",
+        "So far, so good.",
+        "What happened?"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'So far, so good' do të thotë 'Deri tani po shkon mirë'."
+    },
+    {
+      "id": "a2-u03-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Not yet.",
+          "sq": "Ende jo."
+        },
+        {
+          "id": "p2",
+          "en": "So far, so good.",
+          "sq": "Deri tani, gjithçka mirë."
+        },
+        {
+          "id": "p3",
+          "en": "Have you ever tried it?",
+          "sq": "A e ke provuar ndonjëherë?"
+        },
+        {
+          "id": "p4",
+          "en": "Been there, done that.",
+          "sq": "E kam kaluar vetë atë."
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza të natyrshme për të reaguar ndaj pyetjeve të përditshme."
+    },
+    {
+      "id": "a2-u03-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh përgjigjen e duhur:",
+      "audioTextEn": "Have you finished reading the book? Not yet.",
+      "options": [
+        "Ende nuk e ka mbaruar librin.",
+        "E mbaroi librin dje.",
+        "Nuk do ta lexojë kurrë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Not yet' = ende jo."
+    },
+    {
+      "id": "a2-u03-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "So far, so good.",
+      "acceptedSq": [
+        "Deri tani, gjithçka mirë.",
+        "Deri tani mirë.",
+        "Deri më tani, mirë."
+      ],
+      "hintSq": "Përdoret për diçka që po ecën mbarë deri tani.",
+      "errorTags": [],
+      "explanationSq": "Shprehje e shkurtër optimiste për ecurinë."
+    },
+    {
+      "id": "a2-u03-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo pyetjen: A e ke provuar ndonjëherë këtë?",
+      "tokens": [
+        "Have",
+        "you",
+        "ever",
+        "tried",
+        "this?"
+      ],
+      "acceptedEn": [
+        "Have you ever tried this?"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Pyetje klasike përvojash në Present Perfect."
+    }
+  ]
+}

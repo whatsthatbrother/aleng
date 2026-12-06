@@ -1,0 +1,137 @@
+{
+  "id": "a2-u05-l03-phrases",
+  "unitId": "a2-u05-health",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale për shëndetin",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-under-the-weather",
+      "textEn": "I feel a bit under the weather.",
+      "meaningSq": "Ndihem pak pa qejf / jo mirë me shëndet.",
+      "register": "informal",
+      "contextSq": "Idiomë elegante kur ke ftohje të lehtë ose lodhje.",
+      "exampleEn": "I won't come to the party; I feel a bit under the weather.",
+      "exampleSq": "Nuk do të vij në festë; ndihem pak pa qejf.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-get-well-soon",
+      "textEn": "Get well soon!",
+      "meaningSq": "Të shkuara! / Shërim të shpejtë!",
+      "register": "neutral",
+      "contextSq": "Urimi standard kur dikush është sëmurë.",
+      "exampleEn": "I heard you have a fever. Get well soon!",
+      "exampleSq": "Dëgjova që ke temperaturë. Shërim të shpejtë!",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-take-it-easy",
+      "textEn": "Take it easy.",
+      "meaningSq": "Merre shtruar / Mos u streso.",
+      "register": "informal",
+      "contextSq": "Këshillë miqësore për të pushuar ose për të mos u shqetësuar.",
+      "exampleEn": "You worked all week. Take it easy this Sunday.",
+      "exampleSq": "Punove gjithë javën. Merre shtruar këtë të diel.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-better-safe",
+      "textEn": "Better safe than sorry.",
+      "meaningSq": "Më mirë të ruhesh sesa të pendohesh.",
+      "register": "neutral",
+      "contextSq": "Kur kontrollon mjekun ose merr ombrellë për çdo rast.",
+      "exampleEn": "Let's check with the doctor—better safe than sorry.",
+      "exampleSq": "Le të kontrollohemi te mjeku — më mirë të ruhemi sesa të pendohemi.",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u05-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Mikja jote është me grip në shtëpi. Çfarë i shkruan?",
+      "options": [
+        "Get well soon!",
+        "Count me in!",
+        "So far, so good."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Get well soon!' = Shërim të shpejtë / Të shkuara!"
+    },
+    {
+      "id": "a2-u05-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Get well soon!",
+          "sq": "Shërim të shpejtë!"
+        },
+        {
+          "id": "p2",
+          "en": "Take it easy.",
+          "sq": "Merre shtruar."
+        },
+        {
+          "id": "p3",
+          "en": "Under the weather",
+          "sq": "Pak pa qejf / i sëmurë lehtë"
+        },
+        {
+          "id": "p4",
+          "en": "Better safe than sorry.",
+          "sq": "Më mirë të ruhesh."
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje shumë të ngrohta në komunikimin e përditshëm."
+    },
+    {
+      "id": "a2-u05-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "I feel a bit under the weather today.",
+      "options": [
+        "Ndihem pak pa qejf sot.",
+        "Sot është mot shumë i ngrohtë.",
+        "Po shkoj në plazh."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Under the weather' do të thotë i sëmurë lehtë ose i pafuqishëm."
+    },
+    {
+      "id": "a2-u05-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "Take it easy and rest.",
+      "acceptedSq": [
+        "Merre shtruar dhe pusho.",
+        "Qetësohu dhe pusho."
+      ],
+      "hintSq": "'Take it easy' = merre shtruar.",
+      "errorTags": [],
+      "explanationSq": "Shprehje praktike për t'i thënë dikujt të mos lodhet."
+    },
+    {
+      "id": "a2-u05-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo shprehjen: Më mirë të ruhesh sesa të pendohesh.",
+      "tokens": [
+        "Better",
+        "safe",
+        "than",
+        "sorry."
+      ],
+      "acceptedEn": [
+        "Better safe than sorry."
+      ],
+      "errorTags": [],
+      "explanationSq": "Proverb shumë i përdorur në anglishten e përditshme."
+    }
+  ]
+}

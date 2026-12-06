@@ -1,0 +1,141 @@
+{
+  "id": "a2-u02-l03-phrases",
+  "unitId": "a2-u02-plans-future",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale për planet",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-looking-forward",
+      "textEn": "I'm looking forward to it.",
+      "meaningSq": "Mezi po e pres!",
+      "register": "neutral",
+      "contextSq": "Përdoret si në mesazhe pune ashtu edhe me miq kur diçka e bukur po afrohet.",
+      "exampleEn": "See you on Saturday! I'm looking forward to it.",
+      "exampleSq": "Shihemi të shtunën! Mezi po e pres.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-count-me-in",
+      "textEn": "Count me in!",
+      "meaningSq": "Më llogarit edhe mua! / Jam brenda!",
+      "register": "informal",
+      "contextSq": "Kur pranon me entuziazëm një plan apo ftesë.",
+      "exampleEn": "A trip to Korça this Sunday? Count me in!",
+      "exampleSq": "Një udhëtim në Korçë këtë të diel? Më llogarit edhe mua!",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-play-by-ear",
+      "textEn": "Let's play it by ear.",
+      "meaningSq": "Të shohim si vijnë punët (vendosim atëherë).",
+      "register": "informal",
+      "contextSq": "Kur nuk bën plan të ngurtë dhe vendos sipas situatës.",
+      "exampleEn": "I'm not sure about dinner tonight. Let's play it by ear.",
+      "exampleSq": "Nuk jam i sigurt për darkën sonte. Të shohim si vijnë punët.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-get-right-on-it",
+      "textEn": "I'll get right on it.",
+      "meaningSq": "Po merrem menjëherë me këtë.",
+      "register": "neutral",
+      "contextSq": "Fraze shumë profesionale në punë kur merr një detyrë.",
+      "exampleEn": "Could you send that email? — Sure, I'll get right on it.",
+      "exampleSq": "A mund ta dërgosh atë email? — Sigurisht, po merrem menjëherë.",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u02-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Shokët organizojnë piknik dhe ti do të shkosh me patjetër. Çfarë thua?",
+      "options": [
+        "Count me in!",
+        "It slipped my mind.",
+        "Long story short."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Count me in!' do të thotë 'Më fut dhe mua në plan'."
+    },
+    {
+      "id": "a2-u02-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Count me in!",
+          "sq": "Më llogarit edhe mua!"
+        },
+        {
+          "id": "p2",
+          "en": "I'll get right on it.",
+          "sq": "Po merrem menjëherë me këtë."
+        },
+        {
+          "id": "p3",
+          "en": "Let's play it by ear.",
+          "sq": "Të shohim si vijnë punët."
+        },
+        {
+          "id": "p4",
+          "en": "I'm looking forward to it.",
+          "sq": "Mezi po e pres."
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje moderne për planifikim në punë dhe shoqëri."
+    },
+    {
+      "id": "a2-u02-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "I'm really looking forward to the weekend.",
+      "options": [
+        "Mezi po e pres fundjavën.",
+        "Fundjava shkoi shumë shpejt.",
+        "Më doli nga mendja fundjava."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Looking forward to' shpreh pritje me kënaqësi."
+    },
+    {
+      "id": "a2-u02-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "I'll get right on it.",
+      "acceptedSq": [
+        "Po merrem menjëherë me këtë.",
+        "Do ta bëj menjëherë.",
+        "Po merrem menjëherë."
+      ],
+      "hintSq": "Përdoret në punë kur fillon menjëherë.",
+      "errorTags": [],
+      "explanationSq": "'Get right on it' = nis menjëherë nga puna."
+    },
+    {
+      "id": "a2-u02-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Të shohim si vijnë punët.",
+      "tokens": [
+        "Let's",
+        "play",
+        "it",
+        "by",
+        "ear."
+      ],
+      "acceptedEn": [
+        "Let's play it by ear."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Let's play it by ear' është idiomë shumë e përdorur."
+    }
+  ]
+}

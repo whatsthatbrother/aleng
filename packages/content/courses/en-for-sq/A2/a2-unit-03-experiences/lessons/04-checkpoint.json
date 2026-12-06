@@ -1,0 +1,114 @@
+{
+  "id": "a2-u03-l04-checkpoint",
+  "unitId": "a2-u03-experiences",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Përvojat e jetës (Present Perfect)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u03-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "I work here since 2022.",
+        "I have worked here since 2022.",
+        "I have worked here yesterday."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Për gjendjen që zgjat nga 2022 deri sot duhet Present Perfect me 'since'."
+    },
+    {
+      "id": "a2-u03-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë mohore:",
+      "sentenceWithBlank": "She has ___ traveled by plane before.",
+      "accepted": [
+        "never"
+      ],
+      "options": [
+        "never",
+        "ever",
+        "yet",
+        "since"
+      ],
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ],
+      "explanationSq": "'Never' mban vetë kuptimin mohues pas 'has' (pa 'not')."
+    },
+    {
+      "id": "a2-u03-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Unë tashmë e kam dërguar mesazhin.",
+      "tokens": [
+        "I",
+        "have",
+        "already",
+        "sent",
+        "the",
+        "message."
+      ],
+      "acceptedEn": [
+        "I have already sent the message."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Already' vendoset pas 'have' dhe para pjesores 'sent'."
+    },
+    {
+      "id": "a2-u03-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ne shkuam në Paris në vitin 2022.",
+      "acceptedEn": [
+        "We went to Paris in 2022.",
+        "We went to Paris in 2022"
+      ],
+      "hintSq": "Kujdes: viti 2022 është kohë e mbyllur -> Past Simple!",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Me 'in 2022' përdorim Past Simple ('went'), jo 'have gone'."
+    },
+    {
+      "id": "a2-u03-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "They haven't replied to my message yet.",
+      "options": [
+        "Ata nuk i janë përgjigjur ende mesazhit tim.",
+        "Ata u përgjigjën dje.",
+        "Ata më telefonuan menjëherë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Haven't ... yet' = ende jo."
+    },
+    {
+      "id": "a2-u03-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Has",
+        "your",
+        "sister",
+        "ever",
+        "lived",
+        "abroad?"
+      ],
+      "acceptedEn": [
+        "Has your sister ever lived abroad?"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Me vetën e tretë njëjës ('your sister') përdoret 'Has'."
+    }
+  ]
+}

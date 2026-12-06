@@ -1,16 +1,25 @@
-import { getLevel, getUnitsForLevel } from "@aleng/content";
+import { getCourse, getUnitsForLevel, type CefrLevel } from "@aleng/content";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import { UnitPathMap } from "@/features/path/unit-path-map";
 
-export default async function LearnPage() {
-  const levelA1 = getLevel("A1");
-  const unitsWithLessons = getUnitsForLevel("A1");
+export default async function LearnPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ level?: string }>;
+}) {
+  const { level: requestedLevel } = await searchParams;
+  const course = getCourse();
+  const levelsData = course.levels.map((level) => ({
+    level,
+    unitsWithLessons: getUnitsForLevel(level.code),
+  }));
   const todayIso = new Date().toISOString().slice(0, 10);
 
   let isAuthenticated = false;
   const serverCompletedLessons: Record<string, { bestScore: number }> = {};
   let serverTodayXp = 0;
   let serverDailyGoalXp = 20;
+  let profileLevel: string | undefined;
 
   const supabase = await createServerSupabaseClient();
   if (supabase) {
@@ -28,7 +37,7 @@ export default async function LearnPage() {
             .eq("status", "completed"),
           supabase
             .from("profiles")
-            .select("daily_goal_xp")
+            .select("daily_goal_xp, current_level")
             .eq("user_id", userId)
             .maybeSingle(),
           supabase
@@ -46,12 +55,23 @@ export default async function LearnPage() {
       if (profile?.daily_goal_xp) {
         serverDailyGoalXp = profile.daily_goal_xp;
       }
+      if (profile?.current_level) {
+        profileLevel = profile.current_level;
+      }
       serverTodayXp = (todayXpRows ?? []).reduce(
         (sum, r) => sum + (r.amount ?? 0),
         0
       );
     }
   }
+
+  const availableCodes = new Set<string>(levelsData.map((l) => l.level.code));
+  const initialLevelCode: CefrLevel =
+    requestedLevel && availableCodes.has(requestedLevel)
+      ? (requestedLevel as CefrLevel)
+      : profileLevel && availableCodes.has(profileLevel)
+        ? (profileLevel as CefrLevel)
+        : (levelsData[0]?.level.code ?? "A1");
 
   return (
     <div className="space-y-4">
@@ -64,8 +84,8 @@ export default async function LearnPage() {
       </div>
 
       <UnitPathMap
-        level={levelA1}
-        unitsWithLessons={unitsWithLessons}
+        levelsData={levelsData}
+        initialLevelCode={initialLevelCode}
         todayIso={todayIso}
         isAuthenticated={isAuthenticated}
         serverCompletedLessons={serverCompletedLessons}

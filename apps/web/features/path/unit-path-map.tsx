@@ -16,7 +16,7 @@ import {
   Target,
   Trophy,
 } from "lucide-react";
-import type { LevelData, UnitWithLessons } from "@aleng/content";
+import type { CefrLevel, LevelData, UnitWithLessons } from "@aleng/content";
 import { DEFAULT_UNIT_UNLOCK_SCORE, isUnitUnlocked } from "@aleng/core";
 import { getTodayGuestXp, useGuestState } from "@/lib/progress/guest-store";
 import { buttonVariants } from "@/components/ui/button";
@@ -30,9 +30,14 @@ import {
 import { Progress } from "@/components/ui/progress";
 import { cn } from "@/lib/utils";
 
-interface UnitPathMapProps {
+export interface LevelPathData {
   level: LevelData;
   unitsWithLessons: UnitWithLessons[];
+}
+
+interface UnitPathMapProps {
+  levelsData: LevelPathData[];
+  initialLevelCode: CefrLevel;
   todayIso: string;
   isAuthenticated?: boolean;
   serverCompletedLessons?: Record<string, { bestScore: number }>;
@@ -55,8 +60,8 @@ const lessonLabelByType: Record<string, string> = {
 };
 
 export function UnitPathMap({
-  level,
-  unitsWithLessons,
+  levelsData,
+  initialLevelCode,
   todayIso,
   isAuthenticated = false,
   serverCompletedLessons = {},
@@ -64,6 +69,8 @@ export function UnitPathMap({
   serverDailyGoalXp = 20,
 }: UnitPathMapProps) {
   const guestState = useGuestState();
+  const [selectedLevelCode, setSelectedLevelCode] =
+    useState<CefrLevel>(initialLevelCode);
   const [expandedOverrides, setExpandedOverrides] = useState<
     Record<string, boolean>
   >({});
@@ -71,6 +78,11 @@ export function UnitPathMap({
   const completedMap = isAuthenticated
     ? serverCompletedLessons
     : guestState.completedLessons;
+
+  const activeLevelData =
+    levelsData.find((entry) => entry.level.code === selectedLevelCode) ??
+    levelsData[0]!;
+  const { level, unitsWithLessons } = activeLevelData;
 
   const todayXp = isAuthenticated
     ? serverTodayXp
@@ -84,35 +96,38 @@ export function UnitPathMap({
   );
   const dailyGoalMet = todayXp >= dailyGoalXp;
 
-  const unitStatuses = unitsWithLessons.map((entry, idx) => {
-    const prevEntry = idx > 0 ? unitsWithLessons[idx - 1] : undefined;
-    const prevCheckpoint = prevEntry?.lessons.find(
-      (l) => l.type === "checkpoint"
-    );
-    const prevCheckpointScore = prevCheckpoint
-      ? (completedMap[prevCheckpoint.id]?.bestScore ?? null)
-      : null;
-    const unlockThreshold =
-      prevEntry?.unit.unlockRule.minCheckpointScore ??
-      DEFAULT_UNIT_UNLOCK_SCORE;
+  const computeUnitStatuses = (entries: UnitWithLessons[]) =>
+    entries.map((entry, idx) => {
+      const prevEntry = idx > 0 ? entries[idx - 1] : undefined;
+      const prevCheckpoint = prevEntry?.lessons.find(
+        (l) => l.type === "checkpoint"
+      );
+      const prevCheckpointScore = prevCheckpoint
+        ? (completedMap[prevCheckpoint.id]?.bestScore ?? null)
+        : null;
+      const unlockThreshold =
+        prevEntry?.unit.unlockRule.minCheckpointScore ??
+        DEFAULT_UNIT_UNLOCK_SCORE;
 
-    const unlocked = isUnitUnlocked({
-      unitOrder: entry.unit.order,
-      previousUnitCheckpointScore: prevCheckpointScore,
-      minCheckpointScore: unlockThreshold,
+      const unlocked = isUnitUnlocked({
+        unitOrder: entry.unit.order,
+        previousUnitCheckpointScore: prevCheckpointScore,
+        minCheckpointScore: unlockThreshold,
+      });
+
+      const ownCheckpoint = entry.lessons.find((l) => l.type === "checkpoint");
+      const ownMin =
+        entry.unit.unlockRule.minCheckpointScore ?? DEFAULT_UNIT_UNLOCK_SCORE;
+      const ownCheckpointScore = ownCheckpoint
+        ? (completedMap[ownCheckpoint.id]?.bestScore ?? null)
+        : null;
+      const passed =
+        ownCheckpointScore !== null && ownCheckpointScore >= ownMin;
+
+      return { unlocked, passed };
     });
 
-    const ownCheckpoint = entry.lessons.find((l) => l.type === "checkpoint");
-    const ownMin =
-      entry.unit.unlockRule.minCheckpointScore ?? DEFAULT_UNIT_UNLOCK_SCORE;
-    const ownCheckpointScore = ownCheckpoint
-      ? (completedMap[ownCheckpoint.id]?.bestScore ?? null)
-      : null;
-    const passed =
-      ownCheckpointScore !== null && ownCheckpointScore >= ownMin;
-
-    return { unlocked, passed };
-  });
+  const unitStatuses = computeUnitStatuses(unitsWithLessons);
 
   const firstActiveIdx = unitStatuses.findIndex((s) => s.unlocked && !s.passed);
   const defaultExpandedId =
@@ -146,13 +161,77 @@ export function UnitPathMap({
   };
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-5">
+      {/* Level Switcher */}
+      {levelsData.length > 1 && (
+        <div
+          role="tablist"
+          aria-label="Nivelet CEFR"
+          className="flex flex-wrap gap-2"
+        >
+          {levelsData.map(({ level: lvl, unitsWithLessons: lvlUnits }) => {
+            const passedCount = computeUnitStatuses(lvlUnits).filter(
+              (s) => s.passed
+            ).length;
+            const active = lvl.code === level.code;
+            return (
+              <button
+                key={lvl.code}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setSelectedLevelCode(lvl.code)}
+                className={cn(
+                  "flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-bold transition-all",
+                  active
+                    ? lvl.code === "A2"
+                      ? "border-sky-500 bg-sky-50 text-sky-900 shadow-sm dark:bg-sky-950/50 dark:text-sky-200"
+                      : "border-emerald-500 bg-emerald-50 text-emerald-900 shadow-sm dark:bg-emerald-950/50 dark:text-emerald-200"
+                    : "border-border/80 bg-card text-muted-foreground hover:text-foreground"
+                )}
+              >
+                <span
+                  className={cn(
+                    "inline-flex h-5 items-center rounded-md px-1.5 text-[11px] font-extrabold",
+                    active
+                      ? lvl.code === "A2"
+                        ? "bg-sky-600 text-white dark:bg-sky-500 dark:text-zinc-950"
+                        : "bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950"
+                      : "bg-muted text-muted-foreground"
+                  )}
+                >
+                  {lvl.code}
+                </span>
+                <span>{lvl.titleSq.replace(/\s*\([^)]+\)$/, "")}</span>
+                <span className="text-[11px] font-semibold opacity-75">
+                  {passedCount}/{lvlUnits.length}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      )}
+
       {/* Level + Daily Goal Summary */}
       <div className="grid gap-3 md:grid-cols-3">
-        <Card className="md:col-span-2 border-emerald-500/30 bg-gradient-to-br from-emerald-50 via-card to-card dark:from-emerald-950/50">
+        <Card
+          className={cn(
+            "md:col-span-2 bg-gradient-to-br via-card to-card",
+            level.code === "A2"
+              ? "border-sky-500/30 from-sky-50 dark:from-sky-950/50"
+              : "border-emerald-500/30 from-emerald-50 dark:from-emerald-950/50"
+          )}
+        >
           <CardHeader className="pb-3">
             <div className="flex items-center justify-between">
-              <span className="inline-flex items-center rounded-full bg-emerald-500/15 px-3 py-0.5 text-xs font-bold text-emerald-700 dark:text-emerald-400">
+              <span
+                className={cn(
+                  "inline-flex items-center rounded-full px-3 py-0.5 text-xs font-bold",
+                  level.code === "A2"
+                    ? "bg-sky-500/15 text-sky-700 dark:text-sky-400"
+                    : "bg-emerald-500/15 text-emerald-700 dark:text-emerald-400"
+                )}
+              >
                 Niveli {level.code}
               </span>
               <span className="text-xs text-muted-foreground">

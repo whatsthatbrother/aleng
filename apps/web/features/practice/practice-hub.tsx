@@ -221,7 +221,7 @@ export function PracticeHub({
                   </div>
                   <div className="min-w-0">
                     <CardTitle className="text-sm">
-                      Biblioteka &amp; Fjalori A1
+                      Biblioteka &amp; Fjalori (A1–A2)
                     </CardTitle>
                     <CardDescription className="text-[11px] truncate">
                       {libraryCounts.vocab} fjalë • {libraryCounts.phrases} fraza

@@ -1,0 +1,146 @@
+{
+  "id": "a2-u01-l03-phrases",
+  "unitId": "a2-u01-past-simple",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale për të shkuarën",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-what-happened",
+      "textEn": "What happened?",
+      "meaningSq": "Çfarë ndodhi?",
+      "register": "neutral",
+      "contextSq": "Përdoret menjëherë kur pyet për një ngjarje ose problem që ka ndodhur.",
+      "exampleEn": "You look worried. What happened?",
+      "exampleSq": "Dukesh i shqetësuar. Çfarë ndodhi?",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-slipped-mind",
+      "textEn": "It completely slipped my mind.",
+      "meaningSq": "Më doli krejtësisht nga mendja.",
+      "register": "informal",
+      "contextSq": "Mënyrë shumë natyrale për të thënë 'harrova fare'.",
+      "exampleEn": "I meant to call you, but it completely slipped my mind.",
+      "exampleSq": "Kisha ndërmend të të telefonoja, por më doli krejtësisht nga mendja.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-long-story-short",
+      "textEn": "Long story short...",
+      "meaningSq": "Shkurt muhabeti / Për ta prerë shkurt...",
+      "register": "informal",
+      "contextSq": "Kur përmbledh një histori të gjatë në rezultatin kryesor.",
+      "exampleEn": "Long story short, we missed the bus and walked home.",
+      "exampleSq": "Për ta prerë shkurt, e humbëm autobusin dhe ecëm në këmbë.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-few-days-ago",
+      "textEn": "A few days ago",
+      "meaningSq": "Para disa ditësh",
+      "register": "neutral",
+      "contextSq": "'Ago' vendoset gjithmonë pas periudhës kohore (jo para si 'para disa ditësh').",
+      "exampleEn": "I met him at the office a few days ago.",
+      "exampleSq": "E takova në zyrë para disa ditësh.",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u01-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua natyrshëm në anglisht 'Më doli krejtësisht nga mendja'?",
+      "options": [
+        "It stayed in my hand.",
+        "It completely slipped my mind.",
+        "My mind went away."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'It slipped my mind' është shprehja idiomatike për 'harrova'."
+    },
+    {
+      "id": "a2-u01-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat angleze me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "What happened?",
+          "sq": "Çfarë ndodhi?"
+        },
+        {
+          "id": "p2",
+          "en": "Long story short",
+          "sq": "Për ta prerë shkurt"
+        },
+        {
+          "id": "p3",
+          "en": "A few days ago",
+          "sq": "Para disa ditësh"
+        },
+        {
+          "id": "p4",
+          "en": "It slipped my mind",
+          "sq": "Më doli nga mendja"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje shumë të shpeshta kur tregon histori."
+    },
+    {
+      "id": "a2-u01-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Long story short, we returned home late.",
+      "options": [
+        "Për ta prerë shkurt, u kthyem vonë në shtëpi.",
+        "Historia ishte e shkurtër dhe e bukur.",
+        "Para disa ditësh u kthyem herët."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Long story short' përdoret për të përmbledhur shpejt."
+    },
+    {
+      "id": "a2-u01-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "I saw her two days ago.",
+      "acceptedSq": [
+        "E pashë para dy ditësh.",
+        "Unë e pashë atë para dy ditësh.",
+        "E pashë dy ditë më parë."
+      ],
+      "hintSq": "'Two days ago' = para dy ditësh.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Në anglisht 'ago' shkon pas numrit të ditëve ('two days ago')."
+    },
+    {
+      "id": "a2-u01-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Çfarë ndodhi para disa ditësh?",
+      "tokens": [
+        "What",
+        "happened",
+        "a",
+        "few",
+        "days",
+        "ago?"
+      ],
+      "acceptedEn": [
+        "What happened a few days ago?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Me 'What' si kryefjalë nuk përdorim 'did': 'What happened?'"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "a2-u04-l04-checkpoint",
+  "unitId": "a2-u04-comparisons",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Krahasimet dhe zgjedhjet",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u04-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "My brother is taller from me.",
+        "My brother is taller than me.",
+        "My brother is more tall than me."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_ADJ_POSITION"
+      ],
+      "explanationSq": "'Tall' merr '-er' dhe ndiqet nga 'than'."
+    },
+    {
+      "id": "a2-u04-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe pas 'depends':",
+      "sentenceWithBlank": "Our plan depends ___ the weather.",
+      "accepted": [
+        "on"
+      ],
+      "options": [
+        "on",
+        "from",
+        "of",
+        "at"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Gjithmonë 'depend on'."
+    },
+    {
+      "id": "a2-u04-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Kjo dhomë është më pak e mbushur.",
+      "tokens": [
+        "This",
+        "room",
+        "is",
+        "less",
+        "crowded."
+      ],
+      "acceptedEn": [
+        "This room is less crowded."
+      ],
+      "errorTags": [],
+      "explanationSq": "'Less + mbiemër' tregon shkallën më të ulët ('më pak')."
+    },
+    {
+      "id": "a2-u04-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ky është hoteli më i mirë në qytet.",
+      "acceptedEn": [
+        "This is the best hotel in the city.",
+        "This is the best hotel in town."
+      ],
+      "hintSq": "Përdor 'the best hotel'.",
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ],
+      "explanationSq": "'Good → better → the best'."
+    },
+    {
+      "id": "a2-u04-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "The test wasn't as difficult as I thought.",
+      "options": [
+        "Testi nuk ishte aq i vështirë sa mendoja.",
+        "Testi ishte më i vështiri i vitit.",
+        "Do ta bëj testin nesër."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Wasn't as difficult as' = nuk ishte aq i vështirë sa..."
+    },
+    {
+      "id": "a2-u04-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "I",
+        "prefer",
+        "quality",
+        "to",
+        "a",
+        "cheap",
+        "price."
+      ],
+      "acceptedEn": [
+        "I prefer quality to a cheap price."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Struktura e saktë: 'prefer X to Y'."
+    }
+  ]
+}

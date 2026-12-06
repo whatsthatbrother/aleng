@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { CheckCircle2, X, XCircle } from "lucide-react";
-import type { Exercise, LessonData } from "@aleng/content";
+import type { CefrLevel, Exercise, LessonData } from "@aleng/content";
 import {
   DEFAULT_UNIT_UNLOCK_SCORE,
   gradeExercise,
@@ -32,6 +32,7 @@ import { cn } from "@/lib/utils";
 
 interface LessonPlayerProps {
   lesson: LessonData;
+  levelCode?: CefrLevel;
   nextLessonId?: string;
   nextUnitTitleSq?: string;
   minCheckpointScore?: number;
@@ -86,6 +87,7 @@ function formatExpectedAnswer(exercise: Exercise, expected: unknown): string {
 
 export function LessonPlayer({
   lesson,
+  levelCode = "A1",
   nextLessonId,
   nextUnitTitleSq,
   minCheckpointScore = DEFAULT_UNIT_UNLOCK_SCORE,
@@ -248,7 +250,7 @@ export function LessonPlayer({
       <header className="sticky top-0 z-20 border-b border-border/60 bg-background/90 backdrop-blur-md">
         <div className="mx-auto flex h-14 max-w-2xl items-center gap-3 px-4">
           <Link
-            href="/learn"
+            href={`/learn?level=${levelCode}`}
             className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-muted-foreground hover:bg-muted hover:text-foreground"
             aria-label="Dil nga mësimi"
           >
@@ -341,6 +343,7 @@ export function LessonPlayer({
         {stage === "summary" && summaryData && (
           <LessonSummary
             lessonTitle={lesson.titleSq}
+            levelCode={levelCode}
             accuracyPercent={summaryData.accuracyPercent}
             xpEarned={summaryData.xpEarned}
             perfectBonus={summaryData.perfectBonus}

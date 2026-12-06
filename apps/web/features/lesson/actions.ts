@@ -2,7 +2,12 @@
 
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { getLesson, getUnitsForLevel } from "@aleng/content";
+import {
+  getCourse,
+  getLesson,
+  getUnitsForLevel,
+  type UnitWithLessons,
+} from "@aleng/content";
 import {
   calculateLessonXp,
   DEFAULT_UNIT_UNLOCK_SCORE,
@@ -50,18 +55,30 @@ function getTodayUtcDate(): string {
   return new Date().toISOString().slice(0, 10);
 }
 
+function findUnitContext(unitId: string): {
+  currentUnitEntry?: UnitWithLessons;
+  nextUnitEntry?: UnitWithLessons;
+} {
+  for (const lvl of getCourse().levels) {
+    const units = getUnitsForLevel(lvl.code);
+    const idx = units.findIndex((u) => u.unit.id === unitId);
+    if (idx >= 0) {
+      return {
+        currentUnitEntry: units[idx],
+        nextUnitEntry: units[idx + 1],
+      };
+    }
+  }
+  return {};
+}
+
 export async function completeLessonAction(
   rawInput: CompleteLessonInput
 ): Promise<CompleteLessonResult> {
   const input = completeLessonSchema.parse(rawInput);
 
   const lesson = getLesson(input.lessonId);
-  const a1Units = getUnitsForLevel("A1");
-  const currentUnitIdx = a1Units.findIndex((u) => u.unit.id === lesson.unitId);
-  const currentUnitEntry =
-    currentUnitIdx >= 0 ? a1Units[currentUnitIdx] : undefined;
-  const nextUnitEntry =
-    currentUnitIdx >= 0 ? a1Units[currentUnitIdx + 1] : undefined;
+  const { currentUnitEntry, nextUnitEntry } = findUnitContext(lesson.unitId);
 
   const minScore =
     currentUnitEntry?.unit.unlockRule.minCheckpointScore ??

@@ -70,6 +70,7 @@ export interface ProfileSummary {
   streakFreezes: number;
   completedLessonsCount: number;
   completedUnitsCount: number;
+  lessonScores: Record<string, number>;
   practiceCounts: PracticeCounts;
 }
 
@@ -77,6 +78,15 @@ export interface CheckpointSpec {
   unitId: string;
   checkpointId: string;
   minScore: number;
+}
+
+export interface LevelMasterySpec {
+  code: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
+  titleSq: string;
+  totalUnits: number;
+  totalLessons: number;
+  lessonIds: string[];
+  checkpoints: CheckpointSpec[];
 }
 
 const goalLabels: Record<ProfileSummary["goal"], string> = {
@@ -91,15 +101,13 @@ const dailyGoalOptions = [10, 20, 30, 50] as const;
 export function ProfileView({
   serverProfile,
   todayIso,
-  totalUnits,
   totalLessons,
-  checkpointSpecs,
+  levelMasterySpecs,
 }: {
   serverProfile: ProfileSummary | null;
   todayIso: string;
-  totalUnits: number;
   totalLessons: number;
-  checkpointSpecs: CheckpointSpec[];
+  levelMasterySpecs: LevelMasterySpec[];
 }) {
   const guest = useGuestState();
   const [isPending, startTransition] = useTransition();
@@ -117,12 +125,14 @@ export function ProfileView({
   const streakLongest = serverProfile?.streakLongest ?? guest.streak.longest;
   const streakFreezes = serverProfile?.streakFreezes ?? guest.streak.freezes;
 
+  const allCheckpoints = levelMasterySpecs.flatMap((l) => l.checkpoints);
+
   const completedCount = serverProfile
     ? serverProfile.completedLessonsCount
     : Object.keys(guest.completedLessons).length;
   const completedUnitsCount = serverProfile
     ? serverProfile.completedUnitsCount
-    : checkpointSpecs.filter((spec) => {
+    : allCheckpoints.filter((spec) => {
         const entry = guest.completedLessons[spec.checkpointId];
         return entry !== undefined && entry.bestScore >= spec.minScore;
       }).length;
@@ -209,10 +219,10 @@ export function ProfileView({
     100,
     Math.round((todayXp / Math.max(1, dailyGoalXp)) * 100)
   );
-  const masteryPercent =
-    totalLessons > 0
-      ? Math.round((completedCount / totalLessons) * 100)
-      : 0;
+  const getLessonBestScore = (lessonId: string): number | undefined =>
+    serverProfile
+      ? serverProfile.lessonScores[lessonId]
+      : guest.completedLessons[lessonId]?.bestScore;
 
   const applyPrefsUpdate = (patch: {
     accentPref?: AccentPref;
@@ -312,7 +322,7 @@ export function ProfileView({
             </div>
           </div>
 
-          <div className="grid gap-2.5 sm:grid-cols-2">
+          <div className="space-y-2.5">
             <div className="rounded-xl border border-border/60 bg-background/40 p-3 space-y-2">
               <div className="flex items-center justify-between text-xs">
                 <span className="inline-flex items-center gap-1.5 font-semibold text-amber-700 dark:text-amber-400">
@@ -326,17 +336,45 @@ export function ProfileView({
               <Progress value={dailyGoalPercent} className="h-2" />
             </div>
 
-            <div className="rounded-xl border border-border/60 bg-background/40 p-3 space-y-2">
-              <div className="flex items-center justify-between text-xs">
-                <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-700 dark:text-emerald-400">
-                  <Trophy className="h-3.5 w-3.5" />
-                  Zotërimi A1 ({masteryPercent}%)
-                </span>
-                <span className="font-bold">
-                  {completedUnitsCount} / {totalUnits} njësi
-                </span>
-              </div>
-              <Progress value={masteryPercent} className="h-2" />
+            <div className="grid gap-2.5 sm:grid-cols-2">
+              {levelMasterySpecs.map((lvl) => {
+                const lvlCompletedLessons = lvl.lessonIds.filter(
+                  (id) => getLessonBestScore(id) !== undefined
+                ).length;
+                const lvlCompletedUnits = lvl.checkpoints.filter((spec) => {
+                  const sc = getLessonBestScore(spec.checkpointId);
+                  return sc !== undefined && sc >= spec.minScore;
+                }).length;
+                const lvlPct =
+                  lvl.totalLessons > 0
+                    ? Math.round((lvlCompletedLessons / lvl.totalLessons) * 100)
+                    : 0;
+
+                return (
+                  <div
+                    key={lvl.code}
+                    className="rounded-xl border border-border/60 bg-background/40 p-3 space-y-2"
+                  >
+                    <div className="flex items-center justify-between text-xs">
+                      <span
+                        className={cn(
+                          "inline-flex items-center gap-1.5 font-semibold",
+                          lvl.code === "A2"
+                            ? "text-sky-700 dark:text-sky-400"
+                            : "text-emerald-700 dark:text-emerald-400"
+                        )}
+                      >
+                        <Trophy className="h-3.5 w-3.5" />
+                        Zotërimi {lvl.code} ({lvlPct}%)
+                      </span>
+                      <span className="font-bold">
+                        {lvlCompletedUnits} / {lvl.totalUnits} njësi
+                      </span>
+                    </div>
+                    <Progress value={lvlPct} className="h-2" />
+                  </div>
+                );
+              })}
             </div>
           </div>
 

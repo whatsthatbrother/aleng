@@ -1,0 +1,113 @@
+{
+  "id": "a2-u02-l04-checkpoint",
+  "unitId": "a2-u02-plans-future",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Planet dhe e ardhmja",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u02-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë gramatikisht:",
+      "options": [
+        "They will going to move next month.",
+        "They are going to move next month.",
+        "Are going to move next month."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Plani i vendosur: 'They are going to move'."
+    },
+    {
+      "id": "a2-u02-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë për vendim të çastit:",
+      "sentenceWithBlank": "It's cold in here. I ___ close the window.",
+      "accepted": [
+        "will",
+        "'ll"
+      ],
+      "options": [
+        "will",
+        "going to",
+        "am",
+        "did"
+      ],
+      "errorTags": [],
+      "explanationSq": "Vendim spontan në moment: 'I will / I'll close...'"
+    },
+    {
+      "id": "a2-u02-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ajo do të studiojë sonte.",
+      "tokens": [
+        "She",
+        "is",
+        "going",
+        "to",
+        "study",
+        "tonight."
+      ],
+      "acceptedEn": [
+        "She is going to study tonight."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Plan i qartë: 'She is going to study'."
+    },
+    {
+      "id": "a2-u02-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Do të bjerë shi nesër me gjasë.",
+      "acceptedEn": [
+        "It will probably rain tomorrow.",
+        "It'll probably rain tomorrow."
+      ],
+      "hintSq": "Mos harro kryefjalën 'It'!",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Me 'probably' zakonisht përdorim 'It will probably...'."
+    },
+    {
+      "id": "a2-u02-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh përgjigjen e saktë:",
+      "audioTextEn": "Count me in for Saturday's dinner!",
+      "options": [
+        "Më llogarit edhe mua për darkën e së shtunës!",
+        "Të shohim si vijnë punët të shtunën.",
+        "Orari im është i zënë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Count me in' tregon se je gati të bashkohesh."
+    },
+    {
+      "id": "a2-u02-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e duhur:",
+      "tokens": [
+        "I'm",
+        "looking",
+        "forward",
+        "to",
+        "seeing",
+        "you."
+      ],
+      "acceptedEn": [
+        "I'm looking forward to seeing you."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'looking forward to', folja merr '-ing': 'seeing you'."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "a2-u06-l02-grammar",
+  "unitId": "a2-u06-invitations",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Kërkesa të sjellshme, Borrow/Lend & Say/Tell",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-a2-polite-requests-modals",
+    "slug": "a2-polite-requests-modals",
+    "titleSq": "Mirësjellja: Could / Would you like / Might & Borrow vs Lend",
+    "explanationSq": "Për kërkesa të sjellshme përdor 'Could you...?' ose 'Would you mind + -ing?'. Për ftesa përdor 'Would you like to...?'. 'Might' tregon mundësi (50%: 'I might come later'). Kujdes dy kurthe të shpeshta: 'Can I borrow your pen?' (marr) vs 'Can you lend me your pen?' (më jep); dhe 'say something (to me)' vs 'tell me something' (pa 'to').",
+    "albanianContrastSq": "Në shqip e njëjta fjalë 'marr/jap hua' ndonjëherë ngatërrohet në anglisht ('Can you borrow me...?'). Gjithashtu 'I told to him' është gabim sepse 'tell' nuk merr 'to'.",
+    "commonErrors": [
+      {
+        "wrong": "Can you borrow me your charger?",
+        "right": "Can you lend me your charger?",
+        "noteSq": "Ti nuk mund të thuash 'borrow me'; kur tjetri ta jep, përdoret 'lend me'.",
+        "errorTag": "ALB_FALSE_FRIEND"
+      },
+      {
+        "wrong": "Tell to him about the party.",
+        "right": "Tell him about the party.",
+        "noteSq": "'Tell' ndiqet menjëherë nga personi pa parafjalën 'to'.",
+        "errorTag": "ALB_SAY_TELL"
+      }
+    ],
+    "cefr": "A2"
+  },
+  "exercises": [
+    {
+      "id": "a2-u06-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "Please tell to Anna that we are waiting.",
+        "Please tell Anna that we are waiting.",
+        "Please say Anna that we are waiting."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "'Tell + person' (pa 'to'); 'Say + something (to person)'."
+    },
+    {
+      "id": "a2-u06-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e duhur (ti po ma jep mua hua):",
+      "sentenceWithBlank": "Could you ___ me five euros until tomorrow?",
+      "accepted": [
+        "lend"
+      ],
+      "options": [
+        "lend",
+        "borrow",
+        "say",
+        "reply"
+      ],
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Lend me' = më jep hua."
+    },
+    {
+      "id": "a2-u06-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto ftesën e sjellshme: A do të doje të vije me ne?",
+      "tokens": [
+        "Would",
+        "you",
+        "like",
+        "to",
+        "come",
+        "with",
+        "us?"
+      ],
+      "acceptedEn": [
+        "Would you like to come with us?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Would you like to + folje' është ftesa më e sjellshme dhe natyrale."
+    },
+    {
+      "id": "a2-u06-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "May",
+        "I",
+        "borrow",
+        "your",
+        "notebook",
+        "for",
+        "a",
+        "minute?"
+      ],
+      "acceptedEn": [
+        "May I borrow your notebook for a minute?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'May I borrow...' është kërkesë shumë e sjellshme lejeje."
+    },
+    {
+      "id": "a2-u06-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ndoshta vij më vonë (përdor 'might').",
+      "acceptedEn": [
+        "I might come later.",
+        "I might come later"
+      ],
+      "hintSq": "Përdor 'I might + come'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Pas 'might' vjen direkt folja bazë pa 'to'."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "a2-u06-l03-phrases",
+  "unitId": "a2-u06-invitations",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale për ftesa & mirësjellje",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-would-you-mind",
+      "textEn": "Would you mind opening the window?",
+      "meaningSq": "A do ta kishe problem ta hapje dritaren?",
+      "register": "formal",
+      "contextSq": "Pas 'Would you mind' vjen folja me '-ing'. Shumë e sjellshme!",
+      "exampleEn": "It's warm here. Would you mind opening the window?",
+      "exampleSq": "Është nxehtë këtu. A do ta kishe problem ta hapje dritaren?",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-love-to",
+      "textEn": "I'd love to, thanks!",
+      "meaningSq": "Me shumë kënaqësi, faleminderit!",
+      "register": "neutral",
+      "contextSq": "Mënyra më e ngrohtë për të pranuar një ftesë.",
+      "exampleEn": "Would you like to join us for lunch? — I'd love to, thanks!",
+      "exampleSq": "A dëshiron të bashkohesh me ne për drekë? — Me shumë kënaqësi, faleminderit!",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-cant-make-it",
+      "textEn": "Sorry, I can't make it.",
+      "meaningSq": "Më fal, nuk mund të vij / s'ia dal dot.",
+      "register": "informal",
+      "contextSq": "Mënyrë e sjellshme dhe natyrale për të refuzuar një ftesë.",
+      "exampleEn": "Thanks for inviting me, but sorry, I can't make it tonight.",
+      "exampleSq": "Faleminderit që më ftove, por më fal, s'mund të vij sonte.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-no-worries",
+      "textEn": "No worries at all.",
+      "meaningSq": "Asnjë problem fare / Mos u shqetëso.",
+      "register": "informal",
+      "contextSq": "Përgjigjja miqësore kur dikush të kërkon falje.",
+      "exampleEn": "Sorry I'm late! — No worries at all, take a seat.",
+      "exampleSq": "Më fal që u vonova! — Asnjë problem fare, ulu.",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u06-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Të ftojnë për kafe por je i zënë. Si refuzon me mirësjellje?",
+      "options": [
+        "Sorry, I can't make it.",
+        "Tell to them no.",
+        "Count me in!"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Sorry, I can't make it' do të thotë 'Më fal, nuk ia dal dot të vij'."
+    },
+    {
+      "id": "a2-u06-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "I'd love to, thanks!",
+          "sq": "Me shumë kënaqësi, faleminderit!"
+        },
+        {
+          "id": "p2",
+          "en": "Sorry, I can't make it.",
+          "sq": "Më fal, nuk vij dot."
+        },
+        {
+          "id": "p3",
+          "en": "No worries at all.",
+          "sq": "Asnjë problem fare."
+        },
+        {
+          "id": "p4",
+          "en": "Would you mind...?",
+          "sq": "A do ta kishe problem...?"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Katër shprehje themelore të komunikimit të sjellshëm."
+    },
+    {
+      "id": "a2-u06-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "No worries at all, we just arrived too.",
+      "options": [
+        "Asnjë problem fare, edhe ne sapo mbërritëm.",
+        "Me shumë kënaqësi do të vij.",
+        "Nuk mund të vij sonte."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'No worries at all' qetëson tjetrin kur kërkon falje."
+    },
+    {
+      "id": "a2-u06-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "I'd love to, thanks!",
+      "acceptedSq": [
+        "Me shumë kënaqësi, faleminderit!",
+        "Me kënaqësi, faleminderit!",
+        "Do ta doja shumë, faleminderit!"
+      ],
+      "hintSq": "Pranim i ngrohtë i një ftese.",
+      "errorTags": [],
+      "explanationSq": "'I'd love to' = Do ta doja shumë / Me shumë kënaqësi."
+    },
+    {
+      "id": "a2-u06-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo kërkesën e sjellshme: A do ta kishe problem të prisje?",
+      "tokens": [
+        "Would",
+        "you",
+        "mind",
+        "waiting?"
+      ],
+      "acceptedEn": [
+        "Would you mind waiting?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'Would you mind' vjen folja me '-ing': 'waiting'."
+    }
+  ]
+}

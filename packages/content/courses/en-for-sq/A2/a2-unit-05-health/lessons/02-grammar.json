@@ -1,0 +1,124 @@
+{
+  "id": "a2-u05-l02-grammar",
+  "unitId": "a2-u05-health",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Should, Must dhe Have to",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-a2-modals-should-must",
+    "slug": "a2-modals-should-must",
+    "titleSq": "Foljet modale: 'should', 'must' dhe 'have to'",
+    "explanationSq": "'Should / shouldn't' përdoret për këshilla ('You should rest'). 'Must' dhe 'have to' shprehin detyrim. Kujdes: 'mustn't' do të thotë NDALOHET (p.sh. 'You mustn't smoke here'), kurse 'don't have to' do të thotë NUK ËSHTË E NEVOJSHME ('You don't have to come tomorrow'). Pas 'should' dhe 'must' kurrë nuk vendoset 'to'.",
+    "albanianContrastSq": "Në shqip themi 'Duhet të pushosh' dhe përkthejmë fjalë-për-fjalë me 'to': 'You should to rest' — ky është gabim i shpeshtë! Pas 'should / must / can' folja vjen menjëherë pa 'to'.",
+    "commonErrors": [
+      {
+        "wrong": "You should to drink more water.",
+        "right": "You should drink more water.",
+        "noteSq": "Pas 'should' (dhe 'must') nuk vendoset kurrë 'to'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "I must to see a doctor.",
+        "right": "I must see a doctor.",
+        "noteSq": "Vetëm 'have to' merr 'to'; 'must' lidhet direkt me foljen ('must see').",
+        "errorTag": "ALB_WORD_ORDER"
+      }
+    ],
+    "cefr": "A2"
+  },
+  "exercises": [
+    {
+      "id": "a2-u05-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh këshillën e saktë:",
+      "options": [
+        "You should to stay home.",
+        "You should stay home.",
+        "You should staying home."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'should' përdoret folja bazë pa 'to' dhe pa '-ing'."
+    },
+    {
+      "id": "a2-u05-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Nesër është e diel, prandaj nuk është e nevojshme të zgjohesh herët:",
+      "sentenceWithBlank": "You ___ have to wake up early tomorrow.",
+      "accepted": [
+        "don't",
+        "do not"
+      ],
+      "options": [
+        "don't",
+        "mustn't",
+        "shouldn't",
+        "aren't"
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "'Don't have to' = nuk është e detyrueshme (ndryshe nga 'mustn't' = ndalohet)."
+    },
+    {
+      "id": "a2-u05-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Nuk duhet të vozitësh kur je i lodhur.",
+      "tokens": [
+        "You",
+        "mustn't",
+        "drive",
+        "when",
+        "you",
+        "are",
+        "tired."
+      ],
+      "acceptedEn": [
+        "You mustn't drive when you are tired."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Mustn't' shpreh ndalim të rreptë ose rrezik."
+    },
+    {
+      "id": "a2-u05-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Should",
+        "I",
+        "take",
+        "this",
+        "medicine",
+        "twice",
+        "daily?"
+      ],
+      "acceptedEn": [
+        "Should I take this medicine twice daily?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetja me 'should' del përpara kryefjalës: 'Should I take...?'"
+    },
+    {
+      "id": "a2-u05-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ti duhet të pushosh sot.",
+      "acceptedEn": [
+        "You should rest today.",
+        "You must rest today."
+      ],
+      "hintSq": "Përdor 'You should rest' (pa 'to'!).",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'should' vjen direkt 'rest'."
+    }
+  ]
+}

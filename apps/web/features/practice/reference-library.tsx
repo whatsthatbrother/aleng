@@ -34,6 +34,7 @@ import { cn } from "@/lib/utils";
 
 type LibraryTab = "vocab" | "phrases" | "grammar" | "false_friends";
 type RegisterFilter = "all" | "informal" | "neutral" | "slang" | "formal";
+type CefrFilter = "all" | "A1" | "A2";
 
 interface ReferenceLibraryProps {
   vocabItems: VocabItem[];
@@ -61,6 +62,7 @@ export function ReferenceLibrary({
   const accent: AccentPref = accentOverride ?? guest.accentPref;
 
   const [tab, setTab] = useState<LibraryTab>("vocab");
+  const [cefrFilter, setCefrFilter] = useState<CefrFilter>("all");
   const [query, setQuery] = useState("");
   const [registerFilter, setRegisterFilter] = useState<RegisterFilter>("all");
   const [expandedGrammar, setExpandedGrammar] = useState<
@@ -97,14 +99,17 @@ export function ReferenceLibrary({
     });
   };
 
-  const filteredVocab = vocabItems.filter(
-    (v) =>
-      !q ||
+  const filteredVocab = vocabItems.filter((v) => {
+    if (cefrFilter !== "all" && v.cefr !== cefrFilter) return false;
+    if (!q) return true;
+    return (
       v.lemma.toLowerCase().includes(q) ||
       v.senses.some((s) => s.meaningSq.toLowerCase().includes(q))
-  );
+    );
+  });
 
   const filteredPhrases = phrases.filter((p) => {
+    if (cefrFilter !== "all" && p.cefr !== cefrFilter) return false;
     if (registerFilter !== "all" && p.register !== registerFilter) return false;
     if (!q) return true;
     return (
@@ -113,13 +118,15 @@ export function ReferenceLibrary({
     );
   });
 
-  const filteredGrammar = grammarTopics.filter(
-    (g) =>
-      !q ||
+  const filteredGrammar = grammarTopics.filter((g) => {
+    if (cefrFilter !== "all" && g.topic.cefr !== cefrFilter) return false;
+    if (!q) return true;
+    return (
       g.topic.titleSq.toLowerCase().includes(q) ||
       g.unitTitleSq.toLowerCase().includes(q) ||
       g.topic.explanationSq.toLowerCase().includes(q)
-  );
+    );
+  });
 
   const filteredFalseFriends = falseFriends.filter(
     (ff) =>
@@ -152,24 +159,52 @@ export function ReferenceLibrary({
 
       <div>
         <h1 className="text-2xl font-bold tracking-tight">
-          Biblioteka &amp; Fjalori A1
+          Biblioteka &amp; Fjalori
         </h1>
         <p className="text-sm text-muted-foreground">
           Kërko fjalë, fraza të përditshme, rregulla gramatike dhe miqtë e rremë
-          shqip–anglisht.
+          shqip–anglisht (A1–A2).
         </p>
       </div>
 
-      {/* Search */}
-      <div className="relative">
-        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-        <Input
-          type="search"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder="Kërko në anglisht ose shqip..."
-          className="pl-9"
-        />
+      {/* Search + CEFR Filter */}
+      <div className="space-y-2">
+        <div className="relative">
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+          <Input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Kërko në anglisht ose shqip..."
+            className="pl-9"
+          />
+        </div>
+
+        <div className="flex flex-wrap items-center gap-1.5">
+          {(
+            [
+              ["all", "Të gjitha"],
+              ["A1", "A1"],
+              ["A2", "A2"],
+            ] as const
+          ).map(([val, label]) => (
+            <button
+              key={val}
+              type="button"
+              onClick={() => setCefrFilter(val)}
+              className={cn(
+                "rounded-lg border px-2.5 py-1 text-xs font-bold transition-colors",
+                cefrFilter === val
+                  ? val === "A2"
+                    ? "border-sky-500 bg-sky-500/15 text-sky-800 dark:text-sky-300"
+                    : "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
+                  : "border-border text-muted-foreground hover:text-foreground"
+              )}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
       </div>
 
       {/* 4 Tabs */}
@@ -252,7 +287,13 @@ export function ReferenceLibrary({
                   <CardContent className="p-3.5 space-y-2">
                     <div className="flex items-start justify-between gap-2">
                       <div>
-                        <div className="flex items-center gap-2">
+                        <div className="flex items-center gap-2 flex-wrap">
+                          <Badge
+                            variant="outline"
+                            className="text-[10px] font-bold"
+                          >
+                            {v.cefr}
+                          </Badge>
                           <span className="font-bold text-base">{v.lemma}</span>
                           <span className="font-mono text-xs text-muted-foreground">
                             {accent === "US" ? v.ipaUs : v.ipaUk}
@@ -346,6 +387,9 @@ export function ReferenceLibrary({
                       </p>
                     </div>
                     <div className="flex items-center gap-1.5">
+                      <Badge variant="outline" className="text-[10px] font-bold">
+                        {p.cefr}
+                      </Badge>
                       <Badge variant="secondary" className="text-[10px]">
                         {p.register}
                       </Badge>
@@ -379,9 +423,14 @@ export function ReferenceLibrary({
                 <CardHeader className="pb-2">
                   <div className="flex items-center justify-between gap-2">
                     <div>
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
-                        Njësia {unitOrder} • {unitTitleSq}
-                      </span>
+                      <div className="flex items-center gap-1.5">
+                        <Badge variant="outline" className="text-[10px] font-bold">
+                          {topic.cefr}
+                        </Badge>
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+                          Njësia {unitOrder} • {unitTitleSq}
+                        </span>
+                      </div>
                       <CardTitle className="text-base mt-0.5">
                         {topic.titleSq}
                       </CardTitle>

@@ -1,0 +1,145 @@
+{
+  "id": "a2-u04-l03-phrases",
+  "unitId": "a2-u04-comparisons",
+  "order": 3,
+  "type": "phrases",
+  "titleSq": "Shprehje reale për krahasime",
+  "estMinutes": 4,
+  "xp": 15,
+  "phrases": [
+    {
+      "id": "ph-a2-it-depends",
+      "textEn": "It depends on the price.",
+      "meaningSq": "Varet nga çmimi.",
+      "register": "neutral",
+      "contextSq": "Pas 'depend' përdoret gjithmonë parafjala 'on' (jo 'from').",
+      "exampleEn": "Will you buy the ticket? — It depends on the price.",
+      "exampleSq": "A do ta blesh biletën? — Varet nga çmimi.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-sooner-better",
+      "textEn": "The sooner, the better.",
+      "meaningSq": "Sa më shpejt, aq më mirë.",
+      "register": "neutral",
+      "contextSq": "Formula 'The + krahasore, the + krahasore' përdoret shumë në bisedë.",
+      "exampleEn": "When should we leave? — The sooner, the better!",
+      "exampleSq": "Kur të nisemi? — Sa më shpejt, aq më mirë!",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-not-as-bad",
+      "textEn": "Not as bad as I thought.",
+      "meaningSq": "Jo aq keq sa mendoja.",
+      "register": "informal",
+      "contextSq": "Kur rezultati ose moti del më mirë se pritshmëria.",
+      "exampleEn": "The exam was actually not as bad as I thought.",
+      "exampleSq": "Provimi në fakt nuk ishte aq keq sa mendoja.",
+      "cefr": "A2"
+    },
+    {
+      "id": "ph-a2-by-far-best",
+      "textEn": "By far the best.",
+      "meaningSq": "Bindshëm më i miri / Me diferencë më i miri.",
+      "register": "neutral",
+      "contextSq": "Kur një opsion ua kalon shumë të tjerëve.",
+      "exampleEn": "That café near the park is by far the best in town.",
+      "exampleSq": "Ajo kafene pranë parkut është bindshëm më e mira në qytet.",
+      "cefr": "A2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u04-l3-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila parafjalë përdoret gjithmonë pas 'depends'?",
+      "options": [
+        "depends from",
+        "depends on",
+        "depends to"
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Shqipja thotë 'varet nga', por anglishtja përdor 'depends on'."
+    },
+    {
+      "id": "a2-u04-l3-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "It depends on...",
+          "sq": "Varet nga..."
+        },
+        {
+          "id": "p2",
+          "en": "The sooner, the better.",
+          "sq": "Sa më shpejt, aq më mirë."
+        },
+        {
+          "id": "p3",
+          "en": "By far the best.",
+          "sq": "Bindshëm më i miri."
+        },
+        {
+          "id": "p4",
+          "en": "Not as bad as I thought.",
+          "sq": "Jo aq keq sa mendoja."
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje të sakta për vendime dhe vlerësime."
+    },
+    {
+      "id": "a2-u04-l3-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "audioTextEn": "The sooner we finish, the better.",
+      "options": [
+        "Sa më shpejt ta mbarojmë, aq më mirë.",
+        "Varet nga moti.",
+        "Është shumë vonë tani."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'The sooner..., the better' = Sa më shpejt, aq më mirë."
+    },
+    {
+      "id": "a2-u04-l3-ex4",
+      "kind": "translate_en_sq",
+      "promptEn": "It depends on you.",
+      "acceptedSq": [
+        "Varet nga ti.",
+        "Kjo varet nga ti."
+      ],
+      "hintSq": "Mos u ngatërro nga 'on' -> në shqip 'nga'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Depend on' përkthehet 'varet nga'."
+    },
+    {
+      "id": "a2-u04-l3-ex5",
+      "kind": "word_bank",
+      "promptSq": "Formo frazën: Kjo është bindshëm më e mira.",
+      "tokens": [
+        "This",
+        "is",
+        "by",
+        "far",
+        "the",
+        "best."
+      ],
+      "acceptedEn": [
+        "This is by far the best."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'By far' vendoset para 'the best'."
+    }
+  ]
+}

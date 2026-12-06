@@ -1,24 +1,42 @@
-import { getUnitsForLevel } from "@aleng/content";
+import { getCourse, getUnitsForLevel } from "@aleng/content";
 import { DEFAULT_UNIT_UNLOCK_SCORE } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import {
   ProfileView,
   type CheckpointSpec,
+  type LevelMasterySpec,
   type PracticeCounts,
   type ProfileSummary,
 } from "@/features/profile/profile-view";
 
 export default async function ProfilePage() {
-  const unitsWithLessons = getUnitsForLevel("A1");
-  const totalLessons = unitsWithLessons.reduce(
-    (sum, u) => sum + u.lessons.length,
+  const course = getCourse();
+  const levelMasterySpecs: LevelMasterySpec[] = course.levels.map((lvl) => {
+    const unitsWithLessons = getUnitsForLevel(lvl.code);
+    const lessonIds = unitsWithLessons.flatMap((u) =>
+      u.lessons.map((l) => l.id)
+    );
+    const checkpoints: CheckpointSpec[] = unitsWithLessons.map((u) => ({
+      unitId: u.unit.id,
+      checkpointId: u.lessons.find((l) => l.type === "checkpoint")?.id ?? "",
+      minScore:
+        u.unit.unlockRule.minCheckpointScore ?? DEFAULT_UNIT_UNLOCK_SCORE,
+    }));
+    return {
+      code: lvl.code,
+      titleSq: lvl.titleSq,
+      totalUnits: unitsWithLessons.length,
+      totalLessons: lessonIds.length,
+      lessonIds,
+      checkpoints,
+    };
+  });
+
+  const totalLessons = levelMasterySpecs.reduce(
+    (sum, l) => sum + l.totalLessons,
     0
   );
-  const checkpointSpecs: CheckpointSpec[] = unitsWithLessons.map((u) => ({
-    unitId: u.unit.id,
-    checkpointId: u.lessons.find((l) => l.type === "checkpoint")?.id ?? "",
-    minScore: u.unit.unlockRule.minCheckpointScore ?? DEFAULT_UNIT_UNLOCK_SCORE,
-  }));
+  const allCheckpointSpecs = levelMasterySpecs.flatMap((l) => l.checkpoints);
 
   const todayIso = new Date().toISOString().slice(0, 10);
   let serverProfile: ProfileSummary | null = null;
@@ -107,13 +125,13 @@ export default async function ProfilePage() {
         todayActivities,
       };
 
-      const scoreByLesson = new Map<string, number>();
+      const scoreByLesson: Record<string, number> = {};
       for (const row of lessonProgressRows ?? []) {
-        scoreByLesson.set(row.lesson_id, row.best_score);
+        scoreByLesson[row.lesson_id] = row.best_score;
       }
 
-      const completedUnitsCount = checkpointSpecs.filter((spec) => {
-        const sc = scoreByLesson.get(spec.checkpointId);
+      const completedUnitsCount = allCheckpointSpecs.filter((spec) => {
+        const sc = scoreByLesson[spec.checkpointId];
         return sc !== undefined && sc >= spec.minScore;
       }).length;
 
@@ -150,8 +168,9 @@ export default async function ProfilePage() {
         streakCurrent: streak?.current ?? 0,
         streakLongest: streak?.longest ?? 0,
         streakFreezes: streak?.freezes ?? 0,
-        completedLessonsCount: scoreByLesson.size,
+        completedLessonsCount: Object.keys(scoreByLesson).length,
         completedUnitsCount,
+        lessonScores: scoreByLesson,
         practiceCounts,
       };
     }
@@ -161,9 +180,8 @@ export default async function ProfilePage() {
     <ProfileView
       serverProfile={serverProfile}
       todayIso={todayIso}
-      totalUnits={unitsWithLessons.length}
       totalLessons={totalLessons}
-      checkpointSpecs={checkpointSpecs}
+      levelMasterySpecs={levelMasterySpecs}
     />
   );
 }

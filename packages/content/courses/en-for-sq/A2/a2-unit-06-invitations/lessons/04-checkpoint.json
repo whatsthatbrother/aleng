@@ -1,0 +1,116 @@
+{
+  "id": "a2-u06-l04-checkpoint",
+  "unitId": "a2-u06-invitations",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Ftesat, leja dhe mirësjellja",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u06-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh kërkesën e saktë:",
+      "options": [
+        "Can you borrow me your charger?",
+        "Can you lend me your charger?",
+        "May I lend from you?"
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "Kur kërkon që tjetri të ta japë hua, thuhet 'lend me'."
+    },
+    {
+      "id": "a2-u06-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'say' ose 'tell':",
+      "sentenceWithBlank": "Please ___ me when you are ready to leave.",
+      "accepted": [
+        "tell"
+      ],
+      "options": [
+        "tell",
+        "say",
+        "talk",
+        "speak"
+      ],
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "Kur pason personi direkt ('me'), përdoret 'tell me'."
+    },
+    {
+      "id": "a2-u06-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: A mund të të bëj një nder? (Jo: ti mua -> më bëj)",
+      "tokens": [
+        "Could",
+        "you",
+        "do",
+        "me",
+        "a",
+        "favor?"
+      ],
+      "acceptedEn": [
+        "Could you do me a favor?"
+      ],
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "Gjithmonë 'do me a favor' (jo 'make')."
+    },
+    {
+      "id": "a2-u06-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Kërkoj falje që u vonova.",
+      "acceptedEn": [
+        "I apologize for being late.",
+        "Sorry I'm late.",
+        "I apologize for arriving late."
+      ],
+      "hintSq": "Përdor 'I apologize for being late.'",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas 'apologize for' vjen '-ing': 'being late / arriving late'."
+    },
+    {
+      "id": "a2-u06-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh përgjigjen e duhur:",
+      "audioTextEn": "Thanks for inviting me, but sorry, I can't make it.",
+      "options": [
+        "Faleminderit për ftesën, por më fal, s'vij dot.",
+        "Me shumë kënaqësi po nisem tani.",
+        "Më jep hua librin tënd."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Can't make it' përdoret për mungesë në një takim/ftesë."
+    },
+    {
+      "id": "a2-u06-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "She",
+        "might",
+        "reply",
+        "to",
+        "your",
+        "invitation",
+        "tonight."
+      ],
+      "acceptedEn": [
+        "She might reply to your invitation tonight."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Might + reply to' (folja 'reply' merr parafjalën 'to')."
+    }
+  ]
+}

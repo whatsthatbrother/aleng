@@ -1,0 +1,114 @@
+{
+  "id": "a2-u05-l04-checkpoint",
+  "unitId": "a2-u05-health",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: Shëndeti dhe këshillat",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u05-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë?",
+      "options": [
+        "I must to take my prescription.",
+        "I must take my prescription.",
+        "I must taking my prescription."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas 'must' vjen direkt folja bazë 'take'."
+    },
+    {
+      "id": "a2-u05-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e duhur për terminin:",
+      "sentenceWithBlank": "I need to ___ an appointment with the doctor.",
+      "accepted": [
+        "make",
+        "book"
+      ],
+      "options": [
+        "make",
+        "do",
+        "take",
+        "say"
+      ],
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "Në anglisht thuhet 'make an appointment' (jo 'do')."
+    },
+    {
+      "id": "a2-u05-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Nuk ke pse të paguash sot.",
+      "tokens": [
+        "You",
+        "don't",
+        "have",
+        "to",
+        "pay",
+        "today."
+      ],
+      "acceptedEn": [
+        "You don't have to pay today."
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "'Don't have to' = nuk është e nevojshme."
+    },
+    {
+      "id": "a2-u05-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Kam një dhimbje koke.",
+      "acceptedEn": [
+        "I have a headache.",
+        "I've got a headache."
+      ],
+      "hintSq": "Mos harro 'a' para 'headache'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'I have a headache.'"
+    },
+    {
+      "id": "a2-u05-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh këshillën e saktë:",
+      "audioTextEn": "You should eat healthy food and get some rest.",
+      "options": [
+        "Duhet të hash ushqim të shëndetshëm dhe të pushosh pak.",
+        "Nuk guxon të dalësh nga shtëpia.",
+        "Ndihem më mirë se dje."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Should' jep këshillë të dobishme."
+    },
+    {
+      "id": "a2-u05-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Tell",
+        "the",
+        "doctor",
+        "about",
+        "every",
+        "symptom."
+      ],
+      "acceptedEn": [
+        "Tell the doctor about every symptom."
+      ],
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "'Tell' ndiqet direkt nga personi ('the doctor') pa 'to'."
+    }
+  ]
+}

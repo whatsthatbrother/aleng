@@ -1,0 +1,111 @@
+{
+  "id": "a2-u01-l04-checkpoint",
+  "unitId": "a2-u01-past-simple",
+  "order": 4,
+  "type": "checkpoint",
+  "titleSq": "Checkpoint: E kaluara e thjeshtë (Past Simple)",
+  "estMinutes": 5,
+  "xp": 30,
+  "exercises": [
+    {
+      "id": "a2-u01-l4-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë:",
+      "options": [
+        "Did she arrived on time?",
+        "Did she arrive on time?",
+        "She didn't arrived on time."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Pas 'did', folja rri në formën bazë 'arrive'."
+    },
+    {
+      "id": "a2-u01-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur të 'forget':",
+      "sentenceWithBlank": "I ___ my keys at home yesterday morning.",
+      "accepted": [
+        "forgot"
+      ],
+      "options": [
+        "forgot",
+        "forget",
+        "forgetted",
+        "forgets"
+      ],
+      "errorTags": [],
+      "explanationSq": "E shkuara e parregullt e 'forget' është 'forgot'."
+    },
+    {
+      "id": "a2-u01-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ata nuk u kthyen javën e kaluar.",
+      "tokens": [
+        "They",
+        "didn't",
+        "return",
+        "last",
+        "week."
+      ],
+      "acceptedEn": [
+        "They didn't return last week."
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Mohimi në të shkuarën formohet me 'didn't + return'."
+    },
+    {
+      "id": "a2-u01-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ku shkove dje?",
+      "acceptedEn": [
+        "Where did you go yesterday?",
+        "Where did you go yesterday"
+      ],
+      "hintSq": "Përdor 'Where did you go...?'",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Fjala pyetëse 'Where' + 'did' + kryefjala 'you' + 'go'."
+    },
+    {
+      "id": "a2-u01-l4-ex5",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh shprehjen e duhur:",
+      "audioTextEn": "It completely slipped my mind.",
+      "options": [
+        "Më doli krejtësisht nga mendja.",
+        "Më pëlqeu shumë filmi.",
+        "Mbërritëm në kohë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'It completely slipped my mind' = Më doli krejtësisht nga mendja."
+    },
+    {
+      "id": "a2-u01-l4-ex6",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "tokens": [
+        "Long",
+        "story",
+        "short,",
+        "we",
+        "chose",
+        "the",
+        "hotel."
+      ],
+      "acceptedEn": [
+        "Long story short, we chose the hotel."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Long story short' hap fjalinë përmbledhëse, pastaj vjen 'we chose'."
+    }
+  ]
+}

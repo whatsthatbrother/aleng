@@ -1,0 +1,126 @@
+{
+  "id": "a2-u01-l02-grammar",
+  "unitId": "a2-u01-past-simple",
+  "order": 2,
+  "type": "grammar",
+  "titleSq": "Past Simple: went, saw, did dhe didn't",
+  "estMinutes": 5,
+  "xp": 15,
+  "grammarTopic": {
+    "id": "gr-a2-past-simple",
+    "slug": "a2-past-simple",
+    "titleSq": "E kaluara e thjeshtë (Past Simple) & pyetjet me Did",
+    "explanationSq": "Për veprime të përfunduara në të kaluarën përdorim foljen me -ed (worked, arrived) ose formën e parregullt (go → went, see → saw, have → had, do → did). Në pyetje dhe mohim hyn ndihmësja 'did / didn't' dhe folja kryesore kthehet në formën bazë: 'Did you go?', 'I didn't see him'.",
+    "albanianContrastSq": "Në shqip folja ndryshon mbaresën edhe në pyetje/mohim ('A shkove?', 'Nuk e pashë'). Në anglisht kjo është e gabuar pas 'did/didn't': 'did' e mban kohën e shkuar, prandaj folja pas saj rri gjithmonë në bazë ('Did you go?', jo 'Did you went?').",
+    "commonErrors": [
+      {
+        "wrong": "Did you went to the market?",
+        "right": "Did you go to the market?",
+        "noteSq": "Pas 'did', folja kryesore nuk vihet në të shkuarën.",
+        "errorTag": "ALB_DO_SUPPORT"
+      },
+      {
+        "wrong": "I didn't saw nothing.",
+        "right": "I didn't see anything.",
+        "noteSq": "Mohimi i dyfishtë ('didn't + nothing') është gabim; pas 'didn't' folja kthehet në 'see' dhe përdoret 'anything'.",
+        "errorTag": "ALB_DOUBLE_NEGATION"
+      }
+    ],
+    "cefr": "A2"
+  },
+  "exercises": [
+    {
+      "id": "a2-u01-l2-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh pyetjen e saktë në të shkuarën:",
+      "options": [
+        "Did you went to Tirana?",
+        "Did you go to Tirana?",
+        "Do you went to Tirana?",
+        "Went you to Tirana?"
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Pas ndihmëses 'Did', folja kryesore përdoret në formën bazë ('go')."
+    },
+    {
+      "id": "a2-u01-l2-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso mohimin e saktë:",
+      "sentenceWithBlank": "I ___ see Arben at the café yesterday.",
+      "accepted": [
+        "didn't",
+        "did not"
+      ],
+      "options": [
+        "didn't",
+        "don't",
+        "wasn't",
+        "not"
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Mohimi i Past Simple për foljet veprore bëhet me 'didn't + folje bazë'."
+    },
+    {
+      "id": "a2-u01-l2-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: Ne shkuam në kinema mbrëmë.",
+      "tokens": [
+        "We",
+        "went",
+        "to",
+        "the",
+        "cinema",
+        "last",
+        "night."
+      ],
+      "acceptedEn": [
+        "We went to the cinema last night."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "E shkuara e parregullt e 'go' është 'went'."
+    },
+    {
+      "id": "a2-u01-l2-ex4",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë të pyetjes:",
+      "tokens": [
+        "What",
+        "did",
+        "you",
+        "buy",
+        "yesterday?"
+      ],
+      "acceptedEn": [
+        "What did you buy yesterday?"
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Rendi i pyetjes: Fjala pyetëse (What) + did + kryefjala (you) + folja bazë (buy)."
+    },
+    {
+      "id": "a2-u01-l2-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk e pashë filmin.",
+      "acceptedEn": [
+        "I didn't see the movie.",
+        "I did not see the movie.",
+        "I didn't see the film."
+      ],
+      "hintSq": "Përdor 'I didn't see...'",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Pas 'didn't' përdorim 'see', kurse në anglisht shkruhet kryefjala 'I'."
+    }
+  ]
+}

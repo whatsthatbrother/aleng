@@ -1,5 +1,10 @@
 import { notFound } from "next/navigation";
-import { getLesson, getUnitsForLevel } from "@aleng/content";
+import {
+  getCourse,
+  getLesson,
+  getUnitsForLevel,
+  type CefrLevel,
+} from "@aleng/content";
 import { DEFAULT_UNIT_UNLOCK_SCORE } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import type { AccentPref } from "@/lib/progress/guest-store";
@@ -19,25 +24,31 @@ export default async function LessonPage({
     notFound();
   }
 
+  let levelCode: CefrLevel = "A1";
   let nextLessonId: string | undefined;
   let nextUnitTitleSq: string | undefined;
   let minCheckpointScore = DEFAULT_UNIT_UNLOCK_SCORE;
 
-  const units = getUnitsForLevel("A1");
-  const unitIdx = units.findIndex((entry) => entry.unit.id === lesson.unitId);
-  if (unitIdx >= 0) {
-    const currentEntry = units[unitIdx]!;
-    minCheckpointScore =
-      currentEntry.unit.unlockRule.minCheckpointScore ??
-      DEFAULT_UNIT_UNLOCK_SCORE;
-    const siblings = currentEntry.lessons;
-    const currentIdx = siblings.findIndex((l) => l.id === lesson.id);
-    if (currentIdx >= 0 && currentIdx + 1 < siblings.length) {
-      nextLessonId = siblings[currentIdx + 1]!.id;
-    } else if (unitIdx + 1 < units.length) {
-      const nextEntry = units[unitIdx + 1]!;
-      nextLessonId = nextEntry.lessons[0]?.id;
-      nextUnitTitleSq = nextEntry.unit.titleSq;
+  const course = getCourse();
+  for (const lvl of course.levels) {
+    const units = getUnitsForLevel(lvl.code);
+    const unitIdx = units.findIndex((entry) => entry.unit.id === lesson.unitId);
+    if (unitIdx >= 0) {
+      levelCode = lvl.code;
+      const currentEntry = units[unitIdx]!;
+      minCheckpointScore =
+        currentEntry.unit.unlockRule.minCheckpointScore ??
+        DEFAULT_UNIT_UNLOCK_SCORE;
+      const siblings = currentEntry.lessons;
+      const currentIdx = siblings.findIndex((l) => l.id === lesson.id);
+      if (currentIdx >= 0 && currentIdx + 1 < siblings.length) {
+        nextLessonId = siblings[currentIdx + 1]!.id;
+      } else if (unitIdx + 1 < units.length) {
+        const nextEntry = units[unitIdx + 1]!;
+        nextLessonId = nextEntry.lessons[0]?.id;
+        nextUnitTitleSq = nextEntry.unit.titleSq;
+      }
+      break;
     }
   }
 
@@ -65,6 +76,7 @@ export default async function LessonPage({
   return (
     <LessonPlayer
       lesson={lesson}
+      levelCode={levelCode}
       nextLessonId={nextLessonId}
       nextUnitTitleSq={nextUnitTitleSq}
       minCheckpointScore={minCheckpointScore}

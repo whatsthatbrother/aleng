@@ -12,12 +12,14 @@ import {
   Target,
   Trophy,
 } from "lucide-react";
+import type { CefrLevel } from "@aleng/content";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 
 interface LessonSummaryProps {
   lessonTitle: string;
+  levelCode?: CefrLevel;
   accuracyPercent: number;
   xpEarned: number;
   perfectBonus: number;
@@ -32,6 +34,7 @@ interface LessonSummaryProps {
 
 export function LessonSummary({
   lessonTitle,
+  levelCode = "A1",
   accuracyPercent,
   xpEarned,
   perfectBonus,
@@ -121,7 +124,7 @@ export function LessonSummary({
           <Trophy className="h-4 w-4 shrink-0" />
           {nextUnitTitleSq
             ? `U hap njësia e re: ${nextUnitTitleSq}!`
-            : "Urime! Përfundove të gjitha njësitë e nivelit A1!"}
+            : `Urime! Përfundove të gjitha njësitë e nivelit ${levelCode}!`}
         </div>
       )}
 
@@ -184,7 +187,7 @@ export function LessonSummary({
         )}
 
         <Link
-          href="/learn"
+          href={`/learn?level=${levelCode}`}
           className={cn(
             buttonVariants({
               variant: nextLessonId && !showCheckpointFail ? "outline" : "default",

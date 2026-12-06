@@ -1,0 +1,220 @@
+{
+  "id": "a2-u06-l01-vocab",
+  "unitId": "a2-u06-invitations",
+  "order": 1,
+  "type": "vocab",
+  "titleSq": "Ftesat, kërkesat dhe sjellja",
+  "estMinutes": 4,
+  "xp": 15,
+  "vocabItems": [
+    {
+      "id": "v-a2-invitation",
+      "lemma": "invitation",
+      "pos": "noun",
+      "ipaUs": "/ˌɪnvɪˈteɪʃən/",
+      "ipaUk": "/ˌɪnvɪˈteɪʃən/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "ftesë",
+          "exampleEn": "Thank you for the invitation to your birthday dinner.",
+          "exampleSq": "Faleminderit për ftesën në darkën e ditëlindjes sate.",
+          "collocations": [
+            "send an invitation",
+            "accept an invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-a2-borrow",
+      "lemma": "borrow",
+      "pos": "verb",
+      "ipaUs": "/ˈbɑːroʊ/",
+      "ipaUk": "/ˈbɒrəʊ/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "marr hua (nga dikush)",
+          "exampleEn": "May I borrow your pen for a moment?",
+          "exampleSq": "A mund ta marr hua stilolapsin tënd për një çast?",
+          "collocations": [
+            "borrow from",
+            "borrow money",
+            "borrow a book"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-a2-lend",
+      "lemma": "lend",
+      "pos": "verb",
+      "ipaUs": "/lɛnd/",
+      "ipaUk": "/lɛnd/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "jap hua (dikujt)",
+          "exampleEn": "Could you lend me your umbrella?",
+          "exampleSq": "A mund të më japësh hua ombrellën tënde?",
+          "collocations": [
+            "lend me",
+            "lend a hand"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-a2-reply",
+      "lemma": "reply",
+      "pos": "verb",
+      "ipaUs": "/rɪˈplaɪ/",
+      "ipaUk": "/rɪˈplaɪ/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "përgjigjem",
+          "exampleEn": "Please reply to the invitation by Thursday.",
+          "exampleSq": "Ju lutem përgjigjuni ftesës deri të enjten.",
+          "collocations": [
+            "reply to",
+            "quick reply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-a2-favor",
+      "lemma": "favor",
+      "pos": "noun",
+      "ipaUs": "/ˈfeɪvər/",
+      "ipaUk": "/ˈfeɪvə/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "nder / favor",
+          "exampleEn": "Could you do me a quick favor?",
+          "exampleSq": "A mund të më bësh një nder të shpejtë?",
+          "collocations": [
+            "do a favor",
+            "ask a favor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-a2-apologize",
+      "lemma": "apologize",
+      "pos": "verb",
+      "ipaUs": "/əˈpɑːlədʒaɪz/",
+      "ipaUk": "/əˈpɒlədʒaɪz/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "kërkoj falje",
+          "exampleEn": "I apologize for arriving ten minutes late.",
+          "exampleSq": "Kërkoj falje që mbërrita dhjetë minuta me vonesë.",
+          "collocations": [
+            "apologize for",
+            "apologize to"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u06-l1-ex1",
+      "kind": "multiple_choice",
+      "promptSq": "Kur dikush të jep diçka hua ty, cila folje përdoret?",
+      "options": [
+        "borrow me",
+        "lend me",
+        "reply me"
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Borrow' = marr hua; 'Lend' = i jap hua dikujt ('Could you lend me...?')."
+    },
+    {
+      "id": "a2-u06-l1-ex2",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "invitation",
+          "sq": "ftesë"
+        },
+        {
+          "id": "p2",
+          "en": "borrow",
+          "sq": "marr hua"
+        },
+        {
+          "id": "p3",
+          "en": "lend",
+          "sq": "jap hua"
+        },
+        {
+          "id": "p4",
+          "en": "apologize",
+          "sq": "kërkoj falje"
+        }
+      ],
+      "errorTags": [],
+      "explanationSq": "Kujdes dallimin 'borrow' (marr) vs 'lend' (jap)."
+    },
+    {
+      "id": "a2-u06-l1-ex3",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Could you do me a quick favor?",
+      "options": [
+        "A mund të më bësh një nder të shpejtë?",
+        "A mund të më kthesh librin?",
+        "Kërkoj falje për vonesën."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "Me 'favor' përdoret 'do' ('do me a favor')."
+    },
+    {
+      "id": "a2-u06-l1-ex4",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me fjalën e duhur pas 'for':",
+      "sentenceWithBlank": "I ___ for missing your message yesterday.",
+      "accepted": [
+        "apologize",
+        "apologized"
+      ],
+      "options": [
+        "apologize",
+        "borrow",
+        "lend",
+        "favor"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Apologize for + -ing' = kërkoj falje për..."
+    },
+    {
+      "id": "a2-u06-l1-ex5",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Faleminderit për ftesën.",
+      "acceptedEn": [
+        "Thank you for the invitation.",
+        "Thanks for the invitation."
+      ],
+      "hintSq": "Mos harro 'the' para 'invitation'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'Thank you for the invitation.'"
+    }
+  ]
+}
