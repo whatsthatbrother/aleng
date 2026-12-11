@@ -1,5 +1,5 @@
 import { getSrsCatalog, type SrsCatalog } from "@aleng/content";
-import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { getServerAuthClaims } from "@/lib/supabase/server";
 import type { AccentPref } from "@/lib/progress/guest-store";
 import { ReviewHub } from "@/features/review/review-hub";
 import type { MistakeRecord, SrsCardRecord } from "@/features/review/types";
@@ -12,12 +12,8 @@ export default async function ReviewPage() {
   let serverCards: SrsCardRecord[] = [];
   let serverMistakes: MistakeRecord[] = [];
 
-  const supabase = await createServerSupabaseClient();
-  if (supabase) {
-    const { data: claimsData } = await supabase.auth.getClaims();
-    const userId = claimsData?.claims?.sub;
-
-    if (userId) {
+  const { supabase, userId } = await getServerAuthClaims();
+  if (supabase && userId) {
       isAuthenticated = true;
 
       const [{ data: profile }, { data: cardRows }, { data: mistakeRows }] =
@@ -69,7 +65,6 @@ export default async function ReviewPage() {
         resolved: row.resolved,
       }));
     }
-  }
 
   const fullCatalog = getSrsCatalog();
   const scopedCatalog: SrsCatalog = {

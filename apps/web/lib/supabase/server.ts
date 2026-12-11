@@ -1,8 +1,9 @@
+import { cache } from "react";
 import { createServerClient } from "@supabase/ssr";
 import { cookies } from "next/headers";
 import { getSupabaseEnv } from "./config";
 
-export async function createServerSupabaseClient() {
+export const createServerSupabaseClient = cache(async () => {
   const env = getSupabaseEnv();
   if (!env) return null;
 
@@ -24,4 +25,15 @@ export async function createServerSupabaseClient() {
       },
     },
   });
-}
+});
+
+export const getServerAuthClaims = cache(async () => {
+  const supabase = await createServerSupabaseClient();
+  if (!supabase) {
+    return { supabase: null, claims: null, userId: null };
+  }
+  const { data } = await supabase.auth.getClaims();
+  const claims = data?.claims ?? null;
+  const userId = typeof claims?.sub === "string" ? claims.sub : null;
+  return { supabase, claims, userId };
+});

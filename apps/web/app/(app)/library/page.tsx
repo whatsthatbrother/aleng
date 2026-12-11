@@ -8,7 +8,7 @@ import {
 } from "@aleng/content";
 import { EnglishLibrary } from "@/features/library/english-library";
 import type { AccentPref } from "@/lib/progress/guest-store";
-import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { getServerAuthClaims } from "@/lib/supabase/server";
 
 export default async function LibraryPage() {
   const vocab = getLibraryVocab();
@@ -23,11 +23,8 @@ export default async function LibraryPage() {
   const serverSavedItems: Array<{ itemType: "vocab" | "phrase"; itemId: string }> =
     [];
 
-  const supabase = await createServerSupabaseClient();
-  if (supabase) {
-    const { data: claimsData } = await supabase.auth.getClaims();
-    const userId = claimsData?.claims?.sub;
-    if (userId) {
+  const { supabase, userId } = await getServerAuthClaims();
+  if (supabase && userId) {
       isAuthenticated = true;
       const [{ data: profile }, { data: cards }] = await Promise.all([
         supabase
@@ -50,7 +47,6 @@ export default async function LibraryPage() {
         }
       }
     }
-  }
 
   return (
     <EnglishLibrary

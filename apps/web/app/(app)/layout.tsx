@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
 import { AppShell, type AppShellUser } from "@/components/app-shell";
-import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { getServerAuthClaims } from "@/lib/supabase/server";
 
 export default async function AppLayout({
   children,
@@ -9,11 +9,8 @@ export default async function AppLayout({
 }>) {
   let initialUser: AppShellUser | null = null;
 
-  const supabase = await createServerSupabaseClient();
+  const { supabase, claims, userId } = await getServerAuthClaims();
   if (supabase) {
-    const { data: claimsData } = await supabase.auth.getClaims();
-    const userId = claimsData?.claims?.sub;
-
     if (!userId) {
       redirect("/login");
     }
@@ -74,8 +71,8 @@ export default async function AppLayout({
       ).size;
 
       const fallbackName =
-        typeof claimsData.claims.email === "string"
-          ? claimsData.claims.email.split("@")[0] || "Nxënës"
+        typeof claims?.email === "string"
+          ? claims.email.split("@")[0] || "Nxënës"
           : "Nxënës";
 
       initialUser = {

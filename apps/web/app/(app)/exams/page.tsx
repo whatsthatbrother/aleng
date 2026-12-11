@@ -1,6 +1,6 @@
 import { getAllFinalExams, getCourse, getUnitsForLevel } from "@aleng/content";
 import { DEFAULT_UNIT_UNLOCK_SCORE } from "@aleng/core";
-import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { getServerAuthClaims } from "@/lib/supabase/server";
 import {
   ExamHub,
   type ExamAttemptSummary,
@@ -25,12 +25,8 @@ export default async function ExamsPage() {
   const serverLessonScores: Record<string, number> = {};
   const serverExamResults: Record<string, ExamAttemptSummary> = {};
 
-  const supabase = await createServerSupabaseClient();
-  if (supabase) {
-    const { data: claimsData } = await supabase.auth.getClaims();
-    const userId = claimsData?.claims?.sub;
-
-    if (userId) {
+  const { supabase, userId } = await getServerAuthClaims();
+  if (supabase && userId) {
       isAuthenticated = true;
       const [{ data: lessonRows }, { data: attemptRows }] = await Promise.all([
         supabase
@@ -71,7 +67,6 @@ export default async function ExamsPage() {
         };
       }
     }
-  }
 
   return (
     <ExamHub

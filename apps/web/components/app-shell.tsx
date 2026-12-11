@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import { useCallback, useRef, useState } from "react";
 import {
   BookMarked,
   Compass,
@@ -61,7 +62,27 @@ export function AppShell({
   initialNowIso?: string;
 }) {
   const pathname = usePathname();
+  const router = useRouter();
   const guest = useGuestState();
+  const prefetchedRef = useRef<Set<string>>(new Set());
+  const [pendingNav, setPendingNav] = useState<{
+    href: string;
+    fromPathname: string;
+  } | null>(null);
+
+  const activePath =
+    pendingNav && pendingNav.fromPathname === pathname
+      ? pendingNav.href
+      : pathname;
+
+  const prefetchRoute = useCallback(
+    (href: string) => {
+      if (prefetchedRef.current.has(href)) return;
+      prefetchedRef.current.add(href);
+      router.prefetch(href);
+    },
+    [router]
+  );
 
   const totalXp = initialUser ? initialUser.totalXp : guest.totalXp;
   const streakCurrent = initialUser
@@ -117,8 +138,10 @@ export function AppShell({
         <nav className="flex-1 space-y-1.5 p-4" aria-label="Navigimi kryesor">
           {navItems.map((item) => {
             const Icon = item.icon;
+            const currentPath = activePath;
             const active =
-              pathname === item.href || pathname.startsWith(`${item.href}/`);
+              currentPath === item.href ||
+              currentPath.startsWith(`${item.href}/`);
             const showBadge =
               item.href === "/review" && reviewBadgeCount > 0;
 
@@ -127,6 +150,14 @@ export function AppShell({
                 key={item.href}
                 href={item.href}
                 prefetch={false}
+                onMouseEnter={() => prefetchRoute(item.href)}
+                onFocus={() => prefetchRoute(item.href)}
+                onTouchStart={() => prefetchRoute(item.href)}
+                onClick={() => {
+                  if (pathname !== item.href) {
+                    setPendingNav({ href: item.href, fromPathname: pathname });
+                  }
+                }}
                 className={cn(
                   "flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm font-semibold transition-colors",
                   active
@@ -249,8 +280,10 @@ export function AppShell({
         <div className="grid grid-cols-6 h-16">
           {navItems.map((item) => {
             const Icon = item.icon;
+            const currentPath = activePath;
             const active =
-              pathname === item.href || pathname.startsWith(`${item.href}/`);
+              currentPath === item.href ||
+              currentPath.startsWith(`${item.href}/`);
             const showBadge =
               item.href === "/review" && reviewBadgeCount > 0;
             return (
@@ -258,6 +291,13 @@ export function AppShell({
                 key={item.href}
                 href={item.href}
                 prefetch={false}
+                onTouchStart={() => prefetchRoute(item.href)}
+                onMouseEnter={() => prefetchRoute(item.href)}
+                onClick={() => {
+                  if (pathname !== item.href) {
+                    setPendingNav({ href: item.href, fromPathname: pathname });
+                  }
+                }}
                 className={cn(
                   "relative flex flex-col items-center justify-center gap-1 text-[10px] font-semibold transition-colors",
                   active

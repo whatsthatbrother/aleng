@@ -66,6 +66,7 @@ export function ResourcesCatalog({
   const [cefrFilter, setCefrFilter] = useState<CefrFilter>("all");
   const [featuredOnly, setFeaturedOnly] = useState(false);
   const [query, setQuery] = useState("");
+  const [visibleCount, setVisibleCount] = useState(24);
 
   const q = query.trim().toLowerCase();
 
@@ -151,7 +152,10 @@ export function ResourcesCatalog({
         {view === "catalog" && (
           <button
             type="button"
-            onClick={() => setFeaturedOnly((prev) => !prev)}
+            onClick={() => {
+              setFeaturedOnly((prev) => !prev);
+              setVisibleCount(24);
+            }}
             className={cn(
               "px-3 py-1.5 rounded-xl text-xs font-medium border transition-colors inline-flex items-center gap-1.5",
               featuredOnly
@@ -171,7 +175,10 @@ export function ResourcesCatalog({
           <Search className="size-4 text-muted-foreground absolute left-3 top-1/2 -translate-y-1/2" />
           <Input
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setVisibleCount(24);
+            }}
             placeholder="Kërko podkaste, radio, libra, YouTube..."
             className="pl-9"
           />
@@ -183,7 +190,10 @@ export function ResourcesCatalog({
               <button
                 key={level}
                 type="button"
-                onClick={() => setCefrFilter(level)}
+                onClick={() => {
+                  setCefrFilter(level);
+                  setVisibleCount(24);
+                }}
                 className={cn(
                   "px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors",
                   cefrFilter === level
@@ -205,7 +215,10 @@ export function ResourcesCatalog({
               <button
                 key={cat.id}
                 type="button"
-                onClick={() => setCategoryFilter(cat.id)}
+                onClick={() => {
+                  setCategoryFilter(cat.id);
+                  setVisibleCount(24);
+                }}
                 className={cn(
                   "px-2.5 py-1 rounded-full text-xs border transition-colors",
                   categoryFilter === cat.id
@@ -219,12 +232,12 @@ export function ResourcesCatalog({
           </div>
 
           <p className="text-xs text-muted-foreground">
-            Duke shfaqur {filteredResources.length} nga {resources.length} burime
-            të kuruara
+            Duke shfaqur {Math.min(visibleCount, filteredResources.length)} nga{" "}
+            {filteredResources.length} burime (gjithsej {resources.length} të kuruara)
           </p>
 
           <div className="grid gap-3 md:grid-cols-2">
-            {filteredResources.map((res) => (
+            {filteredResources.slice(0, visibleCount).map((res) => (
               <Card key={res.id} className="bg-card/80 flex flex-col">
                 <CardContent className="p-4 flex-1 flex flex-col justify-between gap-3">
                   <div className="space-y-2 min-w-0">
@@ -284,6 +297,21 @@ export function ResourcesCatalog({
               </Card>
             ))}
           </div>
+
+          {filteredResources.length > visibleCount && (
+            <div className="flex justify-center pt-1">
+              <button
+                type="button"
+                onClick={() => setVisibleCount((prev) => prev + 24)}
+                className={cn(
+                  buttonVariants({ variant: "outline", size: "sm" }),
+                  "text-xs font-semibold"
+                )}
+              >
+                Shfaq 24 burime të tjera ({filteredResources.length - visibleCount} të mbetura)
+              </button>
+            </div>
+          )}
         </div>
       ) : (
         <div className="space-y-6">

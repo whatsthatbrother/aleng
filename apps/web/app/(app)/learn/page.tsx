@@ -1,5 +1,5 @@
 import { getCourse, getUnitsForLevel, type CefrLevel } from "@aleng/content";
-import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { getServerAuthClaims } from "@/lib/supabase/server";
 import { UnitPathMap } from "@/features/path/unit-path-map";
 
 export default async function LearnPage({
@@ -22,12 +22,8 @@ export default async function LearnPage({
   let serverDailyGoalXp = 20;
   let profileLevel: string | undefined;
 
-  const supabase = await createServerSupabaseClient();
-  if (supabase) {
-    const { data: claimsData } = await supabase.auth.getClaims();
-    const userId = claimsData?.claims?.sub;
-
-    if (userId) {
+  const { supabase, userId } = await getServerAuthClaims();
+  if (supabase && userId) {
       isAuthenticated = true;
       const [
         { data: progressRows },
@@ -78,7 +74,6 @@ export default async function LearnPage({
         0
       );
     }
-  }
 
   const availableCodes = new Set<string>(levelsData.map((l) => l.level.code));
   const initialLevelCode: CefrLevel =

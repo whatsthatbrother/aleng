@@ -8,7 +8,7 @@ import {
   getAllWritingPrompts,
   getSrsCatalog,
 } from "@aleng/content";
-import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { getServerAuthClaims } from "@/lib/supabase/server";
 import { PracticeHub } from "@/features/practice/practice-hub";
 
 export default async function PracticePage() {
@@ -29,11 +29,8 @@ export default async function PracticePage() {
   let isAuthenticated = false;
   const serverCompletedPractice: Record<string, boolean> = {};
 
-  const supabase = await createServerSupabaseClient();
-  if (supabase) {
-    const { data: claimsData } = await supabase.auth.getClaims();
-    const userId = claimsData?.claims?.sub;
-    if (userId) {
+  const { supabase, userId } = await getServerAuthClaims();
+  if (supabase && userId) {
       isAuthenticated = true;
       const { data: rows } = await supabase
         .from("xp_events")
@@ -49,7 +46,6 @@ export default async function PracticePage() {
         }
       }
     }
-  }
 
   return (
     <PracticeHub
