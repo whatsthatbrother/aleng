@@ -79,7 +79,10 @@ export default async function VerifyCertificatePage({
                 Niveli CEFR {cert.cefr}
               </CardTitle>
               <CardDescription className="text-sm text-foreground font-semibold">
-                Lëshuar për: {cert.holder_name}
+                Lëshuar për: {cert.holder_name}{" "}
+                <span className="block text-xs font-normal text-muted-foreground mt-0.5">
+                  (Emri i deklaruar nga nxënësi)
+                </span>
               </CardDescription>
             </CardHeader>
 

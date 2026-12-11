@@ -18,6 +18,12 @@
    - `https://aleng.vercel.app/auth/callback` (nëse `NEXT_PUBLIC_BASE_PATH=""`)
    - ose `https://aleng.vercel.app/aleng/auth/callback` (nëse `NEXT_PUBLIC_BASE_PATH="/aleng"`).
 
-## 3. Verifikimi pas publikimit & PWA
+## 3. Seed-i i detyrueshëm i databazës pas ndryshimeve të përmbajtjes
+Pas çdo ndryshimi në skedarët JSON të kurrikulës (`packages/content/courses/en-for-sq/**`), ekzekuto **detyrimisht** komandën e mëposhtme për të sinkronizuar tabelat `units`, `lessons` dhe `tests` në Supabase (përndryshe ruajtja e progresit në `complete_lesson` ose provime do të dështojë me `Lesson not found`):
+```bash
+pnpm db:seed
+```
+
+## 4. Verifikimi pas publikimit & PWA
 - Hap `/learn`, `/exams`, `/leagues`, dhe `/placement` në telefon për të kontrolluar sesionin dhe Light/Dark Mode.
 - Kontrollo `manifest.webmanifest` që aplikacioni të instalohet si PWA (**Add to Home Screen** në iOS / Android).

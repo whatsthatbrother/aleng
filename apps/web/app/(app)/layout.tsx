@@ -1,3 +1,4 @@
+import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { AppShell, type AppShellUser } from "@/components/app-shell";
 import { getServerAuthClaims } from "@/lib/supabase/server";
@@ -12,7 +13,13 @@ export default async function AppLayout({
   const { supabase, claims, userId } = await getServerAuthClaims();
   if (supabase) {
     if (!userId) {
-      redirect("/login");
+      const reqHeaders = await headers();
+      const pathname = reqHeaders.get("x-aleng-pathname") ?? "";
+      const isPublicLibrary =
+        pathname === "/library" || pathname.startsWith("/library/");
+      if (!isPublicLibrary) {
+        redirect("/login");
+      }
     }
 
     if (userId) {
