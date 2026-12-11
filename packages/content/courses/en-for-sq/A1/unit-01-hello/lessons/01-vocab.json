@@ -20,12 +20,24 @@
         {
           "en": "Hello! My name is Ardit.",
           "sq": "Përshëndetje! Unë quhem Ardit.",
-          "tokens": ["Hello", "My", "name", "is", "Ardit"]
+          "tokens": [
+            "Hello",
+            "My",
+            "name",
+            "is",
+            "Ardit"
+          ]
         },
         {
           "en": "One coffee, please. Thank you!",
           "sq": "Një kafe, ju lutem. Faleminderit!",
-          "tokens": ["One", "coffee", "please", "Thank", "you"]
+          "tokens": [
+            "One",
+            "coffee",
+            "please",
+            "Thank",
+            "you"
+          ]
         }
       ]
     },
@@ -51,7 +63,10 @@
           "meaningSq": "përshëndetje / tungjatjeta",
           "exampleEn": "Hello! My name is Ardit.",
           "exampleSq": "Përshëndetje! Unë quhem Ardit.",
-          "collocations": ["say hello", "hello there"]
+          "collocations": [
+            "say hello",
+            "hello there"
+          ]
         }
       ]
     },
@@ -68,7 +83,10 @@
           "meaningSq": "tung / ç'kemi (joformale)",
           "exampleEn": "Hi, Sara! How are you?",
           "exampleSq": "Tung, Sara! Si je?",
-          "collocations": ["hi everyone", "hi guys"]
+          "collocations": [
+            "hi everyone",
+            "hi guys"
+          ]
         }
       ]
     },
@@ -84,7 +102,9 @@
           "meaningSq": "mirëmëngjes",
           "exampleEn": "Good morning! Would you like coffee?",
           "exampleSq": "Mirëmëngjes! Dëshironi kafe?",
-          "collocations": ["say good morning"]
+          "collocations": [
+            "say good morning"
+          ]
         }
       ]
     },
@@ -100,7 +120,9 @@
           "meaningSq": "mirupafshim",
           "exampleEn": "Goodbye, see you tomorrow!",
           "exampleSq": "Mirupafshim, shihemi nesër!",
-          "collocations": ["say goodbye"]
+          "collocations": [
+            "say goodbye"
+          ]
         }
       ]
     },
@@ -117,7 +139,10 @@
           "meaningSq": "ju lutem / të lutem",
           "exampleEn": "One coffee, please.",
           "exampleSq": "Një kafe, ju lutem.",
-          "collocations": ["yes, please", "please help me"]
+          "collocations": [
+            "yes, please",
+            "please help me"
+          ]
         }
       ]
     },
@@ -133,7 +158,10 @@
           "meaningSq": "faleminderit",
           "exampleEn": "Thank you very much for your help.",
           "exampleSq": "Faleminderit shumë për ndihmën tuaj.",
-          "collocations": ["thank you so much", "no, thank you"]
+          "collocations": [
+            "thank you so much",
+            "no, thank you"
+          ]
         }
       ]
     },
@@ -150,7 +178,10 @@
           "meaningSq": "më fal / më vjen keq",
           "exampleEn": "Sorry, I am late.",
           "exampleSq": "Më fal, jam vonë.",
-          "collocations": ["I'm sorry", "sorry about that"]
+          "collocations": [
+            "I'm sorry",
+            "sorry about that"
+          ]
         }
       ]
     },
@@ -167,7 +198,11 @@
           "meaningSq": "emër",
           "exampleEn": "What is your name?",
           "exampleSq": "Si quhesh? (Cili është emri yt?)",
-          "collocations": ["first name", "last name", "my name is"]
+          "collocations": [
+            "first name",
+            "last name",
+            "my name is"
+          ]
         }
       ]
     },
@@ -184,7 +219,10 @@
           "meaningSq": "shok / shoqe / mik",
           "exampleEn": "Driton is my friend.",
           "exampleSq": "Dritoni është shoku im.",
-          "collocations": ["best friend", "good friend"]
+          "collocations": [
+            "best friend",
+            "good friend"
+          ]
         }
       ]
     },
@@ -201,7 +239,10 @@
           "meaningSq": "i këndshëm / mirë",
           "exampleEn": "Nice to meet you!",
           "exampleSq": "Gëzohem që u njohëm!",
-          "collocations": ["nice to meet you", "have a nice day"]
+          "collocations": [
+            "nice to meet you",
+            "have a nice day"
+          ]
         }
       ]
     }
@@ -211,7 +252,12 @@
       "id": "a1-u01-l01-ex01",
       "kind": "multiple_choice",
       "promptSq": "Si thua 'Mirëmëngjes' në anglisht?",
-      "options": ["Good night", "Good morning", "Goodbye", "Thank you"],
+      "options": [
+        "Good night",
+        "Good morning",
+        "Goodbye",
+        "Thank you"
+      ],
       "correctIndex": 1,
       "explanationSq": "'Good morning' përdoret nga mëngjesi deri në mesditë. 'Good night' thuhet kur flemë ose ndahemi natën.",
       "errorTags": []
@@ -221,10 +267,26 @@
       "kind": "match_pairs",
       "promptSq": "Lidh fjalët në anglisht me kuptimin në shqip:",
       "pairs": [
-        { "id": "p1", "en": "please", "sq": "ju lutem" },
-        { "id": "p2", "en": "thank you", "sq": "faleminderit" },
-        { "id": "p3", "en": "sorry", "sq": "më fal" },
-        { "id": "p4", "en": "friend", "sq": "shok" }
+        {
+          "id": "p1",
+          "en": "please",
+          "sq": "ju lutem"
+        },
+        {
+          "id": "p2",
+          "en": "thank you",
+          "sq": "faleminderit"
+        },
+        {
+          "id": "p3",
+          "en": "sorry",
+          "sq": "më fal"
+        },
+        {
+          "id": "p4",
+          "en": "friend",
+          "sq": "shok"
+        }
       ],
       "explanationSq": "Këto janë 4 fjalët e mirësjelljes që përdoren çdo ditë në anglisht.",
       "errorTags": []
@@ -248,8 +310,18 @@
       "id": "a1-u01-l01-ex04",
       "kind": "word_bank",
       "promptSq": "Formo fjalinë: 'Gëzohem që u njohëm!'",
-      "tokens": ["Nice", "to", "meet", "you", "name", "sorry"],
-      "acceptedEn": ["Nice to meet you", "Nice to meet you!"],
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "name",
+        "sorry"
+      ],
+      "acceptedEn": [
+        "Nice to meet you",
+        "Nice to meet you!"
+      ],
       "explanationSq": "'Nice to meet you' përdoret gjithmonë kur njihesh për herë të parë me dikë.",
       "errorTags": []
     },
@@ -258,8 +330,15 @@
       "kind": "fill_blank",
       "promptSq": "Plotëso fjalën që mungon për mirësjellje:",
       "sentenceWithBlank": "One water, ___.",
-      "accepted": ["please"],
-      "options": ["please", "sorry", "hello", "name"],
+      "accepted": [
+        "please"
+      ],
+      "options": [
+        "please",
+        "sorry",
+        "hello",
+        "name"
+      ],
       "explanationSq": "Në anglisht, 'please' shtohet pothuajse gjithmonë në fund të porosive dhe kërkesave.",
       "errorTags": []
     },
@@ -267,16 +346,25 @@
       "id": "a1-u01-l01-ex06",
       "kind": "translate_sq_en",
       "promptSq": "Faleminderit, shoku im.",
-      "acceptedEn": ["Thank you, my friend", "Thank you my friend", "Thanks, my friend"],
+      "acceptedEn": [
+        "Thank you, my friend",
+        "Thank you my friend",
+        "Thanks, my friend"
+      ],
       "hintSq": "Përdor 'Thank you' dhe 'friend'.",
       "explanationSq": "'Thank you' është forma standarde dhe e sjellshme; 'Thanks' përdoret mes miqsh.",
-      "errorTags": ["ALB_TH_SPELLING"]
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
     },
     {
       "id": "a1-u01-l01-ex07",
       "kind": "translate_en_sq",
       "promptEn": "Goodbye, see you!",
-      "acceptedSq": ["Mirupafshim, shihemi", "Mirupafshim shihemi"],
+      "acceptedSq": [
+        "Mirupafshim, shihemi",
+        "Mirupafshim shihemi"
+      ],
       "hintSq": "'see you' = shihemi",
       "explanationSq": "'Goodbye' është mirupafshim; shpesh pasohet nga 'see you' (shihemi).",
       "errorTags": []
@@ -299,18 +387,36 @@
       "id": "a1-u01-l01-ex09",
       "kind": "reorder_sentence",
       "promptSq": "Rendit fjalët: 'Përshëndetje! Emri im është Era.'",
-      "tokens": ["Hello!", "is", "name", "My", "Era."],
-      "acceptedEn": ["Hello My name is Era", "Hello! My name is Era."],
+      "tokens": [
+        "Hello",
+        "is",
+        "name",
+        "My",
+        "Era"
+      ],
+      "acceptedEn": [
+        "Hello My name is Era",
+        "Hello! My name is Era."
+      ],
       "explanationSq": "Rendi është gjithmonë: My + name + is + Emri.",
-      "errorTags": ["ALB_WORD_ORDER"]
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     },
     {
       "id": "a1-u01-l01-ex10",
       "kind": "fill_blank",
       "promptSq": "Plotëso fjalën e duhur:",
       "sentenceWithBlank": "What is your ___?",
-      "accepted": ["name"],
-      "options": ["name", "sorry", "friend", "please"],
+      "accepted": [
+        "name"
+      ],
+      "options": [
+        "name",
+        "sorry",
+        "friend",
+        "please"
+      ],
       "explanationSq": "'What is your name?' = Si quhesh? (fjalë për fjalë: Cili është emri yt?).",
       "errorTags": []
     }

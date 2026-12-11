@@ -19,7 +19,10 @@
       ],
       "correctIndex": 2,
       "explanationSq": "Duhet përemri 'I', forma 'am' dhe nyja 'a' para profesionit në njëjës.",
-      "errorTags": ["ALB_SUBJECT_DROP", "ALB_ARTICLE_OMISSION"]
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_ARTICLE_OMISSION"
+      ]
     },
     {
       "id": "a1-u01-l04-ex02",
@@ -41,17 +44,37 @@
       "kind": "fill_blank",
       "promptSq": "Plotëso përemrin e duhur për një send:",
       "sentenceWithBlank": "This is my phone. ___ is new.",
-      "accepted": ["It", "it"],
-      "options": ["He", "She", "It", "They"],
+      "accepted": [
+        "It",
+        "it"
+      ],
+      "options": [
+        "He",
+        "She",
+        "It",
+        "They"
+      ],
       "explanationSq": "Sendet në njëjës në anglisht marrin gjithmonë 'it', jo 'he' apo 'she'.",
-      "errorTags": ["ALB_GENDER_PRONOUN"]
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
     },
     {
       "id": "a1-u01-l04-ex04",
       "kind": "word_bank",
       "promptSq": "Përkthe: 'Gëzohem që u njohëm!'",
-      "tokens": ["Nice", "to", "meet", "you", "name", "are"],
-      "acceptedEn": ["Nice to meet you", "Nice to meet you!"],
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "name",
+        "are"
+      ],
+      "acceptedEn": [
+        "Nice to meet you",
+        "Nice to meet you!"
+      ],
       "explanationSq": "'Nice to meet you' thuhet kur njihesh me dikë për herë të parë.",
       "errorTags": []
     },
@@ -60,10 +83,26 @@
       "kind": "match_pairs",
       "promptSq": "Lidh frazat e njësisë së parë:",
       "pairs": [
-        { "id": "p1", "en": "please", "sq": "ju lutem" },
-        { "id": "p2", "en": "What's up?", "sq": "Ç'kemi?" },
-        { "id": "p3", "en": "Take care!", "sq": "Kujdesu për veten!" },
-        { "id": "p4", "en": "thank you", "sq": "faleminderit" }
+        {
+          "id": "p1",
+          "en": "please",
+          "sq": "ju lutem"
+        },
+        {
+          "id": "p2",
+          "en": "What's up?",
+          "sq": "Ç'kemi?"
+        },
+        {
+          "id": "p3",
+          "en": "Take care!",
+          "sq": "Kujdesu për veten!"
+        },
+        {
+          "id": "p4",
+          "en": "thank you",
+          "sq": "faleminderit"
+        }
       ],
       "explanationSq": "Këto janë shprehjet kyçe të përshëndetjes dhe mirësjelljes.",
       "errorTags": []
@@ -72,10 +111,17 @@
       "id": "a1-u01-l04-ex06",
       "kind": "translate_sq_en",
       "promptSq": "Jam shoku yt.",
-      "acceptedEn": ["I am your friend", "I'm your friend", "I am your friend.", "I'm your friend."],
+      "acceptedEn": [
+        "I am your friend",
+        "I'm your friend",
+        "I am your friend.",
+        "I'm your friend."
+      ],
       "hintSq": "Përdor 'I am' (ose 'I'm') + 'your friend'.",
       "explanationSq": "Mos e harro përemrin 'I' para foljes 'am'.",
-      "errorTags": ["ALB_SUBJECT_DROP"]
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
     },
     {
       "id": "a1-u01-l04-ex07",
@@ -89,15 +135,25 @@
       ],
       "correctIndex": 1,
       "explanationSq": "Në pyetje folja 'Is' del para kryefjalës 'she', dhe para profesionit 'teacher' vendoset 'a'.",
-      "errorTags": ["ALB_WORD_ORDER", "ALB_ARTICLE_OMISSION"]
+      "errorTags": [
+        "ALB_WORD_ORDER",
+        "ALB_ARTICLE_OMISSION"
+      ]
     },
     {
       "id": "a1-u01-l04-ex08",
       "kind": "fill_blank",
       "promptSq": "Do të pyesësh dikë me edukatë në aeroport. Plotëso:",
       "sentenceWithBlank": "___, where is Gate 4?",
-      "accepted": ["Excuse me"],
-      "options": ["Excuse me", "Good night", "You're welcome", "Long time"],
+      "accepted": [
+        "Excuse me"
+      ],
+      "options": [
+        "Excuse me",
+        "Good night",
+        "You're welcome",
+        "Long time"
+      ],
       "explanationSq": "'Excuse me' përdoret për të pyetur dikë me edukatë.",
       "errorTags": []
     },
@@ -120,10 +176,20 @@
       "id": "a1-u01-l04-ex10",
       "kind": "reorder_sentence",
       "promptSq": "Rendit fjalët: 'A je nga Kosova?'",
-      "tokens": ["from", "you", "Kosovo?", "Are"],
-      "acceptedEn": ["Are you from Kosovo", "Are you from Kosovo?"],
+      "tokens": [
+        "from",
+        "you",
+        "Kosovo",
+        "Are"
+      ],
+      "acceptedEn": [
+        "Are you from Kosovo",
+        "Are you from Kosovo?"
+      ],
       "explanationSq": "Pyetja nis me 'Are' + kryefjalën 'you'.",
-      "errorTags": ["ALB_WORD_ORDER"]
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     },
     {
       "id": "a1-u01-l04-ex11",
@@ -137,7 +203,9 @@
       ],
       "hintSq": "Përdor 'I'm not tired' dhe 'I'm ready'.",
       "explanationSq": "Mohimi i 'I am' bëhet duke shtuar 'not' pas 'am': 'I am not / I'm not'.",
-      "errorTags": ["ALB_SUBJECT_DROP"]
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
     },
     {
       "id": "a1-u01-l04-ex12",

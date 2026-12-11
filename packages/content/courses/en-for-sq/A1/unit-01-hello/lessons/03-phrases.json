@@ -10,12 +10,32 @@
     {
       "kind": "table",
       "titleSq": "Niveli i formalitetit në përshëndetje",
-      "headers": ["Fraza", "Regjistri", "Kur përdoret"],
+      "headers": [
+        "Fraza",
+        "Regjistri",
+        "Kur përdoret"
+      ],
       "rows": [
-        ["How are you?", "Formale / Neutrale", "Në zyrë, takim pune, me të panjohur"],
-        ["How's it going?", "E përditshme", "Me shokë, kolegë, fqinjë"],
-        ["What's up?", "Slang / Mes miqsh", "Mes shokësh — përgjigju 'Not much!'"],
-        ["Have a good one!", "E përditshme", "Kur ndahesh në dyqan ose kafene"]
+        [
+          "How are you?",
+          "Formale / Neutrale",
+          "Në zyrë, takim pune, me të panjohur"
+        ],
+        [
+          "How's it going?",
+          "E përditshme",
+          "Me shokë, kolegë, fqinjë"
+        ],
+        [
+          "What's up?",
+          "Slang / Mes miqsh",
+          "Mes shokësh — përgjigju 'Not much!'"
+        ],
+        [
+          "Have a good one!",
+          "E përditshme",
+          "Kur ndahesh në dyqan ose kafene"
+        ]
       ]
     },
     {
@@ -25,12 +45,27 @@
         {
           "en": "Hey, how's it going? — Pretty good, thanks!",
           "sq": "Hej, si po shkon? — Shumë mirë, faleminderit!",
-          "tokens": ["Hey", "how's", "it", "going", "Pretty", "good", "thanks"]
+          "tokens": [
+            "Hey",
+            "how's",
+            "it",
+            "going",
+            "Pretty",
+            "good",
+            "thanks"
+          ]
         },
         {
           "en": "Long time no see! Take care!",
           "sq": "Sa kohë pa u parë! Kujdesu për veten!",
-          "tokens": ["Long", "time", "no", "see", "Take", "care"]
+          "tokens": [
+            "Long",
+            "time",
+            "no",
+            "see",
+            "Take",
+            "care"
+          ]
         }
       ]
     }
@@ -117,10 +152,26 @@
       "kind": "match_pairs",
       "promptSq": "Lidh frazën reale me kuptimin e saj:",
       "pairs": [
-        { "id": "p1", "en": "How's it going?", "sq": "Si po shkon?" },
-        { "id": "p2", "en": "Long time no see!", "sq": "Sa kohë pa u parë!" },
-        { "id": "p3", "en": "Take care!", "sq": "Kujdesu për veten!" },
-        { "id": "p4", "en": "Have a good one!", "sq": "Kalo mirë!" }
+        {
+          "id": "p1",
+          "en": "How's it going?",
+          "sq": "Si po shkon?"
+        },
+        {
+          "id": "p2",
+          "en": "Long time no see!",
+          "sq": "Sa kohë pa u parë!"
+        },
+        {
+          "id": "p3",
+          "en": "Take care!",
+          "sq": "Kujdesu për veten!"
+        },
+        {
+          "id": "p4",
+          "en": "Have a good one!",
+          "sq": "Kalo mirë!"
+        }
       ],
       "explanationSq": "Këto fraza përdoren shumë më shpesh se 'How do you do?' në bisedat e përditshme.",
       "errorTags": []
@@ -144,8 +195,17 @@
       "id": "a1-u01-l03-ex04",
       "kind": "word_bank",
       "promptSq": "Formo frazën: 'Si po shkon?'",
-      "tokens": ["How's", "it", "going", "what", "are"],
-      "acceptedEn": ["How's it going", "How's it going?"],
+      "tokens": [
+        "How's",
+        "it",
+        "going",
+        "what",
+        "are"
+      ],
+      "acceptedEn": [
+        "How's it going",
+        "How's it going?"
+      ],
       "explanationSq": "'How's it going?' është shkurtim i 'How is it going?'.",
       "errorTags": []
     },
@@ -154,8 +214,16 @@
       "kind": "fill_blank",
       "promptSq": "Plotëso frazën e ndarjes në kafene:",
       "sentenceWithBlank": "Have a good ___!",
-      "accepted": ["one", "day"],
-      "options": ["one", "name", "friend", "please"],
+      "accepted": [
+        "one",
+        "day"
+      ],
+      "options": [
+        "one",
+        "name",
+        "friend",
+        "please"
+      ],
       "explanationSq": "Në 'Have a good one!', fjala 'one' zëvendëson fjalën 'day' ose 'weekend'.",
       "errorTags": []
     },
@@ -191,8 +259,16 @@
       "id": "a1-u01-l03-ex08",
       "kind": "reorder_sentence",
       "promptSq": "Rendit frazën: 'Sa kohë pa u parë!'",
-      "tokens": ["see!", "time", "Long", "no"],
-      "acceptedEn": ["Long time no see", "Long time no see!"],
+      "tokens": [
+        "see",
+        "time",
+        "Long",
+        "no"
+      ],
+      "acceptedEn": [
+        "Long time no see",
+        "Long time no see!"
+      ],
       "explanationSq": "'Long time no see!' është shprehje fikse shumë popullore.",
       "errorTags": []
     },
@@ -200,7 +276,10 @@
       "id": "a1-u01-l03-ex09",
       "kind": "translate_sq_en",
       "promptSq": "Gëzohem që u njohëm!",
-      "acceptedEn": ["Nice to meet you", "Nice to meet you!"],
+      "acceptedEn": [
+        "Nice to meet you",
+        "Nice to meet you!"
+      ],
       "hintSq": "Frazë fikse 4-fjalëshe: Nice...",
       "explanationSq": "Thuhet menjëherë kur prezantohesh me dikë.",
       "errorTags": []
@@ -210,8 +289,16 @@
       "kind": "fill_blank",
       "promptSq": "Plotëso pyetjen mes shokësh:",
       "sentenceWithBlank": "Yo, ___ up?",
-      "accepted": ["what's", "whats"],
-      "options": ["what's", "how's", "who's", "where's"],
+      "accepted": [
+        "what's",
+        "whats"
+      ],
+      "options": [
+        "what's",
+        "how's",
+        "who's",
+        "where's"
+      ],
       "explanationSq": "'What's up?' = Ç'kemi? / Çka ka të re?",
       "errorTags": []
     }

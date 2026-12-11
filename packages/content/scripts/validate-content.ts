@@ -184,13 +184,55 @@ for (const levelDir of levelDirs) {
 
       for (const ex of lesson.exercises) {
         recordUnique("exercise", ex.id, lessonPath);
-        if (
-          (ex.kind === "multiple_choice" || ex.kind === "listen_select") &&
-          ex.correctIndex >= ex.options.length
-        ) {
-          errors.push(
-            `Exercise "${ex.id}" in ${lessonPath} has correctIndex ${ex.correctIndex} >= options.length (${ex.options.length})`
-          );
+        if (ex.kind === "multiple_choice" || ex.kind === "listen_select") {
+          if (ex.correctIndex < 0 || ex.correctIndex >= ex.options.length) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has out-of-bounds correctIndex ${ex.correctIndex} (options.length=${ex.options.length})`
+            );
+          }
+          if (ex.kind === "multiple_choice" && ex.options.length < 4) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} is multiple_choice with ${ex.options.length} options (minimum 4)`
+            );
+          }
+          const normOpts = ex.options.map((o) => o.trim().toLowerCase());
+          if (new Set(normOpts).size !== normOpts.length) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has duplicate options`
+            );
+          }
+          if (ex.options.some((o) => /\(incorrect/i.test(o))) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has an option containing "(incorrect..."`
+            );
+          }
+        }
+        if (ex.kind === "translate_sq_en") {
+          if (ex.acceptedEn.length === 0 || ex.acceptedEn.some((a) => !a.trim())) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has empty acceptedEn`
+            );
+          }
+        }
+        if (ex.kind === "word_bank" || ex.kind === "reorder_sentence") {
+          if (ex.acceptedEn.length === 0 || ex.acceptedEn.some((a) => !a.trim())) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has empty acceptedEn`
+            );
+          }
+          if (ex.tokens.some((t) => /[.!?,;:]+$/.test(t.trim()))) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has token(s) with trailing punctuation`
+            );
+          }
+          if (ex.kind === "word_bank" && ex.acceptedEn[0]) {
+            const ansWordCount = ex.acceptedEn[0].trim().split(/\s+/).length;
+            if (ex.tokens.length <= ansWordCount) {
+              errors.push(
+                `Exercise "${ex.id}" in ${lessonPath} is word_bank without distractor tokens`
+              );
+            }
+          }
         }
         if (ex.kind === "match_pairs") {
           const pairIds = new Set(ex.pairs.map((p) => p.id));
@@ -403,8 +445,15 @@ for (const levelDir of levelDirs) {
               errors.push(`Final exam "${exam.id}" has duplicate question id "${q.id}"`);
             }
             qIds.add(q.id);
-            if (q.correctIndex >= q.options.length) {
+            if (q.correctIndex < 0 || q.correctIndex >= q.options.length) {
               errors.push(`Final exam "${exam.id}" question "${q.id}" has invalid correctIndex`);
+            }
+            const normOpts = q.options.map((o) => o.trim().toLowerCase());
+            if (new Set(normOpts).size !== normOpts.length) {
+              errors.push(`Final exam "${exam.id}" question "${q.id}" has duplicate options`);
+            }
+            if (q.options.some((o) => /\(incorrect/i.test(o))) {
+              errors.push(`Final exam "${exam.id}" question "${q.id}" has "(incorrect..." label`);
             }
             if (q.skill === "listening" && !q.audioTextEn) {
               errors.push(`Final exam "${exam.id}" listening question "${q.id}" missing audioTextEn`);
