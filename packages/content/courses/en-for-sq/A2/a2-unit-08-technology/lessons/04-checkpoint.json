@@ -1,7 +1,7 @@
 {
   "id": "a2-u08-l04-checkpoint",
   "unitId": "a2-u08-technology",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Teknologjia dhe komunikimi online",
   "estMinutes": 5,
@@ -127,6 +127,93 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u08-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"charger\" në kontekstin e mësimit?",
+      "options": [
+        "karikues",
+        "pajisje",
+        "ekran",
+        "tastierë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"charger\" në shqip do të thotë \"karikues\". Shembull: \"Did you pack your phone charger?\""
+    },
+    {
+      "id": "a2-u08-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "battery",
+      "options": [
+        "device",
+        "screen",
+        "battery",
+        "keyboard"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"battery\" (bateri)."
+    },
+    {
+      "id": "a2-u08-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Përdor një fjalëkalim të fortë dhe unik.\"",
+      "tokens": [
+        "Use",
+        "a",
+        "strong",
+        "unique",
+        "password",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Use a strong, unique password.",
+        "Use a strong, unique password"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Use a strong, unique password.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u08-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Krijo llogari për të ruajtur progresin.\"",
+      "acceptedEn": [
+        "Create an account to save progress.",
+        "Create an account to save progress"
+      ],
+      "hintSq": "Përdor fjalën \"account\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Create an account to save progress.\"."
+    },
+    {
+      "id": "a2-u08-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"username\" në kontekstin e mësimit?",
+      "options": [
+        "emër përdoruesi",
+        "pajisje",
+        "ekran",
+        "tastierë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"username\" në shqip do të thotë \"emër përdoruesi\". Shembull: \"Choose a simple username.\""
     }
   ]
 }

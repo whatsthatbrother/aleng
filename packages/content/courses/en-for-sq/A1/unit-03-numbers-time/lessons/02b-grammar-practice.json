@@ -1,0 +1,326 @@
+{
+  "id": "a1-u03-numbers-time-l02b-grammar-practice",
+  "unitId": "a1-u03-numbers-time",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Numrat, ora dhe datat",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Numrat, ora dhe datat",
+      "en": "at + exact time (at 7:30) | on + day/date (on Monday) | in + month/year (in May)",
+      "noteSq": "Parafjalët e kohës në anglisht ndahen rreptësisht: 'at' për orën, 'on' për ditën/datën, 'in' për muajin/vitin."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "minute",
+          "minutë",
+          "Wait five minutes, please."
+        ],
+        [
+          "second",
+          "sekondë",
+          "It takes only ten seconds."
+        ],
+        [
+          "half",
+          "gjysmë",
+          "Half past seven is 7:30."
+        ],
+        [
+          "quarter",
+          "çerek",
+          "It is a quarter past nine."
+        ],
+        [
+          "morning",
+          "mëngjes",
+          "I drink water every morning."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "Wait five minutes, please.",
+          "sq": "Prisni pesë minuta, ju lutem.",
+          "tokens": [
+            "Wait",
+            "five",
+            "minutes",
+            "please"
+          ]
+        },
+        {
+          "en": "It takes only ten seconds.",
+          "sq": "Zgjat vetëm dhjetë sekonda.",
+          "tokens": [
+            "It",
+            "takes",
+            "only",
+            "ten",
+            "seconds"
+          ]
+        },
+        {
+          "en": "Half past seven is 7:30.",
+          "sq": "Shtatë e gjysmë është 7:30.",
+          "tokens": [
+            "Half",
+            "past",
+            "seven",
+            "is",
+            "7:30"
+          ]
+        },
+        {
+          "en": "It is a quarter past nine.",
+          "sq": "Ora është nëntë e një çerek.",
+          "tokens": [
+            "It",
+            "is",
+            "a",
+            "quarter",
+            "past",
+            "nine"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "The train leaves in Monday on 8 o'clock.",
+      "right": "The train leaves on Monday at 8 o'clock.",
+      "whySq": "Në shqipe përdoret 'në' për ditën dhe orën ('në të hënë', 'në orën 8'), por anglishtja përdor 'on' dhe 'at'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"evening\" në kontekstin e mësimit?",
+      "options": [
+        "mbrëmje",
+        "minutë",
+        "sekondë",
+        "gjysmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"evening\" në shqip do të thotë \"mbrëmje\". Shembull: \"We read books in the evening.\""
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "midnight",
+      "options": [
+        "minute",
+        "second",
+        "midnight",
+        "half"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"midnight\" (mesnatë)."
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Hamë drekë në mesditë.\"",
+      "tokens": [
+        "We",
+        "eat",
+        "lunch",
+        "at",
+        "noon",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "We eat lunch at noon.",
+        "We eat lunch at noon"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"We eat lunch at noon.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ka shtatë ditë në javë.\"",
+      "acceptedEn": [
+        "There are seven days in a week.",
+        "There are seven days in a week"
+      ],
+      "hintSq": "Përdor fjalën \"week\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"There are seven days in a week.\"."
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"month\" në kontekstin e mësimit?",
+      "options": [
+        "muaj",
+        "minutë",
+        "sekondë",
+        "gjysmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"month\" në shqip do të thotë \"muaj\". Shembull: \"August is a hot month.\""
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "year",
+      "options": [
+        "minute",
+        "second",
+        "year",
+        "half"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"year\" (vit)."
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kontrollo datën në kalendar.\"",
+      "tokens": [
+        "Check",
+        "the",
+        "date",
+        "on",
+        "the",
+        "calendar",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Check the date on the calendar.",
+        "Check the date on the calendar"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Check the date on the calendar.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Orari im i së hënës është i ngarkuar.\"",
+      "acceptedEn": [
+        "My Monday schedule is busy.",
+        "My Monday schedule is busy"
+      ],
+      "hintSq": "Përdor fjalën \"schedule\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"My Monday schedule is busy.\"."
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"alarm\" në kontekstin e mësimit?",
+      "options": [
+        "alarm",
+        "minutë",
+        "sekondë",
+        "gjysmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"alarm\" në shqip do të thotë \"alarm\". Shembull: \"I set my alarm for 6:45.\""
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "clock",
+      "options": [
+        "minute",
+        "second",
+        "clock",
+        "half"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"clock\" (orë muri)."
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ora ime e dorës tregon dhjetë.\"",
+      "tokens": [
+        "My",
+        "watch",
+        "shows",
+        "ten",
+        "o'clock",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "My watch shows ten o'clock.",
+        "My watch shows ten o'clock"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"My watch shows ten o'clock.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u03-numbers-time-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Kemi mësim të martën.\"",
+      "acceptedEn": [
+        "We have class on Tuesday.",
+        "We have class on Tuesday"
+      ],
+      "hintSq": "Përdor fjalën \"Tuesday\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"We have class on Tuesday.\"."
+    }
+  ]
+}

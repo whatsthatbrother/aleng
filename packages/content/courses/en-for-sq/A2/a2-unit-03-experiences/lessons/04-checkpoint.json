@@ -1,7 +1,7 @@
 {
   "id": "a2-u03-l04-checkpoint",
   "unitId": "a2-u03-experiences",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Përvojat e jetës (Present Perfect)",
   "estMinutes": 5,
@@ -130,6 +130,93 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u03-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"certificate\" në kontekstin e mësimit?",
+      "options": [
+        "certifikatë",
+        "përvojë",
+        "aventurë",
+        "arritje"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"certificate\" në shqip do të thotë \"certifikatë\". Shembull: \"She earned an A2 certificate.\""
+    },
+    {
+      "id": "a2-u03-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "foreign",
+      "options": [
+        "experience",
+        "adventure",
+        "foreign",
+        "achievement"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"foreign\" (i huaj)."
+    },
+    {
+      "id": "a2-u03-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Udhëtimi na mëson për kulturën.\"",
+      "tokens": [
+        "Travel",
+        "teaches",
+        "us",
+        "about",
+        "culture",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Travel teaches us about culture.",
+        "Travel teaches us about culture"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Travel teaches us about culture.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u03-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Çdo rajon ka tradita unike.\"",
+      "acceptedEn": [
+        "Every region has unique traditions.",
+        "Every region has unique traditions"
+      ],
+      "hintSq": "Përdor fjalën \"tradition\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Every region has unique traditions.\"."
+    },
+    {
+      "id": "a2-u03-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"cuisine\" në kontekstin e mësimit?",
+      "options": [
+        "kuzhinë (traditë gatimi)",
+        "përvojë",
+        "aventurë",
+        "arritje"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"cuisine\" në shqip do të thotë \"kuzhinë (traditë gatimi)\". Shembull: \"Have you tried Italian cuisine?\""
     }
   ]
 }

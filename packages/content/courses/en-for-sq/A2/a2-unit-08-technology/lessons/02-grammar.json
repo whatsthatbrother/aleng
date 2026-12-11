@@ -1,7 +1,7 @@
 {
   "id": "a2-u08-l02-grammar",
   "unitId": "a2-u08-technology",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Kushtorja e parë (If + Present Simple, will)",
   "estMinutes": 5,
@@ -256,6 +256,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u08-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"device\" në kontekstin e mësimit?",
+      "options": [
+        "pajisje",
+        "ekran",
+        "tastierë",
+        "maus"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"device\" në shqip do të thotë \"pajisje\". Shembull: \"Restart your device if it freezes.\""
+    },
+    {
+      "id": "a2-u08-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "screen",
+      "options": [
+        "device",
+        "keyboard",
+        "screen",
+        "mouse"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"screen\" (ekran)."
+    },
+    {
+      "id": "a2-u08-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kjo tastierë pa kabllo është e qetë.\"",
+      "tokens": [
+        "This",
+        "wireless",
+        "keyboard",
+        "is",
+        "quiet",
+        "are",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "This wireless keyboard is quiet.",
+        "This wireless keyboard is quiet"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"This wireless keyboard is quiet.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u08-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Lidhe mausin me Bluetooth.\"",
+      "acceptedEn": [
+        "Connect the mouse via Bluetooth.",
+        "Connect the mouse via Bluetooth"
+      ],
+      "hintSq": "Përdor fjalën \"mouse\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Connect the mouse via Bluetooth.\"."
+    },
+    {
+      "id": "a2-u08-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"charger\" në kontekstin e mësimit?",
+      "options": [
+        "karikues",
+        "pajisje",
+        "ekran",
+        "tastierë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"charger\" në shqip do të thotë \"karikues\". Shembull: \"Did you pack your phone charger?\""
     }
   ]
 }

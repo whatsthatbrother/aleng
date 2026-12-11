@@ -1,7 +1,7 @@
 {
   "id": "a2-u07-l03-phrases",
   "unitId": "a2-u07-past-continuous",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Shprehje reale kur tregon një histori",
   "estMinutes": 4,
@@ -178,6 +178,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u07-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"watch\" në kontekstin e mësimit?",
+      "options": [
+        "shikoj",
+        "skenë / pamje",
+        "sfond",
+        "turmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"watch\" në shqip do të thotë \"shikoj\". Shembull: \"They were watching the match.\""
+    },
+    {
+      "id": "a2-u07-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "cook",
+      "options": [
+        "scene",
+        "background",
+        "cook",
+        "crowd"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"cook\" (gatuaj)."
+    },
+    {
+      "id": "a2-u07-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ai po ngiste makinën përmes luginës.\"",
+      "tokens": [
+        "He",
+        "was",
+        "driving",
+        "through",
+        "the",
+        "valley",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "He was driving through the valley.",
+        "He was driving through the valley"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"He was driving through the valley.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u07-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Telefoni ra gjatë darkës.\"",
+      "acceptedEn": [
+        "The phone rang during dinner.",
+        "The phone rang during dinner"
+      ],
+      "hintSq": "Përdor fjalën \"ring\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The phone rang during dinner.\"."
+    },
+    {
+      "id": "a2-u07-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"knock\" në kontekstin e mësimit?",
+      "options": [
+        "trokas",
+        "skenë / pamje",
+        "sfond",
+        "turmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"knock\" në shqip do të thotë \"trokas\". Shembull: \"Someone knocked on the door.\""
     }
   ]
 }

@@ -1,0 +1,228 @@
+{
+  "id": "a2-u05-health-l03c-histori",
+  "unitId": "a2-u05-health",
+  "order": 7,
+  "type": "reading",
+  "titleSq": "Histori & Lexim: Shëndeti dhe këshillat",
+  "estMinutes": 4,
+  "xp": 15,
+  "refId": "a2-read-05-health-advice",
+  "exercises": [
+    {
+      "id": "a2-u05-health-l03c-histori-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"health\" në kontekstin e mësimit?",
+      "options": [
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe",
+        "kollë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"health\" në shqip do të thotë \"shëndet\". Shembull: \"Good sleep protects your health.\""
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "symptom",
+      "options": [
+        "health",
+        "fever",
+        "symptom",
+        "cough"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"symptom\" (simptomë)."
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ai ka temperaturë të lehtë sot.\"",
+      "tokens": [
+        "He",
+        "has",
+        "a",
+        "mild",
+        "fever",
+        "today",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "He has a mild fever today.",
+        "He has a mild fever today"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"He has a mild fever today.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Pi çaj të ngrohtë për kollën.\"",
+      "acceptedEn": [
+        "Drink warm tea for a cough.",
+        "Drink warm tea for a cough"
+      ],
+      "hintSq": "Përdor fjalën \"cough\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Drink warm tea for a cough.\"."
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"headache\" në kontekstin e mësimit?",
+      "options": [
+        "dhimbje koke",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"headache\" në shqip do të thotë \"dhimbje koke\". Shembull: \"Fresh air helps my headache.\""
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "stomachache",
+      "options": [
+        "health",
+        "symptom",
+        "stomachache",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"stomachache\" (dhimbje stomaku)."
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shko te dentisti për dhimbje dhëmbi.\"",
+      "tokens": [
+        "See",
+        "a",
+        "dentist",
+        "for",
+        "a",
+        "toothache",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "See a dentist for a toothache.",
+        "See a dentist for a toothache"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"See a dentist for a toothache.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Mjalti qetëson dhimbjen e fytit.\"",
+      "acceptedEn": [
+        "Honey soothes a sore throat.",
+        "Honey soothes a sore throat"
+      ],
+      "hintSq": "Përdor fjalën \"sore throat\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Honey soothes a sore throat.\"."
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"cold\" në kontekstin e mësimit?",
+      "options": [
+        "ftohje",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"cold\" në shqip do të thotë \"ftohje\". Shembull: \"I caught a cold last week.\""
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "flu",
+      "options": [
+        "health",
+        "symptom",
+        "flu",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"flu\" (grip)."
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"A ke ndonjë alergji ushqimore?\"",
+      "tokens": [
+        "Do",
+        "you",
+        "have",
+        "any",
+        "food",
+        "allergy",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Do you have any food allergy?",
+        "Do you have any food allergy"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Do you have any food allergy?\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l03c-histori-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Merre këtë ilaç pas buke.\"",
+      "acceptedEn": [
+        "Take this medicine after meals.",
+        "Take this medicine after meals"
+      ],
+      "hintSq": "Përdor fjalën \"medicine\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Take this medicine after meals.\"."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "a1-u04-l03-phrases",
   "unitId": "a1-u04-food",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Si të porosisësh me edukatë",
   "estMinutes": 4,
@@ -181,6 +181,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u04-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"fish\" në kontekstin e mësimit?",
+      "options": [
+        "peshk",
+        "bukë",
+        "djathë",
+        "vezë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"fish\" në shqip do të thotë \"peshk\". Shembull: \"We eat fresh fish near the sea.\""
+    },
+    {
+      "id": "a1-u04-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "meat",
+      "options": [
+        "bread",
+        "cheese",
+        "meat",
+        "egg"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"meat\" (mish)."
+    },
+    {
+      "id": "a1-u04-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shto pak oriz anash.\"",
+      "tokens": [
+        "Add",
+        "some",
+        "rice",
+        "on",
+        "the",
+        "side",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Add some rice on the side.",
+        "Add some rice on the side"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Add some rice on the side.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u04-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Fëmijët i duan makaronat me salcë domate.\"",
+      "acceptedEn": [
+        "Children love pasta with tomato sauce.",
+        "Children love pasta with tomato sauce"
+      ],
+      "hintSq": "Përdor fjalën \"pasta\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Children love pasta with tomato sauce.\"."
+    },
+    {
+      "id": "a1-u04-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"fruit\" në kontekstin e mësimit?",
+      "options": [
+        "fruta",
+        "bukë",
+        "djathë",
+        "vezë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"fruit\" në shqip do të thotë \"fruta\". Shembull: \"Eat fresh fruit every day.\""
     }
   ]
 }

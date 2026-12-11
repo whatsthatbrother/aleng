@@ -1,0 +1,748 @@
+{
+  "id": "a2-u05-health-l01b-vocab-2",
+  "unitId": "a2-u05-health",
+  "order": 2,
+  "type": "vocab",
+  "titleSq": "Fjalori i zgjeruar: Shëndeti dhe këshillat",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Shëndeti dhe këshillat",
+      "en": "should / shouldn't / must + base verb (NEVER 'must to' or 'should to')",
+      "noteSq": "Pas foljeve modale (should, must, can) nuk vendoset kurrë 'to' dhe nuk shtohet '-s'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "health",
+          "shëndet",
+          "Good sleep protects your health."
+        ],
+        [
+          "symptom",
+          "simptomë",
+          "Tell the doctor every symptom."
+        ],
+        [
+          "fever",
+          "temperaturë / ethe",
+          "He has a mild fever today."
+        ],
+        [
+          "cough",
+          "kollë",
+          "Drink warm tea for a cough."
+        ],
+        [
+          "headache",
+          "dhimbje koke",
+          "Fresh air helps my headache."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "Good sleep protects your health.",
+          "sq": "Gjumi i mirë mbron shëndetin tënd.",
+          "tokens": [
+            "Good",
+            "sleep",
+            "protects",
+            "your",
+            "health"
+          ]
+        },
+        {
+          "en": "Tell the doctor every symptom.",
+          "sq": "Tregoji mjekut çdo simptomë.",
+          "tokens": [
+            "Tell",
+            "the",
+            "doctor",
+            "every",
+            "symptom"
+          ]
+        },
+        {
+          "en": "He has a mild fever today.",
+          "sq": "Ai ka temperaturë të lehtë sot.",
+          "tokens": [
+            "He",
+            "has",
+            "a",
+            "mild",
+            "fever",
+            "today"
+          ]
+        },
+        {
+          "en": "Drink warm tea for a cough.",
+          "sq": "Pi çaj të ngrohtë për kollën.",
+          "tokens": [
+            "Drink",
+            "warm",
+            "tea",
+            "for",
+            "a",
+            "cough"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "You must to drink water and shoulds rest today.",
+      "right": "You must drink water and you should rest today.",
+      "whySq": "Ndikuar nga shqipja ('duhet të pish'), nxënësit vendosin 'to' pas 'must' ose 'should'."
+    }
+  ],
+  "vocabItems": [
+    {
+      "id": "v-a2-u05-health-emergency",
+      "lemma": "emergency",
+      "pos": "noun",
+      "ipaUs": "/emergency/",
+      "ipaUk": "/emergency/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "urgjencë",
+          "exampleEn": "Call 112 in an emergency.",
+          "exampleSq": "Telefono 112 në rast urgjence.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-insurance",
+      "lemma": "insurance",
+      "pos": "noun",
+      "ipaUs": "/insurance/",
+      "ipaUk": "/insurance/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "sigurim shëndetësor",
+          "exampleEn": "Carry your health insurance card.",
+          "exampleSq": "Mbaj kartën e sigurimit shëndetësor.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-diet",
+      "lemma": "diet",
+      "pos": "noun",
+      "ipaUs": "/diet/",
+      "ipaUk": "/diet/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "ushqyerje / dietë",
+          "exampleEn": "A balanced diet keeps you strong.",
+          "exampleSq": "Ushqyerja e ekuilibruar të mban të fortë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-vitamin",
+      "lemma": "vitamin",
+      "pos": "noun",
+      "ipaUs": "/vitamin/",
+      "ipaUk": "/vitamin/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "vitaminë",
+          "exampleEn": "Oranges are rich in vitamin C.",
+          "exampleSq": "Portokallet janë të pasura me vitaminë C.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-energy",
+      "lemma": "energy",
+      "pos": "noun",
+      "ipaUs": "/energy/",
+      "ipaUk": "/energy/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "energji",
+          "exampleEn": "Walking boosts daily energy.",
+          "exampleSq": "Ecja rrit energjinë e përditshme.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-stress",
+      "lemma": "stress",
+      "pos": "noun",
+      "ipaUs": "/stress/",
+      "ipaUk": "/stress/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "stres",
+          "exampleEn": "Deep breathing reduces stress.",
+          "exampleSq": "Frymëmarrja e thellë ul stresin.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-advice",
+      "lemma": "advice",
+      "pos": "noun",
+      "ipaUs": "/advice/",
+      "ipaUk": "/advice/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "këshillë (e panumërueshme)",
+          "exampleEn": "Thank you for the helpful advice.",
+          "exampleSq": "Faleminderit për këshillën e dobishme.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-examine",
+      "lemma": "examine",
+      "pos": "verb",
+      "ipaUs": "/examine/",
+      "ipaUk": "/examine/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "kontrolloj / ekzaminoj",
+          "exampleEn": "The doctor will examine your throat.",
+          "exampleSq": "Mjeku do të të kontrollojë fytin.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-recover",
+      "lemma": "recover",
+      "pos": "verb",
+      "ipaUs": "/recover/",
+      "ipaUk": "/recover/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "shërohem / rimëkëmbem",
+          "exampleEn": "Rest well so you recover fast.",
+          "exampleSq": "Pusho mirë që të shërohesh shpejt.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-breathe",
+      "lemma": "breathe",
+      "pos": "verb",
+      "ipaUs": "/breathe/",
+      "ipaUk": "/breathe/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "marr frymë",
+          "exampleEn": "Breathe slowly and relax.",
+          "exampleSq": "Merr frymë ngadalë dhe çlodhu.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-hurt",
+      "lemma": "hurt",
+      "pos": "verb",
+      "ipaUs": "/hurt/",
+      "ipaUk": "/hurt/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "dhemb / lëndoj",
+          "exampleEn": "Does your ankle hurt when walking?",
+          "exampleSq": "A të dhemb kyçi kur ecën?",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-ache",
+      "lemma": "ache",
+      "pos": "verb",
+      "ipaUs": "/ache/",
+      "ipaUk": "/ache/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "dhemb vazhdimisht",
+          "exampleEn": "My shoulders ache after sitting.",
+          "exampleSq": "Më dhembin shpatullat pas uljes së gjatë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-heal",
+      "lemma": "heal",
+      "pos": "verb",
+      "ipaUs": "/heal/",
+      "ipaUk": "/heal/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "shërohet (plaga)",
+          "exampleEn": "Small cuts heal in a few days.",
+          "exampleSq": "Prerjet e vogla shërohen për pak ditë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-prevent",
+      "lemma": "prevent",
+      "pos": "verb",
+      "ipaUs": "/prevent/",
+      "ipaUk": "/prevent/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "parandaloj",
+          "exampleEn": "Wash hands to prevent illness.",
+          "exampleSq": "Laj duart për të parandaluar sëmundjet.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-hydrate",
+      "lemma": "hydrate",
+      "pos": "verb",
+      "ipaUs": "/hydrate/",
+      "ipaUk": "/hydrate/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "hidratohem",
+          "exampleEn": "Hydrate well during summer.",
+          "exampleSq": "Hidratohu mirë gjatë verës.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-stretch",
+      "lemma": "stretch",
+      "pos": "verb",
+      "ipaUs": "/stretch/",
+      "ipaUk": "/stretch/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "shtriqem / bëj shtrirje",
+          "exampleEn": "Stretch for five minutes daily.",
+          "exampleSq": "Bëj shtrirje pesë minuta në ditë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-healthy",
+      "lemma": "healthy",
+      "pos": "adjective",
+      "ipaUs": "/healthy/",
+      "ipaUk": "/healthy/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "i shëndetshëm",
+          "exampleEn": "Eat healthy snacks like nuts.",
+          "exampleSq": "Ha meze të shëndetshme si arra.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-fit",
+      "lemma": "fit",
+      "pos": "adjective",
+      "ipaUs": "/fit/",
+      "ipaUk": "/fit/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "në formë fizike",
+          "exampleEn": "Cycling keeps him fit.",
+          "exampleSq": "Çiklizmi e mban në formë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-dizzy",
+      "lemma": "dizzy",
+      "pos": "adjective",
+      "ipaUs": "/dizzy/",
+      "ipaUk": "/dizzy/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "me marramendje",
+          "exampleEn": "Sit down if you feel dizzy.",
+          "exampleSq": "Ulu nëse ndien marramendje.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-exhausted",
+      "lemma": "exhausted",
+      "pos": "adjective",
+      "ipaUs": "/exhausted/",
+      "ipaUk": "/exhausted/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "i raskapitur",
+          "exampleEn": "I felt exhausted after the shift.",
+          "exampleSq": "U ndjeva i raskapitur pas turnit.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-painful",
+      "lemma": "painful",
+      "pos": "adjective",
+      "ipaUs": "/painful/",
+      "ipaUk": "/painful/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "i dhimbshëm",
+          "exampleEn": "A toothache can be painful.",
+          "exampleSq": "Dhimbja e dhëmbit mund të jetë e fortë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-mild",
+      "lemma": "mild",
+      "pos": "adjective",
+      "ipaUs": "/mild/",
+      "ipaUk": "/mild/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "i lehtë",
+          "exampleEn": "It is only a mild cold.",
+          "exampleSq": "Është vetëm një ftohje e lehtë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-regularly",
+      "lemma": "regularly",
+      "pos": "adverb",
+      "ipaUs": "/regularly/",
+      "ipaUk": "/regularly/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "rregullisht",
+          "exampleEn": "Check your eyesight regularly.",
+          "exampleSq": "Kontrollo shikimin rregullisht.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-properly",
+      "lemma": "properly",
+      "pos": "adverb",
+      "ipaUs": "/properly/",
+      "ipaUk": "/properly/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "siç duhet",
+          "exampleEn": "Sleep properly before exams.",
+          "exampleSq": "Fli siç duhet para provimeve.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-plenty-of",
+      "lemma": "plenty of",
+      "pos": "phrase",
+      "ipaUs": "/plenty-of/",
+      "ipaUk": "/plenty-of/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "me bollëk",
+          "exampleEn": "Drink plenty of warm fluids.",
+          "exampleSq": "Pi lëngje të ngrohta me bollëk.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a2-u05-health-feel-better",
+      "lemma": "feel better",
+      "pos": "phrase",
+      "ipaUs": "/feel-better/",
+      "ipaUk": "/feel-better/",
+      "cefr": "A2",
+      "senses": [
+        {
+          "meaningSq": "ndihem më mirë",
+          "exampleEn": "I hope you feel better soon!",
+          "exampleSq": "Shpresoj të ndihesh më mirë së shpejti!",
+          "collocations": []
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"emergency\" në kontekstin e mësimit?",
+      "options": [
+        "urgjencë",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"emergency\" në shqip do të thotë \"urgjencë\". Shembull: \"Call 112 in an emergency.\""
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "insurance",
+      "options": [
+        "health",
+        "symptom",
+        "insurance",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"insurance\" (sigurim shëndetësor)."
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ushqyerja e ekuilibruar të mban të fortë.\"",
+      "tokens": [
+        "A",
+        "balanced",
+        "diet",
+        "keeps",
+        "you",
+        "strong",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "A balanced diet keeps you strong.",
+        "A balanced diet keeps you strong"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"A balanced diet keeps you strong.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Portokallet janë të pasura me vitaminë C.\"",
+      "acceptedEn": [
+        "Oranges are rich in vitamin C.",
+        "Oranges are rich in vitamin C"
+      ],
+      "hintSq": "Përdor fjalën \"vitamin\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Oranges are rich in vitamin C.\"."
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"energy\" në kontekstin e mësimit?",
+      "options": [
+        "energji",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"energy\" në shqip do të thotë \"energji\". Shembull: \"Walking boosts daily energy.\""
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "stress",
+      "options": [
+        "health",
+        "symptom",
+        "stress",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"stress\" (stres)."
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Faleminderit për këshillën e dobishme.\"",
+      "tokens": [
+        "Thank",
+        "you",
+        "for",
+        "the",
+        "helpful",
+        "advice",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Thank you for the helpful advice.",
+        "Thank you for the helpful advice"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Thank you for the helpful advice.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Mjeku do të të kontrollojë fytin.\"",
+      "acceptedEn": [
+        "The doctor will examine your throat.",
+        "The doctor will examine your throat"
+      ],
+      "hintSq": "Përdor fjalën \"examine\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The doctor will examine your throat.\"."
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"recover\" në kontekstin e mësimit?",
+      "options": [
+        "shërohem / rimëkëmbem",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"recover\" në shqip do të thotë \"shërohem / rimëkëmbem\". Shembull: \"Rest well so you recover fast.\""
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "breathe",
+      "options": [
+        "health",
+        "symptom",
+        "breathe",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"breathe\" (marr frymë)."
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"A të dhemb kyçi kur ecën?\"",
+      "tokens": [
+        "Does",
+        "your",
+        "ankle",
+        "hurt",
+        "when",
+        "walking",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Does your ankle hurt when walking?",
+        "Does your ankle hurt when walking"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Does your ankle hurt when walking?\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l01b-vocab-2-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Më dhembin shpatullat pas uljes së gjatë.\"",
+      "acceptedEn": [
+        "My shoulders ache after sitting.",
+        "My shoulders ache after sitting"
+      ],
+      "hintSq": "Përdor fjalën \"ache\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"My shoulders ache after sitting.\"."
+    }
+  ]
+}

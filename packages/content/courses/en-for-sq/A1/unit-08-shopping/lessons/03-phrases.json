@@ -1,7 +1,7 @@
 {
   "id": "a1-u08-l03-phrases",
   "unitId": "a1-u08-shopping",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Fraza reale në dyqan",
   "estMinutes": 4,
@@ -176,6 +176,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u08-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"medium\" në kontekstin e mësimit?",
+      "options": [
+        "mesatar (M)",
+        "dyqan",
+        "treg",
+        "qendër tregtare"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"medium\" në shqip do të thotë \"mesatar (M)\". Shembull: \"Medium fits me best.\""
+    },
+    {
+      "id": "a1-u08-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "large",
+      "options": [
+        "shop",
+        "market",
+        "large",
+        "mall"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"large\" (i madh (L))."
+    },
+    {
+      "id": "a1-u08-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo këmishë e bardhë duket e rregullt.\"",
+      "tokens": [
+        "That",
+        "white",
+        "shirt",
+        "looks",
+        "neat",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "That white shirt looks neat.",
+        "That white shirt looks neat"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"That white shirt looks neat.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u08-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Bleva dy bluza pambuku.\"",
+      "acceptedEn": [
+        "I bought two cotton t-shirts.",
+        "I bought two cotton t-shirts"
+      ],
+      "hintSq": "Përdor fjalën \"t-shirt\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"I bought two cotton t-shirts.\"."
+    },
+    {
+      "id": "a1-u08-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"jeans\" në kontekstin e mësimit?",
+      "options": [
+        "xhinse",
+        "dyqan",
+        "treg",
+        "qendër tregtare"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"jeans\" në shqip do të thotë \"xhinse\". Shembull: \"These dark jeans are comfortable.\""
     }
   ]
 }

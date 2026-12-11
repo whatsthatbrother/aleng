@@ -1,7 +1,7 @@
 {
   "id": "a1-u12-l04-checkpoint",
   "unitId": "a1-u12-travel",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Udhëtimi dhe aeroporti",
   "estMinutes": 5,
@@ -129,6 +129,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u12-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"flight\" në kontekstin e mësimit?",
+      "options": [
+        "fluturim",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"flight\" në shqip do të thotë \"fluturim\". Shembull: \"My flight leaves at ten a.m.\""
+    },
+    {
+      "id": "a1-u12-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "plane",
+      "options": [
+        "travel",
+        "trip",
+        "plane",
+        "journey"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"plane\" (avion)."
+    },
+    {
+      "id": "a1-u12-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Treni i mëngjesit është shumë i shpejtë.\"",
+      "tokens": [
+        "The",
+        "morning",
+        "train",
+        "is",
+        "very",
+        "fast",
+        "are",
+        "to",
+        "a"
+      ],
+      "acceptedEn": [
+        "The morning train is very fast.",
+        "The morning train is very fast"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The morning train is very fast.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u12-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Morëm autobusin për në Berat.\"",
+      "acceptedEn": [
+        "We took the bus to Berat.",
+        "We took the bus to Berat"
+      ],
+      "hintSq": "Përdor fjalën \"bus\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"We took the bus to Berat.\"."
+    },
+    {
+      "id": "a1-u12-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"taxi\" në kontekstin e mësimit?",
+      "options": [
+        "taksi",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"taxi\" në shqip do të thotë \"taksi\". Shembull: \"Let's call a taxi to the station.\""
     }
   ]
 }

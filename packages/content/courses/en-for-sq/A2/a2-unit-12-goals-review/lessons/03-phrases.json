@@ -1,7 +1,7 @@
 {
   "id": "a2-u12-l03-phrases",
   "unitId": "a2-u12-goals-review",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Shprehje motivuese dhe përmbyllëse A2",
   "estMinutes": 4,
@@ -177,6 +177,92 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u12-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"routine\" në kontekstin e mësimit?",
+      "options": [
+        "rutinë",
+        "pikë kyçe / arritje",
+        "zakon",
+        "disiplinë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"routine\" në shqip do të thotë \"rutinë\". Shembull: \"Keep a twenty-minute study routine.\""
+    },
+    {
+      "id": "a2-u12-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "effort",
+      "options": [
+        "milestone",
+        "habit",
+        "effort",
+        "discipline"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"effort\" (përpjekje)."
+    },
+    {
+      "id": "a2-u12-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Mësimi i gjuhës shpërblen durimin.\"",
+      "tokens": [
+        "Language",
+        "learning",
+        "rewards",
+        "patience",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Language learning rewards patience.",
+        "Language learning rewards patience"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Language learning rewards patience.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u12-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ndiq serinë ditore për motivim.\"",
+      "acceptedEn": [
+        "Track your streak for motivation.",
+        "Track your streak for motivation"
+      ],
+      "hintSq": "Përdor fjalën \"motivation\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Track your streak for motivation.\"."
+    },
+    {
+      "id": "a2-u12-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"used to\" në kontekstin e mësimit?",
+      "options": [
+        "dikur bëja (zakon i shkuar)",
+        "pikë kyçe / arritje",
+        "zakon",
+        "disiplinë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"used to\" në shqip do të thotë \"dikur bëja (zakon i shkuar)\". Shembull: \"I used to translate every word.\""
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "a1-u10-l03-phrases",
   "unitId": "a1-u10-work",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Fraza reale në punë",
   "estMinutes": 4,
@@ -183,6 +183,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u10-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"chef\" në kontekstin e mësimit?",
+      "options": [
+        "shef kuzhine",
+        "punë / vend pune",
+        "karrierë",
+        "zyrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"chef\" në shqip do të thotë \"shef kuzhine\". Shembull: \"The chef prepares fresh pasta.\""
+    },
+    {
+      "id": "a1-u10-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "lawyer",
+      "options": [
+        "job",
+        "career",
+        "lawyer",
+        "office"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"lawyer\" (avokat)."
+    },
+    {
+      "id": "a1-u10-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Gazetari shkruan lajme lokale.\"",
+      "tokens": [
+        "The",
+        "journalist",
+        "writes",
+        "local",
+        "news",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The journalist writes local news.",
+        "The journalist writes local news"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The journalist writes local news.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u10-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ai është piktor dhe artist i talentuar.\"",
+      "acceptedEn": [
+        "He is a talented painter and artist.",
+        "He is a talented painter and artist"
+      ],
+      "hintSq": "Përdor fjalën \"artist\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"He is a talented painter and artist.\"."
+    },
+    {
+      "id": "a1-u10-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"developer\" në kontekstin e mësimit?",
+      "options": [
+        "zhvillues softueri",
+        "punë / vend pune",
+        "karrierë",
+        "zyrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"developer\" në shqip do të thotë \"zhvillues softueri\". Shembull: \"My cousin is a web developer.\""
     }
   ]
 }

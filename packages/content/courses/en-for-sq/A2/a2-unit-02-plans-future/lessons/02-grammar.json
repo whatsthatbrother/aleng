@@ -1,7 +1,7 @@
 {
   "id": "a2-u02-l02-grammar",
   "unitId": "a2-u02-plans-future",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Going to vs Will",
   "estMinutes": 5,
@@ -253,6 +253,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u02-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"plan\" në kontekstin e mësimit?",
+      "options": [
+        "plan",
+        "synim / qëllim",
+        "objektiv",
+        "vendim (viti i ri)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"plan\" në shqip do të thotë \"plan\". Shembull: \"What is your plan for the summer?\""
+    },
+    {
+      "id": "a2-u02-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "intention",
+      "options": [
+        "plan",
+        "goal",
+        "intention",
+        "resolution"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"intention\" (synim / qëllim)."
+    },
+    {
+      "id": "a2-u02-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Vendos një objektiv të qartë javor.\"",
+      "tokens": [
+        "Set",
+        "a",
+        "clear",
+        "weekly",
+        "goal",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Set a clear weekly goal.",
+        "Set a clear weekly goal"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Set a clear weekly goal.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u02-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Mësimi i anglishtes është vendimi im.\"",
+      "acceptedEn": [
+        "Learning English is my resolution.",
+        "Learning English is my resolution"
+      ],
+      "hintSq": "Përdor fjalën \"resolution\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Learning English is my resolution.\"."
+    },
+    {
+      "id": "a2-u02-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"agenda\" në kontekstin e mësimit?",
+      "options": [
+        "rend dite",
+        "plan",
+        "synim / qëllim",
+        "objektiv"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"agenda\" në shqip do të thotë \"rend dite\". Shembull: \"Check the meeting agenda first.\""
     }
   ]
 }

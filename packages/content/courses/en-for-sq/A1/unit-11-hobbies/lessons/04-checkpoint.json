@@ -1,7 +1,7 @@
 {
   "id": "a1-u11-l04-checkpoint",
   "unitId": "a1-u11-hobbies",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Koha e lirë dhe hobit",
   "estMinutes": 5,
@@ -124,6 +124,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u11-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"piano\" në kontekstin e mësimit?",
+      "options": [
+        "piano",
+        "hobi",
+        "muzikë",
+        "këngë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"piano\" në shqip do të thotë \"piano\". Shembull: \"She practices piano every afternoon.\""
+    },
+    {
+      "id": "a1-u11-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "film",
+      "options": [
+        "hobby",
+        "music",
+        "film",
+        "song"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"film\" (film)."
+    },
+    {
+      "id": "a1-u11-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Mbaj gjithmonë një libër kur udhëton.\"",
+      "tokens": [
+        "Always",
+        "carry",
+        "a",
+        "book",
+        "when",
+        "traveling",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Always carry a book when traveling.",
+        "Always carry a book when traveling"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Always carry a book when traveling.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u11-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Po lexoj një roman aventurash.\"",
+      "acceptedEn": [
+        "I am reading an adventure novel.",
+        "I am reading an adventure novel"
+      ],
+      "hintSq": "Përdor fjalën \"novel\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"I am reading an adventure novel.\"."
+    },
+    {
+      "id": "a1-u11-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"sport\" në kontekstin e mësimit?",
+      "options": [
+        "sport",
+        "hobi",
+        "muzikë",
+        "këngë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"sport\" në shqip do të thotë \"sport\". Shembull: \"Which sport do you enjoy most?\""
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "a2-u04-l04-checkpoint",
   "unitId": "a2-u04-comparisons",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Krahasimet dhe zgjedhjet",
   "estMinutes": 5,
@@ -128,6 +128,93 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u04-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"similarity\" në kontekstin e mësimit?",
+      "options": [
+        "ngjashmëri",
+        "krahasim",
+        "zgjedhje",
+        "opsion / mundësi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"similarity\" në shqip do të thotë \"ngjashmëri\". Shembull: \"There is a clear similarity here.\""
+    },
+    {
+      "id": "a2-u04-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "quality",
+      "options": [
+        "comparison",
+        "choice",
+        "quality",
+        "option"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"quality\" (cilësi)."
+    },
+    {
+      "id": "a2-u04-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kjo xhaketë ofron vlerë të shkëlqyer.\"",
+      "tokens": [
+        "This",
+        "jacket",
+        "offers",
+        "great",
+        "value",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "This jacket offers great value.",
+        "This jacket offers great value"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"This jacket offers great value.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u04-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Shpejtësia e trenit është më e lartë.\"",
+      "acceptedEn": [
+        "Train speed is higher than before.",
+        "Train speed is higher than before"
+      ],
+      "hintSq": "Përdor fjalën \"speed\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Train speed is higher than before.\"."
+    },
+    {
+      "id": "a2-u04-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"comfort\" në kontekstin e mësimit?",
+      "options": [
+        "rehati",
+        "krahasim",
+        "zgjedhje",
+        "opsion / mundësi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"comfort\" në shqip do të thotë \"rehati\". Shembull: \"Seat comfort matters on long trips.\""
     }
   ]
 }

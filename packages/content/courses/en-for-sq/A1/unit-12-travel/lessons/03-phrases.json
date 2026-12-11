@@ -1,7 +1,7 @@
 {
   "id": "a1-u12-l03-phrases",
   "unitId": "a1-u12-travel",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Fraza reale në aeroport dhe hotel",
   "estMinutes": 4,
@@ -179,6 +179,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u12-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"boarding pass\" në kontekstin e mësimit?",
+      "options": [
+        "kartë imbarkimi",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"boarding pass\" në shqip do të thotë \"kartë imbarkimi\". Shembull: \"Show your boarding pass at the gate.\""
+    },
+    {
+      "id": "a1-u12-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "gate",
+      "options": [
+        "travel",
+        "trip",
+        "gate",
+        "journey"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"gate\" (portë nisjeje)."
+    },
+    {
+      "id": "a1-u12-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Preferoj një vend te dritarja.\"",
+      "tokens": [
+        "I",
+        "prefer",
+        "a",
+        "window",
+        "seat",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "I prefer a window seat.",
+        "I prefer a window seat"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"I prefer a window seat.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u12-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Dëshironi vend te dritarja apo te korridori?\"",
+      "acceptedEn": [
+        "Would you like a window or aisle seat?",
+        "Would you like a window or aisle seat"
+      ],
+      "hintSq": "Përdor fjalën \"aisle\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Would you like a window or aisle seat?\"."
+    },
+    {
+      "id": "a1-u12-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"suitcase\" në kontekstin e mësimit?",
+      "options": [
+        "valixhe",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"suitcase\" në shqip do të thotë \"valixhe\". Shembull: \"Pack a light suitcase for two days.\""
     }
   ]
 }

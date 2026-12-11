@@ -1,0 +1,326 @@
+{
+  "id": "a1-u02-family-l02b-grammar-practice",
+  "unitId": "a1-u02-family",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Familja dhe njerëzit",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Familja dhe njerëzit",
+      "en": "Possessive 's (Arben's sister) + my / your / his / her / our / their",
+      "noteSq": "Pronësia me njerëz shprehet me 's pas emrit ('Arben's sister'), jo me 'the sister of Arben'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "son",
+          "bir / djalë",
+          "Their son is seven years old."
+        ],
+        [
+          "daughter",
+          "bijë / vajzë",
+          "My daughter loves reading."
+        ],
+        [
+          "husband",
+          "bashkëshort / burrë",
+          "Her husband works in IT."
+        ],
+        [
+          "wife",
+          "bashkëshorte / grua",
+          "His wife is a doctor."
+        ],
+        [
+          "grandmother",
+          "gjyshe",
+          "My grandmother bakes fresh bread."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "Their son is seven years old.",
+          "sq": "Djali i tyre është shtatë vjeç.",
+          "tokens": [
+            "Their",
+            "son",
+            "is",
+            "seven",
+            "years",
+            "old"
+          ]
+        },
+        {
+          "en": "My daughter loves reading.",
+          "sq": "Vajza ime e do shumë leximin.",
+          "tokens": [
+            "My",
+            "daughter",
+            "loves",
+            "reading"
+          ]
+        },
+        {
+          "en": "Her husband works in IT.",
+          "sq": "Bashkëshorti i saj punon në IT.",
+          "tokens": [
+            "Her",
+            "husband",
+            "works",
+            "in",
+            "IT"
+          ]
+        },
+        {
+          "en": "His wife is a doctor.",
+          "sq": "Bashkëshortja e tij është mjeke.",
+          "tokens": [
+            "His",
+            "wife",
+            "is",
+            "a",
+            "doctor"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "The brother of my friend is tall.",
+      "right": "My friend's brother is tall.",
+      "whySq": "Shqipja përdor rasën gjinore ('vëllai i shokut tim'), ndërsa anglishtja preferon formën me apostrof: 'My friend's brother'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"uncle\" në kontekstin e mësimit?",
+      "options": [
+        "xhaxha / dajë",
+        "bir / djalë",
+        "bijë / vajzë",
+        "bashkëshort / burrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"uncle\" në shqip do të thotë \"xhaxha / dajë\". Shembull: \"My uncle lives in Korçë.\""
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "aunt",
+      "options": [
+        "son",
+        "daughter",
+        "aunt",
+        "husband"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"aunt\" (hallë / teze)."
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kam katër kushërinj në Vlorë.\"",
+      "tokens": [
+        "I",
+        "have",
+        "four",
+        "cousins",
+        "in",
+        "Vlorë",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "I have four cousins in Vlorë.",
+        "I have four cousins in Vlorë"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"I have four cousins in Vlorë.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Nipi im fillon shkollën këtë vjeshtë.\"",
+      "acceptedEn": [
+        "My nephew starts school this fall.",
+        "My nephew starts school this fall"
+      ],
+      "hintSq": "Përdor fjalën \"nephew\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"My nephew starts school this fall.\"."
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"niece\" në kontekstin e mësimit?",
+      "options": [
+        "mbesë (vajza e vëllait/motrës)",
+        "bir / djalë",
+        "bijë / vajzë",
+        "bashkëshort / burrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"niece\" në shqip do të thotë \"mbesë (vajza e vëllait/motrës)\". Shembull: \"Her niece plays the piano.\""
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "baby",
+      "options": [
+        "son",
+        "daughter",
+        "baby",
+        "husband"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"baby\" (foshnjë)."
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Çdo fëmijë ka nevojë për kujdes.\"",
+      "tokens": [
+        "Every",
+        "child",
+        "needs",
+        "care",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Every child needs care.",
+        "Every child needs care"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Every child needs care.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ato janë motra binjake.\"",
+      "acceptedEn": [
+        "They are twin sisters.",
+        "They are twin sisters"
+      ],
+      "hintSq": "Përdor fjalën \"twin\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"They are twin sisters.\"."
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"neighbor\" në kontekstin e mësimit?",
+      "options": [
+        "fqinj / komshi",
+        "bir / djalë",
+        "bijë / vajzë",
+        "bashkëshort / burrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"neighbor\" në shqip do të thotë \"fqinj / komshi\". Shembull: \"Our neighbor is very helpful.\""
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "relative",
+      "options": [
+        "son",
+        "daughter",
+        "relative",
+        "husband"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"relative\" (i afërm)."
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Përgatisim kafe për çdo mysafir.\"",
+      "tokens": [
+        "We",
+        "prepare",
+        "coffee",
+        "for",
+        "every",
+        "guest",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "We prepare coffee for every guest.",
+        "We prepare coffee for every guest"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"We prepare coffee for every guest.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u02-family-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Dasma ishte në korrik.\"",
+      "acceptedEn": [
+        "The wedding was in July.",
+        "The wedding was in July"
+      ],
+      "hintSq": "Përdor fjalën \"wedding\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The wedding was in July.\"."
+    }
+  ]
+}

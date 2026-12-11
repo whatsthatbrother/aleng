@@ -1,0 +1,329 @@
+{
+  "id": "a2-u06-invitations-l02b-grammar-practice",
+  "unitId": "a2-u06-invitations",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Ftesat, leja dhe mirësjellja",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Ftesat, leja dhe mirësjellja",
+      "en": "Would you like to...? / Could I...? / Tell + person (NEVER 'tell to him')",
+      "noteSq": "Pas 'tell', 'ask', 'invite' personi vjen direkt pa 'to' ('Tell him', 'Ask her', jo 'Tell to him')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "invitation",
+          "ftesë",
+          "Thank you for the dinner invitation."
+        ],
+        [
+          "permission",
+          "leje",
+          "Ask permission before recording."
+        ],
+        [
+          "favor",
+          "nder / shërbim",
+          "Could you do me a quick favor?"
+        ],
+        [
+          "request",
+          "kërkesë",
+          "We received your polite request."
+        ],
+        [
+          "apology",
+          "kërkim faljeje",
+          "Please accept my sincere apology."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "Thank you for the dinner invitation.",
+          "sq": "Faleminderit për ftesën në darkë.",
+          "tokens": [
+            "Thank",
+            "you",
+            "for",
+            "the",
+            "dinner",
+            "invitation"
+          ]
+        },
+        {
+          "en": "Ask permission before recording.",
+          "sq": "Kërko leje para se të regjistrosh.",
+          "tokens": [
+            "Ask",
+            "permission",
+            "before",
+            "recording"
+          ]
+        },
+        {
+          "en": "Could you do me a quick favor?",
+          "sq": "A mund të më bësh një nder të shpejtë?",
+          "tokens": [
+            "Could",
+            "you",
+            "do",
+            "me",
+            "a",
+            "quick",
+            "favor"
+          ]
+        },
+        {
+          "en": "We received your polite request.",
+          "sq": "Morëm kërkesën tuaj të sjellshme.",
+          "tokens": [
+            "We",
+            "received",
+            "your",
+            "polite",
+            "request"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "Tell to him that we would like coming tonight.",
+      "right": "Tell him that we would like to come tonight.",
+      "whySq": "Shqipja thotë 'thuaji atij' (me 'i'), prandaj nxënësit shtojnë gabimisht 'to' pas 'tell'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"host\" në kontekstin e mësimit?",
+      "options": [
+        "mikpritës",
+        "ftesë",
+        "leje",
+        "nder / shërbim"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"host\" në shqip do të thotë \"mikpritës\". Shembull: \"Our host prepared traditional dishes.\""
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "guest",
+      "options": [
+        "invitation",
+        "permission",
+        "guest",
+        "favor"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"guest\" (i ftuar / mysafir)."
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Bëmë një mbledhje të vogël familjare.\"",
+      "tokens": [
+        "We",
+        "had",
+        "a",
+        "small",
+        "family",
+        "gathering",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "We had a small family gathering.",
+        "We had a small family gathering"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"We had a small family gathering.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Edukata e mirë hap çdo derë.\"",
+      "acceptedEn": [
+        "Good manners open every door.",
+        "Good manners open every door"
+      ],
+      "hintSq": "Përdor fjalën \"manner\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Good manners open every door.\"."
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"invite\" në kontekstin e mësimit?",
+      "options": [
+        "ftoj",
+        "ftesë",
+        "leje",
+        "nder / shërbim"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"invite\" në shqip do të thotë \"ftoj\". Shembull: \"I'd love to invite you for lunch.\""
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "accept",
+      "options": [
+        "invitation",
+        "permission",
+        "accept",
+        "favor"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"accept\" (pranoj)."
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Refuzo me mirësjellje nëse je i zënë.\"",
+      "tokens": [
+        "Politely",
+        "decline",
+        "if",
+        "you",
+        "are",
+        "busy",
+        "is",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "Politely decline if you are busy.",
+        "Politely decline if you are busy"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Politely decline if you are busy.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ai nuk refuzoi të na ndihmonte.\"",
+      "acceptedEn": [
+        "He didn't refuse to help us.",
+        "He didn't refuse to help us"
+      ],
+      "hintSq": "Përdor fjalën \"refuse\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"He didn't refuse to help us.\"."
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"allow\" në kontekstin e mësimit?",
+      "options": [
+        "lejoj",
+        "ftesë",
+        "leje",
+        "nder / shërbim"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"allow\" në shqip do të thotë \"lejoj\". Shembull: \"Does the museum allow photos?\""
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "forgive",
+      "options": [
+        "invitation",
+        "permission",
+        "forgive",
+        "favor"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"forgive\" (fal)."
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kërkoj falje për vonesën.\"",
+      "tokens": [
+        "I",
+        "apologize",
+        "for",
+        "the",
+        "delay",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "I apologize for the delay.",
+        "I apologize for the delay"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"I apologize for the delay.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u06-invitations-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Falënderoje për mirëpritjen e ngrohtë.\"",
+      "acceptedEn": [
+        "Thank her for the warm welcome.",
+        "Thank her for the warm welcome"
+      ],
+      "hintSq": "Përdor fjalën \"thank\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Thank her for the warm welcome.\"."
+    }
+  ]
+}

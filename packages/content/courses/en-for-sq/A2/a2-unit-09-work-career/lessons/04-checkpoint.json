@@ -1,7 +1,7 @@
 {
   "id": "a2-u09-l04-checkpoint",
   "unitId": "a2-u09-work-career",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Puna, CV-ja dhe intervistat",
   "estMinutes": 5,
@@ -133,6 +133,92 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u09-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"department\" në kontekstin e mësimit?",
+      "options": [
+        "departament",
+        "pozicion pune",
+        "kandidat",
+        "punëdhënës"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"department\" në shqip do të thotë \"departament\". Shembull: \"She works in the marketing department.\""
+    },
+    {
+      "id": "a2-u09-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "contract",
+      "options": [
+        "position",
+        "candidate",
+        "contract",
+        "employer"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"contract\" (kontratë)."
+    },
+    {
+      "id": "a2-u09-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Listo kualifikimet kryesore.\"",
+      "tokens": [
+        "List",
+        "your",
+        "main",
+        "qualifications",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "List your main qualifications.",
+        "List your main qualifications"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"List your main qualifications.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u09-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ai ka diplomë në ekonomi.\"",
+      "acceptedEn": [
+        "He holds a degree in economics.",
+        "He holds a degree in economics"
+      ],
+      "hintSq": "Përdor fjalën \"degree\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"He holds a degree in economics.\"."
+    },
+    {
+      "id": "a2-u09-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"training\" në kontekstin e mësimit?",
+      "options": [
+        "trajnim",
+        "pozicion pune",
+        "kandidat",
+        "punëdhënës"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"training\" në shqip do të thotë \"trajnim\". Shembull: \"New staff complete two-week training.\""
     }
   ]
 }

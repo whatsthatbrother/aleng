@@ -1,7 +1,7 @@
 {
   "id": "a1-u02-l03-phrases",
   "unitId": "a1-u02-family",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Fraza për familjen dhe takimet",
   "estMinutes": 4,
@@ -178,6 +178,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u02-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"child\" në kontekstin e mësimit?",
+      "options": [
+        "fëmijë",
+        "bir / djalë",
+        "bijë / vajzë",
+        "bashkëshort / burrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"child\" në shqip do të thotë \"fëmijë\". Shembull: \"Every child needs care.\""
+    },
+    {
+      "id": "a1-u02-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "twin",
+      "options": [
+        "son",
+        "daughter",
+        "twin",
+        "husband"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"twin\" (binjak)."
+    },
+    {
+      "id": "a1-u02-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Fqinji ynë është shumë i gatshëm të ndihmojë.\"",
+      "tokens": [
+        "Our",
+        "neighbor",
+        "is",
+        "very",
+        "helpful",
+        "are",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "Our neighbor is very helpful.",
+        "Our neighbor is very helpful"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Our neighbor is very helpful.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u02-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Të gjithë të afërmit tanë erdhën për darkë.\"",
+      "acceptedEn": [
+        "All our relatives came to dinner.",
+        "All our relatives came to dinner"
+      ],
+      "hintSq": "Përdor fjalën \"relative\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"All our relatives came to dinner.\"."
+    },
+    {
+      "id": "a1-u02-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"guest\" në kontekstin e mësimit?",
+      "options": [
+        "mysafir",
+        "bir / djalë",
+        "bijë / vajzë",
+        "bashkëshort / burrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"guest\" në shqip do të thotë \"mysafir\". Shembull: \"We prepare coffee for every guest.\""
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "a1-u07-l04-checkpoint",
   "unitId": "a1-u07-city",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Qyteti dhe drejtimet",
   "estMinutes": 5,
@@ -132,6 +132,92 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u07-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"bridge\" në kontekstin e mësimit?",
+      "options": [
+        "urë",
+        "rrugë",
+        "bulevard",
+        "shesh"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"bridge\" në shqip do të thotë \"urë\". Shembull: \"Walk across the stone bridge.\""
+    },
+    {
+      "id": "a1-u07-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "traffic light",
+      "options": [
+        "street",
+        "avenue",
+        "traffic light",
+        "square"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"traffic light\" (semafor)."
+    },
+    {
+      "id": "a1-u07-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Përdor gjithmonë vijat e bardha.\"",
+      "tokens": [
+        "Always",
+        "use",
+        "the",
+        "crosswalk",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Always use the crosswalk.",
+        "Always use the crosswalk"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Always use the crosswalk.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u07-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Qëndro në trotuar kur ecën.\"",
+      "acceptedEn": [
+        "Stay on the sidewalk when walking.",
+        "Stay on the sidewalk when walking"
+      ],
+      "hintSq": "Përdor fjalën \"sidewalk\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Stay on the sidewalk when walking.\"."
+    },
+    {
+      "id": "a1-u07-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"bank\" në kontekstin e mësimit?",
+      "options": [
+        "bankë",
+        "rrugë",
+        "bulevard",
+        "shesh"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"bank\" në shqip do të thotë \"bankë\". Shembull: \"The bank opens at eight-thirty.\""
     }
   ]
 }

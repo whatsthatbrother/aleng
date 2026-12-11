@@ -1,7 +1,7 @@
 {
   "id": "a1-u08-l04-checkpoint",
   "unitId": "a1-u08-shopping",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Blerjet dhe çmimet",
   "estMinutes": 5,
@@ -128,6 +128,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u08-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"discount\" në kontekstin e mësimit?",
+      "options": [
+        "zbritje",
+        "dyqan",
+        "treg",
+        "qendër tregtare"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"discount\" në shqip do të thotë \"zbritje\". Shembull: \"There is a twenty percent discount.\""
+    },
+    {
+      "id": "a1-u08-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "sale",
+      "options": [
+        "shop",
+        "market",
+        "sale",
+        "mall"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"sale\" (shitje me ulje)."
+    },
+    {
+      "id": "a1-u08-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Preferoni para në dorë apo kartë?\"",
+      "tokens": [
+        "Do",
+        "you",
+        "prefer",
+        "cash",
+        "or",
+        "card",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Do you prefer cash or card?",
+        "Do you prefer cash or card"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Do you prefer cash or card?\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u08-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Gjithmonë paguaj me kartë.\"",
+      "acceptedEn": [
+        "I always pay by card.",
+        "I always pay by card"
+      ],
+      "hintSq": "Përdor fjalën \"card\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"I always pay by card.\"."
+    },
+    {
+      "id": "a1-u08-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"receipt\" në kontekstin e mësimit?",
+      "options": [
+        "kupon / faturë pagese",
+        "dyqan",
+        "treg",
+        "qendër tregtare"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"receipt\" në shqip do të thotë \"kupon / faturë pagese\". Shembull: \"Keep your receipt for returns.\""
     }
   ]
 }

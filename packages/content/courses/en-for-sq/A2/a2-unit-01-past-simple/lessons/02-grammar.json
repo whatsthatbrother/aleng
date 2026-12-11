@@ -1,7 +1,7 @@
 {
   "id": "a2-u01-l02-grammar",
   "unitId": "a2-u01-past-simple",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Past Simple: went, saw, did dhe didn't",
   "estMinutes": 5,
@@ -252,6 +252,95 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u01-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"childhood\" në kontekstin e mësimit?",
+      "options": [
+        "fëmijëri",
+        "kujtim",
+        "ditar",
+        "ngjarje"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"childhood\" në shqip do të thotë \"fëmijëri\". Shembull: \"I spent my childhood near the sea.\""
+    },
+    {
+      "id": "a2-u01-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "memory",
+      "options": [
+        "childhood",
+        "diary",
+        "memory",
+        "event"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"memory\" (kujtim)."
+    },
+    {
+      "id": "a2-u01-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo shkruante në ditar çdo natë.\"",
+      "tokens": [
+        "She",
+        "wrote",
+        "in",
+        "her",
+        "diary",
+        "every",
+        "night",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "She wrote in her diary every night.",
+        "She wrote in her diary every night"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"She wrote in her diary every night.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u01-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Festivali ishte një ngjarje e madhe.\"",
+      "acceptedEn": [
+        "The festival was a big event.",
+        "The festival was a big event"
+      ],
+      "hintSq": "Përdor fjalën \"event\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The festival was a big event.\"."
+    },
+    {
+      "id": "a2-u01-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"accident\" në kontekstin e mësimit?",
+      "options": [
+        "aksident / rastësi",
+        "fëmijëri",
+        "kujtim",
+        "ditar"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"accident\" në shqip do të thotë \"aksident / rastësi\". Shembull: \"Nobody was hurt in the accident.\""
     }
   ]
 }

@@ -1,0 +1,331 @@
+{
+  "id": "a1-u05-home-l02b-grammar-practice",
+  "unitId": "a1-u05-home",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Shtëpia dhe dhomat",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Shtëpia dhe dhomat",
+      "en": "There is + singular / uncountable | There are + plural",
+      "noteSq": "Për të treguar çfarë ndodhet në një dhomë përdoret 'There is / There are', jo 'Has'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "room",
+          "dhomë",
+          "This room is bright and clean."
+        ],
+        [
+          "kitchen",
+          "kuzhinë",
+          "We cook dinner in the kitchen."
+        ],
+        [
+          "bedroom",
+          "dhomë gjumi",
+          "My bedroom has a small balcony."
+        ],
+        [
+          "bathroom",
+          "banjo",
+          "The bathroom is on the left."
+        ],
+        [
+          "living room",
+          "dhomë ndenjeje",
+          "We watch films in the living room."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "This room is bright and clean.",
+          "sq": "Kjo dhomë është e ndritshme dhe e pastër.",
+          "tokens": [
+            "This",
+            "room",
+            "is",
+            "bright",
+            "and",
+            "clean"
+          ]
+        },
+        {
+          "en": "We cook dinner in the kitchen.",
+          "sq": "Gatuajmë darkën në kuzhinë.",
+          "tokens": [
+            "We",
+            "cook",
+            "dinner",
+            "in",
+            "the",
+            "kitchen"
+          ]
+        },
+        {
+          "en": "My bedroom has a small balcony.",
+          "sq": "Dhoma ime e gjumit ka një ballkon të vogël.",
+          "tokens": [
+            "My",
+            "bedroom",
+            "has",
+            "a",
+            "small",
+            "balcony"
+          ]
+        },
+        {
+          "en": "The bathroom is on the left.",
+          "sq": "Banjoja është në të majtë.",
+          "tokens": [
+            "The",
+            "bathroom",
+            "is",
+            "on",
+            "the",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "In my room has two big windows.",
+      "right": "There are two big windows in my room.",
+      "whySq": "Shqipja përdor 'ka' ('Në dhomën time ka...'), por anglishtja përdor 'There is' (njëjës) ose 'There are' (shumës)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"garden\" në kontekstin e mësimit?",
+      "options": [
+        "kopsht",
+        "dhomë",
+        "kuzhinë",
+        "dhomë gjumi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"garden\" në shqip do të thotë \"kopsht\". Shembull: \"There are flowers in the garden.\""
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "door",
+      "options": [
+        "room",
+        "kitchen",
+        "door",
+        "bedroom"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"door\" (derë)."
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Hap dritaren për ajër të freskët.\"",
+      "tokens": [
+        "Open",
+        "the",
+        "window",
+        "for",
+        "fresh",
+        "air",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Open the window for fresh air.",
+        "Open the window for fresh air"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Open the window for fresh air.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ka një hartë në mur.\"",
+      "acceptedEn": [
+        "There is a map on the wall.",
+        "There is a map on the wall"
+      ],
+      "hintSq": "Përdor fjalën \"wall\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"There is a map on the wall.\"."
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"floor\" në kontekstin e mësimit?",
+      "options": [
+        "dysheme / kat",
+        "dhomë",
+        "kuzhinë",
+        "dhomë gjumi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"floor\" në shqip do të thotë \"dysheme / kat\". Shembull: \"The wooden floor looks warm.\""
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "roof",
+      "options": [
+        "room",
+        "kitchen",
+        "roof",
+        "bedroom"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"roof\" (çati)."
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ngjitu me kujdes nëpër shkallë.\"",
+      "tokens": [
+        "Walk",
+        "carefully",
+        "up",
+        "the",
+        "stairs",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Walk carefully up the stairs.",
+        "Walk carefully up the stairs"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Walk carefully up the stairs.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Merr ashensorin për në katin e katërt.\"",
+      "acceptedEn": [
+        "Take the elevator to floor four.",
+        "Take the elevator to floor four"
+      ],
+      "hintSq": "Përdor fjalën \"elevator\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Take the elevator to floor four.\"."
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"bed\" në kontekstin e mësimit?",
+      "options": [
+        "krevat",
+        "dhomë",
+        "kuzhinë",
+        "dhomë gjumi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"bed\" në shqip do të thotë \"krevat\". Shembull: \"My bed is very comfortable.\""
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "table",
+      "options": [
+        "room",
+        "kitchen",
+        "table",
+        "bedroom"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"table\" (tavolinë)."
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Afro një karrige dhe ulu.\"",
+      "tokens": [
+        "Pull",
+        "up",
+        "a",
+        "chair",
+        "and",
+        "sit",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Pull up a chair and sit.",
+        "Pull up a chair and sit"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Pull up a chair and sit.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u05-home-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ka një divan blu këtu.\"",
+      "acceptedEn": [
+        "There is a blue sofa here.",
+        "There is a blue sofa here"
+      ],
+      "hintSq": "Përdor fjalën \"sofa\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"There is a blue sofa here.\"."
+    }
+  ]
+}

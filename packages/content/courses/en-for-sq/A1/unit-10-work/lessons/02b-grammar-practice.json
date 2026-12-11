@@ -1,0 +1,333 @@
+{
+  "id": "a1-u10-work-l02b-grammar-practice",
+  "unitId": "a1-u10-work",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Puna dhe profesionet",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Puna dhe profesionet",
+      "en": "a / an + singular profession (She is a nurse / He is an engineer)",
+      "noteSq": "Para profesioneve në njëjës anglishtja vendos gjithmonë nyjën 'a' ose 'an', ndryshe nga shqipja."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "job",
+          "punë / vend pune",
+          "He found a great new job."
+        ],
+        [
+          "career",
+          "karrierë",
+          "She is starting her career in tech."
+        ],
+        [
+          "office",
+          "zyrë",
+          "Our office is on the third floor."
+        ],
+        [
+          "company",
+          "kompani",
+          "I work for a local company."
+        ],
+        [
+          "manager",
+          "menaxher",
+          "The manager leads morning meetings."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "He found a great new job.",
+          "sq": "Ai gjeti një punë të re të shkëlqyer.",
+          "tokens": [
+            "He",
+            "found",
+            "a",
+            "great",
+            "new",
+            "job"
+          ]
+        },
+        {
+          "en": "She is starting her career in tech.",
+          "sq": "Ajo po nis karrierën në teknologji.",
+          "tokens": [
+            "She",
+            "is",
+            "starting",
+            "her",
+            "career",
+            "in",
+            "tech"
+          ]
+        },
+        {
+          "en": "Our office is on the third floor.",
+          "sq": "Zyra jonë është në katin e tretë.",
+          "tokens": [
+            "Our",
+            "office",
+            "is",
+            "on",
+            "the",
+            "third",
+            "floor"
+          ]
+        },
+        {
+          "en": "I work for a local company.",
+          "sq": "Punoj për një kompani lokale.",
+          "tokens": [
+            "I",
+            "work",
+            "for",
+            "a",
+            "local",
+            "company"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "My sister is doctor and my brother is architect.",
+      "right": "My sister is a doctor and my brother is an architect.",
+      "whySq": "Në shqipe themi 'është mjeke' pa nyje, por në anglisht është e detyrueshme 'is a doctor' / 'is an architect'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"doctor\" në kontekstin e mësimit?",
+      "options": [
+        "mjek / doktor",
+        "punë / vend pune",
+        "karrierë",
+        "zyrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"doctor\" në shqip do të thotë \"mjek / doktor\". Shembull: \"The doctor checks patients daily.\""
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "nurse",
+      "options": [
+        "job",
+        "career",
+        "nurse",
+        "office"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"nurse\" (infermiere)."
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Vizitoje dentistin dy herë në vit.\"",
+      "tokens": [
+        "Visit",
+        "the",
+        "dentist",
+        "twice",
+        "a",
+        "year",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Visit the dentist twice a year.",
+        "Visit the dentist twice a year"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Visit the dentist twice a year.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ajo është inxhiniere ndërtimi.\"",
+      "acceptedEn": [
+        "She is a civil engineer.",
+        "She is a civil engineer"
+      ],
+      "hintSq": "Përdor fjalën \"engineer\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"She is a civil engineer.\"."
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"architect\" në kontekstin e mësimit?",
+      "options": [
+        "arkitekt",
+        "punë / vend pune",
+        "karrierë",
+        "zyrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"architect\" në shqip do të thotë \"arkitekt\". Shembull: \"The architect designed this school.\""
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "driver",
+      "options": [
+        "job",
+        "career",
+        "driver",
+        "office"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"driver\" (shofer)."
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shefi përgatit makarona të freskëta.\"",
+      "tokens": [
+        "The",
+        "chef",
+        "prepares",
+        "fresh",
+        "pasta",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The chef prepares fresh pasta.",
+        "The chef prepares fresh pasta"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The chef prepares fresh pasta.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ajo punon si avokate korporatash.\"",
+      "acceptedEn": [
+        "She works as a corporate lawyer.",
+        "She works as a corporate lawyer"
+      ],
+      "hintSq": "Përdor fjalën \"lawyer\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"She works as a corporate lawyer.\"."
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"journalist\" në kontekstin e mësimit?",
+      "options": [
+        "gazetar",
+        "punë / vend pune",
+        "karrierë",
+        "zyrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"journalist\" në shqip do të thotë \"gazetar\". Shembull: \"The journalist writes local news.\""
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "artist",
+      "options": [
+        "job",
+        "career",
+        "artist",
+        "office"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"artist\" (artist)."
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kushëriri im është zhvillues uebi.\"",
+      "tokens": [
+        "My",
+        "cousin",
+        "is",
+        "a",
+        "web",
+        "developer",
+        "are",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "My cousin is a web developer.",
+        "My cousin is a web developer"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"My cousin is a web developer.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u10-work-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Kontabilisti kontrollon faturat.\"",
+      "acceptedEn": [
+        "The accountant checks the invoices.",
+        "The accountant checks the invoices"
+      ],
+      "hintSq": "Përdor fjalën \"accountant\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The accountant checks the invoices.\"."
+    }
+  ]
+}

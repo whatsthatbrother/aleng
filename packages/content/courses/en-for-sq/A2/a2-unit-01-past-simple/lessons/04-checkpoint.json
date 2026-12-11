@@ -1,7 +1,7 @@
 {
   "id": "a2-u01-l04-checkpoint",
   "unitId": "a2-u01-past-simple",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: E kaluara e thjeshtë (Past Simple)",
   "estMinutes": 5,
@@ -127,6 +127,93 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u01-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"accident\" në kontekstin e mësimit?",
+      "options": [
+        "aksident / rastësi",
+        "fëmijëri",
+        "kujtim",
+        "ditar"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"accident\" në shqip do të thotë \"aksident / rastësi\". Shembull: \"Nobody was hurt in the accident.\""
+    },
+    {
+      "id": "a2-u01-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "surprise",
+      "options": [
+        "childhood",
+        "memory",
+        "surprise",
+        "diary"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"surprise\" (befasi / surprizë)."
+    },
+    {
+      "id": "a2-u01-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Çdokush mëson nga një gabim.\"",
+      "tokens": [
+        "Everyone",
+        "learns",
+        "from",
+        "a",
+        "mistake",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Everyone learns from a mistake.",
+        "Everyone learns from a mistake"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Everyone learns from a mistake.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u01-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ardhja këtu ishte vendimi i duhur.\"",
+      "acceptedEn": [
+        "Moving here was the right decision.",
+        "Moving here was the right decision"
+      ],
+      "hintSq": "Përdor fjalën \"decision\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Moving here was the right decision.\"."
+    },
+    {
+      "id": "a2-u01-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"story\" në kontekstin e mësimit?",
+      "options": [
+        "histori / tregim",
+        "fëmijëri",
+        "kujtim",
+        "ditar"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"story\" në shqip do të thotë \"histori / tregim\". Shembull: \"Tell us the story of your trip.\""
     }
   ]
 }

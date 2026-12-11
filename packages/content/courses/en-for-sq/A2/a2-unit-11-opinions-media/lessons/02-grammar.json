@@ -1,7 +1,7 @@
 {
   "id": "a2-u11-l02-grammar",
   "unitId": "a2-u11-opinions-media",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Mbiemrat -ed vs -ing & Lidhëzat (although / because)",
   "estMinutes": 5,
@@ -259,6 +259,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u11-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"opinion\" në kontekstin e mësimit?",
+      "options": [
+        "opinion / mendim",
+        "recension / vlerësim",
+        "artikull",
+        "titull lajmi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"opinion\" në shqip do të thotë \"opinion / mendim\". Shembull: \"In my opinion, the book is better.\""
+    },
+    {
+      "id": "a2-u11-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "review",
+      "options": [
+        "opinion",
+        "article",
+        "review",
+        "headline"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"review\" (recension / vlerësim)."
+    },
+    {
+      "id": "a2-u11-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo shkroi një artikull të qartë lajmesh.\"",
+      "tokens": [
+        "She",
+        "wrote",
+        "a",
+        "clear",
+        "news",
+        "article",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "She wrote a clear news article.",
+        "She wrote a clear news article"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"She wrote a clear news article.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u11-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Mos gjyko një artikull nga titulli.\"",
+      "acceptedEn": [
+        "Don't judge an article by its headline.",
+        "Don't judge an article by its headline"
+      ],
+      "hintSq": "Përdor fjalën \"headline\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Don't judge an article by its headline.\"."
+    },
+    {
+      "id": "a2-u11-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"documentary\" në kontekstin e mësimit?",
+      "options": [
+        "dokumentar",
+        "opinion / mendim",
+        "recension / vlerësim",
+        "artikull"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"documentary\" në shqip do të thotë \"dokumentar\". Shembull: \"We watched a nature documentary.\""
     }
   ]
 }

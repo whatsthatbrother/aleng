@@ -1,7 +1,7 @@
 {
   "id": "a2-u10-l02-grammar",
   "unitId": "a2-u10-travel-stories",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Forma Pësore (Passive) & Emrat e panumërueshëm",
   "estMinutes": 5,
@@ -253,6 +253,92 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u10-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"luggage\" në kontekstin e mësimit?",
+      "options": [
+        "bagazhe (e panumërueshme)",
+        "marrja e bagazheve",
+        "doganë",
+        "kontroll sigurie"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"luggage\" në shqip do të thotë \"bagazhe (e panumërueshme)\". Shembull: \"Keep your luggage close by.\""
+    },
+    {
+      "id": "a2-u10-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "baggage claim",
+      "options": [
+        "luggage",
+        "customs",
+        "baggage claim",
+        "security"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"baggage claim\" (marrja e bagazheve)."
+    },
+    {
+      "id": "a2-u10-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Deklaro mallrat në doganë.\"",
+      "tokens": [
+        "Declare",
+        "items",
+        "at",
+        "customs",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Declare items at customs.",
+        "Declare items at customs"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Declare items at customs.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u10-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Hiq lëngjet te kontrolli i sigurisë.\"",
+      "acceptedEn": [
+        "Remove liquids at airport security.",
+        "Remove liquids at airport security"
+      ],
+      "hintSq": "Përdor fjalën \"security\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Remove liquids at airport security.\"."
+    },
+    {
+      "id": "a2-u10-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"lounge\" në kontekstin e mësimit?",
+      "options": [
+        "sallë pritjeje",
+        "bagazhe (e panumërueshme)",
+        "marrja e bagazheve",
+        "doganë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"lounge\" në shqip do të thotë \"sallë pritjeje\". Shembull: \"We waited in the departure lounge.\""
     }
   ]
 }

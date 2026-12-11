@@ -1,7 +1,7 @@
 {
   "id": "a1-u06-l02-grammar",
   "unitId": "a1-u06-daily-routine",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Present Simple (-s në vetën e 3-të) dhe make vs do",
   "estMinutes": 5,
@@ -239,6 +239,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u06-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"wake up\" në kontekstin e mësimit?",
+      "options": [
+        "zgjohem",
+        "ngrihem nga shtrati",
+        "dush",
+        "laj (dhëmbët) / kreh"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"wake up\" në shqip do të thotë \"zgjohem\". Shembull: \"I wake up at seven every day.\""
+    },
+    {
+      "id": "a1-u06-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "get up",
+      "options": [
+        "wake up",
+        "shower",
+        "get up",
+        "brush"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"get up\" (ngrihem nga shtrati)."
+    },
+    {
+      "id": "a1-u06-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Bëj një dush të ngrohtë.\"",
+      "tokens": [
+        "I",
+        "take",
+        "a",
+        "warm",
+        "shower",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "I take a warm shower.",
+        "I take a warm shower"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"I take a warm shower.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u06-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Laji dhëmbët dy herë në ditë.\"",
+      "acceptedEn": [
+        "Brush your teeth twice a day.",
+        "Brush your teeth twice a day"
+      ],
+      "hintSq": "Përdor fjalën \"brush\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Brush your teeth twice a day.\"."
+    },
+    {
+      "id": "a1-u06-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"get dressed\" në kontekstin e mësimit?",
+      "options": [
+        "vishem",
+        "zgjohem",
+        "ngrihem nga shtrati",
+        "dush"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"get dressed\" në shqip do të thotë \"vishem\". Shembull: \"She gets dressed in ten minutes.\""
     }
   ]
 }

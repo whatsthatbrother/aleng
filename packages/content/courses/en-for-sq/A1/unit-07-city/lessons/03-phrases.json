@@ -1,7 +1,7 @@
 {
   "id": "a1-u07-l03-phrases",
   "unitId": "a1-u07-city",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Si të pyesësh për rrugën",
   "estMinutes": 4,
@@ -178,6 +178,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u07-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"museum\" në kontekstin e mësimit?",
+      "options": [
+        "muze",
+        "rrugë",
+        "bulevard",
+        "shesh"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"museum\" në shqip do të thotë \"muze\". Shembull: \"The history museum opens at nine.\""
+    },
+    {
+      "id": "a1-u07-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "park",
+      "options": [
+        "street",
+        "avenue",
+        "park",
+        "square"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"park\" (park)."
+    },
+    {
+      "id": "a1-u07-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Le të shkojmë në kinema sonte.\"",
+      "tokens": [
+        "Let's",
+        "go",
+        "to",
+        "the",
+        "cinema",
+        "tonight",
+        "is",
+        "are",
+        "a"
+      ],
+      "acceptedEn": [
+        "Let's go to the cinema tonight.",
+        "Let's go to the cinema tonight"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Let's go to the cinema tonight.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u07-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Studio qetësisht në bibliotekë.\"",
+      "acceptedEn": [
+        "Study quietly in the library.",
+        "Study quietly in the library"
+      ],
+      "hintSq": "Përdor fjalën \"library\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Study quietly in the library.\"."
+    },
+    {
+      "id": "a1-u07-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"bookshop\" në kontekstin e mësimit?",
+      "options": [
+        "librari (dyqan)",
+        "rrugë",
+        "bulevard",
+        "shesh"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"bookshop\" në shqip do të thotë \"librari (dyqan)\". Shembull: \"I bought a dictionary at the bookshop.\""
     }
   ]
 }

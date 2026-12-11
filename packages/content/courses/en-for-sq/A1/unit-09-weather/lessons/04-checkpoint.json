@@ -1,7 +1,7 @@
 {
   "id": "a1-u09-l04-checkpoint",
   "unitId": "a1-u09-weather",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Koha dhe stinët",
   "estMinutes": 5,
@@ -126,6 +126,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u09-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"wind\" në kontekstin e mësimit?",
+      "options": [
+        "erë",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"wind\" në shqip do të thotë \"erë\". Shembull: \"A strong wind blew all night.\""
+    },
+    {
+      "id": "a1-u09-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "cloud",
+      "options": [
+        "weather",
+        "sun",
+        "cloud",
+        "rain"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"cloud\" (re)."
+    },
+    {
+      "id": "a1-u09-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Qëndro brenda gjatë stuhisë.\"",
+      "tokens": [
+        "Stay",
+        "inside",
+        "during",
+        "the",
+        "storm",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Stay inside during the storm.",
+        "Stay inside during the storm"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Stay inside during the storm.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Nga makina ngadalë në mjegull të dendur.\"",
+      "acceptedEn": [
+        "Drive slowly in thick fog.",
+        "Drive slowly in thick fog"
+      ],
+      "hintSq": "Përdor fjalën \"fog\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Drive slowly in thick fog.\"."
+    },
+    {
+      "id": "a1-u09-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"sky\" në kontekstin e mësimit?",
+      "options": [
+        "qiell",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"sky\" në shqip do të thotë \"qiell\". Shembull: \"The sky is clear and blue.\""
     }
   ]
 }

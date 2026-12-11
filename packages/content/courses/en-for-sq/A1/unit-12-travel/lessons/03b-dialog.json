@@ -1,0 +1,227 @@
+{
+  "id": "a1-u12-travel-l03b-dialog",
+  "unitId": "a1-u12-travel",
+  "order": 6,
+  "type": "listening",
+  "titleSq": "Dialog në kontekst: Udhëtimet dhe aeroporti",
+  "estMinutes": 4,
+  "xp": 15,
+  "refId": "a1-dial-04-hotel-checkin",
+  "exercises": [
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"suitcase\" në kontekstin e mësimit?",
+      "options": [
+        "valixhe",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"suitcase\" në shqip do të thotë \"valixhe\". Shembull: \"Pack a light suitcase for two days.\""
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "backpack",
+      "options": [
+        "travel",
+        "trip",
+        "backpack",
+        "journey"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"backpack\" (çantë shpine)."
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Hoteli është pranë qytetit të vjetër.\"",
+      "tokens": [
+        "The",
+        "hotel",
+        "is",
+        "near",
+        "the",
+        "old",
+        "town",
+        "are",
+        "to",
+        "a"
+      ],
+      "acceptedEn": [
+        "The hotel is near the old town.",
+        "The hotel is near the old town"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The hotel is near the old town.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Kërko kodin e Wi-Fi te recepsioni.\"",
+      "acceptedEn": [
+        "Ask for the Wi-Fi code at reception.",
+        "Ask for the Wi-Fi code at reception"
+      ],
+      "hintSq": "Përdor fjalën \"reception\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Ask for the Wi-Fi code at reception.\"."
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"keycard\" në kontekstin e mësimit?",
+      "options": [
+        "kartë çelësi",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"keycard\" në shqip do të thotë \"kartë çelësi\". Shembull: \"Tap your keycard on the door.\""
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "reservation",
+      "options": [
+        "travel",
+        "trip",
+        "reservation",
+        "journey"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"reservation\" (rezervim)."
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Regjistrimi online kursen kohë.\"",
+      "tokens": [
+        "Online",
+        "check-in",
+        "saves",
+        "time",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Online check-in saves time.",
+        "Online check-in saves time"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Online check-in saves time.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Kontrollo tabelën e nisjeve.\"",
+      "acceptedEn": [
+        "Check the departure board.",
+        "Check the departure board"
+      ],
+      "hintSq": "Përdor fjalën \"departure\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Check the departure board.\"."
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"arrival\" në kontekstin e mësimit?",
+      "options": [
+        "mbërritje",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"arrival\" në shqip do të thotë \"mbërritje\". Shembull: \"Her arrival is at six p.m.\""
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "delay",
+      "options": [
+        "travel",
+        "trip",
+        "delay",
+        "journey"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"delay\" (vonesë)."
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Treni niset nga peroni dy.\"",
+      "tokens": [
+        "The",
+        "train",
+        "leaves",
+        "from",
+        "platform",
+        "two",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The train leaves from platform two.",
+        "The train leaves from platform two"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The train leaves from platform two.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u12-travel-l03b-dialog-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Sill një udhërrëfyes për muzeun.\"",
+      "acceptedEn": [
+        "Bring a guidebook for the museum.",
+        "Bring a guidebook for the museum"
+      ],
+      "hintSq": "Përdor fjalën \"guidebook\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Bring a guidebook for the museum.\"."
+    }
+  ]
+}

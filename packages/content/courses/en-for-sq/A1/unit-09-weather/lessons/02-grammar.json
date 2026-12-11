@@ -1,7 +1,7 @@
 {
   "id": "a1-u09-l02-grammar",
   "unitId": "a1-u09-weather",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Present Continuous: çfarë po ndodh tani",
   "estMinutes": 5,
@@ -243,6 +243,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u09-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"weather\" në kontekstin e mësimit?",
+      "options": [
+        "mot",
+        "diell",
+        "shi",
+        "borë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"weather\" në shqip do të thotë \"mot\". Shembull: \"What is the weather like today?\""
+    },
+    {
+      "id": "a1-u09-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "sun",
+      "options": [
+        "weather",
+        "rain",
+        "sun",
+        "snow"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"sun\" (diell)."
+    },
+    {
+      "id": "a1-u09-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shiu pushoi para një ore.\"",
+      "tokens": [
+        "The",
+        "rain",
+        "stopped",
+        "an",
+        "hour",
+        "ago",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The rain stopped an hour ago.",
+        "The rain stopped an hour ago"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The rain stopped an hour ago.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Fëmijët e duan lojën në borë.\"",
+      "acceptedEn": [
+        "Children love playing in the snow.",
+        "Children love playing in the snow"
+      ],
+      "hintSq": "Përdor fjalën \"snow\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Children love playing in the snow.\"."
+    },
+    {
+      "id": "a1-u09-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"wind\" në kontekstin e mësimit?",
+      "options": [
+        "erë",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"wind\" në shqip do të thotë \"erë\". Shembull: \"A strong wind blew all night.\""
     }
   ]
 }

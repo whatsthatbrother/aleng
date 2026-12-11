@@ -1,7 +1,7 @@
 {
   "id": "a2-u03-l02-grammar",
   "unitId": "a2-u03-experiences",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Present Perfect vs Past Simple",
   "estMinutes": 5,
@@ -251,6 +251,95 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u03-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"experience\" në kontekstin e mësimit?",
+      "options": [
+        "përvojë",
+        "aventurë",
+        "arritje",
+        "sfidë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"experience\" në shqip do të thotë \"përvojë\". Shembull: \"Working abroad was a rich experience.\""
+    },
+    {
+      "id": "a2-u03-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "adventure",
+      "options": [
+        "experience",
+        "achievement",
+        "adventure",
+        "challenge"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"adventure\" (aventurë)."
+    },
+    {
+      "id": "a2-u03-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Përfundimi i kursit është arritje e madhe.\"",
+      "tokens": [
+        "Finishing",
+        "the",
+        "course",
+        "is",
+        "a",
+        "big",
+        "achievement",
+        "are",
+        "to",
+        "do"
+      ],
+      "acceptedEn": [
+        "Finishing the course is a big achievement.",
+        "Finishing the course is a big achievement"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Finishing the course is a big achievement.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u03-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Të folurit rrjedhshëm ishte sfida ime më e madhe.\"",
+      "acceptedEn": [
+        "Speaking fluently was my biggest challenge.",
+        "Speaking fluently was my biggest challenge"
+      ],
+      "hintSq": "Përdor fjalën \"challenge\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Speaking fluently was my biggest challenge.\"."
+    },
+    {
+      "id": "a2-u03-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"certificate\" në kontekstin e mësimit?",
+      "options": [
+        "certifikatë",
+        "përvojë",
+        "aventurë",
+        "arritje"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"certificate\" në shqip do të thotë \"certifikatë\". Shembull: \"She earned an A2 certificate.\""
     }
   ]
 }

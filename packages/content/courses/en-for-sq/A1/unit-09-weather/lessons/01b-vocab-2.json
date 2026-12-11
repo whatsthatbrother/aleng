@@ -1,0 +1,749 @@
+{
+  "id": "a1-u09-weather-l01b-vocab-2",
+  "unitId": "a1-u09-weather",
+  "order": 2,
+  "type": "vocab",
+  "titleSq": "Fjalori i zgjeruar: Koha dhe stinët",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Koha dhe stinët",
+      "en": "It is + weather adjective (It is sunny) | It is raining (now)",
+      "noteSq": "Për motin përdoret gjithmonë kryefjala formale 'It' ('It is cold', 'It is raining'), kurrë pa kryefjalë."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "weather",
+          "mot",
+          "What is the weather like today?"
+        ],
+        [
+          "sun",
+          "diell",
+          "The sun shines brightly in July."
+        ],
+        [
+          "rain",
+          "shi",
+          "The rain stopped an hour ago."
+        ],
+        [
+          "snow",
+          "borë",
+          "Children love playing in the snow."
+        ],
+        [
+          "wind",
+          "erë",
+          "A strong wind blew all night."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "What is the weather like today?",
+          "sq": "Si është moti sot?",
+          "tokens": [
+            "What",
+            "is",
+            "the",
+            "weather",
+            "like",
+            "today"
+          ]
+        },
+        {
+          "en": "The sun shines brightly in July.",
+          "sq": "Dielli shkëlqen fort në korrik.",
+          "tokens": [
+            "The",
+            "sun",
+            "shines",
+            "brightly",
+            "in",
+            "July"
+          ]
+        },
+        {
+          "en": "The rain stopped an hour ago.",
+          "sq": "Shiu pushoi para një ore.",
+          "tokens": [
+            "The",
+            "rain",
+            "stopped",
+            "an",
+            "hour",
+            "ago"
+          ]
+        },
+        {
+          "en": "Children love playing in the snow.",
+          "sq": "Fëmijët e duan lojën në borë.",
+          "tokens": [
+            "Children",
+            "love",
+            "playing",
+            "in",
+            "the",
+            "snow"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "Today is very cold and rains outside.",
+      "right": "Today it is very cold and it is raining outside.",
+      "whySq": "Shqipja thotë 'Ftohtë është' ose 'Bie shi' pa përemër; anglishtja kërkon 'It is' para mbiemrit ose foljes."
+    }
+  ],
+  "vocabItems": [
+    {
+      "id": "v-a1-u09-weather-cloudy",
+      "lemma": "cloudy",
+      "pos": "adjective",
+      "ipaUs": "/cloudy/",
+      "ipaUk": "/cloudy/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "me re",
+          "exampleEn": "The morning started cloudy.",
+          "exampleSq": "Mëngjesi nisi me re.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-foggy",
+      "lemma": "foggy",
+      "pos": "adjective",
+      "ipaUs": "/foggy/",
+      "ipaUk": "/foggy/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "me mjegull",
+          "exampleEn": "The mountain road is foggy.",
+          "exampleSq": "Rruga malore është me mjegull.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-hot",
+      "lemma": "hot",
+      "pos": "adjective",
+      "ipaUs": "/hot/",
+      "ipaUk": "/hot/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "i nxehtë",
+          "exampleEn": "Drink plenty of water when hot.",
+          "exampleSq": "Pi shumë ujë kur është nxehtë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-warm",
+      "lemma": "warm",
+      "pos": "adjective",
+      "ipaUs": "/warm/",
+      "ipaUk": "/warm/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "i ngrohtë",
+          "exampleEn": "Spring evenings are pleasantly warm.",
+          "exampleSq": "Mbrëmjet e pranverës janë këndshëm të ngrohta.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-cool",
+      "lemma": "cool",
+      "pos": "adjective",
+      "ipaUs": "/cool/",
+      "ipaUk": "/cool/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "i freskët",
+          "exampleEn": "Autumn mornings feel cool.",
+          "exampleSq": "Mëngjeset e vjeshtës janë të freskëta.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-cold",
+      "lemma": "cold",
+      "pos": "adjective",
+      "ipaUs": "/cold/",
+      "ipaUk": "/cold/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "i ftohtë",
+          "exampleEn": "Wear gloves in cold weather.",
+          "exampleSq": "Mbaj doreza në mot të ftohtë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-freezing",
+      "lemma": "freezing",
+      "pos": "adjective",
+      "ipaUs": "/freezing/",
+      "ipaUk": "/freezing/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "acar / ngricë",
+          "exampleEn": "It is freezing outside tonight.",
+          "exampleSq": "Është acar jashtë sonte.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-dry",
+      "lemma": "dry",
+      "pos": "adjective",
+      "ipaUs": "/dry/",
+      "ipaUk": "/dry/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "i thatë",
+          "exampleEn": "July is usually dry and sunny.",
+          "exampleSq": "Korriku është zakonisht i thatë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-wet",
+      "lemma": "wet",
+      "pos": "adjective",
+      "ipaUs": "/wet/",
+      "ipaUk": "/wet/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "i lagur",
+          "exampleEn": "The street is wet after rain.",
+          "exampleSq": "Rruga është e lagur pas shiut.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-umbrella",
+      "lemma": "umbrella",
+      "pos": "noun",
+      "ipaUs": "/umbrella/",
+      "ipaUk": "/umbrella/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "çadër",
+          "exampleEn": "Don't forget your umbrella.",
+          "exampleSq": "Mos harro çadrën tënde.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-scarf",
+      "lemma": "scarf",
+      "pos": "noun",
+      "ipaUs": "/scarf/",
+      "ipaUk": "/scarf/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "shall",
+          "exampleEn": "She wears a warm wool scarf.",
+          "exampleSq": "Ajo mban një shall të ngrohtë leshi.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-gloves",
+      "lemma": "gloves",
+      "pos": "noun",
+      "ipaUs": "/gloves/",
+      "ipaUk": "/gloves/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "doreza",
+          "exampleEn": "Put on your gloves outside.",
+          "exampleSq": "Vish dorezat jashtë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-boots",
+      "lemma": "boots",
+      "pos": "noun",
+      "ipaUs": "/boots/",
+      "ipaUk": "/boots/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "çizme",
+          "exampleEn": "Rain boots keep your feet dry.",
+          "exampleSq": "Çizmet e shiut i mbajnë këmbët të thata.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-sunglasses",
+      "lemma": "sunglasses",
+      "pos": "noun",
+      "ipaUs": "/sunglasses/",
+      "ipaUk": "/sunglasses/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "syze dielli",
+          "exampleEn": "Wear sunglasses on bright days.",
+          "exampleSq": "Mbaj syze dielli në ditë të ndritshme.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-shine",
+      "lemma": "shine",
+      "pos": "verb",
+      "ipaUs": "/shine/",
+      "ipaUk": "/shine/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "shkëlqej",
+          "exampleEn": "The sun is shining today.",
+          "exampleSq": "Dielli po shkëlqen sot.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-blow",
+      "lemma": "blow",
+      "pos": "verb",
+      "ipaUs": "/blow/",
+      "ipaUk": "/blow/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "fryj",
+          "exampleEn": "The cold wind blows from the north.",
+          "exampleSq": "Era e ftohtë fryn nga veriu.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-freeze",
+      "lemma": "freeze",
+      "pos": "verb",
+      "ipaUs": "/freeze/",
+      "ipaUk": "/freeze/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "ngrij",
+          "exampleEn": "Water freezes at zero degrees.",
+          "exampleSq": "Uji ngrin në zero gradë.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-melt",
+      "lemma": "melt",
+      "pos": "verb",
+      "ipaUs": "/melt/",
+      "ipaUk": "/melt/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "shkrij",
+          "exampleEn": "Snow melts quickly in April.",
+          "exampleSq": "Bora shkrin shpejt në prill.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-forecast",
+      "lemma": "forecast",
+      "pos": "noun",
+      "ipaUs": "/forecast/",
+      "ipaUk": "/forecast/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "parashikim moti",
+          "exampleEn": "Did you check the weather forecast?",
+          "exampleSq": "A e pe parashikimin e motit?",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-beach",
+      "lemma": "beach",
+      "pos": "noun",
+      "ipaUs": "/beach/",
+      "ipaUk": "/beach/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "plazh",
+          "exampleEn": "We spend Sundays at the beach.",
+          "exampleSq": "Kalojmë të dielat në plazh.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-mountain",
+      "lemma": "mountain",
+      "pos": "noun",
+      "ipaUs": "/mountain/",
+      "ipaUk": "/mountain/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "mal",
+          "exampleEn": "The mountain air is crisp.",
+          "exampleSq": "Ajri i malit është i pastër.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-sea",
+      "lemma": "sea",
+      "pos": "noun",
+      "ipaUs": "/sea/",
+      "ipaUk": "/sea/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "det",
+          "exampleEn": "The sea is calm this morning.",
+          "exampleSq": "Deti është i qetë këtë mëngjes.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-lake",
+      "lemma": "lake",
+      "pos": "noun",
+      "ipaUs": "/lake/",
+      "ipaUk": "/lake/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "liqen",
+          "exampleEn": "Let's walk around the lake.",
+          "exampleSq": "Le të ecim rreth liqenit.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-picnic",
+      "lemma": "picnic",
+      "pos": "noun",
+      "ipaUs": "/picnic/",
+      "ipaUk": "/picnic/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "piknik",
+          "exampleEn": "Saturday is perfect for a picnic.",
+          "exampleSq": "E shtuna është perfekte për piknik.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-coat",
+      "lemma": "coat",
+      "pos": "noun",
+      "ipaUs": "/coat/",
+      "ipaUk": "/coat/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "pallto",
+          "exampleEn": "Button up your coat.",
+          "exampleSq": "Mbërthe pallton tënde.",
+          "collocations": []
+        }
+      ]
+    },
+    {
+      "id": "v-a1-u09-weather-clear",
+      "lemma": "clear",
+      "pos": "adjective",
+      "ipaUs": "/clear/",
+      "ipaUk": "/clear/",
+      "cefr": "A1",
+      "senses": [
+        {
+          "meaningSq": "i kthjellët",
+          "exampleEn": "We see the stars on clear nights.",
+          "exampleSq": "Shohim yjet në netë të kthjellëta.",
+          "collocations": []
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"cloudy\" në kontekstin e mësimit?",
+      "options": [
+        "me re",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"cloudy\" në shqip do të thotë \"me re\". Shembull: \"The morning started cloudy.\""
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "foggy",
+      "options": [
+        "weather",
+        "sun",
+        "foggy",
+        "rain"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"foggy\" (me mjegull)."
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Pi shumë ujë kur është nxehtë.\"",
+      "tokens": [
+        "Drink",
+        "plenty",
+        "of",
+        "water",
+        "when",
+        "hot",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Drink plenty of water when hot.",
+        "Drink plenty of water when hot"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Drink plenty of water when hot.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Mbrëmjet e pranverës janë këndshëm të ngrohta.\"",
+      "acceptedEn": [
+        "Spring evenings are pleasantly warm.",
+        "Spring evenings are pleasantly warm"
+      ],
+      "hintSq": "Përdor fjalën \"warm\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Spring evenings are pleasantly warm.\"."
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"cool\" në kontekstin e mësimit?",
+      "options": [
+        "i freskët",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"cool\" në shqip do të thotë \"i freskët\". Shembull: \"Autumn mornings feel cool.\""
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "cold",
+      "options": [
+        "weather",
+        "sun",
+        "cold",
+        "rain"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"cold\" (i ftohtë)."
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Është acar jashtë sonte.\"",
+      "tokens": [
+        "It",
+        "is",
+        "freezing",
+        "outside",
+        "tonight",
+        "are",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "It is freezing outside tonight.",
+        "It is freezing outside tonight"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"It is freezing outside tonight.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Korriku është zakonisht i thatë.\"",
+      "acceptedEn": [
+        "July is usually dry and sunny.",
+        "July is usually dry and sunny"
+      ],
+      "hintSq": "Përdor fjalën \"dry\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"July is usually dry and sunny.\"."
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"wet\" në kontekstin e mësimit?",
+      "options": [
+        "i lagur",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"wet\" në shqip do të thotë \"i lagur\". Shembull: \"The street is wet after rain.\""
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "umbrella",
+      "options": [
+        "weather",
+        "sun",
+        "umbrella",
+        "rain"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"umbrella\" (çadër)."
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo mban një shall të ngrohtë leshi.\"",
+      "tokens": [
+        "She",
+        "wears",
+        "a",
+        "warm",
+        "wool",
+        "scarf",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "She wears a warm wool scarf.",
+        "She wears a warm wool scarf"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"She wears a warm wool scarf.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-weather-l01b-vocab-2-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Vish dorezat jashtë.\"",
+      "acceptedEn": [
+        "Put on your gloves outside.",
+        "Put on your gloves outside"
+      ],
+      "hintSq": "Përdor fjalën \"gloves\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Put on your gloves outside.\"."
+    }
+  ]
+}

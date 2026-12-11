@@ -1,0 +1,329 @@
+{
+  "id": "a1-u08-shopping-l02b-grammar-practice",
+  "unitId": "a1-u08-shopping",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Blerjet dhe çmimet",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Blerjet dhe çmimet",
+      "en": "How much is this? (singular) | How much are these? (plural)",
+      "noteSq": "Për çmimin e një sendi përdoret 'How much is this?', ndërsa për shumës 'How much are these?'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "shop",
+          "dyqan",
+          "This clothes shop opens at nine."
+        ],
+        [
+          "market",
+          "treg",
+          "Fresh vegetables are at the market."
+        ],
+        [
+          "mall",
+          "qendër tregtare",
+          "The shopping mall is busy today."
+        ],
+        [
+          "price",
+          "çmim",
+          "What is the price of this jacket?"
+        ],
+        [
+          "discount",
+          "zbritje",
+          "There is a twenty percent discount."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "This clothes shop opens at nine.",
+          "sq": "Ky dyqan rrobash hapet në nëntë.",
+          "tokens": [
+            "This",
+            "clothes",
+            "shop",
+            "opens",
+            "at",
+            "nine"
+          ]
+        },
+        {
+          "en": "Fresh vegetables are at the market.",
+          "sq": "Perimet e freskëta janë në treg.",
+          "tokens": [
+            "Fresh",
+            "vegetables",
+            "are",
+            "at",
+            "the",
+            "market"
+          ]
+        },
+        {
+          "en": "The shopping mall is busy today.",
+          "sq": "Qendra tregtare është plot sot.",
+          "tokens": [
+            "The",
+            "shopping",
+            "mall",
+            "is",
+            "busy",
+            "today"
+          ]
+        },
+        {
+          "en": "What is the price of this jacket?",
+          "sq": "Sa është çmimi i kësaj xhakete?",
+          "tokens": [
+            "What",
+            "is",
+            "the",
+            "price",
+            "of",
+            "this",
+            "jacket"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "How much cost these blue shoes?",
+      "right": "How much are these blue shoes?",
+      "whySq": "Shqipfolësit shpesh harrojnë ndihmësen 'do' me 'cost' ('How much do these cost?') ose përdorin 'is' për shumës."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"cash\" në kontekstin e mësimit?",
+      "options": [
+        "para në dorë",
+        "dyqan",
+        "treg",
+        "qendër tregtare"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"cash\" në shqip do të thotë \"para në dorë\". Shembull: \"Do you prefer cash or card?\""
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "card",
+      "options": [
+        "shop",
+        "market",
+        "card",
+        "mall"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"card\" (kartë bankare)."
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ruaje kuponin për kthime.\"",
+      "tokens": [
+        "Keep",
+        "your",
+        "receipt",
+        "for",
+        "returns",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Keep your receipt for returns.",
+        "Keep your receipt for returns"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Keep your receipt for returns.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"A ju duhet qese letre?\"",
+      "acceptedEn": [
+        "Do you need a paper bag?",
+        "Do you need a paper bag"
+      ],
+      "hintSq": "Përdor fjalën \"bag\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Do you need a paper bag?\"."
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"size\" në kontekstin e mësimit?",
+      "options": [
+        "masë (rrobash/këpucësh)",
+        "dyqan",
+        "treg",
+        "qendër tregtare"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"size\" në shqip do të thotë \"masë (rrobash/këpucësh)\". Shembull: \"What size do you wear?\""
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "small",
+      "options": [
+        "shop",
+        "market",
+        "small",
+        "mall"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"small\" (i vogël (S))."
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Masa M më rri më mirë.\"",
+      "tokens": [
+        "Medium",
+        "fits",
+        "me",
+        "best",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Medium fits me best.",
+        "Medium fits me best"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Medium fits me best.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Më duhet masa L.\"",
+      "acceptedEn": [
+        "I need a large size.",
+        "I need a large size"
+      ],
+      "hintSq": "Përdor fjalën \"large\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"I need a large size.\"."
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"shirt\" në kontekstin e mësimit?",
+      "options": [
+        "këmishë",
+        "dyqan",
+        "treg",
+        "qendër tregtare"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"shirt\" në shqip do të thotë \"këmishë\". Shembull: \"That white shirt looks neat.\""
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "t-shirt",
+      "options": [
+        "shop",
+        "market",
+        "t-shirt",
+        "mall"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"t-shirt\" (bluzë me mëngë të shkurtra)."
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Këto xhinse të errëta janë të rehatshme.\"",
+      "tokens": [
+        "These",
+        "dark",
+        "jeans",
+        "are",
+        "comfortable",
+        "is",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "These dark jeans are comfortable.",
+        "These dark jeans are comfortable"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"These dark jeans are comfortable.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u08-shopping-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Këpucët e mia të vrapit janë të reja.\"",
+      "acceptedEn": [
+        "My running shoes are new.",
+        "My running shoes are new"
+      ],
+      "hintSq": "Përdor fjalën \"shoes\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"My running shoes are new.\"."
+    }
+  ]
+}

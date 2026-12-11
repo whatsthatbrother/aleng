@@ -1,7 +1,7 @@
 {
   "id": "a2-u10-l04-checkpoint",
   "unitId": "a2-u10-travel-stories",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Udhëtimet, problemet dhe zgjidhjet",
   "estMinutes": 5,
@@ -125,6 +125,94 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u10-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"lounge\" në kontekstin e mësimit?",
+      "options": [
+        "sallë pritjeje",
+        "bagazhe (e panumërueshme)",
+        "marrja e bagazheve",
+        "doganë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"lounge\" në shqip do të thotë \"sallë pritjeje\". Shembull: \"We waited in the departure lounge.\""
+    },
+    {
+      "id": "a2-u10-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "boarding",
+      "options": [
+        "luggage",
+        "baggage claim",
+        "boarding",
+        "customs"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"boarding\" (hipja në avion)."
+    },
+    {
+      "id": "a2-u10-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ekuipazhi i kabinës ishte shumë ndihmues.\"",
+      "tokens": [
+        "The",
+        "cabin",
+        "crew",
+        "was",
+        "very",
+        "helpful",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The cabin crew was very helpful.",
+        "The cabin crew was very helpful"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The cabin crew was very helpful.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u10-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Linja ajrore na dha kupon ushqimi.\"",
+      "acceptedEn": [
+        "The airline gave us a meal voucher.",
+        "The airline gave us a meal voucher"
+      ],
+      "hintSq": "Përdor fjalën \"voucher\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The airline gave us a meal voucher.\"."
+    },
+    {
+      "id": "a2-u10-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"refund\" në kontekstin e mësimit?",
+      "options": [
+        "rimbursim",
+        "bagazhe (e panumërueshme)",
+        "marrja e bagazheve",
+        "doganë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"refund\" në shqip do të thotë \"rimbursim\". Shembull: \"Ask for a refund if canceled.\""
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "a1-u12-l02-grammar",
   "unitId": "a1-u12-travel",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Luggage / Information (pa -s) dhe say vs tell",
   "estMinutes": 5,
@@ -240,6 +240,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u12-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"travel\" në kontekstin e mësimit?",
+      "options": [
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)",
+        "aeroport"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"travel\" në shqip do të thotë \"udhëtoj\". Shembull: \"I love to travel by train.\""
+    },
+    {
+      "id": "a1-u12-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "trip",
+      "options": [
+        "travel",
+        "journey",
+        "trip",
+        "airport"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"trip\" (udhëtim i shkurtër)."
+    },
+    {
+      "id": "a1-u12-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Udhëtimi me tren zgjati tre orë.\"",
+      "tokens": [
+        "The",
+        "train",
+        "journey",
+        "took",
+        "three",
+        "hours",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The train journey took three hours.",
+        "The train journey took three hours"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The train journey took three hours.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u12-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Mbërrij në aeroport dy orë më herët.\"",
+      "acceptedEn": [
+        "Arrive at the airport two hours early.",
+        "Arrive at the airport two hours early"
+      ],
+      "hintSq": "Përdor fjalën \"airport\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Arrive at the airport two hours early.\"."
+    },
+    {
+      "id": "a1-u12-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"flight\" në kontekstin e mësimit?",
+      "options": [
+        "fluturim",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"flight\" në shqip do të thotë \"fluturim\". Shembull: \"My flight leaves at ten a.m.\""
     }
   ]
 }

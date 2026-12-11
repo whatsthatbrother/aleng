@@ -1,0 +1,225 @@
+{
+  "id": "a2-u05-health-l03b-dialog",
+  "unitId": "a2-u05-health",
+  "order": 6,
+  "type": "listening",
+  "titleSq": "Dialog në kontekst: Shëndeti dhe këshillat",
+  "estMinutes": 4,
+  "xp": 15,
+  "refId": "a2-dial-05-health-advice",
+  "exercises": [
+    {
+      "id": "a2-u05-health-l03b-dialog-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"patient\" në kontekstin e mësimit?",
+      "options": [
+        "pacient",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"patient\" në shqip do të thotë \"pacient\". Shembull: \"The patient feels much better.\""
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "appointment",
+      "options": [
+        "health",
+        "symptom",
+        "appointment",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"appointment\" (vizitë / takim mjekësor)."
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Telefono 112 në rast urgjence.\"",
+      "tokens": [
+        "Call",
+        "112",
+        "in",
+        "an",
+        "emergency",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Call 112 in an emergency.",
+        "Call 112 in an emergency"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Call 112 in an emergency.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Mbaj kartën e sigurimit shëndetësor.\"",
+      "acceptedEn": [
+        "Carry your health insurance card.",
+        "Carry your health insurance card"
+      ],
+      "hintSq": "Përdor fjalën \"insurance\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Carry your health insurance card.\"."
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"diet\" në kontekstin e mësimit?",
+      "options": [
+        "ushqyerje / dietë",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"diet\" në shqip do të thotë \"ushqyerje / dietë\". Shembull: \"A balanced diet keeps you strong.\""
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "vitamin",
+      "options": [
+        "health",
+        "symptom",
+        "vitamin",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"vitamin\" (vitaminë)."
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ecja rrit energjinë e përditshme.\"",
+      "tokens": [
+        "Walking",
+        "boosts",
+        "daily",
+        "energy",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Walking boosts daily energy.",
+        "Walking boosts daily energy"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Walking boosts daily energy.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Frymëmarrja e thellë ul stresin.\"",
+      "acceptedEn": [
+        "Deep breathing reduces stress.",
+        "Deep breathing reduces stress"
+      ],
+      "hintSq": "Përdor fjalën \"stress\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Deep breathing reduces stress.\"."
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"advice\" në kontekstin e mësimit?",
+      "options": [
+        "këshillë (e panumërueshme)",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"advice\" në shqip do të thotë \"këshillë (e panumërueshme)\". Shembull: \"Thank you for the helpful advice.\""
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "examine",
+      "options": [
+        "health",
+        "symptom",
+        "examine",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"examine\" (kontrolloj / ekzaminoj)."
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Pusho mirë që të shërohesh shpejt.\"",
+      "tokens": [
+        "Rest",
+        "well",
+        "so",
+        "you",
+        "recover",
+        "fast",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Rest well so you recover fast.",
+        "Rest well so you recover fast"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Rest well so you recover fast.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l03b-dialog-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Merr frymë ngadalë dhe çlodhu.\"",
+      "acceptedEn": [
+        "Breathe slowly and relax.",
+        "Breathe slowly and relax"
+      ],
+      "hintSq": "Përdor fjalën \"breathe\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Breathe slowly and relax.\"."
+    }
+  ]
+}

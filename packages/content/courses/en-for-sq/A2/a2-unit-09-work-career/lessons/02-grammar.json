@@ -1,7 +1,7 @@
 {
   "id": "a2-u09-l02-grammar",
   "unitId": "a2-u09-work-career",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Foljet me -ing (Gerund) vs to + folje",
   "estMinutes": 5,
@@ -250,6 +250,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u09-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"position\" në kontekstin e mësimit?",
+      "options": [
+        "pozicion pune",
+        "kandidat",
+        "punëdhënës",
+        "punonjës"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"position\" në shqip do të thotë \"pozicion pune\". Shembull: \"I am applying for the analyst position.\""
+    },
+    {
+      "id": "a2-u09-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "candidate",
+      "options": [
+        "position",
+        "employer",
+        "candidate",
+        "employee"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"candidate\" (kandidat)."
+    },
+    {
+      "id": "a2-u09-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Punëdhënësi i mirë vlerëson mendimet.\"",
+      "tokens": [
+        "A",
+        "good",
+        "employer",
+        "values",
+        "feedback",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "A good employer values feedback.",
+        "A good employer values feedback"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"A good employer values feedback.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u09-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Çdo punonjës merr trajnim.\"",
+      "acceptedEn": [
+        "Each employee receives training.",
+        "Each employee receives training"
+      ],
+      "hintSq": "Përdor fjalën \"employee\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Each employee receives training.\"."
+    },
+    {
+      "id": "a2-u09-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"department\" në kontekstin e mësimit?",
+      "options": [
+        "departament",
+        "pozicion pune",
+        "kandidat",
+        "punëdhënës"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"department\" në shqip do të thotë \"departament\". Shembull: \"She works in the marketing department.\""
     }
   ]
 }

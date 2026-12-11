@@ -1,7 +1,7 @@
 {
   "id": "a2-u09-l03-phrases",
   "unitId": "a2-u09-work-career",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Shprehje reale në punë dhe zyrë",
   "estMinutes": 4,
@@ -179,6 +179,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u09-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"achievement\" në kontekstin e mësimit?",
+      "options": [
+        "arritje",
+        "pozicion pune",
+        "kandidat",
+        "punëdhënës"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"achievement\" në shqip do të thotë \"arritje\". Shembull: \"Highlight one measurable achievement.\""
+    },
+    {
+      "id": "a2-u09-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "reference",
+      "options": [
+        "position",
+        "candidate",
+        "reference",
+        "employer"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"reference\" (referencë)."
+    },
+    {
+      "id": "a2-u09-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ai fitoi ngritje në detyrë pranverën e kaluar.\"",
+      "tokens": [
+        "He",
+        "earned",
+        "a",
+        "promotion",
+        "last",
+        "spring",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "He earned a promotion last spring.",
+        "He earned a promotion last spring"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"He earned a promotion last spring.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u09-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Bashkëpuno me mirësjellje me kolegët.\"",
+      "acceptedEn": [
+        "Collaborate politely with colleagues.",
+        "Collaborate politely with colleagues"
+      ],
+      "hintSq": "Përdor fjalën \"colleague\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Collaborate politely with colleagues.\"."
+    },
+    {
+      "id": "a2-u09-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"supervisor\" në kontekstin e mësimit?",
+      "options": [
+        "mbikëqyrës",
+        "pozicion pune",
+        "kandidat",
+        "punëdhënës"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"supervisor\" në shqip do të thotë \"mbikëqyrës\". Shembull: \"Ask your supervisor for clarity.\""
     }
   ]
 }

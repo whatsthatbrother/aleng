@@ -1,7 +1,7 @@
 {
   "id": "a2-u11-l04-checkpoint",
   "unitId": "a2-u11-opinions-media",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Opinionet, lajmet dhe filmat",
   "estMinutes": 5,
@@ -131,6 +131,94 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u11-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"documentary\" në kontekstin e mësimit?",
+      "options": [
+        "dokumentar",
+        "opinion / mendim",
+        "recension / vlerësim",
+        "artikull"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"documentary\" në shqip do të thotë \"dokumentar\". Shembull: \"We watched a nature documentary.\""
+    },
+    {
+      "id": "a2-u11-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "podcast",
+      "options": [
+        "opinion",
+        "review",
+        "podcast",
+        "article"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"podcast\" (podkast)."
+    },
+    {
+      "id": "a2-u11-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Transmetimi i mëngjesit fillon në shtatë.\"",
+      "tokens": [
+        "The",
+        "morning",
+        "broadcast",
+        "starts",
+        "at",
+        "seven",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The morning broadcast starts at seven.",
+        "The morning broadcast starts at seven"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The morning broadcast starts at seven.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u11-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Gazetari verifikoi çdo fakt.\"",
+      "acceptedEn": [
+        "The journalist verified every fact.",
+        "The journalist verified every fact"
+      ],
+      "hintSq": "Përdor fjalën \"journalist\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The journalist verified every fact.\"."
+    },
+    {
+      "id": "a2-u11-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"source\" në kontekstin e mësimit?",
+      "options": [
+        "burim",
+        "opinion / mendim",
+        "recension / vlerësim",
+        "artikull"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"source\" në shqip do të thotë \"burim\". Shembull: \"Check if the news source is reliable.\""
     }
   ]
 }

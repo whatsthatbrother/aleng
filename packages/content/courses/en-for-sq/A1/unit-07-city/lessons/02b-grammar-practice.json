@@ -1,0 +1,334 @@
+{
+  "id": "a1-u07-city-l02b-grammar-practice",
+  "unitId": "a1-u07-city",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Qyteti dhe drejtimet",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Qyteti dhe drejtimet",
+      "en": "Imperatives for directions (Turn left, Go straight) + prepositions (next to, across from)",
+      "noteSq": "Udhëzimet e rrugës përdorin foljen bazë pa përemër ('Turn left', 'Go straight') dhe parafjalë vendi."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "street",
+          "rrugë",
+          "Cross the street at the lights."
+        ],
+        [
+          "avenue",
+          "bulevard",
+          "The museum is on the main avenue."
+        ],
+        [
+          "square",
+          "shesh",
+          "Let's meet in the city square."
+        ],
+        [
+          "corner",
+          "qosh / cep rruge",
+          "There is a bakery on the corner."
+        ],
+        [
+          "bridge",
+          "urë",
+          "Walk across the stone bridge."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "Cross the street at the lights.",
+          "sq": "Kalo rrugën te semafori.",
+          "tokens": [
+            "Cross",
+            "the",
+            "street",
+            "at",
+            "the",
+            "lights"
+          ]
+        },
+        {
+          "en": "The museum is on the main avenue.",
+          "sq": "Muzeu është në bulevardin kryesor.",
+          "tokens": [
+            "The",
+            "museum",
+            "is",
+            "on",
+            "the",
+            "main",
+            "avenue"
+          ]
+        },
+        {
+          "en": "Let's meet in the city square.",
+          "sq": "Le të takohemi në sheshin e qytetit.",
+          "tokens": [
+            "Let's",
+            "meet",
+            "in",
+            "the",
+            "city",
+            "square"
+          ]
+        },
+        {
+          "en": "There is a bakery on the corner.",
+          "sq": "Ka një furrë buke në cep.",
+          "tokens": [
+            "There",
+            "is",
+            "a",
+            "bakery",
+            "on",
+            "the",
+            "corner"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "Turn to left and go straightly until the bank.",
+      "right": "Turn left and go straight until you reach the bank.",
+      "whySq": "Nuk thuhet 'turn to left' dhe as 'straightly' — format e sakta janë 'turn left' dhe 'go straight'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"crosswalk\" në kontekstin e mësimit?",
+      "options": [
+        "vija të bardha",
+        "rrugë",
+        "bulevard",
+        "shesh"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"crosswalk\" në shqip do të thotë \"vija të bardha\". Shembull: \"Always use the crosswalk.\""
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "sidewalk",
+      "options": [
+        "street",
+        "avenue",
+        "sidewalk",
+        "square"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"sidewalk\" (trotuar)."
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Banka hapet në tetë e gjysmë.\"",
+      "tokens": [
+        "The",
+        "bank",
+        "opens",
+        "at",
+        "eight-thirty",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The bank opens at eight-thirty.",
+        "The bank opens at eight-thirty"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The bank opens at eight-thirty.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Dërgoje letrën në postë.\"",
+      "acceptedEn": [
+        "Send the letter at the post office.",
+        "Send the letter at the post office"
+      ],
+      "hintSq": "Përdor fjalën \"post office\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Send the letter at the post office.\"."
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"pharmacy\" në kontekstin e mësimit?",
+      "options": [
+        "farmaci",
+        "rrugë",
+        "bulevard",
+        "shesh"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"pharmacy\" në shqip do të thotë \"farmaci\". Shembull: \"Is there a pharmacy nearby?\""
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "hospital",
+      "options": [
+        "street",
+        "avenue",
+        "hospital",
+        "square"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"hospital\" (spital)."
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Muzeu historik hapet në nëntë.\"",
+      "tokens": [
+        "The",
+        "history",
+        "museum",
+        "opens",
+        "at",
+        "nine",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The history museum opens at nine.",
+        "The history museum opens at nine"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The history museum opens at nine.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Familjet shëtisin në park.\"",
+      "acceptedEn": [
+        "Families walk in the park.",
+        "Families walk in the park"
+      ],
+      "hintSq": "Përdor fjalën \"park\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Families walk in the park.\"."
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"cinema\" në kontekstin e mësimit?",
+      "options": [
+        "kinema",
+        "rrugë",
+        "bulevard",
+        "shesh"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"cinema\" në shqip do të thotë \"kinema\". Shembull: \"Let's go to the cinema tonight.\""
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "library",
+      "options": [
+        "street",
+        "avenue",
+        "library",
+        "square"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"library\" (bibliotekë)."
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Bleva një fjalor te libraria.\"",
+      "tokens": [
+        "I",
+        "bought",
+        "a",
+        "dictionary",
+        "at",
+        "the",
+        "bookshop",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "I bought a dictionary at the bookshop.",
+        "I bought a dictionary at the bookshop"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"I bought a dictionary at the bookshop.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u07-city-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Prit te stacioni i autobusit.\"",
+      "acceptedEn": [
+        "Wait at the bus stop.",
+        "Wait at the bus stop"
+      ],
+      "hintSq": "Përdor fjalën \"bus stop\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Wait at the bus stop.\"."
+    }
+  ]
+}

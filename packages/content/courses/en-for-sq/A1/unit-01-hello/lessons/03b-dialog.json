@@ -1,0 +1,225 @@
+{
+  "id": "a1-u01-hello-l03b-dialog",
+  "unitId": "a1-u01-hello",
+  "order": 6,
+  "type": "listening",
+  "titleSq": "Dialog në kontekst: Përshëndetjet dhe prezantimi",
+  "estMinutes": 4,
+  "xp": 15,
+  "refId": "a1-dial-01-greetings",
+  "exercises": [
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"study\" në kontekstin e mësimit?",
+      "options": [
+        "studioj",
+        "mirëseardhje",
+        "student / nxënës",
+        "mësues / mësuese"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"study\" në shqip do të thotë \"studioj\". Shembull: \"I study every evening.\""
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "listen",
+      "options": [
+        "welcome",
+        "student",
+        "listen",
+        "teacher"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"listen\" (dëgjoj)."
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"A mund ta përsërisni atë fjalë?\"",
+      "tokens": [
+        "Could",
+        "you",
+        "repeat",
+        "that",
+        "word",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Could you repeat that word?",
+        "Could you repeat that word"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Could you repeat that word?\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"E kuptoj mirë mësimin.\"",
+      "acceptedEn": [
+        "I understand the lesson well.",
+        "I understand the lesson well"
+      ],
+      "hintSq": "Përdor fjalën \"understand\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"I understand the lesson well.\"."
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"polite\" në kontekstin e mësimit?",
+      "options": [
+        "i sjellshëm",
+        "mirëseardhje",
+        "student / nxënës",
+        "mësues / mësuese"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"polite\" në shqip do të thotë \"i sjellshëm\". Shembull: \"He is always very polite.\""
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "ready",
+      "options": [
+        "welcome",
+        "student",
+        "ready",
+        "teacher"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"ready\" (gati)."
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kjo është fletorja ime e re.\"",
+      "tokens": [
+        "This",
+        "is",
+        "my",
+        "new",
+        "notebook",
+        "are",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "This is my new notebook.",
+        "This is my new notebook"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"This is my new notebook.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Jam i lumtur që jam këtu.\"",
+      "acceptedEn": [
+        "I am happy to be here.",
+        "I am happy to be here"
+      ],
+      "hintSq": "Përdor fjalën \"happy\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"I am happy to be here.\"."
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"sorry\" në kontekstin e mësimit?",
+      "options": [
+        "më vjen keq / më fal",
+        "mirëseardhje",
+        "student / nxënës",
+        "mësues / mësuese"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"sorry\" në shqip do të thotë \"më vjen keq / më fal\". Shembull: \"Sorry, I am a bit late.\""
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "please",
+      "options": [
+        "welcome",
+        "student",
+        "please",
+        "teacher"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"please\" (ju lutem)."
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Sot është një ditë e bukur.\"",
+      "tokens": [
+        "Today",
+        "is",
+        "a",
+        "great",
+        "day",
+        "are",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "Today is a great day.",
+        "Today is a great day"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Today is a great day.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u01-hello-l03b-dialog-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ju lutem uluni këtu.\"",
+      "acceptedEn": [
+        "Please sit down here.",
+        "Please sit down here"
+      ],
+      "hintSq": "Përdor fjalën \"here\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Please sit down here.\"."
+    }
+  ]
+}

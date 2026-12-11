@@ -1,7 +1,7 @@
 {
   "id": "a1-u06-l03-phrases",
   "unitId": "a1-u06-daily-routine",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Fraza për ditën dhe zakonet",
   "estMinutes": 4,
@@ -181,6 +181,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u06-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"break\" në kontekstin e mësimit?",
+      "options": [
+        "pushim i shkurtër",
+        "zgjohem",
+        "ngrihem nga shtrati",
+        "dush"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"break\" në shqip do të thotë \"pushim i shkurtër\". Shembull: \"Let's take a ten-minute break.\""
+    },
+    {
+      "id": "a1-u06-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "exercise",
+      "options": [
+        "wake up",
+        "get up",
+        "exercise",
+        "shower"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"exercise\" (ushtrohem / bëj sport)."
+    },
+    {
+      "id": "a1-u06-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Pushoj për gjysmë ore.\"",
+      "tokens": [
+        "I",
+        "rest",
+        "for",
+        "half",
+        "an",
+        "hour",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "I rest for half an hour.",
+        "I rest for half an hour"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"I rest for half an hour.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u06-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Bëjmë pazar të premteve.\"",
+      "acceptedEn": [
+        "We shop for groceries on Friday.",
+        "We shop for groceries on Friday"
+      ],
+      "hintSq": "Përdor fjalën \"shop\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"We shop for groceries on Friday.\"."
+    },
+    {
+      "id": "a1-u06-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"prepare\" në kontekstin e mësimit?",
+      "options": [
+        "përgatis",
+        "zgjohem",
+        "ngrihem nga shtrati",
+        "dush"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"prepare\" në shqip do të thotë \"përgatis\". Shembull: \"He prepares lunch for tomorrow.\""
     }
   ]
 }

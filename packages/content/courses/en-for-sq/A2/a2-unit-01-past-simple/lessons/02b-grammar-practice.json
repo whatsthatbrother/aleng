@@ -1,0 +1,335 @@
+{
+  "id": "a2-u01-past-simple-l02b-grammar-practice",
+  "unitId": "a2-u01-past-simple",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Ngjarjet e shkuara (Past Simple)",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Ngjarjet e shkuara (Past Simple)",
+      "en": "Did + subject + base verb? | Subject + didn't + base verb",
+      "noteSq": "Pas 'did' ose 'didn't' folja kthehet gjithmonë në formën bazë (kurrë në të shkuarën: 'didn't go', jo 'didn't went')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "childhood",
+          "fëmijëri",
+          "I spent my childhood near the sea."
+        ],
+        [
+          "memory",
+          "kujtim",
+          "That summer is a happy memory."
+        ],
+        [
+          "diary",
+          "ditar",
+          "She wrote in her diary every night."
+        ],
+        [
+          "event",
+          "ngjarje",
+          "The festival was a big event."
+        ],
+        [
+          "accident",
+          "aksident / rastësi",
+          "Nobody was hurt in the accident."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "I spent my childhood near the sea.",
+          "sq": "Kalova fëmijërinë pranë detit.",
+          "tokens": [
+            "I",
+            "spent",
+            "my",
+            "childhood",
+            "near",
+            "the",
+            "sea"
+          ]
+        },
+        {
+          "en": "That summer is a happy memory.",
+          "sq": "Ajo verë është një kujtim i lumtur.",
+          "tokens": [
+            "That",
+            "summer",
+            "is",
+            "a",
+            "happy",
+            "memory"
+          ]
+        },
+        {
+          "en": "She wrote in her diary every night.",
+          "sq": "Ajo shkruante në ditar çdo natë.",
+          "tokens": [
+            "She",
+            "wrote",
+            "in",
+            "her",
+            "diary",
+            "every",
+            "night"
+          ]
+        },
+        {
+          "en": "The festival was a big event.",
+          "sq": "Festivali ishte një ngjarje e madhe.",
+          "tokens": [
+            "The",
+            "festival",
+            "was",
+            "a",
+            "big",
+            "event"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "Did you saw him yesterday? No, I didn't saw nothing.",
+      "right": "Did you see him yesterday? No, I didn't see anything.",
+      "whySq": "Shqipfolësit shpesh përdorin foljen në të shkuarën pas 'did/didn't' dhe bëjnë mohim të dyfishtë me 'nothing'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"mistake\" në kontekstin e mësimit?",
+      "options": [
+        "gabim",
+        "fëmijëri",
+        "kujtim",
+        "ditar"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"mistake\" në shqip do të thotë \"gabim\". Shembull: \"Everyone learns from a mistake.\""
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "decision",
+      "options": [
+        "childhood",
+        "memory",
+        "decision",
+        "diary"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"decision\" (vendim)."
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Na trego historinë e udhëtimit tënd.\"",
+      "tokens": [
+        "Tell",
+        "us",
+        "the",
+        "story",
+        "of",
+        "your",
+        "trip",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Tell us the story of your trip.",
+        "Tell us the story of your trip"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Tell us the story of your trip.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Fqinji ynë i vjetër u shpërngul në Durrës.\"",
+      "acceptedEn": [
+        "Our old neighbor moved to Durrës.",
+        "Our old neighbor moved to Durrës"
+      ],
+      "hintSq": "Përdor fjalën \"neighbor\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Our old neighbor moved to Durrës.\"."
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"graduate\" në kontekstin e mësimit?",
+      "options": [
+        "diplomohem",
+        "fëmijëri",
+        "kujtim",
+        "ditar"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"graduate\" në shqip do të thotë \"diplomohem\". Shembull: \"She graduated from university in 2022.\""
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "move",
+      "options": [
+        "childhood",
+        "memory",
+        "move",
+        "diary"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"move\" (shpërngulem)."
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Zbuluam një kafene të qetë.\"",
+      "tokens": [
+        "We",
+        "discovered",
+        "a",
+        "quiet",
+        "café",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "We discovered a quiet café.",
+        "We discovered a quiet café"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"We discovered a quiet café.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Harrova çadrën në autobus.\"",
+      "acceptedEn": [
+        "I forgot my umbrella on the bus.",
+        "I forgot my umbrella on the bus"
+      ],
+      "hintSq": "Përdor fjalën \"forgot\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"I forgot my umbrella on the bus.\"."
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"remember\" në kontekstin e mësimit?",
+      "options": [
+        "mbaj mend",
+        "fëmijëri",
+        "kujtim",
+        "ditar"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"remember\" në shqip do të thotë \"mbaj mend\". Shembull: \"Do you remember our first lesson?\""
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "happen",
+      "options": [
+        "childhood",
+        "memory",
+        "happen",
+        "diary"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"happen\" (ndodh)."
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Vura re se kisha marrë çelësin e gabuar.\"",
+      "tokens": [
+        "I",
+        "realized",
+        "I",
+        "took",
+        "the",
+        "wrong",
+        "key",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "I realized I took the wrong key.",
+        "I realized I took the wrong key"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"I realized I took the wrong key.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u01-past-simple-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"A e vure re tabelën e re?\"",
+      "acceptedEn": [
+        "Did you notice the new sign?",
+        "Did you notice the new sign"
+      ],
+      "hintSq": "Përdor fjalën \"notice\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Did you notice the new sign?\"."
+    }
+  ]
+}

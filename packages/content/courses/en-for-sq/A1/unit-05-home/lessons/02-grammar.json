@@ -1,7 +1,7 @@
 {
   "id": "a1-u05-l02-grammar",
   "unitId": "a1-u05-home",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "There is / There are dhe vendndodhja",
   "estMinutes": 5,
@@ -241,6 +241,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u05-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"room\" në kontekstin e mësimit?",
+      "options": [
+        "dhomë",
+        "kuzhinë",
+        "dhomë gjumi",
+        "banjo"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"room\" në shqip do të thotë \"dhomë\". Shembull: \"This room is bright and clean.\""
+    },
+    {
+      "id": "a1-u05-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "kitchen",
+      "options": [
+        "room",
+        "bedroom",
+        "kitchen",
+        "bathroom"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"kitchen\" (kuzhinë)."
+    },
+    {
+      "id": "a1-u05-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Dhoma ime e gjumit ka një ballkon të vogël.\"",
+      "tokens": [
+        "My",
+        "bedroom",
+        "has",
+        "a",
+        "small",
+        "balcony",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "My bedroom has a small balcony.",
+        "My bedroom has a small balcony"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"My bedroom has a small balcony.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u05-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Banjoja është në të majtë.\"",
+      "acceptedEn": [
+        "The bathroom is on the left.",
+        "The bathroom is on the left"
+      ],
+      "hintSq": "Përdor fjalën \"bathroom\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The bathroom is on the left.\"."
+    },
+    {
+      "id": "a1-u05-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"living room\" në kontekstin e mësimit?",
+      "options": [
+        "dhomë ndenjeje",
+        "dhomë",
+        "kuzhinë",
+        "dhomë gjumi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"living room\" në shqip do të thotë \"dhomë ndenjeje\". Shembull: \"We watch films in the living room.\""
     }
   ]
 }

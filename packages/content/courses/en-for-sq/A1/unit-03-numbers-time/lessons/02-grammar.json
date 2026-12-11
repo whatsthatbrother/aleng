@@ -1,7 +1,7 @@
 {
   "id": "a1-u03-l02-grammar",
   "unitId": "a1-u03-numbers-time",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Parafjalët at / on / in dhe ora me 'It is'",
   "estMinutes": 5,
@@ -243,6 +243,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u03-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"minute\" në kontekstin e mësimit?",
+      "options": [
+        "minutë",
+        "sekondë",
+        "gjysmë",
+        "çerek"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"minute\" në shqip do të thotë \"minutë\". Shembull: \"Wait five minutes, please.\""
+    },
+    {
+      "id": "a1-u03-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "second",
+      "options": [
+        "minute",
+        "half",
+        "second",
+        "quarter"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"second\" (sekondë)."
+    },
+    {
+      "id": "a1-u03-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shtatë e gjysmë është 7:30.\"",
+      "tokens": [
+        "Half",
+        "past",
+        "seven",
+        "is",
+        "7:30",
+        "are",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "Half past seven is 7:30.",
+        "Half past seven is 7:30"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Half past seven is 7:30.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u03-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ora është nëntë e një çerek.\"",
+      "acceptedEn": [
+        "It is a quarter past nine.",
+        "It is a quarter past nine"
+      ],
+      "hintSq": "Përdor fjalën \"quarter\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"It is a quarter past nine.\"."
+    },
+    {
+      "id": "a1-u03-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"morning\" në kontekstin e mësimit?",
+      "options": [
+        "mëngjes",
+        "minutë",
+        "sekondë",
+        "gjysmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"morning\" në shqip do të thotë \"mëngjes\". Shembull: \"I drink water every morning.\""
     }
   ]
 }

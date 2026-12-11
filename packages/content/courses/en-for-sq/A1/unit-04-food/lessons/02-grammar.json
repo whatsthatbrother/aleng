@@ -1,7 +1,7 @@
 {
   "id": "a1-u04-l02-grammar",
   "unitId": "a1-u04-food",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Nyjat a / an dhe emrat e panumërueshëm",
   "estMinutes": 5,
@@ -249,6 +249,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u04-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"bread\" në kontekstin e mësimit?",
+      "options": [
+        "bukë",
+        "djathë",
+        "vezë",
+        "gjalpë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"bread\" në shqip do të thotë \"bukë\". Shembull: \"We buy fresh bread every morning.\""
+    },
+    {
+      "id": "a1-u04-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "cheese",
+      "options": [
+        "bread",
+        "egg",
+        "cheese",
+        "butter"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"cheese\" (djathë)."
+    },
+    {
+      "id": "a1-u04-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ha dy vezë për mëngjes.\"",
+      "tokens": [
+        "I",
+        "eat",
+        "two",
+        "eggs",
+        "for",
+        "breakfast",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "I eat two eggs for breakfast.",
+        "I eat two eggs for breakfast"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"I eat two eggs for breakfast.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u04-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Më jep gjalpin, të lutem.\"",
+      "acceptedEn": [
+        "Pass me the butter, please.",
+        "Pass me the butter, please"
+      ],
+      "hintSq": "Përdor fjalën \"butter\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Pass me the butter, please.\"."
+    },
+    {
+      "id": "a1-u04-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"milk\" në kontekstin e mësimit?",
+      "options": [
+        "qumësht",
+        "bukë",
+        "djathë",
+        "vezë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"milk\" në shqip do të thotë \"qumësht\". Shembull: \"Do you want milk in your coffee?\""
     }
   ]
 }

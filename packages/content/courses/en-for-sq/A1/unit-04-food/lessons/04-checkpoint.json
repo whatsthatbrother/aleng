@@ -1,7 +1,7 @@
 {
   "id": "a1-u04-l04-checkpoint",
   "unitId": "a1-u04-food",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Ushqimi dhe kafeneja",
   "estMinutes": 5,
@@ -130,6 +130,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u04-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"milk\" në kontekstin e mësimit?",
+      "options": [
+        "qumësht",
+        "bukë",
+        "djathë",
+        "vezë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"milk\" në shqip do të thotë \"qumësht\". Shembull: \"Do you want milk in your coffee?\""
+    },
+    {
+      "id": "a1-u04-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "sugar",
+      "options": [
+        "bread",
+        "cheese",
+        "sugar",
+        "egg"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"sugar\" (sheqer)."
+    },
+    {
+      "id": "a1-u04-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Supa ka nevojë për pak kripë.\"",
+      "tokens": [
+        "The",
+        "soup",
+        "needs",
+        "a",
+        "little",
+        "salt",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The soup needs a little salt.",
+        "The soup needs a little salt"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The soup needs a little salt.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u04-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Një filxhan çaj i ngrohtë bën mirë.\"",
+      "acceptedEn": [
+        "A cup of hot tea feels great.",
+        "A cup of hot tea feels great"
+      ],
+      "hintSq": "Përdor fjalën \"tea\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"A cup of hot tea feels great.\"."
+    },
+    {
+      "id": "a1-u04-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"juice\" në kontekstin e mësimit?",
+      "options": [
+        "lëng frutash",
+        "bukë",
+        "djathë",
+        "vezë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"juice\" në shqip do të thotë \"lëng frutash\". Shembull: \"Fresh orange juice is sweet.\""
     }
   ]
 }

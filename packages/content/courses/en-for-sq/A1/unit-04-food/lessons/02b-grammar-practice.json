@@ -1,0 +1,330 @@
+{
+  "id": "a1-u04-food-l02b-grammar-practice",
+  "unitId": "a1-u04-food",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Ushqimi dhe kafeneja",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Ushqimi dhe kafeneja",
+      "en": "Countable (an apple, two eggs) vs Uncountable (some water, some bread)",
+      "noteSq": "Emrat e panumërueshëm (water, bread, coffee, cheese) nuk marrin 'a/an' dhe as shumës me '-s'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "bread",
+          "bukë",
+          "We buy fresh bread every morning."
+        ],
+        [
+          "cheese",
+          "djathë",
+          "White cheese is very popular here."
+        ],
+        [
+          "egg",
+          "vezë",
+          "I eat two eggs for breakfast."
+        ],
+        [
+          "butter",
+          "gjalpë",
+          "Pass me the butter, please."
+        ],
+        [
+          "milk",
+          "qumësht",
+          "Do you want milk in your coffee?"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "We buy fresh bread every morning.",
+          "sq": "Blejmë bukë të freskët çdo mëngjes.",
+          "tokens": [
+            "We",
+            "buy",
+            "fresh",
+            "bread",
+            "every",
+            "morning"
+          ]
+        },
+        {
+          "en": "White cheese is very popular here.",
+          "sq": "Djathi i bardhë është shumë popullor këtu.",
+          "tokens": [
+            "White",
+            "cheese",
+            "is",
+            "very",
+            "popular",
+            "here"
+          ]
+        },
+        {
+          "en": "I eat two eggs for breakfast.",
+          "sq": "Ha dy vezë për mëngjes.",
+          "tokens": [
+            "I",
+            "eat",
+            "two",
+            "eggs",
+            "for",
+            "breakfast"
+          ]
+        },
+        {
+          "en": "Pass me the butter, please.",
+          "sq": "Më jep gjalpin, të lutem.",
+          "tokens": [
+            "Pass",
+            "me",
+            "the",
+            "butter",
+            "please"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "I want a water and two breads, please.",
+      "right": "I would like some water and two slices of bread, please.",
+      "whySq": "Në shqipe themi 'një ujë' ose 'dy bukë', por anglishtja kërkon 'some water' ose njësi matëse ('a bottle of water')."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"salt\" në kontekstin e mësimit?",
+      "options": [
+        "kripë",
+        "bukë",
+        "djathë",
+        "vezë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"salt\" në shqip do të thotë \"kripë\". Shembull: \"The soup needs a little salt.\""
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "tea",
+      "options": [
+        "bread",
+        "cheese",
+        "tea",
+        "egg"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"tea\" (çaj)."
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Lëngu i freskët i portokallit është i ëmbël.\"",
+      "tokens": [
+        "Fresh",
+        "orange",
+        "juice",
+        "is",
+        "sweet",
+        "are",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "Fresh orange juice is sweet.",
+        "Fresh orange juice is sweet"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Fresh orange juice is sweet.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Kjo supë me perime është e ngrohtë.\"",
+      "acceptedEn": [
+        "This vegetable soup is warm.",
+        "This vegetable soup is warm"
+      ],
+      "hintSq": "Përdor fjalën \"soup\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"This vegetable soup is warm.\"."
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"salad\" në kontekstin e mësimit?",
+      "options": [
+        "sallatë",
+        "bukë",
+        "djathë",
+        "vezë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"salad\" në shqip do të thotë \"sallatë\". Shembull: \"I would like a Greek salad.\""
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "chicken",
+      "options": [
+        "bread",
+        "cheese",
+        "chicken",
+        "egg"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"chicken\" (mish pule)."
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Hamë peshk të freskët pranë detit.\"",
+      "tokens": [
+        "We",
+        "eat",
+        "fresh",
+        "fish",
+        "near",
+        "the",
+        "sea",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "We eat fresh fish near the sea.",
+        "We eat fresh fish near the sea"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"We eat fresh fish near the sea.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"A ka mish kjo pjatë?\"",
+      "acceptedEn": [
+        "Does this dish have meat?",
+        "Does this dish have meat"
+      ],
+      "hintSq": "Përdor fjalën \"meat\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Does this dish have meat?\"."
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"rice\" në kontekstin e mësimit?",
+      "options": [
+        "oriz",
+        "bukë",
+        "djathë",
+        "vezë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"rice\" në shqip do të thotë \"oriz\". Shembull: \"Add some rice on the side.\""
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "pasta",
+      "options": [
+        "bread",
+        "cheese",
+        "pasta",
+        "egg"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"pasta\" (makarona)."
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ha fruta të freskëta çdo ditë.\"",
+      "tokens": [
+        "Eat",
+        "fresh",
+        "fruit",
+        "every",
+        "day",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Eat fresh fruit every day.",
+        "Eat fresh fruit every day"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Eat fresh fruit every day.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u04-food-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Një mollë në ditë të mban të shëndetshëm.\"",
+      "acceptedEn": [
+        "An apple a day keeps you healthy.",
+        "An apple a day keeps you healthy"
+      ],
+      "hintSq": "Përdor fjalën \"apple\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"An apple a day keeps you healthy.\"."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "id": "a1-u12-travel-l02b-grammar-practice",
+  "unitId": "a1-u12-travel",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Udhëtimet dhe aeroporti",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Udhëtimet dhe aeroporti",
+      "en": "Past Simple regular (-ed) & irregular (went, saw, took) + tell vs say",
+      "noteSq": "'Tell' merr person pas vetes ('tell me'), ndërsa 'say' përdoret pa person ose me 'to' ('say to me')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "travel",
+          "udhëtoj",
+          "I love to travel by train."
+        ],
+        [
+          "trip",
+          "udhëtim i shkurtër",
+          "Our weekend trip was wonderful."
+        ],
+        [
+          "journey",
+          "udhëtim (rrugëtim)",
+          "The train journey took three hours."
+        ],
+        [
+          "airport",
+          "aeroport",
+          "Arrive at the airport two hours early."
+        ],
+        [
+          "flight",
+          "fluturim",
+          "My flight leaves at ten a.m."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "I love to travel by train.",
+          "sq": "Më pëlqen të udhëtoj me tren.",
+          "tokens": [
+            "I",
+            "love",
+            "to",
+            "travel",
+            "by",
+            "train"
+          ]
+        },
+        {
+          "en": "Our weekend trip was wonderful.",
+          "sq": "Udhëtimi ynë i fundjavës ishte i mrekullueshëm.",
+          "tokens": [
+            "Our",
+            "weekend",
+            "trip",
+            "was",
+            "wonderful"
+          ]
+        },
+        {
+          "en": "The train journey took three hours.",
+          "sq": "Udhëtimi me tren zgjati tre orë.",
+          "tokens": [
+            "The",
+            "train",
+            "journey",
+            "took",
+            "three",
+            "hours"
+          ]
+        },
+        {
+          "en": "Arrive at the airport two hours early.",
+          "sq": "Mbërrij në aeroport dy orë më herët.",
+          "tokens": [
+            "Arrive",
+            "at",
+            "the",
+            "airport",
+            "two",
+            "hours",
+            "early"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "He say me that the flight went late.",
+      "right": "He told me that the flight was late.",
+      "whySq": "Shqipja përdor 'më tha' për të dyja, por anglishtja dallon rreptësisht 'tell me' nga 'say'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"train\" në kontekstin e mësimit?",
+      "options": [
+        "tren",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"train\" në shqip do të thotë \"tren\". Shembull: \"The morning train is very fast.\""
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "bus",
+      "options": [
+        "travel",
+        "trip",
+        "bus",
+        "journey"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"bus\" (autobus)."
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Le të thërrasim një taksi për te stacioni.\"",
+      "tokens": [
+        "Let's",
+        "call",
+        "a",
+        "taxi",
+        "to",
+        "the",
+        "station",
+        "is",
+        "are",
+        "do"
+      ],
+      "acceptedEn": [
+        "Let's call a taxi to the station.",
+        "Let's call a taxi to the station"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Let's call a taxi to the station.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Trageti kalon detin natën.\"",
+      "acceptedEn": [
+        "The ferry crosses the sea at night.",
+        "The ferry crosses the sea at night"
+      ],
+      "hintSq": "Përdor fjalën \"ferry\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The ferry crosses the sea at night.\"."
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"passport\" në kontekstin e mësimit?",
+      "options": [
+        "pasaportë",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"passport\" në shqip do të thotë \"pasaportë\". Shembull: \"Keep your passport in a safe pocket.\""
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "visa",
+      "options": [
+        "travel",
+        "trip",
+        "visa",
+        "journey"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"visa\" (vizë)."
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Trego kartën e imbarkimit te porta.\"",
+      "tokens": [
+        "Show",
+        "your",
+        "boarding",
+        "pass",
+        "at",
+        "the",
+        "gate",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Show your boarding pass at the gate.",
+        "Show your boarding pass at the gate"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Show your boarding pass at the gate.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Fluturimi ynë hipën te porta B4.\"",
+      "acceptedEn": [
+        "Our flight boards at gate B4.",
+        "Our flight boards at gate B4"
+      ],
+      "hintSq": "Përdor fjalën \"gate\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Our flight boards at gate B4.\"."
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"seat\" në kontekstin e mësimit?",
+      "options": [
+        "vend / ndenjëse",
+        "udhëtoj",
+        "udhëtim i shkurtër",
+        "udhëtim (rrugëtim)"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"seat\" në shqip do të thotë \"vend / ndenjëse\". Shembull: \"I prefer a window seat.\""
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "aisle",
+      "options": [
+        "travel",
+        "trip",
+        "aisle",
+        "journey"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"aisle\" (korridor (avioni/treni))."
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Paketo një valixhe të lehtë për dy ditë.\"",
+      "tokens": [
+        "Pack",
+        "a",
+        "light",
+        "suitcase",
+        "for",
+        "two",
+        "days",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Pack a light suitcase for two days.",
+        "Pack a light suitcase for two days"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Pack a light suitcase for two days.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u12-travel-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Çanta ime e shpinës futet poshtë ndenjëses.\"",
+      "acceptedEn": [
+        "My backpack fits under the seat.",
+        "My backpack fits under the seat"
+      ],
+      "hintSq": "Përdor fjalën \"backpack\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"My backpack fits under the seat.\"."
+    }
+  ]
+}

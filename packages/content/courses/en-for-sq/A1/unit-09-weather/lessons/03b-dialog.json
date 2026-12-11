@@ -1,0 +1,224 @@
+{
+  "id": "a1-u09-weather-l03b-dialog",
+  "unitId": "a1-u09-weather",
+  "order": 6,
+  "type": "listening",
+  "titleSq": "Dialog në kontekst: Koha dhe stinët",
+  "estMinutes": 4,
+  "xp": 15,
+  "refId": "a1-dial-03-bus-directions",
+  "exercises": [
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"rainy\" në kontekstin e mësimit?",
+      "options": [
+        "me shi",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"rainy\" në shqip do të thotë \"me shi\". Shembull: \"Take an umbrella on rainy days.\""
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "windy",
+      "options": [
+        "weather",
+        "sun",
+        "windy",
+        "rain"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"windy\" (me erë)."
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Mëngjesi nisi me re.\"",
+      "tokens": [
+        "The",
+        "morning",
+        "started",
+        "cloudy",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The morning started cloudy.",
+        "The morning started cloudy"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The morning started cloudy.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Rruga malore është me mjegull.\"",
+      "acceptedEn": [
+        "The mountain road is foggy.",
+        "The mountain road is foggy"
+      ],
+      "hintSq": "Përdor fjalën \"foggy\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The mountain road is foggy.\"."
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"hot\" në kontekstin e mësimit?",
+      "options": [
+        "i nxehtë",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"hot\" në shqip do të thotë \"i nxehtë\". Shembull: \"Drink plenty of water when hot.\""
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "warm",
+      "options": [
+        "weather",
+        "sun",
+        "warm",
+        "rain"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"warm\" (i ngrohtë)."
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Mëngjeset e vjeshtës janë të freskëta.\"",
+      "tokens": [
+        "Autumn",
+        "mornings",
+        "feel",
+        "cool",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Autumn mornings feel cool.",
+        "Autumn mornings feel cool"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Autumn mornings feel cool.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Mbaj doreza në mot të ftohtë.\"",
+      "acceptedEn": [
+        "Wear gloves in cold weather.",
+        "Wear gloves in cold weather"
+      ],
+      "hintSq": "Përdor fjalën \"cold\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Wear gloves in cold weather.\"."
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"freezing\" në kontekstin e mësimit?",
+      "options": [
+        "acar / ngricë",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"freezing\" në shqip do të thotë \"acar / ngricë\". Shembull: \"It is freezing outside tonight.\""
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "dry",
+      "options": [
+        "weather",
+        "sun",
+        "dry",
+        "rain"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"dry\" (i thatë)."
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Rruga është e lagur pas shiut.\"",
+      "tokens": [
+        "The",
+        "street",
+        "is",
+        "wet",
+        "after",
+        "rain",
+        "are",
+        "to",
+        "a"
+      ],
+      "acceptedEn": [
+        "The street is wet after rain.",
+        "The street is wet after rain"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The street is wet after rain.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-weather-l03b-dialog-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Mos harro çadrën tënde.\"",
+      "acceptedEn": [
+        "Don't forget your umbrella.",
+        "Don't forget your umbrella"
+      ],
+      "hintSq": "Përdor fjalën \"umbrella\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Don't forget your umbrella.\"."
+    }
+  ]
+}

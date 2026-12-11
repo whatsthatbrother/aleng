@@ -1,7 +1,7 @@
 {
   "id": "a1-u11-l02-grammar",
   "unitId": "a1-u11-hobbies",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Like/love + -ing dhe rendi i 'always / never'",
   "estMinutes": 5,
@@ -240,6 +240,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u11-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"hobby\" në kontekstin e mësimit?",
+      "options": [
+        "hobi",
+        "muzikë",
+        "këngë",
+        "kitarrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"hobby\" në shqip do të thotë \"hobi\". Shembull: \"Photography is my favorite hobby.\""
+    },
+    {
+      "id": "a1-u11-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "music",
+      "options": [
+        "hobby",
+        "song",
+        "music",
+        "guitar"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"music\" (muzikë)."
+    },
+    {
+      "id": "a1-u11-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kjo është një këngë e gëzueshme angleze.\"",
+      "tokens": [
+        "That",
+        "is",
+        "a",
+        "cheerful",
+        "English",
+        "song",
+        "are",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "That is a cheerful English song.",
+        "That is a cheerful English song"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"That is a cheerful English song.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u11-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ai luan në kitarë në festa.\"",
+      "acceptedEn": [
+        "He plays the guitar at parties.",
+        "He plays the guitar at parties"
+      ],
+      "hintSq": "Përdor fjalën \"guitar\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"He plays the guitar at parties.\"."
+    },
+    {
+      "id": "a1-u11-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"piano\" në kontekstin e mësimit?",
+      "options": [
+        "piano",
+        "hobi",
+        "muzikë",
+        "këngë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"piano\" në shqip do të thotë \"piano\". Shembull: \"She practices piano every afternoon.\""
     }
   ]
 }

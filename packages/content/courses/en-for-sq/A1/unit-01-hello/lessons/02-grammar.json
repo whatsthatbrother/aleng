@@ -16,12 +16,37 @@
     {
       "kind": "table",
       "titleSq": "Zgjedhimi i plotë i foljes 'to be'",
-      "headers": ["Përemri", "Forma e plotë", "Forma e shkurtër", "Shembull"],
+      "headers": [
+        "Përemri",
+        "Forma e plotë",
+        "Forma e shkurtër",
+        "Shembull"
+      ],
       "rows": [
-        ["I", "I am", "I'm", "I'm a student."],
-        ["you", "you are", "you're", "You're my friend."],
-        ["he / she / it", "he is / she is / it is", "he's / she's / it's", "It's a new phone."],
-        ["we / they", "we are / they are", "we're / they're", "We're from Kosovo."]
+        [
+          "I",
+          "I am",
+          "I'm",
+          "I'm a student."
+        ],
+        [
+          "you",
+          "you are",
+          "you're",
+          "You're my friend."
+        ],
+        [
+          "he / she / it",
+          "he is / she is / it is",
+          "he's / she's / it's",
+          "It's a new phone."
+        ],
+        [
+          "we / they",
+          "we are / they are",
+          "we're / they're",
+          "We're from Kosovo."
+        ]
       ]
     },
     {
@@ -31,12 +56,27 @@
         {
           "en": "I am a teacher from Tirana.",
           "sq": "Unë jam mësues nga Tirana.",
-          "tokens": ["I", "am", "a", "teacher", "from", "Tirana"]
+          "tokens": [
+            "I",
+            "am",
+            "a",
+            "teacher",
+            "from",
+            "Tirana"
+          ]
         },
         {
           "en": "The coffee is hot. It is great.",
           "sq": "Kafeja është e nxehtë. Është e shkëlqyer.",
-          "tokens": ["The", "coffee", "is", "hot", "It", "is", "great"]
+          "tokens": [
+            "The",
+            "coffee",
+            "is",
+            "hot",
+            "It",
+            "is",
+            "great"
+          ]
         }
       ]
     },
@@ -89,15 +129,25 @@
       ],
       "correctIndex": 2,
       "explanationSq": "Duhet edhe përemri 'I', edhe forma e saktë 'am', edhe nyja 'a' para profesionit 'doctor'.",
-      "errorTags": ["ALB_SUBJECT_DROP", "ALB_ARTICLE_OMISSION"]
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_ARTICLE_OMISSION"
+      ]
     },
     {
       "id": "a1-u01-l02-ex02",
       "kind": "fill_blank",
       "promptSq": "Zgjidh formën e saktë të foljes 'to be':",
       "sentenceWithBlank": "She ___ from Tirana.",
-      "accepted": ["is", "'s"],
-      "options": ["am", "is", "are"],
+      "accepted": [
+        "is",
+        "'s"
+      ],
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
       "explanationSq": "Me 'he', 'she' dhe 'it' përdorim gjithmonë 'is'.",
       "errorTags": []
     },
@@ -105,38 +155,74 @@
       "id": "a1-u01-l02-ex03",
       "kind": "reorder_sentence",
       "promptSq": "Rendit fjalët për të thënë: 'Ti je shoku im.'",
-      "tokens": ["friend", "You", "my", "are"],
-      "acceptedEn": ["You are my friend", "You are my friend."],
+      "tokens": [
+        "friend",
+        "You",
+        "my",
+        "are"
+      ],
+      "acceptedEn": [
+        "You are my friend",
+        "You are my friend."
+      ],
       "explanationSq": "Rendi në anglisht është i ngurtë: Kryefjala (You) + Folja (are) + Pjesa tjetër (my friend).",
-      "errorTags": ["ALB_WORD_ORDER"]
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
     },
     {
       "id": "a1-u01-l02-ex04",
       "kind": "translate_sq_en",
       "promptSq": "Jam nga Prishtina.",
-      "acceptedEn": ["I am from Prishtina", "I'm from Prishtina", "I am from Pristina", "I'm from Pristina"],
+      "acceptedEn": [
+        "I am from Prishtina",
+        "I'm from Prishtina",
+        "I am from Pristina",
+        "I'm from Pristina"
+      ],
       "hintSq": "Kujdes: mos e harro përemrin 'I'!",
       "explanationSq": "Edhe pse në shqip themi shkurt 'Jam nga...', në anglisht duhet patjetër 'I am' ose 'I'm'.",
-      "errorTags": ["ALB_SUBJECT_DROP"]
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
     },
     {
       "id": "a1-u01-l02-ex05",
       "kind": "multiple_choice",
       "promptSq": "Flet për kafen tënde ('coffee'). Cilin përemër përdor?",
       "promptEn": "The coffee is hot. ___ is good.",
-      "options": ["He", "She", "It", "They"],
+      "options": [
+        "He",
+        "She",
+        "It",
+        "They"
+      ],
       "correctIndex": 2,
       "explanationSq": "Në shqip 'kafeja' ka gjini femërore, por në anglisht sendet në njëjës marrin gjithmonë 'it'.",
-      "errorTags": ["ALB_GENDER_PRONOUN"]
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
     },
     {
       "id": "a1-u01-l02-ex06",
       "kind": "word_bank",
       "promptSq": "Përkthe: 'Unë jam student.'",
-      "tokens": ["I", "am", "a", "student", "is", "you"],
-      "acceptedEn": ["I am a student", "I am a student."],
+      "tokens": [
+        "I",
+        "am",
+        "a",
+        "student",
+        "is",
+        "you"
+      ],
+      "acceptedEn": [
+        "I am a student",
+        "I am a student."
+      ],
       "explanationSq": "Nyja 'a' vendoset para 'student' sepse është emër i numërueshëm në njëjës.",
-      "errorTags": ["ALB_ARTICLE_OMISSION"]
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
     },
     {
       "id": "a1-u01-l02-ex07",
@@ -158,20 +244,45 @@
       "kind": "fill_blank",
       "promptSq": "Plotëso nyjën e duhur para profesionit:",
       "sentenceWithBlank": "My brother is ___ engineer.",
-      "accepted": ["an"],
-      "options": ["a", "an", "the", "is"],
+      "accepted": [
+        "an"
+      ],
+      "options": [
+        "a",
+        "an",
+        "the",
+        "is"
+      ],
       "explanationSq": "Para fjalëve që fillojnë me tingull zanore (engineer) përdoret 'an', jo 'a'.",
-      "errorTags": ["ALB_ARTICLE_OMISSION"]
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
     },
     {
       "id": "a1-u01-l02-ex09",
       "kind": "match_pairs",
       "promptSq": "Lidh përemrin me formën e duhur të 'to be':",
       "pairs": [
-        { "id": "p1", "en": "I", "sq": "am" },
-        { "id": "p2", "en": "She", "sq": "is" },
-        { "id": "p3", "en": "We", "sq": "are" },
-        { "id": "p4", "en": "It", "sq": "is (për sende)" }
+        {
+          "id": "p1",
+          "en": "I",
+          "sq": "am"
+        },
+        {
+          "id": "p2",
+          "en": "She",
+          "sq": "is"
+        },
+        {
+          "id": "p3",
+          "en": "We",
+          "sq": "are"
+        },
+        {
+          "id": "p4",
+          "en": "It",
+          "sq": "is (për sende)"
+        }
       ],
       "explanationSq": "I am; he/she/it is; you/we/they are.",
       "errorTags": []
@@ -180,10 +291,48 @@
       "id": "a1-u01-l02-ex10",
       "kind": "translate_sq_en",
       "promptSq": "Ne jemi kolegë.",
-      "acceptedEn": ["We are colleagues", "We're colleagues"],
+      "acceptedEn": [
+        "We are colleagues",
+        "We're colleagues"
+      ],
       "hintSq": "Përdor 'We are' + 'colleagues' (në shumës s'ka 'a').",
       "explanationSq": "Në shumës ('colleagues') nuk vendoset nyja 'a/an'.",
-      "errorTags": ["ALB_SUBJECT_DROP"]
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l02-grammar-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"welcome\" në kontekstin e mësimit?",
+      "options": [
+        "mirëseardhje",
+        "student / nxënës",
+        "mësues / mësuese",
+        "mik / shok"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"welcome\" në shqip do të thotë \"mirëseardhje\". Shembull: \"Welcome to our English class.\""
+    },
+    {
+      "id": "a1-u01-l02-grammar-ex12",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "student",
+      "options": [
+        "welcome",
+        "teacher",
+        "student",
+        "friend"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"student\" (student / nxënës)."
     }
   ]
 }

@@ -1,0 +1,333 @@
+{
+  "id": "a1-u09-weather-l02b-grammar-practice",
+  "unitId": "a1-u09-weather",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Koha dhe stinët",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Koha dhe stinët",
+      "en": "It is + weather adjective (It is sunny) | It is raining (now)",
+      "noteSq": "Për motin përdoret gjithmonë kryefjala formale 'It' ('It is cold', 'It is raining'), kurrë pa kryefjalë."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "weather",
+          "mot",
+          "What is the weather like today?"
+        ],
+        [
+          "sun",
+          "diell",
+          "The sun shines brightly in July."
+        ],
+        [
+          "rain",
+          "shi",
+          "The rain stopped an hour ago."
+        ],
+        [
+          "snow",
+          "borë",
+          "Children love playing in the snow."
+        ],
+        [
+          "wind",
+          "erë",
+          "A strong wind blew all night."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "What is the weather like today?",
+          "sq": "Si është moti sot?",
+          "tokens": [
+            "What",
+            "is",
+            "the",
+            "weather",
+            "like",
+            "today"
+          ]
+        },
+        {
+          "en": "The sun shines brightly in July.",
+          "sq": "Dielli shkëlqen fort në korrik.",
+          "tokens": [
+            "The",
+            "sun",
+            "shines",
+            "brightly",
+            "in",
+            "July"
+          ]
+        },
+        {
+          "en": "The rain stopped an hour ago.",
+          "sq": "Shiu pushoi para një ore.",
+          "tokens": [
+            "The",
+            "rain",
+            "stopped",
+            "an",
+            "hour",
+            "ago"
+          ]
+        },
+        {
+          "en": "Children love playing in the snow.",
+          "sq": "Fëmijët e duan lojën në borë.",
+          "tokens": [
+            "Children",
+            "love",
+            "playing",
+            "in",
+            "the",
+            "snow"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "Today is very cold and rains outside.",
+      "right": "Today it is very cold and it is raining outside.",
+      "whySq": "Shqipja thotë 'Ftohtë është' ose 'Bie shi' pa përemër; anglishtja kërkon 'It is' para mbiemrit ose foljes."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"storm\" në kontekstin e mësimit?",
+      "options": [
+        "stuhi",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"storm\" në shqip do të thotë \"stuhi\". Shembull: \"Stay inside during the storm.\""
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "fog",
+      "options": [
+        "weather",
+        "sun",
+        "fog",
+        "rain"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"fog\" (mjegull)."
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Qielli është i kthjellët dhe blu.\"",
+      "tokens": [
+        "The",
+        "sky",
+        "is",
+        "clear",
+        "and",
+        "blue",
+        "are",
+        "to",
+        "a"
+      ],
+      "acceptedEn": [
+        "The sky is clear and blue.",
+        "The sky is clear and blue"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The sky is clear and blue.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Temperatura është njëzet gradë.\"",
+      "acceptedEn": [
+        "The temperature is twenty degrees.",
+        "The temperature is twenty degrees"
+      ],
+      "hintSq": "Përdor fjalën \"temperature\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The temperature is twenty degrees.\"."
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"degree\" në kontekstin e mësimit?",
+      "options": [
+        "gradë",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"degree\" në shqip do të thotë \"gradë\". Shembull: \"It is five degrees below zero.\""
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "spring",
+      "options": [
+        "weather",
+        "sun",
+        "spring",
+        "rain"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"spring\" (pranverë)."
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Notojmë në plazh në verë.\"",
+      "tokens": [
+        "We",
+        "swim",
+        "at",
+        "the",
+        "beach",
+        "in",
+        "summer",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "We swim at the beach in summer.",
+        "We swim at the beach in summer"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"We swim at the beach in summer.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Gjethet zverdhen në vjeshtë.\"",
+      "acceptedEn": [
+        "Leaves turn yellow in autumn.",
+        "Leaves turn yellow in autumn"
+      ],
+      "hintSq": "Përdor fjalën \"autumn\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Leaves turn yellow in autumn.\"."
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"winter\" në kontekstin e mësimit?",
+      "options": [
+        "dimër",
+        "mot",
+        "diell",
+        "shi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"winter\" në shqip do të thotë \"dimër\". Shembull: \"It snows in the mountains in winter.\""
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "sunny",
+      "options": [
+        "weather",
+        "sun",
+        "sunny",
+        "rain"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"sunny\" (me diell)."
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Merr çadër në ditët me shi.\"",
+      "tokens": [
+        "Take",
+        "an",
+        "umbrella",
+        "on",
+        "rainy",
+        "days",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Take an umbrella on rainy days.",
+        "Take an umbrella on rainy days"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Take an umbrella on rainy days.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u09-weather-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ka tepër erë për biçikletë.\"",
+      "acceptedEn": [
+        "It is too windy for cycling.",
+        "It is too windy for cycling"
+      ],
+      "hintSq": "Përdor fjalën \"windy\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"It is too windy for cycling.\"."
+    }
+  ]
+}

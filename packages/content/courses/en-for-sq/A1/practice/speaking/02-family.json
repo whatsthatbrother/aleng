@@ -1,0 +1,52 @@
+{
+  "id": "a1-speak-02-family",
+  "cefr": "A1",
+  "titleSq": "Bisedë: Familja dhe njerëzit",
+  "settingSq": "Praktiko një bisedë reale mbi \"Familja dhe njerëzit\".",
+  "aiPersonaName": "Maya",
+  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "xp": 25,
+  "goalsSq": [
+    "Përdor fjalorin e njësisë \"Familja dhe njerëzit\"",
+    "Përgjigju me fjali të plota në anglisht"
+  ],
+  "targetPhrases": [
+    "Their son is seven years old.",
+    "My daughter loves reading."
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-02-family-t1",
+      "aiTextEn": "Hi! Let's talk about family. How do you start?",
+      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
+      "goalSq": "Përdor fjalën \"son\"",
+      "hintEn": "Their son is seven years old.",
+      "acceptedKeywords": [
+        "son"
+      ],
+      "sampleReplyEn": "Their son is seven years old."
+    },
+    {
+      "id": "a1-speak-02-family-t2",
+      "aiTextEn": "Nice! Can you give one more example using \"daughter\"?",
+      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"daughter\"?",
+      "goalSq": "Përdor \"daughter\" në fjali",
+      "hintEn": "My daughter loves reading.",
+      "acceptedKeywords": [
+        "daughter"
+      ],
+      "sampleReplyEn": "My daughter loves reading."
+    },
+    {
+      "id": "a1-speak-02-family-t3",
+      "aiTextEn": "Great job! Wrap up with one final thought.",
+      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
+      "goalSq": "Përdor \"husband\"",
+      "hintEn": "Her husband works in IT.",
+      "acceptedKeywords": [
+        "husband"
+      ],
+      "sampleReplyEn": "Her husband works in IT."
+    }
+  ]
+}

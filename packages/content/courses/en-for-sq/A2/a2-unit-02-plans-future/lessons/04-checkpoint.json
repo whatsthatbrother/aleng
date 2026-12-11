@@ -1,7 +1,7 @@
 {
   "id": "a2-u02-l04-checkpoint",
   "unitId": "a2-u02-plans-future",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Planet dhe e ardhmja",
   "estMinutes": 5,
@@ -129,6 +129,94 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u02-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"agenda\" në kontekstin e mësimit?",
+      "options": [
+        "rend dite",
+        "plan",
+        "synim / qëllim",
+        "objektiv"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"agenda\" në shqip do të thotë \"rend dite\". Shembull: \"Check the meeting agenda first.\""
+    },
+    {
+      "id": "a2-u02-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "deadline",
+      "options": [
+        "plan",
+        "intention",
+        "deadline",
+        "goal"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"deadline\" (afat përfundimtar)."
+    },
+    {
+      "id": "a2-u02-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Mbaje premtimin ndaj ekipit.\"",
+      "tokens": [
+        "Keep",
+        "your",
+        "promise",
+        "to",
+        "the",
+        "team",
+        "is",
+        "are",
+        "a"
+      ],
+      "acceptedEn": [
+        "Keep your promise to the team.",
+        "Keep your promise to the team"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Keep your promise to the team.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u02-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Cili është parashikimi yt për ndeshjen?\"",
+      "acceptedEn": [
+        "What is your prediction for the match?",
+        "What is your prediction for the match"
+      ],
+      "hintSq": "Përdor fjalën \"prediction\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"What is your prediction for the match?\"."
+    },
+    {
+      "id": "a2-u02-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"arrangement\" në kontekstin e mësimit?",
+      "options": [
+        "marrëveshje / organizim",
+        "plan",
+        "synim / qëllim",
+        "objektiv"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"arrangement\" në shqip do të thotë \"marrëveshje / organizim\". Shembull: \"We made arrangements for the trip.\""
     }
   ]
 }

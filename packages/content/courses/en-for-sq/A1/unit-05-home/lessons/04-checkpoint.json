@@ -1,7 +1,7 @@
 {
   "id": "a1-u05-l04-checkpoint",
   "unitId": "a1-u05-home",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Shtëpia dhe dhomat",
   "estMinutes": 5,
@@ -124,6 +124,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u05-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"living room\" në kontekstin e mësimit?",
+      "options": [
+        "dhomë ndenjeje",
+        "dhomë",
+        "kuzhinë",
+        "dhomë gjumi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"living room\" në shqip do të thotë \"dhomë ndenjeje\". Shembull: \"We watch films in the living room.\""
+    },
+    {
+      "id": "a1-u05-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "balcony",
+      "options": [
+        "room",
+        "kitchen",
+        "balcony",
+        "bedroom"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"balcony\" (ballkon)."
+    },
+    {
+      "id": "a1-u05-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ka lule në kopsht.\"",
+      "tokens": [
+        "There",
+        "are",
+        "flowers",
+        "in",
+        "the",
+        "garden",
+        "is",
+        "to",
+        "a"
+      ],
+      "acceptedEn": [
+        "There are flowers in the garden.",
+        "There are flowers in the garden"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"There are flowers in the garden.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u05-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ju lutem mbyllni derën kryesore.\"",
+      "acceptedEn": [
+        "Please close the front door.",
+        "Please close the front door"
+      ],
+      "hintSq": "Përdor fjalën \"door\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Please close the front door.\"."
+    },
+    {
+      "id": "a1-u05-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"window\" në kontekstin e mësimit?",
+      "options": [
+        "dritare",
+        "dhomë",
+        "kuzhinë",
+        "dhomë gjumi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"window\" në shqip do të thotë \"dritare\". Shembull: \"Open the window for fresh air.\""
     }
   ]
 }

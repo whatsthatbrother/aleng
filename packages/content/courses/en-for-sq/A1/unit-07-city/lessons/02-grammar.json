@@ -1,7 +1,7 @@
 {
   "id": "a1-u07-l02-grammar",
   "unitId": "a1-u07-city",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Pyetjet me do/does dhe mohimi i dyfishtë",
   "estMinutes": 5,
@@ -246,6 +246,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u07-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"street\" në kontekstin e mësimit?",
+      "options": [
+        "rrugë",
+        "bulevard",
+        "shesh",
+        "qosh / cep rruge"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"street\" në shqip do të thotë \"rrugë\". Shembull: \"Cross the street at the lights.\""
+    },
+    {
+      "id": "a1-u07-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "avenue",
+      "options": [
+        "street",
+        "square",
+        "avenue",
+        "corner"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"avenue\" (bulevard)."
+    },
+    {
+      "id": "a1-u07-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Le të takohemi në sheshin e qytetit.\"",
+      "tokens": [
+        "Let's",
+        "meet",
+        "in",
+        "the",
+        "city",
+        "square",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Let's meet in the city square.",
+        "Let's meet in the city square"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Let's meet in the city square.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u07-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ka një furrë buke në cep.\"",
+      "acceptedEn": [
+        "There is a bakery on the corner.",
+        "There is a bakery on the corner"
+      ],
+      "hintSq": "Përdor fjalën \"corner\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"There is a bakery on the corner.\"."
+    },
+    {
+      "id": "a1-u07-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"bridge\" në kontekstin e mësimit?",
+      "options": [
+        "urë",
+        "rrugë",
+        "bulevard",
+        "shesh"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"bridge\" në shqip do të thotë \"urë\". Shembull: \"Walk across the stone bridge.\""
     }
   ]
 }

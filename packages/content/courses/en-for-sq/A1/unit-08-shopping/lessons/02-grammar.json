@@ -1,7 +1,7 @@
 {
   "id": "a1-u08-l02-grammar",
   "unitId": "a1-u08-shopping",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "How much / How many dhe rendi i mbiemrit",
   "estMinutes": 5,
@@ -238,6 +238,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u08-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"shop\" në kontekstin e mësimit?",
+      "options": [
+        "dyqan",
+        "treg",
+        "qendër tregtare",
+        "çmim"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"shop\" në shqip do të thotë \"dyqan\". Shembull: \"This clothes shop opens at nine.\""
+    },
+    {
+      "id": "a1-u08-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "market",
+      "options": [
+        "shop",
+        "mall",
+        "market",
+        "price"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"market\" (treg)."
+    },
+    {
+      "id": "a1-u08-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Qendra tregtare është plot sot.\"",
+      "tokens": [
+        "The",
+        "shopping",
+        "mall",
+        "is",
+        "busy",
+        "today",
+        "are",
+        "to",
+        "a"
+      ],
+      "acceptedEn": [
+        "The shopping mall is busy today.",
+        "The shopping mall is busy today"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The shopping mall is busy today.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u08-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Sa është çmimi i kësaj xhakete?\"",
+      "acceptedEn": [
+        "What is the price of this jacket?",
+        "What is the price of this jacket"
+      ],
+      "hintSq": "Përdor fjalën \"price\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"What is the price of this jacket?\"."
+    },
+    {
+      "id": "a1-u08-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"discount\" në kontekstin e mësimit?",
+      "options": [
+        "zbritje",
+        "dyqan",
+        "treg",
+        "qendër tregtare"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"discount\" në shqip do të thotë \"zbritje\". Shembull: \"There is a twenty percent discount.\""
     }
   ]
 }

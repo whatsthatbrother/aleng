@@ -1,7 +1,7 @@
 {
   "id": "a1-u05-l03-phrases",
   "unitId": "a1-u05-home",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Fraza në shtëpi dhe me mysafirë",
   "estMinutes": 4,
@@ -178,6 +178,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u05-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"stairs\" në kontekstin e mësimit?",
+      "options": [
+        "shkallë",
+        "dhomë",
+        "kuzhinë",
+        "dhomë gjumi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"stairs\" në shqip do të thotë \"shkallë\". Shembull: \"Walk carefully up the stairs.\""
+    },
+    {
+      "id": "a1-u05-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "elevator",
+      "options": [
+        "room",
+        "kitchen",
+        "elevator",
+        "bedroom"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"elevator\" (ashensor)."
+    },
+    {
+      "id": "a1-u05-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Krevati im është shumë i rehatshëm.\"",
+      "tokens": [
+        "My",
+        "bed",
+        "is",
+        "very",
+        "comfortable",
+        "are",
+        "to",
+        "the"
+      ],
+      "acceptedEn": [
+        "My bed is very comfortable.",
+        "My bed is very comfortable"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"My bed is very comfortable.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u05-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Vëri çelësat mbi tavolinë.\"",
+      "acceptedEn": [
+        "Put the keys on the table.",
+        "Put the keys on the table"
+      ],
+      "hintSq": "Përdor fjalën \"table\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Put the keys on the table.\"."
+    },
+    {
+      "id": "a1-u05-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"chair\" në kontekstin e mësimit?",
+      "options": [
+        "karrige",
+        "dhomë",
+        "kuzhinë",
+        "dhomë gjumi"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"chair\" në shqip do të thotë \"karrige\". Shembull: \"Pull up a chair and sit.\""
     }
   ]
 }

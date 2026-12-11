@@ -301,6 +301,7 @@ export const lessonSchema = z.object({
   titleSq: z.string().min(1),
   estMinutes: z.number().int().positive().default(4),
   xp: z.number().int().positive().default(15),
+  refId: z.string().min(1).optional(),
   learn: z.array(learnBlockSchema).optional(),
   vocabItems: z.array(vocabItemSchema).optional(),
   phrases: z.array(phraseSchema).optional(),

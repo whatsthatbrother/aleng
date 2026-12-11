@@ -1,7 +1,7 @@
 {
   "id": "a1-u02-l02-grammar",
   "unitId": "a1-u02-family",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Pronorët (my/his/her) dhe mosha me 'to be'",
   "estMinutes": 5,
@@ -247,6 +247,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u02-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"son\" në kontekstin e mësimit?",
+      "options": [
+        "bir / djalë",
+        "bijë / vajzë",
+        "bashkëshort / burrë",
+        "bashkëshorte / grua"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"son\" në shqip do të thotë \"bir / djalë\". Shembull: \"Their son is seven years old.\""
+    },
+    {
+      "id": "a1-u02-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "daughter",
+      "options": [
+        "son",
+        "husband",
+        "daughter",
+        "wife"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"daughter\" (bijë / vajzë)."
+    },
+    {
+      "id": "a1-u02-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Bashkëshorti i saj punon në IT.\"",
+      "tokens": [
+        "Her",
+        "husband",
+        "works",
+        "in",
+        "IT",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Her husband works in IT.",
+        "Her husband works in IT"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Her husband works in IT.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u02-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Bashkëshortja e tij është mjeke.\"",
+      "acceptedEn": [
+        "His wife is a doctor.",
+        "His wife is a doctor"
+      ],
+      "hintSq": "Përdor fjalën \"wife\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"His wife is a doctor.\"."
+    },
+    {
+      "id": "a1-u02-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"grandmother\" në kontekstin e mësimit?",
+      "options": [
+        "gjyshe",
+        "bir / djalë",
+        "bijë / vajzë",
+        "bashkëshort / burrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"grandmother\" në shqip do të thotë \"gjyshe\". Shembull: \"My grandmother bakes fresh bread.\""
     }
   ]
 }

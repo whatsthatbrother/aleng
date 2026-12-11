@@ -1,7 +1,7 @@
 {
   "id": "a1-u02-l04-checkpoint",
   "unitId": "a1-u02-family",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Familja dhe njerëzit",
   "estMinutes": 5,
@@ -124,6 +124,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u02-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"grandmother\" në kontekstin e mësimit?",
+      "options": [
+        "gjyshe",
+        "bir / djalë",
+        "bijë / vajzë",
+        "bashkëshort / burrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"grandmother\" në shqip do të thotë \"gjyshe\". Shembull: \"My grandmother bakes fresh bread.\""
+    },
+    {
+      "id": "a1-u02-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "grandfather",
+      "options": [
+        "son",
+        "daughter",
+        "grandfather",
+        "husband"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"grandfather\" (gjysh)."
+    },
+    {
+      "id": "a1-u02-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Xhaxhai im jeton në Korçë.\"",
+      "tokens": [
+        "My",
+        "uncle",
+        "lives",
+        "in",
+        "Korçë",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "My uncle lives in Korçë.",
+        "My uncle lives in Korçë"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"My uncle lives in Korçë.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u02-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Tezja ime na viziton të dielave.\"",
+      "acceptedEn": [
+        "My aunt visits us on Sundays.",
+        "My aunt visits us on Sundays"
+      ],
+      "hintSq": "Përdor fjalën \"aunt\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"My aunt visits us on Sundays.\"."
+    },
+    {
+      "id": "a1-u02-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"cousin\" në kontekstin e mësimit?",
+      "options": [
+        "kushëri / kushërirë",
+        "bir / djalë",
+        "bijë / vajzë",
+        "bashkëshort / burrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"cousin\" në shqip do të thotë \"kushëri / kushërirë\". Shembull: \"I have four cousins in Vlorë.\""
     }
   ]
 }

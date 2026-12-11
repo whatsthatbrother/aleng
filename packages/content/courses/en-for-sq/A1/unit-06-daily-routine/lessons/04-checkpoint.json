@@ -1,7 +1,7 @@
 {
   "id": "a1-u06-l04-checkpoint",
   "unitId": "a1-u06-daily-routine",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Rutina ditore",
   "estMinutes": 5,
@@ -132,6 +132,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u06-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"get dressed\" në kontekstin e mësimit?",
+      "options": [
+        "vishem",
+        "zgjohem",
+        "ngrihem nga shtrati",
+        "dush"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"get dressed\" në shqip do të thotë \"vishem\". Shembull: \"She gets dressed in ten minutes.\""
+    },
+    {
+      "id": "a1-u06-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "commute",
+      "options": [
+        "wake up",
+        "get up",
+        "commute",
+        "shower"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"commute\" (udhëtoj për në punë)."
+    },
+    {
+      "id": "a1-u06-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Eci njëzet minuta deri në punë.\"",
+      "tokens": [
+        "I",
+        "walk",
+        "twenty",
+        "minutes",
+        "to",
+        "work",
+        "is",
+        "are",
+        "the"
+      ],
+      "acceptedEn": [
+        "I walk twenty minutes to work.",
+        "I walk twenty minutes to work"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"I walk twenty minutes to work.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u06-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Babai im e nget makinën me kujdes.\"",
+      "acceptedEn": [
+        "My father drives carefully.",
+        "My father drives carefully"
+      ],
+      "hintSq": "Përdor fjalën \"drive\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"My father drives carefully.\"."
+    },
+    {
+      "id": "a1-u06-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"arrive\" në kontekstin e mësimit?",
+      "options": [
+        "mbërrij",
+        "zgjohem",
+        "ngrihem nga shtrati",
+        "dush"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"arrive\" në shqip do të thotë \"mbërrij\". Shembull: \"We arrive at the office at nine.\""
     }
   ]
 }

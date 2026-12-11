@@ -1,7 +1,7 @@
 {
   "id": "a1-u10-l04-checkpoint",
   "unitId": "a1-u10-work",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Puna dhe profesionet",
   "estMinutes": 5,
@@ -126,6 +126,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u10-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"manager\" në kontekstin e mësimit?",
+      "options": [
+        "menaxher",
+        "punë / vend pune",
+        "karrierë",
+        "zyrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"manager\" në shqip do të thotë \"menaxher\". Shembull: \"The manager leads morning meetings.\""
+    },
+    {
+      "id": "a1-u10-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "colleague",
+      "options": [
+        "job",
+        "career",
+        "colleague",
+        "office"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"colleague\" (koleg)."
+    },
+    {
+      "id": "a1-u10-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Mjeku kontrollon pacientët çdo ditë.\"",
+      "tokens": [
+        "The",
+        "doctor",
+        "checks",
+        "patients",
+        "daily",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The doctor checks patients daily.",
+        "The doctor checks patients daily"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The doctor checks patients daily.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u10-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Infermierja punon në klinikën e qytetit.\"",
+      "acceptedEn": [
+        "The nurse works at the city clinic.",
+        "The nurse works at the city clinic"
+      ],
+      "hintSq": "Përdor fjalën \"nurse\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The nurse works at the city clinic.\"."
+    },
+    {
+      "id": "a1-u10-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"dentist\" në kontekstin e mësimit?",
+      "options": [
+        "dentist",
+        "punë / vend pune",
+        "karrierë",
+        "zyrë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"dentist\" në shqip do të thotë \"dentist\". Shembull: \"Visit the dentist twice a year.\""
     }
   ]
 }

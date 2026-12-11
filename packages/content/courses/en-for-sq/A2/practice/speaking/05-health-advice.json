@@ -1,0 +1,52 @@
+{
+  "id": "a2-speak-05-health-advice",
+  "cefr": "A2",
+  "titleSq": "Bisedë: Shëndeti dhe këshillat",
+  "settingSq": "Praktiko një bisedë reale mbi \"Shëndeti dhe këshillat\".",
+  "aiPersonaName": "Maya",
+  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "xp": 25,
+  "goalsSq": [
+    "Përdor fjalorin e njësisë \"Shëndeti dhe këshillat\"",
+    "Përgjigju me fjali të plota në anglisht"
+  ],
+  "targetPhrases": [
+    "Good sleep protects your health.",
+    "Tell the doctor every symptom."
+  ],
+  "turns": [
+    {
+      "id": "a2-speak-05-health-advice-t1",
+      "aiTextEn": "Hi! Let's talk about health advice. How do you start?",
+      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
+      "goalSq": "Përdor fjalën \"health\"",
+      "hintEn": "Good sleep protects your health.",
+      "acceptedKeywords": [
+        "health"
+      ],
+      "sampleReplyEn": "Good sleep protects your health."
+    },
+    {
+      "id": "a2-speak-05-health-advice-t2",
+      "aiTextEn": "Nice! Can you give one more example using \"symptom\"?",
+      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"symptom\"?",
+      "goalSq": "Përdor \"symptom\" në fjali",
+      "hintEn": "Tell the doctor every symptom.",
+      "acceptedKeywords": [
+        "symptom"
+      ],
+      "sampleReplyEn": "Tell the doctor every symptom."
+    },
+    {
+      "id": "a2-speak-05-health-advice-t3",
+      "aiTextEn": "Great job! Wrap up with one final thought.",
+      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
+      "goalSq": "Përdor \"fever\"",
+      "hintEn": "He has a mild fever today.",
+      "acceptedKeywords": [
+        "fever"
+      ],
+      "sampleReplyEn": "He has a mild fever today."
+    }
+  ]
+}

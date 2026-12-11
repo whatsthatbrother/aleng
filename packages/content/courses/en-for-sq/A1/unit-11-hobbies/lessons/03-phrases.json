@@ -1,7 +1,7 @@
 {
   "id": "a1-u11-l03-phrases",
   "unitId": "a1-u11-hobbies",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
   "titleSq": "Ftesa dhe koha e lirë",
   "estMinutes": 4,
@@ -176,6 +176,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u11-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"swimming\" në kontekstin e mësimit?",
+      "options": [
+        "not",
+        "hobi",
+        "muzikë",
+        "këngë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"swimming\" në shqip do të thotë \"not\". Shembull: \"Swimming keeps your body strong.\""
+    },
+    {
+      "id": "a1-u11-l03-phrases-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "cycling",
+      "options": [
+        "hobby",
+        "music",
+        "cycling",
+        "song"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"cycling\" (çiklizëm)."
+    },
+    {
+      "id": "a1-u11-l03-phrases-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shkojmë për ecje në mal në Theth.\"",
+      "tokens": [
+        "We",
+        "go",
+        "hiking",
+        "in",
+        "Theth",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "We go hiking in Theth.",
+        "We go hiking in Theth"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"We go hiking in Theth.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u11-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Vrapimi i mëngjesit më jep energji.\"",
+      "acceptedEn": [
+        "Morning running gives me energy.",
+        "Morning running gives me energy"
+      ],
+      "hintSq": "Përdor fjalën \"running\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Morning running gives me energy.\"."
+    },
+    {
+      "id": "a1-u11-l03-phrases-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"chess\" në kontekstin e mësimit?",
+      "options": [
+        "shah",
+        "hobi",
+        "muzikë",
+        "këngë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"chess\" në shqip do të thotë \"shah\". Shembull: \"My grandfather taught me chess.\""
     }
   ]
 }

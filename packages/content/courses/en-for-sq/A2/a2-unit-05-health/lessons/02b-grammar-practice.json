@@ -1,0 +1,328 @@
+{
+  "id": "a2-u05-health-l02b-grammar-practice",
+  "unitId": "a2-u05-health",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Shëndeti dhe këshillat",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Shëndeti dhe këshillat",
+      "en": "should / shouldn't / must + base verb (NEVER 'must to' or 'should to')",
+      "noteSq": "Pas foljeve modale (should, must, can) nuk vendoset kurrë 'to' dhe nuk shtohet '-s'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "health",
+          "shëndet",
+          "Good sleep protects your health."
+        ],
+        [
+          "symptom",
+          "simptomë",
+          "Tell the doctor every symptom."
+        ],
+        [
+          "fever",
+          "temperaturë / ethe",
+          "He has a mild fever today."
+        ],
+        [
+          "cough",
+          "kollë",
+          "Drink warm tea for a cough."
+        ],
+        [
+          "headache",
+          "dhimbje koke",
+          "Fresh air helps my headache."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "Good sleep protects your health.",
+          "sq": "Gjumi i mirë mbron shëndetin tënd.",
+          "tokens": [
+            "Good",
+            "sleep",
+            "protects",
+            "your",
+            "health"
+          ]
+        },
+        {
+          "en": "Tell the doctor every symptom.",
+          "sq": "Tregoji mjekut çdo simptomë.",
+          "tokens": [
+            "Tell",
+            "the",
+            "doctor",
+            "every",
+            "symptom"
+          ]
+        },
+        {
+          "en": "He has a mild fever today.",
+          "sq": "Ai ka temperaturë të lehtë sot.",
+          "tokens": [
+            "He",
+            "has",
+            "a",
+            "mild",
+            "fever",
+            "today"
+          ]
+        },
+        {
+          "en": "Drink warm tea for a cough.",
+          "sq": "Pi çaj të ngrohtë për kollën.",
+          "tokens": [
+            "Drink",
+            "warm",
+            "tea",
+            "for",
+            "a",
+            "cough"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "You must to drink water and shoulds rest today.",
+      "right": "You must drink water and you should rest today.",
+      "whySq": "Ndikuar nga shqipja ('duhet të pish'), nxënësit vendosin 'to' pas 'must' ose 'should'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"toothache\" në kontekstin e mësimit?",
+      "options": [
+        "dhimbje dhëmbi",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"toothache\" në shqip do të thotë \"dhimbje dhëmbi\". Shembull: \"See a dentist for a toothache.\""
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "sore throat",
+      "options": [
+        "health",
+        "symptom",
+        "sore throat",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"sore throat\" (dhimbje fyti)."
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Më kapi një ftohje javën e kaluar.\"",
+      "tokens": [
+        "I",
+        "caught",
+        "a",
+        "cold",
+        "last",
+        "week",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "I caught a cold last week.",
+        "I caught a cold last week"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"I caught a cold last week.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Pusho në shtëpi nëse ke grip.\"",
+      "acceptedEn": [
+        "Rest at home if you have the flu.",
+        "Rest at home if you have the flu"
+      ],
+      "hintSq": "Përdor fjalën \"flu\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Rest at home if you have the flu.\"."
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"allergy\" në kontekstin e mësimit?",
+      "options": [
+        "alergji",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"allergy\" në shqip do të thotë \"alergji\". Shembull: \"Do you have any food allergy?\""
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "medicine",
+      "options": [
+        "health",
+        "symptom",
+        "medicine",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"medicine\" (ilaç)."
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Farmacia kërkon recetë mjekësore.\"",
+      "tokens": [
+        "The",
+        "pharmacy",
+        "needs",
+        "a",
+        "prescription",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The pharmacy needs a prescription.",
+        "The pharmacy needs a prescription"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The pharmacy needs a prescription.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Merr një kokërr me ujë.\"",
+      "acceptedEn": [
+        "Take one tablet with water.",
+        "Take one tablet with water"
+      ],
+      "hintSq": "Përdor fjalën \"tablet\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Take one tablet with water.\"."
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"bandage\" në kontekstin e mësimit?",
+      "options": [
+        "fashë",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"bandage\" në shqip do të thotë \"fashë\". Shembull: \"Put a clean bandage on the cut.\""
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "clinic",
+      "options": [
+        "health",
+        "symptom",
+        "clinic",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"clinic\" (klinikë)."
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Pacienti ndihet shumë më mirë.\"",
+      "tokens": [
+        "The",
+        "patient",
+        "feels",
+        "much",
+        "better",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "The patient feels much better.",
+        "The patient feels much better"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"The patient feels much better.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-health-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Rezervo një vizitë para mesditës.\"",
+      "acceptedEn": [
+        "Book an appointment before noon.",
+        "Book an appointment before noon"
+      ],
+      "hintSq": "Përdor fjalën \"appointment\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Book an appointment before noon.\"."
+    }
+  ]
+}

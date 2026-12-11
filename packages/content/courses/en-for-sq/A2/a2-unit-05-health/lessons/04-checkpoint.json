@@ -1,7 +1,7 @@
 {
   "id": "a2-u05-l04-checkpoint",
   "unitId": "a2-u05-health",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Shëndeti dhe këshillat",
   "estMinutes": 5,
@@ -130,6 +130,94 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u05-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"headache\" në kontekstin e mësimit?",
+      "options": [
+        "dhimbje koke",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"headache\" në shqip do të thotë \"dhimbje koke\". Shembull: \"Fresh air helps my headache.\""
+    },
+    {
+      "id": "a2-u05-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "stomachache",
+      "options": [
+        "health",
+        "symptom",
+        "stomachache",
+        "fever"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"stomachache\" (dhimbje stomaku)."
+    },
+    {
+      "id": "a2-u05-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Shko te dentisti për dhimbje dhëmbi.\"",
+      "tokens": [
+        "See",
+        "a",
+        "dentist",
+        "for",
+        "a",
+        "toothache",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "See a dentist for a toothache.",
+        "See a dentist for a toothache"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"See a dentist for a toothache.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u05-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Mjalti qetëson dhimbjen e fytit.\"",
+      "acceptedEn": [
+        "Honey soothes a sore throat.",
+        "Honey soothes a sore throat"
+      ],
+      "hintSq": "Përdor fjalën \"sore throat\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Honey soothes a sore throat.\"."
+    },
+    {
+      "id": "a2-u05-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"cold\" në kontekstin e mësimit?",
+      "options": [
+        "ftohje",
+        "shëndet",
+        "simptomë",
+        "temperaturë / ethe"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"cold\" në shqip do të thotë \"ftohje\". Shembull: \"I caught a cold last week.\""
     }
   ]
 }

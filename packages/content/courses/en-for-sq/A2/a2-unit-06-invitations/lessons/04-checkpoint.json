@@ -1,7 +1,7 @@
 {
   "id": "a2-u06-l04-checkpoint",
   "unitId": "a2-u06-invitations",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Ftesat, leja dhe mirësjellja",
   "estMinutes": 5,
@@ -132,6 +132,93 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u06-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"apology\" në kontekstin e mësimit?",
+      "options": [
+        "kërkim faljeje",
+        "ftesë",
+        "leje",
+        "nder / shërbim"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"apology\" në shqip do të thotë \"kërkim faljeje\". Shembull: \"Please accept my sincere apology.\""
+    },
+    {
+      "id": "a2-u06-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "celebration",
+      "options": [
+        "invitation",
+        "permission",
+        "celebration",
+        "favor"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"celebration\" (festë / kremtim)."
+    },
+    {
+      "id": "a2-u06-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Mikpritësi ynë përgatiti gatime tradicionale.\"",
+      "tokens": [
+        "Our",
+        "host",
+        "prepared",
+        "traditional",
+        "dishes",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Our host prepared traditional dishes.",
+        "Our host prepared traditional dishes"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Our host prepared traditional dishes.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u06-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Çdo i ftuar u ndie i mirëpritur.\"",
+      "acceptedEn": [
+        "Every guest felt welcomed.",
+        "Every guest felt welcomed"
+      ],
+      "hintSq": "Përdor fjalën \"guest\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Every guest felt welcomed.\"."
+    },
+    {
+      "id": "a2-u06-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"gathering\" në kontekstin e mësimit?",
+      "options": [
+        "tubim / mbledhje miqsh",
+        "ftesë",
+        "leje",
+        "nder / shërbim"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"gathering\" në shqip do të thotë \"tubim / mbledhje miqsh\". Shembull: \"We had a small family gathering.\""
     }
   ]
 }

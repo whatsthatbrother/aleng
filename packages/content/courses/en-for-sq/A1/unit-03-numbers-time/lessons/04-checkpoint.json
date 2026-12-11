@@ -1,7 +1,7 @@
 {
   "id": "a1-u03-l04-checkpoint",
   "unitId": "a1-u03-numbers-time",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Numrat, ora dhe datat",
   "estMinutes": 5,
@@ -131,6 +131,94 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a1-u03-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"morning\" në kontekstin e mësimit?",
+      "options": [
+        "mëngjes",
+        "minutë",
+        "sekondë",
+        "gjysmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"morning\" në shqip do të thotë \"mëngjes\". Shembull: \"I drink water every morning.\""
+    },
+    {
+      "id": "a1-u03-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "afternoon",
+      "options": [
+        "minute",
+        "second",
+        "afternoon",
+        "half"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"afternoon\" (pasdite)."
+    },
+    {
+      "id": "a1-u03-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Lexojmë libra në mbrëmje.\"",
+      "tokens": [
+        "We",
+        "read",
+        "books",
+        "in",
+        "the",
+        "evening",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "We read books in the evening.",
+        "We read books in the evening"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"We read books in the evening.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u03-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Autobusi mbërrin para mesnate.\"",
+      "acceptedEn": [
+        "The bus arrives before midnight.",
+        "The bus arrives before midnight"
+      ],
+      "hintSq": "Përdor fjalën \"midnight\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"The bus arrives before midnight.\"."
+    },
+    {
+      "id": "a1-u03-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"noon\" në kontekstin e mësimit?",
+      "options": [
+        "mesditë",
+        "minutë",
+        "sekondë",
+        "gjysmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"noon\" në shqip do të thotë \"mesditë\". Shembull: \"We eat lunch at noon.\""
     }
   ]
 }

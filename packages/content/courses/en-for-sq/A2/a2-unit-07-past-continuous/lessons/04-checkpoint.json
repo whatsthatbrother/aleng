@@ -1,7 +1,7 @@
 {
   "id": "a2-u07-l04-checkpoint",
   "unitId": "a2-u07-past-continuous",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Tregime dhe ndodhi (Past Continuous)",
   "estMinutes": 5,
@@ -133,6 +133,93 @@
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ]
+    },
+    {
+      "id": "a2-u07-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"shadow\" në kontekstin e mësimit?",
+      "options": [
+        "hije",
+        "skenë / pamje",
+        "sfond",
+        "turmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"shadow\" në shqip do të thotë \"hije\". Shembull: \"Trees cast long shadows at dusk.\""
+    },
+    {
+      "id": "a2-u07-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "flash",
+      "options": [
+        "scene",
+        "background",
+        "flash",
+        "crowd"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"flash\" (vetëtimë / ndriçim i shpejtë)."
+    },
+    {
+      "id": "a2-u07-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Bubullima e fortë tundi dritaret.\"",
+      "tokens": [
+        "Loud",
+        "thunder",
+        "shook",
+        "the",
+        "windows",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Loud thunder shook the windows.",
+        "Loud thunder shook the windows"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Loud thunder shook the windows.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u07-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Dëgjova hapa në korridor.\"",
+      "acceptedEn": [
+        "I heard footsteps in the hall.",
+        "I heard footsteps in the hall"
+      ],
+      "hintSq": "Përdor fjalën \"footstep\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"I heard footsteps in the hall.\"."
+    },
+    {
+      "id": "a2-u07-l04-checkpoint-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"clue\" në kontekstin e mësimit?",
+      "options": [
+        "gjurmë / indicie",
+        "skenë / pamje",
+        "sfond",
+        "turmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"clue\" në shqip do të thotë \"gjurmë / indicie\". Shembull: \"The note gave us a clear clue.\""
     }
   ]
 }

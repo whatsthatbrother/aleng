@@ -1,7 +1,7 @@
 {
   "id": "a2-u07-l02-grammar",
   "unitId": "a2-u07-past-continuous",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Past Continuous (was/were + -ing) vs Past Simple",
   "estMinutes": 5,
@@ -248,6 +248,93 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "a2-u07-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"scene\" në kontekstin e mësimit?",
+      "options": [
+        "skenë / pamje",
+        "sfond",
+        "turmë",
+        "zhurmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"scene\" në shqip do të thotë \"skenë / pamje\". Shembull: \"The sunset created a calm scene.\""
+    },
+    {
+      "id": "a2-u07-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "background",
+      "options": [
+        "scene",
+        "crowd",
+        "background",
+        "noise"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"background\" (sfond)."
+    },
+    {
+      "id": "a2-u07-l02-grammar-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Një turmë miqësore brohoriti jashtë.\"",
+      "tokens": [
+        "A",
+        "friendly",
+        "crowd",
+        "cheered",
+        "outside",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "A friendly crowd cheered outside.",
+        "A friendly crowd cheered outside"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"A friendly crowd cheered outside.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a2-u07-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Dëgjova një zhurmë të çuditshme lart.\"",
+      "acceptedEn": [
+        "I heard a strange noise upstairs.",
+        "I heard a strange noise upstairs"
+      ],
+      "hintSq": "Përdor fjalën \"noise\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"I heard a strange noise upstairs.\"."
+    },
+    {
+      "id": "a2-u07-l02-grammar-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"shadow\" në kontekstin e mësimit?",
+      "options": [
+        "hije",
+        "skenë / pamje",
+        "sfond",
+        "turmë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"shadow\" në shqip do të thotë \"hije\". Shembull: \"Trees cast long shadows at dusk.\""
     }
   ]
 }

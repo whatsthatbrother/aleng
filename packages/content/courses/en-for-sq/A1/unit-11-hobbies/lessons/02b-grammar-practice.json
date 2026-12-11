@@ -1,0 +1,329 @@
+{
+  "id": "a1-u11-hobbies-l02b-grammar-practice",
+  "unitId": "a1-u11-hobbies",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore: Koha e lirë dhe hobet",
+  "estMinutes": 5,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli kryesor: Koha e lirë dhe hobet",
+      "en": "like / love / enjoy + verb-ing (I enjoy reading, She loves swimming)",
+      "noteSq": "Pas foljeve të pëlqimit (like, love, enjoy, hate) në anglisht përdoret forma '-ing'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët kyçe të njësisë",
+      "headers": [
+        "Anglisht",
+        "Kuptimi",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "hobby",
+          "hobi",
+          "Photography is my favorite hobby."
+        ],
+        [
+          "music",
+          "muzikë",
+          "I listen to music while walking."
+        ],
+        [
+          "song",
+          "këngë",
+          "That is a cheerful English song."
+        ],
+        [
+          "guitar",
+          "kitarrë",
+          "He plays the guitar at parties."
+        ],
+        [
+          "piano",
+          "piano",
+          "She practices piano every afternoon."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst",
+      "items": [
+        {
+          "en": "Photography is my favorite hobby.",
+          "sq": "Fotografia është hobi im i preferuar.",
+          "tokens": [
+            "Photography",
+            "is",
+            "my",
+            "favorite",
+            "hobby"
+          ]
+        },
+        {
+          "en": "I listen to music while walking.",
+          "sq": "Dëgjoj muzikë duke ecur.",
+          "tokens": [
+            "I",
+            "listen",
+            "to",
+            "music",
+            "while",
+            "walking"
+          ]
+        },
+        {
+          "en": "That is a cheerful English song.",
+          "sq": "Kjo është një këngë e gëzueshme angleze.",
+          "tokens": [
+            "That",
+            "is",
+            "a",
+            "cheerful",
+            "English",
+            "song"
+          ]
+        },
+        {
+          "en": "He plays the guitar at parties.",
+          "sq": "Ai luan në kitarë në festa.",
+          "tokens": [
+            "He",
+            "plays",
+            "the",
+            "guitar",
+            "at",
+            "parties"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "I enjoy to play football and never don't miss a game.",
+      "right": "I enjoy playing football and I never miss a game.",
+      "whySq": "Shqipfolësit shpesh përdorin 'to + folje' pas 'enjoy' ose bëjnë dy mohime ('never don't')."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"book\" në kontekstin e mësimit?",
+      "options": [
+        "libër",
+        "hobi",
+        "muzikë",
+        "këngë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"book\" në shqip do të thotë \"libër\". Shembull: \"Always carry a book when traveling.\""
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "novel",
+      "options": [
+        "hobby",
+        "music",
+        "novel",
+        "song"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"novel\" (roman)."
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Cilin sport e shijon më shumë?\"",
+      "tokens": [
+        "Which",
+        "sport",
+        "do",
+        "you",
+        "enjoy",
+        "most",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Which sport do you enjoy most?",
+        "Which sport do you enjoy most"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Which sport do you enjoy most?\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ata luajnë futboll të shtunave.\"",
+      "acceptedEn": [
+        "They play football on Saturdays.",
+        "They play football on Saturdays"
+      ],
+      "hintSq": "Përdor fjalën \"football\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"They play football on Saturdays.\"."
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"basketball\" në kontekstin e mësimit?",
+      "options": [
+        "basketboll",
+        "hobi",
+        "muzikë",
+        "këngë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"basketball\" në shqip do të thotë \"basketboll\". Shembull: \"Basketball is popular at school.\""
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "tennis",
+      "options": [
+        "hobby",
+        "music",
+        "tennis",
+        "song"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"tennis\" (tenis)."
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Noti e mban trupin të fortë.\"",
+      "tokens": [
+        "Swimming",
+        "keeps",
+        "your",
+        "body",
+        "strong",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Swimming keeps your body strong.",
+        "Swimming keeps your body strong"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"Swimming keeps your body strong.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Çiklizmi buzë liqenit është çlodhës.\"",
+      "acceptedEn": [
+        "Cycling along the lake is relaxing.",
+        "Cycling along the lake is relaxing"
+      ],
+      "hintSq": "Përdor fjalën \"cycling\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Cycling along the lake is relaxing.\"."
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"hiking\" në kontekstin e mësimit?",
+      "options": [
+        "ecje në natyrë / mal",
+        "hobi",
+        "muzikë",
+        "këngë"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "\"hiking\" në shqip do të thotë \"ecje në natyrë / mal\". Shembull: \"We go hiking in Theth.\""
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "running",
+      "options": [
+        "hobby",
+        "music",
+        "running",
+        "song"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Fjala e dëgjuar është \"running\" (vrapim)."
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Gjyshi më mësoi shahun.\"",
+      "tokens": [
+        "My",
+        "grandfather",
+        "taught",
+        "me",
+        "chess",
+        "is",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "My grandfather taught me chess.",
+        "My grandfather taught me chess"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përkthimi i saktë është: \"My grandfather taught me chess.\". Kujdes rendin e fjalëve dhe nyjet."
+    },
+    {
+      "id": "a1-u11-hobbies-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Lojërat e tavolinës mbledhin miqtë.\"",
+      "acceptedEn": [
+        "Board games bring friends together.",
+        "Board games bring friends together"
+      ],
+      "hintSq": "Përdor fjalën \"game\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Në anglisht thuhet: \"Board games bring friends together.\"."
+    }
+  ]
+}
