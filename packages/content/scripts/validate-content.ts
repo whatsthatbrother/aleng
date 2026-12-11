@@ -412,9 +412,10 @@ for (const levelDir of levelDirs) {
             skillCounts[q.skill] += 1;
           }
           for (const sk of ["vocab", "grammar", "reading", "listening"] as const) {
-            if (skillCounts[sk] !== 4) {
+            const minReq = exam.minPerSkill[sk];
+            if (skillCounts[sk] < minReq) {
               errors.push(
-                `Final exam "${exam.id}" expected 4 "${sk}" questions, got ${skillCounts[sk]}`
+                `Final exam "${exam.id}" expected at least ${minReq} "${sk}" questions, got ${skillCounts[sk]}`
               );
             }
           }

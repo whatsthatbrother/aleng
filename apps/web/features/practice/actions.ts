@@ -502,10 +502,11 @@ export async function submitPlacementTestAction(
   };
 }
 
-const EXAM_RETAKE_COOLDOWN_MS = 15 * 60 * 1000;
+const EXAM_RETAKE_COOLDOWN_MS = 24 * 60 * 60 * 1000;
 
 const submitFinalExamSchema = z.object({
   testId: z.string().min(1),
+  sessionId: z.string().uuid().optional(),
   selectedOptions: z
     .record(z.string(), z.number().int().min(0).max(10))
     .optional()
@@ -559,14 +560,43 @@ export async function submitFinalExamAction(
   if (lastAttempt && !lastAttempt.passed) {
     const elapsedMs = Date.now() - Date.parse(lastAttempt.created_at);
     if (elapsedMs >= 0 && elapsedMs < EXAM_RETAKE_COOLDOWN_MS) {
-      const remainingMin = Math.max(
+      const remainingHours = Math.max(
         1,
-        Math.ceil((EXAM_RETAKE_COOLDOWN_MS - elapsedMs) / 60_000)
+        Math.ceil((EXAM_RETAKE_COOLDOWN_MS - elapsedMs) / 3_600_000)
       );
       throw new Error(
-        `Duhet të presësh edhe ${remainingMin} minuta para tentativës tjetër.`
+        `Duhet të presësh edhe ${remainingHours} orë para tentativës tjetër.`
       );
     }
+  }
+
+  const adminSupabase = createAdminSupabaseClient();
+  let sessionQuestionIds = exam.questions
+    .slice(0, exam.questionsPerAttempt)
+    .map((q) => q.id);
+  let sessionOptionOrders: Record<string, number[]> = {};
+
+  if (adminSupabase) {
+    if (!input.sessionId) {
+      throw new Error("Sesioni i provimit mungon. Rifresko faqen dhe provo sërish.");
+    }
+    const { data: sessionRow, error: sessionErr } = await adminSupabase
+      .from("exam_sessions")
+      .select("id, question_ids, option_orders, submitted_at")
+      .eq("id", input.sessionId)
+      .eq("user_id", userId)
+      .eq("test_id", exam.id)
+      .maybeSingle();
+
+    if (sessionErr || !sessionRow) {
+      throw new Error("Sesioni i provimit nuk u gjet ose nuk i takon këtij përdoruesi.");
+    }
+    if (sessionRow.submitted_at) {
+      throw new Error("Ky sesion i provimit është dorëzuar tashmë.");
+    }
+    sessionQuestionIds = sessionRow.question_ids;
+    sessionOptionOrders =
+      (sessionRow.option_orders as Record<string, number[]>) ?? {};
   }
 
   const writingEval = evaluateWritingSubmission({
@@ -575,13 +605,24 @@ export async function submitFinalExamAction(
     requiredKeywords: exam.writingTask.requiredKeywords.map((k) => k.word),
   });
 
-  const evalRows = exam.questions.map((q, idx) => {
+  const questionsById = new Map(exam.questions.map((q) => [q.id, q]));
+  const sessionQuestions = sessionQuestionIds
+    .map((id) => questionsById.get(id))
+    .filter((q): q is NonNullable<typeof q> => Boolean(q));
+
+  const evalRows = sessionQuestions.map((q, idx) => {
     const expectedText = q.options[q.correctIndex] ?? "";
     const pickedById = input.selectedAnswersById?.[q.id];
+    const pickedDisplayIdx = input.selectedOptions[String(idx)];
+    const order = sessionOptionOrders[q.id];
+    const mappedOriginalIdx =
+      typeof pickedDisplayIdx === "number"
+        ? Array.isArray(order)
+          ? order[pickedDisplayIdx]
+          : pickedDisplayIdx
+        : undefined;
     const pickedIdx =
-      pickedById !== undefined
-        ? q.options.indexOf(pickedById)
-        : input.selectedOptions[String(idx)];
+      pickedById !== undefined ? q.options.indexOf(pickedById) : mappedOriginalIdx;
     const pickedText =
       pickedById !== undefined
         ? pickedById
@@ -606,23 +647,21 @@ export async function submitFinalExamAction(
     writingScore: writingEval.score,
   });
 
-  // Hide answer key and model essay on failed attempts to prevent attempt #2 memorization gaming
-  const reviewItems: ExamReviewItem[] = evalRows.map((row) => ({
-    id: row.q.id,
-    pickedIndex:
-      typeof row.pickedIdx === "number" && row.pickedIdx >= 0
-        ? row.pickedIdx
-        : undefined,
-    pickedText: row.pickedText,
-    correct: row.correct,
-    ...(scored.passed
-      ? {
-          correctIndex: row.q.correctIndex,
-          correctOptionText: row.expectedText,
-          explanationSq: row.q.explanationSq,
-        }
-      : {}),
-  }));
+  // When failed, return NO per-question data at all (neither correct nor pickedIndex)
+  const reviewItems: ExamReviewItem[] = scored.passed
+    ? evalRows.map((row) => ({
+        id: row.q.id,
+        pickedIndex:
+          typeof row.pickedIdx === "number" && row.pickedIdx >= 0
+            ? row.pickedIdx
+            : undefined,
+        pickedText: row.pickedText,
+        correct: row.correct,
+        correctIndex: row.q.correctIndex,
+        correctOptionText: row.expectedText,
+        explanationSq: row.q.explanationSq,
+      }))
+    : [];
 
   const cooldownUntilIso = !scored.passed
     ? new Date(Date.now() + EXAM_RETAKE_COOLDOWN_MS).toISOString()
@@ -635,7 +674,6 @@ export async function submitFinalExamAction(
     ? exam.xp
     : Math.max(15, Math.round(exam.xp * 0.25));
 
-  const adminSupabase = createAdminSupabaseClient();
   if (!adminSupabase) {
     console.error("SUPABASE_SERVICE_ROLE_KEY is missing; submit_exam_attempt skipped");
     return {
@@ -659,21 +697,20 @@ export async function submitFinalExamAction(
       p_per_skill_scores: scored.perSkillScores,
       p_passed: scored.passed,
       p_fallback_name: fallbackName,
+      p_session_id: input.sessionId ?? null,
     }
   );
 
   if (rpcError || !rpcData) {
+    const msg = rpcError?.message ?? "";
+    if (msg.includes("EXAM_COOLDOWN_ACTIVE")) {
+      throw new Error("Duhet të presësh 24 orë pas një tentative të dështuar.");
+    }
+    if (msg.includes("EXAM_SESSION_ALREADY_SUBMITTED")) {
+      throw new Error("Ky sesion i provimit është dorëzuar tashmë.");
+    }
     console.error("submit_exam_attempt RPC failed:", rpcError);
-    return {
-      savedToCloud: false,
-      xpEarned: fallbackXpEarned,
-      streakCurrent: 0,
-      result: scored,
-      writingEval,
-      reviewItems,
-      modelAnswerEn,
-      cooldownUntilIso,
-    };
+    throw new Error("Nuk u arrit të ruhej tentativa e provimit. Provo sërish.");
   }
 
   const payload = rpcData as {

@@ -138,3 +138,92 @@ export function scoreFinalExam(input: FinalExamScoreInput): FinalExamResult {
     feedbackSq,
   };
 }
+
+export interface ExamQuestionRef {
+  id: string;
+  skill: ExamObjectiveSkill;
+  options: readonly unknown[];
+}
+
+export interface SelectFinalExamQuestionsInput<T extends ExamQuestionRef> {
+  questions: readonly T[];
+  questionsPerAttempt?: number;
+  minPerSkill?: Partial<Record<ExamObjectiveSkill, number>>;
+  rng?: () => number;
+}
+
+export interface SelectedFinalExamPayload<T extends ExamQuestionRef> {
+  selectedQuestions: T[];
+  questionIds: string[];
+  optionOrders: Record<string, number[]>;
+}
+
+function shuffleWithRng<T>(items: readonly T[], rng: () => number): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [arr[i], arr[j]] = [arr[j]!, arr[i]!];
+  }
+  return arr;
+}
+
+/**
+ * Randomly selects a balanced subset of final-exam questions from the bank,
+ * guaranteeing minimum coverage per objective skill and shuffling option orders.
+ */
+export function selectFinalExamQuestions<T extends ExamQuestionRef>(
+  input: SelectFinalExamQuestionsInput<T>
+): SelectedFinalExamPayload<T> {
+  const rng = input.rng ?? Math.random;
+  const targetCount = Math.min(
+    input.questions.length,
+    Math.max(1, input.questionsPerAttempt ?? 20)
+  );
+  const skills: ExamObjectiveSkill[] = [
+    "vocab",
+    "grammar",
+    "reading",
+    "listening",
+  ];
+  const minPerSkill: Record<ExamObjectiveSkill, number> = {
+    vocab: input.minPerSkill?.vocab ?? 5,
+    grammar: input.minPerSkill?.grammar ?? 5,
+    reading: input.minPerSkill?.reading ?? 5,
+    listening: input.minPerSkill?.listening ?? 5,
+  };
+
+  const picked = new Map<string, T>();
+
+  for (const skill of skills) {
+    const pool = shuffleWithRng(
+      input.questions.filter((q) => q.skill === skill),
+      rng
+    );
+    const needed = Math.min(minPerSkill[skill], pool.length);
+    for (let i = 0; i < needed && picked.size < targetCount; i++) {
+      const q = pool[i]!;
+      picked.set(q.id, q);
+    }
+  }
+
+  if (picked.size < targetCount) {
+    const remaining = shuffleWithRng(
+      input.questions.filter((q) => !picked.has(q.id)),
+      rng
+    );
+    for (const q of remaining) {
+      if (picked.size >= targetCount) break;
+      picked.set(q.id, q);
+    }
+  }
+
+  const selectedQuestions = shuffleWithRng(Array.from(picked.values()), rng);
+  const questionIds = selectedQuestions.map((q) => q.id);
+  const optionOrders: Record<string, number[]> = {};
+  for (const q of selectedQuestions) {
+    const indices = q.options.map((_, idx) => idx);
+    optionOrders[q.id] = shuffleWithRng(indices, rng);
+  }
+
+  return { selectedQuestions, questionIds, optionOrders };
+}

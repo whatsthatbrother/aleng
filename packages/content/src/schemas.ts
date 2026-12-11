@@ -503,7 +503,7 @@ export const finalExamQuestionSchema = z.object({
   promptSq: z.string().min(1),
   contextEn: z.string().optional(),
   audioTextEn: z.string().optional(),
-  options: z.array(z.string().min(1)).min(3),
+  options: z.array(z.string().min(1)).min(4),
   correctIndex: z.number().int().nonnegative(),
   explanationSq: z.string().min(1),
 });
@@ -540,8 +540,17 @@ export const finalExamSchema = z.object({
   durationMinutes: z.number().int().positive(),
   passingScore: z.number().min(0.5).max(1).default(0.75),
   xp: z.number().int().positive(),
+  questionsPerAttempt: z.number().int().min(16).max(60).default(20),
+  minPerSkill: z
+    .object({
+      vocab: z.number().int().min(1).default(5),
+      grammar: z.number().int().min(1).default(5),
+      reading: z.number().int().min(1).default(5),
+      listening: z.number().int().min(1).default(5),
+    })
+    .default({ vocab: 5, grammar: 5, reading: 5, listening: 5 }),
   readingPassage: finalExamReadingPassageSchema,
-  questions: z.array(finalExamQuestionSchema).length(16),
+  questions: z.array(finalExamQuestionSchema).min(60),
   writingTask: finalExamWritingTaskSchema,
 });
 export type FinalExamData = z.infer<typeof finalExamSchema>;

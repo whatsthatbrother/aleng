@@ -80,12 +80,22 @@ export interface PreviousExamSnapshot {
 
 interface FinalExamRunnerProps {
   exam: ClientFinalExamData;
+  sessionId?: string | null;
   isAuthenticated: boolean;
   displayName: string;
   initialAccent?: AccentPref;
   todayIso: string;
   previousResult?: PreviousExamSnapshot | null;
   cooldownUntilIso?: string | null;
+}
+
+function formatCooldownSq(totalMinutes: number): string {
+  if (totalMinutes >= 60) {
+    const hours = Math.floor(totalMinutes / 60);
+    const mins = totalMinutes % 60;
+    return mins > 0 ? `${hours} orë e ${mins} min` : `${hours} orë`;
+  }
+  return `${totalMinutes} min`;
 }
 
 function shuffleClientArray<T>(items: T[]): T[] {
@@ -187,6 +197,7 @@ function formatClock(totalSeconds: number): string {
 
 export function FinalExamRunner({
   exam,
+  sessionId = null,
   isAuthenticated,
   displayName,
   initialAccent,
@@ -359,6 +370,7 @@ export function FinalExamRunner({
     try {
       const res = await submitFinalExamAction({
         testId: exam.id,
+        sessionId: sessionId ?? undefined,
         selectedAnswersById: selectedByQuestionId,
         writingText,
       });
@@ -533,7 +545,7 @@ export function FinalExamRunner({
             <div className="grid gap-2">
               {cooldownRemainingMin > 0 && (
                 <div className="rounded-xl border border-amber-500/40 bg-amber-500/10 px-3.5 py-2.5 text-xs font-medium text-amber-800 dark:text-amber-200">
-                  Mund ta riprovosh provimin pas {cooldownRemainingMin} minutash. Përdor këtë kohë për të rishikuar mësimet e nivelit {exam.cefr}.
+                  Mund ta riprovosh provimin pas {formatCooldownSq(cooldownRemainingMin)}. Përdor këtë kohë për të rishikuar mësimet e nivelit {exam.cefr}.
                 </div>
               )}
 
@@ -545,7 +557,7 @@ export function FinalExamRunner({
                 className={cn("w-full h-11 font-bold", theme.primaryBtn)}
               >
                 {cooldownRemainingMin > 0
-                  ? `Riprovo pas ${cooldownRemainingMin} min`
+                  ? `Riprovo pas ${formatCooldownSq(cooldownRemainingMin)}`
                   : "Nis Provimin Final"}
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
@@ -993,7 +1005,7 @@ export function FinalExamRunner({
             </Card>
           )}
 
-          {/* Full Answer Review */}
+          {/* Full Answer Review (only when passed) */}
           {!outcome.isPreviewOnly && (
             <Card className="border-border/80 print:hidden">
               <CardHeader className="p-3.5">
@@ -1003,7 +1015,9 @@ export function FinalExamRunner({
                   className="flex w-full items-center justify-between text-left text-sm font-bold"
                 >
                   <span>
-                    Shiko korrigjimin e {activeQuestions.length} pyetjeve
+                    {outcome.result.passed
+                      ? `Shiko korrigjimin e ${activeQuestions.length} pyetjeve`
+                      : "Detajet e korrigjimit"}
                   </span>
                   {showQuestionReview ? (
                     <ChevronUp className="h-4 w-4" />
@@ -1015,60 +1029,61 @@ export function FinalExamRunner({
 
               {showQuestionReview && (
                 <CardContent className="space-y-2.5 pt-0">
-                  {!outcome.result.passed && (
+                  {!outcome.result.passed ? (
                     <p className="text-xs text-muted-foreground rounded-lg border border-amber-500/30 bg-amber-500/10 p-2.5">
-                      Përgjigjet e sakta dhe modeli i shkrimit shfaqen pasi ta kalosh provimin. Rishiko pikat e dobëta dhe riprovo pas 15 minutash.
+                      Për të parandaluar mësimin përmendësh, përgjigjet e pyetjeve individuale nuk shfaqen kur provimi nuk kalohet. Fokusoju te aftësia më e dobët ({skillLabelsSq[outcome.result.weakestSkill]}) dhe riprovo pas 24 orësh.
                     </p>
-                  )}
-                  {activeQuestions.map((q, idx) => {
-                    const rev = outcome.reviewItems?.find((r) => r.id === q.id);
-                    const pickedText =
-                      rev?.pickedText ?? selectedByQuestionId[q.id];
-                    const ok = rev?.correct ?? false;
-                    return (
-                      <div
-                        key={q.id}
-                        className={cn(
-                          "rounded-xl border p-3 text-xs space-y-1",
-                          ok
-                            ? "border-emerald-500/35 bg-emerald-50/40 dark:bg-emerald-950/20"
-                            : "border-rose-500/35 bg-rose-50/40 dark:bg-rose-950/20"
-                        )}
-                      >
-                        <p className="font-bold flex items-center gap-1.5">
-                          {ok ? (
-                            <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
-                          ) : (
-                            <XCircle className="h-3.5 w-3.5 text-rose-600 shrink-0" />
+                  ) : (
+                    activeQuestions.map((q, idx) => {
+                      const rev = outcome.reviewItems?.find((r) => r.id === q.id);
+                      const pickedText =
+                        rev?.pickedText ?? selectedByQuestionId[q.id];
+                      const ok = rev?.correct ?? false;
+                      return (
+                        <div
+                          key={q.id}
+                          className={cn(
+                            "rounded-xl border p-3 text-xs space-y-1",
+                            ok
+                              ? "border-emerald-500/35 bg-emerald-50/40 dark:bg-emerald-950/20"
+                              : "border-rose-500/35 bg-rose-50/40 dark:bg-rose-950/20"
                           )}
-                          <span>
-                            {idx + 1}. {q.promptSq}
-                          </span>
-                        </p>
-                        {pickedText && (
-                          <p
-                            className={
-                              ok
-                                ? "text-emerald-800 dark:text-emerald-300"
-                                : "text-rose-800 dark:text-rose-300"
-                            }
-                          >
-                            Zgjedhja jote: {pickedText}
+                        >
+                          <p className="font-bold flex items-center gap-1.5">
+                            {ok ? (
+                              <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
+                            ) : (
+                              <XCircle className="h-3.5 w-3.5 text-rose-600 shrink-0" />
+                            )}
+                            <span>
+                              {idx + 1}. {q.promptSq}
+                            </span>
                           </p>
-                        )}
-                        {rev?.correctOptionText && (
-                          <p className="font-semibold text-emerald-800 dark:text-emerald-300">
-                            E saktë: {rev.correctOptionText}
-                          </p>
-                        )}
-                        {rev?.explanationSq && (
-                          <p className="text-muted-foreground">
-                            {rev.explanationSq}
-                          </p>
-                        )}
-                      </div>
-                    );
-                  })}
+                          {pickedText && (
+                            <p
+                              className={
+                                ok
+                                  ? "text-emerald-800 dark:text-emerald-300"
+                                  : "text-rose-800 dark:text-rose-300"
+                              }
+                            >
+                              Zgjedhja jote: {pickedText}
+                            </p>
+                          )}
+                          {rev?.correctOptionText && (
+                            <p className="font-semibold text-emerald-800 dark:text-emerald-300">
+                              E saktë: {rev.correctOptionText}
+                            </p>
+                          )}
+                          {rev?.explanationSq && (
+                            <p className="text-muted-foreground">
+                              {rev.explanationSq}
+                            </p>
+                          )}
+                        </div>
+                      );
+                    })
+                  )}
                 </CardContent>
               )}
             </Card>
@@ -1100,7 +1115,7 @@ export function FinalExamRunner({
             >
               <RotateCcw className="mr-2 h-4 w-4" />
               {cooldownRemainingMin > 0
-                ? `Riprovo pas ${cooldownRemainingMin} min`
+                ? `Riprovo pas ${formatCooldownSq(cooldownRemainingMin)}`
                 : "Riprovo Provimin"}
             </Button>
 

@@ -1,34 +1,15 @@
 import { notFound } from "next/navigation";
 import { getFinalExam } from "@aleng/content";
-import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { selectFinalExamQuestions } from "@aleng/core";
+import { createAdminSupabaseClient } from "@/lib/supabase/admin";
+import { getServerAuthClaims } from "@/lib/supabase/server";
 import type { AccentPref } from "@/lib/progress/guest-store";
 import {
   FinalExamRunner,
   type PreviousExamSnapshot,
 } from "@/features/exams/final-exam-runner";
 
-const EXAM_RETAKE_COOLDOWN_MS = 15 * 60 * 1000;
-
-function seededShuffle<T>(items: T[], seedStr: string): T[] {
-  const arr = [...items];
-  let seed = 2166136261;
-  for (let i = 0; i < seedStr.length; i++) {
-    seed ^= seedStr.charCodeAt(i);
-    seed = Math.imul(seed, 16777619);
-  }
-  const nextRand = () => {
-    seed += 0x6d2b79f5;
-    let t = seed;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(nextRand() * (i + 1));
-    [arr[i], arr[j]] = [arr[j]!, arr[i]!];
-  }
-  return arr;
-}
+const EXAM_RETAKE_COOLDOWN_MS = 24 * 60 * 60 * 1000;
 
 export default async function FinalExamLevelPage({
   params,
@@ -45,25 +26,22 @@ export default async function FinalExamLevelPage({
   const nowMs = nowDate.getTime();
   const todayIso = nowDate.toISOString().slice(0, 10);
   let isAuthenticated = false;
-  let userIdKey = "anon";
-  let attemptCount = 0;
   let displayName = "Nxënës";
   let initialAccent: AccentPref | undefined;
   let previousResult: PreviousExamSnapshot | null = null;
   let cooldownUntilIso: string | undefined;
+  let sessionId: string | undefined;
+  let activeQuestionIds: string[] = [];
+  let activeOptionOrders: Record<string, number[]> = {};
 
-  const supabase = await createServerSupabaseClient();
-  if (supabase) {
-    const { data: claimsData } = await supabase.auth.getClaims();
-    const userId = claimsData?.claims?.sub;
-    if (userId) {
-      isAuthenticated = true;
-      userIdKey = userId;
-      const email =
-        typeof claimsData.claims.email === "string"
-          ? claimsData.claims.email
-          : "nxenes";
-      displayName = email.split("@")[0] || "Nxënës";
+  const { supabase, claims, userId } = await getServerAuthClaims();
+  if (supabase && userId) {
+    isAuthenticated = true;
+    const email =
+      typeof claims?.email === "string"
+        ? claims.email
+        : "nxenes";
+    displayName = email.split("@")[0] || "Nxënës";
 
       const [{ data: profile }, { data: attemptRows }, { data: certRow }] =
         await Promise.all([
@@ -94,7 +72,6 @@ export default async function FinalExamLevelPage({
       }
 
       if (attemptRows && attemptRows.length > 0) {
-        attemptCount = attemptRows.length;
         const latest = attemptRows[0]!;
         if (!latest.passed) {
           const unlockMs = Date.parse(latest.created_at) + EXAM_RETAKE_COOLDOWN_MS;
@@ -134,21 +111,88 @@ export default async function FinalExamLevelPage({
           certificateId: certRow?.id,
         };
       }
+
+      if (!cooldownUntilIso) {
+        const adminSupabase = createAdminSupabaseClient();
+        if (adminSupabase) {
+          const cutoffIso = new Date(nowMs - EXAM_RETAKE_COOLDOWN_MS).toISOString();
+          const { data: existingSession } = await adminSupabase
+            .from("exam_sessions")
+            .select("id, question_ids, option_orders")
+            .eq("user_id", userId)
+            .eq("test_id", exam.id)
+            .is("submitted_at", null)
+            .gte("started_at", cutoffIso)
+            .order("started_at", { ascending: false })
+            .limit(1)
+            .maybeSingle();
+
+          const questionBankIds = new Set(exam.questions.map((q) => q.id));
+          const hasValidExisting =
+            existingSession &&
+            Array.isArray(existingSession.question_ids) &&
+            existingSession.question_ids.length > 0 &&
+            existingSession.question_ids.every((id) => questionBankIds.has(id));
+
+          if (hasValidExisting && existingSession) {
+            sessionId = existingSession.id;
+            activeQuestionIds = existingSession.question_ids;
+            activeOptionOrders =
+              (existingSession.option_orders as Record<string, number[]>) ?? {};
+          } else {
+            const selection = selectFinalExamQuestions({
+              questions: exam.questions,
+              questionsPerAttempt: exam.questionsPerAttempt,
+              minPerSkill: exam.minPerSkill,
+            });
+            const { data: insertedSession } = await adminSupabase
+              .from("exam_sessions")
+              .insert({
+                user_id: userId,
+                test_id: exam.id,
+                question_ids: selection.questionIds,
+                option_orders: selection.optionOrders,
+              })
+              .select("id")
+              .single();
+
+            sessionId = insertedSession?.id;
+            activeQuestionIds = selection.questionIds;
+            activeOptionOrders = selection.optionOrders;
+          }
+        }
+      }
     }
+
+  if (activeQuestionIds.length === 0) {
+    const fallbackSelection = selectFinalExamQuestions({
+      questions: exam.questions,
+      questionsPerAttempt: exam.questionsPerAttempt,
+      minPerSkill: exam.minPerSkill,
+    });
+    activeQuestionIds = fallbackSelection.questionIds;
+    activeOptionOrders = fallbackSelection.optionOrders;
   }
 
-  const seedBase = `${userIdKey}:${exam.id}:${attemptCount}`;
-  const shuffledQuestions = seededShuffle(
-    exam.questions.map((q) => ({
-      id: q.id,
-      skill: q.skill,
-      promptSq: q.promptSq,
-      contextEn: q.contextEn,
-      audioTextEn: q.audioTextEn,
-      options: seededShuffle(q.options, `${seedBase}:${q.id}`),
-    })),
-    seedBase
-  );
+  const questionsById = new Map(exam.questions.map((q) => [q.id, q]));
+  const shuffledQuestions = activeQuestionIds
+    .map((qId) => questionsById.get(qId))
+    .filter((q): q is NonNullable<typeof q> => Boolean(q))
+    .map((q) => {
+      const order = activeOptionOrders[q.id];
+      const orderedOptions =
+        Array.isArray(order) && order.length === q.options.length
+          ? order.map((idx) => q.options[idx] ?? q.options[0]!)
+          : q.options;
+      return {
+        id: q.id,
+        skill: q.skill,
+        promptSq: q.promptSq,
+        contextEn: q.contextEn,
+        audioTextEn: q.audioTextEn,
+        options: orderedOptions,
+      };
+    });
 
   const sanitizedExam = {
     ...exam,
@@ -164,6 +208,7 @@ export default async function FinalExamLevelPage({
   return (
     <FinalExamRunner
       exam={sanitizedExam}
+      sessionId={sessionId}
       isAuthenticated={isAuthenticated}
       displayName={displayName}
       initialAccent={initialAccent}

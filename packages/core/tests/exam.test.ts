@@ -3,6 +3,8 @@ import {
   getNextCefrLevel,
   isHigherCefr,
   scoreFinalExam,
+  selectFinalExamQuestions,
+  type ExamObjectiveSkill,
   type FinalExamAnswerItem,
 } from "../src/exam";
 
@@ -88,5 +90,86 @@ describe("scoreFinalExam", () => {
     expect(getNextCefrLevel("C2")).toBeNull();
     expect(isHigherCefr("C2", "B2")).toBe(true);
     expect(isHigherCefr("A2", "B1")).toBe(false);
+  });
+});
+
+function makeSeededRng(seedInit = 12345): () => number {
+  let seed = seedInit;
+  return () => {
+    seed = (seed * 1664525 + 1013904223) >>> 0;
+    return seed / 4294967296;
+  };
+}
+
+describe("selectFinalExamQuestions", () => {
+  const skills: ExamObjectiveSkill[] = [
+    "vocab",
+    "grammar",
+    "reading",
+    "listening",
+  ];
+  const bank = skills.flatMap((skill) =>
+    Array.from({ length: 15 }, (_, idx) => ({
+      id: `q-${skill}-${idx + 1}`,
+      skill,
+      options: ["A", "B", "C", "D"],
+    }))
+  );
+
+  it("selects 20 unique questions meeting minPerSkill and builds valid option permutations", () => {
+    const payload = selectFinalExamQuestions({
+      questions: bank,
+      questionsPerAttempt: 20,
+      minPerSkill: { vocab: 5, grammar: 5, reading: 5, listening: 5 },
+      rng: makeSeededRng(42),
+    });
+
+    expect(payload.selectedQuestions).toHaveLength(20);
+    expect(new Set(payload.questionIds).size).toBe(20);
+
+    for (const skill of skills) {
+      const count = payload.selectedQuestions.filter(
+        (q) => q.skill === skill
+      ).length;
+      expect(count).toBe(5);
+    }
+
+    for (const q of payload.selectedQuestions) {
+      const order = payload.optionOrders[q.id];
+      expect(order).toBeDefined();
+      expect([...order!].sort((a, b) => a - b)).toEqual([0, 1, 2, 3]);
+    }
+  });
+
+  it("produces different question selections across different RNG seeds", () => {
+    const a = selectFinalExamQuestions({
+      questions: bank,
+      questionsPerAttempt: 20,
+      rng: makeSeededRng(101),
+    });
+    const b = selectFinalExamQuestions({
+      questions: bank,
+      questionsPerAttempt: 20,
+      rng: makeSeededRng(202),
+    });
+
+    expect(a.questionIds).not.toEqual(b.questionIds);
+  });
+
+  it("scores 20-question attempts (5 per objective skill) accurately", () => {
+    const answers: FinalExamAnswerItem[] = skills.flatMap((skill) =>
+      Array.from({ length: 5 }, (_, idx) => ({
+        skill,
+        correct: idx < 4,
+      }))
+    );
+    const res = scoreFinalExam({
+      cefr: "A2",
+      objectiveAnswers: answers,
+      writingScore: 0.8,
+    });
+    expect(res.overallScore).toBe(0.8);
+    expect(res.passed).toBe(true);
+    expect(res.gradeSq).toBe("Shumë mirë");
   });
 });
