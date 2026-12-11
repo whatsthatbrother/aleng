@@ -8,9 +8,11 @@
   },
   "scripts": {
     "validate": "tsx scripts/validate-content.ts",
+    "audio:pregenerate": "tsx scripts/pregenerate-audio.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.99.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {

@@ -276,6 +276,9 @@ importers:
 
   packages/content:
     dependencies:
+      '@supabase/supabase-js':
+        specifier: ^2.99.2
+        version: 2.120.0
       zod:
         specifier: ^4.6.7
         version: 4.6.7

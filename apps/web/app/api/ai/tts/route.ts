@@ -1,10 +1,11 @@
+import crypto from "node:crypto";
 import { NextResponse } from "next/server";
 import { z } from "zod";
+import { createAdminSupabaseClient } from "@/lib/supabase/admin";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 
 const HOURLY_TTS_LIMIT = 60;
-const RATE_WINDOW_MS = 60 * 60 * 1000;
-const MAX_CACHE_ENTRIES = 60;
+const TTS_BUCKET = "tts-audio";
 
 const ttsRequestSchema = z.object({
   text: z.string().trim().min(1).max(1200),
@@ -20,39 +21,6 @@ const VOICE_MAP: Record<string, string> = {
   "UK:male": "Charon",
 };
 
-interface CachedAudioEntry {
-  bytes: Uint8Array;
-  contentType: string;
-}
-
-const audioCache = new Map<string, CachedAudioEntry>();
-const userWindowTimestamps = new Map<string, number[]>();
-
-function checkUserRateLimit(userId: string): boolean {
-  const now = Date.now();
-  const prev = userWindowTimestamps.get(userId) ?? [];
-  const active = prev.filter((ts) => now - ts < RATE_WINDOW_MS);
-  if (active.length >= HOURLY_TTS_LIMIT) {
-    userWindowTimestamps.set(userId, active);
-    return false;
-  }
-  active.push(now);
-  userWindowTimestamps.set(userId, active);
-  return true;
-}
-
-function setCachedAudio(key: string, entry: CachedAudioEntry): void {
-  if (audioCache.has(key)) {
-    audioCache.delete(key);
-  } else if (audioCache.size >= MAX_CACHE_ENTRIES) {
-    const oldestKey = audioCache.keys().next().value;
-    if (oldestKey !== undefined) {
-      audioCache.delete(oldestKey);
-    }
-  }
-  audioCache.set(key, entry);
-}
-
 function pcmToWav(pcmBuffer: Buffer, sampleRate = 24000): Buffer {
   const numChannels = 1;
   const bitsPerSample = 16;
@@ -65,8 +33,8 @@ function pcmToWav(pcmBuffer: Buffer, sampleRate = 24000): Buffer {
   header.writeUInt32LE(36 + dataSize, 4);
   header.write("WAVE", 8);
   header.write("fmt ", 12);
-  header.writeUInt32LE(16, 16); // PCM chunk size
-  header.writeUInt16LE(1, 20); // AudioFormat = 1 (PCM)
+  header.writeUInt32LE(16, 16);
+  header.writeUInt16LE(1, 20);
   header.writeUInt16LE(numChannels, 22);
   header.writeUInt32LE(sampleRate, 24);
   header.writeUInt32LE(byteRate, 28);
@@ -87,7 +55,11 @@ function extractInlineAudio(
 
   for (const cand of candidates) {
     const parts = (
-      cand as { content?: { parts?: Array<{ inlineData?: { data?: string; mimeType?: string } }> } }
+      cand as {
+        content?: {
+          parts?: Array<{ inlineData?: { data?: string; mimeType?: string } }>;
+        };
+      }
     )?.content?.parts;
     if (!Array.isArray(parts)) continue;
     for (const part of parts) {
@@ -122,6 +94,11 @@ export async function POST(request: Request) {
       );
     }
 
+    const fallbackName =
+      typeof claimsData?.claims?.email === "string"
+        ? claimsData.claims.email.split("@")[0] || "Nxënës"
+        : "Nxënës";
+
     const body = await request.json().catch(() => null);
     const parsed = ttsRequestSchema.safeParse(body);
     if (!parsed.success) {
@@ -133,17 +110,56 @@ export async function POST(request: Request) {
 
     const { text, accent, voice, rate } = parsed.data;
     const isSlow = typeof rate === "number" && rate <= 0.8;
-    const cacheKey = `${accent}|${voice}|${isSlow ? "slow" : "normal"}|${text.toLowerCase()}`;
+    const speedKey = isSlow ? "slow" : "normal";
+    const cacheKey = `${accent}|${voice}|${speedKey}|${text.toLowerCase()}`;
+    const hash = crypto.createHash("sha256").update(cacheKey).digest("hex");
+    const storagePath = `${accent}/${voice}/${hash}.wav`;
 
-    const cached = audioCache.get(cacheKey);
-    if (cached) {
-      return new NextResponse(new Uint8Array(cached.bytes), {
-        status: 200,
-        headers: {
-          "Content-Type": cached.contentType,
-          "Cache-Control": "private, max-age=86400",
-        },
-      });
+    const adminSupabase = createAdminSupabaseClient();
+
+    // 1. Check persistent Supabase Storage cache first (no quota consumed on hit)
+    if (adminSupabase) {
+      const { data: cachedBlob, error: dlError } = await adminSupabase.storage
+        .from(TTS_BUCKET)
+        .download(storagePath);
+
+      if (!dlError && cachedBlob) {
+        const cachedBytes = new Uint8Array(await cachedBlob.arrayBuffer());
+        return new NextResponse(cachedBytes, {
+          status: 200,
+          headers: {
+            "Content-Type": cachedBlob.type || "audio/wav",
+            "Cache-Control": "public, max-age=31536000, immutable",
+            "X-TTS-Cache": "HIT",
+          },
+        });
+      }
+
+      // 2. Enforce persistent hourly quota in DB via service_role RPC
+      const { data: quotaData, error: quotaErr } = await adminSupabase.rpc(
+        "consume_tts_quota",
+        {
+          p_user_id: userId,
+          p_hourly_limit: HOURLY_TTS_LIMIT,
+          p_fallback_name: fallbackName,
+        }
+      );
+
+      if (quotaErr) {
+        console.error("consume_tts_quota RPC failed:", quotaErr);
+        return NextResponse.json(
+          { error: "Nuk u verifikua kufiri i zërit AI." },
+          { status: 503 }
+        );
+      }
+
+      const quota = quotaData as { allowed?: boolean } | null;
+      if (!quota?.allowed) {
+        return NextResponse.json(
+          { error: "Ke arritur kufirin orar të gjenerimit të zërit AI (60/orë)." },
+          { status: 429 }
+        );
+      }
     }
 
     const apiKey = process.env.GEMINI_API_KEY?.trim();
@@ -151,13 +167,6 @@ export async function POST(request: Request) {
       return NextResponse.json(
         { error: "GEMINI_API_KEY nuk është konfiguruar." },
         { status: 503 }
-      );
-    }
-
-    if (!checkUserRateLimit(userId)) {
-      return NextResponse.json(
-        { error: "Ke arritur kufirin e përkohshëm të gjenerimit të zërit AI." },
-        { status: 429 }
       );
     }
 
@@ -226,24 +235,43 @@ export async function POST(request: Request) {
       let finalBuf: Buffer;
       let contentType: string;
 
-      if (mimeLower.includes("wav") || mimeLower.includes("mpeg") || mimeLower.includes("mp3")) {
+      if (
+        mimeLower.includes("wav") ||
+        mimeLower.includes("mpeg") ||
+        mimeLower.includes("mp3")
+      ) {
         finalBuf = rawBuf;
         contentType = mimeLower.split(";")[0] || "audio/wav";
       } else {
         const rateMatch = mimeLower.match(/rate=(\d+)/);
-        const sampleRate = rateMatch ? Number.parseInt(rateMatch[1]!, 10) || 24000 : 24000;
+        const sampleRate = rateMatch
+          ? Number.parseInt(rateMatch[1]!, 10) || 24000
+          : 24000;
         finalBuf = pcmToWav(rawBuf, sampleRate);
         contentType = "audio/wav";
       }
 
       const finalBytes = new Uint8Array(finalBuf);
-      setCachedAudio(cacheKey, { bytes: finalBytes, contentType });
+
+      // 3. Persist generated audio to Supabase Storage for all users
+      if (adminSupabase) {
+        const { error: upErr } = await adminSupabase.storage
+          .from(TTS_BUCKET)
+          .upload(storagePath, finalBytes, {
+            contentType,
+            upsert: true,
+          });
+        if (upErr) {
+          console.error("TTS storage upload failed:", upErr);
+        }
+      }
 
       return new NextResponse(finalBytes, {
         status: 200,
         headers: {
           "Content-Type": contentType,
-          "Cache-Control": "private, max-age=86400",
+          "Cache-Control": "public, max-age=31536000, immutable",
+          "X-TTS-Cache": "MISS",
         },
       });
     } finally {

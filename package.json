@@ -13,6 +13,7 @@
     "typecheck": "turbo run typecheck",
     "test": "turbo run test",
     "content:validate": "pnpm --filter @aleng/content validate",
+    "audio:pregenerate": "pnpm --filter @aleng/content audio:pregenerate",
     "db:generate": "pnpm --filter @aleng/db generate",
     "db:seed": "pnpm --filter @aleng/db seed"
   },
