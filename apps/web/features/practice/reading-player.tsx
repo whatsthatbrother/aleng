@@ -402,11 +402,11 @@ export function ReadingPlayer({
             const phraseSaved = isPhraseInSrs(phraseSrsId);
             return (
               <div key={para.id} className="space-y-1.5">
-                <div className="flex items-start gap-2">
-                  <p className="text-base leading-relaxed flex-1">
+                <div className="flex flex-col sm:flex-row sm:items-start gap-2">
+                  <p className="text-base leading-relaxed flex-1 min-w-0 break-words">
                     {renderInteractiveParagraph(para.textEn)}
                   </p>
-                  <div className="mt-1 shrink-0 flex items-center gap-1">
+                  <div className="mt-1 shrink-0 self-end sm:self-start flex items-center gap-1">
                     <button
                       type="button"
                       onClick={() => speakEnglish(para.textEn, { accent, rate })}

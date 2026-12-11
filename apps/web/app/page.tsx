@@ -144,6 +144,7 @@ export default function LandingPage() {
             <div className="mt-4 flex flex-wrap items-center justify-center gap-3 text-xs font-semibold">
               <Link
                 href="/placement"
+                prefetch={false}
                 className="text-emerald-700 dark:text-emerald-400 hover:underline"
               >
                 Testi i Nivelit (A1–C2) →
@@ -151,6 +152,7 @@ export default function LandingPage() {
               <span className="text-border">•</span>
               <Link
                 href="/exams"
+                prefetch={false}
                 className="text-indigo-700 dark:text-indigo-400 hover:underline"
               >
                 Provimet Finale &amp; Certifikatat →

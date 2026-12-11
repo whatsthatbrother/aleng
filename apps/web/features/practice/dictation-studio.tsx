@@ -364,7 +364,7 @@ export function DictationStudio({
                   <Eye className="size-3.5" />
                   Krahasimi fjalë për fjalë:
                 </p>
-                <div className="flex flex-wrap gap-1.5 rounded-xl bg-muted/40 p-3">
+                <div className="flex flex-wrap gap-1.5 rounded-xl bg-muted/40 p-3 break-words">
                   {result.evaluation.tokens.map((tok, i) => {
                     if (tok.status === "exact") {
                       return (

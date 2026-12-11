@@ -390,7 +390,7 @@ export function VocabSizeTest({
                     )}
                   >
                     <div className="flex items-start justify-between gap-1">
-                      <span className="font-bold text-sm leading-tight">
+                      <span className="font-bold text-sm leading-tight break-words min-w-0">
                         {w.lemma}
                       </span>
                       <span

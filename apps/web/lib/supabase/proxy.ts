@@ -30,17 +30,22 @@ export async function updateSession(request: NextRequest) {
     },
   });
 
-  const { data } = await supabase.auth.getClaims();
-  const user = data?.claims;
-
   const pathname = request.nextUrl.pathname;
-  const isPublicPath =
+  const skipAuthCheck =
     pathname === "/" ||
-    pathname === "/login" ||
     pathname.startsWith("/auth/callback") ||
     pathname === "/manifest.webmanifest" ||
     pathname.startsWith("/verify/") ||
     pathname.startsWith("/api/");
+
+  if (skipAuthCheck) {
+    return supabaseResponse;
+  }
+
+  const { data } = await supabase.auth.getClaims();
+  const user = data?.claims;
+
+  const isPublicPath = pathname === "/login";
 
   if (!user && !isPublicPath) {
     const loginUrl = request.nextUrl.clone();

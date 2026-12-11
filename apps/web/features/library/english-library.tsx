@@ -475,7 +475,7 @@ export function EnglishLibrary({
             type="button"
             onClick={() => setTab(item.id)}
             className={cn(
-              "px-3.5 py-2 rounded-xl text-sm font-medium border transition-colors",
+              "px-2.5 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-medium border transition-colors",
               tab === item.id
                 ? "bg-emerald-500/15 border-emerald-500/40 text-emerald-700 dark:text-emerald-300"
                 : "bg-card/60 border-border hover:bg-muted text-muted-foreground"
@@ -575,9 +575,9 @@ export function EnglishLibrary({
                 <Card key={v.id} className="bg-card/80">
                   <CardContent className="p-4 space-y-2.5">
                     <div className="flex items-start justify-between gap-2">
-                      <div>
+                      <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap items-center gap-2">
-                          <span className="font-bold text-base">{v.lemma}</span>
+                          <span className="font-bold text-base break-words">{v.lemma}</span>
                           <span className="text-xs font-mono text-muted-foreground">
                             {ipa}
                           </span>
@@ -1368,12 +1368,12 @@ export function EnglishLibrary({
       {tab === "resources" && (
         <div className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="inline-flex rounded-xl border border-border bg-muted/40 p-1 gap-1">
+            <div className="flex flex-wrap sm:inline-flex w-full sm:w-auto rounded-xl border border-border bg-muted/40 p-1 gap-1">
               <button
                 type="button"
                 onClick={() => setResourceView("catalog")}
                 className={cn(
-                  "px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors inline-flex items-center gap-1.5",
+                  "flex-1 sm:flex-initial justify-center px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors inline-flex items-center gap-1.5",
                   resourceView === "catalog"
                     ? "bg-background text-foreground shadow-sm"
                     : "text-muted-foreground hover:text-foreground"
@@ -1386,7 +1386,7 @@ export function EnglishLibrary({
                 type="button"
                 onClick={() => setResourceView("guides")}
                 className={cn(
-                  "px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors inline-flex items-center gap-1.5",
+                  "flex-1 sm:flex-initial justify-center px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors inline-flex items-center gap-1.5",
                   resourceView === "guides"
                     ? "bg-background text-foreground shadow-sm"
                     : "text-muted-foreground hover:text-foreground"

@@ -1,11 +1,10 @@
-import { getSrsCatalog } from "@aleng/content";
+import { getSrsCatalog, type SrsCatalog } from "@aleng/content";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import type { AccentPref } from "@/lib/progress/guest-store";
 import { ReviewHub } from "@/features/review/review-hub";
 import type { MistakeRecord, SrsCardRecord } from "@/features/review/types";
 
 export default async function ReviewPage() {
-  const catalog = getSrsCatalog();
   const initialNowIso = new Date().toISOString();
 
   let isAuthenticated = false;
@@ -72,9 +71,29 @@ export default async function ReviewPage() {
     }
   }
 
+  const fullCatalog = getSrsCatalog();
+  const scopedCatalog: SrsCatalog = {
+    vocabById: {},
+    phrasesById: {},
+    exercisesById: {},
+  };
+  for (const card of serverCards) {
+    if (card.itemType === "vocab") {
+      const v = fullCatalog.vocabById[card.itemId];
+      if (v) scopedCatalog.vocabById[card.itemId] = v;
+    } else {
+      const p = fullCatalog.phrasesById[card.itemId];
+      if (p) scopedCatalog.phrasesById[card.itemId] = p;
+    }
+  }
+  for (const m of serverMistakes) {
+    const ex = fullCatalog.exercisesById[m.exerciseId];
+    if (ex) scopedCatalog.exercisesById[m.exerciseId] = ex;
+  }
+
   return (
     <ReviewHub
-      catalog={catalog}
+      catalog={scopedCatalog}
       isAuthenticated={isAuthenticated}
       initialAccent={initialAccent}
       initialNowIso={initialNowIso}

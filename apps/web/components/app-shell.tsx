@@ -114,6 +114,7 @@ export function AppShell({
               <Link
                 key={item.href}
                 href={item.href}
+                prefetch={false}
                 className={cn(
                   "flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm font-semibold transition-colors",
                   active
@@ -190,27 +191,27 @@ export function AppShell({
       </aside>
 
       {/* Main Content Area */}
-      <div className="flex-1 flex flex-col md:pl-64 print:pl-0">
+      <div className="flex-1 min-w-0 flex flex-col md:pl-64 print:pl-0">
         {/* Mobile Header */}
-        <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-border/60 bg-background/85 px-4 backdrop-blur-md md:hidden print:hidden">
-          <Link href="/" className="flex items-center gap-2">
+        <header className="sticky top-0 z-20 flex h-14 items-center justify-between gap-2 border-b border-border/60 bg-background/85 px-3 sm:px-4 backdrop-blur-md md:hidden print:hidden">
+          <Link href="/" className="flex items-center gap-2 shrink-0">
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-600 font-bold text-white dark:bg-emerald-500 dark:text-zinc-950 text-sm">
               AE
             </div>
-            <span className="font-bold tracking-tight">AlEng</span>
+            <span className="font-bold tracking-tight hidden min-[375px]:inline">AlEng</span>
           </Link>
 
-          <div className="flex items-center gap-1.5 text-xs font-semibold">
-            <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/10 px-2.5 py-1 text-amber-600 dark:text-amber-400">
+          <div className="flex items-center gap-1 sm:gap-1.5 text-[11px] sm:text-xs font-semibold shrink-0">
+            <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/10 px-2 py-0.5 sm:px-2.5 sm:py-1 text-amber-600 dark:text-amber-400">
               <Flame className="h-3.5 w-3.5" />
               {streakCurrent}
             </span>
-            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2.5 py-1 text-emerald-700 dark:text-emerald-400">
+            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2 py-0.5 sm:px-2.5 sm:py-1 text-emerald-700 dark:text-emerald-400">
               <Sparkles className="h-3.5 w-3.5" />
               {totalXp} XP
             </span>
             <AiVoiceToggle compact />
-            <ThemeToggle className="h-8 w-8 rounded-full" />
+            <ThemeToggle className="h-8 w-8 rounded-full shrink-0" />
             {!initialUser && (
               <Link
                 href="/login"
@@ -223,8 +224,8 @@ export function AppShell({
           </div>
         </header>
 
-        <main className="flex-1 pb-24 md:pb-10">
-          <div className="mx-auto max-w-2xl px-4 py-6">{children}</div>
+        <main className="flex-1 min-w-0 pb-24 md:pb-10">
+          <div className="mx-auto w-full max-w-2xl px-3 sm:px-4 py-5 sm:py-6">{children}</div>
         </main>
       </div>
 
@@ -244,6 +245,7 @@ export function AppShell({
               <Link
                 key={item.href}
                 href={item.href}
+                prefetch={false}
                 className={cn(
                   "relative flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition-colors",
                   active

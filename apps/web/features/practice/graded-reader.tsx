@@ -240,8 +240,8 @@ export function GradedReader({
           </div>
 
           {/* 3-Level Switcher */}
-          <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-            <div className="inline-flex rounded-xl border border-border bg-muted/40 p-1 gap-1">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-2 pt-1">
+            <div className="flex flex-wrap sm:inline-flex w-full sm:w-auto rounded-xl border border-border bg-muted/40 p-1 gap-1">
               {LEVEL_TABS.map((t) => (
                 <button
                   key={t.id}
@@ -252,7 +252,7 @@ export function GradedReader({
                     setLevelKey(t.id);
                   }}
                   className={cn(
-                    "px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors",
+                    "flex-1 sm:flex-initial px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors text-center",
                     levelKey === t.id
                       ? "bg-background text-foreground shadow-sm"
                       : "text-muted-foreground hover:text-foreground"
@@ -316,11 +316,11 @@ export function GradedReader({
                   key={p.id}
                   className="rounded-xl border border-border/70 bg-background/60 p-3.5 space-y-2"
                 >
-                  <div className="flex items-start justify-between gap-2">
-                    <p className="text-sm sm:text-base leading-relaxed flex-1">
+                  <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+                    <p className="text-sm sm:text-base leading-relaxed flex-1 min-w-0 break-words">
                       {p.textEn}
                     </p>
-                    <div className="flex items-center gap-1 shrink-0">
+                    <div className="flex items-center gap-1 shrink-0 self-end sm:self-start">
                       <Button
                         type="button"
                         variant="ghost"

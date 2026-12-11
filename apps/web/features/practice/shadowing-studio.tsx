@@ -413,13 +413,13 @@ export function ShadowingStudio({
                     : "border-border bg-background/60"
                 )}
               >
-                <div className="flex items-start justify-between gap-2">
-                  <div className="space-y-1">
-                    <div className="flex items-center gap-2">
-                      <span className="text-xs font-bold text-muted-foreground">
+                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+                  <div className="space-y-1 min-w-0 flex-1">
+                    <div className="flex items-start gap-2">
+                      <span className="text-xs font-bold text-muted-foreground pt-0.5">
                         #{idx + 1}
                       </span>
-                      <p className="font-semibold text-sm sm:text-base">
+                      <p className="font-semibold text-sm sm:text-base break-words">
                         {line.textEn}
                       </p>
                     </div>
@@ -441,7 +441,7 @@ export function ShadowingStudio({
                     size="sm"
                     disabled={saved || isSavingSrs}
                     onClick={() => handleSaveLine(srsId)}
-                    className="gap-1 h-8 px-2.5 text-xs shrink-0"
+                    className="gap-1 h-8 px-2.5 text-xs shrink-0 self-end sm:self-start"
                   >
                     {saved ? (
                       <>
@@ -495,7 +495,7 @@ export function ShadowingStudio({
                     <audio
                       controls
                       src={audioUrl}
-                      className="h-8 max-w-full sm:max-w-[240px]"
+                      className="h-9 w-full sm:w-[240px] min-w-0"
                     />
                   )}
                 </div>

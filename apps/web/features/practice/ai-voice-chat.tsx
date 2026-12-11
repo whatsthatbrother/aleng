@@ -322,7 +322,7 @@ export function AiVoiceChat({
               <div
                 key={msg.id}
                 className={cn(
-                  "rounded-2xl border p-3.5 space-y-2 max-w-[92%]",
+                  "rounded-2xl border p-3.5 space-y-2 max-w-[92%] break-words",
                   msg.role === "assistant"
                     ? "bg-sky-500/5 border-sky-500/25 mr-auto"
                     : "bg-emerald-500/10 border-emerald-500/30 ml-auto"
@@ -418,7 +418,7 @@ export function AiVoiceChat({
               onChange={(e) => setInputValue(e.target.value)}
               disabled={isSending}
               placeholder="Shkruaj përgjigjen tënde në anglisht..."
-              className="flex-1 min-w-[200px]"
+              className="w-full sm:w-auto sm:flex-1 min-w-0"
             />
 
             <Button
