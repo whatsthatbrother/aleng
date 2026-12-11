@@ -1,11 +1,9 @@
 import {
   getAllGrammarTopics,
-  getCuratedResources,
   getIdioms,
   getIrregularVerbs,
   getLibraryVocab,
   getPhrasalVerbs,
-  getStudyGuides,
   getTechJargon,
 } from "@aleng/content";
 import { EnglishLibrary } from "@/features/library/english-library";
@@ -19,8 +17,6 @@ export default async function LibraryPage() {
   const idioms = getIdioms();
   const grammarTopics = getAllGrammarTopics();
   const techJargon = getTechJargon();
-  const resources = getCuratedResources();
-  const studyGuides = getStudyGuides();
 
   let isAuthenticated = false;
   let initialAccent: AccentPref | undefined;
@@ -64,8 +60,6 @@ export default async function LibraryPage() {
       idioms={idioms}
       grammarTopics={grammarTopics}
       techJargon={techJargon}
-      resources={resources}
-      studyGuides={studyGuides}
       isAuthenticated={isAuthenticated}
       initialAccent={initialAccent}
       serverSavedItems={serverSavedItems}

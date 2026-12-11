@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   BookMarked,
+  Compass,
   Flame,
   LogIn,
   LogOut,
@@ -31,13 +32,24 @@ export interface AppShellUser {
   reviewBadgeCount: number;
 }
 
-const navItems = [
+const navItems: Array<{
+  href: string;
+  label: string;
+  shortLabel?: string;
+  icon: typeof Map;
+}> = [
   { href: "/learn", label: "Mëso", icon: Map },
   { href: "/review", label: "Përsërit", icon: RotateCcw },
   { href: "/practice", label: "Praktiko", icon: Mic },
   { href: "/library", label: "Biblioteka", icon: BookMarked },
+  {
+    href: "/resources",
+    label: "Burime & Media",
+    shortLabel: "Burime",
+    icon: Compass,
+  },
   { href: "/profile", label: "Profili", icon: User },
-] as const;
+];
 
 export function AppShell({
   children,
@@ -234,7 +246,7 @@ export function AppShell({
         aria-label="Navigimi në mobile"
         className="fixed inset-x-0 bottom-0 z-30 border-t border-border/70 bg-background/95 backdrop-blur-md md:hidden print:hidden"
       >
-        <div className="grid grid-cols-5 h-16">
+        <div className="grid grid-cols-6 h-16">
           {navItems.map((item) => {
             const Icon = item.icon;
             const active =
@@ -247,7 +259,7 @@ export function AppShell({
                 href={item.href}
                 prefetch={false}
                 className={cn(
-                  "relative flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition-colors",
+                  "relative flex flex-col items-center justify-center gap-1 text-[10px] font-semibold transition-colors",
                   active
                     ? "text-emerald-700 dark:text-emerald-400"
                     : "text-muted-foreground"
@@ -261,7 +273,9 @@ export function AppShell({
                     </span>
                   )}
                 </div>
-                <span>{item.label}</span>
+                <span className="truncate max-w-full px-0.5">
+                  {item.shortLabel ?? item.label}
+                </span>
               </Link>
             );
           })}
