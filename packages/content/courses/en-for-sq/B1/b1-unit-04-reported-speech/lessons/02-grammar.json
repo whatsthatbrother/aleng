@@ -122,11 +122,11 @@
       "promptSq": "Zgjidh raportimin e saktë të frazës 'Where do you live?':",
       "options": [
         "He asked me where did I live.",
-        "He asked me where I lived.",
         "He told where I live.",
-        "kompromis / zgjidhje e mesme (kujdes: jo veç 'turpërim'!)"
+        "kompromis / zgjidhje e mesme (kujdes: jo veç 'turpërim'!)",
+        "He asked me where I lived."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_DO_SUPPORT",
         "ALB_WORD_ORDER"
@@ -215,12 +215,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
+        "She asked me where I worked.",
         "She asked me where did I work.",
         "She asked me where do I work.",
-        "She asked me where I worked.",
         "She asked to me where I worked."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "Në pyetjet e zhdrejta nuk përdoret 'do/did' dhe kryefjala del para foljes. Forma e saktë: \"She asked me where I worked.\".",
       "errorTags": [
         "ALB_DO_SUPPORT"

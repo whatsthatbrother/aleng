@@ -13,11 +13,11 @@
       "promptSq": "Cila fjali është e saktë?",
       "options": [
         "I don't see nothing.",
-        "I don't see anything.",
         "You know where is it?",
-        "Does you live here?"
+        "Does you live here?",
+        "I don't see anything."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Përdor 'don't ... anything' (pa mohim të dyfishtë).",
       "errorTags": [
         "ALB_DOUBLE_NEGATION"
@@ -63,12 +63,12 @@
       "promptSq": "Dëgjo dhe zgjidh:",
       "audioTextEn": "Go straight for two minutes.",
       "options": [
-        "Ec drejt për dy minuta.",
         "Kthehu djathtas.",
+        "Ec drejt për dy minuta.",
         "A është larg?",
         "Banka është majtas."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'Go straight' = ec drejt.",
       "errorTags": []
     },
@@ -98,12 +98,12 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"straight\"?",
       "options": [
+        "drejt",
         "familje",
         "bibliotekë",
-        "drejt",
         "faturë"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "\"straight\" do të thotë \"drejt\". Shembull: \"Go straight for two minutes.\"",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -138,12 +138,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"bridge\" në kontekstin e mësimit?",
       "options": [
-        "urë",
         "rrugë",
+        "urë",
         "bulevard",
         "shesh"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -208,12 +208,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"bank\" në kontekstin e mësimit?",
       "options": [
-        "bankë",
         "rrugë",
         "bulevard",
+        "bankë",
         "shesh"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

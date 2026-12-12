@@ -62,7 +62,10 @@ function hasAnswer(exercise: Exercise, answer: unknown): boolean {
   switch (exercise.kind) {
     case "multiple_choice":
     case "listen_select":
-      return typeof answer === "number";
+      return (
+        typeof answer === "number" ||
+        (typeof answer === "string" && answer.trim().length > 0)
+      );
     case "word_bank":
     case "reorder_sentence":
       return Array.isArray(answer) && answer.length > 0;
@@ -97,11 +100,15 @@ function formatExpectedAnswer(exercise: Exercise, expected: unknown): string {
 
 function formatUserAnswerText(exercise: Exercise, answer: unknown): string {
   if (
-    (exercise.kind === "multiple_choice" ||
-      exercise.kind === "listen_select") &&
-    typeof answer === "number"
+    exercise.kind === "multiple_choice" ||
+    exercise.kind === "listen_select"
   ) {
-    return exercise.options[answer] ?? String(answer);
+    if (typeof answer === "number") {
+      return exercise.options[answer] ?? String(answer);
+    }
+    if (typeof answer === "string") {
+      return answer;
+    }
   }
   if (Array.isArray(answer)) {
     return answer.join(" ");
@@ -144,6 +151,7 @@ export function LessonPlayer({
     }))
   );
   const [exIndex, setExIndex] = useState(0);
+  const [retryRound, setRetryRound] = useState(0);
   const [userAnswer, setUserAnswer] = useState<unknown>(null);
   const [gradeResult, setGradeResult] = useState<GradeResult | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
@@ -330,6 +338,7 @@ export function LessonPlayer({
       }))
     );
     setExIndex(0);
+    setRetryRound((r) => r + 1);
     setUserAnswer(null);
     setGradeResult(null);
     setAiExplain(null);
@@ -400,15 +409,18 @@ export function LessonPlayer({
             {currentExercise.kind === "multiple_choice" ||
             currentExercise.kind === "listen_select" ? (
               <MultipleChoiceExercise
-                key={`${currentExercise.id}-${currentEntry.attempt}`}
+                key={`${currentExercise.id}-${currentEntry.attempt}-${retryRound}`}
                 exercise={currentExercise}
                 accent={accent}
-                selectedIndex={
-                  typeof userAnswer === "number" ? userAnswer : null
+                attempt={currentEntry.attempt + retryRound * 10}
+                selectedAnswer={
+                  typeof userAnswer === "string" || typeof userAnswer === "number"
+                    ? userAnswer
+                    : null
                 }
                 disabled={Boolean(gradeResult)}
                 isChecked={Boolean(gradeResult)}
-                onSelect={(idx) => setUserAnswer(idx)}
+                onSelect={(optionText) => setUserAnswer(optionText)}
               />
             ) : currentExercise.kind === "word_bank" ||
               currentExercise.kind === "reorder_sentence" ? (

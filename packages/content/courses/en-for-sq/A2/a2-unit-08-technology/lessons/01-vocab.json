@@ -437,12 +437,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjalë përdoret kur shton një dokument ose foto në email?",
       "options": [
-        "signal",
         "attach",
+        "signal",
         "battery",
         "screen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Attach' = bashkëngjit ('attach a file')."
     },
@@ -481,12 +481,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
       "audioTextEn": "Please update the app to fix the problem.",
       "options": [
-        "Ju lutem përditësojeni aplikacionin për ta zgjidhur problemin.",
         "Fshini fjalëkalimin tuaj tani.",
         "Nuk ka valë telefoni këtu.",
+        "Ju lutem përditësojeni aplikacionin për ta zgjidhur problemin.",
         "Bleva një recetë të re."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [],
       "explanationSq": "'Update the app' = përditëso aplikacionin."
     },
@@ -564,12 +564,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"password\" në kontekstin e mësimit?",
       "options": [
-        "fjalëkalim",
         "pajisje",
+        "fjalëkalim",
         "ekran",
         "tastierë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -583,10 +583,10 @@
       "options": [
         "device",
         "screen",
-        "download",
-        "keyboard"
+        "keyboard",
+        "download"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -638,12 +638,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"battery\" në kontekstin e mësimit?",
       "options": [
-        "bateri",
         "pajisje",
         "ekran",
+        "bateri",
         "tastierë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

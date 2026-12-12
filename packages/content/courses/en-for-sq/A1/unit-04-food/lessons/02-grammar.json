@@ -140,12 +140,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë?",
       "options": [
-        "I need a water.",
         "I need some water.",
+        "I need a water.",
         "I need waters.",
         "Need water."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Water' është i panumërueshëm: përdorim 'some water' ose 'a glass of water'.",
       "errorTags": [
         "ALB_UNCOUNTABLE"
@@ -213,11 +213,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "Give me a apple.",
-        "Give me apple.",
         "Give me an apple.",
+        "Give me apple.",
         "Give to me an apple."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "Para tingullit zanor përdor 'an', jo 'a'. Forma e saktë: \"Give me an apple.\".",
       "errorTags": [
         "ALB_ARTICLE_MISUSE"
@@ -255,12 +255,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"bread\" në kontekstin e mësimit?",
       "options": [
-        "bukë",
         "djathë",
         "vezë",
+        "bukë",
         "gjalpë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -272,12 +272,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "cheese",
       "options": [
+        "cheese",
         "bread",
         "egg",
-        "cheese",
         "butter"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -327,12 +327,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"milk\" në kontekstin e mësimit?",
       "options": [
-        "qumësht",
         "bukë",
         "djathë",
-        "vezë"
+        "vezë",
+        "qumësht"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

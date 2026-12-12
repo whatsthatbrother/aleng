@@ -121,12 +121,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali zbaton rregullin e 'lest' pa asnjë gabim?",
       "options": [
-        "She saved an offline copy lest the cloud node fail overnight.",
         "She saved an offline copy lest the cloud node doesn't fail overnight.",
         "She saved an offline copy lest the cloud node fails not.",
-        "She saved an offline copy lest the don't cloud node fail overnight."
+        "She saved an offline copy lest the don't cloud node fail overnight.",
+        "She saved an offline copy lest the cloud node fail overnight."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_DOUBLE_NEGATION"
       ],
@@ -215,12 +215,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
+        "Suffice it to say that delays hurt confidence.",
         "Suffices it to say that delays hurt confidence.",
         "Suffice to saying that delays hurt confidence.",
-        "Suffice it to say that delays hurt confidence.",
         "It suffices to say delays hurt confidence."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "Formula fikse është në lidhësore pa '-s': 'Suffice it to say...'. Forma e saktë: \"Suffice it to say that delays hurt confidence.\".",
       "errorTags": [
         "ALB_3RD_PERSON_S"

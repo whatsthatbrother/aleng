@@ -55,11 +55,11 @@
       "promptSq": "Si pyet 'Si është moti sot?'",
       "options": [
         "How is weather?",
-        "What's the weather like today?",
         "It's freezing outside!",
+        "What's the weather like today?",
         "Is sunny today?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'What's the weather like...?' është pyetja standarde.",
       "errorTags": []
     },
@@ -69,12 +69,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "It's freezing outside!",
       "options": [
-        "Është acar (shumë ftohtë) jashtë!",
         "Është vapë e madhe!",
         "Po bie borë në dimër.",
+        "Është acar (shumë ftohtë) jashtë!",
         "Mos e harro çadrën."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Freezing' = ngrirës / acar.",
       "errorTags": []
     },
@@ -146,11 +146,11 @@
       "audioTextEn": "What's the weather like today?",
       "options": [
         "natën e mirë (vetëm kur ndahesh ose para gjumit)",
-        "Si është moti sot?",
         "Ai është miku im nga qyteti.",
-        "A je ti kolegu im në Londër?"
+        "A je ti kolegu im në Londër?",
+        "Si është moti sot?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "\"What's the weather like today?\" do të thotë \"Si është moti sot?\". Pyetja më e zakonshme për motin ('like' këtu do të thotë 'si').",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -181,12 +181,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"summer\" në kontekstin e mësimit?",
       "options": [
-        "verë",
         "mot",
         "diell",
-        "shi"
+        "shi",
+        "verë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -198,12 +198,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "autumn",
       "options": [
+        "autumn",
         "weather",
         "sun",
-        "autumn",
         "rain"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],

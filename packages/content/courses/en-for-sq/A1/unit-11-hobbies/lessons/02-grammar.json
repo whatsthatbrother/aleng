@@ -121,11 +121,11 @@
       "promptSq": "Cila fjali e ka rendin e saktë?",
       "options": [
         "She goes usually to the park.",
-        "She usually goes to the park.",
         "Usually she goes to park.",
-        "She never doesn't go."
+        "She never doesn't go.",
+        "She usually goes to the park."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Ndajfolja 'usually' vendoset para foljes 'goes'.",
       "errorTags": [
         "ALB_WORD_ORDER"
@@ -153,12 +153,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë me 'never'?",
       "options": [
-        "I don't never drink tea.",
         "I never drink tea.",
+        "I don't never drink tea.",
         "I drink never tea.",
         "Never don't I drink tea."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Never' nuk bashkohet me 'don't' dhe vjen para foljes.",
       "errorTags": [
         "ALB_DOUBLE_NEGATION",
@@ -205,11 +205,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "I never don't go to the gym.",
-        "I don't never go to the gym.",
         "I never go to the gym.",
+        "I don't never go to the gym.",
         "Never I goes to the gym."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "'Never' është vetë mohim, ndaj nuk vihet 'don't' me të. Forma e saktë: \"I never go to the gym.\".",
       "errorTags": [
         "ALB_DOUBLE_NEGATION"
@@ -246,12 +246,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"hobby\" në kontekstin e mësimit?",
       "options": [
-        "hobi",
         "muzikë",
         "këngë",
+        "hobi",
         "kitarrë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -318,12 +318,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"piano\" në kontekstin e mësimit?",
       "options": [
-        "piano",
         "hobi",
         "muzikë",
-        "këngë"
+        "këngë",
+        "piano"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

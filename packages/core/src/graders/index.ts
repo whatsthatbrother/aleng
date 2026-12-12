@@ -122,6 +122,42 @@ function buildAlmostFields(match: {
   };
 }
 
+export interface ShuffledChoiceOption {
+  text: string;
+  originalIndex: number;
+}
+
+/**
+ * Deterministically shuffles multiple-choice/listen-select options for a given seed
+ * (e.g. `${exercise.id}:${attempt}`) while preserving each option's original index.
+ */
+export function shuffleChoiceOptions(
+  options: readonly string[],
+  seedStr: string
+): ShuffledChoiceOption[] {
+  const arr: ShuffledChoiceOption[] = options.map((text, originalIndex) => ({
+    text,
+    originalIndex,
+  }));
+  let seed = 2166136261;
+  for (let i = 0; i < seedStr.length; i++) {
+    seed ^= seedStr.charCodeAt(i);
+    seed = Math.imul(seed, 16777619);
+  }
+  const nextRand = () => {
+    seed += 0x6d2b79f5;
+    let t = seed;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(nextRand() * (i + 1));
+    [arr[i], arr[j]] = [arr[j]!, arr[i]!];
+  }
+  return arr;
+}
+
 export function gradeExercise(
   exercise: Exercise,
   userAnswer: unknown
@@ -134,7 +170,13 @@ export function gradeExercise(
   switch (exercise.kind) {
     case "multiple_choice":
     case "listen_select": {
-      const correct = userAnswer === exercise.correctIndex;
+      const expectedText = (exercise.options[exercise.correctIndex] ?? "").trim();
+      let correct = false;
+      if (typeof userAnswer === "number") {
+        correct = userAnswer === exercise.correctIndex;
+      } else if (typeof userAnswer === "string") {
+        correct = userAnswer.trim() === expectedText;
+      }
       return {
         ...base,
         correct,

@@ -14,10 +14,10 @@
       "options": [
         "Am from Albania.",
         "I am teacher.",
-        "I am a teacher.",
-        "I are a teacher."
+        "I are a teacher.",
+        "I am a teacher."
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "Duhet përemri 'I', forma 'am' dhe nyja 'a' para profesionit në njëjës.",
       "errorTags": [
         "ALB_SUBJECT_DROP",
@@ -31,11 +31,11 @@
       "audioTextEn": "How's it going?",
       "options": [
         "Si quhesh?",
-        "Si po shkon?",
         "Sa kohë pa u parë!",
+        "Si po shkon?",
         "Kujdesu për veten!"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'How's it going?' është mënyra e përditshme për të pyetur 'Si po shkon? / Si je?'.",
       "errorTags": []
     },
@@ -128,12 +128,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila pyetje është e saktë në anglisht?",
       "options": [
-        "She is a teacher?",
         "Is she a teacher?",
+        "She is a teacher?",
         "Are she a teacher?",
         "Is she teacher?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Në pyetje folja 'Is' del para kryefjalës 'she', dhe para profesionit 'teacher' vendoset 'a'.",
       "errorTags": [
         "ALB_WORD_ORDER",
@@ -163,12 +163,12 @@
       "promptSq": "Dëgjo dhe zgjidh përgjigjen e duhur:",
       "audioTextEn": "Good evening! Welcome to our hotel.",
       "options": [
-        "Mirëmbrëma! Mirë se vini në hotelin tonë.",
         "Natën e mirë! Shihemi nesër në hotel.",
         "Mirëmëngjes! Hoteli është i mbyllur.",
-        "Më falni, nuk jam në hotel."
+        "Më falni, nuk jam në hotel.",
+        "Mirëmbrëma! Mirë se vini në hotelin tonë."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Good evening' = Mirëmbrëma; 'Welcome to...' = Mirë se vini në...",
       "errorTags": []
     },

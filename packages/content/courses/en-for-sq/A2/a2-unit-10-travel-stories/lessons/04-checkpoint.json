@@ -12,12 +12,12 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh fjalinë e saktë:",
       "options": [
-        "Where is my luggages?",
         "Where is my luggage?",
+        "Where is my luggages?",
         "Where are my luggage?",
         "My flight was delayed."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_UNCOUNTABLE"
       ],
@@ -82,12 +82,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
       "audioTextEn": "All passengers need a boarding pass and a valid passport.",
       "options": [
-        "Të gjithë pasagjerët kanë nevojë për kartë imbarkimi dhe pasaportë të vlefshme.",
         "Fluturimi u anulua për shkak të shiut.",
         "Mëngjesi shërbehet në orën shtatë.",
+        "Të gjithë pasagjerët kanë nevojë për kartë imbarkimi dhe pasaportë të vlefshme.",
         "Unë nuk shkova në intervistë."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [],
       "explanationSq": "'Boarding pass' = kartë imbarkimi."
     },
@@ -116,11 +116,11 @@
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"reservation\"?",
       "options": [
         "udhëtoj",
-        "blej",
         "rezervim",
+        "blej",
         "shkruaj"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "\"reservation\" do të thotë \"rezervim\". Shembull: \"I have a reservation under the name Krasniqi.\"",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -131,12 +131,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"lounge\" në kontekstin e mësimit?",
       "options": [
-        "sallë pritjeje",
         "bagazhe (e panumërueshme)",
         "marrja e bagazheve",
+        "sallë pritjeje",
         "doganë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -150,10 +150,10 @@
       "options": [
         "luggage",
         "baggage claim",
-        "boarding",
-        "customs"
+        "customs",
+        "boarding"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -203,12 +203,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"refund\" në kontekstin e mësimit?",
       "options": [
-        "rimbursim",
         "bagazhe (e panumërueshme)",
         "marrja e bagazheve",
-        "doganë"
+        "doganë",
+        "rimbursim"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

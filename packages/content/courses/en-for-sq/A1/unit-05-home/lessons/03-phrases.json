@@ -55,11 +55,11 @@
       "promptSq": "Si i thua një mysafiri 'Ndjehu si në shtëpinë tënde!'?",
       "options": [
         "Do yourself in house!",
-        "Make yourself at home!",
         "Be your house!",
+        "Make yourself at home!",
         "I'm at home."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Shprehja fikse në anglisht është 'Make yourself at home!' (me 'make', jo 'do').",
       "errorTags": [
         "ALB_MAKE_DO"
@@ -147,11 +147,11 @@
       "audioTextEn": "Make yourself at home!",
       "options": [
         "Është ngrohtë dhe me diell në korrik.",
-        "Ndjehu si në shtëpinë tënde!",
         "Është acar (shumë ftohtë) jashtë!",
-        "Punoj në një zyrë të madhe."
+        "Punoj në një zyrë të madhe.",
+        "Ndjehu si në shtëpinë tënde!"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "\"Make yourself at home!\" do të thotë \"Ndjehu si në shtëpinë tënde!\". Mikpritja klasike kur të vjen dikush për vizitë.",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -184,12 +184,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"stairs\" në kontekstin e mësimit?",
       "options": [
-        "shkallë",
         "dhomë",
         "kuzhinë",
-        "dhomë gjumi"
+        "dhomë gjumi",
+        "shkallë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -201,12 +201,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "elevator",
       "options": [
+        "elevator",
         "room",
         "kitchen",
-        "elevator",
         "bedroom"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],

@@ -13,11 +13,11 @@
       "promptSq": "Cila fjali është e saktë?",
       "options": [
         "She can to speak German.",
-        "She cans speak German.",
         "She can speak German.",
+        "She cans speak German.",
         "She is speak German."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "Pas 'can' vjen folja e thjeshtë 'speak'.",
       "errorTags": []
     },
@@ -26,12 +26,12 @@
       "kind": "multiple_choice",
       "promptSq": "Ku i merr librat FALAS për t'i lexuar e për t'i kthyer?",
       "options": [
-        "At the library",
         "At the office",
         "At the factory",
+        "At the library",
         "At the meeting"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Library' është biblioteka (false friend me 'librari').",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -59,12 +59,12 @@
       "promptSq": "Dëgjo dhe zgjidh:",
       "audioTextEn": "What do you do for a living?",
       "options": [
-        "Çfarë pune bën?",
         "Ku jeton?",
         "A di të ngasësh makinën?",
-        "Sa orë punon?"
+        "Sa orë punon?",
+        "Çfarë pune bën?"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "Frazë klasike për të pyetur profesionin.",
       "errorTags": []
     },
@@ -94,10 +94,10 @@
       "options": [
         "familje",
         "bibliotekë",
-        "flas",
-        "faturë"
+        "faturë",
+        "flas"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "\"speak\" do të thotë \"flas\". Shembull: \"I can speak Albanian and English.\"",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -149,12 +149,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "colleague",
       "options": [
+        "colleague",
         "job",
         "career",
-        "colleague",
         "office"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -203,12 +203,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"dentist\" në kontekstin e mësimit?",
       "options": [
-        "dentist",
         "punë / vend pune",
+        "dentist",
         "karrierë",
         "zyrë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

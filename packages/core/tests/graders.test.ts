@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
 import type { Exercise } from "@aleng/content";
-import { gradeExercise, normalizeAnswer } from "../src/graders/index.js";
+import {
+  gradeExercise,
+  normalizeAnswer,
+  shuffleChoiceOptions,
+} from "../src/graders/index.js";
 
 describe("normalizeAnswer", () => {
   it("normalizes whitespace, case, smart apostrophes, and trailing punctuation", () => {
@@ -33,6 +37,42 @@ describe("gradeExercise", () => {
       errorTags: [],
     };
     expect(gradeExercise(ls, 0).correct).toBe(true);
+    expect(gradeExercise(ls, "Tung").correct).toBe(true);
+    expect(gradeExercise(ls, "Mirupafshim").correct).toBe(false);
+  });
+
+  it("grades shuffled multiple_choice and listen_select accurately regardless of displayed order", () => {
+    const mc: Exercise = {
+      id: "ex-shuffle-mc",
+      kind: "multiple_choice",
+      promptSq: "Çfarë do të thotë 'library'?",
+      options: ["Librari", "Bibliotekë", "Shkollë", "Kafene"],
+      correctIndex: 1,
+      explanationSq: "Library = bibliotekë.",
+      errorTags: ["ALB_FALSE_FRIEND"],
+    };
+
+    for (let attempt = 1; attempt <= 6; attempt++) {
+      const shuffled = shuffleChoiceOptions(mc.options, `${mc.id}:${attempt}`);
+      expect(shuffled).toHaveLength(4);
+      const correctDisplayItem = shuffled.find(
+        (item) => item.originalIndex === mc.correctIndex
+      )!;
+      const wrongDisplayItem = shuffled.find(
+        (item) => item.originalIndex !== mc.correctIndex
+      )!;
+
+      // Grading by selected option text works regardless of display position
+      expect(gradeExercise(mc, correctDisplayItem.text).correct).toBe(true);
+      expect(gradeExercise(mc, wrongDisplayItem.text).correct).toBe(false);
+      // Grading by mapped originalIndex also works
+      expect(gradeExercise(mc, correctDisplayItem.originalIndex).correct).toBe(
+        true
+      );
+      expect(gradeExercise(mc, wrongDisplayItem.originalIndex).correct).toBe(
+        false
+      );
+    }
   });
 
   it("grades translations, word_bank, reorder_sentence, and fill_blank with normalization & alternates", () => {

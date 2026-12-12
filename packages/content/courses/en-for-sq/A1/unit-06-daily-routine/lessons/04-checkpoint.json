@@ -12,12 +12,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë?",
       "options": [
-        "She wake up at 7.",
         "She wakes up at 7.",
+        "She wake up at 7.",
         "She do breakfast.",
         "Wakes up at 7."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Me 'she' folja merr '-s': wakes up.",
       "errorTags": [
         "ALB_3RD_PERSON_S"
@@ -60,12 +60,12 @@
       "promptSq": "Dëgjo dhe zgjidh:",
       "audioTextEn": "I make breakfast at eight.",
       "options": [
-        "Përgatis mëngjesin në tetë.",
         "Bëj detyrat në tetë.",
         "Zgjohem në shtatë.",
-        "Fle në dhjetë."
+        "Fle në dhjetë.",
+        "Përgatis mëngjesin në tetë."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Make breakfast' = përgatis mëngjesin.",
       "errorTags": [
         "ALB_MAKE_DO"
@@ -101,11 +101,11 @@
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"every day\"?",
       "options": [
         "në kohë",
-        "në mëngjes",
         "çdo ditë",
+        "në mëngjes",
         "pas pune"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "\"every day\" do të thotë \"çdo ditë\". Shembull: \"I drink coffee every day.\"",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -138,12 +138,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"get dressed\" në kontekstin e mësimit?",
       "options": [
-        "vishem",
         "zgjohem",
         "ngrihem nga shtrati",
+        "vishem",
         "dush"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -155,12 +155,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "commute",
       "options": [
+        "commute",
         "wake up",
         "get up",
-        "commute",
         "shower"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -210,12 +210,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"arrive\" në kontekstin e mësimit?",
       "options": [
-        "mbërrij",
         "zgjohem",
         "ngrihem nga shtrati",
-        "dush"
+        "dush",
+        "mbërrij"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

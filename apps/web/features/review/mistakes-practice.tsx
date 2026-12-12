@@ -40,7 +40,10 @@ function hasAnswer(exercise: Exercise, answer: unknown): boolean {
   switch (exercise.kind) {
     case "multiple_choice":
     case "listen_select":
-      return typeof answer === "number";
+      return (
+        typeof answer === "number" ||
+        (typeof answer === "string" && answer.trim().length > 0)
+      );
     case "word_bank":
     case "reorder_sentence":
       return Array.isArray(answer) && answer.length > 0;
@@ -259,12 +262,15 @@ export function MistakesPractice({
               key={`${currentExercise.id}-${attemptKey}`}
               exercise={currentExercise}
               accent={accent}
-              selectedIndex={
-                typeof userAnswer === "number" ? userAnswer : null
+              attempt={attemptKey + 1}
+              selectedAnswer={
+                typeof userAnswer === "string" || typeof userAnswer === "number"
+                  ? userAnswer
+                  : null
               }
               disabled={Boolean(gradeResult)}
               isChecked={Boolean(gradeResult)}
-              onSelect={(idx) => setUserAnswer(idx)}
+              onSelect={(optionText) => setUserAnswer(optionText)}
             />
           ) : currentExercise.kind === "word_bank" ||
             currentExercise.kind === "reorder_sentence" ? (

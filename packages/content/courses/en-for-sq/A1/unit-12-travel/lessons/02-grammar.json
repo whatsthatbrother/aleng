@@ -120,12 +120,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë?",
       "options": [
-        "Where are my luggages?",
         "Where is my luggage?",
+        "Where are my luggages?",
         "I need two informations.",
         "My informations is here."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Luggage' është i panumërueshëm: pa '-s' dhe me 'is'.",
       "errorTags": [
         "ALB_UNCOUNTABLE"
@@ -206,11 +206,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "Please say me the gate number.",
-        "Please tell to me the gate number.",
         "Please tell me the gate number.",
+        "Please tell to me the gate number.",
         "Please speak me the gate number."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "Kur përmend kujt po i flet ('me', 'him', 'us'), përdor 'tell', jo 'say'. Forma e saktë: \"Please tell me the gate number.\".",
       "errorTags": [
         "ALB_SAY_TELL"
@@ -246,12 +246,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"travel\" në kontekstin e mësimit?",
       "options": [
-        "udhëtoj",
         "udhëtim i shkurtër",
         "udhëtim (rrugëtim)",
+        "udhëtoj",
         "aeroport"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -263,12 +263,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "trip",
       "options": [
+        "trip",
         "travel",
         "journey",
-        "trip",
         "airport"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -318,12 +318,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"flight\" në kontekstin e mësimit?",
       "options": [
-        "fluturim",
         "udhëtoj",
         "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
+        "udhëtim (rrugëtim)",
+        "fluturim"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

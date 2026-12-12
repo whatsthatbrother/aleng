@@ -54,12 +54,12 @@
       "kind": "multiple_choice",
       "promptSq": "Si pyet natyrshëm 'Si mund të shkoj te stacioni?'",
       "options": [
-        "How I go to station?",
         "How do I get to the station?",
+        "How I go to station?",
         "Where go the station?",
         "You can't miss it."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'How do I get to...?' është shprehja më natyrale.",
       "errorTags": [
         "ALB_DO_SUPPORT",
@@ -72,12 +72,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "Is it far from here?",
       "options": [
-        "A është larg prej këtu?",
         "A është afër bankës?",
         "Kam humbur rrugën.",
+        "A është larg prej këtu?",
         "Kthehu djathtas."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Far from here' = larg prej këtu.",
       "errorTags": []
     },
@@ -147,11 +147,11 @@
       "audioTextEn": "How do I get to the station?",
       "options": [
         "Buka është e freskët.",
-        "Si mund të shkoj te stacioni?",
         "Do të doja të porosis.",
-        "Karriget janë në kuzhinë."
+        "Karriget janë në kuzhinë.",
+        "Si mund të shkoj te stacioni?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "\"How do I get to the station?\" do të thotë \"Si mund të shkoj te stacioni?\". Mënyra më e zakonshme për të pyetur rrugën ('get to' = arrij te).",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -184,12 +184,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"museum\" në kontekstin e mësimit?",
       "options": [
-        "muze",
         "rrugë",
+        "muze",
         "bulevard",
         "shesh"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -201,12 +201,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "park",
       "options": [
+        "park",
         "street",
         "avenue",
-        "park",
         "square"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -256,12 +256,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"bookshop\" në kontekstin e mësimit?",
       "options": [
-        "librari (dyqan)",
         "rrugë",
         "bulevard",
+        "librari (dyqan)",
         "shesh"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

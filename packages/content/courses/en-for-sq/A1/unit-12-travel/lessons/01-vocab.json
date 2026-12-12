@@ -446,12 +446,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "I have a reservation at this hotel.",
       "options": [
-        "Kam një rezervim në këtë hotel.",
         "Bagazhi im është i rëndë.",
         "Ku është porta e nisjes?",
-        "Fluturim të mbarë!"
+        "Fluturim të mbarë!",
+        "Kam një rezervim në këtë hotel."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Reservation' = rezervim.",
       "errorTags": []
     },
@@ -551,12 +551,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"airport\" në kontekstin e mësimit?",
       "options": [
-        "aeroport",
         "udhëtoj",
         "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
+        "udhëtim (rrugëtim)",
+        "aeroport"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -568,12 +568,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "ticket",
       "options": [
+        "ticket",
         "travel",
         "trip",
-        "ticket",
         "journey"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],

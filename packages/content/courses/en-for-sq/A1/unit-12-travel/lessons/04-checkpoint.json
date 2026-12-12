@@ -13,11 +13,11 @@
       "promptSq": "Cila fjali është 100% e saktë në anglisht?",
       "options": [
         "Say me where is my luggages.",
-        "Tell me where my luggage is.",
         "Tell me where my luggages are.",
+        "Tell me where my luggage is.",
         "Need some informations."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Tell me' (jo 'say me') dhe 'luggage is' (i panumërueshëm).",
       "errorTags": [
         "ALB_SAY_TELL",
@@ -61,12 +61,12 @@
       "promptSq": "Dëgjo dhe zgjidh:",
       "audioTextEn": "Have a safe flight!",
       "options": [
-        "Fluturim të mbarë!",
         "Fluturimi im ka vonesë.",
         "Ku është pasaporta?",
-        "Kam një rezervim."
+        "Kam një rezervim.",
+        "Fluturim të mbarë!"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Have a safe flight!' = Fluturim të mbarë!",
       "errorTags": []
     },
@@ -98,10 +98,10 @@
       "options": [
         "udhëtoj",
         "blej",
-        "fluturim",
-        "shkruaj"
+        "shkruaj",
+        "fluturim"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "\"flight\" do të thotë \"fluturim\". Shembull: \"Have a safe flight!\"",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -152,12 +152,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "plane",
       "options": [
+        "plane",
         "travel",
         "trip",
-        "plane",
         "journey"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -207,12 +207,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"taxi\" në kontekstin e mësimit?",
       "options": [
-        "taksi",
         "udhëtoj",
+        "taksi",
         "udhëtim i shkurtër",
         "udhëtim (rrugëtim)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

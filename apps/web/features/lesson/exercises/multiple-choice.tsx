@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useMemo } from "react";
 import { Turtle, Volume2 } from "lucide-react";
 import type { Exercise } from "@aleng/content";
+import { shuffleChoiceOptions } from "@aleng/core";
 import type { AccentPref } from "@/lib/progress/guest-store";
 import { speakEnglish } from "@/lib/speech/tts";
 import { Button } from "@/components/ui/button";
@@ -16,20 +17,27 @@ type ChoiceExercise = Extract<
 interface MultipleChoiceExerciseProps {
   exercise: ChoiceExercise;
   accent: AccentPref;
-  selectedIndex: number | null;
+  attempt?: number;
+  selectedAnswer: string | number | null;
   disabled: boolean;
   isChecked: boolean;
-  onSelect: (index: number) => void;
+  onSelect: (optionText: string, originalIndex: number) => void;
 }
 
 export function MultipleChoiceExercise({
   exercise,
   accent,
-  selectedIndex,
+  attempt = 1,
+  selectedAnswer,
   disabled,
   isChecked,
   onSelect,
 }: MultipleChoiceExerciseProps) {
+  const shuffledOptions = useMemo(
+    () => shuffleChoiceOptions(exercise.options, `${exercise.id}:${attempt}`),
+    [exercise.id, exercise.options, attempt]
+  );
+
   useEffect(() => {
     if (exercise.kind === "listen_select") {
       const timer = setTimeout(() => {
@@ -43,13 +51,16 @@ export function MultipleChoiceExercise({
     if (disabled) return;
     const handleKey = (e: KeyboardEvent) => {
       const num = Number(e.key);
-      if (num >= 1 && num <= exercise.options.length) {
-        onSelect(num - 1);
+      if (num >= 1 && num <= shuffledOptions.length) {
+        const picked = shuffledOptions[num - 1];
+        if (picked) {
+          onSelect(picked.text, picked.originalIndex);
+        }
       }
     };
     window.addEventListener("keydown", handleKey);
     return () => window.removeEventListener("keydown", handleKey);
-  }, [disabled, exercise.options.length, onSelect]);
+  }, [disabled, shuffledOptions, onSelect]);
 
   return (
     <div className="space-y-5">
@@ -105,16 +116,21 @@ export function MultipleChoiceExercise({
       )}
 
       <div className="space-y-2.5">
-        {exercise.options.map((option, idx) => {
-          const isSelected = selectedIndex === idx;
-          const isCorrectOption = idx === exercise.correctIndex;
+        {shuffledOptions.map((option, displayIdx) => {
+          const isSelected =
+            typeof selectedAnswer === "number"
+              ? selectedAnswer === option.originalIndex
+              : typeof selectedAnswer === "string"
+                ? selectedAnswer === option.text
+                : false;
+          const isCorrectOption = option.originalIndex === exercise.correctIndex;
 
           return (
             <button
-              key={idx}
+              key={`${option.originalIndex}-${displayIdx}`}
               type="button"
               disabled={disabled}
-              onClick={() => onSelect(idx)}
+              onClick={() => onSelect(option.text, option.originalIndex)}
               className={cn(
                 "w-full flex items-center gap-3 rounded-xl border-2 px-4 py-3.5 text-left text-sm sm:text-base font-medium transition-all",
                 !isChecked &&
@@ -142,9 +158,9 @@ export function MultipleChoiceExercise({
                     : "border-border text-muted-foreground"
                 )}
               >
-                {idx + 1}
+                {displayIdx + 1}
               </span>
-              <span className="flex-1">{option}</span>
+              <span className="flex-1">{option.text}</span>
             </button>
           );
         })}

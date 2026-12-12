@@ -13,12 +13,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"health\" në kontekstin e mësimit?",
       "options": [
-        "shëndet",
         "simptomë",
         "temperaturë / ethe",
-        "kollë"
+        "kollë",
+        "shëndet"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -32,10 +32,10 @@
       "options": [
         "health",
         "fever",
-        "symptom",
-        "cough"
+        "cough",
+        "symptom"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -102,12 +102,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "stomachache",
       "options": [
+        "stomachache",
         "health",
         "symptom",
-        "stomachache",
         "fever"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -157,12 +157,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"cold\" në kontekstin e mësimit?",
       "options": [
-        "ftohje",
         "shëndet",
+        "ftohje",
         "simptomë",
         "temperaturë / ethe"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -175,11 +175,11 @@
       "audioTextEn": "flu",
       "options": [
         "health",
-        "symptom",
         "flu",
+        "symptom",
         "fever"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],

@@ -142,11 +142,11 @@
       "promptSq": "Si i përgjigjesh shkurt e saktë pyetjes 'Are you a teacher?'",
       "options": [
         "Yes, I'm.",
-        "Yes, I am.",
         "Yes, am.",
+        "Yes, I am.",
         "Yes, I is."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Përgjigjja e shkurtër pozitive nuk shkurtohet kurrë: thuhet 'Yes, I am.', jo 'Yes, I'm.'.",
       "errorTags": [
         "ALB_SUBJECT_DROP"
@@ -201,11 +201,11 @@
       "audioTextEn": "Are they your colleagues from London?",
       "options": [
         "Ata janë kolegët e tu nga Londra.",
-        "A janë ata kolegët e tu nga Londra?",
         "A je ti kolegu im në Londër?",
+        "A janë ata kolegët e tu nga Londra?",
         "Ata nuk janë nga Londra."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Are they...' është pyetje në shumës: 'A janë ata...?'.",
       "errorTags": [
         "ALB_WORD_ORDER"
@@ -289,12 +289,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"language\" në kontekstin e mësimit?",
       "options": [
-        "gjuhë",
         "mirëseardhje",
         "student / nxënës",
-        "mësues / mësuese"
+        "mësues / mësuese",
+        "gjuhë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -308,10 +308,10 @@
       "options": [
         "welcome",
         "student",
-        "class",
-        "teacher"
+        "teacher",
+        "class"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],

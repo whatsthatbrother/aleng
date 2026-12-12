@@ -435,12 +435,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjalë do të thotë 'nuk jam dakord / nuk pajtohem'?",
       "options": [
+        "disagree",
         "agree",
         "recommend",
-        "disagree",
         "review"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "Parashtesa 'dis-' jep kuptimin e kundërt: 'agree' -> 'disagree'."
     },
@@ -565,12 +565,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"opinion\" në kontekstin e mësimit?",
       "options": [
-        "mendim / opinion",
         "opinion / mendim",
+        "mendim / opinion",
         "recension / vlerësim",
         "artikull"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -583,11 +583,11 @@
       "audioTextEn": "agree",
       "options": [
         "opinion",
-        "review",
         "agree",
+        "review",
         "article"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -637,12 +637,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"recommend\" në kontekstin e mësimit?",
       "options": [
-        "rekomandoj",
         "opinion / mendim",
         "recension / vlerësim",
+        "rekomandoj",
         "artikull"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

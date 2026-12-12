@@ -13,11 +13,11 @@
       "promptSq": "Cila fjali është e saktë?",
       "options": [
         "I want a bread.",
-        "I'd like some bread.",
         "I'd like breads.",
+        "I'd like some bread.",
         "Give me an water."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Bread' është i panumërueshëm dhe merr 'some bread'.",
       "errorTags": [
         "ALB_UNCOUNTABLE"
@@ -47,12 +47,12 @@
       "promptSq": "Dëgjo dhe zgjidh:",
       "audioTextEn": "Can we have the bill, please?",
       "options": [
-        "A mund ta marrim llogarinë, ju lutem?",
         "A mund ta shohim menynë?",
         "Një gotë ujë, ju lutem.",
-        "Për këtu apo me vete?"
+        "Për këtu apo me vete?",
+        "A mund ta marrim llogarinë, ju lutem?"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Can we have the bill, please?' = A mund ta marrim llogarinë?",
       "errorTags": []
     },
@@ -98,10 +98,10 @@
       "options": [
         "çdo ditë",
         "në kohë",
-        "llogari / faturë",
-        "në mëngjes"
+        "në mëngjes",
+        "llogari / faturë"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "\"bill\" do të thotë \"llogari / faturë\". Shembull: \"Can we have the bill, please?\"",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -153,12 +153,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "sugar",
       "options": [
+        "sugar",
         "bread",
         "cheese",
-        "sugar",
         "egg"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -208,12 +208,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"juice\" në kontekstin e mësimit?",
       "options": [
-        "lëng frutash",
         "bukë",
+        "lëng frutash",
         "djathë",
         "vezë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

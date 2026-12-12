@@ -120,12 +120,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali përdor saktë përmbysjen mohore të Tipit 3?",
       "options": [
-        "Had it not been for the backup file, we would have lost months of work.",
         "Hadn't it been for the backup file, we would have lost months of work.",
         "Were it not been for the backup file, we lost work.",
-        "Had it not been for the backup file, we will have lost months of work."
+        "Had it not been for the backup file, we will have lost months of work.",
+        "Had it not been for the backup file, we would have lost months of work."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
@@ -214,12 +214,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
+        "The committee demanded that the director be replaced.",
         "The committee demanded that the director is replaced.",
         "The committee demanded that the director will be replaced.",
-        "The committee demanded that the director be replaced.",
         "The committee demanded that the director to be replaced."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "Lidhësorja formale përdor 'be' (ose 'should be') pa u zgjedhuar në 'is/was'. Forma e saktë: \"The committee demanded that the director be replaced.\".",
       "errorTags": [
         "ALB_3RD_PERSON_S"

@@ -759,11 +759,11 @@
       "promptSq": "Kur hyn në një takim pune në orën 18:30, çfarë thua?",
       "options": [
         "Good night!",
-        "Good evening!",
         "Good morning!",
-        "Goodbye!"
+        "Goodbye!",
+        "Good evening!"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Kur takohesh pas orës 17:00 thua 'Good evening!', ndërsa 'Good night!' thuhet vetëm kur ndahesh.",
       "errorTags": []
     },
@@ -801,12 +801,12 @@
       "kind": "multiple_choice",
       "promptSq": "Një koleg të thotë 'Thank you!'. Si i përgjigjesh me edukatë?",
       "options": [
-        "Excuse me.",
         "You're welcome.",
+        "Excuse me.",
         "Good afternoon.",
         "Sorry."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'You're welcome' do të thotë 'S'ka përse / Ju lutem' si përgjigje ndaj falënderimit.",
       "errorTags": []
     },
@@ -834,11 +834,11 @@
       "audioTextEn": "He is my colleague from the office.",
       "options": [
         "Ai është mësuesi im nga shkolla.",
-        "Ai është kolegu im nga zyra.",
         "Ai është studenti ynë i ri.",
+        "Ai është kolegu im nga zyra.",
         "Ai është miku im nga qyteti."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Colleague' = koleg/e pune.",
       "errorTags": []
     },
@@ -930,12 +930,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"good afternoon\" në kontekstin e mësimit?",
       "options": [
-        "mirëdita (nga ora 12:00 deri në 17:00)",
         "mirëseardhje",
+        "mirëdita (nga ora 12:00 deri në 17:00)",
         "student / nxënës",
         "mësues / mësuese"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -949,10 +949,10 @@
       "options": [
         "welcome",
         "student",
-        "good evening",
-        "teacher"
+        "teacher",
+        "good evening"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],

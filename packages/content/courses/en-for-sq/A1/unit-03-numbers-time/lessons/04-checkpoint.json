@@ -49,11 +49,11 @@
       "promptSq": "Cila është e saktë?",
       "options": [
         "Is ten o'clock.",
-        "It is ten o'clock.",
         "It are ten o'clock.",
-        "Ten o'clock is."
+        "Ten o'clock is.",
+        "It is ten o'clock."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Duhet kryefjala 'It' + 'is'.",
       "errorTags": [
         "ALB_SUBJECT_DROP"
@@ -100,12 +100,12 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"Monday\"?",
       "options": [
+        "e hënë",
         "i qetë",
         "i shpejtë",
-        "e hënë",
         "i rëndësishëm"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "\"Monday\" do të thotë \"e hënë\". Shembull: \"The meeting is on Monday.\"",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -137,12 +137,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"morning\" në kontekstin e mësimit?",
       "options": [
-        "mëngjes",
         "minutë",
+        "mëngjes",
         "sekondë",
         "gjysmë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -209,12 +209,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"noon\" në kontekstin e mësimit?",
       "options": [
-        "mesditë",
         "minutë",
         "sekondë",
+        "mesditë",
         "gjysmë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

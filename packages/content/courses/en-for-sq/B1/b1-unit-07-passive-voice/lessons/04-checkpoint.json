@@ -12,12 +12,12 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh fjalinë e saktë:",
       "options": [
-        "The film was directed from a young Albanian director.",
         "The film was directed by a young Albanian director.",
+        "The film was directed from a young Albanian director.",
         "The film was direct by a young Albanian director.",
         "The film were directed by a young Albanian director."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_PREPOSITION"
       ],
@@ -85,12 +85,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
       "audioTextEn": "The updated schedule was announced early this morning.",
       "options": [
-        "Orari i përditësuar u njoftua herët këtë mëngjes.",
         "Orari nuk është miratuar ende.",
         "Rruga kryesore është në ndërtim.",
-        "me vetëbesim (kujdes: jo 'konfidencial'!)"
+        "me vetëbesim (kujdes: jo 'konfidencial'!)",
+        "Orari i përditësuar u njoftua herët këtë mëngjes."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'Was announced' = u shpall / u njoftua."
     },
@@ -120,11 +120,11 @@
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"repair\"?",
       "options": [
         "çdo ditë",
-        "në kohë",
         "riparoj / rregulloj",
+        "në kohë",
         "në mëngjes"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "\"repair\" do të thotë \"riparoj / rregulloj\". Shembull: \"The old stone bridge is being repaired this month.\"",
       "errorTags": [
         "ALB_FALSE_FRIEND"

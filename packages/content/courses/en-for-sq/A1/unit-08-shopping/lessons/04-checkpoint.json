@@ -13,11 +13,11 @@
       "promptSq": "Cila fjali është e saktë?",
       "options": [
         "I like that shirt red.",
-        "I like that red shirt.",
         "How many is this shirt?",
+        "I like that red shirt.",
         "Is too expensive."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Mbiemri 'red' vendoset para emrit 'shirt'.",
       "errorTags": [
         "ALB_ADJ_POSITION"
@@ -58,12 +58,12 @@
       "promptSq": "Dëgjo dhe zgjidh:",
       "audioTextEn": "I'm just looking, thank you.",
       "options": [
-        "Thjesht po shikoj, faleminderit.",
         "Po e marr!",
         "Sa kushton kjo?",
-        "Paguaj me kartë."
+        "Paguaj me kartë.",
+        "Thjesht po shikoj, faleminderit."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'I'm just looking' = Thjesht po shikoj.",
       "errorTags": []
     },
@@ -99,10 +99,10 @@
       "options": [
         "çdo ditë",
         "në kohë",
-        "para në dorë (kesh)",
-        "në mëngjes"
+        "në mëngjes",
+        "para në dorë (kesh)"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "\"cash\" do të thotë \"para në dorë (kesh)\". Shembull: \"Can I pay by card or cash?\"",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -151,12 +151,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "sale",
       "options": [
+        "sale",
         "shop",
         "market",
-        "sale",
         "mall"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -206,12 +206,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"receipt\" në kontekstin e mësimit?",
       "options": [
-        "kupon / faturë pagese",
         "dyqan",
+        "kupon / faturë pagese",
         "treg",
         "qendër tregtare"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
