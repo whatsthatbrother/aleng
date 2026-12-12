@@ -8,23 +8,18 @@
   "durationMinutes": 25,
   "passingScore": 0.75,
   "xp": 100,
-  "readingPassage": {
-    "titleEn": "How Neighborhood Book Cafés Reshaped Co-Working",
-    "titleSq": "Si e ndryshuan punën moderne kafenetë-librari të lagjes",
-    "textEn": "Over the past decade, independent book cafés in cities across Southeastern Europe have quietly changed how remote professionals organize their workday. Unlike noisy shopping malls or isolated home desks, these spaces offer soft acoustic lighting, reliable Wi-Fi, and a quiet sense of community. When the first community book café opened in central Prishtina five years ago, critics warned that customers would stay for hours over a single espresso. Yet the owners reported that visitors who felt welcomed regularly returned with colleagues, attended evening book launches, and recommended the venue to travelers. Today, three nearby offices have signed monthly passes, proving that if small businesses adapt to flexible habits, everyone benefits."
-  },
   "questions": [
     {
       "id": "ex-b1-v1",
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë miku i rremë 'eventually' në anglisht?",
       "options": [
-        "Eventualisht / ndoshta",
-        "Më në fund / pas një kohe të gjatë",
-        "Për fat të keq",
-        "E përkohshme"
+        "Më në fund / përfundimisht",
+        "Eventualisht / ndoshta në një rast të dytë",
+        "Për fat të keq / në mënyrë të papritur",
+        "Përkohësisht / vetëm për disa ditë pune"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Eventually' = më në fund / në fund të fundit (jo 'eventualisht/ndoshta' = 'possibly')."
     },
     {
@@ -32,12 +27,12 @@
       "skill": "vocab",
       "promptSq": "Zgjidh sinonimin më të saktë për 'reliable' (si te 'reliable Wi-Fi'):",
       "options": [
+        "i zhurmshëm dhe i papërshtatshëm për punë",
         "i besueshëm dhe i qëndrueshëm",
-        "i zhurmshëm",
-        "i paqartë",
-        "Shpërblim financiar"
+        "i paqartë dhe me ndërprerje të shpeshta",
+        "i shtrenjtë dhe vetëm për abonentë biznesi"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'Reliable' = i besueshëm, që nuk të lë në baltë."
     },
     {
@@ -45,12 +40,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë folja frazore 'give up' në kontekst pune a zakonesh?",
       "options": [
-        "Ngre zërin në takim",
+        "Ngre zërin gjatë një debati të tensionuar",
+        "Shpërndaj fletëpalosje për klientët e rinj",
         "Heq dorë / lë diçka",
-        "Shpërndaj fletëpalosje",
-        "prevent"
+        "Shtyj një afat për javën e ardhshme"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Give up' = heq dorë nga një zakon apo përpjekje."
     },
     {
@@ -59,11 +54,11 @@
       "promptSq": "Zgjidh parafjalën e saktë: 'Our team succeeded ___ launching the portal early.'",
       "options": [
         "at",
-        "in",
         "on",
-        "to ignore feedback"
+        "to",
+        "in"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Kolokacioni fiks është 'succeed IN + -ing' (jo 'at')."
     },
     {
@@ -71,12 +66,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh kushtoren e dytë (Second Conditional) të ndërtuar saktë:",
       "options": [
-        "If I would have more time, I will learn German.",
         "If I had more time, I would learn Italian too.",
-        "If I have more time, I would learned Italian.",
-        "If I will have more time, I would learn German."
+        "If I would have more time, I will learn German soon.",
+        "If I have more time, I would have learned Italian.",
+        "If I will have more time, I would learn German well."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Kushtorja e dytë imagjinare merr Past Simple pas 'if' ('If I had...') dhe 'would + verb' në pjesën kryesore."
     },
     {
@@ -84,12 +79,12 @@
       "skill": "grammar",
       "promptSq": "Kthe në formën pësore (Passive Voice): 'They built this bridge in 1995.'",
       "options": [
+        "This bridge is build in 1995 by engineers.",
         "This bridge was built in 1995.",
-        "This bridge is build in 1995.",
-        "This bridge were built in 1995.",
-        "The project is finished by the team yesterday."
+        "This bridge were built in 1995 near the river.",
+        "This bridge has built in 1995 by the city."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "E shkuara pësore njëjës = 'was + V3' ('was built')."
     },
     {
@@ -97,12 +92,12 @@
       "skill": "grammar",
       "promptSq": "Cila fjali shpreh deduksion të sigurt logjik (Modals of Deduction)?",
       "options": [
-        "The lights are off and her coat is gone; she must be already on the bus.",
-        "She has to didn't arrive yet.",
-        "She must can be at home.",
-        "I am used to wake up early for my morning shift."
+        "Her lights are off and her coat is gone; she has to didn't arrive yet.",
+        "Her lights are off and her coat is gone; she must can be at home now.",
+        "Her lights are off and her coat is gone; she must be on the bus.",
+        "Her lights are off and her coat is gone; she must to be on the bus."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Must be' përdoret për siguri të lartë logjike në të tashmen; 'must' dhe 'can' s'bashkohen kurrë."
     },
     {
@@ -110,65 +105,13 @@
       "skill": "grammar",
       "promptSq": "Zgjidh ligjëratën e zhdrejtë (Reported Speech) të saktë: 'He said, \"I will call you tomorrow.\"'",
       "options": [
-        "He said that he would call me the next day.",
-        "He told me that he will called tomorrow.",
-        "He said me that he would call.",
-        "She asked me where did I work last year."
+        "He told to me that he will called me tomorrow.",
+        "He said me that he would call me the next day.",
+        "He told me that he will calling me next day.",
+        "He said that he would call me the next day."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Say' s'merr kundrinor direkt pa 'to', 'will' kthehet në 'would' dhe 'tomorrow' në 'the next day'."
-    },
-    {
-      "id": "ex-b1-r1",
-      "skill": "reading",
-      "promptSq": "Çfarë ofrojnë kafenetë-librari në krahasim me qendrat tregtare të zhurmshme?",
-      "options": [
-        "Ndriçim të butë akustik, Wi-Fi të besueshëm dhe ndjenjë komuniteti.",
-        "Vetëm çmime më të larta kafeje.",
-        "Salla koncertesh çdo mëngjes.",
-        "Që klientët do të bënin zhurmë të madhe"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Teksti thotë: 'these spaces offer soft acoustic lighting, reliable Wi-Fi, and a quiet sense of community.'"
-    },
-    {
-      "id": "ex-b1-r2",
-      "skill": "reading",
-      "promptSq": "Çfarë frike kishin kritikët kur u hap kafeneja e parë në Prishtinë?",
-      "options": [
-        "Se klientët s'do të pinin kafe fare.",
-        "Se klientët do të rrinin me orë të tëra vetëm me një ekspres.",
-        "Se s'do të kishte vende të lira për librat.",
-        "Solli qetësi dhe u rekomandua te vizitorët"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Teksti thotë: 'critics warned that customers would stay for hours over a single espresso.'"
-    },
-    {
-      "id": "ex-b1-r3",
-      "skill": "reading",
-      "promptSq": "Çfarë ndodhi në të vërtetë me vizitorët që u ndien të mirëpritur?",
-      "options": [
-        "U kthyen me kolegë, morën pjesë në promovime librash dhe ua rekomanduan udhëtarëve.",
-        "Nuk u kthyen më pas muajit të parë.",
-        "Kërkuan të mbyllej hapësira e leximit.",
-        "Dy universitete lokale"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Teksti tregon qartë se besnikëria dhe eventet sollën klientë dhe zyra të reja."
-    },
-    {
-      "id": "ex-b1-r4",
-      "skill": "reading",
-      "promptSq": "Çfarë vërtetuan abonimet mujore të tri zyrave fqinje?",
-      "options": [
-        "Se kur bizneset e vogla përshtaten me zakonet fleksibël, përfitojnë të gjithë.",
-        "Se puna në distancë po zhduket shpejt.",
-        "Se bibliotekat janë plotësisht falas.",
-        "Mungesën e kafesë cilësore"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Fjalia e fundit: 'proving that if small businesses adapt to flexible habits, everyone benefits.'"
     },
     {
       "id": "ex-b1-l1",
@@ -176,10 +119,10 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
       "audioTextEn": "If the train had a quiet carriage, more commuters would read during the trip.",
       "options": [
-        "Po të kishte treni një vagon të qetë, më shumë udhëtarë do të lexonin gjatë udhëtimit.",
-        "Treni aktualisht ka tre vagone të qeta.",
-        "Askush nuk lexon në tren.",
-        "Të shtunën në mëngjes"
+        "Po të kishte vagon të qetë, më shumë udhëtarë do lexonin.",
+        "Treni aktualisht ka tre vagone të qeta ku udhëtarët lexojnë.",
+        "Edhe pse treni ka vagon të qetë, askush nuk lexon gjatë rrugës.",
+        "Udhëtarët kërkuan të hiqej vagoni i qetë në trenin e mëngjesit."
       ],
       "correctIndex": 0,
       "explanationSq": "Kushtorja e dytë shpreh një situatë hipotetike në të tashmen."
@@ -190,10 +133,10 @@
       "promptSq": "Dëgjo njoftimin dhe trego kur u përkthye manuali:",
       "audioTextEn": "The safety guide was translated into Albanian last spring before the factory opened.",
       "options": [
-        "Udhëzuesi i sigurisë do të përkthehet vitin tjetër.",
-        "Udhëzuesi u përkthye në shqip pranverën e kaluar para hapjes së fabrikës.",
-        "Fabrika u hap pa udhëzues.",
-        "Nuk pranon kthime fare"
+        "Udhëzuesi i sigurisë do të përkthehet pas hapjes së fabrikës.",
+        "U përkthye në shqip pranverën e kaluar para hapjes.",
+        "Fabrika u hap pranverën e kaluar pa asnjë udhëzues sigurie.",
+        "Udhëzuesi në shqip u shkrua pasi fabrika nisi punën në verë."
       ],
       "correctIndex": 1,
       "explanationSq": "'Was translated ... last spring before the factory opened'."
@@ -204,12 +147,12 @@
       "promptSq": "Dëgjo deduksionin e koleges dhe trego çfarë mendon ajo:",
       "audioTextEn": "Besa missed our call, so she might be still driving through the tunnel.",
       "options": [
-        "Besa s'mund të jetë duke ngarë makinën.",
-        "Besa mund të jetë ende duke kaluar përmes tunelit.",
-        "Besa e mbylli telefonin me qëllim.",
-        "Sepse makina e saj u prish"
+        "Besa nuk mund të jetë duke ngarë makinën tani në tunel.",
+        "Besa e mbylli telefonin me qëllim pasi doli nga tuneli.",
+        "Besa mund të jetë ende duke kaluar nëpër tunel.",
+        "Besa humbi thirrjen sepse makina e saj u prish në rrugë."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'She might be...' shpreh mundësi/supozim të hapur."
     },
     {
@@ -218,12 +161,12 @@
       "promptSq": "Dëgjo dhe trego çfarë kërkoi drejtoresha:",
       "audioTextEn": "Our manager reminded everyone to attach the summary before Friday afternoon.",
       "options": [
-        "Të fshinin përmbledhjen.",
-        "Të bashkëngjitnin përmbledhjen para së premtes pasdite.",
-        "Të punonin të shtunën.",
-        "Të shkruajnë një ese të re"
+        "Të fshinin përmbledhjen e vjetër para së premtes pasdite.",
+        "Të punonin të shtunën pasdite për të shkruar përmbledhjen.",
+        "Të dërgonin vetëm titullin e raportit dhe jo përmbledhjen.",
+        "Të bashkëngjitnin përmbledhjen para së premtes pasdite."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Reminded everyone to attach the summary before Friday afternoon'."
     },
     {
@@ -231,12 +174,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'compromise' në një bisedë pune?",
       "options": [
-        "Premtim i rremë",
         "Kompromis / marrëveshje e ndërsjellë",
-        "Konflikt i hapur",
-        "Refuzim kategorik"
+        "Premtim i rremë që nuk mbahet kurrë",
+        "Konflikt i hapur mes departamenteve të zyrës",
+        "Refuzim kategorik i çdo propozimi të ri"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Compromise' = kompromis ku secila palë lëshon diçka."
     },
     {
@@ -247,7 +190,7 @@
         "approximate",
         "precise",
         "careless",
-        "vague"
+        "doubtful"
       ],
       "correctIndex": 1,
       "explanationSq": "'Accurate' dhe 'precise' do të thonë të saktë, pa gabime."
@@ -257,12 +200,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'put off' një takim?",
       "options": [
-        "E anuloj përgjithmonë",
+        "E anuloj takimin përgjithmonë pa njoftim",
+        "E filloj takimin më herët se orari zyrtar",
         "E shtyj për më vonë",
-        "E filloj më herët",
-        "E drejtoj vetë"
+        "E drejtoj mbledhjen në mungesë të menaxherit"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Put off' = postpone = shtyj për një kohë tjetër."
     },
     {
@@ -270,12 +213,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'sensible' (mik i rremë)?",
       "options": [
-        "I ndjeshëm emocionalisht",
-        "I arsyeshëm / me gjykim të shëndoshë",
-        "I brishtë",
-        "I mërzitur"
+        "I ndjeshëm emocionalisht ndaj fjalëve",
+        "I brishtë dhe që lëndohet lehtësisht",
+        "I mërzitur nga rutina e përditshme e punës",
+        "I arsyeshëm / me gjykim të shëndoshë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Sensible' = i arsyeshëm; 'i ndjeshëm' është 'sensitive'."
     },
     {
@@ -283,12 +226,12 @@
       "skill": "vocab",
       "promptSq": "Zgjidh fjalën e saktë për 'afat përfundimtar' në projekt:",
       "options": [
-        "guideline",
         "deadline",
+        "guideline",
         "headline",
-        "timeline"
+        "timetable"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Deadline' = afati i fundit për dorëzim."
     },
     {
@@ -296,10 +239,10 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'get along with' kolegët?",
       "options": [
-        "Konkurroj me ta",
+        "Konkurroj ashpër me kolegët për ngritje",
         "Shkoj mirë me ta",
-        "I shmang ata",
-        "U jap urdhra"
+        "I shmang bisedat me kolegët gjatë pushimit",
+        "U jap urdhra të rrepta anëtarëve të rinj"
       ],
       "correctIndex": 1,
       "explanationSq": "'Get along with' = kam marrëdhënie të mira me dikë."
@@ -310,11 +253,11 @@
       "promptSq": "Cila fjalë përshkruan mungesën e burimeve (p.sh. mungesë uji)?",
       "options": [
         "surplus",
-        "shortage",
         "average",
-        "benefit"
+        "shortage",
+        "delivery"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Shortage' = mungesë / pamjaftueshmëri."
     },
     {
@@ -322,12 +265,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'overwhelmed'?",
       "options": [
-        "Plotësisht i çlodhur",
-        "I mbingarkuar / i tronditur nga sasia e punës",
-        "I mërzitur nga rutina",
-        "I sigurt në vetvete"
+        "Plotësisht i çlodhur pas pushimeve verore",
+        "I mërzitur nga mungesa e detyrave ditore",
+        "I sigurt se gjithçka do të mbarojë herët",
+        "I mbingarkuar nga sasia e punës"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Overwhelmed' = i mbingarkuar."
     },
     {
@@ -335,12 +278,12 @@
       "skill": "vocab",
       "promptSq": "Zgjidh fjalën e saktë për 'përfitim / avantazh':",
       "options": [
-        "drawback",
         "advantage",
+        "drawback",
         "obstacle",
-        "burden"
+        "weakness"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Advantage' = avantazh; 'drawback' = disavantazh."
     },
     {
@@ -348,10 +291,10 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'carry out' një studim?",
       "options": [
-        "E hedh poshtë",
+        "E hedh poshtë studimin pa e lexuar fare",
         "E kryej / e zbatoj",
-        "E lexoj shpejt",
-        "E fsheh"
+        "E lexoj shpejt vetëm për të parë titullin",
+        "E fsheh rezultatin nga ekipi i kërkimit"
       ],
       "correctIndex": 1,
       "explanationSq": "'Carry out' = kryej, realizoj një hulumtim ose detyrë."
@@ -361,12 +304,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'demand' në kontekst ekonomik?",
       "options": [
-        "Oferta",
+        "Oferta e tregut",
+        "Taksa vjetore",
         "Kërkesa",
-        "Taksa",
-        "Çmimi"
+        "Çmimi fillestar"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Supply and demand' = oferta dhe kërkesa."
     },
     {
@@ -374,12 +317,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë me Present Perfect Continuous:",
       "options": [
-        "I am learning English since three years.",
         "I have been learning English for three years.",
-        "I learn English for three years.",
-        "I have learning English since three years."
+        "I am learning English since three long years.",
+        "I am been learning English since three years.",
+        "I have learning English for three full years."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Veprimi që vazhdon ende nga e shkuara me 'for three years' merr Present Perfect Continuous."
     },
     {
@@ -389,8 +332,8 @@
       "options": [
         "to leave",
         "leaving",
-        "leave",
-        "left"
+        "to leaving",
+        "for leave"
       ],
       "correctIndex": 1,
       "explanationSq": "'Suggest' ndiqet nga gerundi (-ing), jo nga 'to + infinitive'."
@@ -400,10 +343,10 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë me 'despite / although':",
       "options": [
-        "Despite it rained, we went out.",
-        "Although the rain, we went out.",
+        "Despite it rained heavily, we went out.",
+        "Although the heavy rain, we went out.",
         "Despite the rain, we went out.",
-        "Despite of the rain, we went out."
+        "Despite of the heavy rain, we went out."
       ],
       "correctIndex": 2,
       "explanationSq": "'Despite' ndiqet nga emër/gerund (pa 'of'); 'although' ndiqet nga fjali me kryefjalë dhe folje."
@@ -413,12 +356,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë në Second Conditional:",
       "options": [
-        "If I was you, I would apply.",
-        "If I were you, I would apply.",
-        "If I am you, I would apply.",
-        "If I were you, I will apply."
+        "If I was you, I would apply tomorrow.",
+        "If I am you, I would apply right away.",
+        "If I were you, I will apply tomorrow.",
+        "If I were you, I would apply."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Për këshilla në Second Conditional përdoret 'If I were you, I would...'."
     },
     {
@@ -426,12 +369,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'The email ___ by the manager before noon.'",
       "options": [
-        "will send",
         "will be sent",
-        "is sending",
-        "sent"
+        "will send",
+        "will be sending",
+        "is been sent"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Diateza pësore në të ardhmen: 'will be sent'."
     },
     {
@@ -439,10 +382,10 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë me 'neither ... nor':",
       "options": [
-        "Neither Jon or Ema came.",
+        "Neither Jon or Ema came to dinner.",
         "Neither Jon nor Ema came.",
-        "Neither Jon nor Ema didn't come.",
-        "Neither Jon and Ema came."
+        "Neither Jon nor Ema didn't come today.",
+        "Neither Jon and Ema came to class."
       ],
       "correctIndex": 1,
       "explanationSq": "Çifti i saktë është 'neither ... nor' dhe folja mbetet pohore."
@@ -453,11 +396,11 @@
       "promptSq": "Zgjidh përemrin lidhor të saktë: 'The café ___ we met has closed.'",
       "options": [
         "which",
+        "whose",
         "where",
-        "who",
-        "what"
+        "whereby"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Për vendin ku ndodhi diçka ('we met there') përdoret 'where'."
     },
     {
@@ -465,12 +408,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'You ___ wear a tie; the dress code is casual.'",
       "options": [
-        "mustn't",
-        "don't have to",
-        "can't",
-        "shouldn't to"
+        "mustn't to",
+        "haven't got",
+        "shouldn't to",
+        "don't have to"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Don't have to' = nuk është e nevojshme; 'mustn't' = është e ndaluar."
     },
     {
@@ -478,12 +421,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë me 'too many / too much':",
       "options": [
-        "There are too much cars in the center.",
         "There are too many cars in the center.",
-        "There is too many traffic.",
-        "There are so much people."
+        "There are too much cars in the city center.",
+        "There is too many traffic in the center.",
+        "There are so much people in the center."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Cars' është i numërueshëm shumës -> 'too many'."
     },
     {
@@ -491,9 +434,9 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'I wish I ___ speak Spanish fluently.'",
       "options": [
-        "can",
+        "would can",
         "could",
-        "will",
+        "will able",
         "am able"
       ],
       "correctIndex": 1,
@@ -504,156 +447,13 @@
       "skill": "grammar",
       "promptSq": "Zgjidh rendin e saktë të fjalëve:",
       "options": [
-        "He gave to me the report.",
+        "He gave to me the final report.",
+        "He gave the final report to me it.",
         "He gave me the report.",
-        "He gave the report me.",
-        "He explained me the report."
+        "He explained me the final report."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Give' pranon strukturën 'give + someone + something' ('gave me the report')."
-    },
-    {
-      "id": "ex-b1-r5",
-      "skill": "reading",
-      "promptSq": "Çfarë ofrojnë kafetë-librari në krahasim me qendrat tregtare?",
-      "options": [
-        "Çmime më të larta kafeje",
-        "Ndriçim të butë akustik, Wi-Fi të besueshëm dhe ndjesi komuniteti",
-        "Vetëm libra shkollorë",
-        "Muzikë të lartë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Teksti thotë: 'soft acoustic lighting, reliable Wi-Fi, and a quiet sense of community'."
-    },
-    {
-      "id": "ex-b1-r6",
-      "skill": "reading",
-      "promptSq": "Kur u hap kafja e parë komunitare e librave në Prishtinë?",
-      "options": [
-        "Para dy vitesh",
-        "Para pesë vitesh",
-        "Para dhjetë vitesh",
-        "Vitin e kaluar"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'opened in central Prishtina five years ago'."
-    },
-    {
-      "id": "ex-b1-r7",
-      "skill": "reading",
-      "promptSq": "Çfarë bënin rregullisht vizitorët që ndiheshin të mirëpritur?",
-      "options": [
-        "Qëndronin vetëm një herë",
-        "Ktheheshin me kolegë dhe ndiqnin promovime librash",
-        "Ankoheshin për zhurmën",
-        "Punonin vetëm në mëngjes"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'regularly returned with colleagues, attended evening book launches, and recommended the venue'."
-    },
-    {
-      "id": "ex-b1-r8",
-      "skill": "reading",
-      "promptSq": "Çfarë kanë nënshkruar tre zyra aty pranë?",
-      "options": [
-        "Kontrata qiraje",
-        "Abonime mujore (monthly passes)",
-        "Kontrata reklamimi",
-        "Marrëveshje për libra"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'three nearby offices have signed monthly passes'."
-    },
-    {
-      "id": "ex-b1-r9",
-      "skill": "reading",
-      "promptSq": "Çfarë provon suksesi i këtyre hapësirave sipas tekstit?",
-      "options": [
-        "Që zyrat tradicionale po mbyllen",
-        "Që kur bizneset e vogla përshtaten me zakonet fleksibël, përfitojnë të gjithë",
-        "Që kafetë duhet të shesin vetëm libra",
-        "Që puna nga shtëpia është më e mirë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'proving that if small businesses adapt to flexible habits, everyone benefits'."
-    },
-    {
-      "id": "ex-b1-r10",
-      "skill": "reading",
-      "promptSq": "Cili problem i punës nga shtëpia përmendet në tekst?",
-      "options": [
-        "Kostoja e lartë",
-        "Izolimi ('isolated home desks')",
-        "Mungesa e energjisë",
-        "Udhëtimi i gjatë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Teksti përmend 'noisy shopping malls or isolated home desks'."
-    },
-    {
-      "id": "ex-b1-r11",
-      "skill": "reading",
-      "promptSq": "Kujt ia rekomandonin lokalin vizitorët e kënaqur?",
-      "options": [
-        "Udhëtarëve ('travelers')",
-        "Vetëm studentëve",
-        "Bankave lokale",
-        "Autorëve të huaj"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "'and recommended the venue to travelers'."
-    },
-    {
-      "id": "ex-b1-r12",
-      "skill": "reading",
-      "promptSq": "Në cilën pjesë të Evropës janë përhapur këto kafe-librari?",
-      "options": [
-        "Evropa Veriore",
-        "Evropa Juglindore",
-        "Evropa Perëndimore",
-        "Vetëm në Prishtinë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'cities across Southeastern Europe'."
-    },
-    {
-      "id": "ex-b1-r13",
-      "skill": "reading",
-      "promptSq": "Kur mbahen promovimet e librave në kafenenë e Prishtinës?",
-      "options": [
-        "Në mëngjes herët",
-        "Në mbrëmje",
-        "Në mesditë",
-        "Vetëm të dielave"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'attended evening book launches'."
-    },
-    {
-      "id": "ex-b1-r14",
-      "skill": "reading",
-      "promptSq": "Çfarë frike kishin kritikët për klientët me një ekspres?",
-      "options": [
-        "Që do të porosisnin shumë ushqim",
-        "Që do të zinin tavolinat me orë të tëra mbi një kafe të vetme",
-        "Që nuk do të lexonin libra",
-        "Që do të vinin vonë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'critics warned that customers would stay for hours over a single espresso'."
-    },
-    {
-      "id": "ex-b1-r15",
-      "skill": "reading",
-      "promptSq": "Sa kohë kanë ndikuar këto lokale në mënyrën e punës në distancë?",
-      "options": [
-        "Gjatë dekadës së fundit ('Over the past decade')",
-        "Gjatë dy muajve të fundit",
-        "Vetëm këtë vit",
-        "Që nga viti 1990"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "'Over the past decade' = gjatë dhjetë viteve të fundit."
     },
     {
       "id": "ex-b1-l5",
@@ -661,12 +461,12 @@
       "promptSq": "Dëgjo dhe trego pse u anulua eventi në natyrë:",
       "audioTextEn": "Although the forecast looked promising earlier this week, heavy winds forced us to move the concert indoors.",
       "options": [
-        "Shitjet e ulëta të biletave",
         "Erat e forta e detyruan ta zhvendosnin brenda",
-        "Mungesa e pajisjeve",
-        "Një problem me zërin"
+        "Parashikimi ishte i keq gjithë javën dhe u anuluan biletat",
+        "Mungesa e pajisjeve të zërit pengoi koncertin në natyrë",
+        "Koncerti u mbajt jashtë pavarësisht erërave të forta"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'heavy winds forced us to move the concert indoors'."
     },
     {
@@ -675,10 +475,10 @@
       "promptSq": "Dëgjo dhe gjej çfarë rekomandon trajneri i karrierës:",
       "audioTextEn": "Instead of listing every summer job on your CV, focus on three measurable achievements from the past two years.",
       "options": [
-        "Të listojë çdo punë verore",
-        "Të fokusohet te tre arritje të matshme nga dy vitet e fundit",
-        "Të shtojë një letër motivimi 4-faqëshe",
-        "Të heqë arsimimin"
+        "Të listojë çdo punë verore që ka bërë në pesë vitet e fundit",
+        "Të theksojë tre arritje të matshme nga dy vitet e fundit",
+        "Të shkruajë një letër motivimi me katër faqe për CV-në",
+        "Të heqë përvojën e dy viteve të fundit nga dokumenti"
       ],
       "correctIndex": 1,
       "explanationSq": "'focus on three measurable achievements from the past two years'."
@@ -689,12 +489,12 @@
       "promptSq": "Dëgjo dhe trego cili është ndryshimi kryesor në zyrë:",
       "audioTextEn": "Starting next month, employees can choose two remote days per week as long as Wednesday remains an in-office team day.",
       "options": [
-        "Të gjithë punojnë vetëm nga shtëpia",
-        "Dy ditë në javë në distancë, me kusht që e mërkura të jetë në zyrë",
-        "Zyra mbyllet të premteve",
-        "Nuk lejohet puna nga shtëpia"
+        "Të gjithë punonjësit do të punojnë vetëm nga shtëpia muajin tjetër",
+        "Zyra do të mbyllet çdo të mërkurë për takimet e ekipit",
+        "Dy ditë në distancë, me kusht që e mërkura të jetë në zyrë",
+        "Puna në distancë ndalohet plotësisht nga muaji i ardhshëm"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'two remote days per week as long as Wednesday remains an in-office team day'."
     },
     {
@@ -703,12 +503,12 @@
       "promptSq": "Dëgjo dhe gjej pse u rrit kostoja e projektit:",
       "audioTextEn": "The software itself was on budget, yet shipping delays for hardware doubled our transport expenses.",
       "options": [
-        "Për shkak të pagave",
-        "Vonesat e transportit dyfishuan shpenzimet për pajisjet",
-        "Softueri kushtoi dyfish",
-        "Gabim në kontratë"
+        "Softueri e tejkaloi dyfish buxhetin fillestar të projektit",
+        "Rritja e pagave të stafit dyfishoi shpenzimet e transportit",
+        "Kontrata e softuerit u anulua për shkak të vonesave",
+        "Vonesat e transportit dyfishuan koston e pajisjeve"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'shipping delays for hardware doubled our transport expenses'."
     },
     {
@@ -717,12 +517,12 @@
       "promptSq": "Dëgjo dhe trego çfarë mendon folësja për kursin e saj:",
       "audioTextEn": "I expected the grammar module to be tedious, but the real-life debates made every session engaging.",
       "options": [
-        "Ishte i mërzitshëm",
-        "Debatet nga jeta reale e bënë tërheqës",
-        "Ishte tepër i shkurtër",
-        "Kishte pak ushtrime"
+        "Debatet nga jeta reale e bënë çdo seancë tërheqëse",
+        "Moduli i gramatikës doli po aq i mërzitshëm sa e priste",
+        "Seancat ishin tepër të shkurtra dhe pa debate praktike",
+        "Kishte shumë ushtrime gramatike por pak kohë për lexim"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'the real-life debates made every session engaging'."
     },
     {
@@ -731,10 +531,10 @@
       "promptSq": "Dëgjo dhe gjej çfarë duhet të bëjnë përdoruesit para përditësimit:",
       "audioTextEn": "Before installing tonight's system update, remember to back up your local files to the cloud.",
       "options": [
-        "Të fshijnë skedarët",
+        "Të fshijnë skedarët lokalë para se të instalojnë përditësimin",
         "Të ruajnë kopje rezervë në cloud",
-        "Të fikin router-in",
-        "Të riinstalojnë shfletuesin"
+        "Të fikin router-in gjatë gjithë natës para përditësimit",
+        "Të riinstalojnë sistemin pasi të humbasin skedarët"
       ],
       "correctIndex": 1,
       "explanationSq": "'back up your local files to the cloud'."
@@ -745,12 +545,12 @@
       "promptSq": "Dëgjo dhe trego si u zgjidh ankesa e klientit:",
       "audioTextEn": "Even though the warranty had expired a week ago, the shop offered a free repair to keep our trust.",
       "options": [
-        "I kërkuan pagesë të plotë",
-        "I ofruan riparim falas pavarësisht skadimit të garancisë",
-        "Ia ndërruan me një model më të vjetër",
-        "Refuzuan shërbimin"
+        "I kërkuan pagesë të plotë sepse garancia kishte skaduar para një jave",
+        "Ia ndërruan pajisjen me një model më të vjetër me pagesë",
+        "I ofruan riparim falas edhe pse garancia kishte skaduar",
+        "Refuzuan riparimin sepse klienti nuk kishte kuponin"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'offered a free repair to keep our trust'."
     },
     {
@@ -759,12 +559,12 @@
       "promptSq": "Dëgjo dhe gjej sa kohë zgjat faza e testimit:",
       "audioTextEn": "We will test the new checkout flow with ten percent of visitors for fourteen days before full release.",
       "options": [
-        "7 ditë",
-        "14 ditë",
-        "30 ditë",
-        "3 ditë"
+        "Shtatë ditë me dhjetë për qind të vizitorëve",
+        "Tridhjetë ditë për të gjithë vizitorët e faqes",
+        "Dhjetë ditë para testimit të plotë të faqes",
+        "14 ditë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'for fourteen days before full release'."
     },
     {
@@ -773,12 +573,12 @@
       "promptSq": "Dëgjo dhe trego çfarë pengon gjumin cilësor sipas podkastit:",
       "audioTextEn": "Checking work messages right before bed keeps your brain alert and reduces deep sleep.",
       "options": [
-        "Leximi i një libri",
         "Kontrollimi i mesazheve të punës para gjumit",
-        "Pirja e ujit",
-        "Shëtitja në mbrëmje"
+        "Leximi i një libri të qetë dhjetë minuta para gjumit",
+        "Pirja e një gote uji të freskët para se të shtrihesh",
+        "Një shëtitje e shkurtër në mbrëmje pas darke"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Checking work messages right before bed'."
     },
     {
@@ -787,10 +587,10 @@
       "promptSq": "Dëgjo dhe gjej cila është zgjidhja për trafikun në lagje:",
       "audioTextEn": "By turning two narrow streets into pedestrian-only zones, local cafés saw a twenty percent rise in foot traffic.",
       "options": [
-        "Zgjerimi i parkingjeve",
-        "Kthimi i dy rrugëve të ngushta në zona vetëm për këmbësorë",
-        "Ndërtimi i një mbikalimi",
-        "Ndalimi i kafeneve"
+        "Zgjerimi i parkingjeve në dy rrugët kryesore të lagjes",
+        "Kthimi i dy rrugëve në zona vetëm për këmbësorë",
+        "Ndërtimi i një mbikalimi për të ulur trafikun me 20%",
+        "Ndalimi i kafeneve në rrugët e ngushta të qendrës"
       ],
       "correctIndex": 1,
       "explanationSq": "'turning two narrow streets into pedestrian-only zones'."
@@ -801,13 +601,223 @@
       "promptSq": "Dëgjo dhe trego çfarë i mungon raportit:",
       "audioTextEn": "Your analysis is clear and well-structured, though we still need last quarter's regional figures in the appendix.",
       "options": [
-        "Përmbledhja hyrëse",
+        "Përmbledhja hyrëse është e paqartë dhe e pastrukturuar",
+        "Titulli kryesor i analizës dhe emrat e autorëve",
         "Shifrat rajonale të tremujorit të fundit në shtojcë",
-        "Titulli kryesor",
-        "Emrat e autorëve"
+        "Të gjitha tabelat e tremujorit të kaluar janë gabim"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'we still need last quarter's regional figures in the appendix'."
+    },
+    {
+      "id": "ex-b1-r1",
+      "skill": "reading",
+      "passageId": "b1-p1",
+      "promptSq": "Çfarë paralajmëruan kritikët kur u hap kafja-librari në Prishtinë?",
+      "options": [
+        "Që klientët do të zinin tavolinat mbi një ekspres",
+        "Që klientët do të blinin vetëm revista dizajni dhe romane të huaja",
+        "Që dritat akustike të sallës do të ishin tepër të forta për biseda",
+        "Që zyrat aty pranë do të anulonin abonimet mujore gjatë dimrit"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'critics warned that customers would occupy tables for hours over a single espresso'."
+    },
+    {
+      "id": "ex-b1-r2",
+      "skill": "reading",
+      "passageId": "b1-p1",
+      "promptSq": "Si e menaxhoi kafeneja mbingarkesën në mesditë?",
+      "options": [
+        "Ndalohej plotësisht përdorimi i laptopëve gjatë orëve të drekës",
+        "Tavolinat e qeta me laptop u vendosën te oborri prapa",
+        "Rriti çmimin e ekspresit dhe drekës gjatë orëve më të ngarkuara",
+        "Mbylli sallën pranë dritares për biseda të lirshme mes miqsh"
       ],
       "correctIndex": 1,
-      "explanationSq": "'we still need last quarter's regional figures in the appendix'."
+      "explanationSq": "'quiet laptop tables sit near the back courtyard, while the front window remains reserved for casual conversation'."
+    },
+    {
+      "id": "ex-b1-r3",
+      "skill": "reading",
+      "passageId": "b1-p1",
+      "promptSq": "Çfarë sigurojnë abonimet mujore të tre zyrave fqinje?",
+      "options": [
+        "Ulje çmimi për udhëtarët e huaj që vizitojnë qendrën në verë",
+        "Promovime librash falas çdo të premte mbrëma në sallën kryesore",
+        "Të ardhura të qëndrueshme në dimër kur bie trafiku",
+        "Hapësirë shtesë për dyqanet e qendrave tregtare aty pranë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'giving the business steady winter income when street traffic drops'."
+    },
+    {
+      "id": "ex-b1-r4",
+      "skill": "reading",
+      "passageId": "b1-p1",
+      "promptSq": "Çfarë bënë në fakt vizitorët e mirëpritur?",
+      "options": [
+        "Qëndruan gjithmonë vetëm pa porositur as drekë e as libra nga raftet",
+        "Ankuan pronarët për mungesë Wi-Fi të besueshëm në oborrin e pasmë",
+        "Kërkuan që romanet e përkthyera të hiqeshin nga muret anësore",
+        "U kthyen me kolegë, porositën drekë dhe ndoqën evente"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'regularly returned with colleagues, ordered lunch... attended evening book launches'."
+    },
+    {
+      "id": "ex-b1-r5",
+      "skill": "reading",
+      "passageId": "b1-p1",
+      "promptSq": "Cili është përfundimi kryesor i tekstit?",
+      "options": [
+        "Përshtatja me zakonet fleksibël forcon kulturën dhe financat",
+        "Bizneset e vogla të lagjes duhet të refuzojnë punën me laptop",
+        "Qendrat tregtare me zhurmë mbeten vendi më i qetë për punë ditore",
+        "Vetëm libraritë e mëdha mbijetojnë kur bie qarkullimi i dimrit"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'both local culture and small-business finances grow stronger together'."
+    },
+    {
+      "id": "ex-b1-r6",
+      "skill": "reading",
+      "passageId": "b1-p2",
+      "promptSq": "Cili është synimi i vërtetë i kafesë së riparimit?",
+      "options": [
+        "Të ofrojë riparim falas ndërsa klientët shohin telefonin të qetë",
+        "T'u mësojë familjeve aftësi praktike hap pas hapi",
+        "Të shesë pajisje të përdorura online me garanci të plotë njëvjeçare",
+        "Të zëvendësojë plotësisht dyqanet profesionale të elektronikës në qytet"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'to pass practical skills back to ordinary households'."
+    },
+    {
+      "id": "ex-b1-r7",
+      "skill": "reading",
+      "passageId": "b1-p2",
+      "promptSq": "Pse shumë pajisje moderne hezitojnë t'i hapin pronarët?",
+      "options": [
+        "Sepse pjesët e këmbimit kushtojnë sa një pajisje e re",
+        "Sepse bateritë nuk gjenden në tregun lokal",
+        "Sepse mbështjellësit plastikë mbyllen shumë ngushtë",
+        "Sepse vullnetarët nuk pranojnë pajisje kuzhine"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'manufacturers frequently seal plastic cases so tightly that owners feel intimidated'."
+    },
+    {
+      "id": "ex-b1-r8",
+      "skill": "reading",
+      "passageId": "b1-p2",
+      "promptSq": "Çfarë ndodh kur një pajisje nuk mund të riparohet sigurt?",
+      "options": [
+        "Hidhet menjëherë në koshat e zakonshëm shtëpiakë pranë lagjes",
+        "Dërgohet prapa te prodhuesi jashtë vendit me shpenzimet e pronarit",
+        "Mbahet në sallën komunitare si shembull mësimor për studentët",
+        "Shpjegohet ndarja e kabllove e baterive për riciklim"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'explain how to separate copper cables and batteries for proper municipal recycling'."
+    },
+    {
+      "id": "ex-b1-r9",
+      "skill": "reading",
+      "passageId": "b1-p2",
+      "promptSq": "Sa riparime të suksesshme u regjistruan vitin e kaluar?",
+      "options": [
+        "Më shumë se katërqind riparime",
+        "Rreth dyqind riparime vetëm për laptopë",
+        "Nëntëdhjetë riparime gjatë muajve të dimrit",
+        "Pesëdhjetë riparime në çdo të shtunë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'volunteers logged more than four hundred successful repairs'."
+    },
+    {
+      "id": "ex-b1-r10",
+      "skill": "reading",
+      "passageId": "b1-p2",
+      "promptSq": "Çfarë përfitimi shoqëror solli nisma në Tiranë?",
+      "options": [
+        "Studentët e inxhinierisë gjetën punë të përhershme te dyqanet fqinje",
+        "Miqësi mes studentëve dhe mjeshtërve të moshuar",
+        "U hapën dhjetë dyqane të reja pajisjesh elektrike në qendër",
+        "Mekanikët në pension rritën tarifat e tyre mujore të shërbimit"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'built unexpected friendships between university engineering students and older craftspeople'."
+    },
+    {
+      "id": "ex-b1-r11",
+      "skill": "reading",
+      "passageId": "b1-p3",
+      "promptSq": "Çfarë neglizhojnë shpesh profesionistët kur krahasojnë oferta pune?",
+      "options": [
+        "Titullin e saktë të pozicionit dhe pagën mujore",
+        "Numrin e kolegëve që punojnë në të njëjtën zyrë",
+        "Koston e fshehur të udhëtimit të gjatë ditor",
+        "Orarin e drekës në restorantet pranë qendrës"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'often overlooking the hidden cost of a daily ninety-minute commute'."
+    },
+    {
+      "id": "ex-b1-r12",
+      "skill": "reading",
+      "passageId": "b1-p3",
+      "promptSq": "Cili dallim u vu re mes udhëtimit aktiv dhe drejtimit në trafik?",
+      "options": [
+        "Shoferët e bllokuar në kryqëzime mbërrinin më të qetë sesa çiklistët",
+        "Të dyja grupet raportonin saktësisht të njëjtën lodhje në mbrëmje",
+        "Autobusët e mbushur jepnin më shumë energji sesa ecja në hije",
+        "Ecja dhe biçikleta linin udhëtarët më të qetë"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'people who walked or cycled... arrived at work noticeably calmer than drivers'."
+    },
+    {
+      "id": "ex-b1-r13",
+      "skill": "reading",
+      "passageId": "b1-p3",
+      "promptSq": "Si po reagojnë disa bashki të mesme evropiane?",
+      "options": [
+        "Me korsi të dedikuara autobusi dhe vendkalime të sigurta",
+        "Duke zgjeruar unazat rrugore për më shumë makina",
+        "Duke ndaluar plotësisht punën në qendrat e biznesit",
+        "Duke rritur çmimin e biletave në orën tetë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'through dedicated bus lanes and safer pedestrian crossings rather than widening ring roads'."
+    },
+    {
+      "id": "ex-b1-r14",
+      "skill": "reading",
+      "passageId": "b1-p3",
+      "promptSq": "Çfarë efekti ka orari fleksibël i fillimit për kompanitë?",
+      "options": [
+        "Rrit koston e zgjerimit të zyrave ekzistuese në qendër të qytetit",
+        "Ul vonesat dhe largimet e stafit pa zgjerim zyrash",
+        "Shton trafikun e rënduar në orën tetë të mëngjesit për prindërit",
+        "Detyron prindërit të punojnë orë shtesë gjatë ditëve të fundjavës"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'reduces lateness and lowers staff turnover without requiring expensive office expansions'."
+    },
+    {
+      "id": "ex-b1-r15",
+      "skill": "reading",
+      "passageId": "b1-p3",
+      "promptSq": "Çfarë raportojnë njerëzit me mbi dy orë udhëtim në ditë?",
+      "options": [
+        "Më shumë kohë për gatim të freskët në shtëpi",
+        "Më pak stres sesa me një orë punë shtesë në tavolinë",
+        "Lodhje më të lartë dhe më pak takime me miqtë",
+        "Performancë më të lartë në punët kreative"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'higher evening fatigue, less time for cooking fresh meals, and fewer visits with friends'."
     }
   ],
   "writingTask": {
@@ -840,5 +850,25 @@
     "grammar": 5,
     "reading": 5,
     "listening": 5
-  }
+  },
+  "readingPassages": [
+    {
+      "id": "b1-p1",
+      "titleEn": "How Neighborhood Book Cafés Reshaped Co-Working",
+      "titleSq": "Si e ndryshuan punën në distancë kafetë-librari",
+      "textEn": "Over the past decade, independent book cafés in cities across Southeastern Europe have quietly changed how remote professionals organize their workday. Unlike noisy shopping malls or isolated home desks, these spaces offer soft acoustic lighting, reliable Wi-Fi, and a calm sense of community. When the first community book café opened in central Prishtina five years ago, local critics warned that customers would occupy tables for hours over a single espresso, leaving the owners unable to cover rent. In practice, however, the opposite happened. The owners reported that visitors who felt genuinely welcomed regularly returned with colleagues, ordered lunch as well as coffee, attended evening book launches, and recommended the venue to visiting travelers. Many guests even bought translated novels and design magazines from the shelves along the walls. To avoid midday crowding, the café introduced a simple rule: quiet laptop tables sit near the back courtyard, while the front window remains reserved for casual conversation. Today, three nearby architecture and software offices have signed monthly passes for their staff, giving the business steady winter income when street traffic drops. Their experience suggests that when small neighborhood venues adapt thoughtfully to flexible modern habits instead of resisting them, both local culture and small-business finances grow stronger together."
+    },
+    {
+      "id": "b1-p2",
+      "titleEn": "Repair Cafés and the Right to Fix Everyday Devices",
+      "titleSq": "Kafetë e riparimit dhe kultura e mirëmbajtjes",
+      "textEn": "Every second Saturday, a community hall in central Tirana turns into a lively repair workshop where residents bring broken toasters, wobbly wooden chairs, and slow laptops. Instead of throwing damaged items away and ordering cheap replacements online, visitors sit beside volunteer electricians, tailors, and retired mechanics who guide them step by step. The idea, inspired by similar European repair cafés, is not to offer free professional labor while customers scroll on their phones, but to pass practical skills back to ordinary households. Last year alone, volunteers logged more than four hundred successful repairs, ranging from torn backpacks to overheating coffee grinders. Organizers point out that many modern appliances fail because of a single inexpensive fuse or a loose wire, yet manufacturers frequently seal plastic cases so tightly that owners feel intimidated from opening them. Whenever a device cannot be rescued safely, volunteers explain how to separate copper cables and batteries for proper municipal recycling rather than dumping them into regular household bins. Beyond saving families noticeable money each winter, the monthly sessions have built unexpected friendships between university engineering students and older craftspeople who rarely crossed paths before. Local schools have even begun inviting repair volunteers to run brief afternoon demonstrations for teenagers learning basic circuit safety. Teachers notice that once students open a broken lamp and trace a loose switch themselves, they look at everyday objects with far greater curiosity and patience."
+    },
+    {
+      "id": "b1-p3",
+      "titleEn": "Why Short Commutes Improve Urban Well-Being",
+      "titleSq": "Pse udhëtimet e shkurtra rrisin mirëqenien urbane",
+      "textEn": "When young professionals compare job offers in larger cities, they naturally examine monthly salaries and career titles first, often overlooking the hidden cost of a daily ninety-minute commute. Yet urban health surveys across several European capitals consistently reveal that long, unpredictable journeys in stop-and-go traffic drain far more energy than an extra hour of focused desk work. Commuters who spend over two hours a day in crowded buses or gridlocked cars report higher evening fatigue, less time for cooking fresh meals, and fewer visits with friends during the week. Interestingly, researchers noticed a clear difference between passive stress and active travel: people who walked or cycled for twenty-five minutes along shaded streets arrived at work noticeably calmer than drivers spending the same duration stuck at intersections. In response, several mid-sized municipalities have begun linking residential neighborhoods to business districts through dedicated bus lanes and safer pedestrian crossings rather than widening ring roads. Companies have also discovered that offering flexible start times—allowing parents to travel slightly after the eight o'clock rush—reduces lateness and lowers staff turnover without requiring expensive office expansions. Neighborhood associations have welcomed these shifts because quieter residential streets also encourage children to walk safely to school and older residents to visit local markets on foot. Over time, shorter and calmer daily journeys strengthen community life well beyond the workplace itself."
+    }
+  ]
 }

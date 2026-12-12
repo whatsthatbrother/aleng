@@ -8,23 +8,18 @@
   "durationMinutes": 20,
   "passingScore": 0.75,
   "xp": 90,
-  "readingPassage": {
-    "titleEn": "A Rainy Flight Delay in Rome",
-    "titleSq": "Një vonesë me shi në aeroportin e Romës",
-    "textEn": "Last Tuesday, Luan flew to Milan for a two-day logistics workshop. While he was waiting at the departure gate in Rome, a heavy thunderstorm delayed his evening flight for three hours. At first he felt frustrated because he had already booked dinner with his Italian clients. Fortunately, the airline staff gave every passenger a meal voucher and clear updates on a digital board. Luan has worked with European partners since 2021, so he quickly sent an email to move dinner to the next afternoon. By the time he arrived at his hotel near Central Station, the rain had stopped and the street looked calmer than before."
-  },
   "questions": [
     {
       "id": "ex-a2-v1",
       "skill": "vocab",
       "promptSq": "Çfarë është një 'voucher' (si te 'a meal voucher' në tekst)?",
       "options": [
-        "Valixhe e humbur",
-        "Kupon ose biletë kompensimi për ushqim/shërbim",
-        "Kartë bankare e bllokuar",
-        "Të vendosësh orarin"
+        "Kupon kompensimi për ushqim ose shërbim",
+        "Valixhe e humbur në sallën e aeroportit",
+        "Kartë bankare e bllokuar gjatë udhëtimit",
+        "Biletë e re për fluturimin e mëngjesit"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Meal voucher' është kupon i dhënë nga linja ajrore për ushqim falas gjatë vonesës."
     },
     {
@@ -32,12 +27,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë miku i rremë 'sensible' në anglisht?",
       "options": [
+        "Shumë i ndjeshëm emocionalisht ndaj kritikës",
         "I arsyeshëm dhe praktik",
-        "Shumë i ndjeshëm emocionalisht",
-        "I mërzitshëm",
-        "Faturë tatimore"
+        "I mërzitshëm dhe pa asnjë interes praktik",
+        "I kujdesshëm vetëm për çështje financiare"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'Sensible' = i arsyeshëm/praktik (ndërsa 'i ndjeshëm' në anglisht është 'sensitive')."
     },
     {
@@ -45,12 +40,12 @@
       "skill": "vocab",
       "promptSq": "Cila shprehje përshkruan simptomat kur ke temperaturë dhe dhimbje fyti?",
       "options": [
+        "I have a heavy receipt and a tight schedule today.",
+        "I am carrying a full luggage at the pharmacy now.",
         "I have a high fever and a sore throat.",
-        "I have a heavy receipt and a tight schedule.",
-        "I am full of luggage.",
-        "forbid"
+        "I am taking an early flight with a mild delay."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'A high fever' = temperaturë e lartë; 'a sore throat' = dhimbje fyti."
     },
     {
@@ -59,11 +54,11 @@
       "promptSq": "Zgjidh fjalën e duhur për 'bagazh' në anglisht (gjithmonë njëjës!):",
       "options": [
         "luggages",
-        "luggage",
-        "package",
-        "departure lounge"
+        "baggages",
+        "suitcases",
+        "luggage"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Luggage' është emër i panumërueshëm në anglisht — nuk merr kurrë '-s'."
     },
     {
@@ -71,12 +66,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso zgjedhjen e saktë: 'She has lived in Berat ___ 2019.'",
       "options": [
-        "for",
         "since",
-        "from",
-        "I live in Tirana since four years."
+        "for",
+        "during",
+        "within"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Me pikë nisjeje fikse ('2019') përdoret 'since', kurse me kohëzgjatje ('six years') përdoret 'for'."
     },
     {
@@ -84,12 +79,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh ndërprerjen e saktë me Past Continuous + Past Simple:",
       "options": [
+        "I cooked dinner while the phone was ringing loudly.",
         "I was cooking dinner when the phone rang.",
-        "I cooked dinner while the phone was ring.",
         "I was cook dinner when the phone was ringing.",
-        "I was cook when she was calling."
+        "I have been cooking dinner when the phone rang."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "Veprimi në sfond ('was cooking') ndërpritet nga veprimi i shkurtër ('when the phone rang')."
     },
     {
@@ -98,11 +93,11 @@
       "promptSq": "Zgjidh formën e saktë krahasore (Comparative):",
       "options": [
         "This route is more fast than the coastal road.",
-        "This route is faster than the coastal road.",
         "This route is the most faster than the coastal road.",
-        "This exercise is more easy than yesterday's."
+        "This route is faster than the coastal road.",
+        "This route is much more faster than the coastal road."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Mbiemrat e shkurtër njërrokësh formojnë krahasoren me '-er' ('faster'), jo me 'more'."
     },
     {
@@ -111,64 +106,12 @@
       "promptSq": "Cila fjali përdor saktë 'too / enough' ose planin 'going to'?",
       "options": [
         "We are going to leave early because the box is heavy enough not to carry.",
-        "We are going to take a taxi because it is too dark to walk.",
-        "We going take a taxi because is very dark.",
-        "You mustn't to bring your passport tomorrow."
+        "We are going take a taxi tonight because is very dark outside.",
+        "We will going to take a taxi because it is enough dark to walk.",
+        "We are going to take a taxi because it is too dark to walk."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Are going to + verb' për plan + 'too + adj + to + verb' (= tepër errët për të ecur)."
-    },
-    {
-      "id": "ex-a2-r1",
-      "skill": "reading",
-      "promptSq": "Sa zgjati vonesa e fluturimit të Luanit në Romë?",
-      "options": [
-        "Dy ditë.",
-        "Tre orë.",
-        "Gjysmë ore.",
-        "Një grevë e punonjësve"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Teksti thotë: 'a heavy thunderstorm delayed his evening flight for three hours'."
-    },
-    {
-      "id": "ex-a2-r2",
-      "skill": "reading",
-      "promptSq": "Pse u mërzit Luan në fillim?",
-      "options": [
-        "Sepse kishte rezervuar tashmë darkë me klientët italianë.",
-        "Sepse i humbi valixhja në stacion.",
-        "Sepse punon në Romë.",
-        "I dha një biletë të re për të nesërmen"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Teksti thotë: 'At first he felt frustrated because he had already booked dinner with his Italian clients.'"
-    },
-    {
-      "id": "ex-a2-r3",
-      "skill": "reading",
-      "promptSq": "Që kur punon Luani me partnerë europianë?",
-      "options": [
-        "Që nga viti 2021.",
-        "Që të martën e kaluar.",
-        "Vetëm këtë vit.",
-        "Që nga viti 2023"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Teksti thotë: 'Luan has worked with European partners since 2021'."
-    },
-    {
-      "id": "ex-a2-r4",
-      "skill": "reading",
-      "promptSq": "Çfarë kishte ndodhur kur ai mbërriti në hotel?",
-      "options": [
-        "Shiu po binte edhe më fort.",
-        "Shiu kishte pushuar dhe rruga dukej më e qetë.",
-        "Hoteli ishte i mbyllur.",
-        "Kishte trafik të rënduar"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Teksti thotë: 'By the time he arrived at his hotel... the rain had stopped and the street looked calmer'."
     },
     {
       "id": "ex-a2-l1",
@@ -176,12 +119,12 @@
       "promptSq": "Dëgjo dhe trego çfarë këshille dha mjeku:",
       "audioTextEn": "You don't need antibiotics, just drink warm tea and rest for two days.",
       "options": [
-        "Duhet të marrësh antibiotikë për një javë.",
-        "Nuk ke nevojë për antibiotikë; pi çaj të ngrohtë dhe pusho dy ditë.",
-        "Mos pi asnjë lëng të ngrohtë.",
-        "Të enjten në orën 10:00"
+        "Nuk duhen antibiotikë; pi çaj të ngrohtë dhe pusho dy ditë.",
+        "Duhet të marrësh antibiotikë për dy ditë dhe çaj të ftohtë.",
+        "Antibiotikët janë të domosdoshëm edhe nëse pushon një javë.",
+        "Mos pi lëngje të ngrohta dhe fillo menjëherë antibiotikët."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Don't need antibiotics, just drink warm tea and rest for two days'."
     },
     {
@@ -190,10 +133,10 @@
       "promptSq": "Dëgjo dhe trego vendimin e folësit për fundjavën:",
       "audioTextEn": "I have never visited Pogradec, so we are going to drive there on Sunday morning.",
       "options": [
-        "Ka qenë në Pogradec tre herë.",
-        "Nuk ka qenë kurrë në Pogradec dhe do të shkojnë me makinë të dielën në mëngjes.",
-        "Do të shkojnë me tren të shtunën.",
-        "Në katin e tretë djathtas"
+        "Ka qenë në Pogradec disa herë dhe do të shkojë prapë me tren.",
+        "S'ka qenë kurrë në Pogradec; shkojnë me makinë të dielën.",
+        "Do të nisen të shtunën në mbrëmje me autobus drejt Pogradecit.",
+        "Nuk do të shkojnë në Pogradec sepse rruga është e mbyllur."
       ],
       "correctIndex": 1,
       "explanationSq": "'Have never visited Pogradec' + 'going to drive there on Sunday morning'."
@@ -204,12 +147,12 @@
       "promptSq": "Dëgjo ankesën e klientit në dyqan:",
       "audioTextEn": "These shoes look nice, but they aren't big enough for my feet.",
       "options": [
-        "Këpucët janë shumë të shtrenjta.",
-        "Këpucët duken bukur, por nuk janë mjaftueshëm të mëdha.",
-        "Këpucët janë tepër të gjera.",
-        "Duhet të blesh biletë të re"
+        "Këpucët nuk i pëlqejnë fare sepse janë tepër të shtrenjta.",
+        "Këpucët i rrinë bukur, por janë tepër të gjera për këmbën.",
+        "Duken bukur, por nuk janë mjaftueshëm të mëdha.",
+        "Këpucët janë masa e duhur, por ngjyra nuk i përshtatet."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'They aren't big enough for my feet' = nuk janë mjaft të mëdha."
     },
     {
@@ -218,12 +161,12 @@
       "promptSq": "Dëgjo bisedën në zyrë dhe trego kush po e dërgon raportin:",
       "audioTextEn": "While Sara was checking the numbers, I sent the updated invoice by email.",
       "options": [
-        "Folësi e dërgoi faturën e përditësuar me email ndërsa Sara kontrollonte shifrat.",
-        "Sara fshiu faturën.",
-        "Askush s'e kontrolloi raportin.",
-        "Është mbyllur për pushime"
+        "Sara e dërgoi faturën me email para se të kontrollonte shifrat.",
+        "Askush nuk e dërgoi faturën e përditësuar sepse shifrat ishin gabim.",
+        "Sara e fshiu faturën e vjetër dhe priti emailin e folësit.",
+        "Folësi dërgoi faturën me email ndërsa Sara kontrollonte shifrat."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'While Sara was checking..., I sent the updated invoice by email'."
     },
     {
@@ -231,12 +174,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'luggage' në aeroport?",
       "options": [
-        "Bileta e kthimit",
         "Bagazhet / valixhet",
-        "Pasaporta",
-        "Udhëtimi me tren"
+        "Bileta e kthimit në aeroport",
+        "Pasaporta biometrike e udhëtimit",
+        "Kuponi i kompensimit për vonesë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Luggage' = bagazhet (emër i panumërueshëm, pa '-s')."
     },
     {
@@ -246,8 +189,8 @@
       "options": [
         "invitation",
         "reservation",
-        "direction",
-        "information"
+        "information",
+        "destination"
       ],
       "correctIndex": 1,
       "explanationSq": "'Reservation' (ose 'booking') = rezervim."
@@ -257,12 +200,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'eventually' në anglisht?",
       "options": [
-        "Eventualisht / ndoshta",
+        "Eventualisht / ndoshta nesër",
+        "Menjëherë / brenda pesë minutash",
         "Më në fund / përfundimisht",
-        "Menjëherë",
-        "Rastësisht"
+        "Rastësisht / pa asnjë planifikim"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Eventually' është mik i rremë: do të thotë 'më në fund', jo 'ndoshta' ('possibly')."
     },
     {
@@ -270,12 +213,12 @@
       "skill": "vocab",
       "promptSq": "Cila fjalë përshkruan një person që nuk vonohet kurrë?",
       "options": [
-        "punctual",
         "nervous",
         "careless",
-        "crowded"
+        "exhausted",
+        "punctual"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Punctual' = i përpiktë në orar."
     },
     {
@@ -283,12 +226,12 @@
       "skill": "vocab",
       "promptSq": "Si thuhet 'me qira' (p.sh. apartament me qira)?",
       "options": [
-        "for sale",
         "for rent",
-        "for free",
-        "on discount"
+        "for sale today",
+        "for free entry",
+        "on big discount"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'For rent' = me qira; 'for sale' = në shitje."
     },
     {
@@ -296,10 +239,10 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'make up your mind'?",
       "options": [
-        "Harroj diçka",
-        "Vendos / marr një vendim",
-        "Ndryshoj rrugën",
-        "Bëj shaka"
+        "Harroj shpejt një detyrë të rëndësishme",
+        "Vendos përfundimisht",
+        "Ndryshoj rrugën gjatë udhëtimit me tren",
+        "Bëj shaka me kolegët gjatë takimit"
       ],
       "correctIndex": 1,
       "explanationSq": "'Make up your mind' = të vendosësh përfundimisht."
@@ -310,11 +253,11 @@
       "promptSq": "Zgjidh fjalën e saktë për 'recetë mjekësore':",
       "options": [
         "recipe",
-        "prescription",
         "receipt",
-        "symptom"
+        "prescription",
+        "appointment"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Prescription' = recetë mjekësore; 'recipe' = recetë gatimi."
     },
     {
@@ -322,12 +265,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'commute'?",
       "options": [
-        "Komunikoj me telefon",
-        "Udhëtoj rregullisht drejt punës dhe kthim",
-        "Ndërroj shtëpi",
-        "Pushoj në fundjavë"
+        "Komunikoj rregullisht me telefon në zyrë",
+        "Ndërroj apartamentin çdo vit të ri",
+        "Pushoj në fundjavë jashtë qytetit",
+        "Udhëtoj përditë drejt punës"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Commute' = vajtje-ardhja e përditshme në punë."
     },
     {
@@ -338,7 +281,7 @@
         "reliable",
         "available",
         "comfortable",
-        "affordable"
+        "unforgettable"
       ],
       "correctIndex": 0,
       "explanationSq": "'Reliable' = i besueshëm; 'affordable' = i përballueshëm financiarisht."
@@ -348,10 +291,10 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'run out of milk'?",
       "options": [
-        "Biej qumësht të freskët",
-        "Mbaroj / më mbaron qumështi",
-        "Derdh qumështin",
-        "Ngroh qumështin"
+        "Blej qumësht të freskët në supermarket",
+        "Më mbaron qumështi",
+        "Derdh qumështin mbi tavolinën e kuzhinës",
+        "Ngroh qumështin para mëngjesit të hershëm"
       ],
       "correctIndex": 1,
       "explanationSq": "'Run out of' = më mbaron diçka."
@@ -362,11 +305,11 @@
       "promptSq": "Si thuhet 'parashikimi i motit'?",
       "options": [
         "weather reportage",
+        "climate broadcast",
         "weather forecast",
-        "climate news",
-        "sky plan"
+        "daily temperature"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Weather forecast' = parashikimi i motit."
     },
     {
@@ -374,12 +317,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë me Present Perfect:",
       "options": [
-        "Did you ever been to Vienna?",
         "Have you ever been to Vienna?",
-        "Were you ever been to Vienna?",
-        "Are you ever been to Vienna?"
+        "Did you ever been to Vienna before?",
+        "Were you ever been to Vienna before?",
+        "Are you ever been to Vienna lately?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Përvojat e jetës me 'ever' përdorin 'Have you ever been...?'"
     },
     {
@@ -387,10 +330,10 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'I'm going to the supermarket ___ some fruit.'",
       "options": [
-        "for buy",
-        "to buy",
         "for buying",
-        "buying"
+        "to buy",
+        "for to buy",
+        "to buying"
       ],
       "correctIndex": 1,
       "explanationSq": "Qëllimi në anglisht shprehet me 'to + infinitive' ('to buy'), jo 'for buy'."
@@ -401,11 +344,11 @@
       "promptSq": "Zgjidh krahasoren e saktë:",
       "options": [
         "My new job is more good than the old one.",
+        "My new job is the best than the old one.",
         "My new job is better than the old one.",
-        "My new job is best than the old one.",
-        "My new job is gooder than the old one."
+        "My new job is much gooder than the old one."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Krahasorja e 'good' është e parregullt: 'better than'."
     },
     {
@@ -414,11 +357,11 @@
       "promptSq": "Zgjidh kohën e saktë: 'If it ___ tomorrow, we will stay inside.'",
       "options": [
         "will rain",
-        "rains",
-        "rained",
-        "is rain"
+        "is raining",
+        "would rain",
+        "rains"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Në kushtoren e parë (First Conditional), pas 'if' përdoret Present Simple ('rains')."
     },
     {
@@ -426,12 +369,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso me 'too' ose 'enough': 'This coffee is ___ hot to drink right now.'",
       "options": [
-        "enough",
         "too",
-        "many",
+        "enough",
+        "so many",
         "very much"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Too + adjective' tregon tepricë ('tepër e nxehtë për ta pirë')."
     },
     {
@@ -441,8 +384,8 @@
       "options": [
         "I use to play tennis when I was a kid.",
         "I used to play tennis when I was a kid.",
-        "I was used to play tennis.",
-        "I am use to playing tennis."
+        "I was used to play tennis when I was young.",
+        "I am used to play tennis when I was a kid."
       ],
       "correctIndex": 1,
       "explanationSq": "Zakoni i së shkuarës shprehet me 'used to + verb'."
@@ -453,11 +396,11 @@
       "promptSq": "Zgjidh përemrin lidhor të saktë: 'That's the colleague ___ helped me yesterday.'",
       "options": [
         "which",
+        "whose",
         "who",
-        "what",
         "where"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Për njerëz përdoret 'who' (ose 'that'), jo 'which'."
     },
     {
@@ -466,11 +409,11 @@
       "promptSq": "Plotëso: 'She hasn't finished her report ___.'",
       "options": [
         "already",
-        "yet",
-        "just",
-        "still"
+        "recently",
+        "forever",
+        "yet"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Në fund të fjalisë mohore në Present Perfect përdoret 'yet'."
     },
     {
@@ -478,12 +421,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë me 'How much / How many':",
       "options": [
-        "How many money do you need?",
         "How much luggage do you have?",
-        "How much suitcases do you have?",
-        "How many time is left?"
+        "How many money do you need for the trip?",
+        "How much suitcases do you have with you?",
+        "How many time is left before boarding?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Luggage' është i panumërueshëm, prandaj merr 'How much'."
     },
     {
@@ -491,10 +434,10 @@
       "skill": "grammar",
       "promptSq": "Zgjidh formën pasive të saktë: 'This bridge ___ in 1998.'",
       "options": [
-        "built",
+        "was build",
         "was built",
-        "is built",
-        "has built"
+        "has built",
+        "is building"
       ],
       "correctIndex": 1,
       "explanationSq": "Veprim i përfunduar në të shkuarën në diatezën pësore: 'was built'."
@@ -505,155 +448,12 @@
       "promptSq": "Plotëso: 'Don't forget ___ your passport before leaving!'",
       "options": [
         "taking",
+        "to taking",
         "to take",
-        "take",
-        "took"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'Forget to + verb' do të thotë të harrosh të bësh diçka."
-    },
-    {
-      "id": "ex-a2-r5",
-      "skill": "reading",
-      "promptSq": "Për çfarë udhëtoi Luani në Milano?",
-      "options": [
-        "Për pushime verore",
-        "Për një punëtori dy-ditore të logjistikës",
-        "Për të vizituar familjen",
-        "Për një konferencë mjekësore"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Teksti thotë: 'flew to Milan for a two-day logistics workshop'."
-    },
-    {
-      "id": "ex-a2-r6",
-      "skill": "reading",
-      "promptSq": "Sa orë u vonua fluturimi i tij?",
-      "options": [
-        "Një orë",
-        "Dy orë",
-        "Tre orë",
-        "Pesë orë"
+        "for take"
       ],
       "correctIndex": 2,
-      "explanationSq": "'delayed his evening flight for three hours'."
-    },
-    {
-      "id": "ex-a2-r7",
-      "skill": "reading",
-      "promptSq": "Si u ndje Luani në fillim kur mori vesh për vonesën?",
-      "options": [
-        "I gëzuar",
-        "I frustruar / i mërzitur",
-        "I qetë",
-        "I habitur"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'At first he felt frustrated'."
-    },
-    {
-      "id": "ex-a2-r8",
-      "skill": "reading",
-      "promptSq": "Pse ishte e rëndësishme koha për Luanin atë mbrëmje?",
-      "options": [
-        "Kishte një tren tjetër",
-        "Kishte rezervuar darkë me klientët italianë",
-        "Duhej të takonte vëllanë",
-        "Hoteli mbyllej herët"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'because he had already booked dinner with his Italian clients'."
-    },
-    {
-      "id": "ex-a2-r9",
-      "skill": "reading",
-      "promptSq": "Ku i panë pasagjerët njoftimet e qarta?",
-      "options": [
-        "Në një letër",
-        "Në një tabelë digjitale",
-        "Vetëm në telefon",
-        "Askund"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'clear updates on a digital board'."
-    },
-    {
-      "id": "ex-a2-r10",
-      "skill": "reading",
-      "promptSq": "Si i njoftoi Luani klientët për ndryshimin e darkës?",
-      "options": [
-        "Me telefonatë",
-        "Me një email të shpejtë",
-        "Me mesazh zanor",
-        "Nuk i njoftoi"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'he quickly sent an email to move dinner to the next afternoon'."
-    },
-    {
-      "id": "ex-a2-r11",
-      "skill": "reading",
-      "promptSq": "Për kur e shtyu darkën me klientët?",
-      "options": [
-        "Për pasditen e nesërme",
-        "Për javën tjetër",
-        "Për mëngjesin e hershëm",
-        "E anuloi fare"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "'to move dinner to the next afternoon'."
-    },
-    {
-      "id": "ex-a2-r12",
-      "skill": "reading",
-      "promptSq": "Ku ndodhej hoteli i Luanit?",
-      "options": [
-        "Pranë aeroportit",
-        "Pranë Stacionit Qendror",
-        "Në periferi",
-        "Pranë stadiumit"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'his hotel near Central Station'."
-    },
-    {
-      "id": "ex-a2-r13",
-      "skill": "reading",
-      "promptSq": "Kur ndodhi fluturimi i Luanit?",
-      "options": [
-        "Të hënën e kaluar",
-        "Të martën e kaluar",
-        "Të premten e kaluar",
-        "Të shtunën"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'Last Tuesday, Luan flew to Milan'."
-    },
-    {
-      "id": "ex-a2-r14",
-      "skill": "reading",
-      "promptSq": "Çfarë po bënte Luani kur filloi stuhia?",
-      "options": [
-        "Po hante darkë",
-        "Po priste te porta e nisjes në Romë",
-        "Po udhëtonte me taksi",
-        "Po flinte në hotel"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'While he was waiting at the departure gate in Rome'."
-    },
-    {
-      "id": "ex-a2-r15",
-      "skill": "reading",
-      "promptSq": "Si dukej rruga kur Luani mbërriti në hotel?",
-      "options": [
-        "Plot trafik",
-        "Më e qetë se më parë, pasi shiu kishte pushuar",
-        "Ende me stuhi",
-        "E mbyllur për punime"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'the rain had stopped and the street looked calmer than before'."
+      "explanationSq": "'Forget to + verb' do të thotë të harrosh të bësh diçka."
     },
     {
       "id": "ex-a2-l5",
@@ -661,12 +461,12 @@
       "promptSq": "Dëgjo dhe trego pse po telefonon klienti:",
       "audioTextEn": "Hello, I booked a double room for Friday night, but I need to change it to Saturday instead.",
       "options": [
-        "Për të anuluar krejt rezervimin",
-        "Për të zhvendosur rezervimin nga e premtja në të shtunë",
-        "Për të kërkuar mëngjes falas",
-        "Për të paguar me para në dorë"
+        "Për ta zhvendosur rezervimin nga e premtja në të shtunë",
+        "Për të anuluar plotësisht dhomën dyshe të së premtes",
+        "Për të shtuar edhe natën e së shtunës mbi të premten",
+        "Për të ndërruar dhomën dyshe me një dhomë teke të premten"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'I need to change it to Saturday instead'."
     },
     {
@@ -675,10 +475,10 @@
       "promptSq": "Dëgjo dhe gjej sa kohë zgjat udhëtimi me tren:",
       "audioTextEn": "The express train is faster than the bus; it takes only forty-five minutes to reach the city center.",
       "options": [
-        "35 minuta",
+        "Tridhjetë e pesë minuta me autobus",
         "45 minuta",
-        "55 minuta",
-        "1 orë e 15 minuta"
+        "Pesëdhjetë e pesë minuta me trenin ekspres",
+        "Një orë e pesëmbëdhjetë minuta deri në qendër"
       ],
       "correctIndex": 1,
       "explanationSq": "'only forty-five minutes'."
@@ -689,12 +489,12 @@
       "promptSq": "Dëgjo dhe zgjidh çfarë këshillon mjeku:",
       "audioTextEn": "You have a mild fever. Drink plenty of warm tea, rest for two days, and take this medicine after meals.",
       "options": [
-        "Të bëjë vrap",
-        "Të pijë çaj të ngrohtë, të pushojë dy ditë dhe ta marrë ilaçin pas buke",
-        "Të mos hajë fare",
-        "Të shkojë menjëherë në punë"
+        "Të marrë ilaçin para buke dhe të shkojë në punë nesër",
+        "Të shmangë lëngjet e ngrohta sepse ka temperaturë të lartë",
+        "Çaj të ngrohtë, pushim dy ditë dhe ilaçin pas buke",
+        "Të pushojë një javë të plotë pa marrë asnjë ilaç"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Këshilla: 'Drink plenty of warm tea, rest for two days, and take this medicine after meals'."
     },
     {
@@ -703,12 +503,12 @@
       "promptSq": "Dëgjo dhe trego çfarë po bën Sara këtë muaj:",
       "audioTextEn": "I used to work in a bookstore, but this month I'm training to become a customer support specialist.",
       "options": [
-        "Punon ende në librari",
-        "Po trajnohet për mbështetje klientësh",
-        "Është me pushime",
-        "Po hap një kafene"
+        "Punon ende me kohë të plotë në librarinë e vjetër",
+        "Është me pushime njëmujore para punës së re në librari",
+        "Po hap një librari online me mbështetje klientësh",
+        "Po trajnohet për mbështetje klientësh"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'this month I'm training to become a customer support specialist'."
     },
     {
@@ -717,12 +517,12 @@
       "promptSq": "Dëgjo dhe gjej në cilën portë duhet të shkojnë pasagjerët:",
       "audioTextEn": "Attention passengers on flight 402 to Munich: your boarding gate has changed from B4 to B11.",
       "options": [
-        "Porta B4",
         "Porta B11",
-        "Porta A4",
-        "Porta C11"
+        "Porta B4 për fluturimin e Mynihut",
+        "Porta A4 në terminalin e vjetër",
+        "Porta C11 e nisjes së hershme"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'has changed from B4 to B11'."
     },
     {
@@ -731,12 +531,12 @@
       "promptSq": "Dëgjo dhe trego çfarë pëlqeu më shumë folësi nga udhëtimi:",
       "audioTextEn": "The hotel was a bit noisy, and the museum was closed, yet the local street food was unforgettable.",
       "options": [
-        "Hotelin",
-        "Muzeun",
+        "Hotelin e qetë dhe pa zhurmë në qendër",
         "Ushqimin lokal të rrugës",
-        "Motin"
+        "Muzeun e hapur gjatë gjithë pasdites",
+        "Motin e ngrohtë dhe rrugët pa trafik"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "'the local street food was unforgettable'."
     },
     {
@@ -745,12 +545,12 @@
       "promptSq": "Dëgjo dhe gjej sa është zbritja në dyqan:",
       "audioTextEn": "All winter jackets are thirty percent off today if you show your student card.",
       "options": [
-        "13%",
+        "Trembëdhjetë për qind me kartë studenti",
+        "Pesëdhjetë për qind për të gjitha xhaketat",
         "30%",
-        "50%",
-        "20%"
+        "Njëzet për qind vetëm pa kartë studenti"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'thirty percent off' = 30% zbritje."
     },
     {
@@ -759,12 +559,12 @@
       "promptSq": "Dëgjo dhe trego pse u vonua takimi:",
       "audioTextEn": "Sorry I'm late! The main road was blocked because of a marathon, so I had to walk.",
       "options": [
-        "Rruga kryesore ishte e bllokuar nga një maratonë",
-        "Humbi çelësat",
-        "Ra shi i fortë",
-        "U prish treni"
+        "Humbi trenin kryesor dhe u desh të priste dy orë",
+        "Ra shi i fortë dhe taksitë nuk punonin në qendër",
+        "Harroi adresën e takimit dhe eci në drejtim të gabuar",
+        "Rruga kryesore u bllokua nga një maratonë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'The main road was blocked because of a marathon'."
     },
     {
@@ -773,12 +573,12 @@
       "promptSq": "Dëgjo dhe zgjidh çfarë duhet të sjellë kandidati në intervistë:",
       "audioTextEn": "Please bring a printed copy of your CV and a valid ID card when you arrive at reception.",
       "options": [
-        "Vetëm laptopin",
-        "Një kopje të printuar të CV-së dhe kartë identiteti të vlefshme",
-        "Diplomën origjinale",
-        "Asgjë"
+        "Kopje të printuar të CV-së dhe kartë identiteti",
+        "Vetëm laptopin personal dhe një CV digjitale",
+        "Diplomën origjinale dhe pasaportën e skaduar",
+        "Asnjë dokument sepse recepsioni i ka tashmë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'a printed copy of your CV and a valid ID card'."
     },
     {
@@ -787,10 +587,10 @@
       "promptSq": "Dëgjo dhe trego kur mbyllet biblioteka të shtunave:",
       "audioTextEn": "From Monday to Friday we close at eight, but on Saturdays we close earlier, at four p.m.",
       "options": [
-        "Në orën 20:00",
+        "Në orën 20:00 si në ditët e tjera të javës",
         "Në orën 16:00",
-        "Në orën 18:00",
-        "Është e mbyllur të shtunave"
+        "Në orën 18:00 gjatë sezonit të dimrit",
+        "Qëndron plotësisht e mbyllur të shtunave"
       ],
       "correctIndex": 1,
       "explanationSq": "'on Saturdays we close earlier, at four p.m.' (16:00)."
@@ -801,13 +601,223 @@
       "promptSq": "Dëgjo dhe gjej si do të paguajë klientja:",
       "audioTextEn": "I left my cash at home, so can I pay by card for these groceries?",
       "options": [
-        "Me para në dorë",
+        "Me para në dorë siç paguan zakonisht",
+        "Me transfertë bankare kur të kthehet",
         "Me kartë",
-        "Me transfertë bankare",
-        "Më vonë"
+        "Më vonë pasi të marrë paratë në shtëpi"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'can I pay by card'."
+    },
+    {
+      "id": "ex-a2-r1",
+      "skill": "reading",
+      "passageId": "a2-p1",
+      "promptSq": "Pse u vonua fluturimi i Luanit në Romë?",
+      "options": [
+        "Nga një stuhi e fortë shiu",
+        "Për shkak të një greve të stacionit qendror",
+        "Sepse klientët italianë anuluan darkën",
+        "Nga një defekt në tabelën digjitale"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'a heavy thunderstorm delayed his evening flight for three hours'."
+    },
+    {
+      "id": "ex-a2-r2",
+      "skill": "reading",
+      "passageId": "a2-p1",
+      "promptSq": "Çfarë u dha stafi i linjës ajrore pasagjerëve?",
+      "options": [
+        "Një dhomë hoteli pranë Stacionit Qendror",
+        "Kupon ushqimi dhe njoftime të rregullta",
+        "Biletë treni falas për në Milano",
+        "Rimbursim të plotë për punëtorinë dyditore"
       ],
       "correctIndex": 1,
-      "explanationSq": "'can I pay by card'."
+      "explanationSq": "'giving every passenger a meal voucher and posting regular updates'."
+    },
+    {
+      "id": "ex-a2-r3",
+      "skill": "reading",
+      "passageId": "a2-p1",
+      "promptSq": "Si e zgjidhi Luani takimin e darkës me klientët?",
+      "options": [
+        "E anuloi udhëtimin për javën e ardhshme",
+        "I ftoi klientët te porta e nisjes në Romë",
+        "U dërgoi email për ta shtyrë pasditen tjetër",
+        "U telefonoi kur mbërriti në hotel pas mesnate"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'sent a polite email to move their dinner to the following afternoon'."
+    },
+    {
+      "id": "ex-a2-r4",
+      "skill": "reading",
+      "passageId": "a2-p1",
+      "promptSq": "Çfarë bëri Luani gjatë kohës shtesë në aeroport?",
+      "options": [
+        "Fjeti në sallën e pritjes pranë portës",
+        "Bli një biletë të dytë për mëngjesin tjetër",
+        "Shkroi raportin përfundimtar të logjistikës",
+        "Rishikoi sllajdet e prezantimit me çaj"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'review his presentation slides and drink a warm tea'."
+    },
+    {
+      "id": "ex-a2-r5",
+      "skill": "reading",
+      "passageId": "a2-p1",
+      "promptSq": "Që kur punon Luani me partnerë ndërkombëtarë?",
+      "options": [
+        "Që nga viti 2021",
+        "Që nga e marta e kaluar në Milano",
+        "Vetëm gjatë dy ditëve të punëtorisë",
+        "Që prej tre orësh para nisjes"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Luan has worked with international partners since 2021'."
+    },
+    {
+      "id": "ex-a2-r6",
+      "skill": "reading",
+      "passageId": "a2-p2",
+      "promptSq": "Pse donte Elona të ndërronte punën e librarisë?",
+      "options": [
+        "Sepse nuk i pëlqenin lexuesit e rregullt në Elbasan",
+        "Sepse kërkonte karrierë me kohë të plotë në anglisht",
+        "Sepse libraria u mbyll vjeshtën e kaluar",
+        "Sepse donte të shpërngulej menjëherë në Vjenë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'wanted a full-time career where she could practice English daily'."
+    },
+    {
+      "id": "ex-a2-r7",
+      "skill": "reading",
+      "passageId": "a2-p2",
+      "promptSq": "Si u përgatit Elona për intervistën e parë?",
+      "options": [
+        "Ndoqi një kurs dyvjeçar jashtë shtetit",
+        "Lexoi të gjitha romanet në librari",
+        "Regjistroi përgjigje provë në telefon",
+        "Kërkoi ndihmë nga klientët e kompanisë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'prepared carefully by recording practice answers on her phone'."
+    },
+    {
+      "id": "ex-a2-r8",
+      "skill": "reading",
+      "passageId": "a2-p2",
+      "promptSq": "Pse ishte më e vështirë puna e re në fillim?",
+      "options": [
+        "Sepse orari fillonte në mëngjes shumë herët",
+        "Sepse ajo nuk kishte lidhje interneti në shtëpi",
+        "Sepse kolegët në tre vende nuk flisnin anglisht",
+        "Sepse klientët në chat prisnin zgjidhje të shpejta"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'because customers expected fast solutions'."
+    },
+    {
+      "id": "ex-a2-r9",
+      "skill": "reading",
+      "passageId": "a2-p2",
+      "promptSq": "Kur e filloi Elona punën në distancë?",
+      "options": [
+        "Në muajin nëntor",
+        "Para dy vitesh kur nisi ekonominë",
+        "Në verë para udhëtimit në Vjenë",
+        "Pasi mbaroi pesë minuta trajnim"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'started working remotely in November'."
+    },
+    {
+      "id": "ex-a2-r10",
+      "skill": "reading",
+      "passageId": "a2-p2",
+      "promptSq": "Për çfarë po kursen para Elona tani?",
+      "options": [
+        "Për të hapur një librari të vogël në Tiranë",
+        "Për një udhëtim veror në Vjenë",
+        "Për të blerë një telefon të ri për intervista",
+        "Për të ndjekur një program tjetër në Elbasan"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'save enough money for a summer trip to Vienna'."
+    },
+    {
+      "id": "ex-a2-r11",
+      "skill": "reading",
+      "passageId": "a2-p3",
+      "promptSq": "Çfarë ndodhi pas njëzet kilometrash me biçikletë?",
+      "options": [
+        "Filloi një stuhi e fortë mbi liqen",
+        "Humbën shishet e ujit pranë Linit",
+        "U ça goma e përparme e Arbenit",
+        "U kthyen me makinë drejt Pogradecit"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Arben's front tire went flat near a small fishing village'."
+    },
+    {
+      "id": "ex-a2-r12",
+      "skill": "reading",
+      "passageId": "a2-p3",
+      "promptSq": "Si e rregulluan rrotën e biçikletës?",
+      "options": [
+        "E çuan në një servis te bujtina e fshatit",
+        "Pritën një autobus lokal për pesëmbëdhjetë minuta",
+        "Ndërruan biçikletën me një peshkatar të zonës",
+        "Me pompën portative dhe setin e Borës"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Bora had brought a portable pump and a repair kit'."
+    },
+    {
+      "id": "ex-a2-r13",
+      "skill": "reading",
+      "passageId": "a2-p3",
+      "promptSq": "Kur u nisën miqtë të shtunën në mëngjes?",
+      "options": [
+        "Në orën shtatë e gjysmë",
+        "Të premten në mbrëmje pas parashikimit",
+        "Në mesditë para drekës në Lin",
+        "Vonë pasdite kur dolën retë e errëta"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'they set off at seven thirty'."
+    },
+    {
+      "id": "ex-a2-r14",
+      "skill": "reading",
+      "passageId": "a2-p3",
+      "promptSq": "Çfarë ndodhi me motin para se të mbërrinin në shtëpi?",
+      "options": [
+        "Ra shi i dendur gjatë gjithë rrugës së kthimit",
+        "U shfaqën re të errëta, por arritën para stuhisë",
+        "Moti mbeti i kthjellët dhe pa asnjë re",
+        "Era e fortë i detyroi të flinin në Lin"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'dark clouds appeared... yet they reached home safely just before the storm began'."
+    },
+    {
+      "id": "ex-a2-r15",
+      "skill": "reading",
+      "passageId": "a2-p3",
+      "promptSq": "Çfarë vlerësuan më shumë miqtë nga udhëtimi me biçikletë?",
+      "options": [
+        "Që arritën më shpejt sesa me makinë",
+        "Që nuk kishin nevojë për asnjë pajisje rezervë",
+        "Pamjet e qeta që s'i kishin vënë re nga makina",
+        "Që rruga bregore ishte plot trafik veror"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'showed them quiet views they had never noticed from a car'."
     }
   ],
   "writingTask": {
@@ -840,5 +850,25 @@
     "grammar": 5,
     "reading": 5,
     "listening": 5
-  }
+  },
+  "readingPassages": [
+    {
+      "id": "a2-p1",
+      "titleEn": "A Rainy Flight Delay in Rome",
+      "titleSq": "Një vonesë fluturimi me shi në Romë",
+      "textEn": "Last Tuesday, Luan flew to Milan for a two-day logistics workshop with several European suppliers. While he was waiting at the departure gate in Rome, a heavy thunderstorm delayed his evening flight for three hours. At first he felt quite frustrated because he had already booked dinner with his Italian clients near the city center. Fortunately, the airline staff handled the situation calmly, giving every passenger a meal voucher and posting regular updates on a bright digital board. Luan has worked with international partners since 2021, so he quickly sent a polite email to move their dinner to the following afternoon. He also used the extra time to review his presentation slides and drink a warm tea. By the time he arrived at his hotel near Central Station, the rain had completely stopped and the street looked much calmer than before."
+    },
+    {
+      "id": "a2-p2",
+      "titleEn": "Switching from a Bookstore to Tech Support",
+      "titleSq": "Nga libraria te mbështetja teknike",
+      "textEn": "Two years ago, Elona used to work part-time in a quiet neighborhood bookstore in Elbasan while finishing her economics degree. She enjoyed helping regular readers find novels, yet she wanted a full-time career where she could practice English daily. Last autumn, a friend told her about an online customer-support training program for a software company in Tirana. Although Elona felt nervous during her first English interview, she prepared carefully by recording practice answers on her phone. She passed the test and started working remotely in November. At first, answering technical questions on live chat was harder than working at a bookshop counter, because customers expected fast solutions. Now, however, she solves most issues in five minutes, works with colleagues across three countries, and plans to save enough money for a summer trip to Vienna."
+    },
+    {
+      "id": "a2-p3",
+      "titleEn": "A Weekend Cycling Trip Around Lake Ohrid",
+      "titleSq": "Fundjavë me biçikletë rreth Liqenit të Ohrit",
+      "textEn": "Last month, three friends from Pogradec decided to cycle along the southern shore of Lake Ohrid instead of driving. They checked the weather forecast on Friday evening and packed light rain jackets, spare tubes, and plenty of water. On Saturday morning, they set off at seven thirty while the lakeside road was still peaceful and cool. After cycling twenty kilometers, Arben's front tire went flat near a small fishing village. Fortunately, Bora had brought a portable pump and a repair kit, so they fixed the wheel together in fifteen minutes. Later, they stopped at a family guesthouse in Lin for grilled fish and fresh salad. By late afternoon, dark clouds appeared over the mountains, yet they reached home safely just before the storm began. All three agreed that traveling slowly by bicycle showed them quiet views they had never noticed from a car."
+    }
+  ]
 }

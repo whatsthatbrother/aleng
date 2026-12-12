@@ -581,46 +581,52 @@ export function FinalExamRunner({
 
       {phase === "taking" && !isWritingStep && currentQ && (
         <div className="space-y-4">
-          {currentQ.skill === "reading" && (
-            <Card className="border-emerald-500/35 bg-emerald-50/40 dark:bg-emerald-950/20">
-              <CardHeader className="p-3.5 pb-2">
-                <div className="flex items-center justify-between gap-2">
-                  <div className="min-w-0">
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
-                      Pjesa e Leximit • {exam.cefr}
-                    </p>
-                    <CardTitle className="text-sm font-bold truncate">
-                      {exam.readingPassage.titleEn}
-                    </CardTitle>
+          {currentQ.skill === "reading" && (() => {
+            const activePassage =
+              exam.readingPassages.find((p) => p.id === currentQ.passageId) ??
+              exam.readingPassages[0];
+            if (!activePassage) return null;
+            return (
+              <Card className="border-emerald-500/35 bg-emerald-50/40 dark:bg-emerald-950/20">
+                <CardHeader className="p-3.5 pb-2">
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="min-w-0">
+                      <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+                        Pjesa e Leximit • {exam.cefr}
+                      </p>
+                      <CardTitle className="text-sm font-bold truncate">
+                        {activePassage.titleEn}
+                      </CardTitle>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => setShowPassage((s) => !s)}
+                      className="inline-flex items-center gap-1 rounded-lg border border-border/70 bg-background px-2.5 py-1 text-xs font-semibold shrink-0"
+                    >
+                      {showPassage ? (
+                        <>
+                          <EyeOff className="h-3.5 w-3.5" />
+                          Fshih tekstin
+                        </>
+                      ) : (
+                        <>
+                          <Eye className="h-3.5 w-3.5" />
+                          Shfaq tekstin
+                        </>
+                      )}
+                    </button>
                   </div>
-                  <button
-                    type="button"
-                    onClick={() => setShowPassage((s) => !s)}
-                    className="inline-flex items-center gap-1 rounded-lg border border-border/70 bg-background px-2.5 py-1 text-xs font-semibold shrink-0"
-                  >
-                    {showPassage ? (
-                      <>
-                        <EyeOff className="h-3.5 w-3.5" />
-                        Fshih tekstin
-                      </>
-                    ) : (
-                      <>
-                        <Eye className="h-3.5 w-3.5" />
-                        Shfaq tekstin
-                      </>
-                    )}
-                  </button>
-                </div>
-              </CardHeader>
-              {showPassage && (
-                <CardContent className="p-3.5 pt-1">
-                  <p className="text-sm leading-relaxed text-foreground/90">
-                    {exam.readingPassage.textEn}
-                  </p>
-                </CardContent>
-              )}
-            </Card>
-          )}
+                </CardHeader>
+                {showPassage && (
+                  <CardContent className="p-3.5 pt-1">
+                    <p className="text-sm leading-relaxed text-foreground/90 whitespace-pre-line">
+                      {activePassage.textEn}
+                    </p>
+                  </CardContent>
+                )}
+              </Card>
+            );
+          })()}
 
           <Card className="border-border/80">
             <CardHeader className="pb-3 space-y-2">
@@ -1016,7 +1022,7 @@ export function FinalExamRunner({
                 >
                   <span>
                     {outcome.result.passed
-                      ? `Shiko korrigjimin e ${activeQuestions.length} pyetjeve`
+                      ? `Rishiko pyetjet e gabuara (${outcome.reviewItems?.length ?? 0})`
                       : "Detajet e korrigjimit"}
                   </span>
                   {showQuestionReview ? (
@@ -1033,49 +1039,33 @@ export function FinalExamRunner({
                     <p className="text-xs text-muted-foreground rounded-lg border border-amber-500/30 bg-amber-500/10 p-2.5">
                       Për të parandaluar mësimin përmendësh, përgjigjet e pyetjeve individuale nuk shfaqen kur provimi nuk kalohet. Fokusoju te aftësia më e dobët ({skillLabelsSq[outcome.result.weakestSkill]}) dhe riprovo pas 24 orësh.
                     </p>
+                  ) : !outcome.reviewItems || outcome.reviewItems.length === 0 ? (
+                    <p className="text-xs text-emerald-800 dark:text-emerald-300 rounded-lg border border-emerald-500/30 bg-emerald-50/40 dark:bg-emerald-950/20 p-2.5 flex items-center gap-1.5">
+                      <CheckCircle2 className="h-4 w-4 shrink-0" />
+                      Të gjitha pyetjet objektive u zgjidhën saktë — asnjë gabim për rishikim!
+                    </p>
                   ) : (
-                    activeQuestions.map((q, idx) => {
-                      const rev = outcome.reviewItems?.find((r) => r.id === q.id);
+                    outcome.reviewItems.map((rev, idx) => {
+                      const q = activeQuestions.find((item) => item.id === rev.id);
                       const pickedText =
-                        rev?.pickedText ?? selectedByQuestionId[q.id];
-                      const ok = rev?.correct ?? false;
+                        rev.pickedText ?? selectedByQuestionId[rev.id];
                       return (
                         <div
-                          key={q.id}
-                          className={cn(
-                            "rounded-xl border p-3 text-xs space-y-1",
-                            ok
-                              ? "border-emerald-500/35 bg-emerald-50/40 dark:bg-emerald-950/20"
-                              : "border-rose-500/35 bg-rose-50/40 dark:bg-rose-950/20"
-                          )}
+                          key={rev.id}
+                          className="rounded-xl border border-rose-500/35 bg-rose-50/40 dark:bg-rose-950/20 p-3 text-xs space-y-1"
                         >
                           <p className="font-bold flex items-center gap-1.5">
-                            {ok ? (
-                              <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
-                            ) : (
-                              <XCircle className="h-3.5 w-3.5 text-rose-600 shrink-0" />
-                            )}
+                            <XCircle className="h-3.5 w-3.5 text-rose-600 shrink-0" />
                             <span>
-                              {idx + 1}. {q.promptSq}
+                              {idx + 1}. {q?.promptSq ?? rev.id}
                             </span>
                           </p>
                           {pickedText && (
-                            <p
-                              className={
-                                ok
-                                  ? "text-emerald-800 dark:text-emerald-300"
-                                  : "text-rose-800 dark:text-rose-300"
-                              }
-                            >
+                            <p className="text-rose-800 dark:text-rose-300">
                               Zgjedhja jote: {pickedText}
                             </p>
                           )}
-                          {rev?.correctOptionText && (
-                            <p className="font-semibold text-emerald-800 dark:text-emerald-300">
-                              E saktë: {rev.correctOptionText}
-                            </p>
-                          )}
-                          {rev?.explanationSq && (
+                          {rev.explanationSq && (
                             <p className="text-muted-foreground">
                               {rev.explanationSq}
                             </p>

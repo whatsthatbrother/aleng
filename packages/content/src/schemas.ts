@@ -501,6 +501,7 @@ export type PlacementTestData = z.infer<typeof placementTestSchema>;
 export const finalExamQuestionSchema = z.object({
   id: z.string().min(1),
   skill: z.enum(["vocab", "grammar", "reading", "listening"]),
+  passageId: z.string().min(1).optional(),
   promptSq: z.string().min(1),
   contextEn: z.string().optional(),
   audioTextEn: z.string().optional(),
@@ -511,6 +512,7 @@ export const finalExamQuestionSchema = z.object({
 export type FinalExamQuestion = z.infer<typeof finalExamQuestionSchema>;
 
 export const finalExamReadingPassageSchema = z.object({
+  id: z.string().min(1),
   titleEn: z.string().min(1),
   titleSq: z.string().min(1),
   textEn: z.string().min(1),
@@ -550,7 +552,7 @@ export const finalExamSchema = z.object({
       listening: z.number().int().min(1).default(5),
     })
     .default({ vocab: 5, grammar: 5, reading: 5, listening: 5 }),
-  readingPassage: finalExamReadingPassageSchema,
+  readingPassages: z.array(finalExamReadingPassageSchema).min(3),
   questions: z.array(finalExamQuestionSchema).min(60),
   writingTask: finalExamWritingTaskSchema,
 });

@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
+import { getAllFinalExams } from "@aleng/content";
 import {
+  evaluateLongestOptionStrategy,
   getNextCefrLevel,
   isHigherCefr,
   scoreFinalExam,
@@ -171,5 +173,66 @@ describe("selectFinalExamQuestions", () => {
     expect(res.overallScore).toBe(0.8);
     expect(res.passed).toBe(true);
     expect(res.gradeSq).toBe("Shumë mirë");
+  });
+
+  it("keeps reading questions grouped into complete passages when passageId is present", () => {
+    const withPassages = [
+      ...Array.from({ length: 15 }, (_, i) => ({
+        id: `r-${i + 1}`,
+        skill: "reading" as const,
+        passageId: `p-${Math.floor(i / 5) + 1}`,
+        options: ["A", "B", "C", "D"],
+      })),
+      ...(["vocab", "grammar", "listening"] as const).flatMap((skill) =>
+        Array.from({ length: 15 }, (_, i) => ({
+          id: `${skill}-${i + 1}`,
+          skill,
+          options: ["A", "B", "C", "D"],
+        }))
+      ),
+    ];
+
+    const payload = selectFinalExamQuestions({
+      questions: withPassages,
+      questionsPerAttempt: 20,
+      minPerSkill: { vocab: 5, grammar: 5, reading: 5, listening: 5 },
+      rng: makeSeededRng(77),
+    });
+
+    const readingSelected = payload.selectedQuestions.filter(
+      (q) => q.skill === "reading"
+    );
+    expect(readingSelected).toHaveLength(5);
+    const uniquePassages = new Set(readingSelected.map((q) => q.passageId));
+    expect(uniquePassages.size).toBe(1);
+  });
+});
+
+describe("final exam anti-gaming length balance", () => {
+  it("ensures the 'pick the longest option' heuristic scores < 40% across every level and skill", () => {
+    const exams = getAllFinalExams();
+    expect(exams).toHaveLength(6);
+    for (const exam of exams) {
+      const stats = evaluateLongestOptionStrategy(exam.questions);
+      expect(
+        stats.longestCorrectRate,
+        `${exam.cefr} overall longest-option rate`
+      ).toBeLessThan(0.4);
+      expect(
+        stats.dominantLongestRate,
+        `${exam.cefr} overall dominant-longest rate`
+      ).toBeLessThanOrEqual(0.3);
+
+      for (const sk of ["vocab", "grammar", "reading", "listening"] as const) {
+        expect(
+          stats.bySkill[sk].longestCorrectRate,
+          `${exam.cefr} ${sk} longest-option rate`
+        ).toBeLessThan(0.4);
+        expect(
+          stats.bySkill[sk].dominantLongestRate,
+          `${exam.cefr} ${sk} dominant-longest rate`
+        ).toBeLessThanOrEqual(0.3);
+      }
+    }
   });
 });

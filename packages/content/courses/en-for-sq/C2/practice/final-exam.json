@@ -8,23 +8,18 @@
   "durationMinutes": 30,
   "passingScore": 0.75,
   "xp": 150,
-  "readingPassage": {
-    "titleEn": "The Cost of Hollow Brevity in Civic Institutions",
-    "titleSq": "Kostoja e shkurtësisë boshe në institucionet qytetare",
-    "textEn": "Discerning observers rarely conflate concise prose with shallow thought; on the contrary, genuine brevity is often the fruit of rigorous editing. In public administration, however, leaders frequently face a Catch-22: terse press releases risk omitting crucial nuance, while bloated sixty-page dossiers remain unread. Ignoring local compliance warnings merely to deliver a headline on schedule often proves tantamount to securing a Pyrrhic victory. Far be it from any serious auditor to fetishize complexity for its own sake; nevertheless, oversimplifying structural risks does citizens a disservice. It behooves editorial and legal teams alike to err on the side of lucid transparency—preserving dissenting footnotes lest uncomfortable trade-offs disappear behind polished slogans."
-  },
   "questions": [
     {
       "id": "ex-c2-v1",
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë miku i rremë C2 'disinterested' në një gjykim etik?",
       "options": [
-        "Apatik dhe krejt i painteresuar",
-        "I paanshëm dhe objektiv (pa interes personal/financiar në lojë)",
-        "I mërzitur nga takimi",
-        "Të mbrohet me çdo kusht"
+        "I paanshëm dhe pa interes personal",
+        "Apatik, indiferent dhe krejt i painteresuar",
+        "I mërzitur nga zgjatja e panevojshme e debatit",
+        "I dyshimtë për shkak të konfliktit financiar"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Disinterested' = i paanshëm/objektiv (ndërsa 'i painteresuar/mërzi' është 'uninterested')."
     },
     {
@@ -32,12 +27,12 @@
       "skill": "vocab",
       "promptSq": "Pse quhet fjalë auto-antonime (me dy kuptime të kundërta) fjala 'sanction'?",
       "options": [
-        "Sepse mund të thotë si 'ndëshkim/sanksion' ashtu edhe 'miratim zyrtar'.",
-        "Sepse përdoret vetëm në mjekësi.",
-        "Sepse nuk ka asnjë kuptim ligjor.",
-        "Fitore e lehtë dhe e qëndrueshme"
+        "Përdoret ekskluzivisht në gjuhën mjekësore dhe farmaceutike.",
+        "Ka kuptim si 'ndëshkim' ashtu edhe 'miratim zyrtar'.",
+        "Ndryshon kuptim vetëm kur kthehet në numrin shumës.",
+        "Shpreh gjithmonë refuzim kategorik në traktatet ligjore."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'Sanction' = 1) ndëshkim/ndalim; 2) autorizim ose miratim zyrtar."
     },
     {
@@ -45,12 +40,12 @@
       "skill": "vocab",
       "promptSq": "Plotëso parafjalën e detyrueshme dhe formën e foljes: 'Silence here is tantamount ___ admitting error.'",
       "options": [
-        "to",
         "of",
         "for",
-        "equivocal"
+        "to",
+        "into"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Tantamount TO + emër / -ing' (= i barasvlershëm në efekt me)."
     },
     {
@@ -58,12 +53,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë kuptimi ka 'ingenuous' (mos e ngatërro me 'ingenious'!)?",
       "options": [
-        "I çiltër, naiv e pa dredhi",
-        "Shumë dinak dhe i pashpirt",
-        "Inxhinierik",
-        "to exaggerate figures"
+        "Shumë dinak, llogaritës dhe manipulues",
+        "Jashtëzakonisht i zgjuar dhe shpikës",
+        "I ftohtë dhe i rezervuar në gjykime",
+        "I çiltër, naiv e pa dredhi"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Ingenuous' = i çiltër/naiv pa dredhi; 'ingenious' = gjenial e shpikës."
     },
     {
@@ -71,12 +66,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh përdorimin 100% të saktë të lidhëzës C2 'lest':",
       "options": [
-        "Auditors signed every page, lest vital records do not vanish.",
         "Auditors verified every ledger, lest crucial context vanish.",
-        "Auditors left early, lest they would miss traffic.",
-        "Little we realized how fragile the consensus was."
+        "Auditors signed every page, lest vital records do not vanish.",
+        "Auditors left the office early, lest they would miss traffic.",
+        "Auditors verified every page, lest vital context didn't vanish."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Lest' bart vetë kuptimin mohues ('që të mos...') dhe ndiqet nga forma bazë pa 'not' ('lest context vanish')."
     },
     {
@@ -84,12 +79,12 @@
       "skill": "grammar",
       "promptSq": "Cila fjali zbaton saktë rregullat e 'albeit', ekstrapozimit me 'it' dhe pikëpresjes?",
       "options": [
+        "We deemed prudent to defer the final vote, albeit it was brief, nevertheless, tensions stayed.",
         "We deemed it prudent to defer the vote, albeit briefly; nevertheless, tensions persisted.",
-        "We deemed prudent to defer the vote, albeit it was brief, nevertheless, tensions stayed.",
-        "Deemed it prudent albeit briefly, however tensions persisted.",
-        "Far be it from me criticizing the audit."
+        "Deemed it prudent to defer the vote albeit briefly, however tensions persisted throughout.",
+        "We deemed it as prudent for deferring the vote, albeit briefly; nevertheless, tensions stayed."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "Ekstrapozimi kërkon 'it' ('deemed it prudent'), 'albeit' s'merr folje ('albeit briefly'), dhe '; nevertheless,' parandalon comma splice."
     },
     {
@@ -97,12 +92,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë ku nuk ngatërrohet 'beg the question' me 'raise the question':",
       "options": [
-        "Unequal staffing raises the question of oversight bias.",
-        "Unequal staffing begs the question of oversight bias.",
+        "Unequal staffing begs the question of oversight bias today.",
         "To conflate speed between mastery sets up a false dichotomy.",
-        "Had it not been for her candor, the flaw will persist."
+        "Unequal staffing raises the question of oversight bias.",
+        "Had it not been for her candor, the flaw will persist long."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Beg the question' është sofizëm rrethor (circular reasoning); kur do të thuash thjesht 'ngre pyetjen', thuhet 'RAISES the question'. Po ashtu 'conflate' merr 'with', jo 'between'."
     },
     {
@@ -110,65 +105,13 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë me vendosjen e saktë të dy pikave (Colon) dhe 'notwithstanding':",
       "options": [
-        "Initial skepticism notwithstanding, one lesson holds: clarity outlasts jargon.",
-        "Our checklist relies on: speed, charm, and haste.",
-        "Notwithstanding that skepticism, clarity relies upon: brevity.",
-        "They published the footnote lest investors were misled."
+        "Our compliance checklist relies strictly on: speed, charm, and haste.",
+        "Notwithstanding that initial skepticism, clarity relies heavily upon: brevity.",
+        "Initial skepticism notwithstanding, one lesson relies on: clarity and rigor.",
+        "Initial skepticism notwithstanding, one lesson holds: clarity outlasts jargon."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Notwithstanding' shpesh vjen pas emrit ('Initial skepticism notwithstanding') dhe dy pikat ':' hapin listë/shpjegim vetëm pas një fjalie të plotë ('one lesson holds:')."
-    },
-    {
-      "id": "ex-c2-r1",
-      "skill": "reading",
-      "promptSq": "Çfarë dileme ('Catch-22') përshkruan teksti në administratën publike?",
-      "options": [
-        "Komunikatat e shkurtra rrezikojnë të lënë jashtë nuancat, ndërsa dosjet 60-faqëshe mbeten të palexuara.",
-        "Gazetarët shkruajnë vetëm komunikata njëfjalëshe.",
-        "Asnjë institucion s'ka këshilltarë ligjorë.",
-        "Shkurtimi i tejskajshëm është gjithmonë i cekët"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Teksti: 'terse press releases risk omitting crucial nuance, while bloated sixty-page dossiers remain unread.'"
-    },
-    {
-      "id": "ex-c2-r2",
-      "skill": "reading",
-      "promptSq": "Çfarë nënkupton autori duke e quajtur shpejtimin pa paralajmërimet vendore 'a Pyrrhic victory'?",
-      "options": [
-        "Një sukses sipërfaqësor afatshkurtër (një titull në afat) me kosto dëmtuese afatgjatë.",
-        "Një triumf të plotë e pa asnjë humbje.",
-        "Një traditë muzikore korçare.",
-        "Rrezikojnë të heqin nuancat jetike ndërsa dosjet e gjata mbeten të palexuara"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "'Pyrrhic victory' = fitore e kushtueshme që barazohet me humbje reale."
-    },
-    {
-      "id": "ex-c2-r3",
-      "skill": "reading",
-      "promptSq": "Cilin konstatim hedh poshtë hapja me 'on the contrary'?",
-      "options": [
-        "Supozimin e gabuar se proza koncize do të thotë mendim i cekët.",
-        "Se redaktimi kërkon punë rigoroze.",
-        "Se transparenca ka rëndësi.",
-        "Të mos bëjnë kompromis me afatet e shtypit"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "'Discerning observers rarely conflate concise prose with shallow thought; on the contrary, genuine brevity is often the fruit of rigorous editing.'"
-    },
-    {
-      "id": "ex-c2-r4",
-      "skill": "reading",
-      "promptSq": "Pse duhet të ruhen shënimet kundërshtuese sipas fjalisë së fundit?",
-      "options": [
-        "Që kompromiset e sikletshme të mos zhduken prapa slloganeve të lëmuara.",
-        "Për ta bërë dokumentin sa më të paqartë.",
-        "Që lexuesit të mos kuptojnë kontekstin.",
-        "Për të shmangur përgjegjësinë ligjore"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Fjalia e fundit: 'lest uncomfortable trade-offs disappear behind polished slogans.'"
     },
     {
       "id": "ex-c2-l1",
@@ -176,10 +119,10 @@
       "promptSq": "Dëgjo dhe dekodo tonin e hollë kritik britanik:",
       "audioTextEn": "Her counterproposal is not entirely without merit, albeit its budget stays wide of the mark.",
       "options": [
-        "Kundërpropozimi ka disa elemente të vlefshme, ndonëse buxheti është larg realitetit.",
-        "Buxheti është llogaritur me saktësi të përkryer.",
-        "Propozimi s'ka absolutisht asnjë vlerë.",
-        "Përqendrimi te detajet e vogla"
+        "Ka disa elemente të vlefshme, ndonëse buxheti është larg realitetit.",
+        "Buxheti është llogaritur me saktësi të përkryer pa asnjë rrezik.",
+        "Kundërpropozimi nuk ka absolutisht asnjë vlerë dhe duhej refuzuar.",
+        "Kundërpropozimi është krejt i përkryer edhe në aspektin buxhetor."
       ],
       "correctIndex": 0,
       "explanationSq": "'Not entirely without merit' (litotes i kulturuar) + 'wide of the mark' (= jo i saktë)."
@@ -190,12 +133,12 @@
       "promptSq": "Dëgjo dhe zgjidh fjalinë me kuptim të saktë të 'conflate' e 'boil down to':",
       "audioTextEn": "Ultimately, everything boils down to avoiding conflating speed with rigor.",
       "options": [
-        "Në fund të fundit, gjithçka reduktohet te shmangia e ngatërrimit të shpejtësisë me rigorozitetin.",
-        "Shpejtësia është gjithmonë më e mirë se saktësia.",
-        "Rigoroziteti pengon çdo sukses.",
-        "E bëri vendimin më të shpejtë"
+        "Shpejtësia duhet vendosur gjithmonë përpara rigorozitetit në çdo projekt.",
+        "Gjithçka reduktohet te shmangia e ngatërrimit të shpejtësisë me rigorozitetin.",
+        "Rigoroziteti i tepruar e pengon shpejtësinë dhe dëmton rezultatin final.",
+        "Ngatërrimi i shpejtësisë me rigorozitetin nuk ka pasoja afatgjata."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'Boil down to' (= reduktohet në thelb te) + 'conflate A with B'."
     },
     {
@@ -204,12 +147,12 @@
       "promptSq": "Dëgjo dhe trego rolin e 'even granting that' dhe 'it does not follow':",
       "audioTextEn": "Even granting early inconvenience, it does not follow that safeguards are obsolete.",
       "options": [
-        "Edhe sikur të pranojmë bezdinë fillestare, nuk rrjedh se masat mbrojtëse janë të vjetëruara.",
-        "Masat mbrojtëse duhen hequr menjëherë.",
-        "Bezdia fillestare i bën rregullat të pavlefshme.",
-        "Të zgjerojë fjalorin teknik"
+        "Për shkak të bezdisë fillestare, masat mbrojtëse duhen hequr menjëherë.",
+        "Nuk ka pasur asnjë bezdi fillestare, prandaj rregullat janë të panevojshme.",
+        "Edhe duke pranuar bezdinë fillestare, masat mbrojtëse s'janë të vjetëruara.",
+        "Masat mbrojtëse u vjetëruan sepse krijojnë bezdi të vazhdueshme."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "Kundërargumentim klasik C2 pa sofizëm 'non sequitur'."
     },
     {
@@ -218,12 +161,12 @@
       "promptSq": "Dëgjo zhvendosjen e theksit te heteronimet (noun vs verb) dhe 'epitome':",
       "audioTextEn": "Critics attribute that terse editorial's success to its epitome of lucid restraint.",
       "options": [
-        "Kritikët ia atribuojnë suksesin e editorialit të prerë mishërimit të vetëpërmbajtjes së kthjellët.",
-        "Kritikët thonë se editoriali ishte tepër fjalëshumë.",
-        "Teksti s'kishte asnjë përmbajtje.",
-        "I konsideron të panevojshme"
+        "Kritikët e qortuan editorialin sepse ishte tepër fjalëshumë e i zgjatur.",
+        "Editoriali dështoi pavarësisht stilit të tij të prerë dhe të kthjellët.",
+        "Kritikët dyshuan se editoriali kishte tepër vetëpërmbajtje formale.",
+        "Suksesi i atribuohet mishërimit të vetëpërmbajtjes së kthjellët."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'atTRIBute' (folje) + 'epitome' (/ɪˈpɪtəmi/) + 'terse' + 'lucid restraint'."
     },
     {
@@ -231,12 +174,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'inchoate' në një ese filozofike?",
       "options": [
-        "Plotësisht i pjekur",
-        "Ende në formim e sipër / i papërpunuar",
-        "I pavërtetë",
-        "I paarritshëm"
+        "Ende në formim / i papërpunuar",
+        "Plotësisht i pjekur dhe i strukturuar",
+        "I pavërtetë dhe i sajuar qëllimisht",
+        "I paarritshëm për shkak të kostos"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Inchoate' = ende në fazë fillestare, jo plotësisht i strukturuar."
     },
     {
@@ -244,10 +187,10 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'obfuscate' të dhënat?",
       "options": [
-        "I sqaroj me grafikë",
+        "I sqaroj të dhënat me grafikë të thjeshtë",
         "I mjegulloj / i bëj të vështira për t'u kuptuar",
-        "I publikoj hapur",
-        "I korrigjoj"
+        "I publikoj hapur me të gjitha shënimet",
+        "I korrigjoj pas një auditimi të pavarur"
       ],
       "correctIndex": 1,
       "explanationSq": "'Obfuscate' = e bëj diçka të errët ose të pakuptueshme qëllimisht."
@@ -257,12 +200,12 @@
       "skill": "vocab",
       "promptSq": "Zgjidh kuptimin e saktë të 'perspicacious':",
       "options": [
-        "I dyshimtë",
+        "I dyshimtë dhe i pasigurt në vendime",
+        "Fjalëshumë dhe i prirur për digresione",
         "Me mprehtësi të jashtëzakonshme gjykimi",
-        "Fjalëshumë",
-        "Kokëfortë"
+        "Kokëfortë përballë çdo prove të re"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Perspicacious' = me mendje të mprehtë dhe vëzhgim të hollë."
     },
     {
@@ -270,12 +213,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'meretricious' në kritikën e artit ose stilit?",
       "options": [
-        "Me vlerë të lartë shkencore",
-        "Shkëlqyes në pamje, por i rremë dhe pa vlerë të vërtetë",
-        "I thjeshtë dhe modest",
-        "I lashtë"
+        "Me vlerë të lartë shkencore e dokumentare",
+        "I thjeshtë, i përmbajtur dhe modest",
+        "I lashtë dhe i ruajtur në arkiva",
+        "Shkëlqyes në pamje, por i rremë në thelb"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Meretricious' = tërheqës në sipërfaqe, por pa përmbajtje ose integritet."
     },
     {
@@ -283,12 +226,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'brook no dissent'?",
       "options": [
-        "Mirëpres çdo kritikë",
         "Nuk toleroj asnjë kundërshtim",
-        "Shtyj debatin",
-        "Kërkoj falje"
+        "Mirëpres çdo kritikë konstruktive në debat",
+        "Shtyj diskutimin derisa të qetësohen palët",
+        "Kërkoj falje publike për një gabim"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Brook no dissent' = nuk pranoj/duroj asnjë zë kundërshtues."
     },
     {
@@ -309,12 +252,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'exculpate'?",
       "options": [
-        "Akuzoj rëndë",
+        "Akuzoj rëndë para një komisioni hetimor",
+        "Dënoj publikisht për shkelje procedurale",
         "Shfajësoj nga faji",
-        "Dënoj publikisht",
-        "Anuloj kontratën"
+        "Anuloj një kontratë pa paralajmërim"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Exculpate' = pastroj nga akuza ose faji."
     },
     {
@@ -322,12 +265,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'sanguine' për perspektivën ekonomike?",
       "options": [
-        "I zymtë dhe pesimist",
-        "Optimist dhe me besim",
-        "Indiferent",
-        "I alarmuar"
+        "I zymtë dhe pesimist për të ardhmen",
+        "Indiferent ndaj treguesve makroekonomikë",
+        "I alarmuar nga luhatjet afatshkurtra",
+        "Optimist dhe me besim"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Sanguine' = optimist, sidomos në situata të vështira."
     },
     {
@@ -335,12 +278,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'recalcitrant'?",
       "options": [
-        "I bindur lehtësisht",
-        "Kokëfortë dhe kundërshtues ndaj autoritetit",
-        "I lëkundur",
-        "I kujdesshëm"
+        "Kokëfortë dhe kundërshtues",
+        "I bindur lehtësisht ndaj çdo udhëzimi",
+        "I lëkundur mes dy alternativave",
+        "I kujdesshëm dhe i matur në veprime"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Recalcitrant' = që refuzon të bindet."
     },
     {
@@ -348,10 +291,10 @@
       "skill": "vocab",
       "promptSq": "Zgjidh kuptimin e 'laconic':",
       "options": [
-        "Fjalëshumë dhe i përsëritur",
-        "Shumë i shkurtër, duke përdorur pak fjalë",
-        "Melodik",
-        "I paqartë"
+        "Fjalëshumë dhe i mbushur me përsëritje",
+        "Shumë i shkurtër, me pak fjalë",
+        "Melodik dhe i këndshëm në shqiptim",
+        "I paqartë për shkak të zhargonit"
       ],
       "correctIndex": 1,
       "explanationSq": "'Laconic' = i shkurtër dhe i përmbledhur në të folur."
@@ -361,12 +304,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'sine qua non'?",
       "options": [
-        "Një detaj dytësor",
+        "Një detaj dytësor që mund të anashkalohet",
+        "Një përjashtim i rrallë në procedurë",
         "Kusht i domosdoshëm pa të cilin s'bëhet",
-        "Një përjashtim i rrallë",
-        "Një përfundim i gabuar"
+        "Një përfundim i gabuar nga premisa të rreme"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Sine qua non' = kusht absolutisht i domosdoshëm."
     },
     {
@@ -374,12 +317,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë me 'Were it not for' të saktë:",
       "options": [
-        "Were it not for her foresight, the merger collapsed.",
         "Were it not for her foresight, the merger would have collapsed.",
-        "Were it not for her foresight, the merger will collapse.",
+        "Were it not for her foresight, the merger collapsed immediately.",
+        "Were it not for her foresight, the merger will collapse soon.",
         "If it wasn't be for her foresight, the merger would collapse."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Were it not for' / 'Had it not been for' kërkon kushtore me 'would (have)'."
     },
     {
@@ -387,12 +330,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'So ___ was the prose that every clause rewarded close reading.'",
       "options": [
-        "taut",
         "tautly",
+        "taut",
         "a taut",
-        "much taut"
+        "so tautly"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'So + adjective + was + noun' -> 'So taut was the prose'."
     },
     {
@@ -400,12 +343,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë me 'lest':",
       "options": [
-        "They archived every draft lest future auditors questioned the timeline.",
-        "They archived every draft lest future auditors question the timeline.",
+        "They archived every draft lest future auditors questioned it.",
         "They archived every draft lest future auditors didn't question it.",
-        "They archived every draft lest not to be questioned."
+        "They archived every draft lest future auditors question it.",
+        "They archived every draft lest not to be questioned later."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Lest' (që të mos) ndiqet nga subjunctive ('question') ose 'should question', pa mohim."
     },
     {
@@ -414,11 +357,11 @@
       "promptSq": "Plotëso: 'Try ___ they might, the delegates could not bridge the impasse.'",
       "options": [
         "like",
-        "as",
         "how",
-        "what"
+        "though",
+        "as"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Struktura koncesive letrare: 'Verb + as + subject + might/may'."
     },
     {
@@ -427,9 +370,9 @@
       "promptSq": "Zgjidh fjalinë me përdorim të saktë të 'But for':",
       "options": [
         "But for the whistle-blower, the discrepancy would have gone unnoticed.",
-        "But for the whistle-blower, the discrepancy went unnoticed.",
-        "But for the whistle-blower hadn't spoken, it went unnoticed.",
-        "But for of the whistle-blower, it would go unnoticed."
+        "But for the whistle-blower, the major discrepancy went unnoticed.",
+        "But for the whistle-blower hadn't spoken, the discrepancy went unnoticed.",
+        "But for of the brave whistle-blower, the discrepancy would go unnoticed."
       ],
       "correctIndex": 0,
       "explanationSq": "'But for + noun phrase' = po të mos ishte për..., e ndjekur nga 'would (have)'."
@@ -441,8 +384,8 @@
       "options": [
         "the tribunal did",
         "did the tribunal",
-        "the tribunal",
-        "was the tribunal"
+        "was the tribunal",
+        "the tribunal had"
       ],
       "correctIndex": 1,
       "explanationSq": "'Not once' në fillim kërkon përmbysje: 'Not once did the tribunal...'."
@@ -452,12 +395,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë me 'come what may':",
       "options": [
+        "We shall uphold the entire charter, comes what may.",
+        "We shall uphold the entire charter, coming what may.",
         "We shall uphold the charter, come what may.",
-        "We shall uphold the charter, comes what may.",
-        "We shall uphold the charter, coming what may.",
-        "We shall uphold the charter, whatever come may."
+        "We shall uphold the charter, whatever comes what may."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "Shprehja fikse subjunctive është 'come what may'."
     },
     {
@@ -465,12 +408,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: '___ had the ink dried on the treaty than new disputes flared.'",
       "options": [
-        "Hardly",
-        "No sooner",
-        "Scarcely",
-        "Barely"
+        "Hardly ever",
+        "Scarcely ever",
+        "Barely ever",
+        "No sooner"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Vetëm 'No sooner' çiftëzohet me 'than'; 'Hardly/Scarcely/Barely' marrin 'when'."
     },
     {
@@ -479,9 +422,9 @@
       "promptSq": "Zgjidh fjalinë me 'be that as it may':",
       "options": [
         "Be that as it may, the statutory deadline remains binding.",
-        "Being that as it may, the deadline remains binding.",
-        "Be it as that may, the deadline remains binding.",
-        "Is that as it may, the deadline remains binding."
+        "Being that as it may, the statutory deadline remains binding.",
+        "Be it as that may be, the statutory deadline remains binding.",
+        "Is that as it may be, the statutory deadline remains binding."
       ],
       "correctIndex": 0,
       "explanationSq": "Shprehja e saktë koncesive është 'Be that as it may'."
@@ -491,12 +434,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'She was none ___ pleased when the footnote was excised.'",
       "options": [
-        "too",
         "the",
-        "so",
-        "very"
+        "too",
+        "very",
+        "quite"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'None too pleased' = aspak e kënaqur (idiomë klasike C2)."
     },
     {
@@ -504,156 +447,13 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë me 'so much so that':",
       "options": [
-        "The margin was narrow, so much so that a recount was ordered.",
-        "The margin was narrow, so much that a recount was ordered.",
+        "The margin was very narrow, so much that a recount was ordered.",
         "The margin was narrow, such much so that a recount was ordered.",
+        "The margin was narrow, so much so that a recount was ordered.",
         "The margin was narrow, so many so that a recount was ordered."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "Lidhorja e shkallës së lartë është 'so much so that'."
-    },
-    {
-      "id": "ex-c2-r5",
-      "skill": "reading",
-      "promptSq": "Nga çfarë buron shkurtësia e vërtetë ('genuine brevity') sipas autorit?",
-      "options": [
-        "Nga mendimi i cekët",
-        "Nga redaktimi i rreptë dhe i kujdesshëm ('rigorous editing')",
-        "Nga përdorimi i sloganeve",
-        "Nga mungesa e të dhënave"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'genuine brevity is often the fruit of rigorous editing'."
-    },
-    {
-      "id": "ex-c2-r6",
-      "skill": "reading",
-      "promptSq": "Çfarë ndodh zakonisht me dosjet e fryra me gjashtëdhjetë faqe?",
-      "options": [
-        "Lexohen me vëmendje nga të gjithë",
-        "Mbeten të palexuara ('remain unread')",
-        "Përkthehen menjëherë",
-        "Shërbejnë si modele"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'while bloated sixty-page dossiers remain unread'."
-    },
-    {
-      "id": "ex-c2-r7",
-      "skill": "reading",
-      "promptSq": "Çfarë rrezikojnë komunikatat tepër të shkurtra për shtyp?",
-      "options": [
-        "Të jenë të mërzitshme",
-        "Të lënë jashtë nuancat vendimtare ('omitting crucial nuance')",
-        "Të shkaktojnë kosto të larta",
-        "Të botohen me vonesë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'terse press releases risk omitting crucial nuance'."
-    },
-    {
-      "id": "ex-c2-r8",
-      "skill": "reading",
-      "promptSq": "Çfarë kritikon autori te 'fetishizimi i kompleksitetit'?",
-      "options": [
-        "Që auditorët seriozë nuk e bëjnë atë për hir të vetvetes",
-        "Që është i domosdoshëm për çdo raport",
-        "Që rrit besimin e qytetarëve",
-        "Që ul kostot"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "'Far be it from any serious auditor to fetishize complexity for its own sake'."
-    },
-    {
-      "id": "ex-c2-r9",
-      "skill": "reading",
-      "promptSq": "Çfarë dëmi u sjell qytetarëve thjeshtimi i tepruar i rreziqeve strukturore?",
-      "options": [
-        "U kursen kohë",
-        "U bën një shërbim të keq / i dëmton ('does citizens a disservice')",
-        "I bën më të informuar",
-        "Nuk ka ndikim"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'oversimplifying structural risks does citizens a disservice'."
-    },
-    {
-      "id": "ex-c2-r10",
-      "skill": "reading",
-      "promptSq": "Çfarë duhet të ruajnë ekipet redaktuese dhe ligjore sipas tekstit?",
-      "options": [
-        "Vetëm titujt kryesorë",
-        "Shënimet mospajtuese në fund të faqes ('dissenting footnotes')",
-        "Sloganet e lëmuara",
-        "Raportet konfidenciale të mbyllura"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'preserving dissenting footnotes lest uncomfortable trade-offs disappear'."
-    },
-    {
-      "id": "ex-c2-r11",
-      "skill": "reading",
-      "promptSq": "Çfarë mund të fshihet pas 'sloganeve të lëmuara' ('polished slogans')?",
-      "options": [
-        "Të dhëna statistikore",
-        "Kompromiset e parehatshme ('uncomfortable trade-offs')",
-        "Afatet ligjore",
-        "Buxheti i saktë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'lest uncomfortable trade-offs disappear behind polished slogans'."
-    },
-    {
-      "id": "ex-c2-r12",
-      "skill": "reading",
-      "promptSq": "Cila shprehje përdoret për dilemën mes komunikates së shkurtër dhe dosjes së gjatë?",
-      "options": [
-        "Pyrrhic victory",
-        "Catch-22",
-        "Tabula rasa",
-        "Status quo"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'leaders frequently face a Catch-22'."
-    },
-    {
-      "id": "ex-c2-r13",
-      "skill": "reading",
-      "promptSq": "Kur bëhet injorimi i paralajmërimeve të pajtueshmërisë një 'fitore e Pirros'?",
-      "options": [
-        "Kur bëhet thjesht për të nxjerrë një titull në orar",
-        "Kur rritet buxheti",
-        "Kur publikohet dosja e plotë",
-        "Kur redaktohet teksti"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "'Ignoring local compliance warnings merely to deliver a headline on schedule often proves tantamount to securing a Pyrrhic victory'."
-    },
-    {
-      "id": "ex-c2-r14",
-      "skill": "reading",
-      "promptSq": "Çfarë duhet të zgjedhin ekipet kur janë në dyshim ('err on the side of')?",
-      "options": [
-        "Shkurtësisë së zbrazët",
-        "Transparencës së qartë ('lucid transparency')",
-        "Heshtjes administrative",
-        "Gjuhës tepër teknike"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'to err on the side of lucid transparency'."
-    },
-    {
-      "id": "ex-c2-r15",
-      "skill": "reading",
-      "promptSq": "Cili është qëndrimi i vëzhguesve të mprehtë ('discerning observers')?",
-      "options": [
-        "Ngatërrojnë prozën koncize me mendimin e cekët",
-        "Rrallë e ngatërrojnë prozën koncize me mendimin e cekët",
-        "Preferojnë dosjet 60-faqëshe",
-        "Refuzojnë çdo redaktim"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'Discerning observers rarely conflate concise prose with shallow thought'."
     },
     {
       "id": "ex-c2-l5",
@@ -661,12 +461,12 @@
       "promptSq": "Dëgjo dhe trego çfarë kritikon kritikja e letërsisë:",
       "audioTextEn": "Far from illuminating the era, the biography's ornate digressions obscure the protagonist's moral compromises.",
       "options": [
-        "Gjuhën tepër të thjeshtë",
         "Digresionet e zbukuruara që errësojnë kompromiset morale",
-        "Mungesën e datave",
-        "Gjatësinë e shkurtër"
+        "Gjuhën tepër të thjeshtë dhe mungesën e detajeve historike",
+        "Përpjekjen e tepruar për të ndriçuar epokën pa zbukurime",
+        "Gjatësinë tepër të shkurtër dhe tonin e ftohtë akademik"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'ornate digressions obscure the protagonist's moral compromises'."
     },
     {
@@ -675,10 +475,10 @@
       "promptSq": "Dëgjo dhe gjej si e vlerëson gjyqtari argumentin e mbrojtjes:",
       "audioTextEn": "Counsel's reading of the statute is ingenious, yet it strains plain text past breaking point.",
       "options": [
-        "Plotësisht bindës",
+        "Plotësisht bindës dhe në përputhje të rreptë me tekstin ligjor",
         "I zgjuar, por e shtrembëron tekstin e qartë tej kufirit",
-        "Tepër i shkurtër",
-        "I mbështetur në precedentë"
+        "Tepër i cekët dhe pa asnjë njohuri mbi statutin në fjalë",
+        "I mbështetur në tekstin e qartë por i dobët në formulim"
       ],
       "correctIndex": 1,
       "explanationSq": "'ingenious, yet it strains plain text past breaking point'."
@@ -689,12 +489,12 @@
       "promptSq": "Dëgjo dhe trego pse dështoi marrëveshja tregtare:",
       "audioTextEn": "Constructive ambiguity helped negotiators sign the communiqué, but the very same vagueness unraveled during implementation.",
       "options": [
-        "U refuzua nga parlamenti",
-        "Paqartësia konstruktive që ndihmoi nënshkrimin u shkatërrua gjatë zbatimit",
-        "Kostoja e lartë",
-        "Mungesa e përkthyesve"
+        "U refuzua nga parlamenti para se të nënshkruhej komunikata",
+        "Kostoja e lartë e zbatimit i detyroi negociatorët të tërhiqeshin",
+        "Paqartësia që ndihmoi nënshkrimin u thye gjatë zbatimit",
+        "Formulimi tepër i rreptë i komunikatës pengoi nënshkrimin"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'the very same vagueness unraveled during implementation'."
     },
     {
@@ -703,12 +503,12 @@
       "promptSq": "Dëgjo dhe gjej çfarë rekomandon raporti i qeverisjes:",
       "audioTextEn": "Institutional memory erodes not through malice, but through unrecorded informal decisions that leave successors flying blind.",
       "options": [
-        "Dënimin e drejtuesve",
-        "Regjistrimin e vendimeve informale për të ruajtur kujtesën institucionale",
-        "Rritjen e rrogave",
-        "Reduktimin e stafeve"
+        "Dënimin e drejtuesve që veprojnë me dashakeqësi të hapur",
+        "Rritjen e rrogave për pasardhësit që të mos largohen",
+        "Reduktimin e vendimeve formale në favor të marrëveshjeve gojore",
+        "Regjistrimin e vendimeve informale për kujtesën institucionale"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'unrecorded informal decisions that leave successors flying blind'."
     },
     {
@@ -717,12 +517,12 @@
       "promptSq": "Dëgjo dhe trego çfarë e dallon shkencën e mirë nga zhurma mediatike:",
       "audioTextEn": "Replicated null results rarely make headlines, yet they spare entire fields from chasing dead ends.",
       "options": [
-        "Titujt sensacionalë",
-        "Rezultatet negative të përsëritura që kursejnë rrugët pa krye",
-        "Studimet e shpejta",
-        "Financimet private"
+        "Rezultatet negative të përsëritura që shmangin rrugët pa krye",
+        "Titujt sensacionalë që sjellin financime të shpejta private",
+        "Studimet e shpejta që nuk kërkojnë përsëritje të pavarur",
+        "Rezultatet pozitive të rastësishme që mbushin faqet e para"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Replicated null results... spare entire fields from chasing dead ends'."
     },
     {
@@ -731,10 +531,10 @@
       "promptSq": "Dëgjo dhe gjej kuptimin e vërejtjes së historianit:",
       "audioTextEn": "Judging nineteenth-century actors solely by twenty-first-century norms risks anachronism without excusing their cruelty.",
       "options": [
-        "Duhet të gjykohen vetëm me normat e sotme",
-        "Gjykimet anakronike duhen shmangur, pa justifikuar mizorinë",
-        "Historia nuk duhet gjykuar fare",
-        "Shekulli XIX ishte më i mirë"
+        "Aktorët e shekullit XIX duhen gjykuar vetëm me normat e sotme",
+        "Duhen shmangur gjykimet anakronike, pa justifikuar mizorinë",
+        "Mizoria e shekullit XIX justifikohet plotësisht nga koha e saj",
+        "Historia nuk duhet gjykuar moralisht në asnjë rrethanë"
       ],
       "correctIndex": 1,
       "explanationSq": "'risks anachronism without excusing their cruelty'."
@@ -745,12 +545,12 @@
       "promptSq": "Dëgjo dhe trego çfarë e bën një debat publik joproduktiv:",
       "audioTextEn": "When partisans caricature their opponents' weakest phrasing rather than engaging the strongest case, persuasion dies.",
       "options": [
-        "Fakti që zgjat shumë",
-        "Karikaturizimi i formulimit më të dobët në vend të argumentit më të fortë",
-        "Përdorimi i statistikave",
-        "Mungesa e moderatorit"
+        "Zgjatja e tepruar e debatit me tepër statistika të hollësishme",
+        "Përballja e drejtpërdrejtë me argumentin më të fortë të kundërshtarit",
+        "Karikaturizimi i formulimit të dobët në vend të argumentit kryesor",
+        "Mungesa e moderatorit për të ndalur pyetjet nga publiku"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'caricature their opponents' weakest phrasing rather than engaging the strongest case'."
     },
     {
@@ -759,12 +559,12 @@
       "promptSq": "Dëgjo dhe gjej pse u refuzua propozimi i buxhetit:",
       "audioTextEn": "Had the committee disclosed the contingent liabilities upfront, the variance might have passed; burying them in an annex doomed it.",
       "options": [
-        "Shuma ishte tepër e madhe",
-        "Fshehja e detyrimeve të kushtëzuara në shtojcë",
-        "Gabimet drejtshkrimore",
-        "Dorëzimi me vonesë"
+        "Shuma e përgjithshme ishte tepër e madhe edhe po të dihej",
+        "Dorëzimi me vonesë i shtojcës me gabime drejtshkrimore",
+        "Komisioni i pranoi detyrimet por refuzoi shtojcën teknike",
+        "Fshehja e detyrimeve të kushtëzuara në shtojcë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'burying them in an annex doomed it'."
     },
     {
@@ -773,12 +573,12 @@
       "promptSq": "Dëgjo dhe trego çfarë këshillon profesorja për përkthimin letrar:",
       "audioTextEn": "Fidelity to syntax at the expense of cadence betrays the original just as surely as reckless paraphrase.",
       "options": [
-        "Përkthimi fjalë për fjalë është gjithmonë më i miri",
-        "Besnikëria e verbër ndaj sintaksës që prish ritmin e tradhton origjinalin",
-        "Duhet ndryshuar krejt fabula",
-        "Ritmi nuk ka rëndësi"
+        "Besnikëria e verbër ndaj sintaksës që prish ritmin",
+        "Përkthimi fjalë për fjalë ruan gjithmonë ritmin e origjinalit",
+        "Parafrazimi i lirë është i vetmi që tradhton tekstin origjinal",
+        "Sintaksa ka shumë më tepër rëndësi se ritmi letrar"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Fidelity to syntax at the expense of cadence betrays the original'."
     },
     {
@@ -787,10 +587,10 @@
       "promptSq": "Dëgjo dhe gjej çfarë e shkakton lodhjen rregullatore:",
       "audioTextEn": "Proliferating compliance checklists often breed box-ticking cynicism rather than genuine vigilance.",
       "options": [
-        "Mungesa e ligjeve",
-        "Listat e shumta që nxisin cinizëm formal në vend të vigjilencës së vërtetë",
-        "Pagat e ulëta",
-        "Teknologjia e vjetër"
+        "Mungesa e plotë e rregulloreve dhe listave të kontrollit",
+        "Listat e shumta që nxisin cinizëm formal, jo vigjilencë",
+        "Vigjilenca e tepruar që ngadalëson punën e rregullatorëve",
+        "Teknologjia e vjetër që nuk i mbështet listat digjitale"
       ],
       "correctIndex": 1,
       "explanationSq": "'breed box-ticking cynicism rather than genuine vigilance'."
@@ -801,13 +601,223 @@
       "promptSq": "Dëgjo dhe trego cili është mesazhi i fjalimit përmbyllës:",
       "audioTextEn": "Intellectual humility is not timidity; it is the discipline to revise a cherished hypothesis the moment evidence turns.",
       "options": [
-        "Të mos kesh asnjë opinion",
-        "Përulësia intelektuale është disiplina për të rishikuar hipotezën kur ndryshojnë provat",
-        "Të mbrosh idenë tënde me çdo kusht",
-        "Të shmangësh debatet"
+        "Të jesh i druajtur dhe të mos mbash kurrë një hipotezë të fortë",
+        "Këmbëngulja për të mbrojtur hipotezën e dashur kundër provave",
+        "Disiplina për të rishikuar hipotezën kur provat ndryshojnë",
+        "Shmangia e çdo debati derisa provat të jenë 100% të plota"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'the discipline to revise a cherished hypothesis the moment evidence turns'."
+    },
+    {
+      "id": "ex-c2-r1",
+      "skill": "reading",
+      "passageId": "c2-p1",
+      "promptSq": "Si e dallon autori shkurtësinë e vërtetë nga shkurtësia e zbrazët?",
+      "options": [
+        "E para buron nga qartësia; e dyta fsheh rezervat",
+        "E para fshin çdo tension të brendshëm, ndërsa e dyta zgjat dokumentet",
+        "Të dyja mbështeten te sloganet për të shmangur dosjet gjashtëdhjetëfaqëshe",
+        "E para u shërben ligjvënësve, ndërsa e dyta u shërben auditorëve"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'genuine brevity is almost invariably the hard-won fruit of rigorous editing... hollow brevity... scrubbing away inconvenient caveats'."
+    },
+    {
+      "id": "ex-c2-r2",
+      "skill": "reading",
+      "passageId": "c2-p1",
+      "promptSq": "Çfarë mendon autori për dosjet e gjata me shtojca të fryra?",
+      "options": [
+        "Janë gjithmonë më transparente e të lexuara se përmbledhjet ekzekutive",
+        "Mjegullojnë llogaridhënien po aq sa sloganet",
+        "Lexohen me vëmendje të plotë nga ligjvënësit para çdo votimi",
+        "Janë e vetmja mënyrë ligjore për të ruajtur shënimet mospajtuese"
       ],
       "correctIndex": 1,
-      "explanationSq": "'the discipline to revise a cherished hypothesis the moment evidence turns'."
+      "explanationSq": "'sprawling annexes padded with boilerplate definitions... frequently obfuscate accountability just as effectively as slogans do'."
+    },
+    {
+      "id": "ex-c2-r3",
+      "skill": "reading",
+      "passageId": "c2-p1",
+      "promptSq": "Çfarë pasoje ka heqja e kufijve të gabimit nga infografikët publikë?",
+      "options": [
+        "Qytetarët i kuptojnë më qartë kompromiset fiskale afatgjata në tabela",
+        "Shtypi ndalon së kërkuari tituj të shpejtë e grafikë të thjeshtë",
+        "Familjet zihen në befasi kur vijnë rregullimet",
+        "Bordi ligjor shmang përgjegjësinë për tarifat komunale të ujit"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'when officials suppress error bars... ordinary households are blindsided when gradual adjustments inevitably arrive'."
+    },
+    {
+      "id": "ex-c2-r4",
+      "skill": "reading",
+      "passageId": "c2-p1",
+      "promptSq": "Çfarë do të kishte sjellë ruajtja e pasigurive kryesore në përmbledhje?",
+      "options": [
+        "Një fitore publicitare e menjëhershme pa kritika brenda 48 orëve",
+        "Mbylljen e zyrave të komunikimit publik në administratën vendore",
+        "Rritjen e burokracisë së panevojshme te çdo raport teknik vjetor",
+        "Debat fillimisht më i ngadaltë, por më i qëndrueshëm"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'public deliberation might have grown slower initially yet markedly more durable over time'."
+    },
+    {
+      "id": "ex-c2-r5",
+      "skill": "reading",
+      "passageId": "c2-p1",
+      "promptSq": "Cila metaforë e përmbyll argumentin e autorit për heshtjen e rreme?",
+      "options": [
+        "Llogaridhënie e shtyrë që pret të mbledhë kamatën e saj",
+        "Efikasitet administrativ që ul shpenzimet vjetore",
+        "Konsensus i qetë që shmang fërkimet e panevojshme",
+        "Mungesë e përkohshme të dhënash para botimit zyrtar"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'the resulting silence is not efficiency, but deferred accountability waiting to collect its interest'."
+    },
+    {
+      "id": "ex-c2-r6",
+      "skill": "reading",
+      "passageId": "c2-p2",
+      "promptSq": "Kur pranon autori se paqartësia konstruktive mund të ketë vlerë?",
+      "options": [
+        "Kur zëvendëson përgjithmonë arbitrazhin në gjykatat tregtare kombëtare",
+        "Kur zhbllokon ngërçin akut dhe blen kohë për besim",
+        "Kur fsheh pozicione të papajtueshme pa caktuar afate rishikimi",
+        "Kur favorizon palët me buxhete më të mëdha ligjore në gjykata"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'can undeniably break procedural paralysis... bought precious years for trust to accumulate through technical working groups'."
+    },
+    {
+      "id": "ex-c2-r7",
+      "skill": "reading",
+      "passageId": "c2-p2",
+      "promptSq": "Ku zhvendoset konflikti kur një klauzolë mbetet e paqartë?",
+      "options": [
+        "Zhduket plotësisht pas fotografisë ceremoniale të nënshkrimit në Gjenevë",
+        "Zgjidhet menjëherë dhe pa fërkime nga inspektorët doganorë në kufi",
+        "Kalon nga diplomatët te gjykatat dhe agjencitë",
+        "Kthehet te publiku vendas përmes njoftimeve të qarta rregullatore"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'relocates the dispute from elected plenipotentiaries to overloaded tribunals and uneven administrative agencies'."
+    },
+    {
+      "id": "ex-c2-r8",
+      "skill": "reading",
+      "passageId": "c2-p2",
+      "promptSq": "Kush përfiton zakonisht nga formulimet elastike në zbatim?",
+      "options": [
+        "Nënshkruesit më të vegjël që mbështeten te fryma e traktatit fillestar",
+        "Grupet teknike që publikojnë të dhëna krahasuese të pajtueshmërisë",
+        "Të gjitha shtetet nënshkruese në mënyrë plotësisht të barabartë",
+        "Palët me buxhete ligjore dhe peshë tregu më të madhe"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'parties possessing greater legal budgets or asymmetric market leverage are consistently better positioned'."
+    },
+    {
+      "id": "ex-c2-r9",
+      "skill": "reading",
+      "passageId": "c2-p2",
+      "promptSq": "Si e dallojnë juristët fleksibilitetin e fazuar nga paqartësia e fshehtë?",
+      "options": [
+        "Fleksibiliteti regjistron pikat e pazgjidhura me afate",
+        "Fleksibiliteti i fazuar shmang procedurat e arbitrazhit dhe afatet",
+        "Paqartësia e fshehtë vendos objektiva të verifikueshëm verifikimi",
+        "Të dyja konceptet sjellin të njëjtën brishtësi gjatë zbatimit"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'openly record unresolved items alongside explicit review deadlines'."
+    },
+    {
+      "id": "ex-c2-r10",
+      "skill": "reading",
+      "passageId": "c2-p2",
+      "promptSq": "Cilin rrezik më të gjerë sjell paqartësia pa mekanizma mbrojtës?",
+      "options": [
+        "Rritjen e shpejtë të numrit të traktateve mjedisore",
+        "Gërryerjen e besimit te vetë hartimi i rregullave ndërkombëtare",
+        "Uljen e numrit të juristëve në protokollet digjitale",
+        "Përfundimin e shpejtë të të gjitha mosmarrëveshjeve doganore"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'eroding faith not only in a single treaty, but in the credibility of international rule-making itself'."
+    },
+    {
+      "id": "ex-c2-r11",
+      "skill": "reading",
+      "passageId": "c2-p3",
+      "promptSq": "Pse shkurajohen studiuesit e rinj të kryejnë replikime?",
+      "options": [
+        "Sepse revistat kryesore pranojnë vetëm mostra të vogla pa kontrolle",
+        "Sepse studimet e replikimit nuk kërkojnë asnjë kontroll statistikor",
+        "Sepse karriera shpërblen zbulimet e bujshme, jo replikimet",
+        "Sepse universitetet ndalojnë kontrollimin e studimeve të mëparshme"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'career incentives... discourage junior researchers... lest their publication record appear derivative rather than pioneering'."
+    },
+    {
+      "id": "ex-c2-r12",
+      "skill": "reading",
+      "passageId": "c2-p3",
+      "promptSq": "Çfarë shtrembërimi shkakton i ashtuquajturi 'file-drawer problem'?",
+      "options": [
+        "Meta-analizat nënvlerësojnë efektin real duke fshehur studimet pozitive",
+        "Laboratorët braktisin krejtësisht metodat e reja arsimore e klinike",
+        "Revistat refuzojnë çdo artikull që përmban mostra të mëdha klinike",
+        "Meta-analizat mbivlerësojnë efektin duke fshehur refuzimet"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'systematically overstate efficacy while concealing nine quiet refutations'."
+    },
+    {
+      "id": "ex-c2-r13",
+      "skill": "reading",
+      "passageId": "c2-p3",
+      "promptSq": "Si funksionon formati i 'registered reports' në revistat shkencore?",
+      "options": [
+        "Metodologjia vlerësohet para të dhënave me zotim botimi",
+        "Artikujt botohen vetëm nëse hipoteza fillestare konfirmohet plotësisht",
+        "Studiuesit ndalohen të kryejnë vëzhgime eksploruese gjatë eksperimentit",
+        "Të dhënat vlerësohen pasi rezultatet prezantohen në konferencat kryesore"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'reviewers evaluate a study's theoretical rationale and statistical methodology prior to data collection and commit in advance'."
+    },
+    {
+      "id": "ex-c2-r14",
+      "skill": "reading",
+      "passageId": "c2-p3",
+      "promptSq": "Cila frikë e kritikëve ndaj raporteve të regjistruara nuk u vërtetua?",
+      "options": [
+        "Se do të rritej ndjeshëm kostoja e publikimit në revistat ndërkombëtare",
+        "Se protokollet do të mbytnin zbulimet eksploruese",
+        "Se do të shtohej numri i korrelacioneve të rreme në faqet e para",
+        "Se studiuesit e rinj do të linin punën në universitetet konkurruese"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Critics initially worried that registered protocols might stifle exploratory serendipity; in practice... without curbing creativity'."
+    },
+    {
+      "id": "ex-c2-r15",
+      "skill": "reading",
+      "passageId": "c2-p3",
+      "promptSq": "Si e mat autori pjekurinë e vërtetë të një disipline shkencore?",
+      "options": [
+        "Nga numri i titujve në faqen e parë dhe fondeve vjetore",
+        "Nga numri i studimeve eksploruese pa kontrolle statistikore",
+        "Nga gatishmëria publike për të hequr dorë nga hipotezat e paprovuara",
+        "Nga shpejtësia me të cilën përhapen ndërhyrjet e reja klinike"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'by how graciously—and publicly—it retires the ones evidence refuses to sustain'."
     }
   ],
   "writingTask": {
@@ -840,5 +850,25 @@
     "grammar": 5,
     "reading": 5,
     "listening": 5
-  }
+  },
+  "readingPassages": [
+    {
+      "id": "c2-p1",
+      "titleEn": "The Cost of Hollow Brevity in Civic Institutions",
+      "titleSq": "Kostoja e shkurtësisë së zbrazët në institucionet publike",
+      "textEn": "Discerning observers rarely conflate concise prose with shallow thought; on the contrary, genuine brevity is almost invariably the hard-won fruit of rigorous editing and conceptual clarity. In contemporary public administration, however, senior officials increasingly confront an unforgiving Catch-22: terse executive press releases risk excising crucial methodological nuance, whereas bloated sixty-page compliance dossiers remain largely unread by the very legislators and citizens they purport to inform. Caught between impatience for snappy headlines and fear of legal exposure, communication offices often settle for what might be termed hollow brevity—polished bullet points that project effortless decisiveness while quietly scrubbing away inconvenient caveats, unresolved trade-offs, and dissenting technical opinions. Ignoring local compliance warnings merely to deliver a triumphant announcement on schedule often proves tantamount to securing a Pyrrhic victory: the applause fades within forty-eight hours, yet the unaddressed structural defect resurfaces months later as a far costlier breakdown of public trust. Far be it from any serious auditor to fetishize bureaucratic density for its own sake; sprawling annexes padded with boilerplate definitions serve nobody well and frequently obfuscate accountability just as effectively as slogans do. Nevertheless, oversimplifying systemic risks does citizens a profound disservice, treating the electorate as passive spectators incapable of weighing competing constraints. Consider municipal water-pricing reforms or pension solvency projections: when officials suppress error bars and transition assumptions to keep an infographic tidy, ordinary households are blindsided when gradual adjustments inevitably arrive. Had institutional boards insisted from the outset that executive summaries preserve a prominent section for principal uncertainties and dissenting footnotes, public deliberation might have grown slower initially yet markedly more durable over time. It therefore behooves editorial, legal, and policy teams alike to err on the side of lucid transparency—distilling arguments without falsifying their fragility, and resisting the cosmetic polish that erases uncomfortable realities. True economy of language sharpens tension rather than disguising it; whenever brevity purchases smooth consensus at the expense of candor, the resulting silence is not efficiency, but deferred accountability waiting to collect its interest. A telling parallel emerges in corporate sustainability disclosures and municipal infrastructure prospectuses, where graphic designers are frequently tasked with compressing multi-decade actuarial projections into a single glossy chart. When caveats regarding demographic drift, interest-rate sensitivity, or maintenance backlogs are relegated to obscure appendices—or excised entirely in the name of executive readability—decision-makers inherit a fragile illusion of certainty. Months or years later, when foreseeable contingencies materialize, public cynicism intensifies far more sharply than it would have had officials spoken plainly at the outset; citizens rarely forgive the sensation of having been managed rather than respected. Seasoned editors therefore draw an essential distinction between accessibility and condescension. Accessible prose strips away pretentious jargon, tangled syntax, and redundant throat-clearing so that non-specialists can grasp the core stakes swiftly; condescension strips away the stakes themselves. Preserving one candid paragraph that articulates what could go wrong, which trade-offs remain unresolved, and where reasonable experts still dissent adds scarcely ninety seconds of reading time while transforming a promotional brochure into an instrument of genuine democratic trust. Institutions endure not by pretending that complex choices carry zero friction, but by cultivating a civic vocabulary lucid enough to examine that friction in daylight."
+    },
+    {
+      "id": "c2-p2",
+      "titleEn": "Constructive Ambiguity and the Fragility of Diplomatic Accords",
+      "titleSq": "Paqartësia konstruktive dhe brishtësia e marrëveshjeve diplomatike",
+      "textEn": "In multilateral trade talks and environmental treaties, seasoned negotiators occasionally rely on a celebrated instrument known as constructive ambiguity: drafting a contested clause in language elastic enough for opposing delegations to sign the communiqué while claiming vindication before domestic audiences. At moments of acute diplomatic deadlock, such strategic imprecision can undeniably break procedural paralysis and keep rival ministries seated at the same table. Were historians to dismiss every ambiguous compromise out of hand, they would overlook several landmark frameworks whose initial vagueness bought precious years for trust to accumulate through technical working groups. Yet a growing body of institutional jurisprudence warns that constructive ambiguity carries an asymmetric shelf life. What facilitates a ceremonial photograph in Geneva frequently unravels the moment national regulators, customs inspectors, and commercial courts attempt to enforce concrete obligations on the ground. Ambiguous wording does not extinguish underlying political disagreement; it merely relocates the dispute from elected plenipotentiaries to overloaded tribunals and uneven administrative agencies. Worse still, parties possessing greater legal budgets or asymmetric market leverage are consistently better positioned to interpret elastic clauses in their own favor, breeding resentment among smaller signatories who feel misled by the spirit of the original accord. Nowhere is this dynamic starker than in cross-border digital privacy protocols and carbon-accounting rules, where divergent definitions of verification can quietly hollow out an ostensibly binding target. Discerning legal drafters consequently draw a sharp distinction between intentional phased flexibility—where signatories openly record unresolved items alongside explicit review deadlines—and covert vagueness designed to disguise irreconcilable positions. Only when an accord acknowledges what remains undecided, specifies transparent arbitration procedures, and pairs aspirational principles with verifiable milestones can diplomacy claim genuine durability. Absent those guardrails, constructive ambiguity risks degenerating into deferred rupture, eroding faith not only in a single treaty, but in the credibility of international rule-making itself. Historical archives from twentieth-century maritime conventions and regional customs unions illuminate how this dynamic unfolds across decades. Agreements that succeeded in evolving peacefully almost never relied on pretending that rival capitals shared identical definitions; instead, they embedded explicit review chambers, sunset clauses, and neutral technical secretariats authorized to publish comparative compliance data before minor divergences hardened into bitter reprisals. By contrast, treaties drafted purely to salvage a summit headline tended to fracture precisely when economic headwinds tightened and domestic constituencies demanded visible proof that neighbors were honoring the bargain. Under pressure, leaders inevitably revert to whichever reading of an elastic clause flatters local interest, triggering reciprocal accusations of bad faith that poison subsequent negotiations on unrelated dossiers. Contemporary negotiators confronting cross-border artificial intelligence standards, watershed sharing, and semiconductor export regimes would do well to heed that sobering record. Diplomatic craftsmanship does not require settling every technical detail on day one—an impossible bar in fast-moving fields—yet it does demand intellectual honesty about the boundary between settled obligations and deferred questions. Naming ambiguity explicitly converts a hidden fault line into a structured agenda for future work; concealing it behind ceremonial rhetoric merely postpones the reckoning until the stakes—and the cost of institutional mistrust—have multiplied."
+    },
+    {
+      "id": "c2-p3",
+      "titleEn": "The Quiet Value of Replicated Null Results in Empirical Inquiry",
+      "titleSq": "Vlera e heshtur e rezultateve negative të përsëritura në shkencë",
+      "textEn": "Modern scientific publishing rewards dramatic discovery with enviable prestige: novel correlations, sweeping clinical claims, and counterintuitive behavioral interventions routinely command front-page coverage and rapid grant renewals. By contrast, a meticulous replication study demonstrating that a widely cited intervention yields no statistically distinguishable effect seldom attracts editorial fanfare or conference keynotes. Indeed, career incentives across competitive universities quietly discourage junior researchers from dedicating eighteen months to checking someone else's celebrated finding, lest their publication record appear derivative rather than pioneering. Yet philosophers of science and veteran methodologists emphasize that replicated null results form the indispensable immune system of empirical inquiry. Without visible, peer-reviewed records of hypotheses that failed to survive independent scrutiny under larger samples and stricter controls, entire subfields risk squandering decades of funding and clinical hope chasing statistical mirages. Moreover, the chronic under-reporting of null outcomes—widely termed the file-drawer problem—distorts meta-analyses that policymakers rely upon when designing educational curricula or public-health guidelines. If ten laboratories test an instructional method and only the single outlier showing a flattering uptick reaches print, an ostensibly rigorous literature review will systematically overstate efficacy while concealing nine quiet refutations. Encouragingly, several prominent journals have begun adopting registered reports, a publishing format in which reviewers evaluate a study's theoretical rationale and statistical methodology prior to data collection and commit in advance to publishing the outcome regardless of whether the hypothesis is confirmed. Critics initially worried that registered protocols might stifle exploratory serendipity; in practice, however, separating pre-registered confirmatory tests from clearly labeled exploratory observations has sharpened intellectual candor without curbing creativity. Far from signaling failure, a cleanly executed null result narrows the map of plausible mechanisms and frees scarce talent to investigate stronger alternatives. Genuine scientific maturity is measured not merely by how boldly a discipline generates conjectures, but by how graciously—and publicly—it retires the ones evidence refuses to sustain. Encouragingly, research funders and clinical trial registries across Europe have begun aligning institutional rewards with this broader view of epistemic integrity. Several national science foundations now require grant applicants to verify that previous publicly funded trials—whether confirmatory, inconclusive, or decisively null—have deposited anonymized datasets and summary protocols in open repositories before new tranches are disbursed. Meanwhile, graduate faculties are revising doctoral assessment rubrics so that a rigorously designed replication exposing a boundary condition in an influential theory earns comparable scholarly standing to an eye-catching exploratory pilot. Over time, these structural reforms shift laboratory culture away from defensive data dredging toward transparent cumulative inquiry, where refuting an appealing shortcut is celebrated as genuine progress rather than a career setback. When young investigators observe senior scholars publicly updating their models in light of replicated null findings, skepticism ceases to look like cynicism and reveals its proper role as disciplined care for truth. Science advances not through an unbroken parade of flattering confirmations, but through an honest, well-documented conversation between bold hypotheses and stubborn reality."
+    }
+  ]
 }

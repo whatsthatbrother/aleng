@@ -647,20 +647,21 @@ export async function submitFinalExamAction(
     writingScore: writingEval.score,
   });
 
-  // When failed, return NO per-question data at all (neither correct nor pickedIndex)
+  // When failed, return NO per-question data at all.
+  // When passed, return explanations ONLY for missed questions (not the full 20-question answer key).
   const reviewItems: ExamReviewItem[] = scored.passed
-    ? evalRows.map((row) => ({
-        id: row.q.id,
-        pickedIndex:
-          typeof row.pickedIdx === "number" && row.pickedIdx >= 0
-            ? row.pickedIdx
-            : undefined,
-        pickedText: row.pickedText,
-        correct: row.correct,
-        correctIndex: row.q.correctIndex,
-        correctOptionText: row.expectedText,
-        explanationSq: row.q.explanationSq,
-      }))
+    ? evalRows
+        .filter((row) => !row.correct)
+        .map((row) => ({
+          id: row.q.id,
+          pickedIndex:
+            typeof row.pickedIdx === "number" && row.pickedIdx >= 0
+              ? row.pickedIdx
+              : undefined,
+          pickedText: row.pickedText,
+          correct: false,
+          explanationSq: row.q.explanationSq,
+        }))
     : [];
 
   const cooldownUntilIso = !scored.passed

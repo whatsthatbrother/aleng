@@ -142,6 +142,7 @@ export function scoreFinalExam(input: FinalExamScoreInput): FinalExamResult {
 export interface ExamQuestionRef {
   id: string;
   skill: ExamObjectiveSkill;
+  passageId?: string;
   options: readonly unknown[];
 }
 
@@ -195,6 +196,30 @@ export function selectFinalExamQuestions<T extends ExamQuestionRef>(
   const picked = new Map<string, T>();
 
   for (const skill of skills) {
+    if (skill === "reading") {
+      const readingPool = input.questions.filter((q) => q.skill === "reading");
+      const byPassage = new Map<string, T[]>();
+      for (const q of readingPool) {
+        const key = q.passageId ?? "__default__";
+        const list = byPassage.get(key) ?? [];
+        list.push(q);
+        byPassage.set(key, list);
+      }
+      const passageKeys = shuffleWithRng(Array.from(byPassage.keys()), rng);
+      const needed = Math.min(minPerSkill.reading, readingPool.length);
+      let taken = 0;
+      for (const pKey of passageKeys) {
+        if (taken >= needed || picked.size >= targetCount) break;
+        const group = shuffleWithRng(byPassage.get(pKey) ?? [], rng);
+        for (const q of group) {
+          if (taken >= needed || picked.size >= targetCount) break;
+          picked.set(q.id, q);
+          taken++;
+        }
+      }
+      continue;
+    }
+
     const pool = shuffleWithRng(
       input.questions.filter((q) => q.skill === skill),
       rng
@@ -226,4 +251,93 @@ export function selectFinalExamQuestions<T extends ExamQuestionRef>(
   }
 
   return { selectedQuestions, questionIds, optionOrders };
+}
+
+export interface LongestOptionBiasStats {
+  total: number;
+  longestCorrectCount: number;
+  longestCorrectRate: number;
+  dominantLongestCount: number;
+  dominantLongestRate: number;
+  bySkill: Record<
+    ExamObjectiveSkill,
+    {
+      total: number;
+      longestCorrectCount: number;
+      longestCorrectRate: number;
+      dominantLongestCount: number;
+      dominantLongestRate: number;
+    }
+  >;
+}
+
+/**
+ * Measures how often the "pick the longest option" heuristic gets the right answer,
+ * both strictly (longest option — tie broken by first max) and dominantly (>20% longer than 2nd longest).
+ */
+export function evaluateLongestOptionStrategy(
+  questions: ReadonlyArray<{
+    skill: ExamObjectiveSkill;
+    options: readonly string[];
+    correctIndex: number;
+  }>
+): LongestOptionBiasStats {
+  const skills: ExamObjectiveSkill[] = [
+    "vocab",
+    "grammar",
+    "reading",
+    "listening",
+  ];
+  const bySkill = Object.fromEntries(
+    skills.map((sk) => [
+      sk,
+      {
+        total: 0,
+        longestCorrectCount: 0,
+        longestCorrectRate: 0,
+        dominantLongestCount: 0,
+        dominantLongestRate: 0,
+      },
+    ])
+  ) as LongestOptionBiasStats["bySkill"];
+
+  let longestCorrectCount = 0;
+  let dominantLongestCount = 0;
+
+  for (const q of questions) {
+    const lengths = q.options.map((o) => o.trim().length);
+    const maxLen = Math.max(...lengths);
+    const correctLen = lengths[q.correctIndex] ?? 0;
+    const isLongest = correctLen === maxLen;
+    const otherLengths = lengths.filter((_, i) => i !== q.correctIndex);
+    const secondMax = otherLengths.length > 0 ? Math.max(...otherLengths) : 0;
+    const isDominantLongest = isLongest && correctLen > secondMax * 1.2;
+
+    const bucket = bySkill[q.skill];
+    bucket.total += 1;
+    if (isLongest) {
+      longestCorrectCount += 1;
+      bucket.longestCorrectCount += 1;
+    }
+    if (isDominantLongest) {
+      dominantLongestCount += 1;
+      bucket.dominantLongestCount += 1;
+    }
+  }
+
+  for (const sk of skills) {
+    const b = bySkill[sk];
+    b.longestCorrectRate = b.total > 0 ? b.longestCorrectCount / b.total : 0;
+    b.dominantLongestRate = b.total > 0 ? b.dominantLongestCount / b.total : 0;
+  }
+
+  const total = questions.length;
+  return {
+    total,
+    longestCorrectCount,
+    longestCorrectRate: total > 0 ? longestCorrectCount / total : 0,
+    dominantLongestCount,
+    dominantLongestRate: total > 0 ? dominantLongestCount / total : 0,
+    bySkill,
+  };
 }

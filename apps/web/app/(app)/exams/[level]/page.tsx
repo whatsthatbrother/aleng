@@ -187,6 +187,7 @@ export default async function FinalExamLevelPage({
       return {
         id: q.id,
         skill: q.skill,
+        passageId: q.passageId,
         promptSq: q.promptSq,
         contextEn: q.contextEn,
         audioTextEn: q.audioTextEn,
@@ -194,8 +195,19 @@ export default async function FinalExamLevelPage({
       };
     });
 
+  const usedPassageIds = new Set(
+    shuffledQuestions
+      .map((q) => q.passageId)
+      .filter((id): id is string => Boolean(id))
+  );
+  const activePassages =
+    usedPassageIds.size > 0
+      ? exam.readingPassages.filter((p) => usedPassageIds.has(p.id))
+      : exam.readingPassages;
+
   const sanitizedExam = {
     ...exam,
+    readingPassages: activePassages,
     questions: shuffledQuestions,
     writingTask: {
       titleSq: exam.writingTask.titleSq,

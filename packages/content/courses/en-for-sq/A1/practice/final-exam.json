@@ -8,23 +8,18 @@
   "durationMinutes": 20,
   "passingScore": 0.75,
   "xp": 80,
-  "readingPassage": {
-    "titleEn": "A Saturday Morning in Shkodër",
-    "titleSq": "Një mëngjes e shtunë në Shkodër",
-    "textEn": "Hello! My name is Era, and I am twenty-four years old. I work at a small clinic near the lake, so on weekdays I wake up at seven o'clock and walk for fifteen minutes. On Saturdays, however, I never set an alarm. I usually meet my brother Besi at a quiet bakery on Rruga Kolë Idromeno. We drink fresh coffee, eat warm burek, and plan our afternoon. In the afternoon, Besi goes to the library to read history books, while I visit our grandparents and cook dinner with them. Yesterday was Friday, and it rained all day, so we stayed at home and watched an old film together."
-  },
   "questions": [
     {
       "id": "ex-a1-v1",
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë fjala 'library' në anglisht?",
       "options": [
-        "Librari (dyqan librash)",
-        "Bibliotekë (ku lexon ose merr libra hua)",
-        "Shkollë e mesme",
-        "Kafene lagjeje"
+        "Bibliotekë ku lexon libra hua",
+        "Dyqan ku blen libra të rinj",
+        "Shkollë e mesme publike",
+        "Kafene e vogël në lagje"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Library' është bibliotekë (mik i rremë me shqipen 'librari', që në anglisht është 'bookshop')."
     },
     {
@@ -32,10 +27,10 @@
       "skill": "vocab",
       "promptSq": "Çfarë kuptimi ka 'actually' në një fjali si 'Actually, I live in Durrës'?",
       "options": [
-        "Aktualisht / këto ditë",
+        "Aktualisht / në këtë periudhë",
         "Në fakt / në të vërtetë",
-        "Zakonisht",
-        "Menjëherë"
+        "Zakonisht / pothuajse çdo ditë",
+        "Menjëherë / pa pritur fare"
       ],
       "correctIndex": 1,
       "explanationSq": "'Actually' është mik i rremë: do të thotë 'në fakt / në të vërtetë', jo 'aktualisht' ('currently')."
@@ -45,10 +40,10 @@
       "skill": "vocab",
       "promptSq": "Zgjidh fjalën e saktë për 'faturojë / llogaria në restorant':",
       "options": [
-        "receipt",
-        "menu",
-        "bill",
-        "waiter"
+        "receipt (kuponi i pagesës)",
+        "menu (lista e ushqimeve)",
+        "bill (llogaria e tavolinës)",
+        "waiter (kamarieri i sallës)"
       ],
       "correctIndex": 2,
       "explanationSq": "Në restorant kërkon 'the bill' (llogaria për të paguar); 'menu' është lista e ushqimeve dhe 'receipt' është kuponi pas pagesës."
@@ -58,12 +53,12 @@
       "skill": "vocab",
       "promptSq": "Cila fjalë përshkruan të kundërtën e 'cheap' (i lirë)?",
       "options": [
-        "expensive",
         "crowded",
-        "hungry",
-        "friendly"
+        "comfortable",
+        "wonderful",
+        "expensive"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Expensive' = i shtrenjtë, e kundërta e 'cheap'."
     },
     {
@@ -71,12 +66,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë 100% të saktë për prezantim dhe moshë:",
       "options": [
-        "I have 25 years old and I am engineer.",
         "I am 25 years old and I am an engineer.",
-        "Am 25 years old and I am a engineer.",
-        "I am 25 years and I work engineer."
+        "I have 25 years old and I am an engineer.",
+        "Am 25 years old and I am an engineer here.",
+        "I am having 25 years old and I am engineer."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Përemri 'I' nuk hiqet, mosha merr 'to be' ('I am 25 years old'), dhe profesioni me zanore merr 'an' ('an engineer')."
     },
     {
@@ -84,12 +79,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë pa mohim të dyfishtë dhe me zgjedhim të saktë:",
       "options": [
+        "She don't have no brothers at all.",
         "She doesn't have any brothers.",
-        "She don't have no brothers.",
-        "She doesn't has any brothers.",
-        "She not has any brothers."
+        "She doesn't has any brothers here.",
+        "She is not having any brothers now."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "Veta III njëjës merr 'doesn't + have' dhe pa dy mohime ('any', jo 'no')."
     },
     {
@@ -100,7 +95,7 @@
         "in",
         "at",
         "on",
-        "We goes to school in Monday."
+        "to"
       ],
       "correctIndex": 2,
       "explanationSq": "Ditët e javës ('Monday', 'Monday morning') marrin gjithmonë 'on', jo 'in'."
@@ -110,65 +105,13 @@
       "skill": "grammar",
       "promptSq": "Cila fjali në të shkuarën e thjeshtë (Past Simple) është e saktë?",
       "options": [
-        "We went to Korçë last weekend.",
-        "We goed to Korçë last weekend.",
+        "We goed to Korçë last weekend together.",
         "We did went to Korçë last weekend.",
-        "Did you went to the market yesterday?"
+        "We were go to Korçë last weekend.",
+        "We went to Korçë last weekend."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "E shkuara e 'go' është e parregullt: 'went' (jo 'goed' dhe jo 'did went')."
-    },
-    {
-      "id": "ex-a1-r1",
-      "skill": "reading",
-      "promptSq": "Sa vjeç është Era dhe ku punon ajo?",
-      "options": [
-        "24 vjeç dhe punon në një klinikë të vogël pranë liqenit.",
-        "25 vjeç dhe punon në një bibliotekë.",
-        "24 vjeç dhe punon në një furrë buke.",
-        "Në qendrën tregtare"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Teksti thotë: 'I am twenty-four years old. I work at a small clinic near the lake'."
-    },
-    {
-      "id": "ex-a1-r2",
-      "skill": "reading",
-      "promptSq": "Çfarë bën Era të shtunave në mëngjes me vëllanë e saj Besin?",
-      "options": [
-        "Shkon në punë në orën shtatë.",
-        "Takohen në një furrë të qetë, pinë kafe dhe hanë byrek të ngrohtë.",
-        "Shkojnë direkt në kinema.",
-        "Në orën nëntë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Teksti thotë: 'I usually meet my brother Besi at a quiet bakery... We drink fresh coffee, eat warm burek'."
-    },
-    {
-      "id": "ex-a1-r3",
-      "skill": "reading",
-      "promptSq": "Ku shkon Besi pasdite?",
-      "options": [
-        "Te gjyshërit për të gatuar darkën.",
-        "Në klinikë.",
-        "Në bibliotekë për të lexuar libra historie.",
-        "Shkoi në punë në klinikë"
-      ],
-      "correctIndex": 2,
-      "explanationSq": "Teksti thotë: 'In the afternoon, Besi goes to the library to read history books'."
-    },
-    {
-      "id": "ex-a1-r4",
-      "skill": "reading",
-      "promptSq": "Pse qëndruan në shtëpi të premten?",
-      "options": [
-        "Sepse ra shi gjithë ditën.",
-        "Sepse ishin të sëmurë.",
-        "Sepse furra e bukës ishte e mbyllur.",
-        "Nuk e takoi vëllanë"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Teksti thotë: 'Yesterday was Friday, and it rained all day, so we stayed at home'."
     },
     {
       "id": "ex-a1-l1",
@@ -176,12 +119,12 @@
       "promptSq": "Dëgjo audion dhe zgjidh orarin e saktë:",
       "audioTextEn": "Excuse me, the pharmacy opens at half past eight and closes at six.",
       "options": [
-        "Farmacia hapet në 8:00 dhe mbyllet në 7:00.",
-        "Farmacia hapet në 8:30 dhe mbyllet në 6:00.",
-        "Farmacia është e mbyllur sot.",
-        "Te stacioni i autobusit"
+        "Hapet në 8:30 dhe mbyllet në 6:00.",
+        "Hapet në 8:00 dhe mbyllet në 7:00 në mbrëmje.",
+        "Hapet në 6:00 dhe mbyllet në 8:30 të darkës.",
+        "Është e mbyllur sot dhe hapet nesër në 8:30."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Half past eight' = 8:30 dhe 'at six' = në orën 6:00."
     },
     {
@@ -190,10 +133,10 @@
       "promptSq": "Dëgjo dhe trego sa kushtojnë dy biletat:",
       "audioTextEn": "Two bus tickets to Vlorë cost twelve euros altogether.",
       "options": [
-        "Njëzet euro.",
-        "Dymbëdhjetë euro gjithsej.",
-        "Dhjetë euro secila.",
-        "Nëntë euro e gjysmë"
+        "Njëzet euro për të dyja biletat",
+        "Dymbëdhjetë euro gjithsej",
+        "Dymbëdhjetë euro vetëm një biletë",
+        "Dhjetë euro për secilin udhëtar"
       ],
       "correctIndex": 1,
       "explanationSq": "'Twelve euros altogether' = dymbëdhjetë euro gjithsej."
@@ -204,10 +147,10 @@
       "promptSq": "Dëgjo udhëzimin dhe zgjidh ku ndodhet stacioni:",
       "audioTextEn": "Go straight ahead and turn left; the train station is next to the park.",
       "options": [
-        "Prapa muzeut.",
-        "Kthehu djathtas pas bankës.",
-        "Shko drejt dhe kthehu majtas; stacioni është ngjitur me parkun.",
-        "Në qendër të Tiranës"
+        "Shko drejt dhe kthehu djathtas pas parkut të madh.",
+        "Kthehu majtas te banka dhe stacioni është prapa muzeut.",
+        "Shko drejt dhe kthehu majtas; është ngjitur me parkun.",
+        "Ec prapa drejt parkut dhe kthehu djathtas te stacioni."
       ],
       "correctIndex": 2,
       "explanationSq": "'Go straight ahead and turn left' + 'next to the park'."
@@ -218,12 +161,12 @@
       "promptSq": "Dëgjo dhe trego çfarë porositi klienti:",
       "audioTextEn": "I would like some water and a cheese sandwich, please.",
       "options": [
-        "Ujë dhe një sanduiç me djathë.",
-        "Kafe dhe një supë të ngrohtë.",
-        "Çaj me limon.",
-        "Të mërkurën në mbrëmje"
+        "Kafe të zezë dhe një supë të ngrohtë.",
+        "Çaj të ftohtë me limon dhe bukë me djathë.",
+        "Ujë me gaz dhe dy sanduiçe me mish pule.",
+        "Ujë dhe një sanduiç me djathë."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Some water and a cheese sandwich' (kujdes: 'water' është i panumërueshëm, me 'some')."
     },
     {
@@ -231,12 +174,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'parents' në anglisht?",
       "options": [
-        "Të afërmit",
-        "Prindërit (nëna dhe babai)",
-        "Kushërinjtë",
-        "Miqtë e ngushtë"
+        "Prindërit (nëna e babai)",
+        "Të afërmit e familjes",
+        "Kushërinjtë e parë",
+        "Miqtë e ngushtë të shkollës"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Parents' do të thotë prindërit; 'të afërmit' në anglisht është 'relatives' (mik i rremë me 'parent' = i afërm në disa gjuhë)."
     },
     {
@@ -245,11 +188,11 @@
       "promptSq": "Zgjidh fjalën e saktë për 'mëngjes' (vakti i parë i ditës):",
       "options": [
         "dinner",
-        "lunch",
         "breakfast",
-        "snack"
+        "supper",
+        "afternoon"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "'Breakfast' është mëngjesi; 'lunch' = dreka, 'dinner' = darka."
     },
     {
@@ -257,12 +200,12 @@
       "skill": "vocab",
       "promptSq": "Cila fjalë është e kundërta e 'noisy' (me zhurmë)?",
       "options": [
-        "quiet",
         "crowded",
-        "busy",
-        "loud"
+        "exciting",
+        "quiet",
+        "friendly"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Quiet' do të thotë i qetë, e kundërta e 'noisy'."
     },
     {
@@ -270,12 +213,12 @@
       "skill": "vocab",
       "promptSq": "Si thuhet 'stacion treni' në anglisht?",
       "options": [
-        "bus stop",
-        "train station",
-        "airport",
-        "car park"
+        "bus station",
+        "city airport",
+        "parking area",
+        "train station"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Train station' = stacion treni; 'bus stop' = stacion autobusi."
     },
     {
@@ -283,12 +226,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'kitchen'?",
       "options": [
-        "Dhoma e gjumit",
         "Kuzhina",
-        "Banjo",
-        "Kopshti"
+        "Dhoma e gjumit",
+        "Banjoja e katit",
+        "Kopshti prapa"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Kitchen' është kuzhina (jo 'chicken' = pulë)."
     },
     {
@@ -296,12 +239,12 @@
       "skill": "vocab",
       "promptSq": "Zgjidh profesionin që i përgjigjet fjalës 'mësues/e':",
       "options": [
-        "nurse",
-        "driver",
+        "dentist",
         "teacher",
-        "waiter"
+        "manager",
+        "engineer"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "'Teacher' = mësues/e; 'nurse' = infermiere."
     },
     {
@@ -309,12 +252,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'borrow'?",
       "options": [
-        "Jap hua",
+        "Jap hua dikujt",
+        "Shes në dyqan",
         "Marr hua",
-        "Shes",
-        "Blej"
+        "Blej me kartë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Borrow' = marr hua nga dikush; 'lend' = i jap hua dikujt."
     },
     {
@@ -324,10 +267,10 @@
       "options": [
         "sunny",
         "windy",
-        "rainy",
-        "cloudy"
+        "cloudy",
+        "rainy"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "'Rainy' = me shi; 'sunny' = me diell, 'cloudy' = me re."
     },
     {
@@ -335,12 +278,12 @@
       "skill": "vocab",
       "promptSq": "Si thuhet 'të shtunën' në anglisht?",
       "options": [
-        "on Sunday",
         "on Saturday",
-        "on Friday",
-        "on Monday"
+        "on Sunday",
+        "on Wednesday",
+        "on Thursday"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Saturday' = e shtunë; ditët e javës marrin parafjalën 'on'."
     },
     {
@@ -348,10 +291,10 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'thirsty'?",
       "options": [
-        "I uritur",
+        "I uritur për bukë",
         "I etur",
-        "I lodhur",
-        "I lumtur"
+        "I lodhur nga puna",
+        "I lumtur me miqtë"
       ],
       "correctIndex": 1,
       "explanationSq": "'Thirsty' = i etur (për ujë); 'hungry' = i uritur."
@@ -362,11 +305,11 @@
       "promptSq": "Zgjidh fjalën e saktë për 'çelës':",
       "options": [
         "wallet",
-        "key",
         "ticket",
-        "bag"
+        "key",
+        "passport"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Key' = çelës; 'wallet' = portofol."
     },
     {
@@ -374,12 +317,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë me 'there is / there are':",
       "options": [
-        "There is two books on the table.",
         "There are two books on the table.",
-        "Have two books on the table.",
-        "Are two books on the table."
+        "There is two books on the table here.",
+        "Have two big books on the table.",
+        "Are having two books on the table."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Për shumës ('two books') përdoret 'There are', jo 'There is' dhe jo 'Have'."
     },
     {
@@ -390,7 +333,7 @@
         "play",
         "plays",
         "playing",
-        "is play"
+        "is playing"
       ],
       "correctIndex": 1,
       "explanationSq": "Në Present Simple, veta III njëjës ('my brother' = he) merr '-s': 'plays'."
@@ -400,12 +343,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh pyetjen e saktë në Present Simple:",
       "options": [
-        "Where you live?",
+        "Where you live right now?",
+        "Where does you live now?",
         "Where do you live?",
-        "Where does you live?",
-        "Where are you live?"
+        "Where are you live today?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Pyetjet me 'you' në Present Simple kërkojnë ndihmësen 'do': 'Where do you live?'."
     },
     {
@@ -413,12 +356,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh formën e saktë të parafjalës së kohës:",
       "options": [
-        "I wake up in 7 o'clock.",
-        "I wake up on 7 o'clock.",
-        "I wake up at 7 o'clock.",
-        "I wake up to 7 o'clock."
+        "I wake up in 7 o'clock daily.",
+        "I wake up on 7 o'clock daily.",
+        "I wake up to 7 o'clock daily.",
+        "I wake up at 7 o'clock."
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "Ora e saktë merr gjithmonë 'at': 'at 7 o'clock'."
     },
     {
@@ -426,12 +369,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh përemrin pronor të saktë: 'This is my sister. ___ name is Bora.'",
       "options": [
-        "His",
         "Her",
+        "His",
         "She",
-        "Your"
+        "Their"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Për gjininë femërore ('my sister') përdoret 'Her name'."
     },
     {
@@ -452,12 +395,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë në Present Continuous (tani):",
       "options": [
-        "Look! The bus comes.",
+        "Look! The red bus comes right now.",
+        "Look! The bus coming here now.",
         "Look! The bus is coming.",
-        "Look! The bus coming.",
-        "Look! Is coming the bus."
+        "Look! Is coming the bus today."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Veprimi që po ndodh tani ('Look!') formohet me 'is/are + -ing'."
     },
     {
@@ -465,12 +408,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh formën e saktë të 'can':",
       "options": [
-        "He cans swim very well.",
-        "He can swims very well.",
-        "He can swim very well.",
-        "He can to swim very well."
+        "He cans swim very well indeed.",
+        "He can swims very well today.",
+        "He can to swim very well now.",
+        "He can swim very well."
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "Folja modale 'can' nuk merr '-s' dhe ndiqet nga infinitivi pa 'to'."
     },
     {
@@ -478,12 +421,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh shumësin e saktë të fjalës 'child':",
       "options": [
+        "children",
         "childs",
         "childrens",
-        "children",
-        "childes"
+        "childrenses"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "'Child' ka shumës të parregullt: 'children'."
     },
     {
@@ -493,8 +436,8 @@
       "options": [
         "was",
         "were",
-        "are",
-        "did"
+        "being",
+        "did be"
       ],
       "correctIndex": 1,
       "explanationSq": "Për 'we' në të shkuarën përdoret 'were'."
@@ -504,156 +447,13 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë me 'some / any':",
       "options": [
-        "Do you have some water?",
-        "I don't have some water.",
+        "Do you have some cold water?",
+        "I don't have some cold water.",
         "I don't have any water.",
-        "I have any water."
+        "I am not having some water."
       ],
       "correctIndex": 2,
       "explanationSq": "Në fjali mohore përdoret 'any': 'I don't have any water'."
-    },
-    {
-      "id": "ex-a1-r5",
-      "skill": "reading",
-      "promptSq": "Sa vjeçe është Era?",
-      "options": [
-        "22 vjeçe",
-        "24 vjeçe",
-        "26 vjeçe",
-        "20 vjeçe"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Në tekst thuhet: 'I am twenty-four years old'."
-    },
-    {
-      "id": "ex-a1-r6",
-      "skill": "reading",
-      "promptSq": "Ku punon Era?",
-      "options": [
-        "Në një shkollë",
-        "Në një klinikë të vogël pranë liqenit",
-        "Në një bibliotekë",
-        "Në një furrë buke"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Teksti thotë: 'I work at a small clinic near the lake'."
-    },
-    {
-      "id": "ex-a1-r7",
-      "skill": "reading",
-      "promptSq": "Sa minuta ecën Era në këmbë për në punë?",
-      "options": [
-        "10 minuta",
-        "15 minuta",
-        "20 minuta",
-        "30 minuta"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Teksti thotë: 'walk for fifteen minutes'."
-    },
-    {
-      "id": "ex-a1-r8",
-      "skill": "reading",
-      "promptSq": "Çfarë bën Era të shtunave në mëngjes me alarmin?",
-      "options": [
-        "E vendos në orën 8",
-        "Nuk vendos kurrë alarm",
-        "E vendos në orën 7",
-        "E vendos në orën 9"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'On Saturdays, however, I never set an alarm'."
-    },
-    {
-      "id": "ex-a1-r9",
-      "skill": "reading",
-      "promptSq": "Ku takohen zakonisht Era dhe Besi?",
-      "options": [
-        "Në një restorant",
-        "Në një furrë buke të qetë në Rrugën Kolë Idromeno",
-        "Në shtëpinë e gjyshërve",
-        "Pranë liqenit"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Ata takohen 'at a quiet bakery on Rruga Kolë Idromeno'."
-    },
-    {
-      "id": "ex-a1-r10",
-      "skill": "reading",
-      "promptSq": "Çfarë hanë dhe pinë te furra e bukës?",
-      "options": [
-        "Çaj dhe bukë me djathë",
-        "Kafe të freskët dhe byrek të ngrohtë",
-        "Lëng portokalli dhe kifle",
-        "Kafe dhe ëmbëlsira"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'We drink fresh coffee, eat warm burek'."
-    },
-    {
-      "id": "ex-a1-r11",
-      "skill": "reading",
-      "promptSq": "Çfarë librash lexon Besi në bibliotekë?",
-      "options": [
-        "Romane",
-        "Libra historie",
-        "Libra shkencorë",
-        "Fjalorë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'Besi goes to the library to read history books'."
-    },
-    {
-      "id": "ex-a1-r12",
-      "skill": "reading",
-      "promptSq": "Me kë gatuan darkën Era pasdite?",
-      "options": [
-        "Me vëllanë",
-        "Me gjyshërit",
-        "Me shoqet e klinikës",
-        "Vetëm"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'while I visit our grandparents and cook dinner with them'."
-    },
-    {
-      "id": "ex-a1-r13",
-      "skill": "reading",
-      "promptSq": "Si ishte moti të premten (dje)?",
-      "options": [
-        "Me diell",
-        "Me erë",
-        "Ra shi gjithë ditën",
-        "Me borë"
-      ],
-      "correctIndex": 2,
-      "explanationSq": "'Yesterday was Friday, and it rained all day'."
-    },
-    {
-      "id": "ex-a1-r14",
-      "skill": "reading",
-      "promptSq": "Çfarë bënë Era dhe familja të premten në mbrëmje?",
-      "options": [
-        "Dolën në kinema",
-        "Qëndruan në shtëpi dhe panë një film të vjetër bashkë",
-        "Shkuan te furra e bukës",
-        "Vizituan bibliotekën"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'we stayed at home and watched an old film together'."
-    },
-    {
-      "id": "ex-a1-r15",
-      "skill": "reading",
-      "promptSq": "Kush është Besi?",
-      "options": [
-        "Kolegu i Erës",
-        "Vëllai i Erës",
-        "Gjyshi i Erës",
-        "Komshiu i Erës"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'I usually meet my brother Besi'."
     },
     {
       "id": "ex-a1-l5",
@@ -661,12 +461,12 @@
       "promptSq": "Dëgjo dhe zgjidh çfarë do të pijë klienti:",
       "audioTextEn": "Good morning! Can I have a large black coffee and a glass of cold water, please?",
       "options": [
-        "Çaj jeshil dhe lëng molle",
-        "Një kafe të zezë të madhe dhe një gotë ujë të ftohtë",
-        "Dy kapuçino të vogla",
-        "Qumësht të ngrohtë"
+        "Kafe të zezë të madhe dhe ujë të ftohtë",
+        "Çaj jeshil të madh dhe një gotë lëng molle të ftohtë",
+        "Dy kapuçino të vogla dhe një shishe ujë të ngrohtë",
+        "Kafe të vogël me qumësht dhe një gotë ujë të nxehtë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Klienti kërkon 'a large black coffee and a glass of cold water'."
     },
     {
@@ -675,10 +475,10 @@
       "promptSq": "Dëgjo dhe gjej në çfarë ore niset autobusi:",
       "audioTextEn": "Excuse me, the next bus to Durrës leaves at half past eight from platform four.",
       "options": [
-        "Në orën 8:00",
+        "Në orën 8:00 nga peroni katër",
         "Në orën 8:30",
-        "Në orën 9:30",
-        "Në orën 7:30"
+        "Në orën 9:30 për në Durrës",
+        "Në orën 7:30 nga peroni tetë"
       ],
       "correctIndex": 1,
       "explanationSq": "'Half past eight' = 8:30."
@@ -689,12 +489,12 @@
       "promptSq": "Dëgjo dhe trego ku ndodhet farmacia:",
       "audioTextEn": "Go straight ahead for two blocks, then turn left. The pharmacy is next to the post office.",
       "options": [
-        "Përballë bankës",
-        "Pranë postës, pasi kthehesh majtas",
-        "Djathtas pas dy blloqeve",
-        "Brenda stacionit"
+        "Djathtas pas dy blloqeve, përballë postës kryesore",
+        "Drejt për katër blloqe dhe djathtas pranë bankës",
+        "Majtas pas dy blloqeve, ngjitur me postën",
+        "Brenda stacionit të autobusit pranë postës"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Turn left. The pharmacy is next to the post office'."
     },
     {
@@ -703,12 +503,12 @@
       "promptSq": "Dëgjo dhe zgjidh sa kushtojnë biletat:",
       "audioTextEn": "Two adult tickets to Vlorë cost sixteen euros in total.",
       "options": [
-        "6 euro",
-        "16 euro",
-        "60 euro",
-        "26 euro"
+        "Gjashtë euro gjithsej për të dyja",
+        "Gjashtëdhjetë euro për dy të rritur",
+        "Gjashtëmbëdhjetë euro vetëm një biletë",
+        "16 euro"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Sixteen euros' = 16 euro (jo 'sixty' = 60)."
     },
     {
@@ -717,12 +517,12 @@
       "promptSq": "Dëgjo dhe trego çfarë pune bën Dritani:",
       "audioTextEn": "Hi, I'm Dritan. I work as a dentist in a small town near Elbasan.",
       "options": [
-        "Mjek familjeje",
         "Dentist",
-        "Mësues",
-        "Inxhinier"
+        "Mjek familjeje në qendër të Elbasanit",
+        "Mësues anglishteje në një qytet të vogël",
+        "Inxhinier ndërtimi pranë Elbasanit"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Ai thotë: 'I work as a dentist'."
     },
     {
@@ -731,10 +531,10 @@
       "promptSq": "Dëgjo dhe gjej cila ditë është sot:",
       "audioTextEn": "Today is Wednesday, and tomorrow we have our English class at five o'clock.",
       "options": [
-        "E martë",
+        "E martë, ndërsa nesër në orën pesë ka kurs",
         "E mërkurë",
-        "E enjte",
-        "E premte"
+        "E enjte, dita e kursit të anglishtes në pesë",
+        "E premte në mëngjes para orës së kursit"
       ],
       "correctIndex": 1,
       "explanationSq": "'Today is Wednesday' = sot është e mërkurë."
@@ -745,10 +545,10 @@
       "promptSq": "Dëgjo dhe zgjidh çfarë harroi Ana në shtëpi:",
       "audioTextEn": "Oh no, I have my phone and my wallet, but I forgot my house keys on the table!",
       "options": [
-        "Telefonin",
-        "Portofolin",
+        "Telefonin dhe portofolin mbi tavolinë",
+        "Portofolin e zi në shtëpi",
         "Çelësat e shtëpisë",
-        "Çantën"
+        "Çantën e punës pranë derës kryesore"
       ],
       "correctIndex": 2,
       "explanationSq": "Ajo harroi 'my house keys on the table'."
@@ -759,12 +559,12 @@
       "promptSq": "Dëgjo dhe trego sa fëmijë ka familja:",
       "audioTextEn": "We have three children: two daughters and one son.",
       "options": [
-        "Dy fëmijë",
-        "Tre fëmijë",
-        "Katër fëmijë",
-        "Një fëmijë"
+        "Dy fëmijë: një vajzë dhe një djalë",
+        "Katër fëmijë: dy vajza dhe dy djem",
+        "Një djalë i vetëm dhe dy kushërira",
+        "Tre fëmijë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Three children: two daughters and one son'."
     },
     {
@@ -773,12 +573,12 @@
       "promptSq": "Dëgjo dhe zgjidh çfarë do të bëjë Arditi në fundjavë:",
       "audioTextEn": "This weekend I am going to visit my uncle in Korçë and take lots of photos.",
       "options": [
-        "Do të punojë në zyrë",
         "Do të vizitojë xhaxhain në Korçë",
-        "Do të qëndrojë në shtëpi",
-        "Do të udhëtojë me avion"
+        "Do të punojë në zyrë gjithë fundjavën në Korçë",
+        "Do të qëndrojë në shtëpi duke parë foto të vjetra",
+        "Do të presë xhaxhain nga Korça në shtëpinë e tij"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Visit my uncle in Korçë'."
     },
     {
@@ -787,10 +587,10 @@
       "promptSq": "Dëgjo dhe trego si është moti jashtë:",
       "audioTextEn": "Put on your warm coat! It is very cold and windy outside today.",
       "options": [
-        "Nxehtë dhe me diell",
+        "Nxehtë dhe me diell, pa nevojë për pallto",
         "Ftohtë dhe me erë",
-        "Me shi të ngrohtë",
-        "I qetë dhe i kthjellët"
+        "Me shi të ngrohtë dhe pa erë fare jashtë",
+        "I qetë dhe i kthjellët si ditë pranvere"
       ],
       "correctIndex": 1,
       "explanationSq": "'Very cold and windy outside'."
@@ -801,13 +601,223 @@
       "promptSq": "Dëgjo dhe gjej në çfarë kati është dhoma:",
       "audioTextEn": "Your hotel room is number 204 on the second floor, right next to the elevator.",
       "options": [
-        "Në katin e parë",
+        "Në katin e parë, larg nga ashensori",
+        "Në katin e katërt në dhomën 204",
         "Në katin e dytë",
-        "Në katin e katërt",
-        "Në katin përdhes"
+        "Në katin përdhes pranë recepsionit"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'On the second floor' = në katin e dytë."
+    },
+    {
+      "id": "ex-a1-r1",
+      "skill": "reading",
+      "passageId": "a1-p1",
+      "promptSq": "Ku punon Era gjatë javës?",
+      "options": [
+        "Në një klinikë pranë liqenit",
+        "Në furrën e bukës në rrugën kryesore",
+        "Në bibliotekën historike të qytetit",
+        "Në shtëpinë e gjyshërve të saj"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Teksti thotë: 'I work at a small clinic near the lake'."
+    },
+    {
+      "id": "ex-a1-r2",
+      "skill": "reading",
+      "passageId": "a1-p1",
+      "promptSq": "Çfarë bën Era të shtunave me alarmin?",
+      "options": [
+        "E vendos në orën shtatë si ditët e punës",
+        "Nuk e vendos kurrë alarmin",
+        "E vendos pesëmbëdhjetë minuta më vonë",
+        "I kërkon Besit ta zgjojë herët"
       ],
       "correctIndex": 1,
-      "explanationSq": "'On the second floor' = në katin e dytë."
+      "explanationSq": "Në tekst thuhet: 'On Saturdays, however, I never set an alarm'."
+    },
+    {
+      "id": "ex-a1-r3",
+      "skill": "reading",
+      "passageId": "a1-p1",
+      "promptSq": "Çfarë bën Besi të shtunën pasdite?",
+      "options": [
+        "Gatuan darkë te gjyshërit në klinikë",
+        "Përgatit kafe të freskët te furra e bukës",
+        "Shkon në bibliotekë për libra historie",
+        "Sheh një film të vjetër në kinema"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Besi goes to the library to read history books'."
+    },
+    {
+      "id": "ex-a1-r4",
+      "skill": "reading",
+      "passageId": "a1-p1",
+      "promptSq": "Sa minuta ecën Era për në punë?",
+      "options": [
+        "Rreth njëzet e katër minuta çdo ditë",
+        "Shtatë minuta deri te liqeni",
+        "Tridhjetë minuta kur bie shi",
+        "Pesëmbëdhjetë minuta"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'walk for fifteen minutes'."
+    },
+    {
+      "id": "ex-a1-r5",
+      "skill": "reading",
+      "passageId": "a1-p1",
+      "promptSq": "Pse qëndruan në shtëpi dje?",
+      "options": [
+        "Sepse ra shi gjatë gjithë ditës",
+        "Sepse furra e bukës ishte e mbyllur",
+        "Sepse kishin shumë punë në klinikë",
+        "Sepse biblioteka nuk kishte libra të rinj"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Yesterday it rained all day, so we stayed home'."
+    },
+    {
+      "id": "ex-a1-r6",
+      "skill": "reading",
+      "passageId": "a1-p2",
+      "promptSq": "Në cilin kat ndodhet apartamenti i Dritanit?",
+      "options": [
+        "Në katin përdhes pranë kopshtit të zonjës Liri",
+        "Në katin e dytë",
+        "Në katin e tretë mbi stacionin e autobusit",
+        "Në katin e katërt pranë zyrës së tij"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'It is on the second floor'."
+    },
+    {
+      "id": "ex-a1-r7",
+      "skill": "reading",
+      "passageId": "a1-p2",
+      "promptSq": "Çfarë i sjell shpesh fqinja zonja Liri?",
+      "options": [
+        "Çaj të zi të ngrohtë çdo mëngjes",
+        "Makarona të gatuara për mbrëmjen e së martës",
+        "Mollë të freskëta nga kopshti",
+        "Lule të bardha nga parku i qytetit"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'often brings me fresh apples from her garden'."
+    },
+    {
+      "id": "ex-a1-r8",
+      "skill": "reading",
+      "passageId": "a1-p2",
+      "promptSq": "Kur e vizitojnë Dritanin dy kushërinjtë e tij?",
+      "options": [
+        "Çdo mëngjes para se të shkojë në zyrë",
+        "Vetëm në fundjavë pranë parkut",
+        "Muajin e kaluar kur u shpërngul",
+        "Të martave në mbrëmje"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'On Tuesday evenings my two cousins visit me'."
+    },
+    {
+      "id": "ex-a1-r9",
+      "skill": "reading",
+      "passageId": "a1-p2",
+      "promptSq": "Çfarë pi Dritani në mëngjes pranë ballkonit?",
+      "options": [
+        "Çaj të zi",
+        "Kafe të zezë të fortë me qumësht",
+        "Lëng të freskët molle nga kopshti",
+        "Ujë të ftohtë para se të dalë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'while I drink black tea'."
+    },
+    {
+      "id": "ex-a1-r10",
+      "skill": "reading",
+      "passageId": "a1-p2",
+      "promptSq": "Sa larg është stacioni i autobusit nga apartamenti?",
+      "options": [
+        "Dhjetë minuta në këmbë përtej parkut",
+        "Vetëm tre minuta larg",
+        "Pesëmbëdhjetë minuta nga qendra e Korçës",
+        "Një minutë nga dera e zyrës"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'The bus stop is only three minutes away'."
+    },
+    {
+      "id": "ex-a1-r11",
+      "skill": "reading",
+      "passageId": "a1-p3",
+      "promptSq": "Sa paguan Sara dhe Joni për biletat vajtje-ardhje?",
+      "options": [
+        "Nëntë euro e gjysmë për të dyja",
+        "Gjashtëmbëdhjetë euro te kafeneja",
+        "Tetë euro",
+        "Katër euro vetëm për vajtje"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'bought two round-trip tickets for eight euros'."
+    },
+    {
+      "id": "ex-a1-r12",
+      "skill": "reading",
+      "passageId": "a1-p3",
+      "promptSq": "Pse nuk qëndruan në plazh në Durrës?",
+      "options": [
+        "Sepse treni u vonua shumë në stacion",
+        "Sepse ata humbën biletat e kthimit",
+        "Sepse kafeneja përballë sheshit ishte plot",
+        "Sepse plazhi ishte i lagur dhe me erë"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Because the beach was wet and windy'."
+    },
+    {
+      "id": "ex-a1-r13",
+      "skill": "reading",
+      "passageId": "a1-p3",
+      "promptSq": "Ku ndodhej kafeneja e ngrohtë ku shkuan?",
+      "options": [
+        "Përballë sheshit të vjetër",
+        "Brenda stacionit kryesor të trenit",
+        "Drejt e mbi rërën e plazhit",
+        "Pranë urës së re të qytetit"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'opposite the old square'."
+    },
+    {
+      "id": "ex-a1-r14",
+      "skill": "reading",
+      "passageId": "a1-p3",
+      "promptSq": "Çfarë porositi çifti i miqve te kafeneja?",
+      "options": [
+        "Kafe të zezë, byrek të ngrohtë dhe ujë",
+        "Supë perimesh, bukë dhe lëng portokalli",
+        "Makarona me djathë dhe dy çajra limoni",
+        "Sanduiçe të ftohta dhe dy shishe ujë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'hot vegetable soup, warm bread, and two glasses of orange juice'."
+    },
+    {
+      "id": "ex-a1-r15",
+      "skill": "reading",
+      "passageId": "a1-p3",
+      "promptSq": "Në çfarë ore mbërritën në stacion të dielën?",
+      "options": [
+        "Në orën tetë e tridhjetë të mëngjesit",
+        "Në mesditë kur filloi shiu i fortë",
+        "Në orën nëntë e tridhjetë",
+        "Në mbrëmje para trenit të kthimit"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'arrived at the station at nine thirty'."
     }
   ],
   "writingTask": {
@@ -840,5 +850,25 @@
     "grammar": 5,
     "reading": 5,
     "listening": 5
-  }
+  },
+  "readingPassages": [
+    {
+      "id": "a1-p1",
+      "titleEn": "A Saturday Morning in Shkodër",
+      "titleSq": "Një mëngjes e shtunë në Shkodër",
+      "textEn": "Hello! My name is Era, and I am twenty-four years old. I work at a small clinic near the lake, so on weekdays I wake up at seven o'clock and walk for fifteen minutes. On Saturdays, however, I never set an alarm. I usually meet my brother Besi at a quiet bakery on Rruga Kolë Idromeno. We drink fresh coffee, eat warm burek, and plan our afternoon. In the afternoon, Besi goes to the library to read history books, while I visit our grandparents and cook dinner with them. Yesterday it rained all day, so we stayed home and watched an old film together."
+    },
+    {
+      "id": "a1-p2",
+      "titleEn": "Dritan's New Apartment",
+      "titleSq": "Apartamenti i ri i Dritanit",
+      "textEn": "My name is Dritan, and last month I moved into a bright apartment near the city park in Korçë. It is on the second floor and has a clean kitchen, one quiet bedroom, and a small sunny balcony. Every morning I open the balcony door and listen to the birds while I drink black tea. My neighbor, Mrs. Liri, lives next door and often brings me fresh apples from her garden. On Tuesday evenings my two cousins visit me, and we cook pasta together. The bus stop is only three minutes away, so getting to my office is very easy."
+    },
+    {
+      "id": "a1-p3",
+      "titleEn": "A Rainy Train Trip to Durrës",
+      "titleSq": "Një udhëtim me tren në Durrës me shi",
+      "textEn": "Last Sunday, Sara and her friend Jon wanted to spend the afternoon by the sea in Durrës. They arrived at the station at nine thirty and bought two round-trip tickets for eight euros. The train left on time, and both of them sat near a wide window. Halfway there, dark clouds covered the sky and heavy rain began to fall. Because the beach was wet and windy, they walked to a cozy café opposite the old square instead. They ordered hot vegetable soup, warm bread, and two glasses of orange juice, and talked happily until the evening train back home."
+    }
+  ]
 }

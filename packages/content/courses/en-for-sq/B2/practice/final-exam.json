@@ -8,21 +8,16 @@
   "durationMinutes": 25,
   "passingScore": 0.75,
   "xp": 110,
-  "readingPassage": {
-    "titleEn": "Why Quiet Pilot Programs Outperform Big Rewrites",
-    "titleSq": "Pse projektet pilot të qeta ia kalojnë rishkrimeve të bujshme",
-    "textEn": "Across fast-growing European tech teams, leaders frequently feel tempted to replace legacy software all at once. Yet seasoned engineering managers know that sweeping rewrites tend to underestimate hidden business rules built over years. Had one Bratislava bank tested its new billing engine with a single regional branch first, it might have caught a currency-rounding bug before thousands of customers noticed. Instead, the team rolled out the overhaul nationwide on a Monday morning, leaving support lines overwhelmed. By contrast, disciplined teams run side-by-side pilot cohorts for six weeks. By the time a broader launch begins next quarter, staff will already have documented edge cases, refined onboarding guides, and built confidence through real evidence rather than guesswork."
-  },
   "questions": [
     {
       "id": "ex-b2-v1",
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'underestimate' në paragrafin e parë?",
       "options": [
-        "Nënvlerësoj vështirësinë ose vëllimin e vërtetë",
-        "Ekzagjeroj koston",
-        "Anuloj projektin menjëherë",
-        "E rrezikshme"
+        "Nënvlerësoj vështirësinë ose vëllimin real",
+        "Ekzagjeroj koston dhe kohëzgjatjen e projektit",
+        "Anuloj lançimin menjëherë pas testimit pilot",
+        "Llogaris me përpikëri çdo rregull të fshehur"
       ],
       "correctIndex": 0,
       "explanationSq": "'Underestimate' = nënvlerësoj (e kundërta e 'overestimate')."
@@ -32,10 +27,10 @@
       "skill": "vocab",
       "promptSq": "Çfarë kuptimi ka miku i rremë 'pretend' në anglisht?",
       "options": [
-        "Pretendoj / kërkoj me forcë",
-        "Shtirem sikur (bëj sikur diçka është e vërtetë)",
-        "Mërzitem shpejt",
-        "Shpërblim financiar"
+        "Pretendoj dhe kërkoj me forcë një të drejtë",
+        "Shtirem sikur diçka është e vërtetë",
+        "Mërzitem shpejt nga procedurat e gjata",
+        "Mbështes një argument me prova të forta"
       ],
       "correctIndex": 1,
       "explanationSq": "'Pretend' = shtirem sikur (ndërsa 'pretendoj/pohoj' është 'claim')."
@@ -45,12 +40,12 @@
       "skill": "vocab",
       "promptSq": "Cila shprehje zëvendëson saktë 'make' te '___ a decision' dhe '___ research'?",
       "options": [
-        "make a decision / do research",
         "do a decision / make research",
         "make a decision / make research",
-        "expand"
+        "make a decision / do research",
+        "take a research / do a decision"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "Kolokacionet e fiksuara B2 janë 'make a decision', por 'do research'."
     },
     {
@@ -58,12 +53,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë tregon shprehja e maturisë ('hedging') 'tend to'?",
       "options": [
-        "Zbut përgjithësimin: 'kanë prirje të / zakonisht priren të...'",
-        "Shpreh ndalim absolut 100%.",
-        "Shpreh habitje në të shkuarën.",
-        "to ignore deadlines"
+        "Shpreh një detyrim ligjor absolut dhe të prerë",
+        "Shpreh habi të madhe për një ngjarje të shkuar",
+        "Ndalon rreptësisht çdo përjashtim nga rregulli",
+        "Zbut përgjithësimin: 'kanë prirje të...'"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Tend to' shmang pohimet absolute në gjuhën akademike dhe profesionale B2."
     },
     {
@@ -72,9 +67,9 @@
       "promptSq": "Zgjidh kushtoren e përzier (Mixed Conditional) me kuptim të saktë:",
       "options": [
         "If I had accepted that scholarship, I would be studying in Vienna now.",
-        "If I accepted that scholarship, I would have study in Vienna now.",
-        "If I had accepted that scholarship, I will study now.",
-        "Had the team tested it earlier, we avoid the outage."
+        "If I accepted that scholarship then, I would have study in Vienna now.",
+        "If I had accepted that scholarship, I will be studying in Vienna now.",
+        "If I would have accepted that scholarship, I would be in Vienna now."
       ],
       "correctIndex": 0,
       "explanationSq": "Shkak i shkuar ('had accepted') + pasojë e tashme ('would be studying now')."
@@ -84,10 +79,10 @@
       "skill": "grammar",
       "promptSq": "Cila fjali përdor saktë 'wish / if only' për keqardhje në të shkuarën?",
       "options": [
-        "I wish we backed up the folder yesterday.",
+        "I wish we backed up the whole folder yesterday morning.",
         "I wish we had backed up the folder yesterday.",
-        "I wish we would have backed up yesterday.",
-        "Seldom I have seen such clean documentation."
+        "I wish we would have backed up the folder yesterday.",
+        "I wish we have backed up the folder yesterday night."
       ],
       "correctIndex": 1,
       "explanationSq": "Keqardhja për të shkuarën pas 'wish / if only' merr Past Perfect ('had + V3')."
@@ -97,12 +92,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso me Future Perfect: 'By 6 p.m., the auditors ___ reviewing all files.'",
       "options": [
+        "will have been finish",
+        "will be finishing up",
         "will have finished",
-        "will be finish",
-        "are finished",
-        "By December, we will finish the migration."
+        "are going to finished"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "Me 'By + pikë kohore në të ardhmen' përdoret 'will have + V3'."
     },
     {
@@ -110,65 +105,13 @@
       "skill": "grammar",
       "promptSq": "Zgjidh klauzolën pjesore (Participle Clause) me kryefjalë të saktë:",
       "options": [
-        "Exhausted by the sprint, the team welcomed a quiet Friday.",
-        "Exhausted by the sprint, a quiet Friday was welcomed.",
-        "Exhausting by the sprint, the team rested.",
-        "She suggested me to postpone the launch."
+        "Exhausted by the sprint, a quiet Friday was welcomed by all.",
+        "Exhausting by the long sprint, the team rested on Friday.",
+        "Having exhausting the sprint, the team welcomed a Friday.",
+        "Exhausted by the sprint, the team welcomed a quiet Friday."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "Kryefjala e pjesës kryesore ('the team') duhet të përputhet me pjesoren pësore ('Exhausted')."
-    },
-    {
-      "id": "ex-b2-r1",
-      "skill": "reading",
-      "promptSq": "Çfarë gabimi bëri banka në Bratislavë?",
-      "options": [
-        "Lansoi sistemin e ri në gjithë vendin pa e testuar më parë në një degë të vetme.",
-        "Pranoi vetëm pagesa me para në dorë.",
-        "Punoi me grupe pilot për gjashtë javë.",
-        "Mungesën e serverëve"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Teksti shpjegon se banka e lëshoi ndryshimin në gjithë vendin dhe kapi vonesa në linjat e suportit."
-    },
-    {
-      "id": "ex-b2-r2",
-      "skill": "reading",
-      "promptSq": "Çfarë bën forma 'Had one Bratislava bank tested...' në tekst?",
-      "options": [
-        "Është kushtore e tretë me përmbysje (nënkupton 'If one bank had tested...').",
-        "Është pyetje e thjeshtë në të tashmen.",
-        "Është gabim drejtshkrimor.",
-        "Një gabim në rrumbullakimin e monedhës"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Heqja e 'if' dhe vendosja e 'Had' në krye krijon kushtore formale të tretë."
-    },
-    {
-      "id": "ex-b2-r3",
-      "skill": "reading",
-      "promptSq": "Sa kohë zgjasin zakonisht grupet pilot paralele të ekipeve të disiplinuara?",
-      "options": [
-        "Një ditë.",
-        "Gjashtë javë.",
-        "Dy vjet.",
-        "Për gjashtë javë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Teksti thotë: 'run side-by-side pilot cohorts for six weeks.'"
-    },
-    {
-      "id": "ex-b2-r4",
-      "skill": "reading",
-      "promptSq": "Çfarë do të kenë realizuar ekipet deri në fillim të lansimit të gjerë?",
-      "options": [
-        "Do të kenë dokumentuar rastet kufitare dhe përmirësuar udhëzuesit.",
-        "Do ta kenë anuluar softuerin.",
-        "Do të kenë larguar klientët.",
-        "Nuk dokumentojnë rastet e veçanta"
-      ],
-      "correctIndex": 0,
-      "explanationSq": "Fjalia e fundit me Future Perfect liston dokumentimin, udhëzuesit dhe besimin mbi prova reale."
     },
     {
       "id": "ex-b2-l1",
@@ -176,12 +119,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të kushtores së tretë:",
       "audioTextEn": "If we had checked the shipping address twice, the parcel wouldn't have returned.",
       "options": [
-        "Ne e kontrolluam dy herë adresën dhe pakoja mbërriti.",
-        "Po ta kishim kontrolluar dy herë adresën, pakoja s'do të ishte kthyer mbrapsht.",
-        "Pakoja do të niset nesër.",
-        "Puna nga shtëpia u ndalua"
+        "Po ta kishim kontrolluar dy herë, pakoja s'do kthehej.",
+        "Ne e kontrolluam dy herë adresën dhe pakoja mbërriti në kohë.",
+        "Pakoja u kthye mbrapsht edhe pse adresa ishte e saktë.",
+        "Do ta kontrollojmë dy herë adresën kur pakoja të niset nesër."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "3rd Conditional ('had checked ... wouldn't have returned') për pendesë në të shkuarën."
     },
     {
@@ -190,12 +133,12 @@
       "promptSq": "Dëgjo dhe trego çfarë rezultati pritet deri të premten:",
       "audioTextEn": "By Friday noon, our designers will have tested all three mobile prototypes.",
       "options": [
-        "Deri të premten në mesditë, dizajnerët do t'i kenë testuar të tre prototipet celulare.",
-        "Dizajnerët nisin punën të premten.",
-        "Prototipet u anuluan.",
-        "Për shkak të kostos së ulët"
+        "Dizajnerët do të nisin testimin e tre prototipeve të premten.",
+        "Deri të premten në mesditë do t'i kenë testuar prototipet.",
+        "Të tre prototipet celulare u anuluan para mesditës së premtes.",
+        "Vetëm njëri nga tre prototipet do të testohet deri të premten."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "Future Perfect ('will have tested') tregon veprim të përfunduar para së premtes."
     },
     {
@@ -204,12 +147,12 @@
       "promptSq": "Dëgjo reagimin diplomatik në takim:",
       "audioTextEn": "While the pricing tier is appealing, it tends to confuse first-time subscribers.",
       "options": [
-        "Ndonëse çmimi është tërheqës, ka prirje t'i ngatërrojë abonentët e rinj.",
-        "Çmimi është tepër i lartë për këdo.",
-        "Abonentët e rinj e kuptojnë menjëherë.",
-        "Të punësojë më shumë dizajnerë"
+        "Çmimi është tepër i lartë dhe i largon të gjithë abonentët.",
+        "Abonentët e rinj e kuptojnë menjëherë paketën e çmimeve.",
+        "Ndonëse çmimi tërheq, priret t'i ngatërrojë abonentët e rinj.",
+        "Paketa e çmimeve ka nevojë për më shumë abonentë biznesi."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "Kombinim B2 i 'while + concession' dhe 'tends to' (hedging)."
     },
     {
@@ -218,12 +161,12 @@
       "promptSq": "Dëgjo dhe trego ndryshimin mes 'used to' dhe 'be used to':",
       "audioTextEn": "When I moved to London, I wasn't used to commuting an hour underground.",
       "options": [
-        "Më parë udhëtoja me makinë private.",
-        "Kur u shpërngula në Londër, nuk isha mësuar ende të udhëtoja një orë me metro.",
-        "Nuk kam jetuar kurrë në Londër.",
-        "Të mërkurën pasdite"
+        "Kur shkova në Londër, isha mësuar plotësisht me udhëtimin në metro.",
+        "Dikur udhëtoja me metro në Londër, por tani marr makinën.",
+        "Nuk kam udhëtuar kurrë me metro në Londër sepse preferoj ecjen.",
+        "Kur u shpërngula në Londër, s'isha mësuar me metronë njëorëshe."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Wasn't used to + -ing' = nuk isha mësuar / ambientuar me..."
     },
     {
@@ -231,12 +174,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'mitigate' një rrezik?",
       "options": [
-        "E rris rrezikun",
-        "E zbus / e zvogëloj ndikimin e rrezikut",
-        "E injoroj",
-        "E transferoj te tjetri"
+        "E zbus / e zvogëloj ndikimin",
+        "E rris shkallën e rrezikut të projektit",
+        "E injoroj plotësisht paralajmërimin",
+        "E transferoj përgjegjësinë te klienti"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Mitigate' = zvogëloj ashpërsinë ose rrezikun."
     },
     {
@@ -244,10 +187,10 @@
       "skill": "vocab",
       "promptSq": "Zgjidh kuptimin e saktë të 'comprehensive':",
       "options": [
-        "I kuptueshëm lehtë (mik i rremë)",
+        "I kuptueshëm lehtësisht nga çdo lexues",
         "Gjithëpërfshirës / i plotë",
-        "I shkurtër",
-        "I ndërlikuar"
+        "I shkurtër dhe pa detaje teknike",
+        "I ndërlikuar dhe plot gabime logjike"
       ],
       "correctIndex": 1,
       "explanationSq": "'Comprehensive' = gjithëpërfshirës; 'i kuptueshëm' është 'comprehensible'."
@@ -257,12 +200,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'bottleneck' në një proces pune?",
       "options": [
-        "Një shishe e ngushtë",
-        "Një pikë bllokimi që ngadalëson krejt procesin",
-        "Një bonus financiar",
-        "Një zgjidhje e shpejtë"
+        "Një pajisje e thjeshtë për paketimin e mallrave",
+        "Një bonus financiar për mbylljen para afatit",
+        "Pikë bllokimi që ngadalëson procesin",
+        "Një zgjidhje e shpejtë për uljen e kostos"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Bottleneck' = ngushticë / pikë bllokuese në prodhim ose zhvillim."
     },
     {
@@ -270,12 +213,12 @@
       "skill": "vocab",
       "promptSq": "Cila fjalë do të thotë 'i zbatueshëm praktikisht'?",
       "options": [
-        "feasible",
         "fragile",
         "arbitrary",
-        "redundant"
+        "redundant",
+        "feasible"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Feasible' = i realizueshëm, i mundshëm në praktikë."
     },
     {
@@ -283,12 +226,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'accountable'?",
       "options": [
-        "I aftë në kontabilitet",
         "Përgjegjës / llogaridhënës",
-        "I pavarur",
-        "I pasigurt"
+        "I specializuar në kontabilitetin bankar",
+        "I pavarur nga çdo strukturë drejtuese",
+        "I pasigurt në vendimmarrjen ditore"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Accountable' = mban përgjegjësi për vendimet e veta."
     },
     {
@@ -309,12 +252,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'streamline' një proces?",
       "options": [
-        "E bëj më të ndërlikuar",
+        "E bëj procesin më të ndërlikuar me hapa shtesë",
+        "E ndaloj shërbimin përkohësisht për auditim",
         "E thjeshtoj dhe e bëj më efikas",
-        "E ndaloj përkohësisht",
-        "E dyfishoj stafin"
+        "E dyfishoj stafin në departamentin e shitjes"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Streamline' = heq hapat e panevojshëm për efikasitet."
     },
     {
@@ -322,12 +265,12 @@
       "skill": "vocab",
       "promptSq": "Cili folje-frazë do të thotë 'kompensoj për diçka'?",
       "options": [
-        "make up for",
         "look down on",
         "put up with",
-        "fall behind"
+        "fall behind with",
+        "make up for"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Make up for' = kompensoj një humbje ose mungesë."
     },
     {
@@ -335,12 +278,12 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'ambiguous'?",
       "options": [
-        "Kristal i qartë",
         "Me kuptim të dyzuar / të paqartë",
-        "Shumë ambicioz",
-        "I saktë"
+        "Kristal i qartë dhe pa asnjë dyshim",
+        "Shumë ambicioz në objektivat afatgjatë",
+        "I saktë dhe i verifikuar me të dhëna"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Ambiguous' = i paqartë, që mund të interpretohet në mënyra të ndryshme."
     },
     {
@@ -348,10 +291,10 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'resilient'?",
       "options": [
-        "Që dorëzohet shpejt",
+        "Që dorëzohet shpejt përballë vështirësive",
         "Që rimëkëmbet shpejt pas vështirësive",
-        "Që ankohet vazhdimisht",
-        "Që kushton shtrenjtë"
+        "Që ankohet vazhdimisht për ndryshimet",
+        "Që kushton shtrenjtë gjatë mirëmbajtjes"
       ],
       "correctIndex": 1,
       "explanationSq": "'Resilient' = elastik, i qëndrueshëm ndaj goditjeve."
@@ -362,11 +305,11 @@
       "promptSq": "Zgjidh fjalën e saktë për 'parakusht':",
       "options": [
         "outcome",
-        "prerequisite",
         "aftermath",
+        "prerequisite",
         "assumption"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Prerequisite' = kusht paraprak i domosdoshëm."
     },
     {
@@ -374,12 +317,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë në Third Conditional:",
       "options": [
-        "If we would have checked the logs, we saw the bug.",
         "If we had checked the logs, we would have caught the bug.",
-        "If we checked the logs, we would have caught the bug.",
-        "If we had checked the logs, we would catch the bug."
+        "If we would have checked the server logs, we saw the bug.",
+        "If we checked all the server logs, we would have caught it.",
+        "If we had checked the server logs, we would catch the bug."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Third Conditional: 'If + Past Perfect, ... would have + Past Participle'."
     },
     {
@@ -387,10 +330,10 @@
       "skill": "grammar",
       "promptSq": "Plotëso me formën e saktë: 'I'd rather you ___ the client before noon.'",
       "options": [
-        "call",
+        "would call",
         "called",
         "to call",
-        "calling"
+        "are calling"
       ],
       "correctIndex": 1,
       "explanationSq": "Kur kryefjala ndryshon pas 'would rather' ('I'd rather you...'), përdoret Past Simple ('called')."
@@ -401,11 +344,11 @@
       "promptSq": "Zgjidh fjalinë e saktë me 'despite / in spite of':",
       "options": [
         "In spite of he was tired, he finished the draft.",
+        "Despite of being very tired, he finished the draft.",
         "Despite being tired, he finished the draft.",
-        "Despite of being tired, he finished the draft.",
-        "Even despite he was tired, he finished."
+        "Even despite he felt tired, he finished the draft."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Despite' merr emër ose gerund (-ing) dhe asnjëherë 'of'."
     },
     {
@@ -413,12 +356,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë e saktë pasive me folje modale:",
       "options": [
-        "The contract must sign today.",
-        "The contract must be signed today.",
-        "The contract must to be signed today.",
-        "The contract must being signed today."
+        "The contract must sign before noon today.",
+        "The contract must to be signed by noon today.",
+        "The contract must being signed before noon today.",
+        "The contract must be signed today."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Pasiva me modal: 'modal + be + Past Participle'."
     },
     {
@@ -426,12 +369,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'Hardly ___ the office when the power went out.'",
       "options": [
-        "I had left",
         "had I left",
-        "did I left",
-        "I left"
+        "I had left",
+        "did I have left",
+        "I was leaving"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Ndajfolja kufizuese 'Hardly' në fillim të fjalisë kërkon përmbysje: 'Hardly had I left...'."
     },
     {
@@ -441,8 +384,8 @@
       "options": [
         "informing",
         "to inform",
-        "inform",
-        "informed"
+        "for informing",
+        "having inform"
       ],
       "correctIndex": 1,
       "explanationSq": "'Regret to inform/say' përdoret për lajme të këqija që po i jep tani."
@@ -452,12 +395,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'She's had her laptop ___ at the service center.'",
       "options": [
-        "repair",
-        "repaired",
+        "to repair",
         "repairing",
-        "to repair"
+        "repaired",
+        "been repair"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "Struktura shkakore 'have something done': 'had her laptop repaired'."
     },
     {
@@ -466,11 +409,11 @@
       "promptSq": "Zgjidh përemrin lidhor të saktë: 'The report, ___ was published today, sparked debate.'",
       "options": [
         "that",
-        "which",
-        "what",
-        "whom"
+        "whose",
+        "whereby",
+        "which"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Në fjalitë lidhore jo-kufizuese (me presje) përdoret 'which', jo 'that'."
     },
     {
@@ -478,12 +421,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'No matter ___ hard we try, legacy code takes time.'",
       "options": [
-        "what",
         "how",
+        "whatever",
         "which",
-        "why"
+        "whichever"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Para mbiemrit/ndajfoljes ('hard') përdoret 'No matter how'."
     },
     {
@@ -494,7 +437,7 @@
         "must have",
         "can't have",
         "shouldn't have",
-        "might not"
+        "might not have"
       ],
       "correctIndex": 1,
       "explanationSq": "Pamundësia logjike në të shkuarën shprehet me 'can't have + Past Participle'."
@@ -505,155 +448,12 @@
       "promptSq": "Plotëso: 'It is high time the team ___ the deployment checklist.'",
       "options": [
         "updates",
-        "updated",
         "will update",
-        "updating"
+        "updated",
+        "has updated"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'It is high time + subject + Past Simple' tregon urgjencë në të tashmen."
-    },
-    {
-      "id": "ex-b2-r5",
-      "skill": "reading",
-      "promptSq": "Çfarë priren të nënvlerësojnë rishkrimet e mëdha të softuerit?",
-      "options": [
-        "Dizajnin grafik",
-        "Rregullat e fshehta të biznesit të ndërtuara ndër vite",
-        "Koston e energjisë",
-        "Shpejtësinë e internetit"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'sweeping rewrites tend to underestimate hidden business rules built over years'."
-    },
-    {
-      "id": "ex-b2-r6",
-      "skill": "reading",
-      "promptSq": "Çfarë lloj institucioni ishte rasti në Bratislavë?",
-      "options": [
-        "Një spital",
-        "Një bankë",
-        "Një universitet",
-        "Një kompani ajrore"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'Had one Bratislava bank tested its new billing engine...'."
-    },
-    {
-      "id": "ex-b2-r7",
-      "skill": "reading",
-      "promptSq": "Si u bë lansimi i motorit të ri të faturimit në Bratislavë?",
-      "options": [
-        "Vetëm në një degë rajonale",
-        "Në shkallë kombëtare një mëngjes të hëne",
-        "Në fundjavë me testim",
-        "Me 10 klientë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'rolled out the overhaul nationwide on a Monday morning'."
-    },
-    {
-      "id": "ex-b2-r8",
-      "skill": "reading",
-      "promptSq": "Cili ishte efekti i menjëhershëm te shërbimi i klientit?",
-      "options": [
-        "U ulën thirrjet",
-        "Linjat e mbështetjes u mbingarkuan",
-        "Klientët nuk e vunë re",
-        "U mbyll dega"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'leaving support lines overwhelmed'."
-    },
-    {
-      "id": "ex-b2-r9",
-      "skill": "reading",
-      "promptSq": "Si punojnë ekipet e disiplinuara në kontrast me rastin e bankës?",
-      "options": [
-        "Ndërrojnë sistemin brenda natës",
-        "Kryejnë pilotime paralele ('side-by-side pilot cohorts')",
-        "Punësojnë konsulentë të jashtëm",
-        "Fshijnë bazën e vjetër"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'disciplined teams run side-by-side pilot cohorts for six weeks'."
-    },
-    {
-      "id": "ex-b2-r10",
-      "skill": "reading",
-      "promptSq": "Çfarë do të kenë dokumentuar ekipet para lansimit të gjerë tremujorin tjetër?",
-      "options": [
-        "Vetëm buxhetin",
-        "Rastet kufitare ('edge cases') dhe udhëzuesit e përdorimit",
-        "Kontratat e reja",
-        "Listën e pagave"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'staff will already have documented edge cases, refined onboarding guides'."
-    },
-    {
-      "id": "ex-b2-r11",
-      "skill": "reading",
-      "promptSq": "Mbi çfarë e ndërtojnë besimin ekipet e disiplinuara?",
-      "options": [
-        "Mbi supozimet ('guesswork')",
-        "Mbi prova reale ('real evidence')",
-        "Mbi premtime marketingu",
-        "Mbi presionin e afateve"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'built confidence through real evidence rather than guesswork'."
-    },
-    {
-      "id": "ex-b2-r12",
-      "skill": "reading",
-      "promptSq": "Cili ishte tundimi i shpeshtë i drejtuesve të teknologjisë?",
-      "options": [
-        "Të mos e preknin kodin fare",
-        "Të zëvendësonin softuerin e vjetër tërësisht menjëherë",
-        "Të shkurtonin ekipin",
-        "Të ulnin çmimet"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'tempted to replace legacy software all at once'."
-    },
-    {
-      "id": "ex-b2-r13",
-      "skill": "reading",
-      "promptSq": "Kur do të fillojë lansimi më i gjerë i ekipeve të disiplinuara?",
-      "options": [
-        "Të hënën tjetër",
-        "Tremujorin e ardhshëm ('next quarter')",
-        "Pas gjashtë muajsh",
-        "Vitin tjetër"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'By the time a broader launch begins next quarter'."
-    },
-    {
-      "id": "ex-b2-r14",
-      "skill": "reading",
-      "promptSq": "Çfarë do të kishte ndodhur po ta kishte testuar banka me një degë rajonale?",
-      "options": [
-        "Do të kishte humbur klientët",
-        "Mund ta kishte kapur gabimin para se ta vinin re mijëra klientë",
-        "Do të kishte vonuar punën me një vit",
-        "Nuk do të kishte ndryshuar asgjë"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "'it might have caught a currency-rounding bug before thousands of customers noticed'."
-    },
-    {
-      "id": "ex-b2-r15",
-      "skill": "reading",
-      "promptSq": "Cili është mesazhi kryesor i tekstit?",
-      "options": [
-        "Rishkrimet e menjëhershme janë më të lira",
-        "Pilotimet e kontrolluara dhe provat reale mundin ndryshimet e mëdha të nxituara",
-        "Bankat nuk duhet të përdorin softuer të ri",
-        "Gjashtë javë janë shumë pak për testim"
-      ],
-      "correctIndex": 1,
-      "explanationSq": "Titulli dhe teksti argumentojnë se pilotimet e qeta janë më të suksesshme se rishkrimet e mëdha."
     },
     {
       "id": "ex-b2-l5",
@@ -661,12 +461,12 @@
       "promptSq": "Dëgjo dhe trego pse dështoi partneriteti fillestar:",
       "audioTextEn": "Both companies shared ambitious goals, yet neither side clarified ownership of customer support before signing.",
       "options": [
-        "Kishin objektiva të ndryshme",
-        "Asnjëra palë nuk qartësoi përgjegjësinë për mbështetjen e klientit",
-        "Buxheti ishte i pamjaftueshëm",
-        "Nuk u nënshkrua kontrata"
+        "Nuk qartësuan përgjegjësinë për mbështetjen e klientit",
+        "Kishin objektiva plotësisht të kundërta para nënshkrimit",
+        "Buxheti i përbashkët ishte i pamjaftueshëm për kontratën",
+        "Kontrata u anulua para se palët të përcaktonin objektivat"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'neither side clarified ownership of customer support before signing'."
     },
     {
@@ -675,10 +475,10 @@
       "promptSq": "Dëgjo dhe gjej çfarë rekomandon raporti i energjisë:",
       "audioTextEn": "Rather than subsidizing peak-hour electricity indefinitely, municipalities should invest in smart meters that reward off-peak usage.",
       "options": [
-        "Rritjen e subvencioneve përgjithmonë",
-        "Matës inteligjentë që shpërblejnë konsumin jashtë orarit pik",
-        "Ndërprerjen e energjisë natën",
-        "Mbylljen e fabrikave"
+        "Rritjen e përhershme të subvencioneve për orarin pik",
+        "Matës inteligjentë që shpërblejnë konsumin jashtë pikut",
+        "Ndërprerjen e energjisë elektrike natën nëpër bashki",
+        "Rritjen e tarifave për konsumin e ulët gjatë natës"
       ],
       "correctIndex": 1,
       "explanationSq": "'invest in smart meters that reward off-peak usage'."
@@ -689,12 +489,12 @@
       "promptSq": "Dëgjo dhe trego cili ishte shkaku i vonesës në zinxhirin e furnizimit:",
       "audioTextEn": "Our factory output remained steady; the bottleneck occurred at customs due to incomplete origin certificates.",
       "options": [
-        "Prodhimi në fabrikë ra",
+        "Prodhimi në fabrikë ra ndjeshëm gjatë muajit të fundit",
+        "Mungesa e kamionëve dhe greva në portin kryesor",
         "Certifikatat e paplota të origjinës në doganë",
-        "Mungesa e kamionëve",
-        "Greva e portit"
+        "Vonesa në linjën e paketimit brenda vetë fabrikës"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'the bottleneck occurred at customs due to incomplete origin certificates'."
     },
     {
@@ -703,12 +503,12 @@
       "promptSq": "Dëgjo dhe gjej si reaguan përdoruesit ndaj ridizajnimit:",
       "audioTextEn": "Power users initially resisted the new sidebar, though once keyboard shortcuts were restored, satisfaction rebounded within two weeks.",
       "options": [
-        "E braktisën aplikacionin",
-        "Pas rikthimit të shkurtoreve të tastierës, kënaqësia u rikthye brenda dy javësh",
-        "Kërkuan versionin e vjetër përgjithmonë",
-        "Nuk e vunë re fare"
+        "Përdoruesit e avancuar e braktisën aplikacionin përgjithmonë",
+        "Përdoruesit e pëlqyen menjëherë shiritin e ri pa ankesa",
+        "Ekipi hoqi shiritin e ri pasi shkurtoret nuk funksiononin",
+        "Pas rikthimit të shkurtoreve, kënaqësia u kthye në dy javë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'once keyboard shortcuts were restored, satisfaction rebounded within two weeks'."
     },
     {
@@ -717,12 +517,12 @@
       "promptSq": "Dëgjo dhe trego çfarë mësoi skuadra pas incidentit:",
       "audioTextEn": "Had we set up automated rollback alerts, the checkout outage would have lasted minutes instead of four hours.",
       "options": [
-        "Të heqin sistemin e pagesave",
-        "Sinjalizimet automatike për rikthim do ta kishin shkurtuar ndërprerjen në minuta",
-        "Duhen më shumë serverë fizikë",
-        "Nuk mund të parandalohej"
+        "Sinjalizimet automatike do ta shkurtonin ndërprerjen në minuta",
+        "Heqja e sistemit të pagesave do të shmangte çdo ndërprerje",
+        "Ndërprerja zgjati vetëm katër minuta falë sinjalizimeve",
+        "Duhen katër serverë të rinj për të parandaluar incidentet"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'automated rollback alerts' do ta kishin shkurtuar ndërprerjen."
     },
     {
@@ -731,10 +531,10 @@
       "promptSq": "Dëgjo dhe gjej çfarë e dallon mentorin e mirë sipas intervistës:",
       "audioTextEn": "A great mentor doesn't hand you ready-made answers; instead, they ask sharper questions so you spot blind spots yourself.",
       "options": [
-        "Jep përgjigje të gatshme",
-        "Bën pyetje të mprehta që t'i shohësh vetë pikat e verbëra",
-        "Shkruan kodin në vendin tënd",
-        "Shmang kritikat"
+        "Jep përgjigje të gatshme që t'i zgjidhësh problemet shpejt",
+        "Bën pyetje të mprehta që t'i dallosh vetë pikat e verbëra",
+        "Shkruan vetë kodin kryesor ndërsa ti vëzhgon hapat",
+        "Shmang pyetjet e vështira për të mos krijuar stres"
       ],
       "correctIndex": 1,
       "explanationSq": "'they ask sharper questions so you spot blind spots yourself'."
@@ -745,12 +545,12 @@
       "promptSq": "Dëgjo dhe trego pse u zhvendos konferenca në format hibrid:",
       "audioTextEn": "Visa delays prevented a third of our speakers from traveling, prompting us to stream keynote panels live.",
       "options": [
-        "Kostoja e sallës",
-        "Vonesat e vizave për një të tretën e folësve",
-        "Mungesa e audiencës",
-        "Mot i keq"
+        "Kostoja e lartë e sallës detyroi kalimin tërësisht online",
+        "Mungesa e audiencës në sallë shtyu panelet kryesore",
+        "Vonesat e vizave penguan një të tretën e folësve",
+        "Të gjithë folësit mbërritën në kohë por panelet u transmetuan"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Visa delays prevented a third of our speakers from traveling'."
     },
     {
@@ -759,12 +559,12 @@
       "promptSq": "Dëgjo dhe gjej çfarë këshillohet për dokumentimin teknik:",
       "audioTextEn": "Document why a decision was made, not merely what the code does, because future teammates will forget the trade-offs.",
       "options": [
-        "Të shkruhet vetëm çfarë bën kodi",
-        "Të dokumentohet PSE u mor një vendim dhe kompromiset e tij",
-        "Të hiqen komentet",
-        "Të përdoren vetëm diagrame"
+        "Të dokumentohet vetëm çfarë bën kodi rresht pas rreshti",
+        "Të hiqen shënimet e gjata sepse kolegët i mbajnë mend",
+        "Të përdoren vetëm diagrame në vend të dokumentimit me tekst",
+        "Të dokumentohet pse u mor vendimi dhe kompromiset e tij"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Document why a decision was made... forget the trade-offs'."
     },
     {
@@ -773,12 +573,12 @@
       "promptSq": "Dëgjo dhe trego cila është dobësia e sondazheve të shpejta:",
       "audioTextEn": "Self-reported surveys often overstate good intentions, whereas observing actual checkout behavior reveals real friction.",
       "options": [
-        "Janë tepër të shtrenjta",
         "Mbivlerësojnë qëllimet e mira në vend të sjelljes reale",
-        "Kanë shumë pyetje",
-        "Nuk kanë mjaftueshëm përgjigje"
+        "Janë tepër të shtrenjta dhe kërkojnë shumë pyetje teknike",
+        "Tregojnë fërkimin real të pagesës më mirë se vëzhgimi",
+        "Nuk mbledhin mjaftueshëm përgjigje nga klientët e rinj"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Self-reported surveys often overstate good intentions'."
     },
     {
@@ -787,10 +587,10 @@
       "promptSq": "Dëgjo dhe gjej kur do të vlerësohet faza pilot:",
       "audioTextEn": "We will review conversion metrics after thirty days and decide whether to expand to three additional cities.",
       "options": [
-        "Pas 7 ditësh",
+        "Pas shtatë ditësh para zgjerimit në tre qytete",
         "Pas 30 ditësh",
-        "Pas 6 muajsh",
-        "Menjëherë nesër"
+        "Pas gjashtë muajsh pasi të hapen qytetet e reja",
+        "Menjëherë pas tre ditësh testim fillestar"
       ],
       "correctIndex": 1,
       "explanationSq": "'review conversion metrics after thirty days'."
@@ -801,13 +601,223 @@
       "promptSq": "Dëgjo dhe trego çfarë e bën një takim të panevojshëm:",
       "audioTextEn": "If an update requires no live debate or decision, it belongs in a concise written brief rather than a forty-minute call.",
       "options": [
-        "Kur zgjat 15 minuta",
+        "Kur zgjat mbi pesëmbëdhjetë minuta me tre persona",
+        "Kur kërkon një vendim të menjëhershëm nga gjithë ekipi",
         "Kur nuk kërkon debat ose vendim në kohë reale",
-        "Kur ka më shumë se 3 persona",
-        "Kur mbahet në mëngjes"
+        "Kur përmbledhja me shkrim zgjat më shumë se 40 minuta"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'requires no live debate or decision, it belongs in a concise written brief'."
+    },
+    {
+      "id": "ex-b2-r1",
+      "skill": "reading",
+      "passageId": "b2-p1",
+      "promptSq": "Çfarë rrezikojnë të nënvlerësojnë rishkrimet e menjëhershme?",
+      "options": [
+        "Rregullat e imëta të biznesit në kodin e vjetër",
+        "Koston e sllajdeve të prezantimit për drejtuesit e rinj të kompanisë",
+        "Shpejtësinë e ulët të procesorëve në degët rajonale të bankës",
+        "Nevojën për njoftime publicitare tremujore në shtypin kombëtar"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'underestimate dozens of subtle business rules quietly woven into older code over years'."
+    },
+    {
+      "id": "ex-b2-r2",
+      "skill": "reading",
+      "passageId": "b2-p1",
+      "promptSq": "Pse insistuan drejtuesit e bankës në Bratislavë për kalim kombëtar të hënën?",
+      "options": [
+        "Sepse sistemi i vjetër bankar u fik plotësisht gjatë natës së dielës",
+        "Për t'u përputhur me njoftimin publicitar tremujor",
+        "Sepse dega rajonale kishte konfirmuar zero gabime rrumbullakimi",
+        "Sepse linjat e mbështetjes telefonike ishin bosh katër ditë rresht"
       ],
       "correctIndex": 1,
-      "explanationSq": "'requires no live debate or decision, it belongs in a concise written brief'."
+      "explanationSq": "'to match a quarterly publicity announcement'."
+    },
+    {
+      "id": "ex-b2-r3",
+      "skill": "reading",
+      "passageId": "b2-p1",
+      "promptSq": "Kë përfshijnë ekipet e disiplinuara në grupin pilot?",
+      "options": [
+        "Vetëm zhvilluesit më entuziastë që shkruan kodin e sistemit të ri",
+        "Klientët e pakënaqur që kishin marrë faturime të dyfishta më parë",
+        "Nëpunës të vijës së parë dhe analistë skeptikë",
+        "Ekipet e marketingut që përgatisin njoftimet tremujore në shtyp"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'includes frontline clerks and skeptical analysts rather than only enthusiastic developers'."
+    },
+    {
+      "id": "ex-b2-r4",
+      "skill": "reading",
+      "passageId": "b2-p1",
+      "promptSq": "Si funksionon periudha paralele gjashtë deri tetë javore?",
+      "options": [
+        "Sistemi i vjetër fiket plotësisht derisa stafi dokumenton rastet kufitare",
+        "Stafi shënon çdo mospërputhje me dorë pa kontrolle të automatizuara",
+        "Lansimi shtyhet për dy vjet derisa ulen ndjeshëm kostot e serverëve",
+        "Të dy sistemet përpunojnë transaksione reale dhe krahasohen"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'both the legacy service and the replacement process identical real transactions... automated checks highlight every mismatch'."
+    },
+    {
+      "id": "ex-b2-r5",
+      "skill": "reading",
+      "passageId": "b2-p1",
+      "promptSq": "Çfarë arrijnë zakonisht lançimet graduale sipas autorit?",
+      "options": [
+        "Besueshmëri të pandërprerë pa bujë mediatike",
+        "Tituj dramatikë në media por ulje besueshmërie",
+        "Kursim të menjëhershëm pa udhëzues të brendshëm",
+        "Shmangien e plotë të rregullave ligjore të vjetra"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'rarely generate dramatic launch headlines, yet their customers experience uninterrupted reliability'."
+    },
+    {
+      "id": "ex-b2-r6",
+      "skill": "reading",
+      "passageId": "b2-p2",
+      "promptSq": "Cilin paradoks zbuluan studimet mbi zyrat e hapura?",
+      "options": [
+        "Bashkëpunimi ballë për ballë u dyfishua brenda dymbëdhjetë muajve",
+        "Bashkëpunimi ballë për ballë ra mbi gjysmën",
+        "Kostot e ndërtimit u rritën ndjeshëm pas heqjes së mureve ndarëse",
+        "Kërkesat për punë nga shtëpia u zhdukën krejtësisht në verë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'face-to-face collaboration actually fell by more than half as employees slipped on noise-canceling headphones'."
+    },
+    {
+      "id": "ex-b2-r7",
+      "skill": "reading",
+      "passageId": "b2-p2",
+      "promptSq": "Çfarë rregulli zbatohet në zonat e qeta të tipit bibliotekë?",
+      "options": [
+        "Lejohen vetëm thirrje të shkurtra klientësh nën tridhjetë minuta me kufje",
+        "Vendosen ngjitur me kuzhinat dhe ashensorët ku ka biseda të lira",
+        "Ndalim telefonatash pas paneleve thithëse të zërit",
+        "Rezervohen ekskluzivisht për ekipet e shitjeve dhe dizajnit grafik"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'quiet library zones enforce strict phone-free norms behind sound-absorbing timber panels'."
+    },
+    {
+      "id": "ex-b2-r8",
+      "skill": "reading",
+      "passageId": "b2-p2",
+      "promptSq": "Pse nuk mjafton vetëm planimetria fizike për zhurmën?",
+      "options": [
+        "Sepse panelet prej druri nuk ndikojnë fare në lodhjen mendore pasdite",
+        "Sepse kabinat e vogla të thirrjeve nuk kanë ajrosje të mjaftueshme",
+        "Sepse audituesit financiarë refuzojnë të lënë korridoret e mbyllura",
+        "Sepse duhen edhe rregulla të përbashkëta sjelljeje"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'physical layout alone cannot solve noise conflicts unless teams agree on shared etiquette'."
+    },
+    {
+      "id": "ex-b2-r9",
+      "skill": "reading",
+      "passageId": "b2-p2",
+      "promptSq": "Çfarë ndryshimi vunë re kompanitë pas zonimit akustik?",
+      "options": [
+        "Rënie e lodhjes pasdite dhe më pak ikje nga zhurma",
+        "Rritje të bisedave spontane me zë të lartë pranë tavolinave të auditimit",
+        "Eliminimin e plotë të bisedave me shkrim në kanalet e ekipit",
+        "Zvogëlimin e sallave të takimeve dhe kuzhinave të përbashkëta"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'measurable drop in afternoon mental fatigue and fewer requests to work from home solely to escape office distractions'."
+    },
+    {
+      "id": "ex-b2-r10",
+      "skill": "reading",
+      "passageId": "b2-p2",
+      "promptSq": "Si i sheh autori bashkëpunimin dhe përqendrimin?",
+      "options": [
+        "Si ideologji konkurruese që nuk bashkëjetojnë dot",
+        "Si nevoja plotësuese që kërkojnë hapësira të ndryshme",
+        "Si detyra që i takojnë vetëm ekipeve të inxhinierisë",
+        "Si problem që zgjidhet vetëm me kufje moderne"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'complementary needs rather than competing ideologies'."
+    },
+    {
+      "id": "ex-b2-r11",
+      "skill": "reading",
+      "passageId": "b2-p3",
+      "promptSq": "Cili është shkaku kryesor i stresit në rrjetet elektrike dimërore?",
+      "options": [
+        "Konsumi total vjetor gjatë muajve të ngrohtë të verës në Evropë",
+        "Mungesa e plotë e turbinave rezervë gjatë gjithë muajve të dimrit",
+        "Piku i sinkronizuar mes orës gjashtë dhe nëntë",
+        "Përdorimi i tepërt i lavatriçeve pas mesnate në lagjet urbane"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'synchronized daily spikes. Between six and nine each winter evening'."
+    },
+    {
+      "id": "ex-b2-r12",
+      "skill": "reading",
+      "passageId": "b2-p3",
+      "promptSq": "Çfarë efekti kishin tarifat fikse të subvencionuara?",
+      "options": [
+        "Nxitën familjet të ndiznin bojlerët dhe lavatriçet gjatë natës",
+        "Ulën ngarkesën dimërore me afro katërmbëdhjetë për qind në vit",
+        "Rritën besimin publik falë përmbledhjeve mujore me gjuhë të thjeshtë",
+        "Fshihnin koston e pikut dhe s'jepnin motivim"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'flat pricing concealed the true cost of peak demand and gave consumers zero incentive'."
+    },
+    {
+      "id": "ex-b2-r13",
+      "skill": "reading",
+      "passageId": "b2-p3",
+      "promptSq": "Çfarë i bëri rezultatet praktike më të mira se pritjet e skeptikëve?",
+      "options": [
+        "Automatizimi me priza inteligjente dhe kohëmatës",
+        "Prindërit ndiqnin grafikët e çmimeve çdo orë në aplikacionet celulare",
+        "Ndalimi i gatimit në orët e mbrëmjes në bashkitë austriake",
+        "Rritja e dyfishtë e faturave të ngrohjes gjatë ditëve të fundjavës"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'once simple automation entered the picture: basic smart plugs and built-in appliance timers'."
+    },
+    {
+      "id": "ex-b2-r14",
+      "skill": "reading",
+      "passageId": "b2-p3",
+      "promptSq": "Çfarë paralajmërojnë analistët për tarifat dinamike?",
+      "options": [
+        "Se duhen bërë të detyrueshme pa asnjë përjashtim për pensionistët",
+        "Se kërkojnë mbrojtje për pensionistët dhe faturë të qartë",
+        "Se ulin ndjeshëm rehatinë e ngrohjes në apartamentet e vjetra",
+        "Se funksionojnë vetëm në lagjet me shumë makina elektrike"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'only retain public trust when low-income pensioners receive clear opt-out protections and plain-language monthly summaries'."
+    },
+    {
+      "id": "ex-b2-r15",
+      "skill": "reading",
+      "passageId": "b2-p3",
+      "promptSq": "Sa u ul ngarkesa maksimale dimërore në lagjet pjesëmarrëse?",
+      "options": [
+        "Rreth dhjetë për qind brenda pesë muajve",
+        "Mbi tridhjetë për qind në të gjitha qytetet",
+        "Afro katërmbëdhjetë për qind",
+        "Mbeti pothuajse e pandryshuar nga viti i kaluar"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'trimmed peak winter loads by nearly fourteen percent'."
     }
   ],
   "writingTask": {
@@ -840,5 +850,25 @@
     "grammar": 5,
     "reading": 5,
     "listening": 5
-  }
+  },
+  "readingPassages": [
+    {
+      "id": "b2-p1",
+      "titleEn": "Why Quiet Pilot Programs Outperform Big Rewrites",
+      "titleSq": "Pse pilotimet e kontrolluara mundin rishkrimet e mëdha",
+      "textEn": "Across fast-growing European technology organizations, newly appointed leaders frequently feel tempted to replace aging legacy software all at once. On a slide deck, a clean-slate rewrite promises elegant architecture, faster onboarding, and the sudden disappearance of accumulated maintenance headaches. Yet seasoned engineering managers know that sweeping replacements almost always underestimate dozens of subtle business rules quietly woven into older code over years of legal updates and customer edge cases. Had one Bratislava retail bank tested its new billing engine with a single regional branch first, it might have caught a currency-rounding discrepancy before thousands of mortgage clients saw duplicate fee notices. Instead, senior executives insisted on a nationwide switchover on a Monday morning to match a quarterly publicity announcement, leaving telephone support queues overwhelmed for four consecutive days. By contrast, disciplined product teams run side-by-side pilot cohorts for six to eight weeks before retiring a proven system. During that overlap, both the legacy service and the replacement process identical real transactions behind the scenes while automated checks highlight every mismatch. Crucially, the pilot group includes frontline clerks and skeptical analysts rather than only enthusiastic developers, ensuring usability friction surfaces early. By the time a broader rollout begins the following quarter, staff have already documented rare exceptions, refined internal troubleshooting guides, and established rollback thresholds that trigger within minutes if latency spikes. Organizations that adopt incremental rollouts rarely generate dramatic launch headlines, yet their customers experience uninterrupted reliability. In complex software delivery, steady confidence built through verifiable evidence consistently outperforms ambitious guesswork. Moreover, incremental migrations alter how engineering teams discuss risk during weekly planning sessions. Instead of treating launch day as an all-or-nothing gamble where nobody dares voice doubt, developers feel comfortable pausing a rollout whenever error telemetry drifts even slightly outside expected bounds. Post-incident reviews from three European fintech firms confirm that teams practicing staged rollouts resolve anomalies nearly five times faster, largely because engineers know exactly which narrow change affected which cohort of users. While executive sponsors occasionally worry that running two systems in parallel adds short-term hosting expense, those modest infrastructure bills are tiny compared with the reputational fallout and emergency overtime triggered by a single botched nationwide cutover."
+    },
+    {
+      "id": "b2-p2",
+      "titleEn": "Rethinking Open-Plan Offices Through Acoustic Design",
+      "titleSq": "Rishikimi i zyrave të hapura përmes dizajnit akustik",
+      "textEn": "For nearly two decades, corporate real-estate planners promoted open-plan offices as a straightforward cure for departmental silos and sluggish communication. Removing interior partitions lowered construction expenses while encouraging spontaneous hallway exchanges between designers, engineers, and sales representatives. However, longitudinal workplace studies conducted across several Northern European firms gradually exposed an inconvenient paradox: once walls vanished, face-to-face collaboration actually fell by more than half as employees slipped on noise-canceling headphones and shifted brief questions into written chat threads. Constant background chatter, ringing video calls, and peripheral movement made deep analytical tasks significantly more exhausting, particularly for staff handling financial audits or technical writing. Rather than returning to isolated corridors of locked cubicles, forward-looking architects now favor activity-based zoning grounded in acoustic evidence. Under this layout, lively collaborative lounges sit near kitchens and elevators where conversational noise is expected, whereas quiet library zones enforce strict phone-free norms behind sound-absorbing timber panels and felt ceilings. Small ventilated booths allow workers to take thirty-minute client calls without broadcasting confidential details across twenty neighboring desks. Firms that piloted acoustic zoning noticed a measurable drop in afternoon mental fatigue and fewer requests to work from home solely to escape office distractions. Equally important, managers learned that physical layout alone cannot solve noise conflicts unless teams agree on shared etiquette—such as booking a booth before joining a video stand-up. Good workspace design recognizes that productive collaboration and uninterrupted concentration are complementary needs rather than competing ideologies. Architects also emphasize lighting and ventilation alongside acoustic baffling, noting that stagnant air and harsh overhead glare intensify irritability when a floor grows crowded. In several redesigned offices in Vienna and Ljubljana, sensors adjust fresh-air intake automatically whenever meeting rooms fill up, while warm task lamps let analysts control contrast at their own desks. Employee surveys collected twelve months after those renovations showed higher perceived fairness as well: junior staff no longer felt awkward asking senior directors to step into a booth for loud telephone calls because clear signage applied equally to every role. Ultimately, sustainable office acoustics depend on combining thoughtful materials with transparent, shared habits."
+    },
+    {
+      "id": "b2-p3",
+      "titleEn": "Smart Electricity Meters and Peak-Hour Habits",
+      "titleSq": "Matësit inteligjentë të energjisë dhe oraret pik",
+      "textEn": "Modern electricity grids face a stubborn engineering challenge that has less to do with annual energy totals than with synchronized daily spikes. Between six and nine each winter evening, millions of households turn on electric heaters, dishwashers, and ovens simultaneously, forcing utilities to fire up expensive backup turbines that sit idle for most of the year. Historically, municipalities responded by subsidizing flat retail tariffs so families would not feel sudden seasonal bills, yet flat pricing concealed the true cost of peak demand and gave consumers zero incentive to shift flexible chores. Over the past five years, regional utilities in Austria and Slovenia have rolled out smart meters paired with transparent time-of-use rates. Instead of penalizing essential evening cooking, the programs reward households that schedule laundry machines, water heaters, and electric vehicle chargers during low-demand overnight windows. Skeptics initially doubted that busy parents would monitor hourly charts, predicting that savings would remain negligible. Field evaluations revealed a different outcome once simple automation entered the picture: basic smart plugs and built-in appliance timers handled routine shifts automatically after a ten-minute setup. Participating neighborhoods trimmed peak winter loads by nearly fourteen percent while lowering average household bills without sacrificing indoor comfort. Utility analysts caution, however, that dynamic tariffs only retain public trust when low-income pensioners receive clear opt-out protections and plain-language monthly summaries. When transparency accompanies technology, everyday consumer habits become one of the cleanest and least costly stabilizers of a renewable grid. Beyond residential apartments, small commercial bakeries, cold-storage warehouses, and municipal water pumps have begun joining flexible-load tariffs with equally promising results. Because industrial refrigeration units can safely pre-cool storage chambers two hours before the evening rush and coast smoothly through peak pricing, businesses trim annual operating costs without altering delivery schedules or product quality. Grid operators report that aggregating hundreds of modest commercial adjustments behaves much like a virtual power plant that responds cleanly whenever wind or solar generation dips unexpectedly. As renewable shares climb across European networks, pairing transparent household pricing with automated commercial flexibility reduces the need to build costly fossil-fuel peaking stations that sit unused eleven months a year."
+    }
+  ]
 }
