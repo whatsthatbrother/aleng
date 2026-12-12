@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { Mp3Encoder } from "@breezystack/lamejs";
 import { createClient } from "@supabase/supabase-js";
 import {
   getAllDialogues,
@@ -11,6 +12,7 @@ import {
 
 const LEVELS: CefrLevel[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const TTS_BUCKET = "tts-audio";
+const CHUNK_SAMPLES = 1152;
 
 function parseArgs() {
   const args = process.argv.slice(2);
@@ -76,26 +78,47 @@ function collectTextsForLevel(level: CefrLevel): string[] {
   return Array.from(texts);
 }
 
-function pcmToWav(pcmBuffer: Buffer, sampleRate = 24000): Buffer {
-  const header = Buffer.alloc(44);
-  const dataSize = pcmBuffer.length;
-  header.write("RIFF", 0);
-  header.writeUInt32LE(36 + dataSize, 4);
-  header.write("WAVE", 8);
-  header.write("fmt ", 12);
-  header.writeUInt32LE(16, 16);
-  header.writeUInt16LE(1, 20);
-  header.writeUInt16LE(1, 22);
-  header.writeUInt32LE(sampleRate, 24);
-  header.writeUInt32LE((sampleRate * 2), 28);
-  header.writeUInt16LE(2, 32);
-  header.writeUInt16LE(16, 34);
-  header.write("data", 36);
-  header.writeUInt32LE(dataSize, 40);
-  return Buffer.concat([header, pcmBuffer]);
+function pcm16ToMp3(pcmBuffer: Buffer, sampleRate = 24000, kbps = 64): Uint8Array {
+  const sampleCount = Math.floor(pcmBuffer.length / 2);
+  const samples = new Int16Array(sampleCount);
+  for (let i = 0; i < sampleCount; i++) {
+    samples[i] = pcmBuffer.readInt16LE(i * 2);
+  }
+
+  const encoder = new Mp3Encoder(1, sampleRate, kbps);
+  const chunks: Uint8Array[] = [];
+  let totalLength = 0;
+
+  for (let offset = 0; offset < sampleCount; offset += CHUNK_SAMPLES) {
+    const slice = samples.subarray(offset, Math.min(offset + CHUNK_SAMPLES, sampleCount));
+    const encoded = encoder.encodeBuffer(slice);
+    if (encoded.length > 0) {
+      chunks.push(encoded);
+      totalLength += encoded.length;
+    }
+  }
+
+  const tail = encoder.flush();
+  if (tail.length > 0) {
+    chunks.push(tail);
+    totalLength += tail.length;
+  }
+
+  const out = new Uint8Array(totalLength);
+  let pos = 0;
+  for (const chunk of chunks) {
+    out.set(chunk, pos);
+    pos += chunk.length;
+  }
+  return out;
 }
 
-async function generateGeminiTts(text: string, accent: "US" | "UK", voice: "female" | "male", apiKey: string): Promise<Buffer> {
+async function generateGeminiTtsMp3(
+  text: string,
+  accent: "US" | "UK",
+  voice: "female" | "male",
+  apiKey: string
+): Promise<Uint8Array> {
   const voiceName =
     accent === "UK"
       ? voice === "female"
@@ -141,12 +164,13 @@ async function generateGeminiTts(text: string, accent: "US" | "UK", voice: "fema
   }
   const rawBuf = Buffer.from(inline.data, "base64");
   const mime = (inline.mimeType ?? "").toLowerCase();
-  if (mime.includes("wav") || mime.includes("mpeg") || mime.includes("mp3")) {
-    return rawBuf;
+  if (mime.includes("mpeg") || mime.includes("mp3")) {
+    return new Uint8Array(rawBuf);
   }
   const rateMatch = mime.match(/rate=(\d+)/);
   const sampleRate = rateMatch ? Number.parseInt(rateMatch[1]!, 10) || 24000 : 24000;
-  return pcmToWav(rawBuf, sampleRate);
+  const pcmBuf = mime.includes("wav") ? rawBuf.subarray(44) : rawBuf;
+  return pcm16ToMp3(pcmBuf, sampleRate, 64);
 }
 
 function loadEnvLocalIfPresent() {
@@ -168,15 +192,17 @@ function loadEnvLocalIfPresent() {
 async function main() {
   loadEnvLocalIfPresent();
   const { level, accent, voice, dryRun } = parseArgs();
+  const requested = level
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
   const targetLevels =
-    level === "ALL"
+    requested.includes("ALL")
       ? LEVELS
-      : LEVELS.includes(level as CefrLevel)
-        ? [level as CefrLevel]
-        : [];
+      : requested.filter((l): l is CefrLevel => LEVELS.includes(l as CefrLevel));
 
   if (targetLevels.length === 0) {
-    console.error(`Invalid --level "${level}". Use A1, A2, B1, B2, C1, C2, or ALL.`);
+    console.error(`Invalid --level "${level}". Use A1, A2, B1, B2, C1, C2, A1,A2, or ALL.`);
     process.exit(1);
   }
 
@@ -187,7 +213,7 @@ async function main() {
     }
   }
 
-  console.log(`Collected ${allTexts.size} unique audio strings for ${targetLevels.join(", ")} (${accent}/${voice}).`);
+  console.log(`Collected ${allTexts.size} unique audio strings for ${targetLevels.join(", ")} (${accent}/${voice}, format: audio/mpeg .mp3).`);
   if (dryRun) {
     console.log("Dry run complete.");
     return;
@@ -212,21 +238,24 @@ async function main() {
   for (const text of allTexts) {
     const cacheKey = `${accent}|${voice}|normal|${text.toLowerCase()}`;
     const hash = crypto.createHash("sha256").update(cacheKey).digest("hex");
-    const storagePath = `${accent}/${voice}/${hash}.wav`;
+    const folderPath = `${accent}/${voice}`;
+    const fileName = `${hash}.mp3`;
+    const storagePath = `${folderPath}/${fileName}`;
 
     const { data: existing } = await supabase.storage
       .from(TTS_BUCKET)
-      .list(`${accent}/${voice}`, { search: `${hash}.wav`, limit: 1 });
+      .list(folderPath, { search: fileName, limit: 1 });
 
-    if (existing && existing.some((f) => f.name === `${hash}.wav`)) {
+    if (existing && existing.some((f) => f.name === fileName)) {
       hits++;
       continue;
     }
 
     try {
-      const wav = await generateGeminiTts(text, accent, voice, apiKey);
-      const { error } = await supabase.storage.from(TTS_BUCKET).upload(storagePath, wav, {
-        contentType: "audio/wav",
+      const mp3Bytes = await generateGeminiTtsMp3(text, accent, voice, apiKey);
+      const { error } = await supabase.storage.from(TTS_BUCKET).upload(storagePath, mp3Bytes, {
+        contentType: "audio/mpeg",
+        cacheControl: "31536000",
         upsert: true,
       });
       if (error) throw error;

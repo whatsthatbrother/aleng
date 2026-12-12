@@ -135,7 +135,7 @@ function setBlobCache(key: string, url: string): void {
     if (oldest !== undefined) {
       const oldUrl = blobUrlCache.get(oldest);
       blobUrlCache.delete(oldest);
-      if (oldUrl) {
+      if (oldUrl && oldUrl.startsWith("blob:")) {
         try {
           URL.revokeObjectURL(oldUrl);
         } catch {
@@ -206,6 +206,16 @@ async function fetchAiAudioUrl(
       }
       if (!res.ok) return null;
 
+      const contentType = res.headers.get("content-type")?.toLowerCase() ?? "";
+      if (contentType.includes("application/json")) {
+        const data = (await res.json().catch(() => null)) as { url?: unknown } | null;
+        if (typeof data?.url === "string" && data.url.startsWith("http")) {
+          setBlobCache(key, data.url);
+          return data.url;
+        }
+        return null;
+      }
+
       const blob = await res.blob();
       if (blob.size === 0) return null;
 
@@ -215,7 +225,7 @@ async function fetchAiAudioUrl(
           await cache.put(
             cacheReqUrl,
             new Response(blob.slice(), {
-              headers: { "Content-Type": blob.type || "audio/wav" },
+              headers: { "Content-Type": blob.type || "audio/mpeg" },
             })
           );
         } catch {

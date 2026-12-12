@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 import { NextResponse } from "next/server";
 import { z } from "zod";
+import { pcm16ToMp3 } from "@/lib/speech/pcm-to-mp3";
 import { createAdminSupabaseClient } from "@/lib/supabase/admin";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 
@@ -20,31 +21,6 @@ const VOICE_MAP: Record<string, string> = {
   "UK:female": "Aoede",
   "UK:male": "Charon",
 };
-
-function pcmToWav(pcmBuffer: Buffer, sampleRate = 24000): Buffer {
-  const numChannels = 1;
-  const bitsPerSample = 16;
-  const byteRate = (sampleRate * numChannels * bitsPerSample) / 8;
-  const blockAlign = (numChannels * bitsPerSample) / 8;
-  const dataSize = pcmBuffer.length;
-
-  const header = Buffer.alloc(44);
-  header.write("RIFF", 0);
-  header.writeUInt32LE(36 + dataSize, 4);
-  header.write("WAVE", 8);
-  header.write("fmt ", 12);
-  header.writeUInt32LE(16, 16);
-  header.writeUInt16LE(1, 20);
-  header.writeUInt16LE(numChannels, 22);
-  header.writeUInt32LE(sampleRate, 24);
-  header.writeUInt32LE(byteRate, 28);
-  header.writeUInt16LE(blockAlign, 32);
-  header.writeUInt16LE(bitsPerSample, 34);
-  header.write("data", 36);
-  header.writeUInt32LE(dataSize, 40);
-
-  return Buffer.concat([header, pcmBuffer]);
-}
 
 function extractInlineAudio(
   payload: unknown
@@ -94,6 +70,15 @@ export async function POST(request: Request) {
       );
     }
 
+    // Fail closed before any cache check or Gemini API call if service_role is unavailable
+    const adminSupabase = createAdminSupabaseClient();
+    if (!adminSupabase) {
+      return NextResponse.json(
+        { error: "Shërbimi i zërit AI nuk është i konfiguruar në server." },
+        { status: 503 }
+      );
+    }
+
     const fallbackName =
       typeof claimsData?.claims?.email === "string"
         ? claimsData.claims.email.split("@")[0] || "Nxënës"
@@ -113,53 +98,56 @@ export async function POST(request: Request) {
     const speedKey = isSlow ? "slow" : "normal";
     const cacheKey = `${accent}|${voice}|${speedKey}|${text.toLowerCase()}`;
     const hash = crypto.createHash("sha256").update(cacheKey).digest("hex");
-    const storagePath = `${accent}/${voice}/${hash}.wav`;
+    const folderPath = `${accent}/${voice}`;
+    const fileName = `${hash}.mp3`;
+    const storagePath = `${folderPath}/${fileName}`;
 
-    const adminSupabase = createAdminSupabaseClient();
+    const {
+      data: { publicUrl },
+    } = adminSupabase.storage.from(TTS_BUCKET).getPublicUrl(storagePath);
 
-    // 1. Check persistent Supabase Storage cache first (no quota consumed on hit)
-    if (adminSupabase) {
-      const { data: cachedBlob, error: dlError } = await adminSupabase.storage
-        .from(TTS_BUCKET)
-        .download(storagePath);
+    // 1. Check persistent Supabase Storage cache without downloading audio bytes
+    const { data: existingFiles } = await adminSupabase.storage
+      .from(TTS_BUCKET)
+      .list(folderPath, { search: fileName, limit: 1 });
 
-      if (!dlError && cachedBlob) {
-        const cachedBytes = new Uint8Array(await cachedBlob.arrayBuffer());
-        return new NextResponse(cachedBytes, {
+    if (existingFiles?.some((entry) => entry.name === fileName)) {
+      return NextResponse.json(
+        { url: publicUrl, contentType: "audio/mpeg", cache: "HIT" },
+        {
           status: 200,
           headers: {
-            "Content-Type": cachedBlob.type || "audio/wav",
-            "Cache-Control": "public, max-age=31536000, immutable",
+            "Cache-Control": "private, max-age=3600",
             "X-TTS-Cache": "HIT",
           },
-        });
-      }
-
-      // 2. Enforce persistent hourly quota in DB via service_role RPC
-      const { data: quotaData, error: quotaErr } = await adminSupabase.rpc(
-        "consume_tts_quota",
-        {
-          p_user_id: userId,
-          p_hourly_limit: HOURLY_TTS_LIMIT,
-          p_fallback_name: fallbackName,
         }
       );
+    }
 
-      if (quotaErr) {
-        console.error("consume_tts_quota RPC failed:", quotaErr);
-        return NextResponse.json(
-          { error: "Nuk u verifikua kufiri i zërit AI." },
-          { status: 503 }
-        );
+    // 2. Enforce persistent hourly quota in DB via service_role RPC
+    const { data: quotaData, error: quotaErr } = await adminSupabase.rpc(
+      "consume_tts_quota",
+      {
+        p_user_id: userId,
+        p_hourly_limit: HOURLY_TTS_LIMIT,
+        p_fallback_name: fallbackName,
       }
+    );
 
-      const quota = quotaData as { allowed?: boolean } | null;
-      if (!quota?.allowed) {
-        return NextResponse.json(
-          { error: "Ke arritur kufirin orar të gjenerimit të zërit AI (60/orë)." },
-          { status: 429 }
-        );
-      }
+    if (quotaErr) {
+      console.error("consume_tts_quota RPC failed:", quotaErr);
+      return NextResponse.json(
+        { error: "Nuk u verifikua kufiri i zërit AI." },
+        { status: 503 }
+      );
+    }
+
+    const quota = quotaData as { allowed?: boolean } | null;
+    if (!quota?.allowed) {
+      return NextResponse.json(
+        { error: "Ke arritur kufirin orar të gjenerimit të zërit AI (60/orë)." },
+        { status: 429 }
+      );
     }
 
     const apiKey = process.env.GEMINI_API_KEY?.trim();
@@ -232,48 +220,46 @@ export async function POST(request: Request) {
 
       const rawBuf = Buffer.from(inline.base64, "base64");
       const mimeLower = inline.mimeType.toLowerCase();
-      let finalBuf: Buffer;
-      let contentType: string;
+      let mp3Bytes: Uint8Array;
 
-      if (
-        mimeLower.includes("wav") ||
-        mimeLower.includes("mpeg") ||
-        mimeLower.includes("mp3")
-      ) {
-        finalBuf = rawBuf;
-        contentType = mimeLower.split(";")[0] || "audio/wav";
+      if (mimeLower.includes("mpeg") || mimeLower.includes("mp3")) {
+        mp3Bytes = new Uint8Array(rawBuf);
       } else {
         const rateMatch = mimeLower.match(/rate=(\d+)/);
         const sampleRate = rateMatch
           ? Number.parseInt(rateMatch[1]!, 10) || 24000
           : 24000;
-        finalBuf = pcmToWav(rawBuf, sampleRate);
-        contentType = "audio/wav";
+        const pcmBuf = mimeLower.includes("wav") ? rawBuf.subarray(44) : rawBuf;
+        mp3Bytes = pcm16ToMp3(pcmBuf, sampleRate, 64);
       }
 
-      const finalBytes = new Uint8Array(finalBuf);
+      // 3. Persist compressed MP3 to Supabase Storage and return public CDN URL
+      const { error: upErr } = await adminSupabase.storage
+        .from(TTS_BUCKET)
+        .upload(storagePath, mp3Bytes, {
+          contentType: "audio/mpeg",
+          cacheControl: "31536000",
+          upsert: true,
+        });
 
-      // 3. Persist generated audio to Supabase Storage for all users
-      if (adminSupabase) {
-        const { error: upErr } = await adminSupabase.storage
-          .from(TTS_BUCKET)
-          .upload(storagePath, finalBytes, {
-            contentType,
-            upsert: true,
-          });
-        if (upErr) {
-          console.error("TTS storage upload failed:", upErr);
+      if (upErr) {
+        console.error("TTS storage upload failed:", upErr);
+        return NextResponse.json(
+          { error: "Nuk u ruajt skedari audio në Storage." },
+          { status: 503 }
+        );
+      }
+
+      return NextResponse.json(
+        { url: publicUrl, contentType: "audio/mpeg", cache: "MISS" },
+        {
+          status: 200,
+          headers: {
+            "Cache-Control": "private, max-age=3600",
+            "X-TTS-Cache": "MISS",
+          },
         }
-      }
-
-      return new NextResponse(finalBytes, {
-        status: 200,
-        headers: {
-          "Content-Type": contentType,
-          "Cache-Control": "public, max-age=31536000, immutable",
-          "X-TTS-Cache": "MISS",
-        },
-      });
+      );
     } finally {
       clearTimeout(timeout);
     }
