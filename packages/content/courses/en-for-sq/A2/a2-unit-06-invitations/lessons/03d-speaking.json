@@ -11,217 +11,249 @@
     {
       "id": "a2-u06-invitations-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"apology\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Ftesë dhe kërkesë e sjellshme», Kate të thotë: \"Hi! It is lovely to see you in the hallway. How is your week going?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "ftesë",
-        "leje",
-        "kërkim faljeje",
-        "nder / shërbim"
+        "That is so kind of you, Kate! Everyone will love them.",
+        "Very well, thank you! Would you like to come over for coffee this Saturday?",
+        "Yes, could I ask a quick favor and borrow your travel adapter for three days?",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"apology\" në shqip do të thotë \"kërkim faljeje\". Shembull: \"Please accept my sincere apology.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Përgjigju dhe ftoje për kafe të shtunën\", përgjigjja model është: \"Very well, thank you! Would you like to come over for coffee this Saturday?\"."
     },
     {
       "id": "a2-u06-invitations-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "celebration",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Ftesë dhe kërkesë e sjellshme», Kate pyet: \"I would love to! Shall I bring some homemade cookies?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "celebration",
-        "invitation",
-        "permission",
-        "favor"
+        "Very well, thank you! Would you like to come over for coffee this Saturday?",
+        "Yes, could I ask a quick favor and borrow your travel adapter for three days?",
+        "That is so kind of you, Kate! Everyone will love them.",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"celebration\" (festë / kremtim)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Prano ose përgjigju me mirësjellje\" është: \"That is so kind of you, Kate! Everyone will love them.\"."
     },
     {
       "id": "a2-u06-invitations-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mikpritësi ynë përgatiti gatime tradicionale.\"",
-      "tokens": [
-        "Our",
-        "host",
-        "prepared",
-        "traditional",
-        "dishes",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Ftesë dhe kërkesë e sjellshme», Kate thotë: \"By the way, did you say you needed something before your trip?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Very well, thank you! Would you like to come over for coffee this Saturday?",
+        "That is so kind of you, Kate! Everyone will love them.",
+        "I usually prefer green tea instead of cold lemonade.",
+        "Yes, could I ask a quick favor and borrow your travel adapter for three days?"
       ],
-      "acceptedEn": [
-        "Our host prepared traditional dishes.",
-        "Our host prepared traditional dishes"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Our host prepared traditional dishes.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"Yes, could I ask a quick favor and borrow your travel adapter for three days?\"."
     },
     {
       "id": "a2-u06-invitations-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Çdo i ftuar u ndie i mirëpritur.\"",
-      "acceptedEn": [
-        "Every guest felt welcomed.",
-        "Every guest felt welcomed"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Kate në «Ftesë dhe kërkesë e sjellshme» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Hi! It is lovely to see you in the hallway. How is your week going?",
+      "options": [
+        "Përshëndetje! Sa mirë që të shoh në korridor. Si po shkon java?",
+        "Me shumë kënaqësi! A të sjell disa biskota shtëpie?",
+        "Meqë ra fjala, a the se të duhej diçka para udhëtimit?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
       ],
-      "hintSq": "Përdor fjalën \"guest\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Every guest felt welcomed.\"."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Kate tha: \"Hi! It is lovely to see you in the hallway. How is your week going?\" → \"Përshëndetje! Sa mirë që të shoh në korridor. Si po shkon java?\"."
     },
     {
       "id": "a2-u06-invitations-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"gathering\" në kontekstin e mësimit?",
-      "options": [
-        "ftesë",
-        "leje",
-        "nder / shërbim",
-        "tubim / mbledhje miqsh"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"gathering\" në shqip do të thotë \"tubim / mbledhje miqsh\". Shembull: \"We had a small family gathering.\""
-    },
-    {
-      "id": "a2-u06-invitations-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "manner",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Ftesë dhe kërkesë e sjellshme» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Would you like to come over for coffee on Saturday?",
       "options": [
-        "invitation",
-        "manner",
-        "permission",
-        "favor"
+        "Could I borrow your travel guidebook for two days?",
+        "Would you like to come over for coffee on Saturday?",
+        "Thank you so much for your help!",
+        "My cousin bought a yellow bicycle last winter."
       ],
       "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"manner\" (sjellje / edukatë)."
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"Would you like to come over for coffee on Saturday?\"."
+    },
+    {
+      "id": "a2-u06-invitations-l03d-speaking-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e tretë të Kate në «Ftesë dhe kërkesë e sjellshme» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "By the way, did you say you needed something before your trip?",
+      "options": [
+        "Hi! It is lovely to see you in the hallway. How is your week going?",
+        "I would love to! Shall I bring some homemade cookies?",
+        "By the way, did you say you needed something before your trip?",
+        "Would you like to come over for coffee on Saturday?"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"By the way, did you say you needed something before your trip?\" (Meqë ra fjala, a the se të duhej diçka para udhëtimit?)."
     },
     {
       "id": "a2-u06-invitations-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Ftesë dhe kërkesë e sjellshme» (Përgjigju dhe ftoje për kafe të shtunën):",
+      "sentenceWithBlank": "Very well, thank you! ___ you like to come over for coffee this Saturday?",
+      "accepted": [
+        "Would",
+        "would"
+      ],
+      "options": [
+        "Would",
+        "etiquette",
+        "request",
+        "apology"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Very well, thank you! Would you like to come over for coffee this Saturday?\"."
+    },
+    {
+      "id": "a2-u06-invitations-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Ftesë dhe kërkesë e sjellshme» (Prano ose përgjigju me mirësjellje):",
+      "sentenceWithBlank": "That is so ___ of you, Kate! Everyone will love them.",
+      "accepted": [
+        "kind"
+      ],
+      "options": [
+        "kind",
+        "refuse",
+        "allow",
+        "forgive"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"That is so kind of you, Kate! Everyone will love them.\"."
+    },
+    {
+      "id": "a2-u06-invitations-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Do të doja të të ftoja për drekë.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Ftesë dhe kërkesë e sjellshme» (Përgjigju dhe ftoje për kafe të shtunën):",
       "tokens": [
-        "I'd",
-        "love",
-        "to",
-        "invite",
+        "a",
+        "Very",
+        "well",
+        "thank",
         "you",
-        "for",
-        "lunch",
-        "is",
-        "are",
+        "to",
         "the"
       ],
       "acceptedEn": [
-        "I'd love to invite you for lunch.",
-        "I'd love to invite you for lunch"
+        "Very well, thank you!",
+        "Very well thank you"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"Very well, thank you!\"."
+    },
+    {
+      "id": "a2-u06-invitations-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Ftesë dhe kërkesë e sjellshme» (Prano ose përgjigju me mirësjellje):",
+      "tokens": [
+        "is",
+        "of",
+        "so",
+        "Kate",
+        "kind",
+        "That",
+        "you"
+      ],
+      "acceptedEn": [
+        "That is so kind of you, Kate!",
+        "That is so kind of you Kate"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"I'd love to invite you for lunch.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u06-invitations-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Me kënaqësi! E pranoj ftesën.\"",
-      "acceptedEn": [
-        "Gladly! I accept your invitation.",
-        "Gladly! I accept your invitation"
-      ],
-      "hintSq": "Përdor fjalën \"accept\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Gladly! I accept your invitation.\"."
-    },
-    {
-      "id": "a2-u06-invitations-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"decline\" në kontekstin e mësimit?",
-      "options": [
-        "refuzoj me mirësjellje",
-        "ftesë",
-        "leje",
-        "nder / shërbim"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"decline\" në shqip do të thotë \"refuzoj me mirësjellje\". Shembull: \"Politely decline if you are busy.\""
-    },
-    {
-      "id": "a2-u06-invitations-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "refuse",
-      "options": [
-        "invitation",
-        "permission",
-        "refuse",
-        "favor"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"refuse\" (refuzoj)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"That is so kind of you, Kate!\"."
     },
     {
       "id": "a2-u06-invitations-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A lejon muzeu fotografi?\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Ftesë dhe kërkesë e sjellshme» (Kërko hua diçka me 'Could I borrow...?'):",
       "tokens": [
-        "Does",
-        "the",
-        "museum",
-        "allow",
-        "photos",
-        "is",
-        "are",
-        "to"
+        "I",
+        "a",
+        "does",
+        "adapter",
+        "borrow",
+        "and",
+        "travel",
+        "three",
+        "for",
+        "your",
+        "days",
+        "could",
+        "was",
+        "from",
+        "Yes",
+        "quick",
+        "favor",
+        "ask"
       ],
       "acceptedEn": [
-        "Does the museum allow photos?",
-        "Does the museum allow photos"
+        "Yes, could I ask a quick favor and borrow your travel adapter for three days?",
+        "Yes could I ask a quick favor and borrow your travel adapter for three days"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Does the museum allow photos?\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"Yes, could I ask a quick favor and borrow your travel adapter for three days?\"."
     },
     {
       "id": "a2-u06-invitations-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ju lutem falni përgjigjen e vonuar.\"",
-      "acceptedEn": [
-        "Please forgive the late reply.",
-        "Please forgive the late reply"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Kate në «Ftesë dhe kërkesë e sjellshme» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a2-u06-invitations-l03d-speaking-ex12-p1",
+          "en": "Hi! It is lovely to see you in the hallway. How is your week going?",
+          "sq": "Përgjigju dhe ftoje për kafe të shtunën"
+        },
+        {
+          "id": "a2-u06-invitations-l03d-speaking-ex12-p2",
+          "en": "I would love to! Shall I bring some homemade cookies?",
+          "sq": "Prano ose përgjigju me mirësjellje"
+        },
+        {
+          "id": "a2-u06-invitations-l03d-speaking-ex12-p3",
+          "en": "By the way, did you say you needed something before your trip?",
+          "sq": "Kërko hua diçka me 'Could I borrow...?'"
+        }
       ],
-      "hintSq": "Përdor fjalën \"forgive\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Please forgive the late reply.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Ftesë dhe kërkesë e sjellshme»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Ftesë dhe kërkesë e sjellshme",
+      "en": "Would you like to come over for coffee on Saturday?  •  Could I borrow your travel guidebook for two days?  •  Thank you so much for your help!",
+      "noteSq": "Dëshiron të ftosh fqinjën tënde për kafe të shtunën dhe t'i kërkosh një favor të vogël me mirësjellje. Objektivat: Bëj një ftesë me 'Would you like to...?'; Kërko një favor të sjellshëm me 'Could you...?' ose 'May I borrow...?'; Falëndero për mirësjelljen."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Kate (Fqinja)",
+      "items": [
+        {
+          "en": "Kate: \"Hi! It is lovely to see you in the hallway. How is your week going?\"  →  Ti: \"Very well, thank you! Would you like to come over for coffee this Saturday?\"",
+          "sq": "Përshëndetje! Sa mirë që të shoh në korridor. Si po shkon java? (Objektivi: Përgjigju dhe ftoje për kafe të shtunën)"
+        },
+        {
+          "en": "Kate: \"I would love to! Shall I bring some homemade cookies?\"  →  Ti: \"That is so kind of you, Kate! Everyone will love them.\"",
+          "sq": "Me shumë kënaqësi! A të sjell disa biskota shtëpie? (Objektivi: Prano ose përgjigju me mirësjellje)"
+        },
+        {
+          "en": "Kate: \"By the way, did you say you needed something before your trip?\"  →  Ti: \"Yes, could I ask a quick favor and borrow your travel adapter for three days?\"",
+          "sq": "Meqë ra fjala, a the se të duhej diçka para udhëtimit? (Objektivi: Kërko hua diçka me 'Could I borrow...?')"
+        }
+      ]
     }
   ]
 }

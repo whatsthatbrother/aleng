@@ -11,216 +11,233 @@
     {
       "id": "a2-u02-plans-future-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"arrangement\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Email mikut për planet e verës» (email), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "plan",
-        "marrëveshje / organizim",
-        "synim / qëllim",
-        "objektiv"
+        "Dear Elena, I am writing to share my summer plan!",
+        "Hey dude, answer me right now!",
+        "Best regards, thank you very much.",
+        "Goodbye and see you next year!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"arrangement\" në shqip do të thotë \"marrëveshje / organizim\". Shembull: \"We made arrangements for the trip.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë email është: \"Dear Elena, I am writing to share my summer plan!\"."
     },
     {
       "id": "a2-u02-plans-future-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "opportunity",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Email mikut për planet e verës»: \"My main priority is finishing my English course before the June deadline, ___ I am going to study every evening.\"",
       "options": [
-        "plan",
-        "intention",
-        "goal",
-        "opportunity"
+        "because",
+        "so",
+        "but",
+        "and"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"opportunity\" (mundësi)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"so\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a2-u02-plans-future-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kam ndërmend të studioj jashtë.\"",
-      "tokens": [
-        "I",
-        "intend",
-        "to",
-        "study",
-        "abroad",
-        "is",
-        "are",
-        "the"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Email mikut për planet e verës» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "My main priority is finishing my English course before the June deadline, so I is going to study every evening.",
+        "My main priority is finishing my English course before the June deadline, so am going to study every evening.",
+        "My main priority is finishing my English course before the June deadline, so I am going to study every evening.",
+        "My priority main is finishing my English course before the June deadline, so I am going to study every evening."
       ],
-      "acceptedEn": [
-        "I intend to study abroad.",
-        "I intend to study abroad"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I intend to study abroad.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"My main priority is finishing my English course before the June deadline, so I am going to study every evening.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a2-u02-plans-future-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Presim pesëdhjetë mysafirë sonte.\"",
-      "acceptedEn": [
-        "We expect fifty guests tonight.",
-        "We expect fifty guests tonight"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Email mikut për planet e verës»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about.",
+        "Best, Kroni"
       ],
-      "hintSq": "Përdor fjalën \"expect\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We expect fifty guests tonight.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"Best, Kroni\"."
     },
     {
       "id": "a2-u02-plans-future-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"hope\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Email mikut për planet e verës» — Përdor fjalën \"plan\":",
+      "sentenceWithBlank": "Dear Elena, I am writing to share my summer ___!",
+      "accepted": [
+        "plan"
+      ],
       "options": [
         "plan",
-        "synim / qëllim",
-        "shpresoj",
-        "objektiv"
+        "forecasting",
+        "tonight",
+        "someday"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"hope\" në shqip do të thotë \"shpresoj\". Shembull: \"I hope the weather stays warm.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"plan\": \"Dear Elena, I am writing to share my summer plan!\"."
     },
     {
       "id": "a2-u02-plans-future-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "arrange",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Email mikut për planet e verës» — Përdor fjalën \"priority\" (përparësi):",
+      "sentenceWithBlank": "My main ___ is finishing my English course before the June deadline, so I am going to study every evening.",
+      "accepted": [
+        "priority"
+      ],
       "options": [
-        "arrange",
-        "plan",
-        "intention",
-        "goal"
+        "priority",
+        "deadline",
+        "proposal",
+        "prediction"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"arrange\" (organizoj / caktoj)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"priority\": \"My main priority is finishing my English course before the June deadline, so I am going to study every evening.\"."
     },
     {
       "id": "a2-u02-plans-future-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ju lutem konfirmoni pjesëmarrjen.\"",
-      "tokens": [
-        "Please",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Email mikut për planet e verës» — Përdor \"probably\" (me gjasë):",
+      "sentenceWithBlank": "In August I will ___ visit Vlorë with my sister.",
+      "accepted": [
+        "probably"
+      ],
+      "options": [
+        "probably",
         "confirm",
-        "your",
-        "attendance",
-        "is",
-        "are",
-        "to"
+        "postpone",
+        "pledge"
       ],
-      "acceptedEn": [
-        "Please confirm your attendance.",
-        "Please confirm your attendance"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Please confirm your attendance.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"probably\": \"In August I will probably visit Vlorë with my sister.\"."
     },
     {
       "id": "a2-u02-plans-future-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Na u desh ta shtynim piknikun.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Email mikut për planet e verës»: \"E dashur Elena, po të shkruaj për të ndarë planin tim të verës!\"",
+      "tokens": [
+        "summer",
+        "have",
+        "a",
+        "my",
+        "Dear",
+        "plan",
+        "to",
+        "I",
+        "Elena",
+        "writing",
+        "am",
+        "share",
+        "did"
+      ],
       "acceptedEn": [
-        "We had to postpone the picnic.",
-        "We had to postpone the picnic"
+        "Dear Elena, I am writing to share my summer plan!",
+        "Dear Elena I am writing to share my summer plan"
       ],
-      "hintSq": "Përdor fjalën \"postpone\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We had to postpone the picnic.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"Dear Elena, I am writing to share my summer plan!\"."
     },
     {
       "id": "a2-u02-plans-future-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"prepare\" në kontekstin e mësimit?",
-      "options": [
-        "plan",
-        "synim / qëllim",
-        "objektiv",
-        "përgatis"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"prepare\" në shqip do të thotë \"përgatis\". Shembull: \"Prepare your notes before Friday.\""
-    },
-    {
-      "id": "a2-u02-plans-future-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "attend",
-      "options": [
-        "plan",
-        "attend",
-        "intention",
-        "goal"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"attend\" (ndjek / marr pjesë)."
-    },
-    {
-      "id": "a2-u02-plans-future-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mund të arrish rrjedhshmëri hap pas hapi.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Email mikut për planet e verës»: \"Përparësia ime kryesore është ta mbaroj kursin e anglishtes para afatit të qershorit\"",
       "tokens": [
-        "You",
-        "can",
-        "achieve",
-        "fluency",
-        "step",
-        "by",
-        "step",
+        "My",
+        "the",
+        "English",
         "is",
-        "are",
-        "to"
+        "finishing",
+        "my",
+        "priority",
+        "deadline",
+        "before",
+        "main",
+        "June",
+        "course"
       ],
       "acceptedEn": [
-        "You can achieve fluency step by step.",
-        "You can achieve fluency step by step"
+        "My main priority is finishing my English course before the June deadline"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"You can achieve fluency step by step.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"My main priority is finishing my English course before the June deadline\"."
+    },
+    {
+      "id": "a2-u02-plans-future-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Email mikut për planet e verës»: \"Në gusht me gjasë do të vizitoj Vlorën me motrën.\"",
+      "tokens": [
+        "August",
+        "sister",
+        "will",
+        "with",
+        "my",
+        "for",
+        "visit",
+        "from",
+        "Vlorë",
+        "probably",
+        "In",
+        "I",
+        "does"
+      ],
+      "acceptedEn": [
+        "In August I will probably visit Vlorë with my sister.",
+        "In August I will probably visit Vlorë with my sister"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"In August I will probably visit Vlorë with my sister.\"."
+    },
+    {
+      "id": "a2-u02-plans-future-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Email mikut për planet e verës» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Dear Elena, I am writing to share my summer plan!",
+      "options": [
+        "My main priority is finishing my English course before the June deadline, so I am going to study every evening.",
+        "Best, Kroni",
+        "Please send the package to the northern station before noon.",
+        "Dear Elena, I am writing to share my summer plan!"
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Dear Elena, I am writing to share my summer plan!\"."
     },
     {
       "id": "a2-u02-plans-future-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Po kursej për një biçikletë të re.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Email mikut për planet e verës»: \"E dashur Elena, po të shkruaj për të ndarë planin tim të verës!\"",
       "acceptedEn": [
-        "I am saving up for a new bike.",
-        "I am saving up for a new bike"
+        "Dear Elena, I am writing to share my summer plan!",
+        "Dear Elena I am writing to share my summer plan",
+        "Dear Elena, I am writing to share my summer plan"
       ],
-      "hintSq": "Përdor fjalën \"save up\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I am saving up for a new bike.\"."
+      "hintSq": "Përdor fjalorin e detyrës («plan», «priority»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"Dear Elena, I am writing to share my summer plan!\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Email mikut për planet e verës",
+      "en": "Fjalët kyçe: plan  •  priority  •  probably (min. 35 fjalë)",
+      "noteSq": "Shkruaji një email mikut tënd (të paktën 35 fjalë) ku tregon planet e tua të vendosura me 'going to' dhe parashikimet me 'will probably' për muajt e ardhshëm. Kontrollo: Përdore 'going to' për planet e vendosura dhe 'will' për parashikimet; Fillove me 'Dear...' dhe mbylle email-in me mirësjellje; Përdore lidhëzat 'because' dhe 'so' për të shpjeguar arsyet."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Dear Elena, I am writing to share my summer plan! My main priority is finishing my English course before the June deadline, so I am going to study every evening. In August I will probably visit Vlorë with my sister. Write back soon! Best, Kroni",
+          "sq": "E dashur Elena, po të shkruaj për të ndarë planin tim të verës! Përparësia ime kryesore është ta mbaroj kursin e anglishtes para afatit të qershorit, ndaj do të studioj çdo mbrëmje. Në gusht me gjasë do të vizitoj Vlorën me motrën. Më shkruaj shpejt! Me respekt, Kroni"
+        }
+      ]
     }
   ]
 }

@@ -11,216 +11,238 @@
     {
       "id": "a1-u08-shopping-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"receipt\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Këshillë blerjesh për një mik» (mesazh), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "dyqan",
-        "treg",
-        "qendër tregtare",
-        "kupon / faturë pagese"
+        "Sincerely yours, signed at the beginning,",
+        "Please find attached invoice number four.",
+        "Hi Jon!",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"receipt\" në shqip do të thotë \"kupon / faturë pagese\". Shembull: \"Keep your receipt for returns.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë mesazh është: \"Hi Jon!\"."
     },
     {
       "id": "a1-u08-shopping-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "bag",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Këshillë blerjesh për një mik»: \"Visit the new shop at the mall today ___ there is a twenty percent discount on clothes.\"",
       "options": [
-        "bag",
-        "shop",
-        "market",
-        "mall"
+        "but",
+        "so",
+        "and",
+        "because"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"bag\" (çantë / qese)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"because\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a1-u08-shopping-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Çfarë mase mbani?\"",
-      "tokens": [
-        "What",
-        "size",
-        "do",
-        "you",
-        "wear",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Këshillë blerjesh për një mik» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "I bought a nice blue shirt for a very good price, and they accept both cash and card.",
+        "bought a nice blue shirt for a very good price, and they accept both cash and card.",
+        "I bought nice blue shirt for a very good price, and they accept both cash and card.",
+        "I a bought nice blue shirt for a very good price, and they accept both cash and card."
       ],
-      "acceptedEn": [
-        "What size do you wear?",
-        "What size do you wear"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"What size do you wear?\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"I bought a nice blue shirt for a very good price, and they accept both cash and card.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a1-u08-shopping-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"A e keni këtë në masën S?\"",
-      "acceptedEn": [
-        "Do you have this in small?",
-        "Do you have this in small"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Këshillë blerjesh për një mik»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "I bought a nice blue shirt for a very good price, and they accept both cash and card.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"small\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Do you have this in small?\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"I bought a nice blue shirt for a very good price, and they accept both cash and card.\"."
     },
     {
       "id": "a1-u08-shopping-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"medium\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Këshillë blerjesh për një mik» — Përdor fjalën \"price\" (çmim):",
+      "sentenceWithBlank": "I bought a nice blue shirt for a very good ___, and they accept both cash and card.",
+      "accepted": [
+        "price"
+      ],
       "options": [
-        "mesatar (M)",
-        "dyqan",
-        "treg",
-        "qendër tregtare"
+        "price",
+        "size",
+        "shirt",
+        "cash"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"medium\" në shqip do të thotë \"mesatar (M)\". Shembull: \"Medium fits me best.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"price\": \"I bought a nice blue shirt for a very good price, and they accept both cash and card.\"."
     },
     {
       "id": "a1-u08-shopping-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "large",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Këshillë blerjesh për një mik» — Përdor fjalën \"shirt\" (këmishë):",
+      "sentenceWithBlank": "I bought a nice blue ___ for a very good price, and they accept both cash and card.",
+      "accepted": [
+        "shirt"
+      ],
       "options": [
-        "shop",
-        "large",
-        "market",
-        "mall"
+        "shirt",
+        "bargain",
+        "card",
+        "receipt"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"large\" (i madh (L))."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"shirt\": \"I bought a nice blue shirt for a very good price, and they accept both cash and card.\"."
     },
     {
       "id": "a1-u08-shopping-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo këmishë e bardhë duket e rregullt.\"",
-      "tokens": [
-        "That",
-        "white",
-        "shirt",
-        "looks",
-        "neat",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Këshillë blerjesh për një mik» — Përdor fjalën \"discount\" (zbritje):",
+      "sentenceWithBlank": "Visit the new shop at the mall today because there is a twenty percent ___ on clothes.",
+      "accepted": [
+        "discount"
       ],
-      "acceptedEn": [
-        "That white shirt looks neat.",
-        "That white shirt looks neat"
+      "options": [
+        "discount",
+        "t-shirt",
+        "jeans",
+        "shoes"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"That white shirt looks neat.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"discount\": \"Visit the new shop at the mall today because there is a twenty percent discount on clothes.\"."
     },
     {
       "id": "a1-u08-shopping-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Bleva dy bluza pambuku.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Këshillë blerjesh për një mik»: \"Vizito dyqanin e ri në qendrën tregtare sot sepse ka njëzet për qind zbritje për rrobat.\"",
+      "tokens": [
+        "mall",
+        "discount",
+        "twenty",
+        "is",
+        "at",
+        "clothes",
+        "Visit",
+        "did",
+        "today",
+        "shop",
+        "the",
+        "there",
+        "new",
+        "a",
+        "because",
+        "percent",
+        "to",
+        "on",
+        "have",
+        "the"
+      ],
       "acceptedEn": [
-        "I bought two cotton t-shirts.",
-        "I bought two cotton t-shirts"
+        "Visit the new shop at the mall today because there is a twenty percent discount on clothes.",
+        "Visit the new shop at the mall today because there is a twenty percent discount on clothes"
       ],
-      "hintSq": "Përdor fjalën \"t-shirt\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I bought two cotton t-shirts.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"Visit the new shop at the mall today because there is a twenty percent discount on clothes.\"."
     },
     {
       "id": "a1-u08-shopping-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"jeans\" në kontekstin e mësimit?",
-      "options": [
-        "dyqan",
-        "xhinse",
-        "treg",
-        "qendër tregtare"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"jeans\" në shqip do të thotë \"xhinse\". Shembull: \"These dark jeans are comfortable.\""
-    },
-    {
-      "id": "a1-u08-shopping-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "shoes",
-      "options": [
-        "shop",
-        "market",
-        "shoes",
-        "mall"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"shoes\" (këpucë)."
-    },
-    {
-      "id": "a1-u08-shopping-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Merr një xhaketë të lehtë me vete.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Këshillë blerjesh për një mik»: \"Bleva një këmishë të bukur blu me një çmim shumë të mirë\"",
       "tokens": [
-        "Take",
+        "bought",
+        "price",
+        "I",
+        "shirt",
+        "good",
+        "very",
         "a",
-        "light",
-        "jacket",
-        "with",
-        "you",
-        "is",
-        "are",
-        "to"
+        "for",
+        "a",
+        "blue",
+        "nice"
       ],
       "acceptedEn": [
-        "Take a light jacket with you.",
-        "Take a light jacket with you"
+        "I bought a nice blue shirt for a very good price"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Take a light jacket with you.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"I bought a nice blue shirt for a very good price\"."
+    },
+    {
+      "id": "a1-u08-shopping-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Këshillë blerjesh për një mik»: \"Bleva një këmishë të bukur blu me një çmim shumë të mirë\"",
+      "tokens": [
+        "a",
+        "blue",
+        "was",
+        "for",
+        "bought",
+        "does",
+        "very",
+        "good",
+        "shirt",
+        "price",
+        "are",
+        "a",
+        "I",
+        "nice"
+      ],
+      "acceptedEn": [
+        "I bought a nice blue shirt for a very good price"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"I bought a nice blue shirt for a very good price\"."
+    },
+    {
+      "id": "a1-u08-shopping-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Këshillë blerjesh për një mik» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Visit the new shop at the mall today because there is a twenty percent discount on clothes.",
+      "options": [
+        "I bought a nice blue shirt for a very good price, and they accept both cash and card.",
+        "Please send the package to the northern station before noon.",
+        "Visit the new shop at the mall today because there is a twenty percent discount on clothes.",
+        "The concert starts at nine thirty in the old city hall."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Visit the new shop at the mall today because there is a twenty percent discount on clothes.\"."
     },
     {
       "id": "a1-u08-shopping-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kjo pallto leshi është e ngrohtë.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Këshillë blerjesh për një mik»: \"Vizito dyqanin e ri në qendrën tregtare sot sepse ka njëzet për qind zbritje për rrobat.\"",
       "acceptedEn": [
-        "This wool coat is warm.",
-        "This wool coat is warm"
+        "Visit the new shop at the mall today because there is a twenty percent discount on clothes.",
+        "Visit the new shop at the mall today because there is a twenty percent discount on clothes"
       ],
-      "hintSq": "Përdor fjalën \"coat\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"This wool coat is warm.\"."
+      "hintSq": "Përdor fjalorin e detyrës («price», «shirt»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"Visit the new shop at the mall today because there is a twenty percent discount on clothes.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Këshillë blerjesh për një mik",
+      "en": "Fjalët kyçe: price  •  shirt  •  discount (min. 25 fjalë)",
+      "noteSq": "Shkruaji një miku (të paktën 25 fjalë) për një dyqan me zbritje ku bleve diçka me çmim të mirë sot. Kontrollo: Përdore mbiemrin para emrit (p.sh. 'blue shirt', 'good price'); Lidhje idetë me 'because' ose 'so'; Kontrollove shkrimin e saktë të numrave dhe fjalëve kyçe."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hi Jon! Visit the new shop at the mall today because there is a twenty percent discount on clothes. I bought a nice blue shirt for a very good price, and they accept both cash and card.",
+          "sq": "Tung Jon! Vizito dyqanin e ri në qendrën tregtare sot sepse ka njëzet për qind zbritje për rrobat. Bleva një këmishë të bukur blu me një çmim shumë të mirë, dhe ata pranojnë si para në dorë ashtu edhe kartë."
+        }
+      ]
     }
   ]
 }

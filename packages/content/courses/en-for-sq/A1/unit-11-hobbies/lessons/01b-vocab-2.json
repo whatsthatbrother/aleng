@@ -241,16 +241,16 @@
     },
     {
       "id": "v-a1-u11-hobbies-gym",
-      "lemma": "gym",
+      "lemma": "origami",
       "pos": "noun",
-      "ipaUs": "/gym/",
-      "ipaUk": "/gym/",
+      "ipaUs": "/origami/",
+      "ipaUk": "/origami/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "palestër",
-          "exampleEn": "I go to the gym after work.",
-          "exampleSq": "Shkoj në palestër pas pune.",
+          "meaningSq": "palosje letre (origami)",
+          "exampleEn": "Kids folded paper birds in origami.",
+          "exampleSq": "Fëmijët palosën zogj letre në origami.",
           "collocations": []
         }
       ]
@@ -264,7 +264,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "stadium",
+          "meaningSq": "arenë sportive",
           "exampleEn": "The stadium was full of fans.",
           "exampleSq": "Stadiumi ishte plot me tifozë.",
           "collocations": []
@@ -321,16 +321,16 @@
     },
     {
       "id": "v-a1-u11-hobbies-watch",
-      "lemma": "watch",
-      "pos": "verb",
-      "ipaUs": "/watch/",
-      "ipaUk": "/watch/",
+      "lemma": "knitting",
+      "pos": "noun",
+      "ipaUs": "/knitting/",
+      "ipaUk": "/knitting/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "shikoj",
-          "exampleEn": "We watch documentaries on Sunday.",
-          "exampleSq": "Shohim dokumentarë të dielën.",
+          "meaningSq": "thurje me shtiza",
+          "exampleEn": "Grandmother enjoys knitting warm scarves.",
+          "exampleSq": "Gjyshja shijon thurjen e shalleve të ngrohta.",
           "collocations": []
         }
       ]
@@ -535,9 +535,9 @@
       "promptSq": "Çfarë do të thotë \"camera\" në kontekstin e mësimit?",
       "options": [
         "aparat fotografik",
-        "hobi",
-        "muzikë",
-        "këngë"
+        "prodhim kinematografik",
+        "tenis",
+        "shah"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -551,12 +551,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "painting",
       "options": [
-        "hobby",
-        "music",
-        "song",
-        "painting"
+        "dancing",
+        "painting",
+        "gardening",
+        "theater"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -594,10 +594,7 @@
         "Traditional dancing is joyful"
       ],
       "hintSq": "Përdor fjalën \"dancing\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Traditional dancing is joyful.\"."
     },
     {
@@ -605,15 +602,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"cooking\" në kontekstin e mësimit?",
       "options": [
-        "hobi",
+        "vizatim",
         "gatim",
-        "muzikë",
-        "këngë"
+        "kopshtari",
+        "preferoj"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"cooking\" në shqip do të thotë \"gatim\". Shembull: \"Cooking new recipes is fun.\""
     },
     {
@@ -622,12 +617,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "gardening",
       "options": [
+        "movie",
+        "travel",
         "gardening",
-        "hobby",
-        "music",
-        "song"
+        "pottery"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -677,10 +672,10 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"gym\" në kontekstin e mësimit?",
       "options": [
-        "hobi",
-        "muzikë",
-        "palestër",
-        "këngë"
+        "bashkohem",
+        "çlodhës",
+        "palestër (JO gjimnaz!)",
+        "film"
       ],
       "correctIndex": 2,
       "errorTags": [
@@ -694,12 +689,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "stadium",
       "options": [
-        "hobby",
-        "stadium",
-        "music",
-        "song"
+        "painting",
+        "theater",
+        "ticket",
+        "stadium"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -739,8 +734,7 @@
       ],
       "hintSq": "Përdor fjalën \"match\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Did you watch the football match?\"."
     }

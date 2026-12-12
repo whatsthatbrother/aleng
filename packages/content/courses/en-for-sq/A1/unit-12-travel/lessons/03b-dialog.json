@@ -11,217 +11,238 @@
     {
       "id": "a1-u12-travel-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"suitcase\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Check-in në hotel»: Në cilin kat është dhoma e Kleas?",
       "options": [
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "valixhe",
-        "udhëtim (rrugëtim)"
+        "Kati i tretë",
+        "Kati i parë",
+        "Kati i dytë",
+        "Kati i katërt"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"suitcase\" në shqip do të thotë \"valixhe\". Shembull: \"Pack a light suitcase for two days.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"Your room is on the third floor.\""
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "backpack",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Check-in në hotel»: Nga cila orë shërbehet mëngjesi?",
       "options": [
-        "travel",
-        "trip",
-        "journey",
-        "backpack"
+        "6:00 – 9:00",
+        "7:00 – 10:00",
+        "8:00 – 11:00",
+        "Vetëm në 8:00"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"backpack\" (çantë shpine)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "\"Breakfast is from seven to ten o'clock.\""
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Hoteli është pranë qytetit të vjetër.\"",
-      "tokens": [
-        "The",
-        "hotel",
-        "is",
-        "near",
-        "the",
-        "old",
-        "town",
-        "are",
-        "to",
-        "a"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Check-in në hotel»: Çfarë dokumenti i kërkon recepsionisti?",
+      "options": [
+        "Biletën e avionit",
+        "Kartën e bankës",
+        "Pasaportën",
+        "Patentën"
       ],
-      "acceptedEn": [
-        "The hotel is near the old town.",
-        "The hotel is near the old town"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The hotel is near the old town.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "\"Could you show me your passport, please?\""
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kërko kodin e Wi-Fi te recepsioni.\"",
-      "acceptedEn": [
-        "Ask for the Wi-Fi code at reception.",
-        "Ask for the Wi-Fi code at reception"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Check-in në hotel», Mark thotë: \"Thank you, Ms. Berisha. Could you show me your passport, please? Your room is on the third floor.\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Mirëmbrëma! Mirë se vini në City Hotel. Si mund t'ju ndihmoj?",
+        "Përshëndetje, do të doja të bëj check-in, ju lutem. Kam një rezervim në emrin Klea Berisha.",
+        "Urdhëroni! Në çfarë ore është mëngjesi nesër në mëngjes?",
+        "Faleminderit, znj. Berisha. A mund të më tregoni pasaportën, ju lutem? Dhoma juaj është në katin e tretë."
       ],
-      "hintSq": "Përdor fjalën \"reception\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Ask for the Wi-Fi code at reception.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Replika \"Thank you, Ms. Berisha. Could you show me your passport, please? Your room is on the third floor.\" në shqip do të thotë: \"Faleminderit, znj. Berisha. A mund të më tregoni pasaportën, ju lutem? Dhoma juaj është në katin e tretë.\"."
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"keycard\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Check-in në hotel» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Good evening! Welcome to City Hotel. How may I help you?",
       "options": [
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)",
-        "kartë çelësi"
+        "Good evening! Welcome to City Hotel. How may I help you?",
+        "Hi, I'd like to check in, please. I have a reservation under Klea Berisha.",
+        "Thank you, Ms. Berisha. Could you show me your passport, please? Your room is on the third floor.",
+        "Here you go! What time is breakfast tomorrow morning?"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"keycard\" në shqip do të thotë \"kartë çelësi\". Shembull: \"Tap your keycard on the door.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Good evening! Welcome to City Hotel. How may I help you?\" (Mirëmbrëma! Mirë se vini në City Hotel. Si mund t'ju ndihmoj?)."
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "reservation",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Check-in në hotel» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Breakfast is from seven to ten o'clock. Here is your room key. Enjoy your stay!",
       "options": [
-        "reservation",
-        "travel",
-        "trip",
-        "journey"
+        "Here you go! What time is breakfast tomorrow morning?",
+        "Breakfast is from seven to ten o'clock. Here is your room key. Enjoy your stay!",
+        "Thank you, Ms. Berisha. Could you show me your passport, please? Your room is on the third floor.",
+        "Thank you for your help, see you next week!"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"reservation\" (rezervim)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Breakfast is from seven to ten o'clock. Here is your room key. Enjoy your stay!\" (Mëngjesi është nga ora shtatë deri në dhjetë. Ja çelësi i dhomës suaj. Këndshëm qëndrimin!)."
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Regjistrimi online kursen kohë.\"",
-      "tokens": [
-        "Online",
-        "check-in",
-        "saves",
-        "time",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Klea («Check-in në hotel»): \"Përshëndetje, do të doja të bëj check-in, ju lutem. Kam një rezervim në emrin Klea Berisha.\"",
+      "sentenceWithBlank": "Hi, I'd like to check in, ___. I have a reservation under Klea Berisha.",
+      "accepted": [
+        "please"
       ],
-      "acceptedEn": [
-        "Online check-in saves time.",
-        "Online check-in saves time"
+      "options": [
+        "please",
+        "luggage",
+        "hotel",
+        "flight"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Online check-in saves time.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"please\": \"Hi, I'd like to check in, please. I have a reservation under Klea Berisha.\"."
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kontrollo tabelën e nisjeve.\"",
-      "acceptedEn": [
-        "Check the departure board.",
-        "Check the departure board"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Check-in në hotel»: \"Urdhëroni! Në çfarë ore është mëngjesi nesër në mëngjes?\"",
+      "sentenceWithBlank": "Here you go! What time is breakfast ___ morning?",
+      "accepted": [
+        "tomorrow"
       ],
-      "hintSq": "Përdor fjalën \"departure\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "tomorrow",
+        "bus",
+        "taxi",
+        "ferry"
       ],
-      "explanationSq": "Në anglisht thuhet: \"Check the departure board.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Here you go! What time is breakfast tomorrow morning?\"."
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"arrival\" në kontekstin e mësimit?",
-      "options": [
-        "mbërritje",
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Check-in në hotel»: \"Faleminderit, znj. Berisha. A mund të më tregoni pasaportën, ju lutem? Dhoma juaj është në katin e tretë.\"",
+      "tokens": [
+        "you",
+        "Berisha",
+        "for",
+        "from",
+        "does",
+        "Thank",
+        "Ms"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "Thank you, Ms. Berisha.",
+        "Thank you Ms Berisha"
       ],
-      "explanationSq": "\"arrival\" në shqip do të thotë \"mbërritje\". Shembull: \"Her arrival is at six p.m.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"Thank you, Ms. Berisha.\"."
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "delay",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Check-in në hotel», Klea thotë: \"Here you go! What time is breakfast tomorrow morning?\". Si i përgjigjet Mark?",
       "options": [
-        "travel",
-        "delay",
-        "trip",
-        "journey"
+        "Breakfast is from seven to ten o'clock. Here is your room key. Enjoy your stay!",
+        "Good evening! Welcome to City Hotel. How may I help you?",
+        "Hi, I'd like to check in, please. I have a reservation under Klea Berisha.",
+        "I am afraid I left my notebook on the bus."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"delay\" (vonesë)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Mark i përgjigjet natyrshëm: \"Breakfast is from seven to ten o'clock. Here is your room key. Enjoy your stay!\"."
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Treni niset nga peroni dy.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Check-in në hotel»: \"Mirë se vini në City Hotel.\"",
       "tokens": [
-        "The",
-        "train",
-        "leaves",
-        "from",
-        "platform",
-        "two",
-        "is",
-        "are",
-        "to"
+        "to",
+        "City",
+        "Hotel",
+        "Welcome"
       ],
       "acceptedEn": [
-        "The train leaves from platform two.",
-        "The train leaves from platform two"
+        "Welcome to City Hotel.",
+        "Welcome to City Hotel"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"The train leaves from platform two.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"Welcome to City Hotel.\"."
     },
     {
       "id": "a1-u12-travel-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Sill një udhërrëfyes për muzeun.\"",
-      "acceptedEn": [
-        "Bring a guidebook for the museum.",
-        "Bring a guidebook for the museum"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Check-in në hotel» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u12-travel-l03b-dialog-ex12-p1",
+          "en": "Good evening! Welcome to City Hotel. How may I help you?",
+          "sq": "Mirëmbrëma! Mirë se vini në City Hotel. Si mund t'ju ndihmoj?"
+        },
+        {
+          "id": "a1-u12-travel-l03b-dialog-ex12-p2",
+          "en": "Hi, I'd like to check in, please. I have a reservation under Klea Berisha.",
+          "sq": "Përshëndetje, do të doja të bëj check-in, ju lutem. Kam një rezervim në emrin Klea Berisha."
+        },
+        {
+          "id": "a1-u12-travel-l03b-dialog-ex12-p3",
+          "en": "Thank you, Ms. Berisha. Could you show me your passport, please? Your room is on the third floor.",
+          "sq": "Faleminderit, znj. Berisha. A mund të më tregoni pasaportën, ju lutem? Dhoma juaj është në katin e tretë."
+        },
+        {
+          "id": "a1-u12-travel-l03b-dialog-ex12-p4",
+          "en": "Breakfast is from seven to ten o'clock. Here is your room key. Enjoy your stay!",
+          "sq": "Mëngjesi është nga ora shtatë deri në dhjetë. Ja çelësi i dhomës suaj. Këndshëm qëndrimin!"
+        }
       ],
-      "hintSq": "Përdor fjalën \"guidebook\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Bring a guidebook for the museum.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Check-in në hotel»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Check-in në hotel",
+      "en": "Hotel Check-in",
+      "noteSq": "Mbërritja në recepsionin e hotelit pas udhëtimit."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Mark: Good evening! Welcome to City Hotel. How may I help you?",
+          "sq": "Mark: Mirëmbrëma! Mirë se vini në City Hotel. Si mund t'ju ndihmoj?"
+        },
+        {
+          "en": "Klea: Hi, I'd like to check in, please. I have a reservation under Klea Berisha.",
+          "sq": "Klea: Përshëndetje, do të doja të bëj check-in, ju lutem. Kam një rezervim në emrin Klea Berisha."
+        },
+        {
+          "en": "Mark: Thank you, Ms. Berisha. Could you show me your passport, please? Your room is on the third floor.",
+          "sq": "Mark: Faleminderit, znj. Berisha. A mund të më tregoni pasaportën, ju lutem? Dhoma juaj është në katin e tretë."
+        },
+        {
+          "en": "Klea: Here you go! What time is breakfast tomorrow morning?",
+          "sq": "Klea: Urdhëroni! Në çfarë ore është mëngjesi nesër në mëngjes?"
+        },
+        {
+          "en": "Mark: Breakfast is from seven to ten o'clock. Here is your room key. Enjoy your stay!",
+          "sq": "Mark: Mëngjesi është nga ora shtatë deri në dhjetë. Ja çelësi i dhomës suaj. Këndshëm qëndrimin!"
+        }
+      ]
     }
   ]
 }

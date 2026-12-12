@@ -175,16 +175,16 @@
     },
     {
       "id": "v-a2-u09-work-career-train",
-      "lemma": "train",
+      "lemma": "delegate",
       "pos": "verb",
-      "ipaUs": "/train/",
-      "ipaUk": "/train/",
+      "ipaUs": "/delegate/",
+      "ipaUk": "/delegate/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "trajnoj",
-          "exampleEn": "We train new hires in October.",
-          "exampleSq": "Trajnojmë të punësuarit e rinj në tetor.",
+          "meaningSq": "delegoj detyra",
+          "exampleEn": "Good managers delegate tasks clearly.",
+          "exampleSq": "Menaxherët e mirë delegojnë qartë detyrat.",
           "collocations": []
         }
       ]
@@ -271,32 +271,32 @@
     },
     {
       "id": "v-a2-u09-work-career-hire",
-      "lemma": "hire",
+      "lemma": "evaluate",
       "pos": "verb",
-      "ipaUs": "/hire/",
-      "ipaUk": "/hire/",
+      "ipaUs": "/evaluate/",
+      "ipaUk": "/evaluate/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "punësoj",
-          "exampleEn": "They hired three new engineers.",
-          "exampleSq": "Ata punësuan tre inxhinierë të rinj.",
+          "meaningSq": "vlerësoj",
+          "exampleEn": "We evaluate team goals every quarter.",
+          "exampleSq": "Vlerësojmë objektivat e ekipit çdo tremujor.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u09-work-career-succeed",
-      "lemma": "succeed",
+      "lemma": "advance",
       "pos": "verb",
-      "ipaUs": "/succeed/",
-      "ipaUk": "/succeed/",
+      "ipaUs": "/advance/",
+      "ipaUk": "/advance/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "ia dal me sukses",
-          "exampleEn": "Preparation helps you succeed.",
-          "exampleSq": "Përgatitja të ndihmon të kesh sukses.",
+          "meaningSq": "përparoj në karrierë",
+          "exampleEn": "English helps you advance faster.",
+          "exampleSq": "Anglishtja të ndihmon të përparosh më shpejt.",
           "collocations": []
         }
       ]
@@ -335,16 +335,16 @@
     },
     {
       "id": "v-a2-u09-work-career-flexible",
-      "lemma": "flexible",
+      "lemma": "proactive",
       "pos": "adjective",
-      "ipaUs": "/flexible/",
-      "ipaUk": "/flexible/",
+      "ipaUs": "/proactive/",
+      "ipaUk": "/proactive/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "fleksibël",
-          "exampleEn": "Employers value flexible teammates.",
-          "exampleSq": "Punëdhënësit vlerësojnë kolegët fleksibël.",
+          "meaningSq": "proaktiv / me iniciativë",
+          "exampleEn": "Proactive teammates spot risks early.",
+          "exampleSq": "Kolegët proaktivë i dallojnë rreziqet herët.",
           "collocations": []
         }
       ]
@@ -532,15 +532,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"freelance\" në kontekstin e mësimit?",
       "options": [
-        "pozicion pune",
-        "kandidat",
-        "punëdhënës",
+        "në distancë",
+        "bashkëpunoj",
+        "delegoj detyra",
         "i pavarur (freelance)"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"freelance\" në shqip do të thotë \"i pavarur (freelance)\". Shembull: \"Many designers do freelance work.\""
     },
     {
@@ -549,10 +547,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "remote",
       "options": [
-        "position",
-        "candidate",
+        "present",
+        "punctual",
         "remote",
-        "employer"
+        "good at"
       ],
       "correctIndex": 2,
       "errorTags": [
@@ -604,14 +602,12 @@
       "promptSq": "Çfarë do të thotë \"train\" në kontekstin e mësimit?",
       "options": [
         "trajnoj",
-        "pozicion pune",
-        "kandidat",
-        "punëdhënës"
+        "me vetëbesim",
+        "i përkushtuar",
+        "ngarkesë pune"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"train\" në shqip do të thotë \"trajnoj\". Shembull: \"We train new hires in October.\""
     },
     {
@@ -620,9 +616,9 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "assist",
       "options": [
-        "position",
-        "candidate",
-        "employer",
+        "vacancy",
+        "applicant",
+        "employee",
         "assist"
       ],
       "correctIndex": 3,
@@ -663,8 +659,7 @@
       ],
       "hintSq": "Përdor fjalën \"negotiate\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Negotiate the start date politely.\"."
     },
@@ -673,15 +668,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"sign\" në kontekstin e mësimit?",
       "options": [
-        "pozicion pune",
+        "i zoti në",
         "nënshkruaj",
-        "kandidat",
-        "punëdhënës"
+        "rekrutues burimesh njerëzore",
+        "mentor / udhëzues"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"sign\" në shqip do të thotë \"nënshkruaj\". Shembull: \"Sign and return the form.\""
     },
     {
@@ -691,9 +684,9 @@
       "audioTextEn": "resign",
       "options": [
         "resign",
-        "position",
-        "candidate",
-        "employer"
+        "reference",
+        "supervisor",
+        "negotiate"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -733,10 +726,7 @@
         "Preparation helps you succeed"
       ],
       "hintSq": "Përdor fjalën \"succeed\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Preparation helps you succeed.\"."
     }
   ]

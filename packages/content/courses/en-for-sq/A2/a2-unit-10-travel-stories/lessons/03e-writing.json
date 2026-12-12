@@ -11,217 +11,237 @@
     {
       "id": "a2-u10-travel-stories-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"refund\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Email mikut për një udhëtim të kaluar» (email), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "rimbursim",
-        "marrja e bagazheve",
-        "doganë"
+        "Hi Arben, Last weekend I went to Korça with my family.",
+        "Hey dude, answer me right now!",
+        "Best regards, thank you very much.",
+        "Goodbye and see you next year!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"refund\" në shqip do të thotë \"rimbursim\". Shembull: \"Ask for a refund if canceled.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë email është: \"Hi Arben, Last weekend I went to Korça with my family.\"."
     },
     {
       "id": "a2-u10-travel-stories-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "compensation",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Email mikut për një udhëtim të kaluar»: \"Our hotel near the bazaar was comfortable ___ much cheaper than in summer.\"",
       "options": [
-        "luggage",
-        "baggage claim",
-        "customs",
-        "compensation"
+        "because",
+        "and",
+        "but",
+        "so"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"compensation\" (dëmshpërblim)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a2-u10-travel-stories-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kontrollo te sendet e humbura për çantën.\"",
-      "tokens": [
-        "Check",
-        "lost",
-        "and",
-        "found",
-        "for",
-        "your",
-        "bag",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Email mikut për një udhëtim të kaluar» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "Our hotel near the bazaar were comfortable and much cheaper than in summer.",
+        "Our hotel near the bazaar was comfortable and much cheaper than on summer.",
+        "Our hotel near the bazaar was comfortable and much cheaper than in summer.",
+        "Our hotel near bazaar was comfortable and much cheaper than in summer."
       ],
-      "acceptedEn": [
-        "Check lost and found for your bag.",
-        "Check lost and found for your bag"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Check lost and found for your bag.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"Our hotel near the bazaar was comfortable and much cheaper than in summer.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a2-u10-travel-stories-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Paraqit një ankesë të sjellshme me shkrim.\"",
-      "acceptedEn": [
-        "Submit a polite written complaint.",
-        "Submit a polite written complaint"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Email mikut për një udhëtim të kaluar»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about.",
+        "Best, Besa"
       ],
-      "hintSq": "Përdor fjalën \"complaint\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Submit a polite written complaint.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"Best, Besa\"."
     },
     {
       "id": "a2-u10-travel-stories-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"solution\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Email mikut për një udhëtim të kaluar» — went (shkova):",
+      "sentenceWithBlank": "Hi Arben, Last weekend I ___ to Korça with my family.",
+      "accepted": [
+        "went"
+      ],
       "options": [
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "zgjidhje",
-        "doganë"
+        "went",
+        "embassy",
+        "concierge",
+        "baggage claim"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"solution\" në shqip do të thotë \"zgjidhje\". Shembull: \"Staff offered a quick solution.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"went\": \"Hi Arben, Last weekend I went to Korça with my family.\"."
     },
     {
       "id": "a2-u10-travel-stories-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "insurance",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Email mikut për një udhëtim të kaluar» — hotel (hotel):",
+      "sentenceWithBlank": "Our ___ near the bazaar was comfortable and much cheaper than in summer.",
+      "accepted": [
+        "hotel"
+      ],
       "options": [
-        "insurance",
-        "luggage",
-        "baggage claim",
-        "customs"
+        "hotel",
+        "itinerary card",
+        "compensation",
+        "lost and found"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"insurance\" (sigurim udhëtimi)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"hotel\": \"Our hotel near the bazaar was comfortable and much cheaper than in summer.\"."
     },
     {
       "id": "a2-u10-travel-stories-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Milano ishte destinacioni i tij përfundimtar.\"",
-      "tokens": [
-        "Milan",
-        "was",
-        "his",
-        "final",
-        "destination",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Email mikut për një udhëtim të kaluar» — because (sepse):",
+      "sentenceWithBlank": "We walked in the old streets ___ the weather was sunny.",
+      "accepted": [
+        "because"
       ],
-      "acceptedEn": [
-        "Milan was his final destination.",
-        "Milan was his final destination"
+      "options": [
+        "because",
+        "currency",
+        "adapter",
+        "guide"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Milan was his final destination.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"because\": \"We walked in the old streets because the weather was sunny.\"."
     },
     {
       "id": "a2-u10-travel-stories-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Merr rrugën bregdetare drejt jugut.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Email mikut për një udhëtim të kaluar»: \"Përshëndetje Arben, Fundjavën e kaluar shkova në Korçë me familjen.\"",
+      "tokens": [
+        "from",
+        "Last",
+        "for",
+        "I",
+        "family",
+        "does",
+        "with",
+        "Arben",
+        "Hi",
+        "went",
+        "Korça",
+        "my",
+        "to",
+        "weekend"
+      ],
       "acceptedEn": [
-        "Take the coastal route south.",
-        "Take the coastal route south"
+        "Hi Arben, Last weekend I went to Korça with my family.",
+        "Hi Arben Last weekend I went to Korça with my family"
       ],
-      "hintSq": "Përdor fjalën \"route\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Take the coastal route south.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"Hi Arben, Last weekend I went to Korça with my family.\"."
     },
     {
       "id": "a2-u10-travel-stories-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"border\" në kontekstin e mësimit?",
-      "options": [
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "doganë",
-        "kufi"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"border\" në shqip do të thotë \"kufi\". Shembull: \"Show passports at the border.\""
-    },
-    {
-      "id": "a2-u10-travel-stories-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "currency",
-      "options": [
-        "luggage",
-        "currency",
-        "baggage claim",
-        "customs"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"currency\" (monedhë)."
-    },
-    {
-      "id": "a2-u10-travel-stories-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Paketo një përshtatës prize universal.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Email mikut për një udhëtim të kaluar»: \"Hoteli ynë pranë pazarit ishte i rehatshëm dhe shumë më i lirë se në verë.\"",
       "tokens": [
-        "Pack",
-        "a",
-        "universal",
-        "power",
-        "adapter",
-        "is",
-        "are",
-        "to"
+        "summer",
+        "the",
+        "was",
+        "in",
+        "comfortable",
+        "Our",
+        "bazaar",
+        "much",
+        "cheaper",
+        "near",
+        "and",
+        "than",
+        "hotel"
       ],
       "acceptedEn": [
-        "Pack a universal power adapter.",
-        "Pack a universal power adapter"
+        "Our hotel near the bazaar was comfortable and much cheaper than in summer.",
+        "Our hotel near the bazaar was comfortable and much cheaper than in summer"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Pack a universal power adapter.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"Our hotel near the bazaar was comfortable and much cheaper than in summer.\"."
+    },
+    {
+      "id": "a2-u10-travel-stories-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Email mikut për një udhëtim të kaluar»: \"Ushqimi ishte i shkëlqyer dhe mezi pres të shkoj prapë!\"",
+      "tokens": [
+        "was",
+        "again",
+        "The",
+        "forward",
+        "great",
+        "look",
+        "I",
+        "to",
+        "have",
+        "a",
+        "did",
+        "food",
+        "and",
+        "going"
+      ],
+      "acceptedEn": [
+        "The food was great, and I look forward to going again!",
+        "The food was great and I look forward to going again"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"The food was great, and I look forward to going again!\"."
+    },
+    {
+      "id": "a2-u10-travel-stories-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Email mikut për një udhëtim të kaluar» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Hi Arben, Last weekend I went to Korça with my family.",
+      "options": [
+        "Our hotel near the bazaar was comfortable and much cheaper than in summer.",
+        "Best, Besa",
+        "Please send the package to the northern station before noon.",
+        "Hi Arben, Last weekend I went to Korça with my family."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Hi Arben, Last weekend I went to Korça with my family.\"."
     },
     {
       "id": "a2-u10-travel-stories-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Guida jonë lokale fliste anglisht shkëlqyeshëm.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Email mikut për një udhëtim të kaluar»: \"Përshëndetje Arben, Fundjavën e kaluar shkova në Korçë me familjen.\"",
       "acceptedEn": [
-        "Our local guide spoke great English.",
-        "Our local guide spoke great English"
+        "Hi Arben, Last weekend I went to Korça with my family.",
+        "Hi Arben Last weekend I went to Korça with my family",
+        "Hi Arben, Last weekend I went to Korça with my family"
       ],
-      "hintSq": "Përdor fjalën \"guide\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Our local guide spoke great English.\"."
+      "hintSq": "Përdor fjalorin e detyrës («went», «hotel»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"Hi Arben, Last weekend I went to Korça with my family.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Email mikut për një udhëtim të kaluar",
+      "en": "Fjalët kyçe: went  •  hotel  •  because  •  great (min. 40 fjalë)",
+      "noteSq": "Shkruaj një email të shkurtër në anglisht (të paktën 40 fjalë) për një udhëtim që bëre kohët e fundit. Përdor kohën e shkuar ('went, stayed, visited') dhe jep një arsye me 'because'. Kontrollo: Përshëndetja dhe ku udhëtove në të shkuarën ('I went to...'); Si ishte hoteli ose vendi dhe pse të pëlqeu ('because...'); Mbyllje e sjellshme e emailit ('Best regards / Talk soon')."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hi Arben, Last weekend I went to Korça with my family. Our hotel near the bazaar was comfortable and much cheaper than in summer. We walked in the old streets because the weather was sunny. The food was great, and I look forward to going again! Best, Besa",
+          "sq": "Përshëndetje Arben, Fundjavën e kaluar shkova në Korçë me familjen. Hoteli ynë pranë pazarit ishte i rehatshëm dhe shumë më i lirë se në verë. Ecëm nëpër rrugët e vjetra sepse koha ishte me diell. Ushqimi ishte i shkëlqyer dhe mezi pres të shkoj prapë! Gjithë të mirat, Besa"
+        }
+      ]
     }
   ]
 }

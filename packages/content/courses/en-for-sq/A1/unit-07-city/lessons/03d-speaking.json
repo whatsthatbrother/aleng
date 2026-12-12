@@ -11,215 +11,253 @@
     {
       "id": "a1-u07-city-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"bridge\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Si të shkosh te stacioni qendror», Liam të thotë: \"Hello! You look a bit lost. Can I help you find a place?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "rrugë",
-        "urë",
-        "bulevard",
-        "shesh"
+        "So I go straight to the square and turn right at the corner?",
+        "How many minutes is it on foot? Thank you so much!",
+        "Excuse me, could you tell me where the central station is?",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"bridge\" në shqip do të thotë \"urë\". Shembull: \"Walk across the stone bridge.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Pyet për stacionin ose farmacinë\", përgjigjja model është: \"Excuse me, could you tell me where the central station is?\"."
     },
     {
       "id": "a1-u07-city-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "traffic light",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Si të shkosh te stacioni qendror», Liam pyet: \"Sure! Walk straight along this street and turn right at the square.\". Si përgjigjesh natyrshëm?",
       "options": [
-        "street",
-        "avenue",
-        "square",
-        "traffic light"
+        "Excuse me, could you tell me where the central station is?",
+        "How many minutes is it on foot? Thank you so much!",
+        "The museum on the corner closes at five on Mondays.",
+        "So I go straight to the square and turn right at the corner?"
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Konfirmo drejtimin ose semaforin\" është: \"So I go straight to the square and turn right at the corner?\"."
+    },
+    {
+      "id": "a1-u07-city-l03d-speaking-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Si të shkosh te stacioni qendror», Liam thotë: \"Yes, exactly! You will see the bridge right after that.\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "How many minutes is it on foot? Thank you so much!",
+        "Excuse me, could you tell me where the central station is?",
+        "So I go straight to the square and turn right at the corner?",
+        "I usually prefer green tea instead of cold lemonade."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"How many minutes is it on foot? Thank you so much!\"."
+    },
+    {
+      "id": "a1-u07-city-l03d-speaking-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Liam në «Si të shkosh te stacioni qendror» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Hello! You look a bit lost. Can I help you find a place?",
+      "options": [
+        "Patjetër! Ec drejt përgjatë kësaj rruge dhe kthehu djathtas te sheshi.",
+        "Po, pikërisht! Do ta shohësh urën menjëherë pas saj.",
+        "Përshëndetje! Dukesh pak i humbur. A mund të të ndihmoj të gjesh ndonjë vend?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Liam tha: \"Hello! You look a bit lost. Can I help you find a place?\" → \"Përshëndetje! Dukesh pak i humbur. A mund të të ndihmoj të gjesh ndonjë vend?\"."
+    },
+    {
+      "id": "a1-u07-city-l03d-speaking-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Si të shkosh te stacioni qendror» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Excuse me, where is the central station?",
+      "options": [
+        "Do I turn left at the traffic light?",
+        "How many minutes is it on foot?",
+        "My cousin bought a yellow bicycle last winter.",
+        "Excuse me, where is the central station?"
       ],
       "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"traffic light\" (semafor)."
-    },
-    {
-      "id": "a1-u07-city-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Përdor gjithmonë vijat e bardha.\"",
-      "tokens": [
-        "Always",
-        "use",
-        "the",
-        "crosswalk",
-        "is",
-        "are",
-        "to"
-      ],
-      "acceptedEn": [
-        "Always use the crosswalk.",
-        "Always use the crosswalk"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Always use the crosswalk.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u07-city-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Qëndro në trotuar kur ecën.\"",
-      "acceptedEn": [
-        "Stay on the sidewalk when walking.",
-        "Stay on the sidewalk when walking"
-      ],
-      "hintSq": "Përdor fjalën \"sidewalk\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Stay on the sidewalk when walking.\"."
-    },
-    {
-      "id": "a1-u07-city-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"bank\" në kontekstin e mësimit?",
-      "options": [
-        "rrugë",
-        "bulevard",
-        "bankë",
-        "shesh"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"bank\" në shqip do të thotë \"bankë\". Shembull: \"The bank opens at eight-thirty.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"Excuse me, where is the central station?\"."
     },
     {
       "id": "a1-u07-city-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "post office",
+      "promptSq": "Dëgjo pyetjen e tretë të Liam në «Si të shkosh te stacioni qendror» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Yes, exactly! You will see the bridge right after that.",
       "options": [
-        "post office",
-        "street",
-        "avenue",
-        "square"
+        "Yes, exactly! You will see the bridge right after that.",
+        "Hello! You look a bit lost. Can I help you find a place?",
+        "Sure! Walk straight along this street and turn right at the square.",
+        "Excuse me, where is the central station?"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"post office\" (postë)."
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"Yes, exactly! You will see the bridge right after that.\" (Po, pikërisht! Do ta shohësh urën menjëherë pas saj.)."
     },
     {
       "id": "a1-u07-city-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Si të shkosh te stacioni qendror» (Pyet për stacionin ose farmacinë):",
+      "sentenceWithBlank": "Excuse me, could you tell me where the central ___ is?",
+      "accepted": [
+        "station"
+      ],
+      "options": [
+        "station",
+        "left",
+        "right",
+        "straight"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Excuse me, could you tell me where the central station is?\"."
+    },
+    {
+      "id": "a1-u07-city-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Si të shkosh te stacioni qendror» (Konfirmo drejtimin ose semaforin):",
+      "sentenceWithBlank": "So I go ___ to the square and turn right at the corner?",
+      "accepted": [
+        "straight"
+      ],
+      "options": [
+        "straight",
+        "bank",
+        "post office",
+        "intersection"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"So I go straight to the square and turn right at the corner?\"."
+    },
+    {
+      "id": "a1-u07-city-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A ka ndonjë farmaci këtu afër?\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Si të shkosh te stacioni qendror» (Pyet për stacionin ose farmacinë):",
       "tokens": [
-        "Is",
-        "there",
-        "a",
-        "pharmacy",
-        "nearby",
-        "are",
+        "me",
+        "you",
+        "where",
+        "the",
+        "me",
+        "station",
+        "do",
+        "in",
+        "is",
+        "central",
+        "tell",
+        "could",
+        "Excuse",
+        "were"
+      ],
+      "acceptedEn": [
+        "Excuse me, could you tell me where the central station is?",
+        "Excuse me could you tell me where the central station is"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"Excuse me, could you tell me where the central station is?\"."
+    },
+    {
+      "id": "a1-u07-city-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Si të shkosh te stacioni qendror» (Konfirmo drejtimin ose semaforin):",
+      "tokens": [
+        "go",
+        "I",
+        "So",
+        "square",
+        "the",
+        "right",
+        "turn",
+        "at",
         "to",
+        "straight",
+        "corner",
+        "and",
         "the"
       ],
       "acceptedEn": [
-        "Is there a pharmacy nearby?",
-        "Is there a pharmacy nearby"
+        "So I go straight to the square and turn right at the corner?",
+        "So I go straight to the square and turn right at the corner"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Is there a pharmacy nearby?\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u07-city-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Spitali është dhjetë minuta larg.\"",
-      "acceptedEn": [
-        "The hospital is ten minutes away.",
-        "The hospital is ten minutes away"
-      ],
-      "hintSq": "Përdor fjalën \"hospital\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The hospital is ten minutes away.\"."
-    },
-    {
-      "id": "a1-u07-city-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"museum\" në kontekstin e mësimit?",
-      "options": [
-        "rrugë",
-        "bulevard",
-        "shesh",
-        "muze"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"museum\" në shqip do të thotë \"muze\". Shembull: \"The history museum opens at nine.\""
-    },
-    {
-      "id": "a1-u07-city-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "park",
-      "options": [
-        "street",
-        "park",
-        "avenue",
-        "square"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"park\" (park)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"So I go straight to the square and turn right at the corner?\"."
     },
     {
       "id": "a1-u07-city-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Le të shkojmë në kinema sonte.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Si të shkosh te stacioni qendror» (Pyet sa larg është dhe falëndero):",
       "tokens": [
-        "Let's",
-        "go",
-        "to",
-        "the",
-        "cinema",
-        "tonight",
+        "for",
+        "foot",
         "is",
-        "are",
-        "a"
+        "on",
+        "do",
+        "it",
+        "minutes",
+        "from",
+        "many",
+        "How"
       ],
       "acceptedEn": [
-        "Let's go to the cinema tonight.",
-        "Let's go to the cinema tonight"
+        "How many minutes is it on foot?",
+        "How many minutes is it on foot"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Let's go to the cinema tonight.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"How many minutes is it on foot?\"."
     },
     {
       "id": "a1-u07-city-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Studio qetësisht në bibliotekë.\"",
-      "acceptedEn": [
-        "Study quietly in the library.",
-        "Study quietly in the library"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Liam në «Si të shkosh te stacioni qendror» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a1-u07-city-l03d-speaking-ex12-p1",
+          "en": "Hello! You look a bit lost. Can I help you find a place?",
+          "sq": "Pyet për stacionin ose farmacinë"
+        },
+        {
+          "id": "a1-u07-city-l03d-speaking-ex12-p2",
+          "en": "Sure! Walk straight along this street and turn right at the square.",
+          "sq": "Konfirmo drejtimin ose semaforin"
+        },
+        {
+          "id": "a1-u07-city-l03d-speaking-ex12-p3",
+          "en": "Yes, exactly! You will see the bridge right after that.",
+          "sq": "Pyet sa larg është dhe falëndero"
+        }
       ],
-      "hintSq": "Përdor fjalën \"library\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Study quietly in the library.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Si të shkosh te stacioni qendror»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Si të shkosh te stacioni qendror",
+      "en": "Excuse me, where is the central station?  •  Do I turn left at the traffic light?  •  How many minutes is it on foot?",
+      "noteSq": "Ndodhesh në qendër të një qyteti të ri dhe pyet një kalimtar për rrugën drejt stacionit. Objektivat: Pyet me mirësjellje ku ndodhet stacioni; Konfirmo drejtimin (majtas, djathtas, drejt); Pyet sa minuta larg është në këmbë."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Liam (Kalimtari vendas)",
+      "items": [
+        {
+          "en": "Liam: \"Hello! You look a bit lost. Can I help you find a place?\"  →  Ti: \"Excuse me, could you tell me where the central station is?\"",
+          "sq": "Përshëndetje! Dukesh pak i humbur. A mund të të ndihmoj të gjesh ndonjë vend? (Objektivi: Pyet për stacionin ose farmacinë)"
+        },
+        {
+          "en": "Liam: \"Sure! Walk straight along this street and turn right at the square.\"  →  Ti: \"So I go straight to the square and turn right at the corner?\"",
+          "sq": "Patjetër! Ec drejt përgjatë kësaj rruge dhe kthehu djathtas te sheshi. (Objektivi: Konfirmo drejtimin ose semaforin)"
+        },
+        {
+          "en": "Liam: \"Yes, exactly! You will see the bridge right after that.\"  →  Ti: \"How many minutes is it on foot? Thank you so much!\"",
+          "sq": "Po, pikërisht! Do ta shohësh urën menjëherë pas saj. (Objektivi: Pyet sa larg është dhe falëndero)"
+        }
+      ]
     }
   ]
 }

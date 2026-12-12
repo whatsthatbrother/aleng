@@ -114,16 +114,16 @@
   "vocabItems": [
     {
       "id": "v-a1-u12-travel-hotel",
-      "lemma": "hotel",
+      "lemma": "hostel",
       "pos": "noun",
-      "ipaUs": "/hotel/",
-      "ipaUk": "/hotel/",
+      "ipaUs": "/hostel/",
+      "ipaUk": "/hostel/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "hotel",
-          "exampleEn": "The hotel is near the old town.",
-          "exampleSq": "Hoteli është pranë qytetit të vjetër.",
+          "meaningSq": "bujtinë rinore / hostel",
+          "exampleEn": "Backpackers share kitchens at a hostel.",
+          "exampleSq": "Udhëtarët ndajnë kuzhinën në bujtinë.",
           "collocations": []
         }
       ]
@@ -306,16 +306,16 @@
     },
     {
       "id": "v-a1-u12-travel-book",
-      "lemma": "book",
-      "pos": "verb",
-      "ipaUs": "/book/",
-      "ipaUk": "/book/",
+      "lemma": "lighthouse",
+      "pos": "noun",
+      "ipaUs": "/lighthouse/",
+      "ipaUk": "/lighthouse/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "rezervoj",
-          "exampleEn": "Book your train tickets early.",
-          "exampleSq": "Rezervo biletat e trenit herët.",
+          "meaningSq": "far detar",
+          "exampleEn": "We walked out to the old lighthouse.",
+          "exampleSq": "Ecëm deri te fari i vjetër detar.",
           "collocations": []
         }
       ]
@@ -533,18 +533,16 @@
     {
       "id": "a1-u12-travel-l01b-vocab-2-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"hotel\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"The aircraft rolled down the runway.\", çfarë do të thotë \"runway\"?",
       "options": [
-        "udhëtoj",
-        "hotel",
         "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
+        "tren",
+        "autobus",
+        "pistë avioni"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"hotel\" në shqip do të thotë \"hotel\". Shembull: \"The hotel is near the old town.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "\"runway\" në shqip do të thotë \"pistë avioni\" («Avioni u lëshua përgjatë pistës.»)."
     },
     {
       "id": "a1-u12-travel-l01b-vocab-2-ex02",
@@ -552,12 +550,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "reception",
       "options": [
-        "travel",
+        "delay",
+        "board",
         "reception",
-        "trip",
-        "journey"
+        "explore"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -607,15 +605,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"check-in\" në kontekstin e mësimit?",
       "options": [
-        "udhëtoj",
-        "udhëtim i shkurtër",
         "regjistrim hyrjeje",
-        "udhëtim (rrugëtim)"
+        "korridor (avioni/treni)",
+        "valixhe",
+        "nisje"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"check-in\" në shqip do të thotë \"regjistrim hyrjeje\". Shembull: \"Online check-in saves time.\""
     },
     {
@@ -624,12 +620,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "departure",
       "options": [
-        "travel",
+        "flight",
         "trip",
-        "departure",
-        "journey"
+        "plane",
+        "departure"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -679,15 +675,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"platform\" në kontekstin e mësimit?",
       "options": [
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)",
-        "peron"
+        "paketoj",
+        "peron",
+        "anuloj",
+        "pasaportë"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"platform\" në shqip do të thotë \"peron\". Shembull: \"The train leaves from platform two.\""
     },
     {
@@ -696,12 +690,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "guidebook",
       "options": [
-        "travel",
-        "trip",
-        "journey",
-        "guidebook"
+        "guidebook",
+        "departure",
+        "souvenir",
+        "board"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -740,10 +734,7 @@
         "Many tourists visit Sarandë in July"
       ],
       "hintSq": "Përdor fjalën \"tourist\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Many tourists visit Sarandë in July.\"."
     }
   ]

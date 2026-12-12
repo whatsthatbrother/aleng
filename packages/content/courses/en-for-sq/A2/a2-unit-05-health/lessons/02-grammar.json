@@ -265,14 +265,12 @@
       "promptSq": "Çfarë do të thotë \"health\" në kontekstin e mësimit?",
       "options": [
         "shëndet",
-        "simptomë",
-        "temperaturë / ethe",
-        "kollë"
+        "fashë",
+        "vitaminë",
+        "marr frymë"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"health\" në shqip do të thotë \"shëndet\". Shembull: \"Good sleep protects your health.\""
     },
     {
@@ -281,10 +279,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "symptom",
       "options": [
-        "health",
+        "mild",
         "symptom",
         "fever",
-        "cough"
+        "wellness"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -326,26 +324,23 @@
       ],
       "hintSq": "Përdor fjalën \"cough\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Drink warm tea for a cough.\"."
     },
     {
       "id": "a2-u05-l02-grammar-ex12",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"headache\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Daily walks support overall wellness.\", çfarë do të thotë \"wellness\"?",
       "options": [
-        "shëndet",
-        "dhimbje koke",
-        "simptomë",
-        "temperaturë / ethe"
+        "këshillë (e panumërueshme)",
+        "mirëqenie fizike e mendore",
+        "marr frymë",
+        "i dhimbshëm"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"headache\" në shqip do të thotë \"dhimbje koke\". Shembull: \"Fresh air helps my headache.\""
+      "errorTags": [],
+      "explanationSq": "\"wellness\" në shqip do të thotë \"mirëqenie fizike e mendore\" («Ecjet ditore mbështesin mirëqenien e përgjithshme.»)."
     }
   ]
 }

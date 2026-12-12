@@ -177,16 +177,16 @@
     },
     {
       "id": "v-a1-u04-food-menu",
-      "lemma": "menu",
+      "lemma": "honey",
       "pos": "noun",
-      "ipaUs": "/menu/",
-      "ipaUk": "/menu/",
+      "ipaUs": "/honey/",
+      "ipaUk": "/honey/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "menu",
-          "exampleEn": "Could we see the menu, please?",
-          "exampleSq": "A mund ta shohim menunë, ju lutem?",
+          "meaningSq": "mjaltë",
+          "exampleEn": "Add a spoon of honey to tea.",
+          "exampleSq": "Shto një lugë mjaltë në çaj.",
           "collocations": []
         }
       ]
@@ -534,15 +534,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"orange\" në kontekstin e mësimit?",
       "options": [
-        "bukë",
-        "portokall",
-        "djathë",
-        "vezë"
+        "i ëmbël",
+        "mollë",
+        "lëng frutash",
+        "portokall"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"orange\" në shqip do të thotë \"portokall\". Shembull: \"This orange is very juicy.\""
     },
     {
@@ -551,12 +549,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "tomato",
       "options": [
-        "bread",
+        "hungry",
+        "coffee",
         "tomato",
-        "cheese",
-        "egg"
+        "milk"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -594,26 +592,23 @@
       ],
       "hintSq": "Përdor fjalën \"cake\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Let's share a piece of cake.\"."
     },
     {
       "id": "a1-u04-food-l01b-vocab-2-ex05",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"menu\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"I eat an apple every day.\", çfarë do të thotë \"apple\"?",
       "options": [
-        "bukë",
-        "djathë",
-        "menu",
-        "vezë"
+        "mollë",
+        "çaj",
+        "supë",
+        "oriz"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"menu\" në shqip do të thotë \"menu\". Shembull: \"Could we see the menu, please?\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"apple\" në shqip do të thotë \"mollë\" («Ha një mollë çdo ditë.»)."
     },
     {
       "id": "a1-u04-food-l01b-vocab-2-ex06",
@@ -621,12 +616,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "waiter",
       "options": [
-        "bread",
-        "cheese",
-        "waiter",
-        "egg"
+        "fruit",
+        "potato",
+        "breakfast",
+        "waiter"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -667,8 +662,7 @@
       ],
       "hintSq": "Përdor fjalën \"glass\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Give me a glass of cold water.\"."
     },
@@ -677,15 +671,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"bottle\" në kontekstin e mësimit?",
       "options": [
-        "bukë",
-        "djathë",
-        "vezë",
-        "shishe"
+        "tortë / kek",
+        "shishe",
+        "pjatë",
+        "gatuaj"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"bottle\" në shqip do të thotë \"shishe\". Shembull: \"We need a bottle of still water.\""
     },
     {
@@ -694,12 +686,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "plate",
       "options": [
-        "bread",
-        "cheese",
-        "egg",
-        "plate"
+        "plate",
+        "sweet",
+        "apple",
+        "tea"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -738,8 +730,7 @@
       ],
       "hintSq": "Përdor fjalën \"spoon\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Use a spoon for the soup.\"."
     }

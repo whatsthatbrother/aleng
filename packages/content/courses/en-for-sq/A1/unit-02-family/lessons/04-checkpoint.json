@@ -78,12 +78,12 @@
       "promptSq": "Dëgjo dhe zgjidh:",
       "audioTextEn": "Say hi to your family!",
       "options": [
-        "Të fala familjes!",
         "Sa vjeç je?",
         "Kjo është motra ime.",
+        "Të fala familjes!",
         "Kam dy vëllezër."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Say hi to your family!' = Të fala familjes!",
       "errorTags": []
     },
@@ -92,16 +92,14 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"family\"?",
       "options": [
-        "bibliotekë",
+        "bijë / vajzë",
         "familje",
-        "faturë",
-        "çelës"
+        "xhaxha / dajë",
+        "foshnjë"
       ],
       "correctIndex": 1,
       "explanationSq": "\"family\" do të thotë \"familje\". Shembull: \"We have a big family.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u02-l04-checkpoint-ex07",
@@ -128,18 +126,16 @@
     {
       "id": "a1-u02-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"grandmother\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"I have one older brother.\", çfarë do të thotë \"brother\"?",
       "options": [
-        "bir / djalë",
-        "bijë / vajzë",
-        "gjyshe",
-        "bashkëshort / burrë"
+        "ndaj",
+        "gjithmonë",
+        "vëlla",
+        "i afërt"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"grandmother\" në shqip do të thotë \"gjyshe\". Shembull: \"My grandmother bakes fresh bread.\""
+      "errorTags": [],
+      "explanationSq": "\"brother\" në shqip do të thotë \"vëlla\" («Kam një vëlla më të madh.»)."
     },
     {
       "id": "a1-u02-l04-checkpoint-ex09",
@@ -147,12 +143,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "grandfather",
       "options": [
-        "son",
-        "grandfather",
-        "daughter",
-        "husband"
+        "relative",
+        "young",
+        "married",
+        "grandfather"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -190,10 +186,7 @@
         "My aunt visits us on Sundays"
       ],
       "hintSq": "Përdor fjalën \"aunt\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"My aunt visits us on Sundays.\"."
     },
     {
@@ -201,15 +194,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"cousin\" në kontekstin e mësimit?",
       "options": [
-        "bir / djalë",
-        "bijë / vajzë",
-        "bashkëshort / burrë",
+        "prindërit",
+        "gjyshe",
+        "fëmijë",
         "kushëri / kushërirë"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"cousin\" në shqip do të thotë \"kushëri / kushërirë\". Shembull: \"I have four cousins in Vlorë.\""
     }
   ]

@@ -115,16 +115,16 @@
   "vocabItems": [
     {
       "id": "v-a2-u03-experiences-since",
-      "lemma": "since",
-      "pos": "preposition",
-      "ipaUs": "/since/",
-      "ipaUk": "/since/",
+      "lemma": "snorkel",
+      "pos": "verb",
+      "ipaUs": "/snorkel/",
+      "ipaUk": "/snorkel/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "që nga (pikë kohore)",
-          "exampleEn": "He has lived here since 2021.",
-          "exampleSq": "Ai jeton këtu që nga viti 2021.",
+          "meaningSq": "zhytje me tub frymëmarrjeje",
+          "exampleEn": "I have snorkeled in crystal water.",
+          "exampleSq": "Kam bërë zhytje me tub në ujë të kristaltë.",
           "collocations": []
         }
       ]
@@ -323,16 +323,16 @@
     },
     {
       "id": "v-a2-u03-experiences-lost",
-      "lemma": "lost",
+      "lemma": "paddle",
       "pos": "verb",
-      "ipaUs": "/lost/",
-      "ipaUk": "/lost/",
+      "ipaUs": "/paddle/",
+      "ipaUk": "/paddle/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "humbur (V3 of lose)",
-          "exampleEn": "Oh no, I have lost my key!",
-          "exampleSq": "Oh jo, kam humbur çelësin!",
+          "meaningSq": "vozis me lopatë",
+          "exampleEn": "They have paddled across the bay.",
+          "exampleSq": "Ata kanë vozitur përtej gjirit.",
           "collocations": []
         }
       ]
@@ -371,16 +371,16 @@
     },
     {
       "id": "v-a2-u03-experiences-taste",
-      "lemma": "taste",
+      "lemma": "adapt",
       "pos": "verb",
-      "ipaUs": "/taste/",
-      "ipaUk": "/taste/",
+      "ipaUs": "/adapt/",
+      "ipaUk": "/adapt/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "shijoj",
-          "exampleEn": "Have you tasted mountain honey?",
-          "exampleSq": "A e ke shijuar mjaltin e malit?",
+          "meaningSq": "përshtatem",
+          "exampleEn": "She adapted quickly to a new city.",
+          "exampleSq": "Ajo u përshtat shpejt në qytetin e ri.",
           "collocations": []
         }
       ]
@@ -435,16 +435,16 @@
     },
     {
       "id": "v-a2-u03-experiences-proud",
-      "lemma": "proud",
-      "pos": "adjective",
-      "ipaUs": "/proud/",
-      "ipaUk": "/proud/",
+      "lemma": "encounter",
+      "pos": "verb",
+      "ipaUs": "/encounter/",
+      "ipaUk": "/encounter/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "krenar",
-          "exampleEn": "Be proud of what you achieved.",
-          "exampleSq": "Ji krenar për atë që ke arritur.",
+          "meaningSq": "has / ndesh",
+          "exampleEn": "We encountered friendly hikers on the trail.",
+          "exampleSq": "Ndeshëm ecës miqësorë në shteg.",
           "collocations": []
         }
       ]
@@ -536,15 +536,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"since\" në kontekstin e mësimit?",
       "options": [
-        "përvojë",
-        "aventurë",
-        "arritje",
-        "që nga (pikë kohore)"
+        "monument / pikë referimi",
+        "sapo",
+        "qenë (V3 of be)",
+        "që nga (një pikë fikse në kohë)"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"since\" në shqip do të thotë \"që nga (pikë kohore)\". Shembull: \"He has lived here since 2021.\""
     },
     {
@@ -553,12 +551,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "for",
       "options": [
-        "experience",
-        "adventure",
         "for",
-        "achievement"
+        "challenge",
+        "tradition",
+        "campfire"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -597,10 +595,7 @@
         "Have you seen that documentary"
       ],
       "hintSq": "Përdor fjalën \"seen\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Have you seen that documentary?\"."
     },
     {
@@ -609,14 +604,12 @@
       "promptSq": "Çfarë do të thotë \"done\" në kontekstin e mësimit?",
       "options": [
         "bërë (V3 of do)",
-        "përvojë",
-        "aventurë",
-        "arritje"
+        "zhytje me tub frymëmarrjeje",
+        "parë (V3 of see)",
+        "vozis me lopatë"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"done\" në shqip do të thotë \"bërë (V3 of do)\". Shembull: \"You have done a great job!\""
     },
     {
@@ -625,12 +618,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "written",
       "options": [
-        "experience",
-        "adventure",
-        "achievement",
-        "written"
+        "spoken",
+        "written",
+        "won",
+        "encounter"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -669,10 +662,7 @@
         "Have you met our new colleague"
       ],
       "hintSq": "Përdor fjalën \"met\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Have you met our new colleague?\"."
     },
     {
@@ -680,15 +670,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"taken\" në kontekstin e mësimit?",
       "options": [
-        "përvojë",
+        "mësuar",
         "marrë (V3 of take)",
-        "aventurë",
-        "arritje"
+        "ngjitem",
+        "has / ndesh"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"taken\" në shqip do të thotë \"marrë (V3 of take)\". Shembull: \"He has taken many photos.\""
     },
     {
@@ -697,12 +685,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "tried",
       "options": [
+        "horizon",
+        "discovery",
         "tried",
-        "experience",
-        "adventure",
         "achievement"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -742,7 +730,6 @@
       ],
       "hintSq": "Përdor fjalën \"learned\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"We have learned fifty new words.\"."

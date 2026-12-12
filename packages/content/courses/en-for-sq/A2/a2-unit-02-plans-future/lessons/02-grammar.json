@@ -122,12 +122,12 @@
       "kind": "multiple_choice",
       "promptSq": "Telefoni po bie tani! Si reagon në moment?",
       "options": [
+        "I'll answer it!",
         "I am going to answer it next week.",
         "I will going to answer it.",
-        "I'll answer it!",
         "say the deadline"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
@@ -217,11 +217,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "Is going to rain today.",
+        "It is going to rain today.",
         "It are going to rain today.",
-        "Not as bad as I thought.",
-        "It is going to rain today."
+        "Not as bad as I thought."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "Për motin duhet gjithmonë kryefjala 'It'. Forma e saktë: \"It is going to rain today.\".",
       "errorTags": [
         "ALB_SUBJECT_DROP"
@@ -257,18 +257,16 @@
     {
       "id": "a2-u02-l02-grammar-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"plan\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Draft a simple blueprint for the term.\", çfarë do të thotë \"blueprint\"?",
       "options": [
-        "plan",
-        "synim / qëllim",
-        "objektiv",
-        "vendim (viti i ri)"
+        "mundësi",
+        "shpresoj",
+        "plan i detajuar",
+        "kursej para për diçka"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"plan\" në shqip do të thotë \"plan\". Shembull: \"What is your plan for the summer?\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "\"blueprint\" në shqip do të thotë \"plan i detajuar\" («Harto një plan të thjeshtë për semestrin.»)."
     },
     {
       "id": "a2-u02-l02-grammar-ex09",
@@ -276,12 +274,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "intention",
       "options": [
-        "plan",
-        "goal",
-        "resolution",
-        "intention"
+        "agenda",
+        "opportunity",
+        "intention",
+        "postpone"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -319,10 +317,7 @@
         "Learning English is my resolution"
       ],
       "hintSq": "Përdor fjalën \"resolution\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Learning English is my resolution.\"."
     },
     {
@@ -330,15 +325,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"agenda\" në kontekstin e mësimit?",
       "options": [
-        "plan",
-        "rend dite",
-        "synim / qëllim",
-        "objektiv"
+        "kursej para për diçka",
+        "patjetër / me siguri",
+        "ndoshta / mundësisht",
+        "rend dite"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"agenda\" në shqip do të thotë \"rend dite\". Shembull: \"Check the meeting agenda first.\""
     }
   ]

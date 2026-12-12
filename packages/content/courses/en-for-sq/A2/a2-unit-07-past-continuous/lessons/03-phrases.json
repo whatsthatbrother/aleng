@@ -99,11 +99,11 @@
       "audioTextEn": "To be honest, I was feeling nervous at first.",
       "options": [
         "Krejt papritur ndaloi shiu.",
-        "Të jem i sinqertë, po ndihesha nervoz në fillim.",
         "S'ka mundësi të ndodhë kjo!",
-        "Nëse e shkarkon skedarin, s'do të të duhet internet më vonë."
+        "Nëse e shkarkon skedarin, s'do të të duhet internet më vonë.",
+        "Të jem i sinqertë, po ndihesha nervoz në fillim."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'To be honest' = me thënë të drejtën."
     },
@@ -149,16 +149,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "All of a sudden...",
       "options": [
+        "Papritmas / Krejt papritur...",
         "I finished to write the report.",
         "My luggages are lost.",
-        "Papritmas / Krejt papritur...",
         "Fluturimi im u vonua."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "\"All of a sudden...\" do të thotë \"Papritmas / Krejt papritur...\". Shprehje shumë ekspresive në vend të 'suddenly' kur tregon një histori.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u07-l03-phrases-ex07",
@@ -184,15 +182,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"watch\" në kontekstin e mësimit?",
       "options": [
-        "skenë / pamje",
-        "sfond",
+        "bie (zilja/telefoni)",
+        "shëtis qetësisht",
         "shikoj",
-        "turmë"
+        "shpëtoj (nga rreziku)"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"watch\" në shqip do të thotë \"shikoj\". Shembull: \"They were watching the match.\""
     },
     {
@@ -201,12 +197,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "cook",
       "options": [
-        "scene",
-        "background",
-        "crowd",
-        "cook"
+        "when",
+        "cook",
+        "flashlight",
+        "drop"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -246,8 +242,7 @@
       ],
       "hintSq": "Përdor fjalën \"ring\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The phone rang during dinner.\"."
     },
@@ -256,15 +251,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"knock\" në kontekstin e mësimit?",
       "options": [
-        "skenë / pamje",
-        "sfond",
-        "turmë",
+        "zhurmë",
+        "gjurmë / indicie",
+        "thërras me zë të lartë",
         "trokas"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"knock\" në shqip do të thotë \"trokas\". Shembull: \"Someone knocked on the door.\""
     }
   ]

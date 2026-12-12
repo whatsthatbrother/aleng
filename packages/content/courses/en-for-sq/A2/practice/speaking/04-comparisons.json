@@ -1,52 +1,69 @@
 {
   "id": "a2-speak-04-comparisons",
   "cefr": "A2",
-  "titleSq": "Bisedë: Krahasimet dhe zgjedhjet",
-  "settingSq": "Praktiko një bisedë reale mbi \"Krahasimet dhe zgjedhjet\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Krahasimi i qytetit me fshatin",
+  "settingSq": "Po diskuton me një mik britanik nëse është më mirë të jetosh në një qytet të madh apo në një qytezë të qetë.",
+  "aiPersonaName": "Oliver",
+  "aiPersonaRoleSq": "Miku britanik",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Krahasimet dhe zgjedhjet\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Përdor shkallën krahasore (cheaper, quieter, more convenient)",
+    "Përdor shkallën sipërore (the best, the most important)",
+    "Jep një arsye konkrete për zgjedhjen tënde"
   ],
   "targetPhrases": [
-    "Make a fair comparison first.",
-    "This laptop is the best choice."
+    "A small town is quieter and cheaper than a big city.",
+    "Public transport is more convenient in the city.",
+    "The best option for me is a medium-sized city."
   ],
   "turns": [
     {
       "id": "a2-speak-04-comparisons-t1",
-      "aiTextEn": "Hi! Let's talk about comparisons. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"comparison\"",
-      "hintEn": "Make a fair comparison first.",
+      "aiTextEn": "Do you prefer living in a big city or a smaller town?",
+      "aiTranslationSq": "A preferon të jetosh në një qytet të madh apo në një qytezë më të vogël?",
+      "goalSq": "Bëj një krahasim me '-er than' ose 'more ... than'",
+      "hintEn": "A smaller town is quieter and cheaper than a big city.",
       "acceptedKeywords": [
-        "comparison"
+        "cheaper",
+        "quieter",
+        "bigger",
+        "more",
+        "than",
+        "better"
       ],
-      "sampleReplyEn": "Make a fair comparison first."
+      "sampleReplyEn": "A smaller town is quieter and cheaper than a big city, so I prefer it."
     },
     {
       "id": "a2-speak-04-comparisons-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"choice\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"choice\"?",
-      "goalSq": "Përdor \"choice\" në fjali",
-      "hintEn": "This laptop is the best choice.",
+      "aiTextEn": "True, though isn't work and transport more convenient in a capital city?",
+      "aiTranslationSq": "E vërtetë, por a nuk janë puna dhe transporti më praktikë në kryeqytet?",
+      "goalSq": "Krahaso një avantazh dhe një disavantazh",
+      "hintEn": "Yes, transport is faster, but traffic is much worse.",
       "acceptedKeywords": [
-        "choice"
+        "convenient",
+        "faster",
+        "quality",
+        "traffic",
+        "option",
+        "difference"
       ],
-      "sampleReplyEn": "This laptop is the best choice."
+      "sampleReplyEn": "Yes, jobs and transport are more convenient, but the air quality is worse."
     },
     {
       "id": "a2-speak-04-comparisons-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"option\"",
-      "hintEn": "We have three travel options.",
+      "aiTextEn": "What is the most important factor for you when choosing a home?",
+      "aiTranslationSq": "Cili është faktori më i rëndësishëm për ty kur zgjedh shtëpi?",
+      "goalSq": "Përdor shkallën sipërore (the most / the best)",
+      "hintEn": "The most important thing is having a quiet street and good value.",
       "acceptedKeywords": [
-        "option"
+        "most",
+        "best",
+        "value",
+        "choice",
+        "important",
+        "quiet"
       ],
-      "sampleReplyEn": "We have three travel options."
+      "sampleReplyEn": "The most important factor for me is good value and a park nearby."
     }
   ]
 }

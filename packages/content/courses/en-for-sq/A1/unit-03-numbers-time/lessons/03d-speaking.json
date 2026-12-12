@@ -11,217 +11,250 @@
     {
       "id": "a1-u03-numbers-time-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"morning\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Rezervimi i orarit për kursin», Rachel të thotë: \"Hello! Which days of the week work best for your English lessons?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "minutë",
-        "mëngjes",
-        "sekondë",
-        "gjysmë"
+        "I prefer six thirty in the evening, please.",
+        "Sure, my phone number is zero six eight, three two one.",
+        "Monday and Wednesday evenings work best for me.",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"morning\" në shqip do të thotë \"mëngjes\". Shembull: \"I drink water every morning.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Zgjidh dy ditë të javës\", përgjigjja model është: \"Monday and Wednesday evenings work best for me.\"."
     },
     {
       "id": "a1-u03-numbers-time-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "afternoon",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Rezervimi i orarit për kursin», Rachel pyet: \"We have groups at five fifteen and six thirty. Which time do you prefer?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "afternoon",
-        "minute",
-        "second",
-        "half"
+        "Monday and Wednesday evenings work best for me.",
+        "Sure, my phone number is zero six eight, three two one.",
+        "The museum on the corner closes at five on Mondays.",
+        "I prefer six thirty in the evening, please."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Thuaj orën që preferon\" është: \"I prefer six thirty in the evening, please.\"."
+    },
+    {
+      "id": "a1-u03-numbers-time-l03d-speaking-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Rezervimi i orarit për kursin», Rachel thotë: \"Perfect! Can I take your phone number to confirm the start date?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Sure, my phone number is zero six eight, three two one.",
+        "Monday and Wednesday evenings work best for me.",
+        "I prefer six thirty in the evening, please.",
+        "I usually prefer green tea instead of cold lemonade."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"Sure, my phone number is zero six eight, three two one.\"."
+    },
+    {
+      "id": "a1-u03-numbers-time-l03d-speaking-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Rachel në «Rezervimi i orarit për kursin» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Hello! Which days of the week work best for your English lessons?",
+      "options": [
+        "Kemi grupe në pesë e një çerek dhe në gjashtë e gjysmë. Cilën orë preferon?",
+        "Perfekt! A mund të marr numrin tënd të telefonit për të konfirmuar datën e fillimit?",
+        "A mund të më tregosh sa kushton bileta e trenit?",
+        "Përshëndetje! Cilat ditë të javës të përshtaten më mirë për mësimet e anglishtes?"
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Rachel tha: \"Hello! Which days of the week work best for your English lessons?\" → \"Përshëndetje! Cilat ditë të javës të përshtaten më mirë për mësimet e anglishtes?\"."
+    },
+    {
+      "id": "a1-u03-numbers-time-l03d-speaking-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Rezervimi i orarit për kursin» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "I am free on Monday and Wednesday.",
+      "options": [
+        "I am free on Monday and Wednesday.",
+        "Is six thirty in the evening possible?",
+        "Can I start on October fifth?",
+        "My cousin bought a yellow bicycle last winter."
       ],
       "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"afternoon\" (pasdite)."
-    },
-    {
-      "id": "a1-u03-numbers-time-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Lexojmë libra në mbrëmje.\"",
-      "tokens": [
-        "We",
-        "read",
-        "books",
-        "in",
-        "the",
-        "evening",
-        "is",
-        "are",
-        "to"
-      ],
-      "acceptedEn": [
-        "We read books in the evening.",
-        "We read books in the evening"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"We read books in the evening.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u03-numbers-time-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Autobusi mbërrin para mesnate.\"",
-      "acceptedEn": [
-        "The bus arrives before midnight.",
-        "The bus arrives before midnight"
-      ],
-      "hintSq": "Përdor fjalën \"midnight\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The bus arrives before midnight.\"."
-    },
-    {
-      "id": "a1-u03-numbers-time-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"noon\" në kontekstin e mësimit?",
-      "options": [
-        "minutë",
-        "sekondë",
-        "mesditë",
-        "gjysmë"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"noon\" në shqip do të thotë \"mesditë\". Shembull: \"We eat lunch at noon.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"I am free on Monday and Wednesday.\"."
     },
     {
       "id": "a1-u03-numbers-time-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "week",
+      "promptSq": "Dëgjo pyetjen e tretë të Rachel në «Rezervimi i orarit për kursin» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Perfect! Can I take your phone number to confirm the start date?",
       "options": [
-        "minute",
-        "week",
-        "second",
-        "half"
+        "Hello! Which days of the week work best for your English lessons?",
+        "Perfect! Can I take your phone number to confirm the start date?",
+        "We have groups at five fifteen and six thirty. Which time do you prefer?",
+        "I am free on Monday and Wednesday."
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"week\" (javë)."
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"Perfect! Can I take your phone number to confirm the start date?\" (Perfekt! A mund të marr numrin tënd të telefonit për të konfirmuar datën e fillimit?)."
     },
     {
       "id": "a1-u03-numbers-time-l03d-speaking-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Gushti është muaj i nxehtë.\"",
-      "tokens": [
-        "August",
-        "is",
-        "a",
-        "hot",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Rezervimi i orarit për kursin» (Zgjidh dy ditë të javës):",
+      "sentenceWithBlank": "___ and Wednesday evenings work best for me.",
+      "accepted": [
+        "Monday",
+        "monday"
+      ],
+      "options": [
+        "Monday",
+        "minute",
+        "second",
+        "half"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Monday and Wednesday evenings work best for me.\"."
+    },
+    {
+      "id": "a1-u03-numbers-time-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Rezervimi i orarit për kursin» (Thuaj orën që preferon):",
+      "sentenceWithBlank": "I prefer ___ thirty in the evening, please.",
+      "accepted": [
+        "six"
+      ],
+      "options": [
+        "six",
         "month",
-        "are",
-        "to",
-        "the"
+        "year",
+        "calendar"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I prefer six thirty in the evening, please.\"."
+    },
+    {
+      "id": "a1-u03-numbers-time-l03d-speaking-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Rezervimi i orarit për kursin» (Zgjidh dy ditë të javës):",
+      "tokens": [
+        "for",
+        "Wednesday",
+        "evenings",
+        "work",
+        "me",
+        "was",
+        "Monday",
+        "and",
+        "does",
+        "best",
+        "from"
       ],
       "acceptedEn": [
-        "August is a hot month.",
-        "August is a hot month"
+        "Monday and Wednesday evenings work best for me.",
+        "Monday and Wednesday evenings work best for me"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"Monday and Wednesday evenings work best for me.\"."
+    },
+    {
+      "id": "a1-u03-numbers-time-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Rezervimi i orarit për kursin» (Thuaj orën që preferon):",
+      "tokens": [
+        "evening",
+        "thirty",
+        "the",
+        "in",
+        "please",
+        "six",
+        "prefer",
+        "I"
+      ],
+      "acceptedEn": [
+        "I prefer six thirty in the evening, please.",
+        "I prefer six thirty in the evening please"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"August is a hot month.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u03-numbers-time-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Këtë vit po mësoj anglisht.\"",
-      "acceptedEn": [
-        "This year I am learning English.",
-        "This year I am learning English"
-      ],
-      "hintSq": "Përdor fjalën \"year\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"This year I am learning English.\"."
-    },
-    {
-      "id": "a1-u03-numbers-time-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"calendar\" në kontekstin e mësimit?",
-      "options": [
-        "minutë",
-        "sekondë",
-        "gjysmë",
-        "kalendar"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"calendar\" në shqip do të thotë \"kalendar\". Shembull: \"Check the date on the calendar.\""
-    },
-    {
-      "id": "a1-u03-numbers-time-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "schedule",
-      "options": [
-        "minute",
-        "second",
-        "schedule",
-        "half"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"schedule\" (orar)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"I prefer six thirty in the evening, please.\"."
     },
     {
       "id": "a1-u03-numbers-time-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"E vendos alarmin në 6:45.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Rezervimi i orarit për kursin» (Jep numrin me fjalë ose shifra):",
       "tokens": [
-        "I",
-        "set",
         "my",
-        "alarm",
-        "for",
-        "6:45",
-        "is",
+        "one",
+        "zero",
         "are",
-        "to"
+        "three",
+        "is",
+        "phone",
+        "two",
+        "number",
+        "was",
+        "to",
+        "Sure",
+        "eight",
+        "six"
       ],
       "acceptedEn": [
-        "I set my alarm for 6:45.",
-        "I set my alarm for 6:45"
+        "Sure, my phone number is zero six eight, three two one.",
+        "Sure my phone number is zero six eight three two one"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I set my alarm for 6:45.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"Sure, my phone number is zero six eight, three two one.\"."
     },
     {
       "id": "a1-u03-numbers-time-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ora në mur shkon para.\"",
-      "acceptedEn": [
-        "The clock on the wall is fast.",
-        "The clock on the wall is fast"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Rachel në «Rezervimi i orarit për kursin» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a1-u03-numbers-time-l03d-speaking-ex12-p1",
+          "en": "Hello! Which days of the week work best for your English lessons?",
+          "sq": "Zgjidh dy ditë të javës"
+        },
+        {
+          "id": "a1-u03-numbers-time-l03d-speaking-ex12-p2",
+          "en": "We have groups at five fifteen and six thirty. Which time do you prefer?",
+          "sq": "Thuaj orën që preferon"
+        },
+        {
+          "id": "a1-u03-numbers-time-l03d-speaking-ex12-p3",
+          "en": "Perfect! Can I take your phone number to confirm the start date?",
+          "sq": "Jep numrin me fjalë ose shifra"
+        }
       ],
-      "hintSq": "Përdor fjalën \"clock\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The clock on the wall is fast.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Rezervimi i orarit për kursin»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Rezervimi i orarit për kursin",
+      "en": "I am free on Monday and Wednesday.  •  Is six thirty in the evening possible?  •  Can I start on October fifth?",
+      "noteSq": "Flet me sekretaren e një qendre gjuhësh për të zgjedhur ditën dhe orën e kursit. Objektivat: Thuaj ditët kur je i lirë; Përdor orën saktë në anglisht; Jep numrin tënd të telefonit ose datën e fillimit."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Rachel (Sekretarja e shkollës)",
+      "items": [
+        {
+          "en": "Rachel: \"Hello! Which days of the week work best for your English lessons?\"  →  Ti: \"Monday and Wednesday evenings work best for me.\"",
+          "sq": "Përshëndetje! Cilat ditë të javës të përshtaten më mirë për mësimet e anglishtes? (Objektivi: Zgjidh dy ditë të javës)"
+        },
+        {
+          "en": "Rachel: \"We have groups at five fifteen and six thirty. Which time do you prefer?\"  →  Ti: \"I prefer six thirty in the evening, please.\"",
+          "sq": "Kemi grupe në pesë e një çerek dhe në gjashtë e gjysmë. Cilën orë preferon? (Objektivi: Thuaj orën që preferon)"
+        },
+        {
+          "en": "Rachel: \"Perfect! Can I take your phone number to confirm the start date?\"  →  Ti: \"Sure, my phone number is zero six eight, three two one.\"",
+          "sq": "Perfekt! A mund të marr numrin tënd të telefonit për të konfirmuar datën e fillimit? (Objektivi: Jep numrin me fjalë ose shifra)"
+        }
+      ]
     }
   ]
 }

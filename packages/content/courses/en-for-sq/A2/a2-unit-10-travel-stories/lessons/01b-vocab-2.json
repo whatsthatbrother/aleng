@@ -141,16 +141,16 @@
     },
     {
       "id": "v-a2-u10-travel-stories-delay",
-      "lemma": "delay",
+      "lemma": "reroute",
       "pos": "verb",
-      "ipaUs": "/delay/",
-      "ipaUk": "/delay/",
+      "ipaUs": "/reroute/",
+      "ipaUk": "/reroute/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "vonoj",
-          "exampleEn": "Fog delayed several morning flights.",
-          "exampleSq": "Mjegulla vonoi disa fluturime mëngjesi.",
+          "meaningSq": "ridrejtoj itinerarin",
+          "exampleEn": "Staff rerouted passengers through Munich.",
+          "exampleSq": "Stafi ridrejtoi pasagjerët përmes Mynihut.",
           "collocations": []
         }
       ]
@@ -269,16 +269,16 @@
     },
     {
       "id": "v-a2-u10-travel-stories-apologize",
-      "lemma": "apologize",
+      "lemma": "reclaim",
       "pos": "verb",
-      "ipaUs": "/apologize/",
-      "ipaUk": "/apologize/",
+      "ipaUs": "/reclaim/",
+      "ipaUk": "/reclaim/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "kërkoj falje",
-          "exampleEn": "The hotel apologized for the mix-up.",
-          "exampleSq": "Hoteli kërkoi falje për ngatërresën.",
+          "meaningSq": "rimarr (bagazhin)",
+          "exampleEn": "Reclaim your suitcase at carousel three.",
+          "exampleSq": "Rimerr valixhen te shiriti numër tre.",
           "collocations": []
         }
       ]
@@ -317,16 +317,16 @@
     },
     {
       "id": "v-a2-u10-travel-stories-patient",
-      "lemma": "patient",
-      "pos": "adjective",
-      "ipaUs": "/patient/",
-      "ipaUk": "/patient/",
+      "lemma": "navigate",
+      "pos": "verb",
+      "ipaUs": "/navigate/",
+      "ipaUk": "/navigate/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "i durueshëm",
-          "exampleEn": "Be patient during busy travel days.",
-          "exampleSq": "Ji i durueshëm në ditët e ngarkuara.",
+          "meaningSq": "orientohem",
+          "exampleEn": "Offline maps help you navigate new cities.",
+          "exampleSq": "Hartat offline të ndihmojnë të orientohesh.",
           "collocations": []
         }
       ]
@@ -530,15 +530,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"adapter\" në kontekstin e mësimit?",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "doganë",
-        "përshtatës prize"
+        "zyra e sendeve të humbura",
+        "përshtatës prize",
+        "monedhë",
+        "kapërcej (pengesën)"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"adapter\" në shqip do të thotë \"përshtatës prize\". Shembull: \"Pack a universal power adapter.\""
     },
     {
@@ -547,12 +545,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "guide",
       "options": [
-        "guide",
-        "luggage",
-        "baggage claim",
-        "customs"
+        "border",
+        "rebook",
+        "helpful",
+        "guide"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -591,8 +589,7 @@
       ],
       "hintSq": "Përdor fjalën \"rebook\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The agent rebooked our flight.\"."
     },
@@ -601,15 +598,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"replace\" në kontekstin e mësimit?",
       "options": [
+        "menaxhoj / trajtoj",
+        "kompensoj",
         "zëvendësoj",
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "doganë"
+        "ndihmues"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"replace\" në shqip do të thotë \"zëvendësoj\". Shembull: \"They replaced the broken keycard.\""
     },
     {
@@ -618,12 +613,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "locate",
       "options": [
-        "luggage",
         "locate",
-        "baggage claim",
-        "customs"
+        "sort out",
+        "detour",
+        "itinerary card"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -663,10 +658,7 @@
         "Keep passengers informed with updates"
       ],
       "hintSq": "Përdor fjalën \"inform\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Keep passengers informed with updates.\"."
     },
     {
@@ -674,15 +666,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"handle\" në kontekstin e mësimit?",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "menaxhoj / trajtoj",
-        "marrja e bagazheve",
-        "doganë"
+        "zgjidh / rregulloj",
+        "devijim rruge",
+        "hipja në avion",
+        "menaxhoj / trajtoj"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"handle\" në shqip do të thotë \"menaxhoj / trajtoj\". Shembull: \"She handled the delay calmly.\""
     },
     {
@@ -691,12 +681,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "overcome",
       "options": [
-        "luggage",
-        "baggage claim",
+        "route",
         "overcome",
-        "customs"
+        "border",
+        "reclaim"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],

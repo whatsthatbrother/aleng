@@ -55,11 +55,11 @@
       "promptSq": "Telefoni t'u fik sepse mbeti me 0% karikim. Si e thua në anglisht?",
       "options": [
         "My screen attached.",
-        "My battery died.",
         "Give it a try.",
-        "boarding pass"
+        "boarding pass",
+        "My battery died."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'My battery died' është shprehja standarde."
     },
@@ -98,12 +98,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
       "audioTextEn": "Can you hear me now? The signal is weak here.",
       "options": [
+        "A më dëgjon tani? Sinjali është i dobët këtu.",
         "A mund ta shkarkosh dokumentin?",
         "Ekrani im është i thyer.",
-        "Lexova pesë vlerësime pozitive para se ta blija këtë libër.",
-        "A më dëgjon tani? Sinjali është i dobët këtu."
+        "Lexova pesë vlerësime pozitive para se ta blija këtë libër."
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Weak signal' = sinjal i dobët."
     },
@@ -149,16 +149,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "My battery died.",
       "options": [
-        "Më vdiq bateria / M'u fik telefoni.",
         "E kam kaluar vetë atë / E njoh mirë atë situatë.",
+        "Më vdiq bateria / M'u fik telefoni.",
         "komod / i rehatshëm",
         "Tirana is bigger from Durrës."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "\"My battery died.\" do të thotë \"Më vdiq bateria / M'u fik telefoni.\". Shprehja më natyrale kur telefoni fiket pa bateri.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u08-l03-phrases-ex07",
@@ -187,15 +185,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"app\" në kontekstin e mësimit?",
       "options": [
-        "pajisje",
-        "ekran",
         "aplikacion",
-        "tastierë"
+        "rinis",
+        "kyçem",
+        "bëj kopje rezervë"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"app\" në shqip do të thotë \"aplikacion\". Shembull: \"Download the learning app for free.\""
     },
     {
@@ -204,12 +200,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "notification",
       "options": [
-        "device",
+        "password",
+        "signal",
         "notification",
-        "screen",
-        "keyboard"
+        "cable"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -249,10 +245,7 @@
         "Save all invoices in one folder"
       ],
       "hintSq": "Përdor fjalën \"folder\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Save all invoices in one folder.\"."
     },
     {
@@ -260,15 +253,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"file\" në kontekstin e mësimit?",
       "options": [
-        "pajisje",
-        "ekran",
-        "tastierë",
-        "skedar"
+        "digjital",
+        "skedar",
+        "shkurtore tastiere",
+        "ekran"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"file\" në shqip do të thotë \"skedar\". Shembull: \"Rename the file before sending.\""
     }
   ]

@@ -1,52 +1,70 @@
 {
   "id": "a2-speak-08-technology",
   "cefr": "A2",
-  "titleSq": "Bisedë: Teknologjia dhe komunikimi online",
-  "settingSq": "Praktiko një bisedë reale mbi \"Teknologjia dhe komunikimi online\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Kërkimi i ndihmës teknike për laptopin",
+  "settingSq": "Po flet me mbështetjen teknike të universitetit sepse nuk po lidhesh dot me Wi-Fi dhe nuk po hap skedarët.",
+  "aiPersonaName": "Alex",
+  "aiPersonaRoleSq": "Tekniku i IT-së",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Teknologjia dhe komunikimi online\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Shpjego problemin me Wi-Fi ose pajisjen",
+    "Përdor fjalor teknologjik (password, signal, update, screen)",
+    "Konfirmo kur zgjidhet problemi"
   ],
   "targetPhrases": [
-    "Restart your device if it freezes.",
-    "Lower the screen brightness at night."
+    "My laptop cannot connect to the Wi-Fi signal.",
+    "I already restarted my device and checked the password.",
+    "Thank you, now I can download and attach the file."
   ],
   "turns": [
     {
       "id": "a2-speak-08-technology-t1",
-      "aiTextEn": "Hi! Let's talk about technology. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"device\"",
-      "hintEn": "Restart your device if it freezes.",
+      "aiTextEn": "IT Help Desk, Alex speaking! What seems to be the problem with your device today?",
+      "aiTranslationSq": "Ndihma IT, flet Aleksi! Cili duket se është problemi me pajisjen tënde sot?",
+      "goalSq": "Shpjego problemin teknik",
+      "hintEn": "My laptop cannot connect to the Wi-Fi signal.",
       "acceptedKeywords": [
-        "device"
+        "signal",
+        "password",
+        "screen",
+        "battery",
+        "device",
+        "attach",
+        "download"
       ],
-      "sampleReplyEn": "Restart your device if it freezes."
+      "sampleReplyEn": "My laptop keeps losing the Wi-Fi signal, so I cannot attach my assignment."
     },
     {
       "id": "a2-speak-08-technology-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"screen\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"screen\"?",
-      "goalSq": "Përdor \"screen\" në fjali",
-      "hintEn": "Lower the screen brightness at night.",
+      "aiTextEn": "Have you tried restarting your laptop or installing the latest update?",
+      "aiTranslationSq": "A ke provuar ta rinisësh laptopin ose të instalosh përditësimin e fundit?",
+      "goalSq": "Trego çfarë ke provuar deri tani",
+      "hintEn": "Yes, I installed the update and retyped my password.",
       "acceptedKeywords": [
-        "screen"
+        "update",
+        "password",
+        "charger",
+        "router",
+        "restarted",
+        "checked"
       ],
-      "sampleReplyEn": "Lower the screen brightness at night."
+      "sampleReplyEn": "Yes, I restarted it and typed the password again, but the screen showed an error."
     },
     {
       "id": "a2-speak-08-technology-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"keyboard\"",
-      "hintEn": "This wireless keyboard is quiet.",
+      "aiTextEn": "I just refreshed your student account on our router. Could you test downloading a file now?",
+      "aiTranslationSq": "Sapo rifreskova llogarinë tënde studentore në ruterin tonë. A mund të provosh të shkarkosh një skedar tani?",
+      "goalSq": "Konfirmo që funksionon dhe falëndero",
+      "hintEn": "Yes, it works now! I can download the file. Thank you!",
       "acceptedKeywords": [
-        "keyboard"
+        "download",
+        "works",
+        "thank",
+        "connected",
+        "attached",
+        "great"
       ],
-      "sampleReplyEn": "This wireless keyboard is quiet."
+      "sampleReplyEn": "It works! The signal is strong and I just attached my file. Thank you!"
     }
   ]
 }

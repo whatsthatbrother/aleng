@@ -1,52 +1,69 @@
 {
   "id": "a2-speak-06-social-polite",
   "cefr": "A2",
-  "titleSq": "Bisedë: Ftesat, leja dhe mirësjellja",
-  "settingSq": "Praktiko një bisedë reale mbi \"Ftesat, leja dhe mirësjellja\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Ftesë dhe kërkesë e sjellshme",
+  "settingSq": "Dëshiron të ftosh fqinjën tënde për kafe të shtunën dhe t'i kërkosh një favor të vogël me mirësjellje.",
+  "aiPersonaName": "Kate",
+  "aiPersonaRoleSq": "Fqinja",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Ftesat, leja dhe mirësjellja\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Bëj një ftesë me 'Would you like to...?'",
+    "Kërko një favor të sjellshëm me 'Could you...?' ose 'May I borrow...?'",
+    "Falëndero për mirësjelljen"
   ],
   "targetPhrases": [
-    "Thank you for the dinner invitation.",
-    "Ask permission before recording."
+    "Would you like to come over for coffee on Saturday?",
+    "Could I borrow your travel guidebook for two days?",
+    "Thank you so much for your help!"
   ],
   "turns": [
     {
       "id": "a2-speak-06-social-polite-t1",
-      "aiTextEn": "Hi! Let's talk about social polite. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"invitation\"",
-      "hintEn": "Thank you for the dinner invitation.",
+      "aiTextEn": "Hi! It is lovely to see you in the hallway. How is your week going?",
+      "aiTranslationSq": "Përshëndetje! Sa mirë që të shoh në korridor. Si po shkon java?",
+      "goalSq": "Përgjigju dhe ftoje për kafe të shtunën",
+      "hintEn": "Great, thanks! Would you like to come over for coffee on Saturday?",
       "acceptedKeywords": [
-        "invitation"
+        "would",
+        "like",
+        "invitation",
+        "coffee",
+        "saturday",
+        "dinner"
       ],
-      "sampleReplyEn": "Thank you for the dinner invitation."
+      "sampleReplyEn": "Very well, thank you! Would you like to come over for coffee this Saturday?"
     },
     {
       "id": "a2-speak-06-social-polite-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"permission\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"permission\"?",
-      "goalSq": "Përdor \"permission\" në fjali",
-      "hintEn": "Ask permission before recording.",
+      "aiTextEn": "I would love to! Shall I bring some homemade cookies?",
+      "aiTranslationSq": "Me shumë kënaqësi! A të sjell disa biskota shtëpie?",
+      "goalSq": "Prano ose përgjigju me mirësjellje",
+      "hintEn": "That is very kind of you, thank you!",
       "acceptedKeywords": [
-        "permission"
+        "kind",
+        "thank",
+        "please",
+        "lovely",
+        "hospitality",
+        "great"
       ],
-      "sampleReplyEn": "Ask permission before recording."
+      "sampleReplyEn": "That is so kind of you, Kate! Everyone will love them."
     },
     {
       "id": "a2-speak-06-social-polite-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"favor\"",
-      "hintEn": "Could you do me a quick favor?",
+      "aiTextEn": "By the way, did you say you needed something before your trip?",
+      "aiTranslationSq": "Meqë ra fjala, a the se të duhej diçka para udhëtimit?",
+      "goalSq": "Kërko hua diçka me 'Could I borrow...?'",
+      "hintEn": "Yes, could I borrow your London guidebook for a few days?",
       "acceptedKeywords": [
-        "favor"
+        "borrow",
+        "could",
+        "may",
+        "favor",
+        "lend",
+        "permission"
       ],
-      "sampleReplyEn": "Could you do me a quick favor?"
+      "sampleReplyEn": "Yes, could I ask a quick favor and borrow your travel adapter for three days?"
     }
   ]
 }

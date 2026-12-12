@@ -33,9 +33,7 @@
       ],
       "correctIndex": 2,
       "explanationSq": "'Library' është biblioteka (false friend me 'librari').",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u10-l04-ex03",
@@ -60,11 +58,11 @@
       "audioTextEn": "What do you do for a living?",
       "options": [
         "Ku jeton?",
+        "Çfarë pune bën?",
         "A di të ngasësh makinën?",
-        "Sa orë punon?",
-        "Çfarë pune bën?"
+        "Sa orë punon?"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "Frazë klasike për të pyetur profesionin.",
       "errorTags": []
     },
@@ -92,16 +90,14 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"speak\"?",
       "options": [
-        "familje",
-        "bibliotekë",
-        "faturë",
+        "recepsionist",
+        "mekanik",
+        "aftësi",
         "flas"
       ],
       "correctIndex": 3,
       "explanationSq": "\"speak\" do të thotë \"flas\". Shembull: \"I can speak Albanian and English.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u10-l04-checkpoint-ex07",
@@ -130,18 +126,16 @@
     {
       "id": "a1-u10-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"manager\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"She arrives at the office at nine.\", çfarë do të thotë \"office\"?",
       "options": [
-        "menaxher",
-        "punë / vend pune",
-        "karrierë",
-        "zyrë"
+        "zyrë",
+        "punëtor / i zellshëm",
+        "punë (vend pune)",
+        "elektricist"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"manager\" në shqip do të thotë \"menaxher\". Shembull: \"The manager leads morning meetings.\""
+      "errorTags": [],
+      "explanationSq": "\"office\" në shqip do të thotë \"zyrë\" («Ajo arrin në zyrë në orën nëntë.»)."
     },
     {
       "id": "a1-u10-l04-checkpoint-ex09",
@@ -149,12 +143,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "colleague",
       "options": [
+        "hire",
+        "build",
         "colleague",
-        "job",
-        "career",
-        "office"
+        "electrician"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -193,8 +187,7 @@
       ],
       "hintSq": "Përdor fjalën \"nurse\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The nurse works at the city clinic.\"."
     },
@@ -203,15 +196,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"dentist\" në kontekstin e mësimit?",
       "options": [
-        "punë / vend pune",
-        "dentist",
-        "karrierë",
-        "zyrë"
+        "infermiere",
+        "mjek i dhëmbëve",
+        "avokat",
+        "kompjuter portativ"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"dentist\" në shqip do të thotë \"dentist\". Shembull: \"Visit the dentist twice a year.\""
     }
   ]

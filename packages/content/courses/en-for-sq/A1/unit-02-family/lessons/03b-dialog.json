@@ -11,215 +11,245 @@
     {
       "id": "a1-u02-family-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"guest\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Duke parë një foto familjare»: Çfarë profesioni ka vëllai i Lirës, Andi?",
       "options": [
-        "mysafir",
-        "bir / djalë",
-        "bijë / vajzë",
-        "bashkëshort / burrë"
+        "Mjek",
+        "Mësues",
+        "Inxhinier",
+        "Arkitekt"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"guest\" në shqip do të thotë \"mysafir\". Shembull: \"We prepare coffee for every guest.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Lira thotë: \"He is thirty-two and he is an engineer.\""
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "wedding",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Duke parë një foto familjare»: Sa vjeçe është vajza e Andit?",
       "options": [
-        "wedding",
-        "son",
-        "daughter",
-        "husband"
+        "Dy vjeçe",
+        "Pesë vjeçe",
+        "Gjashtë vjeçe",
+        "Tre vjeçe"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"wedding\" (dasmë)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Lira shpjegon: \"their little daughter is three years old.\""
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Gëzuar ditëlindjen motrës sime!\"",
-      "tokens": [
-        "Happy",
-        "birthday",
-        "to",
-        "my",
-        "sister",
-        "is",
-        "are",
-        "the"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Duke parë një foto familjare»: Kur mblidhet familja te shtëpia e gjyshërve?",
+      "options": [
+        "Çdo të diel për drekë",
+        "Çdo të shtunë në darkë",
+        "Çdo të premte pas pune",
+        "Një herë në muaj"
       ],
-      "acceptedEn": [
-        "Happy birthday to my sister!",
-        "Happy birthday to my sister"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Happy birthday to my sister!\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Lira thotë: \"Every Sunday we have lunch together at their house.\""
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Si shkruhet mbiemri juaj?\"",
-      "acceptedEn": [
-        "How do you spell your surname?",
-        "How do you spell your surname"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Duke parë një foto familjare», Sara thotë: \"Does he live with your parents, or does he have his own family?\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Sa foto e bukur, Lira! Kush është burri i gjatë pranë nënës sate?",
+        "A jeton ai me prindërit e tu, apo ka familjen e vet?",
+        "Ai është vëllai im i madh, Andi. Ai është tridhjetë e dy vjeç dhe është inxhinier.",
+        "Ai është i martuar! Gruaja e tij është pranë tij, dhe vajza e tyre e vogël është tre vjeçe."
       ],
-      "hintSq": "Përdor fjalën \"surname\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"How do you spell your surname?\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Replika \"Does he live with your parents, or does he have his own family?\" në shqip do të thotë: \"A jeton ai me prindërit e tu, apo ka familjen e vet?\"."
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"young\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Duke parë një foto familjare» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "That is a lovely photo, Lira! Who is the tall man next to your mother?",
       "options": [
-        "bir / djalë",
-        "i ri (në moshë)",
-        "bijë / vajzë",
-        "bashkëshort / burrë"
+        "That is my older brother, Andi. He is thirty-two and he is an engineer.",
+        "Does he live with your parents, or does he have his own family?",
+        "He is married! His wife is next to him, and their little daughter is three years old.",
+        "That is a lovely photo, Lira! Who is the tall man next to your mother?"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"young\" në shqip do të thotë \"i ri (në moshë)\". Shembull: \"My younger brother is ten.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"That is a lovely photo, Lira! Who is the tall man next to your mother?\" (Sa foto e bukur, Lira! Kush është burri i gjatë pranë nënës sate?)."
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "old",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Duke parë një foto familjare» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Those are my grandparents. Every Sunday we have lunch together at their house.",
       "options": [
-        "son",
-        "old",
-        "daughter",
-        "husband"
+        "Those are my grandparents. Every Sunday we have lunch together at their house.",
+        "She looks so happy! And who are the couple sitting in front?",
+        "He is married! His wife is next to him, and their little daughter is three years old.",
+        "Thank you for your help, see you next week!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"old\" (i moshuar / i vjetër)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Those are my grandparents. Every Sunday we have lunch together at their house.\" (Ata janë gjyshërit e mi. Çdo të diel hamë drekë bashkë në shtëpinë e tyre.)."
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Babai i saj është shumë i gjatë.\"",
-      "tokens": [
-        "Her",
-        "father",
-        "is",
-        "very",
-        "tall",
-        "are",
-        "to",
-        "the"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Lira («Duke parë një foto familjare»): \"Ai është vëllai im i madh, Andi. Ai është tridhjetë e dy vjeç dhe është inxhinier.\"",
+      "sentenceWithBlank": "That is my older brother, Andi. He is ___ and he is an engineer.",
+      "accepted": [
+        "thirty-two"
       ],
-      "acceptedEn": [
-        "Her father is very tall.",
-        "Her father is very tall"
+      "options": [
+        "thirty-two",
+        "sister",
+        "parents",
+        "family"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Her father is very tall.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"thirty-two\": \"That is my older brother, Andi. He is thirty-two and he is an engineer.\"."
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Djali i shkurtër është kushëriri im.\"",
-      "acceptedEn": [
-        "The short boy is my cousin.",
-        "The short boy is my cousin"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Duke parë një foto familjare»: \"Ai është i martuar! Gruaja e tij është pranë tij, dhe vajza e tyre e vogël është tre vjeçe.\"",
+      "sentenceWithBlank": "He is married! His wife is next to him, and their ___ daughter is three years old.",
+      "accepted": [
+        "little"
       ],
-      "hintSq": "Përdor fjalën \"short\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "little",
+        "aunt",
+        "cousin",
+        "nephew"
       ],
-      "explanationSq": "Në anglisht thuhet: \"The short boy is my cousin.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"He is married! His wife is next to him, and their little daughter is three years old.\"."
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"kind\" në kontekstin e mësimit?",
-      "options": [
-        "bir / djalë",
-        "bijë / vajzë",
-        "i dashur / zemërmirë",
-        "bashkëshort / burrë"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Duke parë një foto familjare»: \"A jeton ai me prindërit e tu\"",
+      "tokens": [
+        "parents",
+        "have",
+        "your",
+        "at",
+        "he",
+        "live",
+        "on",
+        "Does",
+        "with"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "Does he live with your parents"
       ],
-      "explanationSq": "\"kind\" në shqip do të thotë \"i dashur / zemërmirë\". Shembull: \"She is a kind mother.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"Does he live with your parents\"."
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "funny",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Duke parë një foto familjare», Sara thotë: \"She looks so happy! And who are the couple sitting in front?\". Si i përgjigjet Lira?",
       "options": [
-        "son",
-        "daughter",
-        "funny",
-        "husband"
+        "That is a lovely photo, Lira! Who is the tall man next to your mother?",
+        "That is my older brother, Andi. He is thirty-two and he is an engineer.",
+        "Those are my grandparents. Every Sunday we have lunch together at their house.",
+        "I am afraid I left my notebook on the bus."
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"funny\" (zbavitës / me humor)."
+      "errorTags": [],
+      "explanationSq": "Lira i përgjigjet natyrshëm: \"Those are my grandparents. Every Sunday we have lunch together at their house.\"."
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A jeni i martuar apo beqar?\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Duke parë një foto familjare»: \"Sa foto e bukur, Lira!\"",
       "tokens": [
-        "Are",
-        "you",
-        "married",
-        "or",
-        "single",
         "is",
-        "to",
-        "the"
+        "lovely",
+        "a",
+        "That",
+        "Lira",
+        "photo"
       ],
       "acceptedEn": [
-        "Are you married or single?",
-        "Are you married or single"
+        "That is a lovely photo, Lira!",
+        "That is a lovely photo Lira"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Are you married or single?\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"That is a lovely photo, Lira!\"."
     },
     {
       "id": "a1-u02-family-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Vëllai im i madh është ende beqar.\"",
-      "acceptedEn": [
-        "My older brother is still single.",
-        "My older brother is still single"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Duke parë një foto familjare» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u02-family-l03b-dialog-ex12-p1",
+          "en": "That is a lovely photo, Lira! Who is the tall man next to your mother?",
+          "sq": "Sa foto e bukur, Lira! Kush është burri i gjatë pranë nënës sate?"
+        },
+        {
+          "id": "a1-u02-family-l03b-dialog-ex12-p2",
+          "en": "That is my older brother, Andi. He is thirty-two and he is an engineer.",
+          "sq": "Ai është vëllai im i madh, Andi. Ai është tridhjetë e dy vjeç dhe është inxhinier."
+        },
+        {
+          "id": "a1-u02-family-l03b-dialog-ex12-p3",
+          "en": "Does he live with your parents, or does he have his own family?",
+          "sq": "A jeton ai me prindërit e tu, apo ka familjen e vet?"
+        },
+        {
+          "id": "a1-u02-family-l03b-dialog-ex12-p4",
+          "en": "Those are my grandparents. Every Sunday we have lunch together at their house.",
+          "sq": "Ata janë gjyshërit e mi. Çdo të diel hamë drekë bashkë në shtëpinë e tyre."
+        }
       ],
-      "hintSq": "Përdor fjalën \"single\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"My older brother is still single.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Duke parë një foto familjare»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Duke parë një foto familjare",
+      "en": "Looking at a Family Photo",
+      "noteSq": "Lira i tregon shoqes së saj Sarës një fotografi të familjes në telefon."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Sara: That is a lovely photo, Lira! Who is the tall man next to your mother?",
+          "sq": "Sara: Sa foto e bukur, Lira! Kush është burri i gjatë pranë nënës sate?"
+        },
+        {
+          "en": "Lira: That is my older brother, Andi. He is thirty-two and he is an engineer.",
+          "sq": "Lira: Ai është vëllai im i madh, Andi. Ai është tridhjetë e dy vjeç dhe është inxhinier."
+        },
+        {
+          "en": "Sara: Does he live with your parents, or does he have his own family?",
+          "sq": "Sara: A jeton ai me prindërit e tu, apo ka familjen e vet?"
+        },
+        {
+          "en": "Lira: He is married! His wife is next to him, and their little daughter is three years old.",
+          "sq": "Lira: Ai është i martuar! Gruaja e tij është pranë tij, dhe vajza e tyre e vogël është tre vjeçe."
+        },
+        {
+          "en": "Sara: She looks so happy! And who are the couple sitting in front?",
+          "sq": "Sara: Ajo duket kaq e lumtur! Po çifti që rri ulur përpara kush janë?"
+        },
+        {
+          "en": "Lira: Those are my grandparents. Every Sunday we have lunch together at their house.",
+          "sq": "Lira: Ata janë gjyshërit e mi. Çdo të diel hamë drekë bashkë në shtëpinë e tyre."
+        }
+      ]
     }
   ]
 }

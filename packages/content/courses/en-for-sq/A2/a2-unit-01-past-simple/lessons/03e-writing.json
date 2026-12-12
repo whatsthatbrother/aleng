@@ -11,218 +11,233 @@
     {
       "id": "a2-u01-past-simple-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"story\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Rrëfe një kujtim të bukur nga e kaluara» (mesazh), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "fëmijëri",
-        "histori / tregim",
-        "kujtim",
-        "ditar"
+        "Sincerely yours, signed at the beginning,",
+        "Please find attached invoice number four.",
+        "Last week my old classmates organized a small reunion at a lakeside café.",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"story\" në shqip do të thotë \"histori / tregim\". Shembull: \"Tell us the story of your trip.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë mesazh është: \"Last week my old classmates organized a small reunion at a lakeside café.\"."
     },
     {
       "id": "a2-u01-past-simple-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "neighbor",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Rrëfe një kujtim të bukur nga e kaluara»: \"To my surprise, our favorite teacher joined us ___ brought photos from ten years ago.\"",
       "options": [
-        "childhood",
-        "neighbor",
-        "memory",
-        "diary"
+        "because",
+        "but",
+        "so",
+        "and"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"neighbor\" (fqinj)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a2-u01-past-simple-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo u diplomua në universitet më 2022.\"",
-      "tokens": [
-        "She",
-        "graduated",
-        "from",
-        "university",
-        "in",
-        "2022",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Rrëfe një kujtim të bukur nga e kaluara» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "To my surprise, our favorite teacher joined us and brought photos from ten years ago.",
+        "To surprise, my our favorite teacher joined us and brought photos from ten years ago.",
+        "To my surprise, our favorite teacher joined us and brought photos from ten years ago ?",
+        "Please send the package to the northern station before noon."
       ],
-      "acceptedEn": [
-        "She graduated from university in 2022.",
-        "She graduated from university in 2022"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"She graduated from university in 2022.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"To my surprise, our favorite teacher joined us and brought photos from ten years ago.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a2-u01-past-simple-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"U shpërngulëm në një banesë më të madhe.\"",
-      "acceptedEn": [
-        "We moved to a bigger flat.",
-        "We moved to a bigger flat"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Rrëfe një kujtim të bukur nga e kaluara»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "We laughed for hours, and it became my favorite memory of the autumn.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"move\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We moved to a bigger flat.\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"We laughed for hours, and it became my favorite memory of the autumn.\"."
     },
     {
       "id": "a2-u01-past-simple-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"discover\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Rrëfe një kujtim të bukur nga e kaluara» — Përdor një shprehje kohe (\"last week\" ose të ngjashme):",
+      "sentenceWithBlank": "___ my old classmates organized a small reunion at a lakeside café.",
+      "accepted": [
+        "Last week",
+        "last week"
+      ],
       "options": [
-        "fëmijëri",
-        "kujtim",
-        "zbuloj",
-        "ditar"
+        "Last week",
+        "happen",
+        "forget",
+        "milestone"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"discover\" në shqip do të thotë \"zbuloj\". Shembull: \"We discovered a quiet café.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"Last week\": \"Last week my old classmates organized a small reunion at a lakeside café.\"."
     },
     {
       "id": "a2-u01-past-simple-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "forgot",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Rrëfe një kujtim të bukur nga e kaluara» — Përdor fjalën \"memory\" (kujtim):",
+      "sentenceWithBlank": "We laughed for hours, and it became my favorite ___ of the autumn.",
+      "accepted": [
+        "memory"
+      ],
       "options": [
-        "childhood",
         "memory",
-        "forgot",
-        "diary"
+        "accident",
+        "surprise",
+        "mistake"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"forgot\" (harrova (Past of forget))."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"memory\": \"We laughed for hours, and it became my favorite memory of the autumn.\"."
     },
     {
       "id": "a2-u01-past-simple-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A e mban mend mësimin tonë të parë?\"",
-      "tokens": [
-        "Do",
-        "you",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Rrëfe një kujtim të bukur nga e kaluara» — Përdor fjalën \"surprise\" (befasi):",
+      "sentenceWithBlank": "To my ___, our favorite teacher joined us and brought photos from ten years ago.",
+      "accepted": [
+        "surprise"
+      ],
+      "options": [
+        "surprise",
+        "forgot",
         "remember",
-        "our",
-        "first",
-        "lesson",
-        "is",
-        "are",
-        "to"
+        "recall"
       ],
-      "acceptedEn": [
-        "Do you remember our first lesson?",
-        "Do you remember our first lesson"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Do you remember our first lesson?\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"surprise\": \"To my surprise, our favorite teacher joined us and brought photos from ten years ago.\"."
     },
     {
       "id": "a2-u01-past-simple-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Çfarë ndodhi pas shiut?\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Rrëfe një kujtim të bukur nga e kaluara»: \"Javën e kaluar ish-shokët e mi të klasës organizuan një ribashkim të vogël në një kafene buzë liqenit.\"",
+      "tokens": [
+        "week",
+        "was",
+        "Last",
+        "small",
+        "organized",
+        "are",
+        "old",
+        "reunion",
+        "a",
+        "café",
+        "at",
+        "is",
+        "lakeside",
+        "a",
+        "classmates",
+        "my"
+      ],
       "acceptedEn": [
-        "What happened after the rain?",
-        "What happened after the rain"
+        "Last week my old classmates organized a small reunion at a lakeside café.",
+        "Last week my old classmates organized a small reunion at a lakeside café"
       ],
-      "hintSq": "Përdor fjalën \"happen\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"What happened after the rain?\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"Last week my old classmates organized a small reunion at a lakeside café.\"."
     },
     {
       "id": "a2-u01-past-simple-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"realize\" në kontekstin e mësimit?",
-      "options": [
-        "fëmijëri",
-        "kujtim",
-        "ditar",
-        "kuptoj / vë re"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"realize\" në shqip do të thotë \"kuptoj / vë re\". Shembull: \"I realized I took the wrong key.\""
-    },
-    {
-      "id": "a2-u01-past-simple-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "notice",
-      "options": [
-        "childhood",
-        "memory",
-        "diary",
-        "notice"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"notice\" (vë re)."
-    },
-    {
-      "id": "a2-u01-past-simple-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ai premtoi se do të telefononte në gjashtë.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Rrëfe një kujtim të bukur nga e kaluara»: \"Për habinë time, mësuesi ynë i preferuar u bashkua me ne dhe solli foto nga dhjetë vjet më parë.\"",
       "tokens": [
-        "He",
-        "promised",
-        "to",
-        "call",
-        "at",
-        "six",
-        "is",
-        "are",
-        "the"
+        "surprise",
+        "brought",
+        "ago",
+        "ten",
+        "and",
+        "teacher",
+        "To",
+        "years",
+        "joined",
+        "photos",
+        "my",
+        "us",
+        "from",
+        "our",
+        "favorite"
       ],
       "acceptedEn": [
-        "He promised to call at six.",
-        "He promised to call at six"
+        "To my surprise, our favorite teacher joined us and brought photos from ten years ago.",
+        "To my surprise our favorite teacher joined us and brought photos from ten years ago"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"He promised to call at six.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"To my surprise, our favorite teacher joined us and brought photos from ten years ago.\"."
+    },
+    {
+      "id": "a2-u01-past-simple-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Rrëfe një kujtim të bukur nga e kaluara»: \"Qeshëm me orë të tëra dhe u kthye në kujtimin tim më të bukur të vjeshtës.\"",
+      "tokens": [
+        "We",
+        "the",
+        "for",
+        "laughed",
+        "is",
+        "to",
+        "hours"
+      ],
+      "acceptedEn": [
+        "We laughed for hours"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"We laughed for hours\"."
+    },
+    {
+      "id": "a2-u01-past-simple-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Rrëfe një kujtim të bukur nga e kaluara» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Last week my old classmates organized a small reunion at a lakeside café.",
+      "options": [
+        "To my surprise, our favorite teacher joined us and brought photos from ten years ago.",
+        "We laughed for hours, and it became my favorite memory of the autumn.",
+        "Last week my old classmates organized a small reunion at a lakeside café.",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Last week my old classmates organized a small reunion at a lakeside café.\"."
     },
     {
       "id": "a2-u01-past-simple-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Morëm pjesë në një punëtori të shkëlqyer.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Rrëfe një kujtim të bukur nga e kaluara»: \"Javën e kaluar ish-shokët e mi të klasës organizuan një ribashkim të vogël në një kafene buzë liqenit.\"",
       "acceptedEn": [
-        "We attended a great workshop.",
-        "We attended a great workshop"
+        "Last week my old classmates organized a small reunion at a lakeside café.",
+        "Last week my old classmates organized a small reunion at a lakeside café"
       ],
-      "hintSq": "Përdor fjalën \"attend\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We attended a great workshop.\"."
+      "hintSq": "Përdor fjalorin e detyrës («last week», «memory»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"Last week my old classmates organized a small reunion at a lakeside café.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Rrëfe një kujtim të bukur nga e kaluara",
+      "en": "Fjalët kyçe: last week  •  memory  •  surprise (min. 35 fjalë)",
+      "noteSq": "Shkruaj një paragraf të shkurtër (të paktën 35 fjalë) për një ngjarje ose ribashkim të paharrueshëm nga viti i kaluar duke përdorur Past Simple. Kontrollo: Përdore saktë foljet e rregullta dhe të parregullta në Past Simple; Lidhje ngjarjet me 'first', 'then', 'because' dhe 'so'; Kontrollove pikësimin dhe shkronjat e mëdha."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Last week my old classmates organized a small reunion at a lakeside café. To my surprise, our favorite teacher joined us and brought photos from ten years ago. We laughed for hours, and it became my favorite memory of the autumn.",
+          "sq": "Javën e kaluar ish-shokët e mi të klasës organizuan një ribashkim të vogël në një kafene buzë liqenit. Për habinë time, mësuesi ynë i preferuar u bashkua me ne dhe solli foto nga dhjetë vjet më parë. Qeshëm me orë të tëra dhe u kthye në kujtimin tim më të bukur të vjeshtës."
+        }
+      ]
     }
   ]
 }

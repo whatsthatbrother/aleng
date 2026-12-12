@@ -26,16 +26,18 @@
     {
       "id": "a1-u06-l04-ex02",
       "kind": "fill_blank",
-      "promptSq": "Zgjidh 'make' ose 'do':",
-      "sentenceWithBlank": "Don't worry, everyone can ___ a mistake.",
+      "promptSq": "Plotëso fjalinë me formën e duhur të 'make' ose 'do' (rutina e mbrëmjes):",
+      "sentenceWithBlank": "After dinner, I always ___ the dishes before watching TV.",
       "accepted": [
-        "make"
-      ],
-      "options": [
-        "make",
         "do"
       ],
-      "explanationSq": "Thuhet gjithmonë 'make a mistake' (bëj një gabim).",
+      "options": [
+        "do",
+        "make",
+        "does",
+        "makes"
+      ],
+      "explanationSq": "Për larjen e enëve përdoret gjithmonë 'do the dishes', jo 'make the dishes'.",
       "errorTags": [
         "ALB_MAKE_DO"
       ]
@@ -61,11 +63,11 @@
       "audioTextEn": "I make breakfast at eight.",
       "options": [
         "Bëj detyrat në tetë.",
+        "Përgatis mëngjesin në tetë.",
         "Zgjohem në shtatë.",
-        "Fle në dhjetë.",
-        "Përgatis mëngjesin në tetë."
+        "Fle në dhjetë."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "'Make breakfast' = përgatis mëngjesin.",
       "errorTags": [
         "ALB_MAKE_DO"
@@ -100,16 +102,14 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"every day\"?",
       "options": [
-        "në kohë",
+        "bëj kafe",
         "çdo ditë",
-        "në mëngjes",
-        "pas pune"
+        "rregulloj krevatin",
+        "rrallëherë"
       ],
       "correctIndex": 1,
       "explanationSq": "\"every day\" do të thotë \"çdo ditë\". Shembull: \"I drink coffee every day.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u06-l04-checkpoint-ex07",
@@ -136,18 +136,16 @@
     {
       "id": "a1-u06-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"get dressed\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"She combs her hair before school.\", çfarë do të thotë \"comb\"?",
       "options": [
-        "zgjohem",
-        "ngrihem nga shtrati",
-        "vishem",
-        "dush"
+        "ushtrohem / bëj sport",
+        "nisem (për rrugë)",
+        "kreh (flokët)",
+        "rroba për larje"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"get dressed\" në shqip do të thotë \"vishem\". Shembull: \"She gets dressed in ten minutes.\""
+      "errorTags": [],
+      "explanationSq": "\"comb\" në shqip do të thotë \"kreh (flokët)\" («Ajo kreh flokët para shkollës.»)."
     },
     {
       "id": "a1-u06-l04-checkpoint-ex09",
@@ -155,12 +153,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "commute",
       "options": [
+        "make the bed",
+        "busy",
         "commute",
-        "wake up",
-        "get up",
-        "shower"
+        "healthy"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -199,10 +197,7 @@
         "My father drives carefully"
       ],
       "hintSq": "Përdor fjalën \"drive\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"My father drives carefully.\"."
     },
     {
@@ -210,15 +205,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"arrive\" në kontekstin e mësimit?",
       "options": [
-        "zgjohem",
-        "ngrihem nga shtrati",
-        "dush",
+        "enë",
+        "bëj kafe",
+        "bëj ushtrime fizike",
         "mbërrij"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"arrive\" në shqip do të thotë \"mbërrij\". Shembull: \"We arrive at the office at nine.\""
     }
   ]

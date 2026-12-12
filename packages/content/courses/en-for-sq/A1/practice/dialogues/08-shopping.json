@@ -1,85 +1,97 @@
 {
   "id": "a1-dial-08-shopping",
   "cefr": "A1",
-  "titleEn": "Blerjet dhe çmimet — Conversation",
-  "titleSq": "Dialog: Blerjet dhe çmimet",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Blerjet dhe çmimet\".",
+  "titleEn": "Buying a Blue Shirt",
+  "titleSq": "Blerja e një këmishe blu",
+  "settingSq": "Erioni provon një këmishë në një dyqan veshjesh dhe pyet për masën dhe zbritjen.",
   "estMinutes": 3,
   "xp": 20,
   "speakers": [
     {
       "id": "a",
-      "name": "Arben",
-      "roleSq": "Folësi A"
+      "name": "Clerk",
+      "roleSq": "Shitësja"
     },
     {
       "id": "b",
-      "name": "Elena",
-      "roleSq": "Folësi B"
+      "name": "Erion",
+      "roleSq": "Blerësi"
     }
   ],
   "transcript": [
     {
       "id": "a1-dial-08-shopping-t1",
       "speakerId": "a",
-      "textEn": "Hi Elena! This clothes shop opens at nine.",
-      "translationSq": "Përshëndetje Elena! Ky dyqan rrobash hapet në nëntë."
+      "textEn": "Hello! Can I help you find a specific size today?",
+      "translationSq": "Përshëndetje! A mund t'ju ndihmoj të gjeni ndonjë masë të caktuar sot?"
     },
     {
       "id": "a1-dial-08-shopping-t2",
       "speakerId": "b",
-      "textEn": "That sounds great. Fresh vegetables are at the market.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Perimet e freskëta janë në treg."
+      "textEn": "Yes, please. I like this blue cotton shirt, but the small one is too tight. Do you have a medium?",
+      "translationSq": "Po, ju lutem. Më pëlqen kjo këmishë pambuku blu, por masa e vogël më rri e ngushtë. A keni masën M?"
     },
     {
       "id": "a1-dial-08-shopping-t3",
       "speakerId": "a",
-      "textEn": "The shopping mall is busy today.",
-      "translationSq": "Qendra tregtare është plot sot."
+      "textEn": "Let me check the shelf. Yes, here is a medium! The fitting room is at the back on the right.",
+      "translationSq": "Më lejoni të kontrolloj raftin. Po, ja një masë M! Kabina e provës është në fund djathtas."
     },
     {
       "id": "a1-dial-08-shopping-t4",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "Thanks! It fits really well. How much is it? I did not see the price tag.",
+      "translationSq": "Faleminderit! Më rri vërtet mirë. Sa kushton? Nuk e pashë etiketën e çmimit."
+    },
+    {
+      "id": "a1-dial-08-shopping-t5",
+      "speakerId": "a",
+      "textEn": "It is normally thirty euros, but everything on this rack has a twenty percent discount today, so it is twenty-four euros.",
+      "translationSq": "Zakonisht kushton tridhjetë euro, por gjithçka në këtë stendë ka njëzet për qind zbritje sot, kështu që bën njëzet e katër euro."
+    },
+    {
+      "id": "a1-dial-08-shopping-t6",
+      "speakerId": "b",
+      "textEn": "That is a real bargain! I will take it and pay in cash, please.",
+      "translationSq": "Kjo është blerje me leverdi! Do ta marr dhe do të paguaj me para në dorë, ju lutem."
     }
   ],
   "quiz": [
     {
       "id": "a1-dial-08-shopping-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Cilën masë kërkon Erioni për këmishën blu?",
       "options": [
-        "shop",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Masën S",
+        "Masën M",
+        "Masën L",
+        "Masën XL"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"shop\" (dyqan)."
+      "correctIndex": 1,
+      "explanationSq": "Erioni pyet: \"Do you have a medium?\""
     },
     {
       "id": "a1-dial-08-shopping-q2",
-      "promptSq": "Çfarë do të thotë \"market\"?",
+      "promptSq": "Sa kushton këmisha pas zbritjes prej 20%?",
       "options": [
-        "udhëtim detar",
-        "treg",
-        "kështjellë",
-        "akullore"
+        "20 euro",
+        "24 euro",
+        "28 euro",
+        "30 euro"
       ],
       "correctIndex": 1,
-      "explanationSq": "\"market\" do të thotë \"treg\"."
+      "explanationSq": "Shitësja thotë: \"so it is twenty-four euros.\""
     },
     {
       "id": "a1-dial-08-shopping-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Si vendos të paguajë Erioni?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "Me kartë bankare",
+        "Me para në dorë",
+        "Me transfertë online",
+        "Me kupon dhurate"
       ],
       "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "explanationSq": "Erioni thotë: \"I will take it and pay in cash, please.\""
     }
   ]
 }

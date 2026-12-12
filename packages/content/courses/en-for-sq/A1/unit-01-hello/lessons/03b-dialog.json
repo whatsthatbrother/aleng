@@ -11,215 +11,246 @@
     {
       "id": "a1-u01-hello-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"study\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Dita e parë në kursin e anglishtes»: Nga cili qytet vjen Arbeni?",
       "options": [
-        "mirëseardhje",
-        "student / nxënës",
-        "mësues / mësuese",
-        "studioj"
+        "Nga Durrësi",
+        "Nga Vlora",
+        "Nga Korça",
+        "Nga Shkodra"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"study\" në shqip do të thotë \"studioj\". Shembull: \"I study every evening.\""
+      "errorTags": [],
+      "explanationSq": "Arbeni thotë: \"I am from Shkodër.\""
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "listen",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Dita e parë në kursin e anglishtes»: Si ndihet Arbeni para mësimit të parë?",
       "options": [
-        "welcome",
-        "student",
-        "listen",
-        "teacher"
+        "Pak në ankth, por i motivuar",
+        "Shumë i lodhur nga puna",
+        "I mërzitur me mësuesen",
+        "I pasigurt nëse gjeti rrugën"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"listen\" (dëgjoj)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Ai thotë: \"I am a little nervous, but I want to practice speaking every day.\""
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A mund ta përsërisni atë fjalë?\"",
-      "tokens": [
-        "Could",
-        "you",
-        "repeat",
-        "that",
-        "word",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Dita e parë në kursin e anglishtes»: Çfarë i propozon Elena në fund?",
+      "options": [
+        "Të dalin për kafe më vonë",
+        "Të prezantohen bashkë në klasë",
+        "Të ndërrojnë orarin e kursit",
+        "Të blejnë një libër të ri"
       ],
-      "acceptedEn": [
-        "Could you repeat that word?",
-        "Could you repeat that word"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Could you repeat that word?\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Elena thotë: \"Let's introduce ourselves together.\""
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"E kuptoj mirë mësimin.\"",
-      "acceptedEn": [
-        "I understand the lesson well.",
-        "I understand the lesson well"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Dita e parë në kursin e anglishtes», Arben thotë: \"Thank you, Elena. I am Arben. I am from Shkodër.\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Mirëmëngjes! Më falni, a është kjo klasa e anglishtes A1?",
+        "Po, kjo është! Ju lutem hyni dhe uluni. Emri im është Elena.",
+        "Faleminderit, Elena. Unë jam Arbeni. Jam nga Shkodra.",
+        "Gëzohem që njihemi, Arben! A je gati për mësimin tonë të parë?"
       ],
-      "hintSq": "Përdor fjalën \"understand\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I understand the lesson well.\"."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Replika \"Thank you, Elena. I am Arben. I am from Shkodër.\" në shqip do të thotë: \"Faleminderit, Elena. Unë jam Arbeni. Jam nga Shkodra.\"."
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"polite\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Dita e parë në kursin e anglishtes» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Good morning! Excuse me, is this the A1 English class?",
       "options": [
-        "i sjellshëm",
-        "mirëseardhje",
-        "student / nxënës",
-        "mësues / mësuese"
+        "Yes, it is! Please come in and take a seat. My name is Elena.",
+        "Thank you, Elena. I am Arben. I am from Shkodër.",
+        "Good morning! Excuse me, is this the A1 English class?",
+        "Nice to meet you, Arben! Are you ready for our first lesson?"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"polite\" në shqip do të thotë \"i sjellshëm\". Shembull: \"He is always very polite.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Good morning! Excuse me, is this the A1 English class?\" (Mirëmëngjes! Më falni, a është kjo klasa e anglishtes A1?)."
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "ready",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Dita e parë në kursin e anglishtes» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Don't worry! Our teacher is very kind. Let's introduce ourselves together.",
       "options": [
-        "welcome",
-        "student",
-        "teacher",
-        "ready"
+        "Yes, I am a little nervous, but I want to practice speaking every day.",
+        "Nice to meet you, Arben! Are you ready for our first lesson?",
+        "Thank you for your help, see you next week!",
+        "Don't worry! Our teacher is very kind. Let's introduce ourselves together."
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"ready\" (gati)."
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Don't worry! Our teacher is very kind. Let's introduce ourselves together.\" (Mos u shqetëso! Mësuesja jonë është shumë e sjellshme. Le të prezantohemi bashkë.)."
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kjo është fletorja ime e re.\"",
-      "tokens": [
-        "This",
-        "is",
-        "my",
-        "new",
-        "notebook",
-        "are",
-        "to",
-        "the"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Elena («Dita e parë në kursin e anglishtes»): \"Po, kjo është! Ju lutem hyni dhe uluni. Emri im është Elena.\"",
+      "sentenceWithBlank": "Yes, it is! Please come in and take a ___. My name is Elena.",
+      "accepted": [
+        "seat"
       ],
-      "acceptedEn": [
-        "This is my new notebook.",
-        "This is my new notebook"
+      "options": [
+        "seat",
+        "good morning",
+        "goodbye",
+        "please"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"This is my new notebook.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"seat\": \"Yes, it is! Please come in and take a seat. My name is Elena.\"."
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Jam i lumtur që jam këtu.\"",
-      "acceptedEn": [
-        "I am happy to be here.",
-        "I am happy to be here"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Dita e parë në kursin e anglishtes»: \"Gëzohem që njihemi, Arben! A je gati për mësimin tonë të parë?\"",
+      "sentenceWithBlank": "Nice to meet you, Arben! Are you ready for our ___ lesson?",
+      "accepted": [
+        "first"
       ],
-      "hintSq": "Përdor fjalën \"happy\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "first",
+        "good night",
+        "excuse me",
+        "welcome"
       ],
-      "explanationSq": "Në anglisht thuhet: \"I am happy to be here.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Nice to meet you, Arben! Are you ready for our first lesson?\"."
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"sorry\" në kontekstin e mësimit?",
-      "options": [
-        "mirëseardhje",
-        "më vjen keq / më fal",
-        "student / nxënës",
-        "mësues / mësuese"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Dita e parë në kursin e anglishtes»: \"Jam nga Shkodra.\"",
+      "tokens": [
+        "I",
+        "are",
+        "was",
+        "is",
+        "from",
+        "am",
+        "Shkodër"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "I am from Shkodër.",
+        "I am from Shkodër"
       ],
-      "explanationSq": "\"sorry\" në shqip do të thotë \"më vjen keq / më fal\". Shembull: \"Sorry, I am a bit late.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"I am from Shkodër.\"."
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "please",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Dita e parë në kursin e anglishtes», Arben thotë: \"Yes, I am a little nervous, but I want to practice speaking every day.\". Si i përgjigjet Elena?",
       "options": [
-        "please",
-        "welcome",
-        "student",
-        "teacher"
+        "Good morning! Excuse me, is this the A1 English class?",
+        "Yes, it is! Please come in and take a seat. My name is Elena.",
+        "I am afraid I left my notebook on the bus.",
+        "Don't worry! Our teacher is very kind. Let's introduce ourselves together."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"please\" (ju lutem)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Elena i përgjigjet natyrshëm: \"Don't worry! Our teacher is very kind. Let's introduce ourselves together.\"."
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Sot është një ditë e bukur.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Dita e parë në kursin e anglishtes»: \"Më falni, a është kjo klasa e anglishtes A1?\"",
       "tokens": [
-        "Today",
         "is",
-        "a",
-        "great",
-        "day",
-        "are",
-        "to",
-        "the"
+        "the",
+        "Excuse",
+        "class",
+        "me",
+        "A1",
+        "English",
+        "this"
       ],
       "acceptedEn": [
-        "Today is a great day.",
-        "Today is a great day"
+        "Excuse me, is this the A1 English class?",
+        "Excuse me is this the A1 English class"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Today is a great day.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"Excuse me, is this the A1 English class?\"."
     },
     {
       "id": "a1-u01-hello-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ju lutem uluni këtu.\"",
-      "acceptedEn": [
-        "Please sit down here.",
-        "Please sit down here"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Dita e parë në kursin e anglishtes» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u01-hello-l03b-dialog-ex12-p1",
+          "en": "Good morning! Excuse me, is this the A1 English class?",
+          "sq": "Mirëmëngjes! Më falni, a është kjo klasa e anglishtes A1?"
+        },
+        {
+          "id": "a1-u01-hello-l03b-dialog-ex12-p2",
+          "en": "Yes, it is! Please come in and take a seat. My name is Elena.",
+          "sq": "Po, kjo është! Ju lutem hyni dhe uluni. Emri im është Elena."
+        },
+        {
+          "id": "a1-u01-hello-l03b-dialog-ex12-p3",
+          "en": "Thank you, Elena. I am Arben. I am from Shkodër.",
+          "sq": "Faleminderit, Elena. Unë jam Arbeni. Jam nga Shkodra."
+        },
+        {
+          "id": "a1-u01-hello-l03b-dialog-ex12-p4",
+          "en": "Don't worry! Our teacher is very kind. Let's introduce ourselves together.",
+          "sq": "Mos u shqetëso! Mësuesja jonë është shumë e sjellshme. Le të prezantohemi bashkë."
+        }
       ],
-      "hintSq": "Përdor fjalën \"here\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Please sit down here.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Dita e parë në kursin e anglishtes»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Dita e parë në kursin e anglishtes",
+      "en": "First Day in English Class",
+      "noteSq": "Arbeni dhe Elena takohen për herë të parë para fillimit të orës së anglishtes në Tiranë."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Arben: Good morning! Excuse me, is this the A1 English class?",
+          "sq": "Arben: Mirëmëngjes! Më falni, a është kjo klasa e anglishtes A1?"
+        },
+        {
+          "en": "Elena: Yes, it is! Please come in and take a seat. My name is Elena.",
+          "sq": "Elena: Po, kjo është! Ju lutem hyni dhe uluni. Emri im është Elena."
+        },
+        {
+          "en": "Arben: Thank you, Elena. I am Arben. I am from Shkodër.",
+          "sq": "Arben: Faleminderit, Elena. Unë jam Arbeni. Jam nga Shkodra."
+        },
+        {
+          "en": "Elena: Nice to meet you, Arben! Are you ready for our first lesson?",
+          "sq": "Elena: Gëzohem që njihemi, Arben! A je gati për mësimin tonë të parë?"
+        },
+        {
+          "en": "Arben: Yes, I am a little nervous, but I want to practice speaking every day.",
+          "sq": "Arben: Po, jam pak në ankth, por dua të praktikoj të folurit çdo ditë."
+        },
+        {
+          "en": "Elena: Don't worry! Our teacher is very kind. Let's introduce ourselves together.",
+          "sq": "Elena: Mos u shqetëso! Mësuesja jonë është shumë e sjellshme. Le të prezantohemi bashkë."
+        }
+      ]
     }
   ]
 }

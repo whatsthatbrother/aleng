@@ -152,12 +152,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila është e saktë?",
       "options": [
-        "Two blue shirts",
         "Two shirts blues",
         "Two blues shirts",
+        "Two blue shirts",
         "Shirts two blue"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "Mbiemri vjen para emrit dhe nuk merr '-s': two blue shirts.",
       "errorTags": [
         "ALB_ADJ_POSITION"
@@ -204,11 +204,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "How many costs this?",
-        "How much is this?",
         "How much are this?",
-        "I need a water."
+        "I need a water.",
+        "How much is this?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Për çmimin përdoret gjithmonë 'How much', jo 'How many'. Forma e saktë: \"How much is this?\".",
       "errorTags": [
         "ALB_UNCOUNTABLE"
@@ -244,15 +244,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"shop\" në kontekstin e mësimit?",
       "options": [
-        "treg",
-        "qendër tregtare",
         "dyqan",
-        "çmim"
+        "pallto",
+        "portofol",
+        "triko / pulovër"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"shop\" në shqip do të thotë \"dyqan\". Shembull: \"This clothes shop opens at nine.\""
     },
     {
@@ -261,12 +259,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "market",
       "options": [
+        "customer",
         "market",
-        "shop",
-        "mall",
-        "price"
+        "pay",
+        "spend"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -306,8 +304,7 @@
       ],
       "hintSq": "Përdor fjalën \"price\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"What is the price of this jacket?\"."
     },
@@ -316,15 +313,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"discount\" në kontekstin e mësimit?",
       "options": [
-        "dyqan",
-        "treg",
-        "qendër tregtare",
-        "zbritje"
+        "i shtrenjtë",
+        "zbritje",
+        "barkod",
+        "shportë pazari"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"discount\" në shqip do të thotë \"zbritje\". Shembull: \"There is a twenty percent discount.\""
     }
   ]

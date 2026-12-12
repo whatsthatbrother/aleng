@@ -55,11 +55,11 @@
       "promptSq": "Mikja jote po niset për në aeroport. Çfarë i uron?",
       "options": [
         "Get a refund!",
-        "Safe travels!",
         "Is breakfast included?",
-        "last week"
+        "last week",
+        "Safe travels!"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'Safe travels!' = Udhëtim të mbarë / të sigurt!"
     },
@@ -100,10 +100,10 @@
       "options": [
         "Ku mund ta marr kartën e imbarkimit?",
         "Bagazhi im nuk ka mbërritur ende.",
-        "Me shumë kënaqësi po nisem tani.",
-        "Më falni, a është mëngjesi i përfshirë në këtë tarifë?"
+        "Më falni, a është mëngjesi i përfshirë në këtë tarifë?",
+        "Me shumë kënaqësi po nisem tani."
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [],
       "explanationSq": "'Included in this rate' = e përfshirë në këtë çmim/tarifë."
     },
@@ -147,16 +147,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "Is breakfast included?",
       "options": [
-        "A është i përfshirë mëngjesi?",
         "Para disa ditësh u kthyem herët.",
         "Më llogarit edhe mua! / Jam brenda!",
-        "Të shohim si vijnë punët të shtunën."
+        "Të shohim si vijnë punët të shtunën.",
+        "A është i përfshirë mëngjesi?"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "\"Is breakfast included?\" do të thotë \"A është i përfshirë mëngjesi?\". Pyetja më praktike kur bën check-in në hotel.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u10-l03-phrases-ex07",
@@ -184,33 +182,31 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"solution\" në kontekstin e mësimit?",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
         "zgjidhje",
-        "doganë"
+        "kaloj në klasë më të lartë",
+        "guidë / shoqërues",
+        "dorëzoj"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"solution\" në shqip do të thotë \"zgjidhje\". Shembull: \"Staff offered a quick solution.\""
     },
     {
       "id": "a2-u10-l03-phrases-ex09",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "insurance",
+      "promptSq": "Dëgjo fjalën e njësisë (03-phrases) dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "layover",
       "options": [
-        "luggage",
-        "insurance",
-        "baggage claim",
-        "customs"
+        "layover",
+        "frustrated",
+        "navigate",
+        "check out"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"insurance\" (sigurim udhëtimi)."
+      "explanationSq": "Fjala e dëgjuar është \"layover\" (ndalesë tranziti)."
     },
     {
       "id": "a2-u10-l03-phrases-ex10",
@@ -245,8 +241,7 @@
       ],
       "hintSq": "Përdor fjalën \"route\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Take the coastal route south.\"."
     },
@@ -255,15 +250,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"border\" në kontekstin e mësimit?",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "doganë",
-        "kufi"
+        "rimarr (bagazhin)",
+        "kufi",
+        "i frustruar",
+        "më mbaron"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"border\" në shqip do të thotë \"kufi\". Shembull: \"Show passports at the border.\""
     }
   ]

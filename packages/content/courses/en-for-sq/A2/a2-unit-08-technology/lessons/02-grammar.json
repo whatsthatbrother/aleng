@@ -117,12 +117,12 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh fjalinë e saktë në Kushtoren e Parë:",
       "options": [
+        "If it rains, I will take a taxi.",
         "If it will rain, I will take a taxi.",
         "If it raining, I take a taxi.",
-        "If it rains, I will take a taxi.",
         "If it will rains, I will take a taxi."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_WORD_ORDER",
         "ALB_3RD_PERSON_S"
@@ -207,9 +207,7 @@
         "If you call, I'll answer."
       ],
       "hintSq": "Përdor 'If you call, I will...'",
-      "errorTags": [
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Kryefjalët 'you' dhe 'I' janë të detyrueshme."
     },
     {
@@ -218,11 +216,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "If it rain tomorrow, we stay home.",
+        "If it rains tomorrow, we will stay home.",
         "If it will rains tomorrow, we will stay home.",
-        "If it will will rains tomorrow, we will stay home.",
-        "If it rains tomorrow, we will stay home."
+        "If it will will rains tomorrow, we will stay home."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "Te 'it' në kohën e tashme mos harro '-s' ('rains') dhe 'will' në pjesën kryesore. Forma e saktë: \"If it rains tomorrow, we will stay home.\".",
       "errorTags": [
         "ALB_3RD_PERSON_S"
@@ -262,15 +260,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"device\" në kontekstin e mësimit?",
       "options": [
+        "kamerë kompjuteri",
+        "fshij",
         "pajisje",
-        "ekran",
-        "tastierë",
-        "maus"
+        "karikoj"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"device\" në shqip do të thotë \"pajisje\". Shembull: \"Restart your device if it freezes.\""
     },
     {
@@ -279,12 +275,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "screen",
       "options": [
-        "device",
-        "keyboard",
-        "mouse",
-        "screen"
+        "screen",
+        "storage",
+        "log out",
+        "secure"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -323,8 +319,7 @@
       ],
       "hintSq": "Përdor fjalën \"mouse\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Connect the mouse via Bluetooth.\"."
     },
@@ -333,15 +328,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"charger\" në kontekstin e mësimit?",
       "options": [
-        "pajisje",
-        "karikues",
-        "ekran",
-        "tastierë"
+        "rinis",
+        "pa kabllo",
+        "bashkëngjit (në email)",
+        "karikues"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"charger\" në shqip do të thotë \"karikues\". Shembull: \"Did you pack your phone charger?\""
     }
   ]

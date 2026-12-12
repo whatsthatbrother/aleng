@@ -55,11 +55,11 @@
       "promptSq": "Shitësi të pyet 'Can I help you?', por ti s'do të blesh ende. Çfarë thua?",
       "options": [
         "I'll take it!",
+        "I'm just looking, thank you.",
         "How much is this?",
-        "Cash only.",
-        "I'm just looking, thank you."
+        "Cash only."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "'I'm just looking, thank you.' është fraza standarde në dyqane.",
       "errorTags": []
     },
@@ -69,12 +69,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "Can I try this on?",
       "options": [
-        "A mund ta provoj këtë?",
         "Sa kushton kjo?",
+        "A mund ta provoj këtë?",
         "A mund të paguaj me kartë?",
         "Po e marr!"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'Try this on' = ta provoj (një veshje).",
       "errorTags": []
     },
@@ -144,16 +144,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "How much is this?",
       "options": [
-        "Cash only.",
+        "free",
+        "choose",
         "Sa kushton kjo?",
-        "How is weather?",
-        "He can swim."
+        "open"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "\"How much is this?\" do të thotë \"Sa kushton kjo?\". Përdoret kur tregon një artikull në dyqan ose treg.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u08-l03-phrases-ex07",
@@ -182,15 +180,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"medium\" në kontekstin e mësimit?",
       "options": [
+        "portofol",
+        "dhuratë",
         "mesatar (M)",
-        "dyqan",
-        "treg",
-        "qendër tregtare"
+        "arkëtar"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"medium\" në shqip do të thotë \"mesatar (M)\". Shembull: \"Medium fits me best.\""
     },
     {
@@ -199,12 +195,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "large",
       "options": [
-        "shop",
-        "market",
-        "large",
-        "mall"
+        "glasses",
+        "trolley",
+        "try on",
+        "large"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -243,7 +239,6 @@
       ],
       "hintSq": "Përdor fjalën \"t-shirt\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"I bought two cotton t-shirts.\"."
@@ -253,15 +248,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"jeans\" në kontekstin e mësimit?",
       "options": [
-        "dyqan",
-        "xhinse",
-        "treg",
-        "qendër tregtare"
+        "ndërroj",
+        "markë",
+        "para në dorë (kesh)",
+        "xhinse"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"jeans\" në shqip do të thotë \"xhinse\". Shembull: \"These dark jeans are comfortable.\""
     }
   ]

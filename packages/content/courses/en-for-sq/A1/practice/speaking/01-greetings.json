@@ -1,52 +1,63 @@
 {
   "id": "a1-speak-01-greetings",
   "cefr": "A1",
-  "titleSq": "Bisedë: Përshëndetjet dhe prezantimi",
-  "settingSq": "Praktiko një bisedë reale mbi \"Përshëndetjet dhe prezantimi\".",
+  "titleSq": "Prezantimi me një fqinj të ri",
+  "settingSq": "Sapo je shpërngulur në një pallat të ri dhe takon fqinjën tënde Majën në korridor.",
   "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "aiPersonaRoleSq": "Fqinja e re",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Përshëndetjet dhe prezantimi\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Përshëndet fqinjën dhe trego emrin tënd",
+    "Thuaj nga cili qytet vjen",
+    "Përdor një shprehje mirësjelljeje në fund të bisedës"
   ],
   "targetPhrases": [
-    "Welcome to our English class.",
-    "She is a university student."
+    "Good morning! My name is...",
+    "I am from Albania.",
+    "Nice to meet you! Thank you very much."
   ],
   "turns": [
     {
       "id": "a1-speak-01-greetings-t1",
-      "aiTextEn": "Hi! Let's talk about greetings. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"welcome\"",
-      "hintEn": "Welcome to our English class.",
+      "aiTextEn": "Good morning! I think you are our new neighbor. What is your name?",
+      "aiTranslationSq": "Mirëmëngjes! Mendoj se je fqinji ynë i ri. Si quhesh?",
+      "goalSq": "Përshëndet dhe thuaj emrin tënd",
+      "hintEn": "Good morning! My name is Arben.",
       "acceptedKeywords": [
-        "welcome"
+        "name",
+        "morning",
+        "hello",
+        "hi"
       ],
-      "sampleReplyEn": "Welcome to our English class."
+      "sampleReplyEn": "Good morning! My name is Arben. Nice to meet you."
     },
     {
       "id": "a1-speak-01-greetings-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"student\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"student\"?",
-      "goalSq": "Përdor \"student\" në fjali",
-      "hintEn": "She is a university student.",
+      "aiTextEn": "Nice to meet you too! Where are you from?",
+      "aiTranslationSq": "Gëzohem edhe unë! Nga je?",
+      "goalSq": "Trego qytetin ose vendin nga vjen",
+      "hintEn": "I am from Tirana, Albania.",
       "acceptedKeywords": [
-        "student"
+        "from",
+        "city",
+        "albania",
+        "tirana"
       ],
-      "sampleReplyEn": "She is a university student."
+      "sampleReplyEn": "I am from Tirana, in Albania."
     },
     {
       "id": "a1-speak-01-greetings-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"teacher\"",
-      "hintEn": "Our teacher speaks clearly.",
+      "aiTextEn": "Welcome to the building! Let me know if you need any help.",
+      "aiTranslationSq": "Mirë se erdhe në pallat! Më thuaj nëse ke nevojë për ndihmë.",
+      "goalSq": "Falëndero me mirësjellje dhe përshëndet",
+      "hintEn": "Thank you very much! Have a nice day.",
       "acceptedKeywords": [
-        "teacher"
+        "thank",
+        "please",
+        "nice",
+        "goodbye"
       ],
-      "sampleReplyEn": "Our teacher speaks clearly."
+      "sampleReplyEn": "Thank you very much, Maya! Have a nice day."
     }
   ]
 }

@@ -85,20 +85,17 @@
     },
     {
       "id": "v-a2-recommend",
-      "lemma": "recommend",
-      "pos": "verb",
-      "ipaUs": "/ˌrɛkəˈmɛnd/",
-      "ipaUk": "/ˌrɛkəˈmɛnd/",
+      "lemma": "editorial",
+      "pos": "noun",
+      "ipaUs": "/editorial/",
+      "ipaUk": "/editorial/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "rekomandoj",
-          "exampleEn": "Can you recommend a good documentary?",
-          "exampleSq": "A mund të më rekomandosh një dokumentar të mirë?",
-          "collocations": [
-            "highly recommend",
-            "recommend a film"
-          ]
+          "meaningSq": "artikull kryeredaktorial",
+          "exampleEn": "Read Sunday's editorial on city parks.",
+          "exampleSq": "Lexo kryeredaktorialin e së dielës për parqet.",
+          "collocations": []
         }
       ]
     },
@@ -123,51 +120,48 @@
     },
     {
       "id": "v-a2-exciting",
-      "lemma": "exciting",
-      "pos": "adjective",
-      "ipaUs": "/ɪkˈsaɪtɪŋ/",
-      "ipaUk": "/ɪkˈsaɪtɪŋ/",
+      "lemma": "columnist",
+      "pos": "noun",
+      "ipaUs": "/columnist/",
+      "ipaUk": "/columnist/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "emocionues / plot adrenalinë",
-          "exampleEn": "The match was so exciting until the last minute!",
-          "exampleSq": "Ndeshja ishte kaq emocionuese deri në minutën e fundit!",
-          "collocations": [
-            "exciting news",
-            "exciting match"
-          ]
+          "meaningSq": "kolumnist / opinionist",
+          "exampleEn": "The weekly columnist writes with humor.",
+          "exampleSq": "Kolumnisti javor shkruan me humor.",
+          "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u11-opinions-media-opinion",
-      "lemma": "opinion",
+      "lemma": "soundtrack",
       "pos": "noun",
-      "ipaUs": "/opinion/",
-      "ipaUk": "/opinion/",
+      "ipaUs": "/soundtrack/",
+      "ipaUk": "/soundtrack/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "opinion / mendim",
-          "exampleEn": "In my opinion, the book is better.",
-          "exampleSq": "Sipas mendimit tim, libri është më i mirë.",
+          "meaningSq": "kolonë zanore",
+          "exampleEn": "The film's soundtrack won two prizes.",
+          "exampleSq": "Kolona zanore e filmit fitoi dy çmime.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u11-opinions-media-review",
-      "lemma": "review",
+      "lemma": "sequel",
       "pos": "noun",
-      "ipaUs": "/review/",
-      "ipaUk": "/review/",
+      "ipaUs": "/sequel/",
+      "ipaUk": "/sequel/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "recension / vlerësim",
-          "exampleEn": "Read a film review before watching.",
-          "exampleSq": "Lexo një recension filmi para se ta shohësh.",
+          "meaningSq": "vazhdim (filmi/libri)",
+          "exampleEn": "The sequel was weaker than part one.",
+          "exampleSq": "Vazhdimi ishte më i dobët se pjesa e parë.",
           "collocations": []
         }
       ]
@@ -254,16 +248,16 @@
     },
     {
       "id": "v-a2-u11-opinions-media-journalist",
-      "lemma": "journalist",
+      "lemma": "trailer",
       "pos": "noun",
-      "ipaUs": "/journalist/",
-      "ipaUk": "/journalist/",
+      "ipaUs": "/trailer/",
+      "ipaUk": "/trailer/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "gazetar",
-          "exampleEn": "The journalist verified every fact.",
-          "exampleSq": "Gazetari verifikoi çdo fakt.",
+          "meaningSq": "fragment prezantues (trailer)",
+          "exampleEn": "Watch the trailer before buying tickets.",
+          "exampleSq": "Shiko fragmentin para se të blesh bileta.",
           "collocations": []
         }
       ]
@@ -479,12 +473,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
       "audioTextEn": "I read five positive reviews before buying this book.",
       "options": [
-        "Lexova pesë vlerësime pozitive para se ta blija këtë libër.",
         "E rekomandova librin te shokët.",
         "Libri ishte shumë i mërzitshëm.",
+        "Lexova pesë vlerësime pozitive para se ta blija këtë libër.",
         "Caktova një termin te mjeku."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [],
       "explanationSq": "'Positive reviews' = vlerësime pozitive."
     },
@@ -565,15 +559,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"opinion\" në kontekstin e mësimit?",
       "options": [
-        "opinion / mendim",
+        "titra",
         "mendim / opinion",
-        "recension / vlerësim",
-        "artikull"
+        "prirje / trend",
+        "bind"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"opinion\" në shqip do të thotë \"mendim / opinion\". Shembull: \"What is your opinion about the new series?\""
     },
     {
@@ -582,12 +574,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "agree",
       "options": [
+        "obviously",
+        "point of view",
         "opinion",
-        "agree",
-        "review",
-        "article"
+        "agree"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -637,15 +629,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"recommend\" në kontekstin e mësimit?",
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
+        "aktor",
+        "kritik arti/filmi",
         "rekomandoj",
-        "artikull"
+        "pikëpamje"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"recommend\" në shqip do të thotë \"rekomandoj\". Shembull: \"Can you recommend a good documentary?\""
     }
   ],

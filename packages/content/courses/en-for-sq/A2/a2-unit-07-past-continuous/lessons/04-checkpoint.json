@@ -12,12 +12,12 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh fjalinë e saktë:",
       "options": [
-        "You were talking on the phone.",
         "You was talking on the phone.",
         "You were talk on the phone.",
+        "You were talking on the phone.",
         "I have two luggages."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
@@ -89,12 +89,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
       "audioTextEn": "Suddenly, the stranger dropped his bag.",
       "options": [
-        "Papritur, të panjohurit i ra çanta nga dora.",
         "I panjohuri qeshi me zë të lartë.",
+        "Papritur, të panjohurit i ra çanta nga dora.",
         "Ne po pinim kafe së bashku.",
         "Do të ta dërgoj linkun."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [],
       "explanationSq": "'Suddenly' = papritur; 'dropped' = i ra."
     },
@@ -123,32 +123,28 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"stranger\"?",
       "options": [
-        "i qetë",
-        "i panjohur / person i huaj",
-        "i shpejtë",
-        "i rëndësishëm"
+        "i papritur",
+        "kur",
+        "rrëmujë / zhurmë e papritur",
+        "i panjohur / person i huaj"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "\"stranger\" do të thotë \"i panjohur / person i huaj\". Shembull: \"A friendly stranger helped us find the museum.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u07-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"shadow\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"A sudden downpour soaked the square.\", çfarë do të thotë \"downpour\"?",
       "options": [
-        "skenë / pamje",
-        "sfond",
-        "hije",
-        "turmë"
+        "rrebesh shiu",
+        "ndërsa / gjatë kohës që",
+        "i panjohur / person i huaj",
+        "zhurmë"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"shadow\" në shqip do të thotë \"hije\". Shembull: \"Trees cast long shadows at dusk.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"downpour\" në shqip do të thotë \"rrebesh shiu\" («Një rrebesh i papritur lagi sheshin.»)."
     },
     {
       "id": "a2-u07-l04-checkpoint-ex09",
@@ -156,12 +152,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "flash",
       "options": [
+        "laugh",
         "scene",
         "flash",
-        "background",
-        "crowd"
+        "thunder"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -210,15 +206,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"clue\" në kontekstin e mësimit?",
       "options": [
-        "skenë / pamje",
-        "sfond",
-        "turmë",
-        "gjurmë / indicie"
+        "zhurmë",
+        "gjurmë / indicie",
+        "hije",
+        "shikim i shpejtë"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"clue\" në shqip do të thotë \"gjurmë / indicie\". Shembull: \"The note gave us a clear clue.\""
     }
   ]

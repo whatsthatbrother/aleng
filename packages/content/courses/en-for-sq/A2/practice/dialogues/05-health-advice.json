@@ -1,85 +1,97 @@
 {
   "id": "a2-dial-05-health-advice",
   "cefr": "A2",
-  "titleEn": "Shëndeti dhe këshillat — Conversation",
-  "titleSq": "Dialog: Shëndeti dhe këshillat",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Shëndeti dhe këshillat\".",
-  "estMinutes": 3,
-  "xp": 20,
+  "titleEn": "At the Local Pharmacy",
+  "titleSq": "Në farmacinë e lagjes",
+  "settingSq": "Renato ka dhimbje koke dhe kollë të lehtë, ndaj kërkon këshillë nga farmacistja.",
+  "estMinutes": 4,
+  "xp": 25,
   "speakers": [
     {
       "id": "a",
-      "name": "Arben",
-      "roleSq": "Folësi A"
+      "name": "Pharmacist",
+      "roleSq": "Farmacistja"
     },
     {
       "id": "b",
-      "name": "Elena",
-      "roleSq": "Folësi B"
+      "name": "Renato",
+      "roleSq": "Klienti"
     }
   ],
   "transcript": [
     {
       "id": "a2-dial-05-health-advice-t1",
       "speakerId": "a",
-      "textEn": "Hi Elena! Good sleep protects your health.",
-      "translationSq": "Përshëndetje Elena! Gjumi i mirë mbron shëndetin tënd."
+      "textEn": "Good morning! How can I help you today?",
+      "translationSq": "Mirëmëngjes! Si mund t'ju ndihmoj sot?"
     },
     {
       "id": "a2-dial-05-health-advice-t2",
       "speakerId": "b",
-      "textEn": "That sounds great. Tell the doctor every symptom.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Tregoji mjekut çdo simptomë."
+      "textEn": "Hello. I have had a mild headache and a dry cough since yesterday evening.",
+      "translationSq": "Përshëndetje. Kam pasur një dhimbje të lehtë koke dhe kollë të thatë që dje në mbrëmje."
     },
     {
       "id": "a2-dial-05-health-advice-t3",
       "speakerId": "a",
-      "textEn": "He has a mild fever today.",
-      "translationSq": "Ai ka temperaturë të lehtë sot."
+      "textEn": "Have you checked your temperature with a thermometer? Do you have a fever?",
+      "translationSq": "A e keni matur temperaturën me termometër? A keni ethe?"
     },
     {
       "id": "a2-dial-05-health-advice-t4",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "Yes, it was thirty-seven point two this morning, so no high fever, just a sore throat.",
+      "translationSq": "Po, ishte tridhjetë e shtatë pikë dy sot në mëngjes, kështu që nuk kam temperaturë të lartë, vetëm dhimbje fyti."
+    },
+    {
+      "id": "a2-dial-05-health-advice-t5",
+      "speakerId": "a",
+      "textEn": "You should take one spoon of this herbal syrup twice a day after meals and drink plenty of warm water.",
+      "translationSq": "Duhet të merrni një lugë nga ky shurup bimor dy herë në ditë pas vakteve dhe të pini shumë ujë të ngrohtë."
+    },
+    {
+      "id": "a2-dial-05-health-advice-t6",
+      "speakerId": "b",
+      "textEn": "Thank you! Should I see a doctor for a prescription if my symptoms do not improve in three days?",
+      "translationSq": "Faleminderit! A duhet të shkoj te mjeku për recetë nëse simptomat nuk përmirësohen brenda tre ditësh?"
     }
   ],
   "quiz": [
     {
       "id": "a2-dial-05-health-advice-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Çfarë simptomash ka Renato që dje në mbrëmje?",
       "options": [
-        "health",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Dhimbje dhëmbi dhe ethe të larta",
+        "Dhimbje të lehtë koke, kollë të thatë dhe dhimbje fyti",
+        "Dhimbje stomaku dhe marramendje",
+        "Dhimbje shpine nga qëndrimi"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"health\" (shëndet)."
+      "correctIndex": 1,
+      "explanationSq": "Ai përmend \"a mild headache\", \"a dry cough\" dhe \"a sore throat\"."
     },
     {
       "id": "a2-dial-05-health-advice-q2",
-      "promptSq": "Çfarë do të thotë \"symptom\"?",
+      "promptSq": "Sa ishte temperatura e Renatos sot në mëngjes?",
       "options": [
-        "udhëtim detar",
-        "simptomë",
-        "kështjellë",
-        "akullore"
+        "36.5 gradë",
+        "37.2 gradë",
+        "38.4 gradë",
+        "39.0 gradë"
       ],
       "correctIndex": 1,
-      "explanationSq": "\"symptom\" do të thotë \"simptomë\"."
+      "explanationSq": "Renato thotë: \"it was thirty-seven point two this morning\"."
     },
     {
       "id": "a2-dial-05-health-advice-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Sa herë në ditë duhet ta marrë shurupin bimor?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "Një herë para gjumit",
+        "Dy herë në ditë pas vakteve",
+        "Tre herë para mëngjesit",
+        "Çdo dy orë"
       ],
       "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "explanationSq": "Farmacistja këshillon: \"twice a day after meals\"."
     }
   ]
 }

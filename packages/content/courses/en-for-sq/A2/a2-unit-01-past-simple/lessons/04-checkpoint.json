@@ -12,12 +12,12 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh fjalinë e saktë:",
       "options": [
-        "Did she arrive on time?",
         "Did she arrived on time?",
         "She didn't arrived on time.",
+        "Did she arrive on time?",
         "zgjedh (e shkuara: chose)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_DO_SUPPORT"
       ],
@@ -82,12 +82,12 @@
       "promptSq": "Dëgjo dhe zgjidh shprehjen e duhur:",
       "audioTextEn": "It completely slipped my mind.",
       "options": [
-        "Më doli krejtësisht nga mendja.",
         "Më pëlqeu shumë filmi.",
         "Mbërritëm në kohë.",
-        "Sa më shpejt, aq më mirë."
+        "Sa më shpejt, aq më mirë.",
+        "Më doli krejtësisht nga mendja."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'It completely slipped my mind' = Më doli krejtësisht nga mendja."
     },
@@ -117,32 +117,28 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"return\"?",
       "options": [
-        "çdo ditë",
-        "kthehem / kthej",
-        "në kohë",
-        "në mëngjes"
+        "ftoj",
+        "pengohem",
+        "sjell",
+        "kthehem / kthej"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "\"return\" do të thotë \"kthehem / kthej\". Shembull: \"They returned home before midnight.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u01-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"accident\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"We laughed about that funny episode.\", çfarë do të thotë \"episode\"?",
       "options": [
-        "fëmijëri",
-        "kujtim",
-        "aksident / rastësi",
-        "ditar"
+        "episod / ndodhi",
+        "papritmas",
+        "i lehtësuar",
+        "javën e kaluar"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"accident\" në shqip do të thotë \"aksident / rastësi\". Shembull: \"Nobody was hurt in the accident.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"episode\" në shqip do të thotë \"episod / ndodhi\" («Qeshëm me atë episod zbavitës.»)."
     },
     {
       "id": "a2-u01-l04-checkpoint-ex09",
@@ -150,12 +146,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "surprise",
       "options": [
-        "childhood",
         "surprise",
-        "memory",
-        "diary"
+        "bring",
+        "unfortunately",
+        "excited"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -194,8 +190,7 @@
       ],
       "hintSq": "Përdor fjalën \"decision\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Moving here was the right decision.\"."
     },
@@ -204,15 +199,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"story\" në kontekstin e mësimit?",
       "options": [
+        "episod / ndodhi",
+        "histori / tregim",
         "fëmijëri",
-        "kujtim",
-        "ditar",
-        "histori / tregim"
+        "zbuloj"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"story\" në shqip do të thotë \"histori / tregim\". Shembull: \"Tell us the story of your trip.\""
     }
   ]

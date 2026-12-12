@@ -12,12 +12,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë?",
       "options": [
-        "I must take my prescription.",
         "I must to take my prescription.",
         "I must taking my prescription.",
+        "I must take my prescription.",
         "We were sleeping when the phone rang."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
@@ -86,12 +86,12 @@
       "promptSq": "Dëgjo dhe zgjidh këshillën e saktë:",
       "audioTextEn": "You should eat healthy food and get some rest.",
       "options": [
-        "Duhet të hash ushqim të shëndetshëm dhe të pushosh pak.",
         "Nuk guxon të dalësh nga shtëpia.",
         "Ndihem më mirë se dje.",
-        "Unë nuk shkova në intervistë."
+        "Unë nuk shkova në intervistë.",
+        "Duhet të hash ushqim të shëndetshëm dhe të pushosh pak."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'Should' jep këshillë të dobishme."
     },
@@ -120,32 +120,28 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"symptom\"?",
       "options": [
-        "familje",
-        "simptomë",
-        "bibliotekë",
-        "faturë"
+        "grip",
+        "alergji",
+        "urgjencë",
+        "simptomë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "\"symptom\" do të thotë \"simptomë\". Shembull: \"Tell the doctor about every symptom you have.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u05-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"headache\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Good nutrition helps focus at work.\", çfarë do të thotë \"nutrition\"?",
       "options": [
-        "shëndet",
-        "simptomë",
-        "dhimbje koke",
-        "temperaturë / ethe"
+        "të ushqyerit",
+        "këshillë (e panumërueshme)",
+        "parandaloj",
+        "hidratohem"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"headache\" në shqip do të thotë \"dhimbje koke\". Shembull: \"Fresh air helps my headache.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"nutrition\" në shqip do të thotë \"të ushqyerit\" («Ushqyerja e mirë ndihmon përqendrimin.»)."
     },
     {
       "id": "a2-u05-l04-checkpoint-ex09",
@@ -153,12 +149,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "stomachache",
       "options": [
-        "health",
         "stomachache",
-        "symptom",
-        "fever"
+        "flu",
+        "clinic",
+        "patient"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -198,8 +194,7 @@
       ],
       "hintSq": "Përdor fjalën \"sore throat\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Honey soothes a sore throat.\"."
     },
@@ -208,15 +203,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"cold\" në kontekstin e mësimit?",
       "options": [
-        "shëndet",
-        "simptomë",
-        "temperaturë / ethe",
-        "ftohje"
+        "ndihem më mirë",
+        "ftohje",
+        "mirëqenie fizike e mendore",
+        "kontroll mjekësor rutinë"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"cold\" në shqip do të thotë \"ftohje\". Shembull: \"I caught a cold last week.\""
     }
   ]

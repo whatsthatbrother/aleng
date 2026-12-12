@@ -129,16 +129,16 @@
     },
     {
       "id": "v-a1-u06-daily-routine-sleep",
-      "lemma": "sleep",
-      "pos": "verb",
-      "ipaUs": "/sleep/",
-      "ipaUk": "/sleep/",
+      "lemma": "set off",
+      "pos": "phrase",
+      "ipaUs": "/set-off/",
+      "ipaUk": "/set-off/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "fle",
-          "exampleEn": "Adults should sleep eight hours.",
-          "exampleSq": "Të rriturit duhet të flenë tetë orë.",
+          "meaningSq": "nisem (për rrugë)",
+          "exampleEn": "We set off for work at eight.",
+          "exampleSq": "Nisemi për në punë në tetë.",
           "collocations": []
         }
       ]
@@ -193,16 +193,16 @@
     },
     {
       "id": "v-a1-u06-daily-routine-weekday",
-      "lemma": "weekday",
-      "pos": "noun",
-      "ipaUs": "/weekday/",
-      "ipaUk": "/weekday/",
+      "lemma": "log off",
+      "pos": "phrase",
+      "ipaUs": "/log-off/",
+      "ipaUk": "/log-off/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "ditë pune",
-          "exampleEn": "On weekdays I wake up early.",
-          "exampleSq": "Në ditët e punës zgjohem herët.",
+          "meaningSq": "mbyll kompjuterin e punës",
+          "exampleEn": "I log off promptly at five.",
+          "exampleSq": "E mbyll punën fiks në pesë.",
           "collocations": []
         }
       ]
@@ -534,15 +534,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"relax\" në kontekstin e mësimit?",
       "options": [
-        "zgjohem",
-        "ngrihem nga shtrati",
-        "dush",
-        "çlodhem"
+        "rregulloj krevatin",
+        "çlodhem",
+        "i zënë (me punë)",
+        "i shëndetshëm"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"relax\" në shqip do të thotë \"çlodhem\". Shembull: \"I relax with a good book.\""
     },
     {
@@ -551,12 +549,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "sleep",
       "options": [
-        "wake up",
         "sleep",
         "get up",
-        "shower"
+        "walk",
+        "iron"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -596,8 +594,7 @@
       ],
       "hintSq": "Përdor fjalën \"habit\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Reading daily is a great habit.\"."
     },
@@ -606,15 +603,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"routine\" në kontekstin e mësimit?",
       "options": [
+        "furçë dhëmbësh",
+        "laj (dhëmbët) / kreh",
         "rutinë",
-        "zgjohem",
-        "ngrihem nga shtrati",
-        "dush"
+        "lexoj"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"routine\" në shqip do të thotë \"rutinë\". Shembull: \"A calm routine reduces stress.\""
     },
     {
@@ -623,12 +618,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "weekday",
       "options": [
-        "wake up",
-        "get up",
+        "appointment",
         "weekday",
-        "shower"
+        "do exercise",
+        "busy"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -678,15 +673,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"chores\" në kontekstin e mësimit?",
       "options": [
-        "zgjohem",
-        "punë shtëpie",
-        "ngrihem nga shtrati",
-        "dush"
+        "lexoj",
+        "pushoj",
+        "përgatis",
+        "punë shtëpie"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"chores\" në shqip do të thotë \"punë shtëpie\". Shembull: \"We finish our chores quickly.\""
     },
     {
@@ -695,12 +688,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "laundry",
       "options": [
-        "wake up",
+        "every day",
         "get up",
-        "shower",
-        "laundry"
+        "laundry",
+        "get dressed"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -738,10 +731,7 @@
         "Do your homework before dinner"
       ],
       "hintSq": "Përdor fjalën \"homework\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Do your homework before dinner.\"."
     }
   ]

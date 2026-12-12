@@ -28,20 +28,17 @@
     },
     {
       "id": "v-u12-ticket",
-      "lemma": "ticket",
+      "lemma": "runway",
       "pos": "noun",
-      "ipaUs": "/ˈtɪkɪt/",
-      "ipaUk": "/ˈtɪkɪt/",
+      "ipaUs": "/runway/",
+      "ipaUk": "/runway/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "biletë",
-          "exampleEn": "Here is my boarding ticket.",
-          "exampleSq": "Ja bileta ime e imbarkimit.",
-          "collocations": [
-            "one-way ticket",
-            "return ticket"
-          ]
+          "meaningSq": "pistë avioni",
+          "exampleEn": "The aircraft rolled down the runway.",
+          "exampleSq": "Avioni u lëshua përgjatë pistës.",
+          "collocations": []
         }
       ]
     },
@@ -92,7 +89,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "hotel",
+          "meaningSq": "vendqëndrim turistik",
           "exampleEn": "I have a reservation at this hotel.",
           "exampleSq": "Kam një rezervim në këtë hotel.",
           "collocations": [
@@ -123,16 +120,16 @@
     },
     {
       "id": "v-a1-u12-travel-travel",
-      "lemma": "travel",
-      "pos": "verb",
-      "ipaUs": "/travel/",
-      "ipaUk": "/travel/",
+      "lemma": "terminal",
+      "pos": "noun",
+      "ipaUs": "/terminal/",
+      "ipaUk": "/terminal/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "udhëtoj",
-          "exampleEn": "I love to travel by train.",
-          "exampleSq": "Më pëlqen të udhëtoj me tren.",
+          "meaningSq": "terminal aeroporti",
+          "exampleEn": "Shuttle buses link Terminal One and Two.",
+          "exampleSq": "Autobusët lidhin Terminalin Një me të Dytin.",
           "collocations": []
         }
       ]
@@ -171,32 +168,32 @@
     },
     {
       "id": "v-a1-u12-travel-airport",
-      "lemma": "airport",
+      "lemma": "window seat",
       "pos": "noun",
-      "ipaUs": "/airport/",
-      "ipaUk": "/airport/",
+      "ipaUs": "/window-seat/",
+      "ipaUk": "/window-seat/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "aeroport",
-          "exampleEn": "Arrive at the airport two hours early.",
-          "exampleSq": "Mbërrij në aeroport dy orë më herët.",
+          "meaningSq": "vend pranë dritares",
+          "exampleEn": "She requested a window seat online.",
+          "exampleSq": "Ajo kërkoi një vend pranë dritares online.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a1-u12-travel-flight",
-      "lemma": "flight",
+      "lemma": "carry-on",
       "pos": "noun",
-      "ipaUs": "/flight/",
-      "ipaUk": "/flight/",
+      "ipaUs": "/carry-on/",
+      "ipaUk": "/carry-on/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "fluturim",
-          "exampleEn": "My flight leaves at ten a.m.",
-          "exampleSq": "Fluturimi im niset në dhjetë të mëngjesit.",
+          "meaningSq": "bagazh dore",
+          "exampleEn": "My carry-on weighs under eight kilos.",
+          "exampleSq": "Bagazhi im i dorës peshon nën tetë kilogramë.",
           "collocations": []
         }
       ]
@@ -283,16 +280,16 @@
     },
     {
       "id": "v-a1-u12-travel-passport",
-      "lemma": "passport",
+      "lemma": "timetable",
       "pos": "noun",
-      "ipaUs": "/passport/",
-      "ipaUk": "/passport/",
+      "ipaUs": "/timetable/",
+      "ipaUk": "/timetable/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "pasaportë",
-          "exampleEn": "Keep your passport in a safe pocket.",
-          "exampleSq": "Mbaje pasaportën në një xhep të sigurt.",
+          "meaningSq": "tabelë orarësh",
+          "exampleEn": "Check the ferry timetable first.",
+          "exampleSq": "Kontrollo fillimisht tabelën e trageteve.",
           "collocations": []
         }
       ]
@@ -446,12 +443,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "I have a reservation at this hotel.",
       "options": [
+        "Kam një rezervim në këtë hotel.",
         "Bagazhi im është i rëndë.",
         "Ku është porta e nisjes?",
-        "Fluturim të mbarë!",
-        "Kam një rezervim në këtë hotel."
+        "Fluturim të mbarë!"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanationSq": "'Reservation' = rezervim.",
       "errorTags": []
     },
@@ -551,15 +548,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"airport\" në kontekstin e mësimit?",
       "options": [
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)",
-        "aeroport"
+        "recepsion",
+        "aeroport",
+        "regjistrim hyrjeje",
+        "vonesë"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"airport\" në shqip do të thotë \"aeroport\". Shembull: \"We arrive at the airport early.\""
     },
     {
@@ -568,12 +563,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "ticket",
       "options": [
+        "miss",
         "ticket",
-        "travel",
-        "trip",
-        "journey"
+        "cancel",
+        "direct"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -613,10 +608,7 @@
         "My luggage is very heavy"
       ],
       "hintSq": "Përdor fjalën \"luggage\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"My luggage is very heavy.\"."
     },
     {
@@ -624,15 +616,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"hotel\" në kontekstin e mësimit?",
       "options": [
-        "hotel",
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
+        "humbas (trenin/fluturimin)",
+        "vajtje-ardhje",
+        "vendqëndrim turistik",
+        "fluturim"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"hotel\" në shqip do të thotë \"hotel\". Shembull: \"I have a reservation at this hotel.\""
     }
   ],

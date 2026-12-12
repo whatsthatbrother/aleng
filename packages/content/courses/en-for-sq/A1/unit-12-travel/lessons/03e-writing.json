@@ -11,219 +11,228 @@
     {
       "id": "a1-u12-travel-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"taxi\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Email i shkurtër për hotelin» (email), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)",
-        "taksi"
+        "Hey dude, answer me right now!",
+        "Best regards, thank you very much.",
+        "Hello, I have a reservation at your hotel on Monday.",
+        "Goodbye and see you next year!"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"taxi\" në shqip do të thotë \"taksi\". Shembull: \"Let's call a taxi to the station.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë email është: \"Hello, I have a reservation at your hotel on Monday.\"."
     },
     {
       "id": "a1-u12-travel-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "ferry",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Email i shkurtër për hotelin»: \"Hello, I have a reservation at your hotel on Monday ___ my flight arrives at six o'clock.\"",
       "options": [
-        "ferry",
-        "travel",
-        "trip",
-        "journey"
+        "because",
+        "but",
+        "so",
+        "and"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"ferry\" (traget)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a1-u12-travel-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mbaje pasaportën në një xhep të sigurt.\"",
-      "tokens": [
-        "Keep",
-        "your",
-        "passport",
-        "in",
-        "a",
-        "safe",
-        "pocket",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Email i shkurtër për hotelin» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "My flight arrives at six o'clock.",
+        "My flight arrives in six o'clock.",
+        "My arrives flight at six o'clock.",
+        "My flight arrives at six o'clock ?"
       ],
-      "acceptedEn": [
-        "Keep your passport in a safe pocket.",
-        "Keep your passport in a safe pocket"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Keep your passport in a safe pocket.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"My flight arrives at six o'clock.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a1-u12-travel-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kontrollo nëse të duhet vizë udhëtimi.\"",
-      "acceptedEn": [
-        "Check if you need a travel visa.",
-        "Check if you need a travel visa"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Email i shkurtër për hotelin»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "Could you please send me some information about check-in?",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"visa\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Check if you need a travel visa.\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"Could you please send me some information about check-in?\"."
     },
     {
       "id": "a1-u12-travel-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"boarding pass\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Email i shkurtër për hotelin» — Fjala 'reservation':",
+      "sentenceWithBlank": "Hello, I have a ___ at your hotel on Monday.",
+      "accepted": [
+        "reservation"
+      ],
       "options": [
-        "kartë imbarkimi",
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
+        "reservation",
+        "trip",
+        "journey",
+        "window seat"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"boarding pass\" në shqip do të thotë \"kartë imbarkimi\". Shembull: \"Show your boarding pass at the gate.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"reservation\": \"Hello, I have a reservation at your hotel on Monday.\"."
     },
     {
       "id": "a1-u12-travel-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "gate",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Email i shkurtër për hotelin» — Folja 'arrive':",
+      "sentenceWithBlank": "My flight ___ at six o'clock.",
+      "accepted": [
+        "arrives",
+        "arrive"
+      ],
       "options": [
-        "travel",
-        "gate",
-        "trip",
-        "journey"
+        "arrives",
+        "timetable",
+        "visa",
+        "boarding pass"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"gate\" (portë nisjeje)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"arrives\": \"My flight arrives at six o'clock.\"."
     },
     {
       "id": "a1-u12-travel-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Preferoj një vend te dritarja.\"",
-      "tokens": [
-        "I",
-        "prefer",
-        "a",
-        "window",
-        "seat",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Email i shkurtër për hotelin» — Fjala e mirësjelljes 'please':",
+      "sentenceWithBlank": "Could you ___ send me some information about check-in?",
+      "accepted": [
+        "please"
       ],
-      "acceptedEn": [
-        "I prefer a window seat.",
-        "I prefer a window seat"
+      "options": [
+        "please",
+        "reception",
+        "keycard",
+        "reservation"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I prefer a window seat.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"please\": \"Could you please send me some information about check-in?\"."
     },
     {
       "id": "a1-u12-travel-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Dëshironi vend te dritarja apo te korridori?\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Email i shkurtër për hotelin»: \"Përshëndetje, kam një rezervim në hotelin tuaj të hënën.\"",
+      "tokens": [
+        "I",
+        "a",
+        "Monday",
+        "Hello",
+        "in",
+        "have",
+        "do",
+        "were",
+        "at",
+        "your",
+        "hotel",
+        "reservation",
+        "on"
+      ],
       "acceptedEn": [
-        "Would you like a window or aisle seat?",
-        "Would you like a window or aisle seat"
+        "Hello, I have a reservation at your hotel on Monday.",
+        "Hello I have a reservation at your hotel on Monday"
       ],
-      "hintSq": "Përdor fjalën \"aisle\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Would you like a window or aisle seat?\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"Hello, I have a reservation at your hotel on Monday.\"."
     },
     {
       "id": "a1-u12-travel-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"suitcase\" në kontekstin e mësimit?",
-      "options": [
-        "udhëtoj",
-        "valixhe",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"suitcase\" në shqip do të thotë \"valixhe\". Shembull: \"Pack a light suitcase for two days.\""
-    },
-    {
-      "id": "a1-u12-travel-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "backpack",
-      "options": [
-        "travel",
-        "trip",
-        "backpack",
-        "journey"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"backpack\" (çantë shpine)."
-    },
-    {
-      "id": "a1-u12-travel-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Hoteli është pranë qytetit të vjetër.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Email i shkurtër për hotelin»: \"Fluturimi im mbërrin në orën gjashtë.\"",
       "tokens": [
-        "The",
-        "hotel",
-        "is",
-        "near",
-        "the",
-        "old",
-        "town",
-        "are",
-        "to",
-        "a"
+        "arrives",
+        "flight",
+        "My",
+        "six",
+        "at",
+        "o'clock"
       ],
       "acceptedEn": [
-        "The hotel is near the old town.",
-        "The hotel is near the old town"
+        "My flight arrives at six o'clock.",
+        "My flight arrives at six o'clock"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"The hotel is near the old town.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"My flight arrives at six o'clock.\"."
+    },
+    {
+      "id": "a1-u12-travel-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Email i shkurtër për hotelin»: \"A mund të më dërgoni ju lutem pak informacion për check-in?\"",
+      "tokens": [
+        "Could",
+        "me",
+        "check-in",
+        "information",
+        "please",
+        "do",
+        "about",
+        "for",
+        "send",
+        "you",
+        "were",
+        "some"
+      ],
+      "acceptedEn": [
+        "Could you please send me some information about check-in?",
+        "Could you please send me some information about check-in"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"Could you please send me some information about check-in?\"."
+    },
+    {
+      "id": "a1-u12-travel-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Email i shkurtër për hotelin» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Hello, I have a reservation at your hotel on Monday.",
+      "options": [
+        "My flight arrives at six o'clock.",
+        "Could you please send me some information about check-in?",
+        "Hello, I have a reservation at your hotel on Monday.",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Hello, I have a reservation at your hotel on Monday.\"."
     },
     {
       "id": "a1-u12-travel-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kërko kodin e Wi-Fi te recepsioni.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Email i shkurtër për hotelin»: \"Përshëndetje, kam një rezervim në hotelin tuaj të hënën.\"",
       "acceptedEn": [
-        "Ask for the Wi-Fi code at reception.",
-        "Ask for the Wi-Fi code at reception"
+        "Hello, I have a reservation at your hotel on Monday.",
+        "Hello I have a reservation at your hotel on Monday",
+        "Hello, I have a reservation at your hotel on Monday"
       ],
-      "hintSq": "Përdor fjalën \"reception\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Ask for the Wi-Fi code at reception.\"."
+      "hintSq": "Përdor fjalorin e detyrës («reservation», «arrive»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"Hello, I have a reservation at your hotel on Monday.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Email i shkurtër për hotelin",
+      "en": "Fjalët kyçe: reservation  •  arrive  •  please (min. 18 fjalë)",
+      "noteSq": "Shkruaj një email të shkurtër recepsionit të hotelit (të paktën 18 fjalë) për të konfirmuar rezervimin, orën e mbërritjes dhe nëse ke nevojë për informacion. Kontrollo: Kujdes: 'information' dhe 'luggage' nuk marrin kurrë '-s'; Përdor 'I would like' ose 'I'd like' për mirësjellje; Vendos 'at' para orës së mbërritjes."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hello, I have a reservation at your hotel on Monday. My flight arrives at six o'clock. Could you please send me some information about check-in?",
+          "sq": "Përshëndetje, kam një rezervim në hotelin tuaj të hënën. Fluturimi im mbërrin në orën gjashtë. A mund të më dërgoni ju lutem pak informacion për check-in?"
+        }
+      ]
     }
   ]
 }

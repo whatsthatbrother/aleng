@@ -1,85 +1,97 @@
 {
   "id": "a1-dial-01-greetings",
   "cefr": "A1",
-  "titleEn": "Përshëndetjet dhe prezantimi — Conversation",
-  "titleSq": "Dialog: Përshëndetjet dhe prezantimi",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Përshëndetjet dhe prezantimi\".",
+  "titleEn": "First Day in English Class",
+  "titleSq": "Dita e parë në kursin e anglishtes",
+  "settingSq": "Arbeni dhe Elena takohen për herë të parë para fillimit të orës së anglishtes në Tiranë.",
   "estMinutes": 3,
   "xp": 20,
   "speakers": [
     {
       "id": "a",
       "name": "Arben",
-      "roleSq": "Folësi A"
+      "roleSq": "Student i ri"
     },
     {
       "id": "b",
       "name": "Elena",
-      "roleSq": "Folësi B"
+      "roleSq": "Shoqja e klasës"
     }
   ],
   "transcript": [
     {
       "id": "a1-dial-01-greetings-t1",
       "speakerId": "a",
-      "textEn": "Hi Elena! Welcome to our English class.",
-      "translationSq": "Përshëndetje Elena! Mirë se vini në klasën tonë të anglishtes."
+      "textEn": "Good morning! Excuse me, is this the A1 English class?",
+      "translationSq": "Mirëmëngjes! Më falni, a është kjo klasa e anglishtes A1?"
     },
     {
       "id": "a1-dial-01-greetings-t2",
       "speakerId": "b",
-      "textEn": "That sounds great. She is a university student.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Ajo është studente universiteti."
+      "textEn": "Yes, it is! Please come in and take a seat. My name is Elena.",
+      "translationSq": "Po, kjo është! Ju lutem hyni dhe uluni. Emri im është Elena."
     },
     {
       "id": "a1-dial-01-greetings-t3",
       "speakerId": "a",
-      "textEn": "Our teacher speaks clearly.",
-      "translationSq": "Mësuesja jonë flet qartë."
+      "textEn": "Thank you, Elena. I am Arben. I am from Shkodër.",
+      "translationSq": "Faleminderit, Elena. Unë jam Arbeni. Jam nga Shkodra."
     },
     {
       "id": "a1-dial-01-greetings-t4",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "Nice to meet you, Arben! Are you ready for our first lesson?",
+      "translationSq": "Gëzohem që njihemi, Arben! A je gati për mësimin tonë të parë?"
+    },
+    {
+      "id": "a1-dial-01-greetings-t5",
+      "speakerId": "a",
+      "textEn": "Yes, I am a little nervous, but I want to practice speaking every day.",
+      "translationSq": "Po, jam pak në ankth, por dua të praktikoj të folurit çdo ditë."
+    },
+    {
+      "id": "a1-dial-01-greetings-t6",
+      "speakerId": "b",
+      "textEn": "Don't worry! Our teacher is very kind. Let's introduce ourselves together.",
+      "translationSq": "Mos u shqetëso! Mësuesja jonë është shumë e sjellshme. Le të prezantohemi bashkë."
     }
   ],
   "quiz": [
     {
       "id": "a1-dial-01-greetings-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Nga cili qytet vjen Arbeni?",
       "options": [
-        "welcome",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Nga Durrësi",
+        "Nga Shkodra",
+        "Nga Vlora",
+        "Nga Korça"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"welcome\" (mirëseardhje)."
+      "correctIndex": 1,
+      "explanationSq": "Arbeni thotë: \"I am from Shkodër.\""
     },
     {
       "id": "a1-dial-01-greetings-q2",
-      "promptSq": "Çfarë do të thotë \"student\"?",
+      "promptSq": "Si ndihet Arbeni para mësimit të parë?",
       "options": [
-        "udhëtim detar",
-        "student / nxënës",
-        "kështjellë",
-        "akullore"
+        "Pak në ankth, por i motivuar",
+        "Shumë i lodhur nga puna",
+        "I mërzitur me mësuesen",
+        "I pasigurt nëse gjeti rrugën"
       ],
-      "correctIndex": 1,
-      "explanationSq": "\"student\" do të thotë \"student / nxënës\"."
+      "correctIndex": 0,
+      "explanationSq": "Ai thotë: \"I am a little nervous, but I want to practice speaking every day.\""
     },
     {
       "id": "a1-dial-01-greetings-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Çfarë i propozon Elena në fund?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "Të dalin për kafe më vonë",
+        "Të prezantohen bashkë në klasë",
+        "Të ndërrojnë orarin e kursit",
+        "Të blejnë një libër të ri"
       ],
       "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "explanationSq": "Elena thotë: \"Let's introduce ourselves together.\""
     }
   ]
 }

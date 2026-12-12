@@ -11,218 +11,253 @@
     {
       "id": "a2-u08-technology-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"charger\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Kërkimi i ndihmës teknike për laptopin», Alex të thotë: \"IT Help Desk, Alex speaking! What seems to be the problem with your device today?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "pajisje",
-        "ekran",
-        "karikues",
-        "tastierë"
+        "Yes, I restarted it and typed the password again, but the screen showed an error.",
+        "My laptop keeps losing the Wi-Fi signal, so I cannot attach my assignment.",
+        "It works! The signal is strong and I just attached my file. Thank you!",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"charger\" në shqip do të thotë \"karikues\". Shembull: \"Did you pack your phone charger?\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Shpjego problemin teknik\", përgjigjja model është: \"My laptop keeps losing the Wi-Fi signal, so I cannot attach my assignment.\"."
     },
     {
       "id": "a2-u08-technology-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "battery",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Kërkimi i ndihmës teknike për laptopin», Alex pyet: \"Have you tried restarting your laptop or installing the latest update?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "battery",
-        "device",
-        "screen",
-        "keyboard"
+        "My laptop keeps losing the Wi-Fi signal, so I cannot attach my assignment.",
+        "It works! The signal is strong and I just attached my file. Thank you!",
+        "Yes, I restarted it and typed the password again, but the screen showed an error.",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"battery\" (bateri)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Trego çfarë ke provuar deri tani\" është: \"Yes, I restarted it and typed the password again, but the screen showed an error.\"."
     },
     {
       "id": "a2-u08-technology-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Përdor një fjalëkalim të fortë dhe unik.\"",
-      "tokens": [
-        "Use",
-        "a",
-        "strong",
-        "unique",
-        "password",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Kërkimi i ndihmës teknike për laptopin», Alex thotë: \"I just refreshed your student account on our router. Could you test downloading a file now?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "My laptop keeps losing the Wi-Fi signal, so I cannot attach my assignment.",
+        "Yes, I restarted it and typed the password again, but the screen showed an error.",
+        "I usually prefer green tea instead of cold lemonade.",
+        "It works! The signal is strong and I just attached my file. Thank you!"
       ],
-      "acceptedEn": [
-        "Use a strong, unique password.",
-        "Use a strong, unique password"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Use a strong, unique password.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"It works! The signal is strong and I just attached my file. Thank you!\"."
     },
     {
       "id": "a2-u08-technology-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Krijo llogari për të ruajtur progresin.\"",
-      "acceptedEn": [
-        "Create an account to save progress.",
-        "Create an account to save progress"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Alex në «Kërkimi i ndihmës teknike për laptopin» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "IT Help Desk, Alex speaking! What seems to be the problem with your device today?",
+      "options": [
+        "A ke provuar ta rinisësh laptopin ose të instalosh përditësimin e fundit?",
+        "Sapo rifreskova llogarinë tënde studentore në ruterin tonë. A mund të provosh të shkarkosh një skedar tani?",
+        "Ndihma IT, flet Aleksi! Cili duket se është problemi me pajisjen tënde sot?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
       ],
-      "hintSq": "Përdor fjalën \"account\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Create an account to save progress.\"."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Alex tha: \"IT Help Desk, Alex speaking! What seems to be the problem with your device today?\" → \"Ndihma IT, flet Aleksi! Cili duket se është problemi me pajisjen tënde sot?\"."
     },
     {
       "id": "a2-u08-technology-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"username\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Kërkimi i ndihmës teknike për laptopin» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "My laptop cannot connect to the Wi-Fi signal.",
       "options": [
-        "pajisje",
-        "ekran",
-        "tastierë",
-        "emër përdoruesi"
+        "I already restarted my device and checked the password.",
+        "Thank you, now I can download and attach the file.",
+        "My cousin bought a yellow bicycle last winter.",
+        "My laptop cannot connect to the Wi-Fi signal."
       ],
       "correctIndex": 3,
       "errorTags": [
-        "ALB_FALSE_FRIEND"
+        "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "\"username\" në shqip do të thotë \"emër përdoruesi\". Shembull: \"Choose a simple username.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"My laptop cannot connect to the Wi-Fi signal.\"."
     },
     {
       "id": "a2-u08-technology-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "profile",
+      "promptSq": "Dëgjo pyetjen e tretë të Alex në «Kërkimi i ndihmës teknike për laptopin» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "I just refreshed your student account on our router. Could you test downloading a file now?",
       "options": [
-        "device",
-        "profile",
-        "screen",
-        "keyboard"
+        "I just refreshed your student account on our router. Could you test downloading a file now?",
+        "IT Help Desk, Alex speaking! What seems to be the problem with your device today?",
+        "Have you tried restarting your laptop or installing the latest update?",
+        "My laptop cannot connect to the Wi-Fi signal."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"profile\" (profil)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"I just refreshed your student account on our router. Could you test downloading a file now?\" (Sapo rifreskova llogarinë tënde studentore në ruterin tonë. A mund të provosh të shkarkosh një skedar tani?)."
     },
     {
       "id": "a2-u08-technology-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Kërkimi i ndihmës teknike për laptopin» (Shpjego problemin teknik):",
+      "sentenceWithBlank": "My laptop keeps losing the Wi-Fi ___, so I cannot attach my assignment.",
+      "accepted": [
+        "signal"
+      ],
+      "options": [
+        "signal",
+        "battery",
+        "screen",
+        "device"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"My laptop keeps losing the Wi-Fi signal, so I cannot attach my assignment.\"."
+    },
+    {
+      "id": "a2-u08-technology-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Kërkimi i ndihmës teknike për laptopin» (Trego çfarë ke provuar deri tani):",
+      "sentenceWithBlank": "Yes, I restarted it and typed the ___ again, but the screen showed an error.",
+      "accepted": [
+        "password"
+      ],
+      "options": [
+        "password",
+        "username",
+        "profile",
+        "browser"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Yes, I restarted it and typed the password again, but the screen showed an error.\"."
+    },
+    {
+      "id": "a2-u08-technology-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Hape lidhjen në shfletuesin tënd.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Kërkimi i ndihmës teknike për laptopin» (Shpjego problemin teknik):",
       "tokens": [
-        "Open",
-        "the",
-        "link",
-        "in",
-        "your",
-        "browser",
         "is",
+        "signal",
+        "My",
+        "Wi-Fi",
+        "the",
         "are",
-        "to"
+        "losing",
+        "to",
+        "keeps",
+        "laptop"
       ],
       "acceptedEn": [
-        "Open the link in your browser.",
-        "Open the link in your browser"
+        "My laptop keeps losing the Wi-Fi signal"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"My laptop keeps losing the Wi-Fi signal\"."
+    },
+    {
+      "id": "a2-u08-technology-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Kërkimi i ndihmës teknike për laptopin» (Trego çfarë ke provuar deri tani):",
+      "tokens": [
+        "password",
+        "an",
+        "typed",
+        "restarted",
+        "it",
+        "but",
+        "error",
+        "the",
+        "again",
+        "and",
+        "screen",
+        "the",
+        "Yes",
+        "showed",
+        "I"
+      ],
+      "acceptedEn": [
+        "Yes, I restarted it and typed the password again, but the screen showed an error.",
+        "Yes I restarted it and typed the password again but the screen showed an error"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Open the link in your browser.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u08-technology-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Vizito faqen zyrtare.\"",
-      "acceptedEn": [
-        "Visit the official website.",
-        "Visit the official website"
-      ],
-      "hintSq": "Përdor fjalën \"website\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Visit the official website.\"."
-    },
-    {
-      "id": "a2-u08-technology-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"app\" në kontekstin e mësimit?",
-      "options": [
-        "aplikacion",
-        "pajisje",
-        "ekran",
-        "tastierë"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"app\" në shqip do të thotë \"aplikacion\". Shembull: \"Download the learning app for free.\""
-    },
-    {
-      "id": "a2-u08-technology-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "notification",
-      "options": [
-        "device",
-        "screen",
-        "notification",
-        "keyboard"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"notification\" (njoftim)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"Yes, I restarted it and typed the password again, but the screen showed an error.\"."
     },
     {
       "id": "a2-u08-technology-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Dërgova PDF-në si bashkëngjitje.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Kërkimi i ndihmës teknike për laptopin» (Konfirmo që funksionon dhe falëndero):",
       "tokens": [
-        "I",
-        "sent",
-        "the",
-        "PDF",
-        "as",
-        "an",
-        "attachment",
+        "for",
+        "my",
         "is",
-        "are",
-        "to"
+        "attached",
+        "I",
+        "and",
+        "were",
+        "do",
+        "strong",
+        "just",
+        "file",
+        "The",
+        "signal"
       ],
       "acceptedEn": [
-        "I sent the PDF as an attachment.",
-        "I sent the PDF as an attachment"
+        "The signal is strong and I just attached my file.",
+        "The signal is strong and I just attached my file"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I sent the PDF as an attachment.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"The signal is strong and I just attached my file.\"."
     },
     {
       "id": "a2-u08-technology-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ruaj të gjitha faturat në një dosje.\"",
-      "acceptedEn": [
-        "Save all invoices in one folder.",
-        "Save all invoices in one folder"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Alex në «Kërkimi i ndihmës teknike për laptopin» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a2-u08-technology-l03d-speaking-ex12-p1",
+          "en": "IT Help Desk, Alex speaking! What seems to be the problem with your device today?",
+          "sq": "Shpjego problemin teknik"
+        },
+        {
+          "id": "a2-u08-technology-l03d-speaking-ex12-p2",
+          "en": "Have you tried restarting your laptop or installing the latest update?",
+          "sq": "Trego çfarë ke provuar deri tani"
+        },
+        {
+          "id": "a2-u08-technology-l03d-speaking-ex12-p3",
+          "en": "I just refreshed your student account on our router. Could you test downloading a file now?",
+          "sq": "Konfirmo që funksionon dhe falëndero"
+        }
       ],
-      "hintSq": "Përdor fjalën \"folder\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Save all invoices in one folder.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Kërkimi i ndihmës teknike për laptopin»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Kërkimi i ndihmës teknike për laptopin",
+      "en": "My laptop cannot connect to the Wi-Fi signal.  •  I already restarted my device and checked the password.  •  Thank you, now I can download and attach the file.",
+      "noteSq": "Po flet me mbështetjen teknike të universitetit sepse nuk po lidhesh dot me Wi-Fi dhe nuk po hap skedarët. Objektivat: Shpjego problemin me Wi-Fi ose pajisjen; Përdor fjalor teknologjik (password, signal, update, screen); Konfirmo kur zgjidhet problemi."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Alex (Tekniku i IT-së)",
+      "items": [
+        {
+          "en": "Alex: \"IT Help Desk, Alex speaking! What seems to be the problem with your device today?\"  →  Ti: \"My laptop keeps losing the Wi-Fi signal, so I cannot attach my assignment.\"",
+          "sq": "Ndihma IT, flet Aleksi! Cili duket se është problemi me pajisjen tënde sot? (Objektivi: Shpjego problemin teknik)"
+        },
+        {
+          "en": "Alex: \"Have you tried restarting your laptop or installing the latest update?\"  →  Ti: \"Yes, I restarted it and typed the password again, but the screen showed an error.\"",
+          "sq": "A ke provuar ta rinisësh laptopin ose të instalosh përditësimin e fundit? (Objektivi: Trego çfarë ke provuar deri tani)"
+        },
+        {
+          "en": "Alex: \"I just refreshed your student account on our router. Could you test downloading a file now?\"  →  Ti: \"It works! The signal is strong and I just attached my file. Thank you!\"",
+          "sq": "Sapo rifreskova llogarinë tënde studentore në ruterin tonë. A mund të provosh të shkarkosh një skedar tani? (Objektivi: Konfirmo që funksionon dhe falëndero)"
+        }
+      ]
     }
   ]
 }

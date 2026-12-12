@@ -101,11 +101,11 @@
       "audioTextEn": "In my opinion, that article is really worth reading.",
       "options": [
         "Nuk pajtohem me artikullin.",
-        "Sipas mendimit tim, ai artikull ia vlen vërtet të lexohet.",
         "Filmi ishte shumë i gjatë.",
-        "Tirana is bigger from Durrës."
+        "Tirana is bigger from Durrës.",
+        "Sipas mendimit tim, ai artikull ia vlen vërtet të lexohet."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'Worth reading' = ia vlen të lexohet."
     },
@@ -150,16 +150,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "In my opinion...",
       "options": [
-        "a prescription",
-        "papritur / befas",
         "Sipas mendimit tim...",
-        "Work from home"
+        "trend",
+        "summary",
+        "viewpoint"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "\"In my opinion...\" do të thotë \"Sipas mendimit tim...\". Mënyra më e qartë dhe më e përdorur për të hapur opinionin tënd.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u11-l03-phrases-ex07",
@@ -187,15 +185,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"director\" në kontekstin e mësimit?",
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
+        "i njëanshëm",
+        "padyshim / dukshëm",
         "regjisor",
-        "artikull"
+        "sipas pikëpamjes sime"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"director\" në shqip do të thotë \"regjisor\". Shembull: \"The director won a festival prize.\""
     },
     {
@@ -204,12 +200,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "actor",
       "options": [
-        "opinion",
-        "review",
-        "article",
-        "actor"
+        "verify",
+        "actor",
+        "compelling",
+        "honestly"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -249,8 +245,7 @@
       ],
       "hintSq": "Përdor fjalën \"audience\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The audience applauded for minutes.\"."
     },
@@ -259,15 +254,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"comment\" në kontekstin e mësimit?",
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull",
+        "mendim / opinion",
+        "pajtohem / jam dakord",
+        "kolonë zanore",
         "koment"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"comment\" në shqip do të thotë \"koment\". Shembull: \"Leave a constructive comment.\""
     }
   ]

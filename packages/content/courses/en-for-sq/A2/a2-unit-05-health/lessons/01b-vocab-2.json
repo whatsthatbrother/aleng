@@ -368,32 +368,32 @@
     },
     {
       "id": "v-a2-u05-health-healthy",
-      "lemma": "healthy",
-      "pos": "adjective",
-      "ipaUs": "/healthy/",
-      "ipaUk": "/healthy/",
+      "lemma": "hydration",
+      "pos": "noun",
+      "ipaUs": "/hydration/",
+      "ipaUk": "/hydration/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "i shëndetshëm",
-          "exampleEn": "Eat healthy snacks like nuts.",
-          "exampleSq": "Ha meze të shëndetshme si arra.",
+          "meaningSq": "hidratim",
+          "exampleEn": "Proper hydration prevents afternoon headaches.",
+          "exampleSq": "Hidratimi i duhur shmang dhimbjen e kokës.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u05-health-fit",
-      "lemma": "fit",
-      "pos": "adjective",
-      "ipaUs": "/fit/",
-      "ipaUk": "/fit/",
+      "lemma": "soothe",
+      "pos": "verb",
+      "ipaUs": "/soothe/",
+      "ipaUk": "/soothe/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "në formë fizike",
-          "exampleEn": "Cycling keeps him fit.",
-          "exampleSq": "Çiklizmi e mban në formë.",
+          "meaningSq": "qetësoj (dhimbjen)",
+          "exampleEn": "Chamomile tea soothes a tired throat.",
+          "exampleSq": "Çaji i kamomilit qetëson fytin e lodhur.",
           "collocations": []
         }
       ]
@@ -533,15 +533,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"emergency\" në kontekstin e mësimit?",
       "options": [
-        "shëndet",
-        "simptomë",
-        "temperaturë / ethe",
+        "dhemb vazhdimisht",
+        "hidratim",
+        "siç duhet",
         "urgjencë"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"emergency\" në shqip do të thotë \"urgjencë\". Shembull: \"Call 112 in an emergency.\""
     },
     {
@@ -550,10 +548,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "insurance",
       "options": [
+        "headache",
         "health",
-        "symptom",
         "insurance",
-        "fever"
+        "checkup"
       ],
       "correctIndex": 2,
       "errorTags": [
@@ -594,10 +592,7 @@
         "Oranges are rich in vitamin C"
       ],
       "hintSq": "Përdor fjalën \"vitamin\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Oranges are rich in vitamin C.\"."
     },
     {
@@ -606,14 +601,12 @@
       "promptSq": "Çfarë do të thotë \"energy\" në kontekstin e mësimit?",
       "options": [
         "energji",
-        "shëndet",
-        "simptomë",
-        "temperaturë / ethe"
+        "i lehtë",
+        "rregullisht",
+        "siç duhet"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"energy\" në shqip do të thotë \"energji\". Shembull: \"Walking boosts daily energy.\""
     },
     {
@@ -622,9 +615,9 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "stress",
       "options": [
-        "health",
-        "symptom",
-        "fever",
+        "tablet",
+        "clinic",
+        "patient",
         "stress"
       ],
       "correctIndex": 3,
@@ -667,8 +660,7 @@
       ],
       "hintSq": "Përdor fjalën \"examine\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The doctor will examine your throat.\"."
     },
@@ -677,15 +669,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"recover\" në kontekstin e mësimit?",
       "options": [
-        "shëndet",
+        "qëndrim i trupit",
         "shërohem / rimëkëmbem",
-        "simptomë",
-        "temperaturë / ethe"
+        "termometër",
+        "pomadë / krem mjekësor"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"recover\" në shqip do të thotë \"shërohem / rimëkëmbem\". Shembull: \"Rest well so you recover fast.\""
     },
     {
@@ -695,9 +685,9 @@
       "audioTextEn": "breathe",
       "options": [
         "breathe",
-        "health",
-        "symptom",
-        "fever"
+        "hydration",
+        "painful",
+        "mild"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -738,10 +728,7 @@
         "My shoulders ache after sitting"
       ],
       "hintSq": "Përdor fjalën \"ache\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"My shoulders ache after sitting.\"."
     }
   ]

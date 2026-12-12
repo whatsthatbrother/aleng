@@ -318,16 +318,16 @@
     },
     {
       "id": "v-a1-u03-numbers-time-tomorrow",
-      "lemma": "tomorrow",
-      "pos": "adverb",
-      "ipaUs": "/tomorrow/",
-      "ipaUk": "/tomorrow/",
+      "lemma": "dawn",
+      "pos": "noun",
+      "ipaUs": "/dawn/",
+      "ipaUk": "/dawn/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "nesër",
-          "exampleEn": "See you tomorrow at eight.",
-          "exampleSq": "Shihemi nesër në orën tetë.",
+          "meaningSq": "agim",
+          "exampleEn": "Fishermen leave before dawn.",
+          "exampleSq": "Peshkatarët nisen para agimit.",
           "collocations": []
         }
       ]
@@ -531,15 +531,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"Wednesday\" në kontekstin e mësimit?",
       "options": [
-        "minutë",
-        "sekondë",
+        "nesër",
+        "çerek",
         "e mërkurë",
-        "gjysmë"
+        "mesnatë"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"Wednesday\" në shqip do të thotë \"e mërkurë\". Shembull: \"Wednesday is the middle of the week.\""
     },
     {
@@ -548,12 +546,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "Thursday",
       "options": [
+        "count",
+        "date",
         "Thursday",
-        "minute",
-        "second",
-        "half"
+        "minute"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -591,10 +589,7 @@
         "On Saturday we rest"
       ],
       "hintSq": "Përdor fjalën \"Saturday\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"On Saturday we rest.\"."
     },
     {
@@ -602,15 +597,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"Sunday\" në kontekstin e mësimit?",
       "options": [
-        "minutë",
-        "sekondë",
-        "gjysmë",
+        "vit",
+        "zile zgjimi",
+        "shkurt",
         "e diel"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"Sunday\" në shqip do të thotë \"e diel\". Shembull: \"Shops close early on Sunday.\""
     },
     {
@@ -619,12 +612,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "January",
       "options": [
-        "minute",
-        "January",
-        "second",
-        "half"
+        "calendar",
+        "Wednesday",
+        "early",
+        "January"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -661,10 +654,7 @@
         "Spring starts in March"
       ],
       "hintSq": "Përdor fjalën \"March\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Spring starts in March.\"."
     },
     {
@@ -673,14 +663,12 @@
       "promptSq": "Çfarë do të thotë \"April\" në kontekstin e mësimit?",
       "options": [
         "prill",
-        "minutë",
-        "sekondë",
-        "gjysmë"
+        "herët",
+        "së shpejti",
+        "zakonisht"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"April\" në shqip do të thotë \"prill\". Shembull: \"It rains often in April.\""
     },
     {
@@ -689,12 +677,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "early",
       "options": [
-        "minute",
-        "second",
         "early",
-        "half"
+        "wait",
+        "count",
+        "tomorrow"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -734,8 +722,7 @@
       ],
       "hintSq": "Përdor fjalën \"on time\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The train always leaves on time.\"."
     }

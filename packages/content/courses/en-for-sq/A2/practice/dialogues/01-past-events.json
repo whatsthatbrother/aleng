@@ -1,85 +1,97 @@
 {
   "id": "a2-dial-01-past-events",
   "cefr": "A2",
-  "titleEn": "Ngjarjet e shkuara (Past Simple) — Conversation",
-  "titleSq": "Dialog: Ngjarjet e shkuara (Past Simple)",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Ngjarjet e shkuara (Past Simple)\".",
-  "estMinutes": 3,
-  "xp": 20,
+  "titleEn": "Catching Up After a Class Reunion",
+  "titleSq": "Bisedë pas ribashkimit të klasës",
+  "settingSq": "Arta dhe Blendi flasin të hënën në mëngjes për mbrëmjen e ribashkimit të gjimnazit që ndodhi fundjavën e kaluar.",
+  "estMinutes": 4,
+  "xp": 25,
   "speakers": [
     {
       "id": "a",
-      "name": "Arben",
-      "roleSq": "Folësi A"
+      "name": "Arta",
+      "roleSq": "Mikja"
     },
     {
       "id": "b",
-      "name": "Elena",
-      "roleSq": "Folësi B"
+      "name": "Blendi",
+      "roleSq": "Shoku i klasës"
     }
   ],
   "transcript": [
     {
       "id": "a2-dial-01-past-events-t1",
       "speakerId": "a",
-      "textEn": "Hi Elena! I spent my childhood near the sea.",
-      "translationSq": "Përshëndetje Elena! Kalova fëmijërinë pranë detit."
+      "textEn": "Hey Blendi! How was the high school reunion last Saturday?",
+      "translationSq": "Hej Blendi! Si kaloi ribashkimi i gjimnazit të shtunën e kaluar?"
     },
     {
       "id": "a2-dial-01-past-events-t2",
       "speakerId": "b",
-      "textEn": "That sounds great. That summer is a happy memory.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Ajo verë është një kujtim i lumtur."
+      "textEn": "It was unforgettable! Almost twenty former classmates came, and we stayed until midnight.",
+      "translationSq": "Ishte i paharrueshëm! Erdhën gati njëzet ish-shokë klase dhe qëndruam deri në mesnatë."
     },
     {
       "id": "a2-dial-01-past-events-t3",
       "speakerId": "a",
-      "textEn": "She wrote in her diary every night.",
-      "translationSq": "Ajo shkruante në ditar çdo natë."
+      "textEn": "Did our old history teacher show up as well?",
+      "translationSq": "A erdhi edhe mësuesi ynë i vjetër i historisë?"
     },
     {
       "id": "a2-dial-01-past-events-t4",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "Yes, he surprised everyone! He brought a photo album from our graduation trip to Gjirokastër.",
+      "translationSq": "Po, na befasoi të gjithëve! Solli një album fotografish nga ekskursioni ynë i maturës në Gjirokastër."
+    },
+    {
+      "id": "a2-dial-01-past-events-t5",
+      "speakerId": "a",
+      "textEn": "Oh no, I completely forgot to send my photos to the group chat! Did anything funny happen?",
+      "translationSq": "Oh jo, harrova krejt t'i dërgoj fotot e mia në grupin e bisedës! A ndodhi gjë gazmore?"
+    },
+    {
+      "id": "a2-dial-01-past-events-t6",
+      "speakerId": "b",
+      "textEn": "We laughed for an hour when Ilir read an old diary entry he wrote ten years ago!",
+      "translationSq": "Qeshëm një orë të tërë kur Iliri lexoi një shënim të vjetër ditari që e kishte shkruar dhjetë vjet më parë!"
     }
   ],
   "quiz": [
     {
       "id": "a2-dial-01-past-events-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Sa ish-shokë klase morën pjesë në ribashkim?",
       "options": [
-        "childhood",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Rreth dhjetë",
+        "Gati njëzet",
+        "Mbi dyzet",
+        "Vetëm pesë"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"childhood\" (fëmijëri)."
+      "correctIndex": 1,
+      "explanationSq": "Blendi thotë: \"Almost twenty former classmates came\"."
     },
     {
       "id": "a2-dial-01-past-events-q2",
-      "promptSq": "Çfarë do të thotë \"memory\"?",
+      "promptSq": "Çfarë solli mësuesi i vjetër i historisë?",
       "options": [
-        "udhëtim detar",
-        "kujtim",
-        "kështjellë",
-        "akullore"
+        "Një tortë feste",
+        "Një album fotografish nga Gjirokastra",
+        "Dëftesat e vjetra të klasës",
+        "Një video të shkurtër"
       ],
       "correctIndex": 1,
-      "explanationSq": "\"memory\" do të thotë \"kujtim\"."
+      "explanationSq": "Blendi shpjegon: \"He brought a photo album from our graduation trip to Gjirokastër.\""
     },
     {
       "id": "a2-dial-01-past-events-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Çfarë harroi të bënte Arta?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "Të rezervonte restorantin",
+        "Të dërgonte fotot e saj në grup",
+        "Të merrte me vete ditarin",
+        "Të telefononte Ilirin"
       ],
       "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "explanationSq": "Arta thotë: \"I completely forgot to send my photos to the group chat!\""
     }
   ]
 }

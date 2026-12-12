@@ -12,14 +12,13 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh fjalinë e saktë:",
       "options": [
-        "I agree that the news is exciting.",
         "I am agree that the news is exciting.",
         "I agree with that the news are excited.",
+        "I agree that the news is exciting.",
         "I agree that the news are exciting."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
-        "ALB_FALSE_FRIEND",
         "ALB_UNCOUNTABLE"
       ],
       "explanationSq": "'I agree' (pa 'am'), dhe 'the news is exciting' (njëjës + '-ing')."
@@ -86,12 +85,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
       "audioTextEn": "Although the ticket was expensive, the concert was amazing.",
       "options": [
-        "Edhe pse bileta ishte e shtrenjtë, koncerti ishte i mrekullueshëm.",
         "Koncerti u anulua mbrëmë.",
+        "Edhe pse bileta ishte e shtrenjtë, koncerti ishte i mrekullueshëm.",
         "Nuk më pëlqeu fare muzika.",
         "Punoj nga shtëpia (remote)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [],
       "explanationSq": "'Although' lidh dy fakte të kundërta."
     },
@@ -121,32 +120,28 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"exciting\"?",
       "options": [
-        "çdo ditë",
-        "emocionues / plot adrenalinë",
-        "në kohë",
-        "në mëngjes"
+        "kritikoj",
+        "verifikoj",
+        "bindës / tërheqës",
+        "emocionues / plot adrenalinë"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "\"exciting\" do të thotë \"emocionues / plot adrenalinë\". Shembull: \"The match was so exciting until the last minute!\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u11-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"documentary\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"The film started well, but the ending was boring.\", çfarë do të thotë \"boring\"?",
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "dokumentar",
-        "artikull"
+        "i mërzitshëm (që të mërzit)",
+        "i njëanshëm",
+        "bindës / tërheqës",
+        "pajtohem / jam dakord"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"documentary\" në shqip do të thotë \"dokumentar\". Shembull: \"We watched a nature documentary.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"boring\" në shqip do të thotë \"i mërzitshëm (që të mërzit)\" («Filmi nisi mirë, por fundi ishte i mërzitshëm.»)."
     },
     {
       "id": "a2-u11-l04-checkpoint-ex09",
@@ -154,12 +149,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "podcast",
       "options": [
-        "opinion",
+        "verify",
+        "interesting",
         "podcast",
-        "review",
-        "article"
+        "inspiring"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -199,8 +194,7 @@
       ],
       "hintSq": "Përdor fjalën \"journalist\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The journalist verified every fact.\"."
     },
@@ -209,15 +203,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"source\" në kontekstin e mësimit?",
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull",
-        "burim"
+        "mendim / opinion",
+        "burim",
+        "artikull kryeredaktorial",
+        "vazhdim (filmi/libri)"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"source\" në shqip do të thotë \"burim\". Shembull: \"Check if the news source is reliable.\""
     }
   ]

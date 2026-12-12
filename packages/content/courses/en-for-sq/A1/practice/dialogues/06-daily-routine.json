@@ -1,85 +1,97 @@
 {
   "id": "a1-dial-06-daily-routine",
   "cefr": "A1",
-  "titleEn": "Rutina ditore — Conversation",
-  "titleSq": "Dialog: Rutina ditore",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Rutina ditore\".",
+  "titleEn": "Comparing Morning Routines",
+  "titleSq": "Krahasimi i rutinave të mëngjesit",
+  "settingSq": "Ana dhe Marku flasin gjatë pushimit të kafesë për orarin e tyre të përditshëm.",
   "estMinutes": 3,
   "xp": 20,
   "speakers": [
     {
       "id": "a",
-      "name": "Arben",
-      "roleSq": "Folësi A"
+      "name": "Ana",
+      "roleSq": "Kolegia"
     },
     {
       "id": "b",
-      "name": "Elena",
-      "roleSq": "Folësi B"
+      "name": "Mark",
+      "roleSq": "Kolegu"
     }
   ],
   "transcript": [
     {
       "id": "a1-dial-06-daily-routine-t1",
       "speakerId": "a",
-      "textEn": "Hi Elena! I wake up at seven every day.",
-      "translationSq": "Përshëndetje Elena! Zgjohem në orën shtatë çdo ditë."
+      "textEn": "You always look so awake at nine o'clock, Mark! What time do you wake up?",
+      "translationSq": "Dukesh gjithmonë kaq i kthjellët në orën nëntë, Mark! Në ç'orë zgjohesh?"
     },
     {
       "id": "a1-dial-06-daily-routine-t2",
       "speakerId": "b",
-      "textEn": "That sounds great. He gets up right away.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Ai ngrihet menjëherë nga shtrati."
+      "textEn": "On weekdays I wake up at six thirty. I take a quick shower and brush my teeth right away.",
+      "translationSq": "Në ditët e javës zgjohem në gjashtë e gjysmë. Bëj një dush të shpejtë dhe laj dhëmbët menjëherë."
     },
     {
       "id": "a1-dial-06-daily-routine-t3",
       "speakerId": "a",
-      "textEn": "I take a warm shower.",
-      "translationSq": "Bëj një dush të ngrohtë."
+      "textEn": "Do you drive to work or take the bus?",
+      "translationSq": "A vjen me makinë në punë apo merr autobusin?"
     },
     {
       "id": "a1-dial-06-daily-routine-t4",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "Neither! I walk to the office because it only takes twenty minutes through the park.",
+      "translationSq": "Asnjërën! Eci në këmbë deri në zyrë sepse zgjat vetëm njëzet minuta përmes parkut."
+    },
+    {
+      "id": "a1-dial-06-daily-routine-t5",
+      "speakerId": "a",
+      "textEn": "That is a great habit. I usually get dressed in a hurry and barely catch the eight o'clock bus.",
+      "translationSq": "Ky është zakon i shkëlqyer. Unë zakonisht vishem me nxitim dhe mezi kap autobusin e orës tetë."
+    },
+    {
+      "id": "a1-dial-06-daily-routine-t6",
+      "speakerId": "b",
+      "textEn": "Going to sleep before eleven helps a lot. Try setting your alarm ten minutes earlier tomorrow!",
+      "translationSq": "Të flesh para orës njëmbëdhjetë ndihmon shumë. Provo ta vësh alarmin dhjetë minuta më herët nesër!"
     }
   ],
   "quiz": [
     {
       "id": "a1-dial-06-daily-routine-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Në ç'orë zgjohet Marku gjatë ditëve të javës?",
       "options": [
-        "wake up",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Në 06:00",
+        "Në 06:30",
+        "Në 07:30",
+        "Në 08:00"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"wake up\" (zgjohem)."
+      "correctIndex": 1,
+      "explanationSq": "Marku thotë: \"On weekdays I wake up at six thirty.\""
     },
     {
       "id": "a1-dial-06-daily-routine-q2",
-      "promptSq": "Çfarë do të thotë \"get up\"?",
+      "promptSq": "Si shkon Marku në zyrë?",
       "options": [
-        "udhëtim detar",
-        "ngrihem nga shtrati",
-        "kështjellë",
-        "akullore"
+        "Me makinën e tij",
+        "Me autobusin e orës tetë",
+        "Në këmbë përmes parkut",
+        "Me biçikletë"
       ],
-      "correctIndex": 1,
-      "explanationSq": "\"get up\" do të thotë \"ngrihem nga shtrati\"."
+      "correctIndex": 2,
+      "explanationSq": "Ai thotë: \"I walk to the office because it only takes twenty minutes through the park.\""
     },
     {
       "id": "a1-dial-06-daily-routine-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Çfarë këshille i jep Marku Anës në fund?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "Të pijë dy kafe në mëngjes",
+        "Të flejë para orës 11 dhe ta vërë alarmin 10 minuta më herët",
+        "Të blejë një makinë të vogël",
+        "Të punojë vetëm nga shtëpia"
       ],
       "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "explanationSq": "Ai thotë: \"Going to sleep before eleven helps a lot. Try setting your alarm ten minutes earlier tomorrow!\""
     }
   ]
 }

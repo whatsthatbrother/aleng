@@ -536,14 +536,12 @@
       "promptSq": "Çfarë do të thotë \"desk\" në kontekstin e mësimit?",
       "options": [
         "tavolinë pune",
-        "dhomë",
-        "kuzhinë",
-        "dhomë gjumi"
+        "marr / jap me qira",
+        "poshtë (në katin përdhes)",
+        "karrige"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"desk\" në shqip do të thotë \"tavolinë pune\". Shembull: \"My laptop is on the desk.\""
     },
     {
@@ -552,9 +550,9 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "lamp",
       "options": [
-        "room",
-        "kitchen",
         "bedroom",
+        "bathroom",
+        "living room",
         "lamp"
       ],
       "correctIndex": 3,
@@ -598,8 +596,7 @@
       ],
       "hintSq": "Përdor fjalën \"fridge\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Keep the milk in the fridge.\"."
     },
@@ -608,15 +605,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"oven\" në kontekstin e mësimit?",
       "options": [
-        "dhomë",
+        "korridor hyrës",
         "furrë",
-        "kuzhinë",
-        "dhomë gjumi"
+        "papafingo",
+        "banjo"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"oven\" në shqip do të thotë \"furrë\". Shembull: \"The bread is in the oven.\""
     },
     {
@@ -626,9 +621,9 @@
       "audioTextEn": "pillow",
       "options": [
         "pillow",
-        "room",
-        "kitchen",
-        "bedroom"
+        "mirror",
+        "oven",
+        "blanket"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -669,8 +664,7 @@
       ],
       "hintSq": "Përdor fjalën \"towel\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Clean towels are in the closet.\"."
     },
@@ -679,15 +673,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"carpet\" në kontekstin e mësimit?",
       "options": [
-        "dhomë",
-        "kuzhinë",
+        "dollap rrobash",
+        "pasqyrë",
         "qilim",
-        "dhomë gjumi"
+        "perde"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"carpet\" në shqip do të thotë \"qilim\". Shembull: \"There is a red carpet here.\""
     },
     {
@@ -696,10 +688,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "curtain",
       "options": [
-        "room",
-        "curtain",
         "kitchen",
-        "bedroom"
+        "curtain",
+        "key",
+        "room"
       ],
       "correctIndex": 1,
       "errorTags": [

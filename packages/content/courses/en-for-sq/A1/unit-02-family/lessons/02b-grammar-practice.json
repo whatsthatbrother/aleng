@@ -113,15 +113,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"uncle\" në kontekstin e mësimit?",
       "options": [
-        "bir / djalë",
-        "bijë / vajzë",
         "xhaxha / dajë",
-        "bashkëshort / burrë"
+        "njerëz",
+        "prindërit",
+        "bashkëshorte / grua"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"uncle\" në shqip do të thotë \"xhaxha / dajë\". Shembull: \"My uncle lives in Korçë.\""
     },
     {
@@ -130,12 +128,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "aunt",
       "options": [
-        "son",
-        "daughter",
+        "love",
         "aunt",
-        "husband"
+        "sibling",
+        "photo"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -174,10 +172,7 @@
         "My nephew starts school this fall"
       ],
       "hintSq": "Përdor fjalën \"nephew\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"My nephew starts school this fall.\"."
     },
     {
@@ -185,15 +180,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"niece\" në kontekstin e mësimit?",
       "options": [
-        "bir / djalë",
-        "bijë / vajzë",
-        "bashkëshort / burrë",
-        "mbesë (vajza e vëllait/motrës)"
+        "kushëri / kushërirë",
+        "mbesë (vajza e vëllait/motrës)",
+        "nip (djali i vëllait/motrës)",
+        "i ri (në moshë)"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"niece\" në shqip do të thotë \"mbesë (vajza e vëllait/motrës)\". Shembull: \"Her niece plays the piano.\""
     },
     {
@@ -202,12 +195,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "baby",
       "options": [
-        "son",
-        "daughter",
-        "husband",
-        "baby"
+        "grandfather",
+        "child",
+        "baby",
+        "birthday"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -245,7 +238,6 @@
       ],
       "hintSq": "Përdor fjalën \"twin\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"They are twin sisters.\"."
@@ -255,15 +247,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"neighbor\" në kontekstin e mësimit?",
       "options": [
+        "i dashur / zemërmirë",
+        "kujdesem",
         "fqinj / komshi",
-        "bir / djalë",
-        "bijë / vajzë",
-        "bashkëshort / burrë"
+        "ndihmoj"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"neighbor\" në shqip do të thotë \"fqinj / komshi\". Shembull: \"Our neighbor is very helpful.\""
     },
     {
@@ -272,12 +262,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "relative",
       "options": [
-        "relative",
-        "son",
-        "daughter",
-        "husband"
+        "call",
+        "love",
+        "often",
+        "relative"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -317,8 +307,7 @@
       ],
       "hintSq": "Përdor fjalën \"wedding\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The wedding was in July.\"."
     }

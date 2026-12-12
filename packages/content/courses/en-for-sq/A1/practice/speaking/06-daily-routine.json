@@ -1,52 +1,70 @@
 {
   "id": "a1-speak-06-daily-routine",
   "cefr": "A1",
-  "titleSq": "Bisedë: Rutina ditore",
-  "settingSq": "Praktiko një bisedë reale mbi \"Rutina ditore\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Rutina jote nga mëngjesi në darkë",
+  "settingSq": "Një trajner fitnessi të pyet për rutinën tënde ditore për të krijuar një plan ushtrimesh.",
+  "aiPersonaName": "Sam",
+  "aiPersonaRoleSq": "Trajneri i palestërës",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Rutina ditore\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Thuaj në ç'orë zgjohesh në ditët e punës",
+    "Trego si shkon në punë ose në shkollë",
+    "Trego në ç'orë shkon të flesh"
   ],
   "targetPhrases": [
-    "I wake up at seven every day.",
-    "He gets up right away."
+    "I wake up at seven on weekdays.",
+    "I walk to work every morning.",
+    "I usually go to sleep at eleven."
   ],
   "turns": [
     {
       "id": "a1-speak-06-daily-routine-t1",
-      "aiTextEn": "Hi! Let's talk about daily routine. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"wake up\"",
-      "hintEn": "I wake up at seven every day.",
+      "aiTextEn": "Hi! To plan your workouts, what time do you usually wake up on weekdays?",
+      "aiTranslationSq": "Përshëndetje! Për të planifikuar stërvitjen, në ç'orë zgjohesh zakonisht në ditët e javës?",
+      "goalSq": "Trego orën e zgjimit",
+      "hintEn": "I wake up at seven and take a shower.",
       "acceptedKeywords": [
-        "wake"
+        "wake",
+        "get",
+        "up",
+        "seven",
+        "six",
+        "eight",
+        "shower"
       ],
-      "sampleReplyEn": "I wake up at seven every day."
+      "sampleReplyEn": "I wake up at seven o'clock and take a quick shower."
     },
     {
       "id": "a1-speak-06-daily-routine-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"get up\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"get up\"?",
-      "goalSq": "Përdor \"get up\" në fjali",
-      "hintEn": "He gets up right away.",
+      "aiTextEn": "Great! Do you walk, drive, or take the bus to work or school?",
+      "aiTranslationSq": "Shkëlqyeshëm! A ecën në këmbë, nget makinën apo merr autobusin për në punë/shkollë?",
+      "goalSq": "Trego mënyrën e udhëtimit ditor",
+      "hintEn": "I walk for fifteen minutes every day.",
       "acceptedKeywords": [
-        "get"
+        "walk",
+        "drive",
+        "bus",
+        "commute",
+        "work",
+        "school"
       ],
-      "sampleReplyEn": "He gets up right away."
+      "sampleReplyEn": "I walk to the bus stop and commute to work by bus."
     },
     {
       "id": "a1-speak-06-daily-routine-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"shower\"",
-      "hintEn": "I take a warm shower.",
+      "aiTextEn": "Last question: what time do you usually go to sleep at night?",
+      "aiTranslationSq": "Pyetja e fundit: në ç'orë bie zakonisht të flesh natën?",
+      "goalSq": "Thuaj orën e gjumit",
+      "hintEn": "I go to sleep at eleven o'clock.",
       "acceptedKeywords": [
-        "shower"
+        "sleep",
+        "bed",
+        "ten",
+        "eleven",
+        "night",
+        "usually"
       ],
-      "sampleReplyEn": "I take a warm shower."
+      "sampleReplyEn": "I usually read for ten minutes and go to sleep at eleven."
     }
   ]
 }

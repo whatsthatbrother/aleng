@@ -11,217 +11,232 @@
     {
       "id": "a2-u06-invitations-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"gathering\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Përgjigje e sjellshme ndaj një ftese» (email), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "ftesë",
-        "tubim / mbledhje miqsh",
-        "leje",
-        "nder / shërbim"
+        "Dear Dea, Thank you so much for your kind dinner invitation this Saturday!",
+        "Hey dude, answer me right now!",
+        "Best regards, thank you very much.",
+        "Goodbye and see you next year!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"gathering\" në shqip do të thotë \"tubim / mbledhje miqsh\". Shembull: \"We had a small family gathering.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë email është: \"Dear Dea, Thank you so much for your kind dinner invitation this Saturday!\"."
     },
     {
       "id": "a2-u06-invitations-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "manner",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Përgjigje e sjellshme ndaj një ftese»: \"Dear Dea, Thank you ___ much for your kind dinner invitation this Saturday!\"",
       "options": [
-        "invitation",
-        "permission",
-        "favor",
-        "manner"
+        "because",
+        "so",
+        "but",
+        "and"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"manner\" (sjellje / edukatë)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"so\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a2-u06-invitations-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Do të doja të të ftoja për drekë.\"",
-      "tokens": [
-        "I'd",
-        "love",
-        "to",
-        "invite",
-        "you",
-        "for",
-        "lunch",
-        "is",
-        "are",
-        "the"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Përgjigje e sjellshme ndaj një ftese» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "I would love to come, and can bring fresh fruit tart.",
+        "I would love to come, and I can to bring fresh fruit tart.",
+        "I would love to come, and I can bring fresh fruit tart.",
+        "I love would to come, and I can bring fresh fruit tart."
       ],
-      "acceptedEn": [
-        "I'd love to invite you for lunch.",
-        "I'd love to invite you for lunch"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I'd love to invite you for lunch.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"I would love to come, and I can bring fresh fruit tart.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a2-u06-invitations-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Me kënaqësi! E pranoj ftesën.\"",
-      "acceptedEn": [
-        "Gladly! I accept your invitation.",
-        "Gladly! I accept your invitation"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Përgjigje e sjellshme ndaj një ftese»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about.",
+        "Warmly, Lucas"
       ],
-      "hintSq": "Përdor fjalën \"accept\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Gladly! I accept your invitation.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"Warmly, Lucas\"."
     },
     {
       "id": "a2-u06-invitations-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"decline\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Përgjigje e sjellshme ndaj një ftese» — Përdor fjalën \"invitation\" (ftesë):",
+      "sentenceWithBlank": "Dear Dea, Thank you so much for your kind dinner ___ this Saturday!",
+      "accepted": [
+        "invitation"
+      ],
       "options": [
-        "ftesë",
-        "leje",
-        "refuzoj me mirësjellje",
-        "nder / shërbim"
+        "invitation",
+        "permission",
+        "etiquette",
+        "request"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"decline\" në shqip do të thotë \"refuzoj me mirësjellje\". Shembull: \"Politely decline if you are busy.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"invitation\": \"Dear Dea, Thank you so much for your kind dinner invitation this Saturday!\"."
     },
     {
       "id": "a2-u06-invitations-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "refuse",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Përgjigje e sjellshme ndaj një ftese» — Përdor \"apologize\" (kërkoj falje):",
+      "sentenceWithBlank": "I ___ in advance because I might arrive ten minutes late.",
+      "accepted": [
+        "apologize"
+      ],
       "options": [
-        "refuse",
-        "invitation",
-        "permission",
-        "favor"
+        "apologize",
+        "greeting card",
+        "accept",
+        "decline"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"refuse\" (refuzoj)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"apologize\": \"I apologize in advance because I might arrive ten minutes late.\"."
     },
     {
       "id": "a2-u06-invitations-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A lejon muzeu fotografi?\"",
-      "tokens": [
-        "Does",
-        "the",
-        "museum",
-        "allow",
-        "photos",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Përgjigje e sjellshme ndaj një ftese» — Përdor \"hospitality\" (mikpritje):",
+      "sentenceWithBlank": "Thank you for your ___!",
+      "accepted": [
+        "hospitality"
       ],
-      "acceptedEn": [
-        "Does the museum allow photos?",
-        "Does the museum allow photos"
+      "options": [
+        "hospitality",
+        "compliment",
+        "remind",
+        "accommodate"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Does the museum allow photos?\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"hospitality\": \"Thank you for your hospitality!\"."
     },
     {
       "id": "a2-u06-invitations-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ju lutem falni përgjigjen e vonuar.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Përgjigje e sjellshme ndaj një ftese»: \"E dashur Dea, faleminderit shumë për ftesën tënde të sjellshme për darkë këtë të shtunë!\"",
+      "tokens": [
+        "Dear",
+        "Thank",
+        "kind",
+        "dinner",
+        "in",
+        "you",
+        "for",
+        "on",
+        "so",
+        "invitation",
+        "much",
+        "Saturday",
+        "were",
+        "this",
+        "Dea",
+        "your"
+      ],
       "acceptedEn": [
-        "Please forgive the late reply.",
-        "Please forgive the late reply"
+        "Dear Dea, Thank you so much for your kind dinner invitation this Saturday!",
+        "Dear Dea Thank you so much for your kind dinner invitation this Saturday"
       ],
-      "hintSq": "Përdor fjalën \"forgive\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Please forgive the late reply.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"Dear Dea, Thank you so much for your kind dinner invitation this Saturday!\"."
     },
     {
       "id": "a2-u06-invitations-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"apologize\" në kontekstin e mësimit?",
-      "options": [
-        "ftesë",
-        "leje",
-        "nder / shërbim",
-        "kërkoj falje"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"apologize\" në shqip do të thotë \"kërkoj falje\". Shembull: \"I apologize for the delay.\""
-    },
-    {
-      "id": "a2-u06-invitations-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "thank",
-      "options": [
-        "invitation",
-        "thank",
-        "permission",
-        "favor"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"thank\" (falënderoj)."
-    },
-    {
-      "id": "a2-u06-invitations-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Sugjeroj të takohemi në pesë.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Përgjigje e sjellshme ndaj një ftese»: \"Do të vij me shumë kënaqësi dhe mund të sjell tortë të freskët me fruta.\"",
       "tokens": [
         "I",
-        "suggest",
-        "meeting",
-        "at",
-        "five",
-        "is",
-        "are",
-        "to"
+        "fresh",
+        "love",
+        "fruit",
+        "come",
+        "can",
+        "I",
+        "bring",
+        "to",
+        "would",
+        "and",
+        "tart"
       ],
       "acceptedEn": [
-        "I suggest meeting at five.",
-        "I suggest meeting at five"
+        "I would love to come, and I can bring fresh fruit tart.",
+        "I would love to come and I can bring fresh fruit tart"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"I suggest meeting at five.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"I would love to come, and I can bring fresh fruit tart.\"."
+    },
+    {
+      "id": "a2-u06-invitations-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Përgjigje e sjellshme ndaj një ftese»: \"Faleminderit për mikpritjen!\"",
+      "tokens": [
+        "in",
+        "for",
+        "on",
+        "your",
+        "Thank",
+        "you",
+        "hospitality",
+        "were"
+      ],
+      "acceptedEn": [
+        "Thank you for your hospitality!",
+        "Thank you for your hospitality"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"Thank you for your hospitality!\"."
+    },
+    {
+      "id": "a2-u06-invitations-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Përgjigje e sjellshme ndaj një ftese» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Dear Dea, Thank you so much for your kind dinner invitation this Saturday!",
+      "options": [
+        "I would love to come, and I can bring fresh fruit tart.",
+        "Warmly, Lucas",
+        "Please send the package to the northern station before noon.",
+        "Dear Dea, Thank you so much for your kind dinner invitation this Saturday!"
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Dear Dea, Thank you so much for your kind dinner invitation this Saturday!\"."
     },
     {
       "id": "a2-u06-invitations-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"A mund t'ju ofroj pak çaj?\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Përgjigje e sjellshme ndaj një ftese»: \"E dashur Dea, faleminderit shumë për ftesën tënde të sjellshme për darkë këtë të shtunë!\"",
       "acceptedEn": [
-        "May I offer you some tea?",
-        "May I offer you some tea"
+        "Dear Dea, Thank you so much for your kind dinner invitation this Saturday!",
+        "Dear Dea Thank you so much for your kind dinner invitation this Saturday",
+        "Dear Dea, Thank you so much for your kind dinner invitation this Saturday"
       ],
-      "hintSq": "Përdor fjalën \"offer\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"May I offer you some tea?\"."
+      "hintSq": "Përdor fjalorin e detyrës («invitation», «apologize»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"Dear Dea, Thank you so much for your kind dinner invitation this Saturday!\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Përgjigje e sjellshme ndaj një ftese",
+      "en": "Fjalët kyçe: invitation  •  apologize  •  hospitality (min. 35 fjalë)",
+      "noteSq": "Shkruaj një email të sjellshëm (të paktën 35 fjalë) ku pranon një ftesë për darkë, ofron të sjellësh diçka dhe kërkon një favor të vogël. Kontrollo: Përdore formula të sjellshme ('Thank you for...', 'Could I...'); Fillove me përshëndetje dhe mbylle me emrin tënd; Përdore lidhëzat 'because' dhe 'so'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Dear Dea, Thank you so much for your kind dinner invitation this Saturday! I would love to come, and I can bring fresh fruit tart. I apologize in advance because I might arrive ten minutes late. Thank you for your hospitality! Warmly, Lucas",
+          "sq": "E dashur Dea, faleminderit shumë për ftesën tënde të sjellshme për darkë këtë të shtunë! Do të vij me shumë kënaqësi dhe mund të sjell tortë të freskët me fruta. Kërkoj falje paraprakisht sepse mund të mbërrij dhjetë minuta me vonesë. Faleminderit për mikpritjen! Përzemërsisht, Lukasi"
+        }
+      ]
     }
   ]
 }

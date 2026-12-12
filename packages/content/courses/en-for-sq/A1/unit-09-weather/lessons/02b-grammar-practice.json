@@ -117,15 +117,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"storm\" në kontekstin e mësimit?",
       "options": [
-        "mot",
-        "diell",
-        "shi",
+        "qiell",
+        "vjeshtë",
+        "valë të nxehti",
         "stuhi"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"storm\" në shqip do të thotë \"stuhi\". Shembull: \"Stay inside during the storm.\""
     },
     {
@@ -134,9 +132,9 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "fog",
       "options": [
-        "weather",
-        "sun",
-        "rain",
+        "degree",
+        "frost",
+        "heatwave",
         "fog"
       ],
       "correctIndex": 3,
@@ -179,8 +177,7 @@
       ],
       "hintSq": "Përdor fjalën \"temperature\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The temperature is twenty degrees.\"."
     },
@@ -190,14 +187,12 @@
       "promptSq": "Çfarë do të thotë \"degree\" në kontekstin e mësimit?",
       "options": [
         "gradë",
-        "mot",
-        "diell",
-        "shi"
+        "valë të nxehti",
+        "acar / ngricë",
+        "shall"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"degree\" në shqip do të thotë \"gradë\". Shembull: \"It is five degrees below zero.\""
     },
     {
@@ -207,9 +202,9 @@
       "audioTextEn": "spring",
       "options": [
         "spring",
-        "weather",
-        "sun",
-        "rain"
+        "freeze",
+        "lake",
+        "winter"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -251,10 +246,7 @@
         "Leaves turn yellow in autumn"
       ],
       "hintSq": "Përdor fjalën \"autumn\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Leaves turn yellow in autumn.\"."
     },
     {
@@ -262,15 +254,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"winter\" në kontekstin e mësimit?",
       "options": [
-        "mot",
+        "mal",
         "dimër",
-        "diell",
-        "shi"
+        "lagështi ajri",
+        "fllad i lehtë"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"winter\" në shqip do të thotë \"dimër\". Shembull: \"It snows in the mountains in winter.\""
     },
     {
@@ -279,10 +269,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "sunny",
       "options": [
-        "weather",
+        "temperature",
         "sunny",
-        "sun",
-        "rain"
+        "degree",
+        "foggy"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -324,7 +314,6 @@
       ],
       "hintSq": "Përdor fjalën \"windy\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"It is too windy for cycling.\"."

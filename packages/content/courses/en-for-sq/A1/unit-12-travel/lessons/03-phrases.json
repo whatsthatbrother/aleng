@@ -55,11 +55,11 @@
       "promptSq": "Si i thua recepsionit të hotelit kur sapo mbërrin?",
       "options": [
         "My flight is delayed.",
+        "I'd like to check in, please.",
         "Where is my luggages?",
-        "Say me my room.",
-        "I'd like to check in, please."
+        "Say me my room."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "'Check in' = regjistrimi në hotel ose aeroport.",
       "errorTags": []
     },
@@ -69,12 +69,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "My flight is delayed.",
       "options": [
-        "Fluturimi im ka vonesë.",
         "Kam një rezervim.",
+        "Fluturimi im ka vonesë.",
         "Udhëtim të mbarë!",
         "Bagazhi im është këtu."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'Delayed' = i vonuar / me vonesë.",
       "errorTags": []
     },
@@ -146,15 +146,13 @@
       "audioTextEn": "I'd like to check in, please.",
       "options": [
         "mirëdita (nga ora 12:00 deri në 17:00)",
-        "Do të doja të bëj check-in, ju lutem.",
         "Ai është kolegu im nga zyra.",
+        "Do të doja të bëj check-in, ju lutem.",
         "Ata janë kolegët e tu nga Londra."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "\"I'd like to check in, please.\" do të thotë \"Do të doja të bëj check-in, ju lutem.\". Përdoret si në aeroport ashtu edhe në recepsionin e hotelit.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u12-l03-phrases-ex07",
@@ -185,15 +183,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"boarding pass\" në kontekstin e mësimit?",
       "options": [
+        "udhëtim (rrugëtim)",
+        "tren",
         "kartë imbarkimi",
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
+        "korridor (avioni/treni)"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"boarding pass\" në shqip do të thotë \"kartë imbarkimi\". Shembull: \"Show your boarding pass at the gate.\""
     },
     {
@@ -202,12 +198,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "gate",
       "options": [
-        "travel",
-        "trip",
-        "gate",
-        "journey"
+        "abroad",
+        "smooth",
+        "passport",
+        "gate"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -246,8 +242,7 @@
       ],
       "hintSq": "Përdor fjalën \"aisle\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Would you like a window or aisle seat?\"."
     },
@@ -256,15 +251,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"suitcase\" në kontekstin e mësimit?",
       "options": [
-        "udhëtoj",
-        "valixhe",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
+        "bujtinë rinore / hostel",
+        "vonesë",
+        "udhërrëfyes",
+        "valixhe"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"suitcase\" në shqip do të thotë \"valixhe\". Shembull: \"Pack a light suitcase for two days.\""
     }
   ]

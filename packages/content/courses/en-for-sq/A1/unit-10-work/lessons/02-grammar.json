@@ -118,12 +118,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë?",
       "options": [
+        "He can swim.",
         "He cans swim.",
         "He can to swim.",
-        "He can swim.",
         "He can swimming."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "Pas 'can' folja rri e pastër (pa '-s', pa 'to', pa '-ing').",
       "errorTags": []
     },
@@ -133,11 +133,11 @@
       "promptSq": "Çfarë do të thotë fjala angleze 'library'?",
       "options": [
         "Librari (dyqan librash)",
+        "Bibliotekë (ku lexon e huazon libra)",
         "Zyrë",
-        "Fabrikë",
-        "Bibliotekë (ku lexon e huazon libra)"
+        "Fabrikë"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "'Library' = bibliotekë! Dyqani i librave quhet 'bookshop' ose 'bookstore'.",
       "errorTags": [
         "ALB_FALSE_FRIEND"
@@ -202,16 +202,14 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
-        "I buy books at the bookshop.",
         "I buy books at the library.",
         "I buy books in library.",
+        "I buy books at the bookshop.",
         "I buying books at the bookshop."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Library' është bibliotekë (ku merr libra hua), jo librari (bookshop/bookstore). Forma e saktë: \"I buy books at the bookshop.\".",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u10-l02-grammar-ex07",
@@ -241,18 +239,16 @@
     {
       "id": "a1-u10-l02-grammar-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"job\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Call a plumber for the leaking pipe.\", çfarë do të thotë \"plumber\"?",
       "options": [
-        "karrierë",
-        "punë / vend pune",
-        "zyrë",
-        "kompani"
+        "kompjuter portativ",
+        "mekanik",
+        "intervistë pune",
+        "hidraulik"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"job\" në shqip do të thotë \"punë / vend pune\". Shembull: \"He found a great new job.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "\"plumber\" në shqip do të thotë \"hidraulik\" («Thirr një hidraulik për tubin që rrjedh.»)."
     },
     {
       "id": "a1-u10-l02-grammar-ex09",
@@ -260,12 +256,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "career",
       "options": [
-        "career",
-        "job",
-        "office",
-        "company"
+        "apply",
+        "design",
+        "meeting",
+        "career"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -316,15 +312,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"manager\" në kontekstin e mësimit?",
       "options": [
-        "punë / vend pune",
-        "karrierë",
         "menaxher",
-        "zyrë"
+        "projektoj / dizajnoj",
+        "me kohë të pjesshme",
+        "i organizuar"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"manager\" në shqip do të thotë \"menaxher\". Shembull: \"The manager leads morning meetings.\""
     }
   ]

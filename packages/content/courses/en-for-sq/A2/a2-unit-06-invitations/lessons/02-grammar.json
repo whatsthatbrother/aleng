@@ -122,12 +122,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë?",
       "options": [
+        "Please tell Anna that we are waiting.",
         "Please tell to Anna that we are waiting.",
         "Please say Anna that we are waiting.",
-        "Please tell Anna that we are waiting.",
         "Please tell Anna that we is waiting."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SAY_TELL"
       ],
@@ -147,9 +147,7 @@
         "say",
         "reply"
       ],
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "'Lend me' = më jep hua."
     },
     {
@@ -218,11 +216,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "Tell to him about the party.",
+        "Tell him about the party.",
         "Say him about the party.",
-        "Tell he about the party.",
-        "Tell him about the party."
+        "Tell he about the party."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "'Tell' ndiqet menjëherë nga personi pa parafjalën 'to'. Forma e saktë: \"Tell him about the party.\".",
       "errorTags": [
         "ALB_SAY_TELL"
@@ -258,18 +256,16 @@
     {
       "id": "a2-u06-l02-grammar-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"invitation\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Albanian hospitality warms every traveler.\", çfarë do të thotë \"hospitality\"?",
       "options": [
-        "ftesë",
-        "leje",
-        "nder / shërbim",
-        "kërkesë"
+        "ndoshta",
+        "ia dal të vij",
+        "mikpritje",
+        "marr hua (nga dikush)"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"invitation\" në shqip do të thotë \"ftesë\". Shembull: \"Thank you for the dinner invitation.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "\"hospitality\" në shqip do të thotë \"mikpritje\" («Mikpritja shqiptare ngroh çdo udhëtar.»)."
     },
     {
       "id": "a2-u06-l02-grammar-ex09",
@@ -277,12 +273,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "permission",
       "options": [
-        "invitation",
-        "favor",
-        "request",
-        "permission"
+        "thank",
+        "accommodate",
+        "permission",
+        "appreciate"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -323,7 +319,6 @@
       ],
       "hintSq": "Përdor fjalën \"request\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"We received your polite request.\"."
@@ -333,15 +328,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"apology\" në kontekstin e mësimit?",
       "options": [
-        "ftesë",
-        "kërkim faljeje",
-        "leje",
-        "nder / shërbim"
+        "tubim / mbledhje miqsh",
+        "kartolinë urimi",
+        "falënderoj",
+        "kërkim faljeje"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"apology\" në shqip do të thotë \"kërkim faljeje\". Shembull: \"Please accept my sincere apology.\""
     }
   ]

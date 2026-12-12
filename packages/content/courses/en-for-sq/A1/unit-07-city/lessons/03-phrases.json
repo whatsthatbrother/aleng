@@ -72,12 +72,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "Is it far from here?",
       "options": [
+        "A është larg prej këtu?",
         "A është afër bankës?",
         "Kam humbur rrugën.",
-        "A është larg prej këtu?",
         "Kthehu djathtas."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "'Far from here' = larg prej këtu.",
       "errorTags": []
     },
@@ -147,15 +147,13 @@
       "audioTextEn": "How do I get to the station?",
       "options": [
         "Buka është e freskët.",
+        "Si mund të shkoj te stacioni?",
         "Do të doja të porosis.",
-        "Karriget janë në kuzhinë.",
-        "Si mund të shkoj te stacioni?"
+        "Karriget janë në kuzhinë."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "\"How do I get to the station?\" do të thotë \"Si mund të shkoj te stacioni?\". Mënyra më e zakonshme për të pyetur rrugën ('get to' = arrij te).",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u07-l03-phrases-ex07",
@@ -184,15 +182,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"museum\" në kontekstin e mësimit?",
       "options": [
-        "rrugë",
+        "ngjitur me",
         "muze",
-        "bulevard",
-        "shesh"
+        "veri",
+        "bashkëkohor / i kohës"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"museum\" në shqip do të thotë \"muze\". Shembull: \"The history museum opens at nine.\""
     },
     {
@@ -201,12 +197,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "park",
       "options": [
+        "train station",
+        "between",
         "park",
-        "street",
-        "avenue",
-        "square"
+        "north"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -246,8 +242,7 @@
       ],
       "hintSq": "Përdor fjalën \"library\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Study quietly in the library.\"."
     },
@@ -256,15 +251,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"bookshop\" në kontekstin e mësimit?",
       "options": [
-        "rrugë",
-        "bulevard",
+        "hartë",
+        "djathtas",
         "librari (dyqan)",
-        "shesh"
+        "postë"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"bookshop\" në shqip do të thotë \"librari (dyqan)\". Shembull: \"I bought a dictionary at the bookshop.\""
     }
   ]

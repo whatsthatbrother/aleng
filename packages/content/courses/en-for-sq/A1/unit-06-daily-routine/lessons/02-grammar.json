@@ -172,12 +172,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë?",
       "options": [
+        "He studies English.",
         "He study English.",
         "He studys English.",
-        "He studies English.",
         "Studies English."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "Te 'study', 'y' pas bashkëtingëllores kthehet në '-ies': studies.",
       "errorTags": [
         "ALB_3RD_PERSON_S"
@@ -205,11 +205,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "I do coffee every morning.",
+        "I make coffee every morning.",
         "I am make coffee every morning.",
-        "I making coffee every morning.",
-        "I make coffee every morning."
+        "I making coffee every morning."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "Për kafe e ushqim përdorim 'make', jo 'do'. Forma e saktë: \"I make coffee every morning.\".",
       "errorTags": [
         "ALB_MAKE_DO"
@@ -243,18 +243,16 @@
     {
       "id": "a1-u06-l02-grammar-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"wake up\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Replace your toothbrush every three months.\", çfarë do të thotë \"toothbrush\"?",
       "options": [
-        "zgjohem",
-        "ngrihem nga shtrati",
-        "dush",
-        "laj (dhëmbët) / kreh"
+        "rrallë",
+        "fle",
+        "furçë dhëmbësh",
+        "kreh (flokët)"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"wake up\" në shqip do të thotë \"zgjohem\". Shembull: \"I wake up at seven every day.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "\"toothbrush\" në shqip do të thotë \"furçë dhëmbësh\" («Ndërro furçën e dhëmbëve çdo tre muaj.»)."
     },
     {
       "id": "a1-u06-l02-grammar-ex09",
@@ -262,12 +260,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "get up",
       "options": [
-        "get up",
-        "wake up",
-        "shower",
-        "brush"
+        "tidy up",
+        "habit",
+        "shift",
+        "get up"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -306,8 +304,7 @@
       ],
       "hintSq": "Përdor fjalën \"brush\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Brush your teeth twice a day.\"."
     },
@@ -316,15 +313,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"get dressed\" në kontekstin e mësimit?",
       "options": [
-        "zgjohem",
-        "vishem",
-        "ngrihem nga shtrati",
-        "dush"
+        "ngas makinën",
+        "hekuros",
+        "përgatis",
+        "vishem"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"get dressed\" në shqip do të thotë \"vishem\". Shembull: \"She gets dressed in ten minutes.\""
     }
   ]

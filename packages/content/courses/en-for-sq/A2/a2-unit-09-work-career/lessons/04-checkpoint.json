@@ -12,12 +12,12 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh fjalinë e saktë:",
       "options": [
-        "I enjoy learning new skills.",
         "I enjoy to learn new skills.",
         "I want learning new skills.",
+        "I enjoy learning new skills.",
         "Krejt papritur ndaloi shiu."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
@@ -88,12 +88,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
       "audioTextEn": "They offered me a great salary after the interview.",
       "options": [
-        "Ata më ofruan një pagë të shkëlqyer pas intervistës.",
         "Unë nuk shkova në intervistë.",
         "Intervista u shty për javën tjetër.",
-        "Më jep hua librin tënd."
+        "Më jep hua librin tënd.",
+        "Ata më ofruan një pagë të shkëlqyer pas intervistës."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'Salary' = pagë; 'interview' = intervistë."
     },
@@ -123,32 +123,28 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"part-time\"?",
       "options": [
-        "çdo ditë",
-        "me orar të pjesshëm",
-        "në kohë",
-        "në mëngjes"
+        "nënshkruaj",
+        "i përpiktë",
+        "me përvojë",
+        "me orar të pjesshëm"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "\"part-time\" do të thotë \"me orar të pjesshëm\". Shembull: \"Students often look for a part-time job.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u09-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"department\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Check the portal for a new vacancy.\", çfarë do të thotë \"vacancy\"?",
       "options": [
-        "pozicion pune",
-        "kandidat",
-        "departament",
-        "punëdhënës"
+        "vend i lirë pune",
+        "ngritje në detyrë",
+        "praktikë pune",
+        "prezantoj"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"department\" në shqip do të thotë \"departament\". Shembull: \"She works in the marketing department.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"vacancy\" në shqip do të thotë \"vend i lirë pune\" («Kontrollo portalin për vende të lira pune.»)."
     },
     {
       "id": "a2-u09-l04-checkpoint-ex09",
@@ -156,12 +152,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "contract",
       "options": [
-        "position",
         "contract",
-        "candidate",
+        "good at",
+        "vacancy",
         "employer"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -209,15 +205,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"training\" në kontekstin e mësimit?",
       "options": [
-        "pozicion pune",
-        "kandidat",
-        "punëdhënës",
-        "trajnim"
+        "prezantoj",
+        "trajnim",
+        "i përpiktë",
+        "me vetëbesim"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"training\" në shqip do të thotë \"trajnim\". Shembull: \"New staff complete two-week training.\""
     }
   ]

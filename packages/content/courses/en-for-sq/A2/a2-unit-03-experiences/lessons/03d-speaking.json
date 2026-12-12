@@ -11,217 +11,258 @@
     {
       "id": "a2-u03-experiences-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"certificate\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Përvojat më të bukura të jetës», Emma të thotë: \"Have you ever traveled to another country by yourself?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "përvojë",
-        "aventurë",
-        "certifikatë",
-        "arritje"
+        "I haven't tried paragliding or mountain hiking yet, but I want to!",
+        "I have studied English every day since January and earned my A1 certificate.",
+        "Sorry, I forgot my umbrella on the train yesterday.",
+        "Yes, I have traveled to Rome and Vienna with a friend."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"certificate\" në shqip do të thotë \"certifikatë\". Shembull: \"She earned an A2 certificate.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Përgjigju me 'Yes, I have...' ose 'No, I haven't...'\", përgjigjja model është: \"Yes, I have traveled to Rome and Vienna with a friend.\"."
     },
     {
       "id": "a2-u03-experiences-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "foreign",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Përvojat më të bukura të jetës», Emma pyet: \"What is one exciting adventure you have not tried yet?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "experience",
-        "adventure",
-        "foreign",
-        "achievement"
+        "I haven't tried paragliding or mountain hiking yet, but I want to!",
+        "Yes, I have traveled to Rome and Vienna with a friend.",
+        "I have studied English every day since January and earned my A1 certificate.",
+        "The museum on the corner closes at five on Mondays."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Përdor 'haven't ... yet'\" është: \"I haven't tried paragliding or mountain hiking yet, but I want to!\"."
+    },
+    {
+      "id": "a2-u03-experiences-l03d-speaking-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Përvojat më të bukura të jetës», Emma thotë: \"What achievement are you most proud of since last year?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Yes, I have traveled to Rome and Vienna with a friend.",
+        "I have studied English every day since January and earned my A1 certificate.",
+        "I haven't tried paragliding or mountain hiking yet, but I want to!",
+        "I usually prefer green tea instead of cold lemonade."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"I have studied English every day since January and earned my A1 certificate.\"."
+    },
+    {
+      "id": "a2-u03-experiences-l03d-speaking-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Emma në «Përvojat më të bukura të jetës» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Have you ever traveled to another country by yourself?",
+      "options": [
+        "Cila është një aventurë emocionuese që nuk e ke provuar ende?",
+        "A ke udhëtuar ndonjëherë vetëm në një vend tjetër?",
+        "Për cilën arritje je më krenar që nga viti i kaluar?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Emma tha: \"Have you ever traveled to another country by yourself?\" → \"A ke udhëtuar ndonjëherë vetëm në një vend tjetër?\"."
+    },
+    {
+      "id": "a2-u03-experiences-l03d-speaking-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Përvojat më të bukura të jetës» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Yes, I have visited Italy twice.",
+      "options": [
+        "I have already earned a language certificate.",
+        "I have not tried scuba diving yet.",
+        "Yes, I have visited Italy twice.",
+        "My cousin bought a yellow bicycle last winter."
       ],
       "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"foreign\" (i huaj)."
-    },
-    {
-      "id": "a2-u03-experiences-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Udhëtimi na mëson për kulturën.\"",
-      "tokens": [
-        "Travel",
-        "teaches",
-        "us",
-        "about",
-        "culture",
-        "is",
-        "are",
-        "to"
-      ],
-      "acceptedEn": [
-        "Travel teaches us about culture.",
-        "Travel teaches us about culture"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Travel teaches us about culture.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u03-experiences-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Çdo rajon ka tradita unike.\"",
-      "acceptedEn": [
-        "Every region has unique traditions.",
-        "Every region has unique traditions"
-      ],
-      "hintSq": "Përdor fjalën \"tradition\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Every region has unique traditions.\"."
-    },
-    {
-      "id": "a2-u03-experiences-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"cuisine\" në kontekstin e mësimit?",
-      "options": [
-        "përvojë",
-        "aventurë",
-        "arritje",
-        "kuzhinë (traditë gatimi)"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"cuisine\" në shqip do të thotë \"kuzhinë (traditë gatimi)\". Shembull: \"Have you tried Italian cuisine?\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"Yes, I have visited Italy twice.\"."
     },
     {
       "id": "a2-u03-experiences-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "landmark",
+      "promptSq": "Dëgjo pyetjen e tretë të Emma në «Përvojat më të bukura të jetës» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "What achievement are you most proud of since last year?",
       "options": [
-        "experience",
-        "adventure",
-        "achievement",
-        "landmark"
+        "Have you ever traveled to another country by yourself?",
+        "What is one exciting adventure you have not tried yet?",
+        "Yes, I have visited Italy twice.",
+        "What achievement are you most proud of since last year?"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"landmark\" (monument / pikë referimi)."
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"What achievement are you most proud of since last year?\" (Për cilën arritje je më krenar që nga viti i kaluar?)."
     },
     {
       "id": "a2-u03-experiences-l03d-speaking-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kemi vizituar tre muze sot.\"",
-      "tokens": [
-        "We",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Përvojat më të bukura të jetës» (Përgjigju me 'Yes, I have...' ose 'No, I haven't...'):",
+      "sentenceWithBlank": "Yes, I ___ traveled to Rome and Vienna with a friend.",
+      "accepted": [
+        "have"
+      ],
+      "options": [
         "have",
-        "visited",
-        "three",
-        "museums",
-        "today",
-        "is",
-        "are",
-        "to"
+        "yet",
+        "since",
+        "souvenir shop"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Yes, I have traveled to Rome and Vienna with a friend.\"."
+    },
+    {
+      "id": "a2-u03-experiences-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Përvojat më të bukura të jetës» (Përdor 'haven't ... yet'):",
+      "sentenceWithBlank": "I haven't tried paragliding or mountain hiking ___, but I want to!",
+      "accepted": [
+        "yet"
+      ],
+      "options": [
+        "yet",
+        "landmark",
+        "exhibition",
+        "gallery"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I haven't tried paragliding or mountain hiking yet, but I want to!\"."
+    },
+    {
+      "id": "a2-u03-experiences-l03d-speaking-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Përvojat më të bukura të jetës» (Përgjigju me 'Yes, I have...' ose 'No, I haven't...'):",
+      "tokens": [
+        "I",
+        "Rome",
+        "Yes",
+        "Vienna",
+        "traveled",
+        "to",
+        "from",
+        "was",
+        "friend",
+        "with",
+        "a",
+        "have",
+        "does",
+        "and"
       ],
       "acceptedEn": [
-        "We have visited three museums today.",
-        "We have visited three museums today"
+        "Yes, I have traveled to Rome and Vienna with a friend.",
+        "Yes I have traveled to Rome and Vienna with a friend"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"Yes, I have traveled to Rome and Vienna with a friend.\"."
+    },
+    {
+      "id": "a2-u03-experiences-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Përvojat më të bukura të jetës» (Përdor 'haven't ... yet'):",
+      "tokens": [
+        "haven't",
+        "want",
+        "tried",
+        "mountain",
+        "yet",
+        "I",
+        "hiking",
+        "I",
+        "or",
+        "to",
+        "paragliding",
+        "but"
+      ],
+      "acceptedEn": [
+        "I haven't tried paragliding or mountain hiking yet, but I want to!",
+        "I haven't tried paragliding or mountain hiking yet but I want to"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"We have visited three museums today.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u03-experiences-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"A ke qenë ndonjëherë në koncert live?\"",
-      "acceptedEn": [
-        "Have you ever been to a live concert?",
-        "Have you ever been to a live concert"
-      ],
-      "hintSq": "Përdor fjalën \"concert\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Have you ever been to a live concert?\"."
-    },
-    {
-      "id": "a2-u03-experiences-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"ever\" në kontekstin e mësimit?",
-      "options": [
-        "ndonjëherë (në pyetje)",
-        "përvojë",
-        "aventurë",
-        "arritje"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"ever\" në shqip do të thotë \"ndonjëherë (në pyetje)\". Shembull: \"Have you ever ridden a horse?\""
-    },
-    {
-      "id": "a2-u03-experiences-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "never",
-      "options": [
-        "never",
-        "experience",
-        "adventure",
-        "achievement"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"never\" (kurrë)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"I haven't tried paragliding or mountain hiking yet, but I want to!\"."
     },
     {
       "id": "a2-u03-experiences-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo i ka mbaruar tashmë detyrat.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Përvojat më të bukura të jetës» (Përdor 'since' ose 'already'):",
       "tokens": [
-        "She",
-        "has",
-        "already",
-        "finished",
-        "her",
-        "homework",
-        "is",
+        "earned",
+        "was",
+        "every",
+        "day",
+        "have",
+        "January",
         "are",
-        "to"
+        "certificate",
+        "and",
+        "since",
+        "A1",
+        "my",
+        "is",
+        "I",
+        "English",
+        "studied"
       ],
       "acceptedEn": [
-        "She has already finished her homework.",
-        "She has already finished her homework"
+        "I have studied English every day since January and earned my A1 certificate.",
+        "I have studied English every day since January and earned my A1 certificate"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"She has already finished her homework.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"I have studied English every day since January and earned my A1 certificate.\"."
     },
     {
       "id": "a2-u03-experiences-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"A e ke rezervuar hotelin ende?\"",
-      "acceptedEn": [
-        "Have you booked the hotel yet?",
-        "Have you booked the hotel yet"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Emma në «Përvojat më të bukura të jetës» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a2-u03-experiences-l03d-speaking-ex12-p1",
+          "en": "Have you ever traveled to another country by yourself?",
+          "sq": "Përgjigju me 'Yes, I have...' ose 'No, I haven't...'"
+        },
+        {
+          "id": "a2-u03-experiences-l03d-speaking-ex12-p2",
+          "en": "What is one exciting adventure you have not tried yet?",
+          "sq": "Përdor 'haven't ... yet'"
+        },
+        {
+          "id": "a2-u03-experiences-l03d-speaking-ex12-p3",
+          "en": "What achievement are you most proud of since last year?",
+          "sq": "Përdor 'since' ose 'already'"
+        }
       ],
-      "hintSq": "Përdor fjalën \"yet\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Have you booked the hotel yet?\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Përvojat më të bukura të jetës»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Përvojat më të bukura të jetës",
+      "en": "Yes, I have visited Italy twice.  •  I have already earned a language certificate.  •  I have not tried scuba diving yet.",
+      "noteSq": "Gjatë një takimi ndërkombëtar, një bashkëbiseduese të pyet për vendet që ke vizituar dhe përvojat e tua. Objektivat: Përgjigju pyetjes 'Have you ever...?' me Present Perfect; Përdor 'already' ose 'yet' saktë në fjali; Trego një arritje për të cilën je krenar."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Emma (Udhëtarja)",
+      "items": [
+        {
+          "en": "Emma: \"Have you ever traveled to another country by yourself?\"  →  Ti: \"Yes, I have traveled to Rome and Vienna with a friend.\"",
+          "sq": "A ke udhëtuar ndonjëherë vetëm në një vend tjetër? (Objektivi: Përgjigju me 'Yes, I have...' ose 'No, I haven't...')"
+        },
+        {
+          "en": "Emma: \"What is one exciting adventure you have not tried yet?\"  →  Ti: \"I haven't tried paragliding or mountain hiking yet, but I want to!\"",
+          "sq": "Cila është një aventurë emocionuese që nuk e ke provuar ende? (Objektivi: Përdor 'haven't ... yet')"
+        },
+        {
+          "en": "Emma: \"What achievement are you most proud of since last year?\"  →  Ti: \"I have studied English every day since January and earned my A1 certificate.\"",
+          "sq": "Për cilën arritje je më krenar që nga viti i kaluar? (Objektivi: Përdor 'since' ose 'already')"
+        }
+      ]
     }
   ]
 }

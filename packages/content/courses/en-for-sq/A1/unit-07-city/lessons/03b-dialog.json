@@ -11,217 +11,249 @@
     {
       "id": "a1-u07-city-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"bookshop\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Kërkimi i drejtimit për te farmacia»: Çfarë po kërkon turisti?",
       "options": [
-        "rrugë",
-        "bulevard",
-        "shesh",
-        "librari (dyqan)"
+        "Stacionin e trenit",
+        "Një hotel qendror",
+        "Postën e qytetit",
+        "Një farmaci"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"bookshop\" në shqip do të thotë \"librari (dyqan)\". Shembull: \"I bought a dictionary at the bookshop.\""
+      "errorTags": [],
+      "explanationSq": "Ai thotë: \"I am looking for a pharmacy near the central station.\""
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "bus stop",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Kërkimi i drejtimit për te farmacia»: Ku duhet të kthehet majtas turisti?",
       "options": [
-        "street",
-        "bus stop",
-        "avenue",
-        "square"
+        "Te semafori, para urës",
+        "Pas urës së madhe",
+        "Pranë parkut të vogël",
+        "Te rrethrrotullimi i dytë"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"bus stop\" (stacion autobusi)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Nora i thotë: \"Turn left at the traffic light, before the bridge.\""
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ku është stacioni kryesor i trenit?\"",
-      "tokens": [
-        "Where",
-        "is",
-        "the",
-        "main",
-        "train",
-        "station",
-        "are",
-        "to",
-        "a"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Kërkimi i drejtimit për te farmacia»: Pranë cilit dyqan ndodhet farmacia?",
+      "options": [
+        "Pranë librarisë",
+        "Pranë furrës së bukës",
+        "Pranë bankës",
+        "Pranë supermarketit"
       ],
-      "acceptedEn": [
-        "Where is the main train station?",
-        "Where is the main train station"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Where is the main train station?\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Nora shton: \"it is right on the corner next to the bakery\"."
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"A ka parking falas këtu afër?\"",
-      "acceptedEn": [
-        "Is there free parking near here?",
-        "Is there free parking near here"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Kërkimi i drejtimit për te farmacia», Tourist thotë: \"Do I cross the bridge or turn before it?\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Më falni, a mund të më ndihmoni? Po kërkoj një farmaci pranë stacionit qendror.",
+        "Sigurisht! Shkoni drejt përgjatë këtij bulevardi derisa të arrini te semafori.",
+        "A ta kaloj urën apo të kthehem para saj?",
+        "Kthehuni majtas te semafori, para urës. Ecni përtej sheshit kryesor për dy minuta."
       ],
-      "hintSq": "Përdor fjalën \"parking\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Is there free parking near here?\"."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Replika \"Do I cross the bridge or turn before it?\" në shqip do të thotë: \"A ta kaloj urën apo të kthehem para saj?\"."
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"left\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Kërkimi i drejtimit për te farmacia» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Excuse me, could you help me? I am looking for a pharmacy near the central station.",
       "options": [
-        "majtas",
-        "rrugë",
-        "bulevard",
-        "shesh"
+        "Of course! Go straight along this avenue until you reach the traffic light.",
+        "Do I cross the bridge or turn before it?",
+        "Turn left at the traffic light, before the bridge. Walk past the main square for two minutes.",
+        "Excuse me, could you help me? I am looking for a pharmacy near the central station."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"left\" në shqip do të thotë \"majtas\". Shembull: \"Turn left at the second street.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Excuse me, could you help me? I am looking for a pharmacy near the central station.\" (Më falni, a mund të më ndihmoni? Po kërkoj një farmaci pranë stacionit qendror.)."
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "right",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Kërkimi i drejtimit për te farmacia» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Yes, it is right on the corner next to the bakery, with a big green sign outside.",
       "options": [
-        "street",
-        "avenue",
-        "right",
-        "square"
+        "Yes, it is right on the corner next to the bakery, with a big green sign outside.",
+        "Is the pharmacy on the right side of the street?",
+        "Turn left at the traffic light, before the bridge. Walk past the main square for two minutes.",
+        "Thank you for your help, see you next week!"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"right\" (djathtas)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Yes, it is right on the corner next to the bakery, with a big green sign outside.\" (Po, është pikërisht në cep pranë furrës së bukës, me një tabelë të madhe jeshile jashtë.)."
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ec drejt për dy blloqe.\"",
-      "tokens": [
-        "Go",
-        "straight",
-        "for",
-        "two",
-        "blocks",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Nora («Kërkimi i drejtimit për te farmacia»): \"Sigurisht! Shkoni drejt përgjatë këtij bulevardi derisa të arrini te semafori.\"",
+      "sentenceWithBlank": "Of course! Go straight along this avenue ___ you reach the traffic light.",
+      "accepted": [
+        "until"
       ],
-      "acceptedEn": [
-        "Go straight for two blocks.",
-        "Go straight for two blocks"
+      "options": [
+        "until",
+        "left",
+        "right",
+        "straight"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Go straight for two blocks.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"until\": \"Of course! Go straight along this avenue until you reach the traffic light.\"."
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Zyra ime është afër sheshit.\"",
-      "acceptedEn": [
-        "My office is near the square.",
-        "My office is near the square"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Kërkimi i drejtimit për te farmacia»: \"Kthehuni majtas te semafori, para urës. Ecni përtej sheshit kryesor për dy minuta.\"",
+      "sentenceWithBlank": "Turn left at the traffic light, before the ___. Walk past the main square for two minutes.",
+      "accepted": [
+        "bridge"
       ],
-      "hintSq": "Përdor fjalën \"near\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "bridge",
+        "sidewalk",
+        "bank",
+        "post office"
       ],
-      "explanationSq": "Në anglisht thuhet: \"My office is near the square.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Turn left at the traffic light, before the bridge. Walk past the main square for two minutes.\"."
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"far\" në kontekstin e mësimit?",
-      "options": [
-        "rrugë",
-        "larg",
-        "bulevard",
-        "shesh"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Kërkimi i drejtimit për te farmacia»: \"A ta kaloj urën apo të kthehem para saj?\"",
+      "tokens": [
+        "I",
+        "turn",
+        "the",
+        "bridge",
+        "before",
+        "were",
+        "it",
+        "in",
+        "or",
+        "for",
+        "cross",
+        "Do"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "Do I cross the bridge or turn before it?",
+        "Do I cross the bridge or turn before it"
       ],
-      "explanationSq": "\"far\" në shqip do të thotë \"larg\". Shembull: \"Is the airport far from here?\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"Do I cross the bridge or turn before it?\"."
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "between",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Kërkimi i drejtimit për te farmacia», Tourist thotë: \"Is the pharmacy on the right side of the street?\". Si i përgjigjet Nora?",
       "options": [
-        "street",
-        "avenue",
-        "square",
-        "between"
+        "Excuse me, could you help me? I am looking for a pharmacy near the central station.",
+        "Of course! Go straight along this avenue until you reach the traffic light.",
+        "I am afraid I left my notebook on the bus.",
+        "Yes, it is right on the corner next to the bakery, with a big green sign outside."
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"between\" (ndërmjet)."
+      "errorTags": [],
+      "explanationSq": "Nora i përgjigjet natyrshëm: \"Yes, it is right on the corner next to the bakery, with a big green sign outside.\"."
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kopshti është prapa shtëpisë.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Kërkimi i drejtimit për te farmacia»: \"Më falni, a mund të më ndihmoni?\"",
       "tokens": [
-        "The",
-        "garden",
-        "is",
-        "behind",
-        "the",
-        "house",
-        "are",
-        "to",
-        "a"
+        "could",
+        "me",
+        "Excuse",
+        "you",
+        "help",
+        "me"
       ],
       "acceptedEn": [
-        "The garden is behind the house.",
-        "The garden is behind the house"
+        "Excuse me, could you help me?",
+        "Excuse me could you help me"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"The garden is behind the house.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"Excuse me, could you help me?\"."
     },
     {
       "id": "a1-u07-city-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Hoteli është përballë parkut.\"",
-      "acceptedEn": [
-        "The hotel is opposite the park.",
-        "The hotel is opposite the park"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Kërkimi i drejtimit për te farmacia» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u07-city-l03b-dialog-ex12-p1",
+          "en": "Excuse me, could you help me? I am looking for a pharmacy near the central station.",
+          "sq": "Më falni, a mund të më ndihmoni? Po kërkoj një farmaci pranë stacionit qendror."
+        },
+        {
+          "id": "a1-u07-city-l03b-dialog-ex12-p2",
+          "en": "Of course! Go straight along this avenue until you reach the traffic light.",
+          "sq": "Sigurisht! Shkoni drejt përgjatë këtij bulevardi derisa të arrini te semafori."
+        },
+        {
+          "id": "a1-u07-city-l03b-dialog-ex12-p3",
+          "en": "Do I cross the bridge or turn before it?",
+          "sq": "A ta kaloj urën apo të kthehem para saj?"
+        },
+        {
+          "id": "a1-u07-city-l03b-dialog-ex12-p4",
+          "en": "Yes, it is right on the corner next to the bakery, with a big green sign outside.",
+          "sq": "Po, është pikërisht në cep pranë furrës së bukës, me një tabelë të madhe jeshile jashtë."
+        }
       ],
-      "hintSq": "Përdor fjalën \"opposite\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The hotel is opposite the park.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Kërkimi i drejtimit për te farmacia»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Kërkimi i drejtimit për te farmacia",
+      "en": "Asking for Directions to the Pharmacy",
+      "noteSq": "Një turist pyet një banore vendase në shesh se si të shkojë te farmacia më e afërt."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Tourist: Excuse me, could you help me? I am looking for a pharmacy near the central station.",
+          "sq": "Tourist: Më falni, a mund të më ndihmoni? Po kërkoj një farmaci pranë stacionit qendror."
+        },
+        {
+          "en": "Nora: Of course! Go straight along this avenue until you reach the traffic light.",
+          "sq": "Nora: Sigurisht! Shkoni drejt përgjatë këtij bulevardi derisa të arrini te semafori."
+        },
+        {
+          "en": "Tourist: Do I cross the bridge or turn before it?",
+          "sq": "Tourist: A ta kaloj urën apo të kthehem para saj?"
+        },
+        {
+          "en": "Nora: Turn left at the traffic light, before the bridge. Walk past the main square for two minutes.",
+          "sq": "Nora: Kthehuni majtas te semafori, para urës. Ecni përtej sheshit kryesor për dy minuta."
+        },
+        {
+          "en": "Tourist: Is the pharmacy on the right side of the street?",
+          "sq": "Tourist: A është farmacia në anën e djathtë të rrugës?"
+        },
+        {
+          "en": "Nora: Yes, it is right on the corner next to the bakery, with a big green sign outside.",
+          "sq": "Nora: Po, është pikërisht në cep pranë furrës së bukës, me një tabelë të madhe jeshile jashtë."
+        }
+      ]
     }
   ]
 }

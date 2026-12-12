@@ -1,52 +1,69 @@
 {
   "id": "a2-speak-03-life-experiences",
   "cefr": "A2",
-  "titleSq": "Bisedë: Përvojat e jetës (Present Perfect)",
-  "settingSq": "Praktiko një bisedë reale mbi \"Përvojat e jetës (Present Perfect)\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Përvojat më të bukura të jetës",
+  "settingSq": "Gjatë një takimi ndërkombëtar, një bashkëbiseduese të pyet për vendet që ke vizituar dhe përvojat e tua.",
+  "aiPersonaName": "Emma",
+  "aiPersonaRoleSq": "Udhëtarja",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Përvojat e jetës (Present Perfect)\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Përgjigju pyetjes 'Have you ever...?' me Present Perfect",
+    "Përdor 'already' ose 'yet' saktë në fjali",
+    "Trego një arritje për të cilën je krenar"
   ],
   "targetPhrases": [
-    "Working abroad was a rich experience.",
-    "Hiking the Alps was an adventure."
+    "Yes, I have visited Italy twice.",
+    "I have already earned a language certificate.",
+    "I have not tried scuba diving yet."
   ],
   "turns": [
     {
       "id": "a2-speak-03-life-experiences-t1",
-      "aiTextEn": "Hi! Let's talk about life experiences. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"experience\"",
-      "hintEn": "Working abroad was a rich experience.",
+      "aiTextEn": "Have you ever traveled to another country by yourself?",
+      "aiTranslationSq": "A ke udhëtuar ndonjëherë vetëm në një vend tjetër?",
+      "goalSq": "Përgjigju me 'Yes, I have...' ose 'No, I haven't...'",
+      "hintEn": "Yes, I have visited Italy and Greece.",
       "acceptedKeywords": [
-        "experience"
+        "have",
+        "haven't",
+        "never",
+        "visited",
+        "traveled",
+        "been"
       ],
-      "sampleReplyEn": "Working abroad was a rich experience."
+      "sampleReplyEn": "Yes, I have traveled to Rome and Vienna with a friend."
     },
     {
       "id": "a2-speak-03-life-experiences-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"adventure\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"adventure\"?",
-      "goalSq": "Përdor \"adventure\" në fjali",
-      "hintEn": "Hiking the Alps was an adventure.",
+      "aiTextEn": "What is one exciting adventure you have not tried yet?",
+      "aiTranslationSq": "Cila është një aventurë emocionuese që nuk e ke provuar ende?",
+      "goalSq": "Përdor 'haven't ... yet'",
+      "hintEn": "I haven't hiked in the Alps yet.",
       "acceptedKeywords": [
-        "adventure"
+        "yet",
+        "adventure",
+        "challenge",
+        "tried",
+        "never",
+        "want"
       ],
-      "sampleReplyEn": "Hiking the Alps was an adventure."
+      "sampleReplyEn": "I haven't tried paragliding or mountain hiking yet, but I want to!"
     },
     {
       "id": "a2-speak-03-life-experiences-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"achievement\"",
-      "hintEn": "Finishing the course is a big achievement.",
+      "aiTextEn": "What achievement are you most proud of since last year?",
+      "aiTranslationSq": "Për cilën arritje je më krenar që nga viti i kaluar?",
+      "goalSq": "Përdor 'since' ose 'already'",
+      "hintEn": "I have improved my English a lot since last September.",
       "acceptedKeywords": [
-        "achievement"
+        "since",
+        "already",
+        "achievement",
+        "certificate",
+        "english",
+        "proud"
       ],
-      "sampleReplyEn": "Finishing the course is a big achievement."
+      "sampleReplyEn": "I have studied English every day since January and earned my A1 certificate."
     }
   ]
 }

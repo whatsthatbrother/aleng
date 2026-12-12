@@ -1,52 +1,70 @@
 {
   "id": "a2-speak-05-health-advice",
   "cefr": "A2",
-  "titleSq": "Bisedë: Shëndeti dhe këshillat",
-  "settingSq": "Praktiko një bisedë reale mbi \"Shëndeti dhe këshillat\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Këshilla shëndetësore te mjeku",
+  "settingSq": "Ke shkuar te mjeku i familjes sepse ndihesh i lodhur dhe ke dhimbje koke prej dy ditësh.",
+  "aiPersonaName": "Dr. Patel",
+  "aiPersonaRoleSq": "Mjeku i familjes",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Shëndeti dhe këshillat\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Përshkruaj simptomat e tua qartë",
+    "Përgjigju pyetjeve për temperaturën dhe gjumin",
+    "Kërko këshillë me 'Should I...?'"
   ],
   "targetPhrases": [
-    "Good sleep protects your health.",
-    "Tell the doctor every symptom."
+    "I have had a headache and a cough since Tuesday.",
+    "My temperature is normal, no fever.",
+    "Should I take any syrup or rest at home?"
   ],
   "turns": [
     {
       "id": "a2-speak-05-health-advice-t1",
-      "aiTextEn": "Hi! Let's talk about health advice. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"health\"",
-      "hintEn": "Good sleep protects your health.",
+      "aiTextEn": "Hello! Come in and take a seat. What symptoms have you noticed lately?",
+      "aiTranslationSq": "Përshëndetje! Hyr dhe ulu. Çfarë simptomash ke vënë re kohët e fundit?",
+      "goalSq": "Përshkruaj dy simptoma",
+      "hintEn": "I have a mild headache and a dry cough.",
       "acceptedKeywords": [
-        "health"
+        "headache",
+        "cough",
+        "fever",
+        "tired",
+        "symptom",
+        "throat",
+        "stomachache"
       ],
-      "sampleReplyEn": "Good sleep protects your health."
+      "sampleReplyEn": "I have had a headache and a dry cough since yesterday."
     },
     {
       "id": "a2-speak-05-health-advice-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"symptom\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"symptom\"?",
-      "goalSq": "Përdor \"symptom\" në fjali",
-      "hintEn": "Tell the doctor every symptom.",
+      "aiTextEn": "Have you checked your temperature or noticed a fever?",
+      "aiTranslationSq": "A e ke matur temperaturën apo ke pasur ethe?",
+      "goalSq": "Trego rezultatin e termometrit",
+      "hintEn": "Yes, I used a thermometer and I do not have a fever.",
       "acceptedKeywords": [
-        "symptom"
+        "temperature",
+        "fever",
+        "thermometer",
+        "normal",
+        "thirty",
+        "no"
       ],
-      "sampleReplyEn": "Tell the doctor every symptom."
+      "sampleReplyEn": "Yes, I checked with a thermometer this morning and I have no fever."
     },
     {
       "id": "a2-speak-05-health-advice-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"fever\"",
-      "hintEn": "He has a mild fever today.",
+      "aiTextEn": "It looks like a mild cold. Do you have any questions about treatment?",
+      "aiTranslationSq": "Duket si një ftohje e lehtë. A ke ndonjë pyetje për trajtimin?",
+      "goalSq": "Pyet me 'Should I...?'",
+      "hintEn": "Should I take herbal syrup or get a prescription?",
       "acceptedKeywords": [
-        "fever"
+        "should",
+        "syrup",
+        "prescription",
+        "rest",
+        "water",
+        "medicine"
       ],
-      "sampleReplyEn": "He has a mild fever today."
+      "sampleReplyEn": "Should I take cough syrup and stay home for two days?"
     }
   ]
 }

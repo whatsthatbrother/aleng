@@ -123,16 +123,16 @@
     },
     {
       "id": "v-a1-u07-city-street",
-      "lemma": "street",
+      "lemma": "roundabout",
       "pos": "noun",
-      "ipaUs": "/street/",
-      "ipaUk": "/street/",
+      "ipaUs": "/roundabout/",
+      "ipaUk": "/roundabout/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "rrugë",
-          "exampleEn": "Cross the street at the lights.",
-          "exampleSq": "Kalo rrugën te semafori.",
+          "meaningSq": "rrethrrotullim",
+          "exampleEn": "Take the second exit at the roundabout.",
+          "exampleSq": "Merr daljen e dytë te rrethrrotullimi.",
           "collocations": []
         }
       ]
@@ -283,16 +283,16 @@
     },
     {
       "id": "v-a1-u07-city-pharmacy",
-      "lemma": "pharmacy",
+      "lemma": "intersection",
       "pos": "noun",
-      "ipaUs": "/pharmacy/",
-      "ipaUk": "/pharmacy/",
+      "ipaUs": "/intersection/",
+      "ipaUk": "/intersection/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "farmaci",
-          "exampleEn": "Is there a pharmacy nearby?",
-          "exampleSq": "A ka ndonjë farmaci këtu afër?",
+          "meaningSq": "kryqëzim",
+          "exampleEn": "Slow down before the busy intersection.",
+          "exampleSq": "Ngadalëso para kryqëzimit të ngarkuar.",
           "collocations": []
         }
       ]
@@ -338,7 +338,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "park",
+          "meaningSq": "hapësirë e gjelbër publike",
           "exampleEn": "Families walk in the park.",
           "exampleSq": "Familjet shëtisin në park.",
           "collocations": []
@@ -447,11 +447,11 @@
       "audioTextEn": "Turn left at the traffic light.",
       "options": [
         "Kthehu djathtas te stacioni.",
-        "Kthehu majtas te semafori.",
         "Ec drejt deri te banka.",
-        "Farmacia është afër."
+        "Farmacia është afër.",
+        "Kthehu majtas te semafori."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Turn left' = kthehu majtas.",
       "errorTags": []
     },
@@ -544,14 +544,12 @@
       "promptSq": "Çfarë do të thotë \"street\" në kontekstin e mësimit?",
       "options": [
         "rrugë",
-        "bulevard",
-        "shesh",
-        "qosh / cep rruge"
+        "stacion",
+        "farmaci",
+        "majtas"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"street\" në shqip do të thotë \"rrugë\". Shembull: \"Turn left on the next street.\""
     },
     {
@@ -560,12 +558,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "station",
       "options": [
-        "street",
-        "avenue",
         "station",
-        "square"
+        "far",
+        "next to",
+        "west"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -606,8 +604,7 @@
       ],
       "hintSq": "Përdor fjalën \"left\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Turn left at the traffic light.\"."
     },
@@ -616,15 +613,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"right\" në kontekstin e mësimit?",
       "options": [
-        "rrugë",
+        "kryqëzim",
         "djathtas",
-        "bulevard",
-        "shesh"
+        "kinema",
+        "shatërvan"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"right\" në shqip do të thotë \"djathtas\". Shembull: \"The bank is on your right.\""
     }
   ],

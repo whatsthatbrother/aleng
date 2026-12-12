@@ -13,11 +13,11 @@
       "promptSq": "Cila fjali është e saktë?",
       "options": [
         "I don't see nothing.",
+        "I don't see anything.",
         "You know where is it?",
-        "Does you live here?",
-        "I don't see anything."
+        "Does you live here?"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "Përdor 'don't ... anything' (pa mohim të dyfishtë).",
       "errorTags": [
         "ALB_DOUBLE_NEGATION"
@@ -64,11 +64,11 @@
       "audioTextEn": "Go straight for two minutes.",
       "options": [
         "Kthehu djathtas.",
-        "Ec drejt për dy minuta.",
         "A është larg?",
+        "Ec drejt për dy minuta.",
         "Banka është majtas."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Go straight' = ec drejt.",
       "errorTags": []
     },
@@ -98,16 +98,14 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"straight\"?",
       "options": [
+        "ndërmjet",
+        "lindje",
         "drejt",
-        "familje",
-        "bibliotekë",
-        "faturë"
+        "kthehem"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "\"straight\" do të thotë \"drejt\". Shembull: \"Go straight for two minutes.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u07-l04-checkpoint-ex07",
@@ -136,18 +134,16 @@
     {
       "id": "a1-u07-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"bridge\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Take the second exit at the roundabout.\", çfarë do të thotë \"roundabout\"?",
       "options": [
-        "rrugë",
-        "urë",
-        "bulevard",
-        "shesh"
+        "bankë",
+        "hapësirë e gjelbër publike",
+        "stacion autobusi",
+        "rrethrrotullim"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"bridge\" në shqip do të thotë \"urë\". Shembull: \"Walk across the stone bridge.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "\"roundabout\" në shqip do të thotë \"rrethrrotullim\" («Merr daljen e dytë te rrethrrotullimi.»)."
     },
     {
       "id": "a1-u07-l04-checkpoint-ex09",
@@ -155,12 +151,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "traffic light",
       "options": [
-        "street",
-        "avenue",
-        "traffic light",
-        "square"
+        "safe",
+        "historic",
+        "lost",
+        "traffic light"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -198,8 +194,7 @@
       ],
       "hintSq": "Përdor fjalën \"sidewalk\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Stay on the sidewalk when walking.\"."
     },
@@ -208,15 +203,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"bank\" në kontekstin e mësimit?",
       "options": [
-        "rrugë",
-        "bulevard",
         "bankë",
-        "shesh"
+        "afër",
+        "larg",
+        "perëndim"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"bank\" në shqip do të thotë \"bankë\". Shembull: \"The bank opens at eight-thirty.\""
     }
   ]

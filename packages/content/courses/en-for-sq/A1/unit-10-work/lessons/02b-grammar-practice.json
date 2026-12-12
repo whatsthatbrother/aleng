@@ -119,15 +119,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"doctor\" në kontekstin e mësimit?",
       "options": [
-        "punë / vend pune",
-        "karrierë",
-        "zyrë",
-        "mjek / doktor"
+        "rrobaqepës",
+        "mjek / doktor",
+        "infermiere",
+        "avokat"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"doctor\" në shqip do të thotë \"mjek / doktor\". Shembull: \"The doctor checks patients daily.\""
     },
     {
@@ -136,12 +134,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "nurse",
       "options": [
-        "job",
         "nurse",
-        "career",
-        "office"
+        "journalist",
+        "developer",
+        "task"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -191,15 +189,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"architect\" në kontekstin e mësimit?",
       "options": [
+        "pagë mujore",
+        "klient",
         "arkitekt",
-        "punë / vend pune",
-        "karrierë",
-        "zyrë"
+        "projektoj / dizajnoj"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"architect\" në shqip do të thotë \"arkitekt\". Shembull: \"The architect designed this school.\""
     },
     {
@@ -208,12 +204,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "driver",
       "options": [
-        "job",
-        "career",
+        "teach",
         "driver",
-        "office"
+        "hardworking",
+        "company"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -262,15 +258,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"journalist\" në kontekstin e mësimit?",
       "options": [
-        "punë / vend pune",
-        "gazetar",
-        "karrierë",
-        "zyrë"
+        "aplikoj",
+        "projektoj / dizajnoj",
+        "me kohë të pjesshme",
+        "gazetar"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"journalist\" në shqip do të thotë \"gazetar\". Shembull: \"The journalist writes local news.\""
     },
     {
@@ -279,12 +273,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "artist",
       "options": [
-        "job",
-        "career",
-        "office",
-        "artist"
+        "chef",
+        "receptionist",
+        "artist",
+        "experience"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -324,8 +318,7 @@
       ],
       "hintSq": "Përdor fjalën \"accountant\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The accountant checks the invoices.\"."
     }

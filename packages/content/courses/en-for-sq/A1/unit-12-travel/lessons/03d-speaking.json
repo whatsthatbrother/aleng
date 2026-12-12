@@ -11,218 +11,243 @@
     {
       "id": "a1-u12-travel-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"flight\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Te sporteli i aeroportit», David të thotë: \"Hello! How can I help you today?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "fluturim",
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
+        "Here is my passport. Yes, my luggage is here.",
+        "A window seat, please.",
+        "Sorry, I forgot my umbrella on the train yesterday.",
+        "Hello! I'd like to check in for my flight, please."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"flight\" në shqip do të thotë \"fluturim\". Shembull: \"My flight leaves at ten a.m.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Thuaj që dëshiron të bësh check-in.\", përgjigjja model është: \"Hello! I'd like to check in for my flight, please.\"."
     },
     {
       "id": "a1-u12-travel-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "plane",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Te sporteli i aeroportit», David pyet: \"Of course! May I see your passport and do you have any luggage?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "travel",
-        "plane",
-        "trip",
-        "journey"
+        "Here is my passport. Yes, my luggage is here.",
+        "Hello! I'd like to check in for my flight, please.",
+        "A window seat, please.",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"plane\" (avion)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Dorëzo pasaportën dhe përmend 'my luggage is...' (pa '-s').\" është: \"Here is my passport. Yes, my luggage is here.\"."
     },
     {
       "id": "a1-u12-travel-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Treni i mëngjesit është shumë i shpejtë.\"",
-      "tokens": [
-        "The",
-        "morning",
-        "train",
-        "is",
-        "very",
-        "fast",
-        "are",
-        "to",
-        "a"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Te sporteli i aeroportit», David thotë: \"Thank you. Would you like a window seat or an aisle seat?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Hello! I'd like to check in for my flight, please.",
+        "A window seat, please.",
+        "Here is my passport. Yes, my luggage is here.",
+        "I usually prefer green tea instead of cold lemonade."
       ],
-      "acceptedEn": [
-        "The morning train is very fast.",
-        "The morning train is very fast"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The morning train is very fast.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"A window seat, please.\"."
     },
     {
       "id": "a1-u12-travel-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Morëm autobusin për në Berat.\"",
-      "acceptedEn": [
-        "We took the bus to Berat.",
-        "We took the bus to Berat"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e David në «Te sporteli i aeroportit» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Hello! How can I help you today?",
+      "options": [
+        "Sigurisht! A mund ta shoh pasaportën dhe a keni bagazh?",
+        "Faleminderit. A doni vend te dritarja apo te korridori?",
+        "A mund të më tregosh sa kushton bileta e trenit?",
+        "Përshëndetje! Si mund t'ju ndihmoj sot?"
       ],
-      "hintSq": "Përdor fjalën \"bus\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We took the bus to Berat.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "David tha: \"Hello! How can I help you today?\" → \"Përshëndetje! Si mund t'ju ndihmoj sot?\"."
     },
     {
       "id": "a1-u12-travel-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"taxi\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Te sporteli i aeroportit» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "I'd like to check in, please.",
       "options": [
-        "udhëtoj",
-        "taksi",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)"
+        "I'd like to check in, please.",
+        "Here is my passport.",
+        "Window seat, please.",
+        "My cousin bought a yellow bicycle last winter."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
-        "ALB_FALSE_FRIEND"
+        "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "\"taxi\" në shqip do të thotë \"taksi\". Shembull: \"Let's call a taxi to the station.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"I'd like to check in, please.\"."
     },
     {
       "id": "a1-u12-travel-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "ferry",
+      "promptSq": "Dëgjo pyetjen e tretë të David në «Te sporteli i aeroportit» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Thank you. Would you like a window seat or an aisle seat?",
       "options": [
-        "travel",
-        "trip",
-        "ferry",
-        "journey"
+        "Hello! How can I help you today?",
+        "Thank you. Would you like a window seat or an aisle seat?",
+        "Of course! May I see your passport and do you have any luggage?",
+        "I'd like to check in, please."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"ferry\" (traget)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"Thank you. Would you like a window seat or an aisle seat?\" (Faleminderit. A doni vend te dritarja apo te korridori?)."
     },
     {
       "id": "a1-u12-travel-l03d-speaking-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mbaje pasaportën në një xhep të sigurt.\"",
-      "tokens": [
-        "Keep",
-        "your",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Te sporteli i aeroportit» (Thuaj që dëshiron të bësh check-in.):",
+      "sentenceWithBlank": "Hello! I'd like to ___ in for my flight, please.",
+      "accepted": [
+        "check"
+      ],
+      "options": [
+        "check",
+        "journey",
+        "window seat",
+        "carry-on"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Hello! I'd like to check in for my flight, please.\"."
+    },
+    {
+      "id": "a1-u12-travel-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Te sporteli i aeroportit» (Dorëzo pasaportën dhe përmend 'my luggage is...' (pa '-s').):",
+      "sentenceWithBlank": "Here is my ___. Yes, my luggage is here.",
+      "accepted": [
+        "passport"
+      ],
+      "options": [
         "passport",
+        "gate",
+        "seat",
+        "aisle"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Here is my passport. Yes, my luggage is here.\"."
+    },
+    {
+      "id": "a1-u12-travel-l03d-speaking-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Te sporteli i aeroportit» (Thuaj që dëshiron të bësh check-in.):",
+      "tokens": [
+        "my",
+        "like",
+        "please",
+        "for",
+        "I'd",
+        "was",
         "in",
-        "a",
-        "safe",
-        "pocket",
-        "is",
-        "are",
-        "to"
+        "does",
+        "to",
+        "from",
+        "flight",
+        "check"
       ],
       "acceptedEn": [
-        "Keep your passport in a safe pocket.",
-        "Keep your passport in a safe pocket"
+        "I'd like to check in for my flight, please.",
+        "I'd like to check in for my flight please"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"I'd like to check in for my flight, please.\"."
+    },
+    {
+      "id": "a1-u12-travel-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Te sporteli i aeroportit» (Dorëzo pasaportën dhe përmend 'my luggage is...' (pa '-s').):",
+      "tokens": [
+        "Here",
+        "my",
+        "passport",
+        "is"
+      ],
+      "acceptedEn": [
+        "Here is my passport.",
+        "Here is my passport"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Keep your passport in a safe pocket.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u12-travel-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kontrollo nëse të duhet vizë udhëtimi.\"",
-      "acceptedEn": [
-        "Check if you need a travel visa.",
-        "Check if you need a travel visa"
-      ],
-      "hintSq": "Përdor fjalën \"visa\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Check if you need a travel visa.\"."
-    },
-    {
-      "id": "a1-u12-travel-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"boarding pass\" në kontekstin e mësimit?",
-      "options": [
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "kartë imbarkimi",
-        "udhëtim (rrugëtim)"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"boarding pass\" në shqip do të thotë \"kartë imbarkimi\". Shembull: \"Show your boarding pass at the gate.\""
-    },
-    {
-      "id": "a1-u12-travel-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "gate",
-      "options": [
-        "travel",
-        "trip",
-        "journey",
-        "gate"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"gate\" (portë nisjeje)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"Here is my passport.\"."
     },
     {
       "id": "a1-u12-travel-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Preferoj një vend te dritarja.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Te sporteli i aeroportit» (Zgjidh 'window seat' ose 'aisle seat'.):",
       "tokens": [
-        "I",
-        "prefer",
-        "a",
+        "have",
+        "A",
         "window",
+        "at",
+        "please",
         "seat",
-        "is",
-        "are",
-        "to"
+        "on"
       ],
       "acceptedEn": [
-        "I prefer a window seat.",
-        "I prefer a window seat"
+        "A window seat, please.",
+        "A window seat please"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I prefer a window seat.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"A window seat, please.\"."
     },
     {
       "id": "a1-u12-travel-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Dëshironi vend te dritarja apo te korridori?\"",
-      "acceptedEn": [
-        "Would you like a window or aisle seat?",
-        "Would you like a window or aisle seat"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e David në «Te sporteli i aeroportit» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a1-u12-travel-l03d-speaking-ex12-p1",
+          "en": "Hello! How can I help you today?",
+          "sq": "Thuaj që dëshiron të bësh check-in."
+        },
+        {
+          "id": "a1-u12-travel-l03d-speaking-ex12-p2",
+          "en": "Of course! May I see your passport and do you have any luggage?",
+          "sq": "Dorëzo pasaportën dhe përmend 'my luggage is...' (pa '-s')."
+        },
+        {
+          "id": "a1-u12-travel-l03d-speaking-ex12-p3",
+          "en": "Thank you. Would you like a window seat or an aisle seat?",
+          "sq": "Zgjidh 'window seat' ose 'aisle seat'."
+        }
       ],
-      "hintSq": "Përdor fjalën \"aisle\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Would you like a window or aisle seat?\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Te sporteli i aeroportit»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Te sporteli i aeroportit",
+      "en": "I'd like to check in, please.  •  Here is my passport.  •  Window seat, please.",
+      "noteSq": "Po dorëzon bagazhin dhe merr biletën e imbarkimit. Objektivat: Thuaj që do të bësh check-in; Trego pasaportën dhe pyet për portën (Gate); Zgjidh vendin te dritarja ose korridori."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me David (Punonjës aeroporti)",
+      "items": [
+        {
+          "en": "David: \"Hello! How can I help you today?\"  →  Ti: \"Hello! I'd like to check in for my flight, please.\"",
+          "sq": "Përshëndetje! Si mund t'ju ndihmoj sot? (Objektivi: Thuaj që dëshiron të bësh check-in.)"
+        },
+        {
+          "en": "David: \"Of course! May I see your passport and do you have any luggage?\"  →  Ti: \"Here is my passport. Yes, my luggage is here.\"",
+          "sq": "Sigurisht! A mund ta shoh pasaportën dhe a keni bagazh? (Objektivi: Dorëzo pasaportën dhe përmend 'my luggage is...' (pa '-s').)"
+        },
+        {
+          "en": "David: \"Thank you. Would you like a window seat or an aisle seat?\"  →  Ti: \"A window seat, please.\"",
+          "sq": "Faleminderit. A doni vend te dritarja apo te korridori? (Objektivi: Zgjidh 'window seat' ose 'aisle seat'.)"
+        },
+        {
+          "en": "David: \"Here is your boarding ticket. Your flight leaves from Gate 7 at five o'clock. Have a safe flight!\"  →  Ti: \"Thank you very much! Have a good day!\"",
+          "sq": "Ja bileta juaj e imbarkimit. Fluturimi niset nga Porta 7 në orën pesë. Fluturim të mbarë! (Objektivi: Falëndero dhe përshëndetu.)"
+        }
+      ]
     }
   ]
 }

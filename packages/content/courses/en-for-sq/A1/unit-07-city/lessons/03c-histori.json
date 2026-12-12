@@ -11,215 +11,232 @@
     {
       "id": "a1-u07-city-l03c-histori-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"street\" në kontekstin e mësimit?",
+      "promptSq": "Nga tregimi «Si të gjesh stacionin në Londër»: Çfarë mjeti transporti kërkon Elira?",
       "options": [
-        "bulevard",
-        "shesh",
-        "rrugë",
-        "qosh / cep rruge"
+        "Tren",
+        "Autobus",
+        "Taksi",
+        "Avion"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"street\" në shqip do të thotë \"rrugë\". Shembull: \"Cross the street at the lights.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"She needs to take a train.\""
     },
     {
       "id": "a1-u07-city-l03c-histori-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "avenue",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Si të gjesh stacionin në Londër»: Sa larg është stacioni në këmbë?",
       "options": [
-        "avenue",
-        "street",
-        "square",
-        "corner"
+        "Njëzet minuta",
+        "Pesë minuta",
+        "Gjysmë ore",
+        "Është shumë larg"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"avenue\" (bulevard)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "\"It's only five minutes on foot.\""
     },
     {
       "id": "a1-u07-city-l03c-histori-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Le të takohemi në sheshin e qytetit.\"",
-      "tokens": [
-        "Let's",
-        "meet",
-        "in",
-        "the",
-        "city",
-        "square",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Përfundimi i tregimit «Si të gjesh stacionin në Londër»: Ku duhet të kthehet Elira te semafori?",
+      "options": [
+        "Djathtas",
+        "Prapa",
+        "Majtas",
+        "Nuk duhet të kthehet fare"
       ],
-      "acceptedEn": [
-        "Let's meet in the city square.",
-        "Let's meet in the city square"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Let's meet in the city square.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "\"Turn left at the traffic light.\""
     },
     {
       "id": "a1-u07-city-l03c-histori-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ka një furrë buke në cep.\"",
-      "acceptedEn": [
-        "There is a bakery on the corner.",
-        "There is a bakery on the corner"
+      "kind": "multiple_choice",
+      "promptSq": "Në tregimin «Si të gjesh stacionin në Londër» lexohet: \"She needs to take a train.\". Çfarë kuptimi ka fjala \"train\" në këtë kontekst?",
+      "options": [
+        "kthehem",
+        "i humbur",
+        "rrethrrotullim",
+        "tren"
       ],
-      "hintSq": "Përdor fjalën \"corner\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"There is a bakery on the corner.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Në tregim, \"train\" do të thotë \"tren\" («Ajo duhet të marrë një tren.»)."
     },
     {
       "id": "a1-u07-city-l03c-histori-ex05",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"bridge\" në kontekstin e mësimit?",
+      "promptSq": "Në tekstin «Si të gjesh stacionin në Londër» shfaqet fjalia: \"Look at the city map.\". Çfarë do të thotë \"map\"?",
       "options": [
-        "rrugë",
-        "bulevard",
-        "shesh",
-        "urë"
+        "hartë",
+        "stacion autobusi",
+        "larg",
+        "bllok ndërtesash"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"bridge\" në shqip do të thotë \"urë\". Shembull: \"Walk across the stone bridge.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"map\" në këtë kontekst ka kuptimin \"hartë\"."
     },
     {
       "id": "a1-u07-city-l03c-histori-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "traffic light",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas rendit të ngjarjeve në «Si të gjesh stacionin në Londër», cila fjali ndodh në fund të tregimit?",
       "options": [
-        "street",
-        "traffic light",
-        "avenue",
-        "square"
+        "Elira is visiting London for the first time.",
+        "You can't miss it!\"",
+        "She asks a friendly woman near a pharmacy: \"Excuse me, how do I get to the train station?",
+        "She needs to take a train, so she looks at her map, but she feels lost."
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"traffic light\" (semafor)."
+      "errorTags": [],
+      "explanationSq": "Tregimi mbyllet me: \"You can't miss it!\"\"."
     },
     {
       "id": "a1-u07-city-l03c-histori-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Përdor gjithmonë vijat e bardha.\"",
-      "tokens": [
-        "Always",
-        "use",
-        "the",
-        "crosswalk",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga tregimi «Si të gjesh stacionin në Londër»: \"Prit pranë farmacisë.\"",
+      "sentenceWithBlank": "Wait near the ___.",
+      "accepted": [
+        "pharmacy"
       ],
-      "acceptedEn": [
-        "Always use the crosswalk.",
-        "Always use the crosswalk"
+      "options": [
+        "pharmacy",
+        "right",
+        "straight",
+        "roundabout"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Always use the crosswalk.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"pharmacy\" (farmaci): \"Wait near the pharmacy.\"."
     },
     {
       "id": "a1-u07-city-l03c-histori-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Qëndro në trotuar kur ecën.\"",
-      "acceptedEn": [
-        "Stay on the sidewalk when walking.",
-        "Stay on the sidewalk when walking"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në paragrafin e dytë të «Si të gjesh stacionin në Londër»:",
+      "sentenceWithBlank": "She asks a friendly woman ___ a pharmacy: \"Excuse me, how do I get to the train station?",
+      "accepted": [
+        "near"
       ],
-      "hintSq": "Përdor fjalën \"sidewalk\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "near",
+        "post office",
+        "intersection",
+        "hospital"
       ],
-      "explanationSq": "Në anglisht thuhet: \"Stay on the sidewalk when walking.\"."
+      "errorTags": [],
+      "explanationSq": "Në tregim fjalia është: \"She asks a friendly woman near a pharmacy: \"Excuse me, how do I get to the train station?\"."
     },
     {
       "id": "a1-u07-city-l03c-histori-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"bank\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga tregimi «Si të gjesh stacionin në Londër» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "She needs to take a train.",
       "options": [
-        "bankë",
-        "rrugë",
-        "bulevard",
-        "shesh"
+        "Look at the city map.",
+        "She needs to take a train.",
+        "Wait near the pharmacy.",
+        "You can't miss it!\""
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"bank\" në shqip do të thotë \"bankë\". Shembull: \"The bank opens at eight-thirty.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga tregimi është: \"She needs to take a train.\" (Ajo duhet të marrë një tren.)."
     },
     {
       "id": "a1-u07-city-l03c-histori-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "post office",
-      "options": [
-        "street",
-        "avenue",
-        "post office",
-        "square"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga tregimi «Si të gjesh stacionin në Londër»: \"Shiko hartën e qytetit.\"",
+      "tokens": [
+        "Look",
+        "map",
+        "the",
+        "in",
+        "on",
+        "at",
+        "city",
+        "have"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
+      "acceptedEn": [
+        "Look at the city map.",
+        "Look at the city map"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"post office\" (postë)."
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë nga tregimi është: \"Look at the city map.\"."
     },
     {
       "id": "a1-u07-city-l03c-histori-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A ka ndonjë farmaci këtu afër?\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e tregimit «Si të gjesh stacionin në Londër»: \"Ajo duhet të marrë një tren.\"",
       "tokens": [
-        "Is",
-        "there",
-        "a",
-        "pharmacy",
-        "nearby",
-        "are",
         "to",
-        "the"
+        "take",
+        "a",
+        "train",
+        "needs",
+        "She"
       ],
       "acceptedEn": [
-        "Is there a pharmacy nearby?",
-        "Is there a pharmacy nearby"
+        "She needs to take a train.",
+        "She needs to take a train"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Is there a pharmacy nearby?\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë është: \"She needs to take a train.\"."
     },
     {
       "id": "a1-u07-city-l03c-histori-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Spitali është dhjetë minuta larg.\"",
-      "acceptedEn": [
-        "The hospital is ten minutes away.",
-        "The hospital is ten minutes away"
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët kyçe të tregimit «Si të gjesh stacionin në Londër» me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u07-city-l03c-histori-ex12-p1",
+          "en": "train",
+          "sq": "tren"
+        },
+        {
+          "id": "a1-u07-city-l03c-histori-ex12-p2",
+          "en": "map",
+          "sq": "hartë"
+        },
+        {
+          "id": "a1-u07-city-l03c-histori-ex12-p3",
+          "en": "pharmacy",
+          "sq": "farmaci"
+        },
+        {
+          "id": "a1-u07-city-l03c-histori-ex12-p4",
+          "en": "traffic",
+          "sq": "trafik / semafor (traffic light)"
+        }
       ],
-      "hintSq": "Përdor fjalën \"hospital\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The hospital is ten minutes away.\"."
+      "errorTags": [],
+      "explanationSq": "Këto fjalë përbëjnë fjalorin themelor të tregimit «Si të gjesh stacionin në Londër»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Tregimi: Si të gjesh stacionin në Londër",
+      "en": "Finding the Station",
+      "noteSq": "Elira kërkon rrugën për te stacioni i trenit dhe merr udhëzime të qarta."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo tekstin e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Elira is visiting London for the first time. She needs to take a train, so she looks at her map, but she feels lost.",
+          "sq": "Elira po viziton Londrën për herë të parë. Ajo duhet të marrë një tren, ndaj shikon hartën e saj, por ndihet sikur ka humbur."
+        },
+        {
+          "en": "She asks a friendly woman near a pharmacy: \"Excuse me, how do I get to the train station? Is it far from here?\"",
+          "sq": "Ajo pyet një grua miqësore pranë një farmacie: \"Më falni, si mund të shkoj te stacioni i trenit? A është larg prej këtu?\""
+        },
+        {
+          "en": "\"No, it's only five minutes on foot,\" the woman answers. \"Go straight ahead, then turn left at the traffic light. You can't miss it!\"",
+          "sq": "\"Jo, është vetëm pesë minuta në këmbë,\" përgjigjet gruaja. \"Ec drejt përpara, pastaj kthehu majtas te semafori. S'ke si e humb!\""
+        }
+      ]
     }
   ]
 }

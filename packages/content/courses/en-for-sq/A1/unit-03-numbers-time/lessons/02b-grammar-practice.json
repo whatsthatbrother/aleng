@@ -113,15 +113,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"evening\" në kontekstin e mësimit?",
       "options": [
-        "minutë",
+        "numëroj",
         "mbrëmje",
-        "sekondë",
-        "gjysmë"
+        "datë",
+        "fundjavë"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"evening\" në shqip do të thotë \"mbrëmje\". Shembull: \"We read books in the evening.\""
     },
     {
@@ -130,12 +128,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "midnight",
       "options": [
+        "sometimes",
+        "wait",
         "midnight",
-        "minute",
-        "second",
-        "half"
+        "century"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -184,15 +182,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"month\" në kontekstin e mësimit?",
       "options": [
-        "minutë",
-        "sekondë",
+        "çerek",
+        "vit",
         "muaj",
-        "gjysmë"
+        "e martë"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"month\" në shqip do të thotë \"muaj\". Shembull: \"August is a hot month.\""
     },
     {
@@ -201,12 +197,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "year",
       "options": [
-        "minute",
-        "year",
-        "second",
-        "half"
+        "fortnight",
+        "alarm",
+        "Sunday",
+        "year"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -245,10 +241,7 @@
         "My Monday schedule is busy"
       ],
       "hintSq": "Përdor fjalën \"schedule\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"My Monday schedule is busy.\"."
     },
     {
@@ -256,15 +249,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"alarm\" në kontekstin e mësimit?",
       "options": [
-        "minutë",
-        "sekondë",
-        "gjysmë",
-        "alarm"
+        "e enjte",
+        "e diel",
+        "së shpejti",
+        "zile zgjimi"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"alarm\" në shqip do të thotë \"alarm\". Shembull: \"I set my alarm for 6:45.\""
     },
     {
@@ -273,12 +264,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "clock",
       "options": [
-        "minute",
-        "second",
         "clock",
-        "half"
+        "never",
+        "finish",
+        "week"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -317,7 +308,6 @@
       ],
       "hintSq": "Përdor fjalën \"Tuesday\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"We have class on Tuesday.\"."

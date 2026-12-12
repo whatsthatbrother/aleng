@@ -1,52 +1,69 @@
 {
   "id": "a2-speak-09-work-career",
   "cefr": "A2",
-  "titleSq": "Bisedë: Puna, CV-ja dhe intervistat",
-  "settingSq": "Praktiko një bisedë reale mbi \"Puna, CV-ja dhe intervistat\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Pyetje në një intervistë pune",
+  "settingSq": "Je në një intervistë të shkurtër për një pozicion fillestar dhe menaxherja të pyet për kualifikimet dhe synimet e tua.",
+  "aiPersonaName": "Laura",
+  "aiPersonaRoleSq": "Menaxherja e rekrutimit",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Puna, CV-ja dhe intervistat\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Shpjego pse aplikove për këtë vend pune",
+    "Përmend një kualifikim ose përvojë të mëparshme",
+    "Bëj një pyetje profesionale për ekipin ose orarin"
   ],
   "targetPhrases": [
-    "I am applying for the analyst position.",
-    "Every candidate has fifteen minutes."
+    "I applied for this vacancy because I enjoy teamwork.",
+    "I have strong qualifications in design and communication.",
+    "Could you tell me more about the probation period?"
   ],
   "turns": [
     {
       "id": "a2-speak-09-work-career-t1",
-      "aiTextEn": "Hi! Let's talk about work career. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"position\"",
-      "hintEn": "I am applying for the analyst position.",
+      "aiTextEn": "Welcome! What interested you most about this vacancy in our department?",
+      "aiTranslationSq": "Mirë se erdhe! Çfarë të tërhoqi më shumë te ky vend i lirë pune në departamentin tonë?",
+      "goalSq": "Trego motivimin tënd për pozicionin",
+      "hintEn": "I applied for this position because I want to learn from a mentor.",
       "acceptedKeywords": [
-        "position"
+        "vacancy",
+        "position",
+        "department",
+        "mentor",
+        "team",
+        "learn"
       ],
-      "sampleReplyEn": "I am applying for the analyst position."
+      "sampleReplyEn": "I applied for this position because I admire your department and want to grow with a mentor."
     },
     {
       "id": "a2-speak-09-work-career-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"candidate\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"candidate\"?",
-      "goalSq": "Përdor \"candidate\" në fjali",
-      "hintEn": "Every candidate has fifteen minutes.",
+      "aiTextEn": "Great! What qualifications or skills make you a strong candidate?",
+      "aiTranslationSq": "Shkëlqyeshëm! Cilat kualifikime apo aftësi të bëjnë një kandidat të fortë?",
+      "goalSq": "Përmend kualifikimet ose përvojën",
+      "hintEn": "I am organized, speak good English, and meet deadlines.",
       "acceptedKeywords": [
-        "candidate"
+        "qualification",
+        "qualifications",
+        "experience",
+        "candidate",
+        "skills",
+        "organized"
       ],
-      "sampleReplyEn": "Every candidate has fifteen minutes."
+      "sampleReplyEn": "I have strong communication qualifications and two years of practical project experience."
     },
     {
       "id": "a2-speak-09-work-career-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"employer\"",
-      "hintEn": "A good employer values feedback.",
+      "aiTextEn": "Do you have any questions for us about the contract or working hours?",
+      "aiTranslationSq": "A ke ndonjë pyetje për ne rreth kontratës apo orarit të punës?",
+      "goalSq": "Bëj një pyetje profesionale",
+      "hintEn": "Could you explain how the probation period works?",
       "acceptedKeywords": [
-        "employer"
+        "contract",
+        "probation",
+        "overtime",
+        "mentor",
+        "hours",
+        "team"
       ],
-      "sampleReplyEn": "A good employer values feedback."
+      "sampleReplyEn": "Yes, could you tell me how the three-month probation period and mentoring work?"
     }
   ]
 }

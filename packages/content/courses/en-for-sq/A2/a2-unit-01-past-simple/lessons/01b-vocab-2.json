@@ -196,16 +196,16 @@
     },
     {
       "id": "v-a2-u01-past-simple-arrive",
-      "lemma": "arrive",
+      "lemma": "occur",
       "pos": "verb",
-      "ipaUs": "/arrive/",
-      "ipaUk": "/arrive/",
+      "ipaUs": "/occur/",
+      "ipaUk": "/occur/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "mbërrij",
-          "exampleEn": "The guests arrived on time.",
-          "exampleSq": "Mysafirët mbërritën në orar.",
+          "meaningSq": "ndodh / shfaqet",
+          "exampleEn": "The power cut occurred around nine.",
+          "exampleSq": "Ndërprerja e energjisë ndodhi rreth nëntës.",
           "collocations": []
         }
       ]
@@ -228,48 +228,48 @@
     },
     {
       "id": "v-a2-u01-past-simple-spend",
-      "lemma": "spend",
+      "lemma": "regret",
       "pos": "verb",
-      "ipaUs": "/spend/",
-      "ipaUk": "/spend/",
+      "ipaUs": "/regret/",
+      "ipaUk": "/regret/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "kaloj (kohë) / shpenzoj",
-          "exampleEn": "We spent Sunday in the mountains.",
-          "exampleSq": "Kaluam të dielën në mal.",
+          "meaningSq": "pendohem",
+          "exampleEn": "I didn't regret taking the early train.",
+          "exampleSq": "Nuk u pendova që mora trenin e hershëm.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u01-past-simple-choose",
-      "lemma": "choose",
-      "pos": "verb",
-      "ipaUs": "/choose/",
-      "ipaUk": "/choose/",
+      "lemma": "borrower",
+      "pos": "noun",
+      "ipaUs": "/borrower/",
+      "ipaUk": "/borrower/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "zgjedh",
-          "exampleEn": "He chose the blue jacket.",
-          "exampleSq": "Ai zgjodhi xhaketën blu.",
+          "meaningSq": "huamarrës",
+          "exampleEn": "The borrower returned the book promptly.",
+          "exampleSq": "Huamarrësi e ktheu librin në kohë.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u01-past-simple-lose",
-      "lemma": "lose",
+      "lemma": "stumble",
       "pos": "verb",
-      "ipaUs": "/lose/",
-      "ipaUk": "/lose/",
+      "ipaUs": "/stumble/",
+      "ipaUk": "/stumble/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "humbas",
-          "exampleEn": "I lost my bus pass yesterday.",
-          "exampleSq": "Humba abonenë e autobusit dje.",
+          "meaningSq": "pengohem",
+          "exampleEn": "He stumbled on the uneven stone step.",
+          "exampleSq": "Ai u pengua te shkalla e gurit.",
           "collocations": []
         }
       ]
@@ -308,32 +308,32 @@
     },
     {
       "id": "v-a2-u01-past-simple-buy",
-      "lemma": "buy",
+      "lemma": "cheer",
       "pos": "verb",
-      "ipaUs": "/buy/",
-      "ipaUk": "/buy/",
+      "ipaUs": "/cheer/",
+      "ipaUk": "/cheer/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "blej",
-          "exampleEn": "We bought tickets online.",
-          "exampleSq": "Blemë bileta online.",
+          "meaningSq": "brohoras",
+          "exampleEn": "The whole class cheered for her.",
+          "exampleSq": "E gjithë klasa brohoriti për të.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u01-past-simple-teach",
-      "lemma": "teach",
+      "lemma": "applaud",
       "pos": "verb",
-      "ipaUs": "/teach/",
-      "ipaUk": "/teach/",
+      "ipaUs": "/applaud/",
+      "ipaUk": "/applaud/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "mësoj (dikë)",
-          "exampleEn": "My uncle taught me how to swim.",
-          "exampleSq": "Xhaxhai më mësoi si të notoj.",
+          "meaningSq": "duartrokas",
+          "exampleEn": "Everyone applauded after the concert.",
+          "exampleSq": "Të gjithë duartrokitën pas koncertit.",
           "collocations": []
         }
       ]
@@ -537,15 +537,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"promise\" në kontekstin e mësimit?",
       "options": [
-        "fëmijëri",
-        "kujtim",
-        "ditar",
+        "nervoz / me ankth",
+        "i paharrueshëm",
+        "i mëparshëm",
         "premtoj"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"promise\" në shqip do të thotë \"premtoj\". Shembull: \"He promised to call at six.\""
     },
     {
@@ -554,10 +552,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "attend",
       "options": [
-        "childhood",
-        "memory",
+        "forgot",
+        "remember",
         "attend",
-        "diary"
+        "promise"
       ],
       "correctIndex": 2,
       "errorTags": [
@@ -599,7 +597,6 @@
       ],
       "hintSq": "Përdor fjalën \"reply\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"She replied within five minutes.\"."
@@ -610,14 +607,12 @@
       "promptSq": "Çfarë do të thotë \"invite\" në kontekstin e mësimit?",
       "options": [
         "ftoj",
-        "fëmijëri",
-        "kujtim",
-        "ditar"
+        "përvjetor",
+        "ngjarje",
+        "fletore ditari"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"invite\" në shqip do të thotë \"ftoj\". Shembull: \"They invited all their friends.\""
     },
     {
@@ -626,9 +621,9 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "arrive",
       "options": [
-        "childhood",
-        "memory",
-        "diary",
+        "remember",
+        "notice",
+        "reply",
         "arrive"
       ],
       "correctIndex": 3,
@@ -681,15 +676,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"choose\" në kontekstin e mësimit?",
       "options": [
-        "fëmijëri",
+        "më parë / para",
         "zgjedh",
-        "kujtim",
-        "ditar"
+        "mbrëmë",
+        "episod / ndodhi"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"choose\" në shqip do të thotë \"zgjedh\". Shembull: \"He chose the blue jacket.\""
     },
     {
@@ -699,9 +692,9 @@
       "audioTextEn": "lose",
       "options": [
         "lose",
-        "childhood",
-        "memory",
-        "diary"
+        "cheer",
+        "fortunately",
+        "nervous"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -743,7 +736,6 @@
       ],
       "hintSq": "Përdor fjalën \"bring\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"She brought homemade cake.\"."

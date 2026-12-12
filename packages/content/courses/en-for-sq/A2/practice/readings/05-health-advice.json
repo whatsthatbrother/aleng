@@ -1,89 +1,94 @@
 {
   "id": "a2-read-05-health-advice",
   "cefr": "A2",
-  "genre": "story",
-  "titleEn": "Everyday health advice",
-  "titleSq": "Lexim: Shëndeti dhe këshillat",
-  "summarySq": "Tekst i shkurtër praktik me fjalorin e njësisë \"Shëndeti dhe këshillat\".",
+  "genre": "article",
+  "titleEn": "Simple Habits for Desk Workers",
+  "titleSq": "Zakone të thjeshta për ata që punojnë në zyrë",
+  "summarySq": "Këshilla praktike për qëndrimin e trupit, ujin dhe pushimet e shkurtra kur punon para kompjuterit.",
   "estMinutes": 4,
-  "xp": 20,
+  "xp": 25,
   "paragraphs": [
     {
       "id": "a2-read-05-health-advice-p1",
-      "textEn": "Good sleep protects your health. Tell the doctor every symptom. Good sleep protects your health.",
-      "translationSq": "Gjumi i mirë mbron shëndetin tënd. Tregoji mjekut çdo simptomë."
+      "textEn": "Many office workers sit in front of a computer for eight hours a day and end the afternoon with a stiff neck or a dull headache. Good daily wellness does not require expensive equipment; small habits make the biggest difference.",
+      "translationSq": "Shumë punonjës zyre rrinë para kompjuterit për tetë orë në ditë dhe e mbyllin pasditen me qafë të ngurtësuar ose dhimbje koke të lehtë. Mirëqenia e mirë e përditshme nuk kërkon pajisje të shtrenjta; zakonet e vogla bëjnë dallimin më të madh."
     },
     {
       "id": "a2-read-05-health-advice-p2",
-      "textEn": "He has a mild fever today. Tell the doctor every symptom. He has a mild fever today.",
-      "translationSq": "Ai ka temperaturë të lehtë sot."
+      "textEn": "Doctors recommend checking your posture every hour: keep your screen at eye level, relax your shoulders, and stand up for a three-minute stretch. Drinking water regularly also prevents afternoon tiredness better than a fourth cup of coffee.",
+      "translationSq": "Mjekët rekomandojnë të kontrollosh qëndrimin e trupit çdo orë: mbaje ekranin në nivelin e syve, çliro shpatullat dhe ngrihu për një shtrirje treminutëshe. Pirja e rregullt e ujit gjithashtu parandalon lodhjen e pasdites më mirë sesa filxhani i katërt i kafesë."
+    },
+    {
+      "id": "a2-read-05-health-advice-p3",
+      "textEn": "Balanced nutrition matters just as much. Packing fresh fruit and nuts instead of sugary snacks keeps your energy steady, and booking an annual checkup helps catch minor symptoms early.",
+      "translationSq": "Edhe të ushqyerit e balancuar ka po aq rëndësi. Të marrësh me vete fruta të freskëta dhe arra në vend të ëmbëlsirave me sheqer e mban energjinë të qëndrueshme, ndërsa një kontroll vjetor ndihmon të zbulohen herët simptomat e vogla."
     }
   ],
   "glossary": [
     {
       "id": "a2-read-05-health-advice-g1",
-      "word": "health",
-      "ipaUs": "/health/",
-      "ipaUk": "/health/",
-      "meaningSq": "shëndet",
-      "exampleEn": "Good sleep protects your health.",
-      "exampleSq": "Shembull me fjalen health (shëndet)."
+      "word": "posture",
+      "ipaUs": "/ˈpɑːstʃər/",
+      "ipaUk": "/ˈpɒstʃə/",
+      "meaningSq": "qëndrim i trupit",
+      "exampleEn": "Doctors recommend checking your posture every hour.",
+      "exampleSq": "Mjekët rekomandojnë të kontrollosh qëndrimin e trupit çdo orë."
     },
     {
       "id": "a2-read-05-health-advice-g2",
-      "word": "symptom",
-      "ipaUs": "/symptom/",
-      "ipaUk": "/symptom/",
-      "meaningSq": "simptomë",
-      "exampleEn": "Tell the doctor every symptom.",
-      "exampleSq": "Shembull me fjalen symptom (simptomë)."
+      "word": "nutrition",
+      "ipaUs": "/nuːˈtrɪʃən/",
+      "ipaUk": "/njuːˈtrɪʃən/",
+      "meaningSq": "të ushqyerit",
+      "exampleEn": "Balanced nutrition keeps your energy steady.",
+      "exampleSq": "Të ushqyerit e balancuar e mban energjinë të qëndrueshme."
     },
     {
       "id": "a2-read-05-health-advice-g3",
-      "word": "fever",
-      "ipaUs": "/fever/",
-      "ipaUk": "/fever/",
-      "meaningSq": "temperaturë / ethe",
-      "exampleEn": "He has a mild fever today.",
-      "exampleSq": "Shembull me fjalen fever (temperaturë / ethe)."
+      "word": "checkup",
+      "ipaUs": "/ˈtʃɛkʌp/",
+      "ipaUk": "/ˈtʃɛkʌp/",
+      "meaningSq": "kontroll mjekësor rutinë",
+      "exampleEn": "Booking an annual checkup catches symptoms early.",
+      "exampleSq": "Një kontroll vjetor zbulon simptomat herët."
     }
   ],
   "quiz": [
     {
       "id": "a2-read-05-health-advice-q1",
-      "promptSq": "Çfarë kuptimi ka fjala \"health\" në tekst?",
+      "promptSq": "Ku duhet mbajtur ekrani i kompjuterit për qëndrim të saktë?",
       "options": [
-        "shëndet",
-        "gjirafë",
-        "planet",
-        "helikopter"
+        "Mbi nivelin e kokës",
+        "Në nivelin e syve",
+        "Sa më poshtë mbi tavolinë",
+        "Anash karriges"
       ],
-      "correctIndex": 0,
-      "explanationSq": "\"health\" do të thotë \"shëndet\"."
+      "correctIndex": 1,
+      "explanationSq": "Paragrafi i dytë thotë: \"keep your screen at eye level\"."
     },
     {
       "id": "a2-read-05-health-advice-q2",
-      "promptSq": "Cila fjali shfaqet në paragrafin e parë?",
+      "promptSq": "Çfarë e parandalon lodhjen e pasdites më mirë sesa kafeja e katërt?",
       "options": [
-        "We flew to Mars.",
-        "Good sleep protects your health.",
-        "Winter lasted ten years.",
-        "Nobody opened the book."
+        "Pirja e rregullt e ujit",
+        "Pijet me sheqer",
+        "Dremitja dyoreshe",
+        "Shkëputja e dritave"
       ],
-      "correctIndex": 1,
-      "explanationSq": "Paragrafi i parë përmban: \"Good sleep protects your health.\"."
+      "correctIndex": 0,
+      "explanationSq": "Paragrafi i dytë thotë: \"Drinking water regularly also prevents afternoon tiredness better than a fourth cup of coffee.\""
     },
     {
       "id": "a2-read-05-health-advice-q3",
-      "promptSq": "Cila është tema kryesore e këtij leximi?",
+      "promptSq": "Çfarë sugjerohet të marrësh me vete në vend të ëmbëlsirave me sheqer?",
       "options": [
-        "Astronomia",
-        "Arkitektura antike",
-        "Shëndeti dhe këshillat",
-        "Biologjia detare"
+        "Sanduiçe të gatshme",
+        "Fruta të freskëta dhe arra",
+        "Patatina të kripura",
+        "Çaj të ftohtë në kanaçe"
       ],
-      "correctIndex": 2,
-      "explanationSq": "Teksti praktikon situata rreth temës \"Shëndeti dhe këshillat\"."
+      "correctIndex": 1,
+      "explanationSq": "Paragrafi i tretë thotë: \"Packing fresh fruit and nuts instead of sugary snacks\"."
     }
   ]
 }

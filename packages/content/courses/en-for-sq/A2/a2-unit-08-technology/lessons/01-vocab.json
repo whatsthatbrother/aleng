@@ -160,16 +160,16 @@
     },
     {
       "id": "v-a2-u08-technology-screen",
-      "lemma": "screen",
+      "lemma": "router",
       "pos": "noun",
-      "ipaUs": "/screen/",
-      "ipaUk": "/screen/",
+      "ipaUs": "/router/",
+      "ipaUk": "/router/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "ekran",
-          "exampleEn": "Lower the screen brightness at night.",
-          "exampleSq": "Ul ndriçimin e ekranit natën.",
+          "meaningSq": "pajisje shpërndarjeje Wi-Fi",
+          "exampleEn": "Place the router in a central room.",
+          "exampleSq": "Vendose pajisjen e Wi-Fi në dhomë qendrore.",
           "collocations": []
         }
       ]
@@ -224,32 +224,32 @@
     },
     {
       "id": "v-a2-u08-technology-battery",
-      "lemma": "battery",
+      "lemma": "cable",
       "pos": "noun",
-      "ipaUs": "/battery/",
-      "ipaUk": "/battery/",
+      "ipaUs": "/cable/",
+      "ipaUk": "/cable/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "bateri",
-          "exampleEn": "My battery is at ten percent.",
-          "exampleSq": "Bateria ime është në dhjetë për qind.",
+          "meaningSq": "kabllo",
+          "exampleEn": "This braided cable lasts much longer.",
+          "exampleSq": "Ky kabllo i thurur zgjat shumë më tepër.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u08-technology-password",
-      "lemma": "password",
+      "lemma": "headset",
       "pos": "noun",
-      "ipaUs": "/password/",
-      "ipaUk": "/password/",
+      "ipaUs": "/headset/",
+      "ipaUk": "/headset/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "fjalëkalim",
-          "exampleEn": "Use a strong, unique password.",
-          "exampleSq": "Përdor një fjalëkalim të fortë dhe unik.",
+          "meaningSq": "kufje me mikrofon",
+          "exampleEn": "Wear a clear headset for online calls.",
+          "exampleSq": "Mbaj kufje me mikrofon për thirrjet online.",
           "collocations": []
         }
       ]
@@ -437,12 +437,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjalë përdoret kur shton një dokument ose foto në email?",
       "options": [
-        "attach",
         "signal",
         "battery",
+        "attach",
         "screen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [],
       "explanationSq": "'Attach' = bashkëngjit ('attach a file')."
     },
@@ -483,10 +483,10 @@
       "options": [
         "Fshini fjalëkalimin tuaj tani.",
         "Nuk ka valë telefoni këtu.",
-        "Ju lutem përditësojeni aplikacionin për ta zgjidhur problemin.",
-        "Bleva një recetë të re."
+        "Bleva një recetë të re.",
+        "Ju lutem përditësojeni aplikacionin për ta zgjidhur problemin."
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'Update the app' = përditëso aplikacionin."
     },
@@ -564,15 +564,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"password\" në kontekstin e mësimit?",
       "options": [
-        "pajisje",
-        "fjalëkalim",
-        "ekran",
-        "tastierë"
+        "profil",
+        "skedar",
+        "hapësirë ruajtjeje",
+        "fjalëkalim"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"password\" në shqip do të thotë \"fjalëkalim\". Shembull: \"Never share your bank password with anyone.\""
     },
     {
@@ -581,12 +579,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "download",
       "options": [
-        "device",
-        "screen",
-        "keyboard",
-        "download"
+        "download",
+        "charger",
+        "headset",
+        "notification"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -628,8 +626,7 @@
       ],
       "hintSq": "Përdor fjalën \"update\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"If you update the app, it will work faster.\"."
     },
@@ -638,15 +635,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"battery\" në kontekstin e mësimit?",
       "options": [
-        "pajisje",
-        "ekran",
         "bateri",
-        "tastierë"
+        "kamerë kompjuteri",
+        "instaloj",
+        "hapësirë ruajtjeje"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"battery\" në shqip do të thotë \"bateri\". Shembull: \"My phone battery is almost empty.\""
     }
   ],

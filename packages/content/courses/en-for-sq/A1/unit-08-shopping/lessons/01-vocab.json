@@ -123,16 +123,16 @@
     },
     {
       "id": "v-a1-u08-shopping-shop",
-      "lemma": "shop",
+      "lemma": "fitting room",
       "pos": "noun",
-      "ipaUs": "/shop/",
-      "ipaUk": "/shop/",
+      "ipaUs": "/fitting-room/",
+      "ipaUk": "/fitting-room/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "dyqan",
-          "exampleEn": "This clothes shop opens at nine.",
-          "exampleSq": "Ky dyqan rrobash hapet në nëntë.",
+          "meaningSq": "kabinë prove",
+          "exampleEn": "The fitting room is on your left.",
+          "exampleSq": "Kabina e provës është në të majtë.",
           "collocations": []
         }
       ]
@@ -171,16 +171,16 @@
     },
     {
       "id": "v-a1-u08-shopping-price",
-      "lemma": "price",
+      "lemma": "barcode",
       "pos": "noun",
-      "ipaUs": "/price/",
-      "ipaUk": "/price/",
+      "ipaUs": "/barcode/",
+      "ipaUk": "/barcode/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "çmim",
-          "exampleEn": "What is the price of this jacket?",
-          "exampleSq": "Sa është çmimi i kësaj xhakete?",
+          "meaningSq": "barkod",
+          "exampleEn": "Scan the barcode at the register.",
+          "exampleSq": "Skano barkodin te arka.",
           "collocations": []
         }
       ]
@@ -219,16 +219,16 @@
     },
     {
       "id": "v-a1-u08-shopping-cash",
-      "lemma": "cash",
+      "lemma": "bargain",
       "pos": "noun",
-      "ipaUs": "/cash/",
-      "ipaUk": "/cash/",
+      "ipaUs": "/bargain/",
+      "ipaUk": "/bargain/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "para në dorë",
-          "exampleEn": "Do you prefer cash or card?",
-          "exampleSq": "Preferoni para në dorë apo kartë?",
+          "meaningSq": "blerje me leverdi",
+          "exampleEn": "This winter scarf was a real bargain.",
+          "exampleSq": "Ky shall dimri ishte blerje me leverdi.",
           "collocations": []
         }
       ]
@@ -283,16 +283,16 @@
     },
     {
       "id": "v-a1-u08-shopping-size",
-      "lemma": "size",
+      "lemma": "aisleway",
       "pos": "noun",
-      "ipaUs": "/size/",
-      "ipaUk": "/size/",
+      "ipaUs": "/aisleway/",
+      "ipaUk": "/aisleway/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "masë (rrobash/këpucësh)",
-          "exampleEn": "What size do you wear?",
-          "exampleSq": "Çfarë mase mbani?",
+          "meaningSq": "korridor raftesh",
+          "exampleEn": "Olive oil is in the third aisleway.",
+          "exampleSq": "Vaji i ullirit është në korridorin e tretë.",
           "collocations": []
         }
       ]
@@ -347,16 +347,16 @@
     },
     {
       "id": "v-a1-u08-shopping-shirt",
-      "lemma": "shirt",
+      "lemma": "basket",
       "pos": "noun",
-      "ipaUs": "/shirt/",
-      "ipaUk": "/shirt/",
+      "ipaUs": "/basket/",
+      "ipaUk": "/basket/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "këmishë",
-          "exampleEn": "That white shirt looks neat.",
-          "exampleSq": "Ajo këmishë e bardhë duket e rregullt.",
+          "meaningSq": "shportë pazari",
+          "exampleEn": "Grab a basket near the entrance.",
+          "exampleSq": "Merr një shportë pranë hyrjes.",
           "collocations": []
         }
       ]
@@ -446,12 +446,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "Can I pay by card or cash?",
       "options": [
+        "A mund të paguaj me kartë apo kesh?",
         "Sa kushton kjo këmishë?",
         "A keni madhësi tjetër?",
-        "Është shumë e shtrenjtë.",
-        "A mund të paguaj me kartë apo kesh?"
+        "Është shumë e shtrenjtë."
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanationSq": "'Pay by card' = paguaj me kartë; 'cash' = para në dorë.",
       "errorTags": []
     },
@@ -546,15 +546,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"price\" në kontekstin e mësimit?",
       "options": [
-        "dyqan",
-        "treg",
-        "qendër tregtare",
-        "çmim"
+        "shpenzoj",
+        "çmim",
+        "madhësi / numër",
+        "shitje me ulje"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"price\" në shqip do të thotë \"çmim\". Shembull: \"What is the price of this jacket?\""
     },
     {
@@ -563,12 +561,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "cheap",
       "options": [
+        "sweater",
         "cheap",
-        "shop",
-        "market",
-        "mall"
+        "buy",
+        "return"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -607,8 +605,7 @@
       ],
       "hintSq": "Përdor fjalën \"size\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Do you have this in a medium size?\"."
     },
@@ -617,15 +614,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"shirt\" në kontekstin e mësimit?",
       "options": [
+        "shitje me ulje",
+        "kupon / faturë pagese",
         "këmishë",
-        "dyqan",
-        "treg",
-        "qendër tregtare"
+        "korridor raftesh"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"shirt\" në shqip do të thotë \"këmishë\". Shembull: \"I like that blue shirt.\""
     }
   ],

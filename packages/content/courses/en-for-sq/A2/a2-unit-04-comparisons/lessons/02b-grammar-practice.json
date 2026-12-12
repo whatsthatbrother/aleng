@@ -114,15 +114,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"value\" në kontekstin e mësimit?",
       "options": [
-        "krahasim",
-        "zgjedhje",
         "vlerë",
-        "opsion / mundësi"
+        "rekomandoj",
+        "më i ngushtë",
+        "më i lirë (nga 'cheap')"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"value\" në shqip do të thotë \"vlerë\". Shembull: \"This jacket offers great value.\""
     },
     {
@@ -131,12 +129,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "speed",
       "options": [
+        "efficient",
         "speed",
-        "comparison",
-        "choice",
-        "option"
+        "alternative",
+        "value"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -175,10 +173,7 @@
         "Online booking adds convenience"
       ],
       "hintSq": "Përdor fjalën \"convenience\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Online booking adds convenience.\"."
     },
     {
@@ -186,15 +181,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"better\" në kontekstin e mësimit?",
       "options": [
-        "krahasim",
-        "zgjedhje",
-        "opsion / mundësi",
-        "më i mirë"
+        "cilësi",
+        "më i mirë",
+        "ngjashmëri",
+        "vlerë"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"better\" në shqip do të thotë \"më i mirë\". Shembull: \"Morning light is better for photos.\""
     },
     {
@@ -203,12 +196,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "best",
       "options": [
-        "comparison",
+        "farther",
+        "faster",
         "best",
-        "choice",
-        "option"
+        "equal"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -247,8 +240,7 @@
       ],
       "hintSq": "Përdor fjalën \"worst\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Monday morning was the worst hour.\"."
     },
@@ -257,15 +249,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"farther\" në kontekstin e mësimit?",
       "options": [
+        "më i keqi",
+        "më i shpejtë",
         "më larg",
-        "krahasim",
-        "zgjedhje",
-        "opsion / mundësi"
+        "më i rehatshëm"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"farther\" në shqip do të thotë \"më larg\". Shembull: \"The airport is farther than the station.\""
     },
     {
@@ -274,12 +264,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "cheaper",
       "options": [
-        "comparison",
-        "choice",
-        "cheaper",
-        "option"
+        "practical",
+        "whereas",
+        "difference",
+        "cheaper"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -320,8 +310,7 @@
       ],
       "hintSq": "Përdor fjalën \"quieter\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"This library is quieter than the café.\"."
     }

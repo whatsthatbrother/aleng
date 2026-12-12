@@ -1,52 +1,66 @@
 {
   "id": "a1-speak-02-family",
   "cefr": "A1",
-  "titleSq": "Bisedë: Familja dhe njerëzit",
-  "settingSq": "Praktiko një bisedë reale mbi \"Familja dhe njerëzit\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Të flasësh për familjen tënde",
+  "settingSq": "Një kolege e re të pyet për familjen tënde gjatë pushimit të drekës.",
+  "aiPersonaName": "Claire",
+  "aiPersonaRoleSq": "Kolegia e zyrës",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Familja dhe njerëzit\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Trego sa persona ka familja jote",
+    "Përshkruaj vëllanë, motrën ose prindërit",
+    "Përmend një aktivitet që bëni bashkë në fundjavë"
   ],
   "targetPhrases": [
-    "Their son is seven years old.",
-    "My daughter loves reading."
+    "There are four people in my family.",
+    "I have one sister and one brother.",
+    "We visit our grandparents on Sunday."
   ],
   "turns": [
     {
       "id": "a1-speak-02-family-t1",
-      "aiTextEn": "Hi! Let's talk about family. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"son\"",
-      "hintEn": "Their son is seven years old.",
+      "aiTextEn": "Do you have a big family or a small family?",
+      "aiTranslationSq": "A ke familje të madhe apo të vogël?",
+      "goalSq": "Trego madhësinë e familjes sate",
+      "hintEn": "I have a small family of four people.",
       "acceptedKeywords": [
-        "son"
+        "family",
+        "parents",
+        "four",
+        "big",
+        "small"
       ],
-      "sampleReplyEn": "Their son is seven years old."
+      "sampleReplyEn": "I have a small family: my parents, my sister, and me."
     },
     {
       "id": "a1-speak-02-family-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"daughter\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"daughter\"?",
-      "goalSq": "Përdor \"daughter\" në fjali",
-      "hintEn": "My daughter loves reading.",
+      "aiTextEn": "That is lovely! Do you have any brothers or sisters?",
+      "aiTranslationSq": "Sa bukur! A ke vëllezër apo motra?",
+      "goalSq": "Flit për vëllanë ose motrën tënde",
+      "hintEn": "Yes, I have one older sister.",
       "acceptedKeywords": [
-        "daughter"
+        "sister",
+        "brother",
+        "only",
+        "older",
+        "younger"
       ],
-      "sampleReplyEn": "My daughter loves reading."
+      "sampleReplyEn": "Yes, I have one older sister. She is twenty-six."
     },
     {
       "id": "a1-speak-02-family-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"husband\"",
-      "hintEn": "Her husband works in IT.",
+      "aiTextEn": "Do you see your grandparents often?",
+      "aiTranslationSq": "A i takon shpesh gjyshërit e tu?",
+      "goalSq": "Trego kur i takon gjyshërit",
+      "hintEn": "Yes, we have lunch with my grandmother every Sunday.",
       "acceptedKeywords": [
-        "husband"
+        "grandmother",
+        "grandfather",
+        "grandparents",
+        "sunday",
+        "weekend"
       ],
-      "sampleReplyEn": "Her husband works in IT."
+      "sampleReplyEn": "Yes, we visit my grandmother and grandfather every Sunday."
     }
   ]
 }

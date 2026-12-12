@@ -11,217 +11,244 @@
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"watch\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Caktimi i një takimi te dentisti»: Për cilën ditë të javës kërkon Dritani takim?",
       "options": [
-        "minutë",
-        "sekondë",
-        "gjysmë",
-        "orë dore"
+        "Për të martën",
+        "Për të mërkurën",
+        "Për të premten",
+        "Për të enjten"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"watch\" në shqip do të thotë \"orë dore\". Shembull: \"My watch shows ten o'clock.\""
+      "errorTags": [],
+      "explanationSq": "Ai thotë: \"for this Thursday morning\"."
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "Tuesday",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Caktimi i një takimi te dentisti»: Në cilën orë caktohet përfundimisht vizita?",
       "options": [
-        "minute",
-        "second",
-        "Tuesday",
-        "half"
+        "Në 11:15",
+        "Në 09:30",
+        "Në 10:15",
+        "Në 12:30"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"Tuesday\" (e martë)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Recepsionistja konfirmon: \"Yes, eleven fifteen is free.\""
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"E mërkura është mesi i javës.\"",
-      "tokens": [
-        "Wednesday",
-        "is",
-        "the",
-        "middle",
-        "of",
-        "the",
-        "week",
-        "are",
-        "to",
-        "a"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Caktimi i një takimi te dentisti»: Cila është data e takimit?",
+      "options": [
+        "10 tetor",
+        "12 tetor",
+        "15 tetor",
+        "20 tetor"
       ],
-      "acceptedEn": [
-        "Wednesday is the middle of the week.",
-        "Wednesday is the middle of the week"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Wednesday is the middle of the week.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Recepsionistja thotë: \"on Thursday, October twelfth\"."
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Më telefono të enjten në mëngjes.\"",
-      "acceptedEn": [
-        "Call me on Thursday morning.",
-        "Call me on Thursday morning"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Caktimi i një takimi te dentisti», Receptionist thotë: \"Let me check our schedule. We have an opening on Thursday, October twelfth, at nine thirty.\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Mirëdita, Klinika Bright Smile. Si mund t'ju ndihmoj sot?",
+        "Përshëndetje! Do të doja të rezervoja një kontroll për këtë të enjte në mëngjes, ju lutem.",
+        "Më lejoni të kontrolloj orarin tonë. Kemi një orar të lirë të enjten, dymbëdhjetë tetor, në nëntë e gjysmë.",
+        "Nëntë e gjysmë është pak herët për mua. A keni gjë në njëmbëdhjetë e një çerek?"
       ],
-      "hintSq": "Përdor fjalën \"Thursday\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Call me on Thursday morning.\"."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Replika \"Let me check our schedule. We have an opening on Thursday, October twelfth, at nine thirty.\" në shqip do të thotë: \"Më lejoni të kontrolloj orarin tonë. Kemi një orar të lirë të enjten, dymbëdhjetë tetor, në nëntë e gjysmë.\"."
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"Friday\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Caktimi i një takimi te dentisti» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Good afternoon, Bright Smile Clinic. How can I help you today?",
       "options": [
-        "e premte",
-        "minutë",
-        "sekondë",
-        "gjysmë"
+        "Good afternoon, Bright Smile Clinic. How can I help you today?",
+        "Hello! I would like to book a checkup for this Thursday morning, please.",
+        "Let me check our schedule. We have an opening on Thursday, October twelfth, at nine thirty.",
+        "Nine thirty is a bit early for me. Do you have anything at a quarter past eleven?"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"Friday\" në shqip do të thotë \"e premte\". Shembull: \"Friday is my favorite workday.\""
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Good afternoon, Bright Smile Clinic. How can I help you today?\" (Mirëdita, Klinika Bright Smile. Si mund t'ju ndihmoj sot?)."
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "Saturday",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Caktimi i një takimi te dentisti» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Sure, it is zero six nine, four two zero, eight one five. Thank you very much!",
       "options": [
-        "minute",
-        "second",
-        "half",
-        "Saturday"
+        "Yes, eleven fifteen is free. Can I take your phone number, please?",
+        "Sure, it is zero six nine, four two zero, eight one five. Thank you very much!",
+        "Nine thirty is a bit early for me. Do you have anything at a quarter past eleven?",
+        "Thank you for your help, see you next week!"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"Saturday\" (e shtunë)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Sure, it is zero six nine, four two zero, eight one five. Thank you very much!\" (Patjetër, është zero gjashtë nëntë, katër dy zero, tetë një pesë. Faleminderit shumë!)."
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Dyqanet mbyllen herët të dielën.\"",
-      "tokens": [
-        "Shops",
-        "close",
-        "early",
-        "on",
-        "Sunday",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Dritan («Caktimi i një takimi te dentisti»): \"Përshëndetje! Do të doja të rezervoja një kontroll për këtë të enjte në mëngjes, ju lutem.\"",
+      "sentenceWithBlank": "Hello! I would like to book a ___ for this Thursday morning, please.",
+      "accepted": [
+        "checkup"
       ],
-      "acceptedEn": [
-        "Shops close early on Sunday.",
-        "Shops close early on Sunday"
+      "options": [
+        "checkup",
+        "week",
+        "Monday",
+        "minute"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Shops close early on Sunday.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"checkup\": \"Hello! I would like to book a checkup for this Thursday morning, please.\"."
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Janari është shpesh i ftohtë.\"",
-      "acceptedEn": [
-        "January is often cold.",
-        "January is often cold"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Caktimi i një takimi te dentisti»: \"Nëntë e gjysmë është pak herët për mua. A keni gjë në njëmbëdhjetë e një çerek?\"",
+      "sentenceWithBlank": "Nine thirty is a bit early for me. Do you have anything at a ___ past eleven?",
+      "accepted": [
+        "quarter"
       ],
-      "hintSq": "Përdor fjalën \"January\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "quarter",
+        "noon",
+        "fortnight",
+        "month"
       ],
-      "explanationSq": "Në anglisht thuhet: \"January is often cold.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Nine thirty is a bit early for me. Do you have anything at a quarter past eleven?\"."
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"February\" në kontekstin e mësimit?",
-      "options": [
-        "minutë",
-        "shkurt",
-        "sekondë",
-        "gjysmë"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Caktimi i një takimi te dentisti»: \"Më lejoni të kontrolloj orarin tonë.\"",
+      "tokens": [
+        "does",
+        "our",
+        "check",
+        "was",
+        "me",
+        "schedule",
+        "from",
+        "Let"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "Let me check our schedule.",
+        "Let me check our schedule"
       ],
-      "explanationSq": "\"February\" në shqip do të thotë \"shkurt\". Shembull: \"February has twenty-eight days.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"Let me check our schedule.\"."
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "March",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Caktimi i një takimi te dentisti», Receptionist thotë: \"Yes, eleven fifteen is free. Can I take your phone number, please?\". Si i përgjigjet Dritan?",
       "options": [
-        "March",
-        "minute",
-        "second",
-        "half"
+        "Good afternoon, Bright Smile Clinic. How can I help you today?",
+        "Hello! I would like to book a checkup for this Thursday morning, please.",
+        "I am afraid I left my notebook on the bus.",
+        "Sure, it is zero six nine, four two zero, eight one five. Thank you very much!"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"March\" (mars)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Dritan i përgjigjet natyrshëm: \"Sure, it is zero six nine, four two zero, eight one five. Thank you very much!\"."
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Bie shpesh shi në prill.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Caktimi i një takimi te dentisti»: \"Mirëdita, Klinika Bright Smile.\"",
       "tokens": [
-        "It",
-        "rains",
-        "often",
-        "in",
-        "April",
-        "is",
-        "are",
-        "to"
+        "Bright",
+        "Smile",
+        "afternoon",
+        "Clinic",
+        "Good"
       ],
       "acceptedEn": [
-        "It rains often in April.",
-        "It rains often in April"
+        "Good afternoon, Bright Smile Clinic.",
+        "Good afternoon Bright Smile Clinic"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"It rains often in April.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"Good afternoon, Bright Smile Clinic.\"."
     },
     {
       "id": "a1-u03-numbers-time-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Mbërrite dhjetë minuta herët.\"",
-      "acceptedEn": [
-        "You arrived ten minutes early.",
-        "You arrived ten minutes early"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Caktimi i një takimi te dentisti» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u03-numbers-time-l03b-dialog-ex12-p1",
+          "en": "Good afternoon, Bright Smile Clinic. How can I help you today?",
+          "sq": "Mirëdita, Klinika Bright Smile. Si mund t'ju ndihmoj sot?"
+        },
+        {
+          "id": "a1-u03-numbers-time-l03b-dialog-ex12-p2",
+          "en": "Hello! I would like to book a checkup for this Thursday morning, please.",
+          "sq": "Përshëndetje! Do të doja të rezervoja një kontroll për këtë të enjte në mëngjes, ju lutem."
+        },
+        {
+          "id": "a1-u03-numbers-time-l03b-dialog-ex12-p3",
+          "en": "Let me check our schedule. We have an opening on Thursday, October twelfth, at nine thirty.",
+          "sq": "Më lejoni të kontrolloj orarin tonë. Kemi një orar të lirë të enjten, dymbëdhjetë tetor, në nëntë e gjysmë."
+        },
+        {
+          "id": "a1-u03-numbers-time-l03b-dialog-ex12-p4",
+          "en": "Sure, it is zero six nine, four two zero, eight one five. Thank you very much!",
+          "sq": "Patjetër, është zero gjashtë nëntë, katër dy zero, tetë një pesë. Faleminderit shumë!"
+        }
       ],
-      "hintSq": "Përdor fjalën \"early\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"You arrived ten minutes early.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Caktimi i një takimi te dentisti»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Caktimi i një takimi te dentisti",
+      "en": "Booking a Dentist Appointment",
+      "noteSq": "Dritani telefonon klinikën dentare për të caktuar orën dhe datën e vizitës."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Receptionist: Good afternoon, Bright Smile Clinic. How can I help you today?",
+          "sq": "Receptionist: Mirëdita, Klinika Bright Smile. Si mund t'ju ndihmoj sot?"
+        },
+        {
+          "en": "Dritan: Hello! I would like to book a checkup for this Thursday morning, please.",
+          "sq": "Dritan: Përshëndetje! Do të doja të rezervoja një kontroll për këtë të enjte në mëngjes, ju lutem."
+        },
+        {
+          "en": "Receptionist: Let me check our schedule. We have an opening on Thursday, October twelfth, at nine thirty.",
+          "sq": "Receptionist: Më lejoni të kontrolloj orarin tonë. Kemi një orar të lirë të enjten, dymbëdhjetë tetor, në nëntë e gjysmë."
+        },
+        {
+          "en": "Dritan: Nine thirty is a bit early for me. Do you have anything at a quarter past eleven?",
+          "sq": "Dritan: Nëntë e gjysmë është pak herët për mua. A keni gjë në njëmbëdhjetë e një çerek?"
+        },
+        {
+          "en": "Receptionist: Yes, eleven fifteen is free. Can I take your phone number, please?",
+          "sq": "Receptionist: Po, njëmbëdhjetë e pesëmbëdhjetë është e lirë. A mund të marr numrin tuaj të telefonit, ju lutem?"
+        },
+        {
+          "en": "Dritan: Sure, it is zero six nine, four two zero, eight one five. Thank you very much!",
+          "sq": "Dritan: Patjetër, është zero gjashtë nëntë, katër dy zero, tetë një pesë. Faleminderit shumë!"
+        }
+      ]
     }
   ]
 }

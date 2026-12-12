@@ -70,11 +70,11 @@
       "audioTextEn": "Let's meet at five.",
       "options": [
         "Jam në kohë.",
+        "Takohemi në orën pesë.",
         "Sa është ora?",
-        "Shihemi nesër.",
-        "Takohemi në orën pesë."
+        "Shihemi nesër."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "'Let's meet at five' = Takohemi në orën 5.",
       "errorTags": [
         "ALB_PREPOSITION"
@@ -148,16 +148,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "What time is it?",
       "options": [
+        "decade",
+        "midnight",
         "Sa është ora?",
-        "përshëndetje / tungjatjeta",
-        "Sa vjeç je?",
-        "Ku është banjoja?"
+        "clock"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "\"What time is it?\" do të thotë \"Sa është ora?\". Pyetja më e thjeshtë dhe e përdorshme kudo.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u03-l03-phrases-ex07",
@@ -184,15 +182,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"calendar\" në kontekstin e mësimit?",
       "options": [
-        "minutë",
+        "javë",
         "kalendar",
-        "sekondë",
-        "gjysmë"
+        "dekadë (dhjetë vjet)",
+        "orë dore"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"calendar\" në shqip do të thotë \"kalendar\". Shembull: \"Check the date on the calendar.\""
     },
     {
@@ -201,12 +197,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "schedule",
       "options": [
-        "minute",
-        "schedule",
         "second",
-        "half"
+        "half",
+        "month",
+        "schedule"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -246,8 +242,7 @@
       ],
       "hintSq": "Përdor fjalën \"clock\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The clock on the wall is fast.\"."
     },
@@ -256,15 +251,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"watch\" në kontekstin e mësimit?",
       "options": [
-        "minutë",
-        "sekondë",
+        "orar",
+        "orë muri",
         "orë dore",
-        "gjysmë"
+        "e shtunë"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"watch\" në shqip do të thotë \"orë dore\". Shembull: \"My watch shows ten o'clock.\""
     }
   ]

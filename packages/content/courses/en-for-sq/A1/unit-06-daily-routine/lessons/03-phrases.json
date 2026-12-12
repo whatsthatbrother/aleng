@@ -55,11 +55,11 @@
       "promptSq": "Si thua 'Duhet të bëhem gati'?",
       "options": [
         "I need to do ready.",
-        "I need to get ready.",
         "I wake up ready.",
-        "I'm exhausted."
+        "I'm exhausted.",
+        "I need to get ready."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Get ready' = bëhem gati.",
       "errorTags": []
     },
@@ -69,12 +69,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "What do you do after work?",
       "options": [
-        "Çfarë bën pas pune?",
         "Ku punon?",
         "Kur zgjohesh?",
-        "A pi kafe?"
+        "A pi kafe?",
+        "Çfarë bën pas pune?"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'After work' = pas pune.",
       "errorTags": []
     },
@@ -150,16 +150,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "I need to get ready.",
       "options": [
-        "Çelësat janë mbi tavolinë.",
         "Duhet të bëhem gati.",
+        "Çelësat janë mbi tavolinë.",
         "Ka dy karrige në dhomë.",
         "A është afër bankës?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "\"I need to get ready.\" do të thotë \"Duhet të bëhem gati.\". Kur përgatitesh në mëngjes për të dalë nga shtëpia.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u06-l03-phrases-ex07",
@@ -187,15 +185,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"break\" në kontekstin e mësimit?",
       "options": [
-        "zgjohem",
-        "ngrihem nga shtrati",
         "pushim i shkurtër",
-        "dush"
+        "marr autobusin",
+        "i lodhur",
+        "furçë dhëmbësh"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"break\" në shqip do të thotë \"pushim i shkurtër\". Shembull: \"Let's take a ten-minute break.\""
     },
     {
@@ -204,12 +200,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "exercise",
       "options": [
-        "wake up",
-        "get up",
+        "rest",
         "exercise",
-        "shower"
+        "prepare",
+        "set off"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -249,7 +245,6 @@
       ],
       "hintSq": "Përdor fjalën \"shop\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"We shop for groceries on Friday.\"."
@@ -259,15 +254,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"prepare\" në kontekstin e mësimit?",
       "options": [
-        "zgjohem",
-        "ngrihem nga shtrati",
-        "dush",
-        "përgatis"
+        "fle",
+        "përgatis",
+        "vishem",
+        "mbërrij"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"prepare\" në shqip do të thotë \"përgatis\". Shembull: \"He prepares lunch for tomorrow.\""
     }
   ]

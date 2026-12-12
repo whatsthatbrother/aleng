@@ -115,15 +115,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"toothache\" në kontekstin e mësimit?",
       "options": [
-        "shëndet",
-        "simptomë",
+        "i lehtë",
+        "siç duhet",
         "dhimbje dhëmbi",
         "temperaturë / ethe"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"toothache\" në shqip do të thotë \"dhimbje dhëmbi\". Shembull: \"See a dentist for a toothache.\""
     },
     {
@@ -132,10 +130,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "sore throat",
       "options": [
-        "health",
-        "symptom",
+        "bandage",
+        "insurance",
         "sore throat",
-        "fever"
+        "diet"
       ],
       "correctIndex": 2,
       "errorTags": [
@@ -177,8 +175,7 @@
       ],
       "hintSq": "Përdor fjalën \"flu\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Rest at home if you have the flu.\"."
     },
@@ -187,15 +184,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"allergy\" në kontekstin e mësimit?",
       "options": [
-        "shëndet",
-        "simptomë",
-        "temperaturë / ethe",
+        "qëndrim i trupit",
+        "kollë",
+        "kokërr ilaçi / tabletë",
         "alergji"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"allergy\" në shqip do të thotë \"alergji\". Shembull: \"Do you have any food allergy?\""
     },
     {
@@ -204,9 +199,9 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "medicine",
       "options": [
-        "health",
-        "symptom",
-        "fever",
+        "hydration",
+        "properly",
+        "plenty of",
         "medicine"
       ],
       "correctIndex": 3,
@@ -247,10 +242,7 @@
         "Take one tablet with water"
       ],
       "hintSq": "Përdor fjalën \"tablet\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Take one tablet with water.\"."
     },
     {
@@ -259,14 +251,12 @@
       "promptSq": "Çfarë do të thotë \"bandage\" në kontekstin e mësimit?",
       "options": [
         "fashë",
-        "shëndet",
-        "simptomë",
-        "temperaturë / ethe"
+        "pomadë / krem mjekësor",
+        "grip",
+        "ndrydhje (kyçi)"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"bandage\" në shqip do të thotë \"fashë\". Shembull: \"Put a clean bandage on the cut.\""
     },
     {
@@ -276,9 +266,9 @@
       "audioTextEn": "clinic",
       "options": [
         "clinic",
-        "health",
-        "symptom",
-        "fever"
+        "cough",
+        "stomachache",
+        "toothache"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -319,8 +309,7 @@
       ],
       "hintSq": "Përdor fjalën \"appointment\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Book an appointment before noon.\"."
     }

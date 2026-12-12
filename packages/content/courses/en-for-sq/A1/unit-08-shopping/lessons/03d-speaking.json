@@ -11,216 +11,239 @@
     {
       "id": "a1-u08-shopping-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"discount\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Blerja e një xhakete në dyqan», Sophie të thotë: \"Hi there! Are you looking for anything special today?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "zbritje",
-        "dyqan",
-        "treg",
-        "qendër tregtare"
+        "Yes, please! Where is the fitting room?",
+        "How much is it? I will take it and pay by card.",
+        "Sorry, I forgot my umbrella on the train yesterday.",
+        "Yes, please. Do you have this shirt in size medium?"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"discount\" në shqip do të thotë \"zbritje\". Shembull: \"There is a twenty percent discount.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Thuaj çfarë rrobe dhe mase po kërkon\", përgjigjja model është: \"Yes, please. Do you have this shirt in size medium?\"."
     },
     {
       "id": "a1-u08-shopping-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "sale",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Blerja e një xhakete në dyqan», Sophie pyet: \"Yes, here is a medium! Would you like to try it on?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "shop",
-        "sale",
-        "market",
-        "mall"
+        "Yes, please! Where is the fitting room?",
+        "Yes, please. Do you have this shirt in size medium?",
+        "How much is it? I will take it and pay by card.",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"sale\" (shitje me ulje)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Pyet ku është kabina e provës\" është: \"Yes, please! Where is the fitting room?\"."
     },
     {
       "id": "a1-u08-shopping-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Preferoni para në dorë apo kartë?\"",
-      "tokens": [
-        "Do",
-        "you",
-        "prefer",
-        "cash",
-        "or",
-        "card",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Blerja e një xhakete në dyqan», Sophie thotë: \"It looks great on you! Would you like to buy it?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Yes, please. Do you have this shirt in size medium?",
+        "How much is it? I will take it and pay by card.",
+        "Yes, please! Where is the fitting room?",
+        "I usually prefer green tea instead of cold lemonade."
       ],
-      "acceptedEn": [
-        "Do you prefer cash or card?",
-        "Do you prefer cash or card"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Do you prefer cash or card?\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"How much is it? I will take it and pay by card.\"."
     },
     {
       "id": "a1-u08-shopping-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Gjithmonë paguaj me kartë.\"",
-      "acceptedEn": [
-        "I always pay by card.",
-        "I always pay by card"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Sophie në «Blerja e një xhakete në dyqan» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Hi there! Are you looking for anything special today?",
+      "options": [
+        "Po, ja një masë M! A dëshironi ta provoni?",
+        "Ju rri shkëlqyeshëm! A dëshironi ta blini?",
+        "A mund të më tregosh sa kushton bileta e trenit?",
+        "Përshëndetje! A po kërkoni diçka të veçantë sot?"
       ],
-      "hintSq": "Përdor fjalën \"card\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I always pay by card.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Sophie tha: \"Hi there! Are you looking for anything special today?\" → \"Përshëndetje! A po kërkoni diçka të veçantë sot?\"."
     },
     {
       "id": "a1-u08-shopping-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"receipt\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Blerja e një xhakete në dyqan» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Do you have this shirt in medium?",
       "options": [
-        "dyqan",
-        "kupon / faturë pagese",
-        "treg",
-        "qendër tregtare"
+        "Do you have this shirt in medium?",
+        "Where is the fitting room, please?",
+        "How much is it? Can I pay by card?",
+        "My cousin bought a yellow bicycle last winter."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
-        "ALB_FALSE_FRIEND"
+        "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "\"receipt\" në shqip do të thotë \"kupon / faturë pagese\". Shembull: \"Keep your receipt for returns.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"Do you have this shirt in medium?\"."
     },
     {
       "id": "a1-u08-shopping-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "bag",
+      "promptSq": "Dëgjo pyetjen e tretë të Sophie në «Blerja e një xhakete në dyqan» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "It looks great on you! Would you like to buy it?",
       "options": [
-        "shop",
-        "market",
-        "bag",
-        "mall"
+        "Hi there! Are you looking for anything special today?",
+        "It looks great on you! Would you like to buy it?",
+        "Yes, here is a medium! Would you like to try it on?",
+        "Do you have this shirt in medium?"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"bag\" (çantë / qese)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"It looks great on you! Would you like to buy it?\" (Ju rri shkëlqyeshëm! A dëshironi ta blini?)."
     },
     {
       "id": "a1-u08-shopping-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Blerja e një xhakete në dyqan» (Thuaj çfarë rrobe dhe mase po kërkon):",
+      "sentenceWithBlank": "Yes, please. Do you have this ___ in size medium?",
+      "accepted": [
+        "shirt"
+      ],
+      "options": [
+        "shirt",
+        "cash",
+        "fitting room",
+        "market"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Yes, please. Do you have this shirt in size medium?\"."
+    },
+    {
+      "id": "a1-u08-shopping-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Blerja e një xhakete në dyqan» (Pyet ku është kabina e provës):",
+      "sentenceWithBlank": "Yes, please! Where is the ___ room?",
+      "accepted": [
+        "fitting"
+      ],
+      "options": [
+        "fitting",
+        "bag",
+        "aisleway",
+        "small"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Yes, please! Where is the fitting room?\"."
+    },
+    {
+      "id": "a1-u08-shopping-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Çfarë mase mbani?\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Blerja e një xhakete në dyqan» (Thuaj çfarë rrobe dhe mase po kërkon):",
       "tokens": [
-        "What",
-        "size",
-        "do",
+        "have",
+        "this",
         "you",
-        "wear",
+        "in",
         "is",
-        "are",
-        "to"
+        "Do",
+        "medium",
+        "shirt",
+        "to",
+        "size",
+        "are"
       ],
       "acceptedEn": [
-        "What size do you wear?",
-        "What size do you wear"
+        "Do you have this shirt in size medium?",
+        "Do you have this shirt in size medium"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"Do you have this shirt in size medium?\"."
+    },
+    {
+      "id": "a1-u08-shopping-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Blerja e një xhakete në dyqan» (Pyet ku është kabina e provës):",
+      "tokens": [
+        "the",
+        "fitting",
+        "room",
+        "Where",
+        "is"
+      ],
+      "acceptedEn": [
+        "Where is the fitting room?",
+        "Where is the fitting room"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"What size do you wear?\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u08-shopping-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"A e keni këtë në masën S?\"",
-      "acceptedEn": [
-        "Do you have this in small?",
-        "Do you have this in small"
-      ],
-      "hintSq": "Përdor fjalën \"small\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Do you have this in small?\"."
-    },
-    {
-      "id": "a1-u08-shopping-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"medium\" në kontekstin e mësimit?",
-      "options": [
-        "dyqan",
-        "treg",
-        "mesatar (M)",
-        "qendër tregtare"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"medium\" në shqip do të thotë \"mesatar (M)\". Shembull: \"Medium fits me best.\""
-    },
-    {
-      "id": "a1-u08-shopping-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "large",
-      "options": [
-        "shop",
-        "market",
-        "mall",
-        "large"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"large\" (i madh (L))."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"Where is the fitting room?\"."
     },
     {
       "id": "a1-u08-shopping-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo këmishë e bardhë duket e rregullt.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Blerja e një xhakete në dyqan» (Pyet për çmimin dhe si mund të paguash):",
       "tokens": [
-        "That",
-        "white",
-        "shirt",
-        "looks",
-        "neat",
+        "much",
+        "it",
+        "for",
         "is",
-        "are",
-        "to"
+        "do",
+        "How",
+        "were"
       ],
       "acceptedEn": [
-        "That white shirt looks neat.",
-        "That white shirt looks neat"
+        "How much is it?",
+        "How much is it"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"That white shirt looks neat.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"How much is it?\"."
     },
     {
       "id": "a1-u08-shopping-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Bleva dy bluza pambuku.\"",
-      "acceptedEn": [
-        "I bought two cotton t-shirts.",
-        "I bought two cotton t-shirts"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Sophie në «Blerja e një xhakete në dyqan» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a1-u08-shopping-l03d-speaking-ex12-p1",
+          "en": "Hi there! Are you looking for anything special today?",
+          "sq": "Thuaj çfarë rrobe dhe mase po kërkon"
+        },
+        {
+          "id": "a1-u08-shopping-l03d-speaking-ex12-p2",
+          "en": "Yes, here is a medium! Would you like to try it on?",
+          "sq": "Pyet ku është kabina e provës"
+        },
+        {
+          "id": "a1-u08-shopping-l03d-speaking-ex12-p3",
+          "en": "It looks great on you! Would you like to buy it?",
+          "sq": "Pyet për çmimin dhe si mund të paguash"
+        }
       ],
-      "hintSq": "Përdor fjalën \"t-shirt\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I bought two cotton t-shirts.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Blerja e një xhakete në dyqan»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Blerja e një xhakete në dyqan",
+      "en": "Do you have this shirt in medium?  •  Where is the fitting room, please?  •  How much is it? Can I pay by card?",
+      "noteSq": "Je në një dyqan rrobash dhe kërkon masën dhe çmimin e një xhakete ose këmishe. Objektivat: Kërko masën e duhur për rrobën; Pyet ku ndodhet kabina e provës; Pyet për çmimin dhe mënyrën e pagesës."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Sophie (Shitësja e dyqanit)",
+      "items": [
+        {
+          "en": "Sophie: \"Hi there! Are you looking for anything special today?\"  →  Ti: \"Yes, please. Do you have this shirt in size medium?\"",
+          "sq": "Përshëndetje! A po kërkoni diçka të veçantë sot? (Objektivi: Thuaj çfarë rrobe dhe mase po kërkon)"
+        },
+        {
+          "en": "Sophie: \"Yes, here is a medium! Would you like to try it on?\"  →  Ti: \"Yes, please! Where is the fitting room?\"",
+          "sq": "Po, ja një masë M! A dëshironi ta provoni? (Objektivi: Pyet ku është kabina e provës)"
+        },
+        {
+          "en": "Sophie: \"It looks great on you! Would you like to buy it?\"  →  Ti: \"How much is it? I will take it and pay by card.\"",
+          "sq": "Ju rri shkëlqyeshëm! A dëshironi ta blini? (Objektivi: Pyet për çmimin dhe si mund të paguash)"
+        }
+      ]
     }
   ]
 }

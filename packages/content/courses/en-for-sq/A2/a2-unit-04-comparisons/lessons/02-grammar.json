@@ -122,12 +122,12 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh krahasimin e saktë:",
       "options": [
+        "Tirana is bigger than Durrës.",
         "Tirana is bigger from Durrës.",
         "Tirana is more big than Durrës.",
-        "Tirana is bigger than Durrës.",
         "Tirana are bigger than Durrës."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_PREPOSITION",
         "ALB_ADJ_POSITION"
@@ -220,11 +220,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "This bag is more cheaper.",
+        "This bag is cheaper.",
         "This bag are cheaper.",
-        "My flight was delayed.",
-        "This bag is cheaper."
+        "My flight was delayed."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "Mos përdor 'more' bashkë me mbaresën '-er'. Forma e saktë: \"This bag is cheaper.\".",
       "errorTags": [
         "ALB_ADJ_POSITION"
@@ -261,15 +261,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"comparison\" në kontekstin e mësimit?",
       "options": [
-        "krahasim",
-        "zgjedhje",
         "opsion / mundësi",
-        "dallim / ndryshim"
+        "dallim / ndryshim",
+        "krahasim",
+        "më i keqi"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"comparison\" në shqip do të thotë \"krahasim\". Shembull: \"Make a fair comparison first.\""
     },
     {
@@ -278,12 +276,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "choice",
       "options": [
-        "comparison",
-        "option",
-        "difference",
-        "choice"
+        "choice",
+        "convenience",
+        "better",
+        "lighter"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -322,8 +320,7 @@
       ],
       "hintSq": "Përdor fjalën \"difference\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"What is the main difference?\"."
     },
@@ -332,15 +329,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"similarity\" në kontekstin e mësimit?",
       "options": [
-        "krahasim",
-        "ngjashmëri",
-        "zgjedhje",
-        "opsion / mundësi"
+        "më i qetë",
+        "më i besueshëm",
+        "i ngjashëm",
+        "ngjashmëri"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"similarity\" në shqip do të thotë \"ngjashmëri\". Shembull: \"There is a clear similarity here.\""
     }
   ]

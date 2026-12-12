@@ -117,14 +117,12 @@
       "promptSq": "Çfarë do të thotë \"book\" në kontekstin e mësimit?",
       "options": [
         "libër",
+        "violinë",
         "hobi",
-        "muzikë",
         "këngë"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"book\" në shqip do të thotë \"libër\". Shembull: \"Always carry a book when traveling.\""
     },
     {
@@ -133,12 +131,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "novel",
       "options": [
-        "hobby",
-        "music",
-        "song",
-        "novel"
+        "camera",
+        "novel",
+        "theater",
+        "stadium"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -178,7 +176,6 @@
       ],
       "hintSq": "Përdor fjalën \"football\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"They play football on Saturdays.\"."
@@ -188,15 +185,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"basketball\" në kontekstin e mësimit?",
       "options": [
-        "hobi",
+        "çiklizëm",
         "basketboll",
-        "muzikë",
-        "këngë"
+        "pikturë",
+        "palosje letre (origami)"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"basketball\" në shqip do të thotë \"basketboll\". Shembull: \"Basketball is popular at school.\""
     },
     {
@@ -205,12 +200,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "tennis",
       "options": [
-        "tennis",
-        "hobby",
+        "creative",
         "music",
-        "song"
+        "tennis",
+        "gym"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -249,8 +244,7 @@
       ],
       "hintSq": "Përdor fjalën \"cycling\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Cycling along the lake is relaxing.\"."
     },
@@ -259,15 +253,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"hiking\" në kontekstin e mësimit?",
       "options": [
-        "hobi",
-        "muzikë",
+        "biletë",
+        "luaj",
         "ecje në natyrë / mal",
-        "këngë"
+        "thurje me shtiza"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"hiking\" në shqip do të thotë \"ecje në natyrë / mal\". Shembull: \"We go hiking in Theth.\""
     },
     {
@@ -276,12 +268,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "running",
       "options": [
-        "hobby",
-        "running",
-        "music",
-        "song"
+        "game",
+        "dancing",
+        "gardening",
+        "running"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -319,10 +311,7 @@
         "Board games bring friends together"
       ],
       "hintSq": "Përdor fjalën \"game\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Board games bring friends together.\"."
     }
   ]

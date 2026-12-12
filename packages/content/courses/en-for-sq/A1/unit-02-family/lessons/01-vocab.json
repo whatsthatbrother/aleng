@@ -446,12 +446,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
       "audioTextEn": "My parents live in Kosovo.",
       "options": [
-        "Prindërit e mi jetojnë në Kosovë.",
         "Motra ime jeton në Kosovë.",
         "Vëllezërit e mi janë studentë.",
-        "Familja ime është e vogël."
+        "Familja ime është e vogël.",
+        "Prindërit e mi jetojnë në Kosovë."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Parents' do të thotë prindërit (nëna dhe babai bashkë).",
       "errorTags": []
     },
@@ -546,15 +546,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"mother\" në kontekstin e mësimit?",
       "options": [
-        "bir / djalë",
-        "nënë / mami",
-        "bijë / vajzë",
-        "bashkëshort / burrë"
+        "i ri (në moshë)",
+        "i martuar",
+        "gjithmonë",
+        "nënë / mami"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"mother\" në shqip do të thotë \"nënë / mami\". Shembull: \"My mother lives in Tirana.\""
     },
     {
@@ -563,12 +561,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "father",
       "options": [
-        "son",
         "father",
-        "daughter",
-        "husband"
+        "grandmother",
+        "baby",
+        "wedding"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -606,10 +604,7 @@
         "Her sister is twenty years old"
       ],
       "hintSq": "Përdor fjalën \"sister\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Her sister is twenty years old.\"."
     },
     {
@@ -617,12 +612,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"parents\" në kontekstin e mësimit?",
       "options": [
-        "bir / djalë",
-        "bijë / vajzë",
         "prindërit",
-        "bashkëshort / burrë"
+        "vëlla ose motër",
+        "shpesh",
+        "foto"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],

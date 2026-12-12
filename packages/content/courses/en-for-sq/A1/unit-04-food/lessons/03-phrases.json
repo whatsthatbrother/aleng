@@ -55,11 +55,11 @@
       "promptSq": "Baristi të pyet 'For here or to go?'. Çfarë po pyet?",
       "options": [
         "A e do kafen me sheqer?",
+        "A do ta pish këtu apo ta marrësh me vete?",
         "Sa kushton?",
-        "A të pëlqeu?",
-        "A do ta pish këtu apo ta marrësh me vete?"
+        "A të pëlqeu?"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "'For here' = për ta pirë këtu; 'to go' = me vete.",
       "errorTags": []
     },
@@ -69,12 +69,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "Everything was delicious!",
       "options": [
-        "Gjithçka ishte e shijshme!",
         "Llogarinë, ju lutem.",
+        "Gjithçka ishte e shijshme!",
         "Do të doja të porosis.",
         "Pak ujë, ju lutem."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'Delicious' = shumë i shijshëm.",
       "errorTags": []
     },
@@ -150,15 +150,13 @@
       "audioTextEn": "Can I get a coffee to go?",
       "options": [
         "Si është moti sot?",
-        "A mund të marr një kafe me vete?",
         "Është shumë ftohtë në dimër.",
+        "A mund të marr një kafe me vete?",
         "Bibliotekë (ku lexon e huazon libra)"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "\"Can I get a coffee to go?\" do të thotë \"A mund të marr një kafe me vete?\". 'To go' (SHBA) ose 'takeaway' (UK) përdoret kur e merr kafen me vete.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u04-l03-phrases-ex07",
@@ -187,15 +185,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"fish\" në kontekstin e mësimit?",
       "options": [
+        "i etur",
+        "lista e ushqimeve",
         "peshk",
-        "bukë",
-        "djathë",
-        "vezë"
+        "sheqer"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"fish\" në shqip do të thotë \"peshk\". Shembull: \"We eat fresh fish near the sea.\""
     },
     {
@@ -204,12 +200,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "meat",
       "options": [
-        "bread",
-        "cheese",
-        "meat",
-        "egg"
+        "sugar",
+        "chicken",
+        "honey",
+        "meat"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -248,10 +244,7 @@
         "Children love pasta with tomato sauce"
       ],
       "hintSq": "Përdor fjalën \"pasta\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Children love pasta with tomato sauce.\"."
     },
     {
@@ -259,15 +252,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"fruit\" në kontekstin e mësimit?",
       "options": [
-        "bukë",
-        "fruta",
-        "djathë",
-        "vezë"
+        "lëng frutash",
+        "supë",
+        "sallatë",
+        "fruta"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"fruit\" në shqip do të thotë \"fruta\". Shembull: \"Eat fresh fruit every day.\""
     }
   ]

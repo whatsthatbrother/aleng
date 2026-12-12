@@ -55,11 +55,11 @@
       "promptSq": "Të ftojnë për kafe por je i zënë. Si refuzon me mirësjellje?",
       "options": [
         "Tell to them no.",
-        "Sorry, I can't make it.",
         "Count me in!",
-        "My luggages are lost."
+        "My luggages are lost.",
+        "Sorry, I can't make it."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'Sorry, I can't make it' do të thotë 'Më fal, nuk ia dal dot të vij'."
     },
@@ -100,10 +100,10 @@
       "options": [
         "Me shumë kënaqësi do të vij.",
         "Nuk mund të vij sonte.",
-        "Për ta prerë shkurt, u kthyem vonë në shtëpi.",
-        "Asnjë problem fare, edhe ne sapo mbërritëm."
+        "Asnjë problem fare, edhe ne sapo mbërritëm.",
+        "Për ta prerë shkurt, u kthyem vonë në shtëpi."
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [],
       "explanationSq": "'No worries at all' qetëson tjetrin kur kërkon falje."
     },
@@ -147,16 +147,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "Would you mind opening the window?",
       "options": [
-        "A do ta kishe problem ta hapje dritaren?",
         "The woman where works here speaks four languages.",
         "Did you went to Tirana?",
-        "My mind went away."
+        "My mind went away.",
+        "A do ta kishe problem ta hapje dritaren?"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "\"Would you mind opening the window?\" do të thotë \"A do ta kishe problem ta hapje dritaren?\". Pas 'Would you mind' vjen folja me '-ing'. Shumë e sjellshme!",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u06-l03-phrases-ex07",
@@ -184,15 +182,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"decline\" në kontekstin e mësimit?",
       "options": [
-        "ftesë",
-        "leje",
         "refuzoj me mirësjellje",
-        "nder / shërbim"
+        "pranoj",
+        "fal",
+        "riplanifikoj"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"decline\" në shqip do të thotë \"refuzoj me mirësjellje\". Shembull: \"Politely decline if you are busy.\""
     },
     {
@@ -201,12 +197,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "refuse",
       "options": [
-        "invitation",
         "refuse",
-        "permission",
-        "favor"
+        "allow",
+        "hostess",
+        "compliment"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -245,8 +241,7 @@
       ],
       "hintSq": "Përdor fjalën \"forgive\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Please forgive the late reply.\"."
     },
@@ -255,15 +250,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"apologize\" në kontekstin e mësimit?",
       "options": [
-        "ftesë",
-        "leje",
-        "nder / shërbim",
-        "kërkoj falje"
+        "joformal / i lirshëm",
+        "kërkoj falje",
+        "asnjë problem",
+        "ia dal të vij"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"apologize\" në shqip do të thotë \"kërkoj falje\". Shembull: \"I apologize for the delay.\""
     }
   ]

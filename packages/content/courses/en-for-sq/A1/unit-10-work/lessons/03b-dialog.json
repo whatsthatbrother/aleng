@@ -11,218 +11,239 @@
     {
       "id": "a1-u10-work-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"developer\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Njohja me një koleg të ri»: Çfarë profesioni ka Sophie?",
       "options": [
-        "punë / vend pune",
-        "zhvillues softueri",
-        "karrierë",
-        "zyrë"
+        "Mjeke",
+        "Mësuese",
+        "Inxhiniere",
+        "Dizajnere"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"developer\" në shqip do të thotë \"zhvillues softueri\". Shembull: \"My cousin is a web developer.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "\"I'm a designer.\""
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "accountant",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Njohja me një koleg të ri»: Kur punon Sophie nga shtëpia?",
       "options": [
-        "job",
-        "career",
-        "office",
-        "accountant"
+        "Të premteve",
+        "Të hënave",
+        "Çdo ditë",
+        "Asnjëherë"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"accountant\" (kontabilist)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"I usually work from home on Fridays.\""
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Paga mujore paguhet në kohë.\"",
-      "tokens": [
-        "The",
-        "monthly",
-        "salary",
-        "is",
-        "paid",
-        "on",
-        "time",
-        "are",
-        "to",
-        "a"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Njohja me një koleg të ri»: Cila ditë pune është sot për Sophie-n?",
+      "options": [
+        "Dita e parë",
+        "Dita e dytë",
+        "Java e dytë",
+        "Muaji i parë"
       ],
-      "acceptedEn": [
-        "The monthly salary is paid on time.",
-        "The monthly salary is paid on time"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The monthly salary is paid on time.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "\"Today is my second day.\""
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kemi takim ekipi në dhjetë.\"",
-      "acceptedEn": [
-        "We have a team meeting at ten.",
-        "We have a team meeting at ten"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Njohja me një koleg të ri», Arben thotë: \"Welcome! What do you do here?\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Tung! Je e re këtu, apo jo? Unë jam Arbeni.",
+        "Gëzohem që u njohëm, Arben! Unë jam Sophie. Sot është dita ime e dytë.",
+        "Mirë se erdhe! Çfarë pune bën këtu?",
+        "Jam dizajnere. Zakonisht punoj nga shtëpia të premteve dhe vij në zyrë nga e hëna në të enjte."
       ],
-      "hintSq": "Përdor fjalën \"meeting\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We have a team meeting at ten.\"."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Replika \"Welcome! What do you do here?\" në shqip do të thotë: \"Mirë se erdhe! Çfarë pune bën këtu?\"."
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"email\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Njohja me një koleg të ri» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Hi there! You're new here, right? I'm Arben.",
       "options": [
-        "punë / vend pune",
-        "karrierë",
-        "email",
-        "zyrë"
+        "Nice to meet you, Arben! I'm Sophie. Today is my second day.",
+        "Welcome! What do you do here?",
+        "Hi there! You're new here, right? I'm Arben.",
+        "I'm a designer. I usually work from home on Fridays, and come to the office Monday to Thursday."
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"email\" në shqip do të thotë \"email\". Shembull: \"Reply to that client email today.\""
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Hi there! You're new here, right? I'm Arben.\" (Tung! Je e re këtu, apo jo? Unë jam Arbeni.)."
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "laptop",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Njohja me një koleg të ri» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Sounds great! Let me know if you need any help.",
       "options": [
-        "laptop",
-        "job",
-        "career",
-        "office"
+        "I'm a designer. I usually work from home on Fridays, and come to the office Monday to Thursday.",
+        "Welcome! What do you do here?",
+        "Thank you for your help, see you next week!",
+        "Sounds great! Let me know if you need any help."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"laptop\" (laptop)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Sounds great! Let me know if you need any help.\" (Duket super! Më thuaj nëse ke nevojë për ndonjë ndihmë.)."
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Printeri i zyrës ka nevojë për letër.\"",
-      "tokens": [
-        "The",
-        "office",
-        "printer",
-        "needs",
-        "paper",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Sophie («Njohja me një koleg të ri»): \"Gëzohem që u njohëm, Arben! Unë jam Sophie. Sot është dita ime e dytë.\"",
+      "sentenceWithBlank": "Nice to meet you, Arben! I'm Sophie. Today is my ___ day.",
+      "accepted": [
+        "second"
       ],
-      "acceptedEn": [
-        "The office printer needs paper.",
-        "The office printer needs paper"
+      "options": [
+        "second",
+        "pharmacist",
+        "career",
+        "tailor"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The office printer needs paper.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"second\": \"Nice to meet you, Arben! I'm Sophie. Today is my second day.\"."
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Mbaje tavolinën e zyrës të organizuar.\"",
-      "acceptedEn": [
-        "Keep your desk organized.",
-        "Keep your desk organized"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Njohja me një koleg të ri»: \"Jam dizajnere. Zakonisht punoj nga shtëpia të premteve dhe vij në zyrë nga e hëna në të enjte.\"",
+      "sentenceWithBlank": "I'm a designer. I usually work from ___ on Fridays, and come to the office Monday to Thursday.",
+      "accepted": [
+        "home"
       ],
-      "hintSq": "Përdor fjalën \"desk\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "home",
+        "architect",
+        "driver",
+        "chef"
       ],
-      "explanationSq": "Në anglisht thuhet: \"Keep your desk organized.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"I'm a designer. I usually work from home on Fridays, and come to the office Monday to Thursday.\"."
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"team\" në kontekstin e mësimit?",
-      "options": [
-        "punë / vend pune",
-        "karrierë",
-        "zyrë",
-        "ekip"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Njohja me një koleg të ri»: \"Çfarë pune bën këtu?\"",
+      "tokens": [
+        "was",
+        "you",
+        "do",
+        "are",
+        "What",
+        "do",
+        "here",
+        "does"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "What do you do here?",
+        "What do you do here"
       ],
-      "explanationSq": "\"team\" në shqip do të thotë \"ekip\". Shembull: \"We work well as a team.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"What do you do here?\"."
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "client",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Njohja me një koleg të ri», Sophie thotë: \"I'm a designer. I usually work from home on Fridays, and come to the office Monday to Thursday.\". Si i përgjigjet Arben?",
       "options": [
-        "job",
-        "client",
-        "career",
-        "office"
+        "Hi there! You're new here, right? I'm Arben.",
+        "Nice to meet you, Arben! I'm Sophie. Today is my second day.",
+        "I am afraid I left my notebook on the bus.",
+        "Sounds great! Let me know if you need any help."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"client\" (klient)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Arben i përgjigjet natyrshëm: \"Sounds great! Let me know if you need any help.\"."
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Projekti ynë i ri fillon në maj.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Njohja me një koleg të ri»: \"Tung! Je e re këtu, apo jo? Unë jam Arbeni.\"",
       "tokens": [
-        "Our",
         "new",
-        "project",
-        "starts",
-        "in",
-        "May",
-        "is",
-        "are",
-        "to"
+        "You're",
+        "right",
+        "here"
       ],
       "acceptedEn": [
-        "Our new project starts in May.",
-        "Our new project starts in May"
+        "You're new here, right?",
+        "You're new here right"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Our new project starts in May.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"You're new here, right?\"."
     },
     {
       "id": "a1-u10-work-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Përfundo fillimisht detyrën urgjente.\"",
-      "acceptedEn": [
-        "Finish the urgent task first.",
-        "Finish the urgent task first"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Njohja me një koleg të ri» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u10-work-l03b-dialog-ex12-p1",
+          "en": "Hi there! You're new here, right? I'm Arben.",
+          "sq": "Tung! Je e re këtu, apo jo? Unë jam Arbeni."
+        },
+        {
+          "id": "a1-u10-work-l03b-dialog-ex12-p2",
+          "en": "Nice to meet you, Arben! I'm Sophie. Today is my second day.",
+          "sq": "Gëzohem që u njohëm, Arben! Unë jam Sophie. Sot është dita ime e dytë."
+        },
+        {
+          "id": "a1-u10-work-l03b-dialog-ex12-p3",
+          "en": "Welcome! What do you do here?",
+          "sq": "Mirë se erdhe! Çfarë pune bën këtu?"
+        },
+        {
+          "id": "a1-u10-work-l03b-dialog-ex12-p4",
+          "en": "Sounds great! Let me know if you need any help.",
+          "sq": "Duket super! Më thuaj nëse ke nevojë për ndonjë ndihmë."
+        }
       ],
-      "hintSq": "Përdor fjalën \"task\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Finish the urgent task first.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Njohja me një koleg të ri»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Njohja me një koleg të ri",
+      "en": "Meeting a New Colleague",
+      "noteSq": "Takimi i parë në kuzhinën e zyrës mes dy kolegëve."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Arben: Hi there! You're new here, right? I'm Arben.",
+          "sq": "Arben: Tung! Je e re këtu, apo jo? Unë jam Arbeni."
+        },
+        {
+          "en": "Sophie: Nice to meet you, Arben! I'm Sophie. Today is my second day.",
+          "sq": "Sophie: Gëzohem që u njohëm, Arben! Unë jam Sophie. Sot është dita ime e dytë."
+        },
+        {
+          "en": "Arben: Welcome! What do you do here?",
+          "sq": "Arben: Mirë se erdhe! Çfarë pune bën këtu?"
+        },
+        {
+          "en": "Sophie: I'm a designer. I usually work from home on Fridays, and come to the office Monday to Thursday.",
+          "sq": "Sophie: Jam dizajnere. Zakonisht punoj nga shtëpia të premteve dhe vij në zyrë nga e hëna në të enjte."
+        },
+        {
+          "en": "Arben: Sounds great! Let me know if you need any help.",
+          "sq": "Arben: Duket super! Më thuaj nëse ke nevojë për ndonjë ndihmë."
+        }
+      ]
     }
   ]
 }

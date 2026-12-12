@@ -247,33 +247,31 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"room\" në kontekstin e mësimit?",
       "options": [
-        "kuzhinë",
-        "dhomë",
         "dhomë gjumi",
-        "banjo"
+        "dhomë",
+        "dhomë ndenjeje",
+        "dysheme / kat"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"room\" në shqip do të thotë \"dhomë\". Shembull: \"This room is bright and clean.\""
     },
     {
       "id": "a1-u05-l02-grammar-ex09",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "kitchen",
+      "promptSq": "Dëgjo fjalën e njësisë (02-grammar) dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "bedroom",
       "options": [
-        "room",
+        "elevator",
+        "lamp",
         "bedroom",
-        "kitchen",
-        "bathroom"
+        "mirror"
       ],
       "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"kitchen\" (kuzhinë)."
+      "explanationSq": "Fjala e dëgjuar është \"bedroom\" (dhomë gjumi)."
     },
     {
       "id": "a1-u05-l02-grammar-ex10",
@@ -309,8 +307,7 @@
       ],
       "hintSq": "Përdor fjalën \"bathroom\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The bathroom is on the left.\"."
     },
@@ -319,15 +316,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"living room\" në kontekstin e mësimit?",
       "options": [
-        "dhomë",
-        "kuzhinë",
+        "shkallë",
+        "bodrum / kat nëntokë",
         "dhomë ndenjeje",
-        "dhomë gjumi"
+        "qilim"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"living room\" në shqip do të thotë \"dhomë ndenjeje\". Shembull: \"We watch films in the living room.\""
     }
   ]

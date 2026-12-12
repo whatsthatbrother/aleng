@@ -14,7 +14,13 @@ import {
   speakingScenarioSchema,
   unitSchema,
   writingPromptSchema,
+  type DialogueData,
+  type Exercise,
+  type ReadingData,
 } from "../src/index";
+
+type SpeakingScenarioData = z.infer<typeof speakingScenarioSchema>;
+type WritingPromptData = z.infer<typeof writingPromptSchema>;
 
 const errors: string[] = [];
 const seenIds = {
@@ -34,6 +40,13 @@ const seenIds = {
   placementTest: new Set<string>(),
   finalExam: new Set<string>(),
 };
+
+function norm(s: string | undefined | null): string {
+  return String(s ?? "")
+    .trim()
+    .toLowerCase()
+    .replace(/\s+/g, " ");
+}
 
 function recordUnique(
   kind: keyof typeof seenIds,
@@ -58,14 +71,193 @@ function readJsonSafe(filePath: string): unknown {
   }
 }
 
+function getExerciseExpectedAnswer(ex: Exercise): string {
+  switch (ex.kind) {
+    case "multiple_choice":
+    case "listen_select":
+      return norm(ex.options[ex.correctIndex] ?? "");
+    case "fill_blank":
+      return norm(ex.accepted.join("|"));
+    case "translate_sq_en":
+    case "word_bank":
+    case "reorder_sentence":
+      return norm(ex.acceptedEn.join("|"));
+    case "translate_en_sq":
+      return norm(ex.acceptedSq.join("|"));
+    case "match_pairs":
+      return norm(
+        ex.pairs
+          .map((p) => `${p.en}=${p.sq}`)
+          .sort()
+          .join("|")
+      );
+  }
+}
+
+function getExercisePromptKey(ex: Exercise): string {
+  if (ex.kind === "translate_en_sq") {
+    return norm(ex.promptEn);
+  }
+  return norm(ex.promptSq);
+}
+
+function getExerciseSearchableText(ex: Exercise): string {
+  const parts: string[] = [];
+  if ("promptSq" in ex && ex.promptSq) parts.push(ex.promptSq);
+  if ("promptEn" in ex && ex.promptEn) parts.push(ex.promptEn);
+  if ("audioTextEn" in ex && ex.audioTextEn) parts.push(ex.audioTextEn);
+  if ("sentenceWithBlank" in ex && ex.sentenceWithBlank) parts.push(ex.sentenceWithBlank);
+  if ("options" in ex && Array.isArray(ex.options)) parts.push(...ex.options);
+  if ("accepted" in ex && Array.isArray(ex.accepted)) parts.push(...ex.accepted);
+  if ("acceptedEn" in ex && Array.isArray(ex.acceptedEn)) parts.push(...ex.acceptedEn);
+  if ("acceptedSq" in ex && Array.isArray(ex.acceptedSq)) parts.push(...ex.acceptedSq);
+  if ("tokens" in ex && Array.isArray(ex.tokens)) parts.push(ex.tokens.join(" "));
+  if ("pairs" in ex && Array.isArray(ex.pairs)) {
+    for (const p of ex.pairs) {
+      parts.push(p.en, p.sq);
+    }
+  }
+  return norm(parts.join(" "));
+}
+
+function extractNgrams(text: string, n = 3): string[] {
+  const words = norm(text)
+    .replace(/[^a-z0-9ëç\s'-]/gi, " ")
+    .split(/\s+/)
+    .filter((w) => w.length >= 2);
+  const out: string[] = [];
+  for (let i = 0; i <= words.length - n; i++) {
+    out.push(words.slice(i, i + n).join(" "));
+  }
+  return out;
+}
+
+function buildRefMatcher(refItem: {
+  kind: "dialogue" | "reading" | "speaking" | "writing";
+  data: DialogueData | ReadingData | SpeakingScenarioData | WritingPromptData;
+}): (ex: Exercise) => boolean {
+  const phrases = new Set<string>();
+  const keyWords = new Set<string>();
+
+  const addText = (txt: string | undefined) => {
+    if (!txt) return;
+    const n = norm(txt);
+    if (n.length >= 12) phrases.add(n);
+    for (const ng of extractNgrams(txt, 3)) {
+      if (ng.length >= 10) phrases.add(ng);
+    }
+  };
+
+  if (refItem.kind === "dialogue") {
+    const d = refItem.data as DialogueData;
+    addText(d.titleEn);
+    addText(d.titleSq);
+    for (const ln of d.transcript) {
+      addText(ln.textEn);
+      addText(ln.translationSq);
+    }
+    for (const q of d.quiz) {
+      addText(q.promptSq);
+      for (const o of q.options) addText(o);
+    }
+  } else if (refItem.kind === "reading") {
+    const r = refItem.data as ReadingData;
+    addText(r.titleEn);
+    addText(r.titleSq);
+    for (const p of r.paragraphs) {
+      addText(p.textEn);
+      addText(p.translationSq);
+    }
+    for (const g of r.glossary) {
+      keyWords.add(norm(g.word));
+      addText(g.exampleEn);
+      addText(g.exampleSq);
+    }
+    for (const q of r.quiz) {
+      addText(q.promptSq);
+      for (const o of q.options) addText(o);
+    }
+  } else if (refItem.kind === "speaking") {
+    const s = refItem.data as SpeakingScenarioData;
+    addText(s.titleSq);
+    for (const tp of s.targetPhrases) addText(tp);
+    for (const t of s.turns) {
+      addText(t.aiTextEn);
+      addText(t.aiTranslationSq);
+      addText(t.sampleReplyEn);
+      addText(t.goalSq);
+    }
+  } else if (refItem.kind === "writing") {
+    const w = refItem.data as WritingPromptData;
+    addText(w.titleSq);
+    addText(w.modelAnswerEn);
+    addText(w.modelAnswerSq);
+    for (const kw of w.requiredKeywords) {
+      keyWords.add(norm(kw.word));
+      addText(kw.labelSq);
+    }
+  }
+
+  return (ex: Exercise) => {
+    const hay = getExerciseSearchableText(ex);
+    const hayClean = hay.replace(/[^a-z0-9ëç\s'-]/gi, " ").replace(/\s+/g, " ");
+    for (const ph of phrases) {
+      if (hay.includes(ph) || hayClean.includes(ph)) {
+        return true;
+      }
+    }
+    for (const kw of keyWords) {
+      const esc = kw.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      if (kw.length >= 3 && new RegExp(`\\b${esc}\\b`, "i").test(hay)) {
+        return true;
+      }
+    }
+    return false;
+  };
+}
+
 const courseRoot = getCourseRoot();
 const levelDirs = fs
   .readdirSync(courseRoot, { withFileTypes: true })
-  .filter((d) => d.isDirectory());
+  .filter((d) => d.isDirectory())
+  .sort((a, b) => a.name.localeCompare(b.name));
 
 if (levelDirs.length === 0) {
   errors.push(`No level directories found in ${courseRoot}`);
 }
+
+// Preload all false friends across all levels so ALB_FALSE_FRIEND validation is exact
+const globalFalseFriendWords = new Set<string>();
+for (const levelDir of levelDirs) {
+  const ffPath = path.join(courseRoot, levelDir.name, "practice", "false-friends.json");
+  if (!fs.existsSync(ffPath)) continue;
+  const raw = readJsonSafe(ffPath);
+  if (!raw) continue;
+  const parsed = z.array(falseFriendSchema).safeParse(raw);
+  if (parsed.success) {
+    for (const ff of parsed.data) {
+      const cleaned = ff.en.replace(/\([^)]*\)/g, "");
+      for (const part of cleaned.split("/")) {
+        const w = norm(part);
+        if (w) globalFalseFriendWords.add(w);
+      }
+    }
+  }
+}
+
+function matchesFalseFriendWord(text: string): boolean {
+  const hay = norm(text);
+  for (const w of globalFalseFriendWords) {
+    const esc = w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    if (new RegExp(`\\b${esc}(?:s|es|ed|ing)?\\b`, "i").test(hay)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+// Track A1-A2 combined lemmas so no lemma is introduced as new in two units across A1-A2
+const a1a2Lemmas = new Map<string, string>();
 
 for (const levelDir of levelDirs) {
   const levelPath = path.join(courseRoot, levelDir.name);
@@ -92,167 +284,14 @@ for (const levelDir of levelDirs) {
   const level = parsedLevel.data;
   recordUnique("level", level.id, levelJsonPath);
 
-  const unitDirs = fs
-    .readdirSync(levelPath, { withFileTypes: true })
-    .filter((d) => d.isDirectory() && d.name !== "practice");
-
-  for (const unitDir of unitDirs) {
-    const unitPath = path.join(levelPath, unitDir.name);
-    const unitJsonPath = path.join(unitPath, "unit.json");
-
-    if (!fs.existsSync(unitJsonPath)) {
-      errors.push(`Missing unit.json in ${unitPath}`);
-      continue;
+  // Load practice items for this level FIRST so refId lessons can be validated against them
+  const refLookup = new Map<
+    string,
+    {
+      kind: "dialogue" | "reading" | "speaking" | "writing";
+      data: DialogueData | ReadingData | SpeakingScenarioData | WritingPromptData;
     }
-
-    const unitRaw = readJsonSafe(unitJsonPath);
-    if (!unitRaw) continue;
-
-    const parsedUnit = unitSchema.safeParse(unitRaw);
-    if (!parsedUnit.success) {
-      errors.push(
-        `Schema error in ${unitJsonPath}:\n${parsedUnit.error.issues
-          .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
-          .join("\n")}`
-      );
-      continue;
-    }
-
-    const unit = parsedUnit.data;
-    recordUnique("unit", unit.id, unitJsonPath);
-
-    const declaredInLevel = level.units.some(
-      (u) => u.id === unit.id && u.slug === unit.slug
-    );
-    if (!declaredInLevel) {
-      errors.push(
-        `Unit "${unit.id}" (${unit.slug}) is not declared in ${levelJsonPath}`
-      );
-    }
-
-    const lessonsDir = path.join(unitPath, "lessons");
-    if (!fs.existsSync(lessonsDir)) {
-      errors.push(`Missing lessons/ directory in ${unitPath}`);
-      continue;
-    }
-
-    const lessonFiles = fs
-      .readdirSync(lessonsDir)
-      .filter((f) => f.endsWith(".json"));
-    const loadedLessonIds = new Set<string>();
-
-    for (const file of lessonFiles) {
-      const lessonPath = path.join(lessonsDir, file);
-      const lessonRaw = readJsonSafe(lessonPath);
-      if (!lessonRaw) continue;
-
-      const parsedLesson = lessonSchema.safeParse(lessonRaw);
-      if (!parsedLesson.success) {
-        errors.push(
-          `Schema error in ${lessonPath}:\n${parsedLesson.error.issues
-            .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
-            .join("\n")}`
-        );
-        continue;
-      }
-
-      const lesson = parsedLesson.data;
-      recordUnique("lesson", lesson.id, lessonPath);
-      loadedLessonIds.add(lesson.id);
-
-      if (lesson.unitId !== unit.id) {
-        errors.push(
-          `Lesson "${lesson.id}" has unitId "${lesson.unitId}", expected "${unit.id}"`
-        );
-      }
-
-      if (!unit.lessonIds.includes(lesson.id)) {
-        errors.push(
-          `Lesson "${lesson.id}" in ${lessonPath} is not listed in ${unitJsonPath} lessonIds`
-        );
-      }
-
-      for (const vocab of lesson.vocabItems ?? []) {
-        recordUnique("vocab", vocab.id, lessonPath);
-      }
-      for (const phrase of lesson.phrases ?? []) {
-        recordUnique("phrase", phrase.id, lessonPath);
-      }
-      if (lesson.grammarTopic) {
-        recordUnique("grammar", lesson.grammarTopic.id, lessonPath);
-      }
-
-      for (const ex of lesson.exercises) {
-        recordUnique("exercise", ex.id, lessonPath);
-        if (ex.kind === "multiple_choice" || ex.kind === "listen_select") {
-          if (ex.correctIndex < 0 || ex.correctIndex >= ex.options.length) {
-            errors.push(
-              `Exercise "${ex.id}" in ${lessonPath} has out-of-bounds correctIndex ${ex.correctIndex} (options.length=${ex.options.length})`
-            );
-          }
-          if (ex.kind === "multiple_choice" && ex.options.length < 4) {
-            errors.push(
-              `Exercise "${ex.id}" in ${lessonPath} is multiple_choice with ${ex.options.length} options (minimum 4)`
-            );
-          }
-          const normOpts = ex.options.map((o) => o.trim().toLowerCase());
-          if (new Set(normOpts).size !== normOpts.length) {
-            errors.push(
-              `Exercise "${ex.id}" in ${lessonPath} has duplicate options`
-            );
-          }
-          if (ex.options.some((o) => /\(incorrect/i.test(o))) {
-            errors.push(
-              `Exercise "${ex.id}" in ${lessonPath} has an option containing "(incorrect..."`
-            );
-          }
-        }
-        if (ex.kind === "translate_sq_en") {
-          if (ex.acceptedEn.length === 0 || ex.acceptedEn.some((a) => !a.trim())) {
-            errors.push(
-              `Exercise "${ex.id}" in ${lessonPath} has empty acceptedEn`
-            );
-          }
-        }
-        if (ex.kind === "word_bank" || ex.kind === "reorder_sentence") {
-          if (ex.acceptedEn.length === 0 || ex.acceptedEn.some((a) => !a.trim())) {
-            errors.push(
-              `Exercise "${ex.id}" in ${lessonPath} has empty acceptedEn`
-            );
-          }
-          if (ex.tokens.some((t) => /[.!?,;:]+$/.test(t.trim()))) {
-            errors.push(
-              `Exercise "${ex.id}" in ${lessonPath} has token(s) with trailing punctuation`
-            );
-          }
-          if (ex.kind === "word_bank" && ex.acceptedEn[0]) {
-            const ansWordCount = ex.acceptedEn[0].trim().split(/\s+/).length;
-            if (ex.tokens.length <= ansWordCount) {
-              errors.push(
-                `Exercise "${ex.id}" in ${lessonPath} is word_bank without distractor tokens`
-              );
-            }
-          }
-        }
-        if (ex.kind === "match_pairs") {
-          const pairIds = new Set(ex.pairs.map((p) => p.id));
-          if (pairIds.size !== ex.pairs.length) {
-            errors.push(
-              `Exercise "${ex.id}" in ${lessonPath} has duplicate pair IDs`
-            );
-          }
-        }
-      }
-    }
-
-    for (const declaredLessonId of unit.lessonIds) {
-      if (!loadedLessonIds.has(declaredLessonId)) {
-        errors.push(
-          `Unit "${unit.id}" declares lessonId "${declaredLessonId}" which was not found in ${lessonsDir}`
-        );
-      }
-    }
-  }
+  >();
 
   const practiceDir = path.join(levelPath, "practice");
   if (fs.existsSync(practiceDir)) {
@@ -273,6 +312,7 @@ for (const levelDir of levelDirs) {
         }
         const reading = parsed.data;
         recordUnique("reading", reading.id, filePath);
+        refLookup.set(reading.id, { kind: "reading", data: reading });
         const fullText = reading.paragraphs.map((p) => p.textEn).join(" ").toLowerCase();
         for (const entry of reading.glossary) {
           const escaped = entry.word.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -307,6 +347,7 @@ for (const levelDir of levelDirs) {
         }
         const dialogue = parsed.data;
         recordUnique("dialogue", dialogue.id, filePath);
+        refLookup.set(dialogue.id, { kind: "dialogue", data: dialogue });
         const speakerIds = new Set(dialogue.speakers.map((s) => s.id));
         for (const line of dialogue.transcript) {
           if (!speakerIds.has(line.speakerId)) {
@@ -375,6 +416,7 @@ for (const levelDir of levelDirs) {
           continue;
         }
         recordUnique("writingPrompt", parsed.data.id, filePath);
+        refLookup.set(parsed.data.id, { kind: "writing", data: parsed.data });
       }
     }
 
@@ -394,6 +436,7 @@ for (const levelDir of levelDirs) {
           continue;
         }
         recordUnique("speakingScenario", parsed.data.id, filePath);
+        refLookup.set(parsed.data.id, { kind: "speaking", data: parsed.data });
       }
     }
 
@@ -554,6 +597,302 @@ for (const levelDir of levelDirs) {
             }
           }
         }
+      }
+    }
+  }
+
+  // Per-level trackers for content quality rules
+  const levelLemmas = new Map<string, string>();
+  const levelExerciseSigs = new Map<string, string>();
+  const mcqIndexCounts = [0, 0, 0, 0];
+  let mcqTotal = 0;
+  const lsIndexCounts = [0, 0, 0, 0];
+  let lsTotal = 0;
+
+  const unitDirs = fs
+    .readdirSync(levelPath, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && d.name !== "practice")
+    .sort((a, b) => a.name.localeCompare(b.name));
+
+  for (const unitDir of unitDirs) {
+    const unitPath = path.join(levelPath, unitDir.name);
+    const unitJsonPath = path.join(unitPath, "unit.json");
+
+    if (!fs.existsSync(unitJsonPath)) {
+      errors.push(`Missing unit.json in ${unitPath}`);
+      continue;
+    }
+
+    const unitRaw = readJsonSafe(unitJsonPath);
+    if (!unitRaw) continue;
+
+    const parsedUnit = unitSchema.safeParse(unitRaw);
+    if (!parsedUnit.success) {
+      errors.push(
+        `Schema error in ${unitJsonPath}:\n${parsedUnit.error.issues
+          .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
+          .join("\n")}`
+      );
+      continue;
+    }
+
+    const unit = parsedUnit.data;
+    recordUnique("unit", unit.id, unitJsonPath);
+
+    const declaredInLevel = level.units.some(
+      (u) => u.id === unit.id && u.slug === unit.slug
+    );
+    if (!declaredInLevel) {
+      errors.push(
+        `Unit "${unit.id}" (${unit.slug}) is not declared in ${levelJsonPath}`
+      );
+    }
+
+    const lessonsDir = path.join(unitPath, "lessons");
+    if (!fs.existsSync(lessonsDir)) {
+      errors.push(`Missing lessons/ directory in ${unitPath}`);
+      continue;
+    }
+
+    const lessonFiles = fs
+      .readdirSync(lessonsDir)
+      .filter((f) => f.endsWith(".json"))
+      .sort();
+    const loadedLessonIds = new Set<string>();
+    const unitLemmas = new Set<string>();
+    const unitDistractorGroups = new Map<string, number>();
+
+    for (const file of lessonFiles) {
+      const lessonPath = path.join(lessonsDir, file);
+      const lessonRaw = readJsonSafe(lessonPath);
+      if (!lessonRaw) continue;
+
+      const parsedLesson = lessonSchema.safeParse(lessonRaw);
+      if (!parsedLesson.success) {
+        errors.push(
+          `Schema error in ${lessonPath}:\n${parsedLesson.error.issues
+            .map((i) => `  - ${i.path.join(".")}: ${i.message}`)
+            .join("\n")}`
+        );
+        continue;
+      }
+
+      const lesson = parsedLesson.data;
+      recordUnique("lesson", lesson.id, lessonPath);
+      loadedLessonIds.add(lesson.id);
+
+      if (lesson.unitId !== unit.id) {
+        errors.push(
+          `Lesson "${lesson.id}" has unitId "${lesson.unitId}", expected "${unit.id}"`
+        );
+      }
+
+      if (!unit.lessonIds.includes(lesson.id)) {
+        errors.push(
+          `Lesson "${lesson.id}" in ${lessonPath} is not listed in ${unitJsonPath} lessonIds`
+        );
+      }
+
+      for (const vocab of lesson.vocabItems ?? []) {
+        recordUnique("vocab", vocab.id, lessonPath);
+        unitLemmas.add(norm(vocab.lemma));
+      }
+      for (const phrase of lesson.phrases ?? []) {
+        recordUnique("phrase", phrase.id, lessonPath);
+      }
+      if (lesson.grammarTopic) {
+        recordUnique("grammar", lesson.grammarTopic.id, lessonPath);
+      }
+
+      // If lesson has refId, validate reference exists and >= 8 of 12 exercises reference it
+      let refMatcher: ((ex: Exercise) => boolean) | null = null;
+      let refMatchedCount = 0;
+      if (lesson.refId) {
+        const refEntry = refLookup.get(lesson.refId);
+        if (!refEntry) {
+          errors.push(
+            `Lesson "${lesson.id}" references unknown refId "${lesson.refId}" (${lessonPath})`
+          );
+        } else {
+          refMatcher = buildRefMatcher(refEntry);
+        }
+      }
+
+      for (const ex of lesson.exercises) {
+        recordUnique("exercise", ex.id, lessonPath);
+
+        // Rule: no duplicate (kind + promptSq + expectedAnswer) within the same level
+        const sig = `${ex.kind}||${getExercisePromptKey(ex)}||${getExerciseExpectedAnswer(ex)}`;
+        if (levelExerciseSigs.has(sig)) {
+          errors.push(
+            `Duplicate exercise in level ${level.code}: "${ex.id}" matches "${levelExerciseSigs.get(sig)}" (${lessonPath})`
+          );
+        } else {
+          levelExerciseSigs.set(sig, ex.id);
+        }
+
+        // Rule: ALB_FALSE_FRIEND only for words in false-friends.json
+        if (ex.errorTags.includes("ALB_FALSE_FRIEND")) {
+          const testedText = `${"promptSq" in ex ? ex.promptSq : ""} ${"promptEn" in ex ? (ex.promptEn ?? "") : ""} ${"audioTextEn" in ex ? ex.audioTextEn : ""} ${"sentenceWithBlank" in ex ? ex.sentenceWithBlank : ""} ${"acceptedEn" in ex ? ex.acceptedEn.join(" ") : ""} ${"accepted" in ex ? ex.accepted.join(" ") : ""}`;
+          if (!matchesFalseFriendWord(testedText)) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has ALB_FALSE_FRIEND tag without referencing any word from false-friends.json`
+            );
+          }
+        }
+
+        if (refMatcher && refMatcher(ex)) {
+          refMatchedCount += 1;
+        }
+
+        if (ex.kind === "multiple_choice" || ex.kind === "listen_select") {
+          if (ex.correctIndex < 0 || ex.correctIndex >= ex.options.length) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has out-of-bounds correctIndex ${ex.correctIndex} (options.length=${ex.options.length})`
+            );
+          }
+          if (ex.kind === "multiple_choice" && ex.options.length < 4) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} is multiple_choice with ${ex.options.length} options (minimum 4)`
+            );
+          }
+          const normOpts = ex.options.map((o) => o.trim().toLowerCase());
+          if (new Set(normOpts).size !== normOpts.length) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has duplicate options`
+            );
+          }
+          if (ex.options.some((o) => /\(incorrect/i.test(o))) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has an option containing "(incorrect..."`
+            );
+          }
+          // Rule: track distractor group repetition within unit (max 3)
+          if (ex.options.length >= 4 && ex.correctIndex >= 0 && ex.correctIndex < ex.options.length) {
+            const distKey = ex.options
+              .filter((_, i) => i !== ex.correctIndex)
+              .map((o) => norm(o))
+              .sort()
+              .join("||");
+            unitDistractorGroups.set(
+              distKey,
+              (unitDistractorGroups.get(distKey) ?? 0) + 1
+            );
+          }
+          // Track correctIndex distribution per level
+          if (ex.options.length === 4 && ex.correctIndex >= 0 && ex.correctIndex < 4) {
+            if (ex.kind === "multiple_choice") {
+              mcqTotal += 1;
+              mcqIndexCounts[ex.correctIndex] = (mcqIndexCounts[ex.correctIndex] ?? 0) + 1;
+            } else {
+              lsTotal += 1;
+              lsIndexCounts[ex.correctIndex] = (lsIndexCounts[ex.correctIndex] ?? 0) + 1;
+            }
+          }
+        }
+        if (ex.kind === "translate_sq_en") {
+          if (ex.acceptedEn.length === 0 || ex.acceptedEn.some((a) => !a.trim())) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has empty acceptedEn`
+            );
+          }
+        }
+        if (ex.kind === "word_bank" || ex.kind === "reorder_sentence") {
+          if (ex.acceptedEn.length === 0 || ex.acceptedEn.some((a) => !a.trim())) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has empty acceptedEn`
+            );
+          }
+          if (ex.tokens.some((t) => /[.!?,;:]+$/.test(t.trim()))) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has token(s) with trailing punctuation`
+            );
+          }
+          if (ex.kind === "word_bank" && ex.acceptedEn[0]) {
+            const ansWordCount = ex.acceptedEn[0].trim().split(/\s+/).length;
+            if (ex.tokens.length <= ansWordCount) {
+              errors.push(
+                `Exercise "${ex.id}" in ${lessonPath} is word_bank without distractor tokens`
+              );
+            }
+          }
+        }
+        if (ex.kind === "match_pairs") {
+          const pairIds = new Set(ex.pairs.map((p) => p.id));
+          if (pairIds.size !== ex.pairs.length) {
+            errors.push(
+              `Exercise "${ex.id}" in ${lessonPath} has duplicate pair IDs`
+            );
+          }
+        }
+      }
+
+      if (lesson.refId && refMatcher) {
+        const minRequired = Math.min(8, Math.ceil(lesson.exercises.length * (8 / 12)));
+        if (refMatchedCount < minRequired) {
+          errors.push(
+            `Lesson "${lesson.id}" with refId "${lesson.refId}" only has ${refMatchedCount}/${lesson.exercises.length} exercises referencing the linked item (minimum ${minRequired})`
+          );
+        }
+      }
+    }
+
+    // Rule: no distractor group repeated > 3 times within a unit
+    for (const [grp, cnt] of unitDistractorGroups) {
+      if (cnt > 3) {
+        errors.push(
+          `Unit "${unit.id}" repeats distractor group [${grp}] ${cnt} times (maximum 3)`
+        );
+      }
+    }
+
+    // Rule: no new lemma repeated across units of the same level (and across A1-A2 combined)
+    for (const lm of unitLemmas) {
+      if (levelLemmas.has(lm)) {
+        errors.push(
+          `Lemma "${lm}" repeated across units in ${level.code}: "${levelLemmas.get(lm)}" and "${unit.id}"`
+        );
+      } else {
+        levelLemmas.set(lm, unit.id);
+      }
+      if (level.code === "A1" || level.code === "A2") {
+        if (a1a2Lemmas.has(lm)) {
+          errors.push(
+            `Lemma "${lm}" repeated across A1-A2 units: "${a1a2Lemmas.get(lm)}" and "${unit.id}"`
+          );
+        } else {
+          a1a2Lemmas.set(lm, unit.id);
+        }
+      }
+    }
+
+    for (const declaredLessonId of unit.lessonIds) {
+      if (!loadedLessonIds.has(declaredLessonId)) {
+        errors.push(
+          `Unit "${unit.id}" declares lessonId "${declaredLessonId}" which was not found in ${lessonsDir}`
+        );
+      }
+    }
+  }
+
+  // Rule: no correctIndex position > 35% per level for multiple_choice or listen_select
+  if (mcqTotal >= 12) {
+    for (let idx = 0; idx < 4; idx++) {
+      const pct = (mcqIndexCounts[idx] ?? 0) / mcqTotal;
+      if (pct > 0.35) {
+        errors.push(
+          `Level ${level.code} multiple_choice has ${(pct * 100).toFixed(1)}% answers at correctIndex=${idx} (max 35%)`
+        );
+      }
+    }
+  }
+  if (lsTotal >= 12) {
+    for (let idx = 0; idx < 4; idx++) {
+      const pct = (lsIndexCounts[idx] ?? 0) / lsTotal;
+      if (pct > 0.35) {
+        errors.push(
+          `Level ${level.code} listen_select has ${(pct * 100).toFixed(1)}% answers at correctIndex=${idx} (max 35%)`
+        );
       }
     }
   }

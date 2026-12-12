@@ -11,216 +11,264 @@
     {
       "id": "a2-u09-work-career-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"department\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Pyetje në një intervistë pune», Laura të thotë: \"Welcome! What interested you most about this vacancy in our department?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "pozicion pune",
-        "kandidat",
-        "departament",
-        "punëdhënës"
+        "I have strong communication qualifications and two years of practical project experience.",
+        "Yes, could you tell me how the three-month probation period and mentoring work?",
+        "Sorry, I forgot my umbrella on the train yesterday.",
+        "I applied for this position because I admire your department and want to grow with a mentor."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"department\" në shqip do të thotë \"departament\". Shembull: \"She works in the marketing department.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Trego motivimin tënd për pozicionin\", përgjigjja model është: \"I applied for this position because I admire your department and want to grow with a mentor.\"."
     },
     {
       "id": "a2-u09-work-career-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "contract",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Pyetje në një intervistë pune», Laura pyet: \"Great! What qualifications or skills make you a strong candidate?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "position",
-        "candidate",
-        "contract",
-        "employer"
+        "I have strong communication qualifications and two years of practical project experience.",
+        "I applied for this position because I admire your department and want to grow with a mentor.",
+        "Yes, could you tell me how the three-month probation period and mentoring work?",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"contract\" (kontratë)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Përmend kualifikimet ose përvojën\" është: \"I have strong communication qualifications and two years of practical project experience.\"."
     },
     {
       "id": "a2-u09-work-career-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Listo kualifikimet kryesore.\"",
-      "tokens": [
-        "List",
-        "your",
-        "main",
-        "qualifications",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Pyetje në një intervistë pune», Laura thotë: \"Do you have any questions for us about the contract or working hours?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "I applied for this position because I admire your department and want to grow with a mentor.",
+        "Yes, could you tell me how the three-month probation period and mentoring work?",
+        "I have strong communication qualifications and two years of practical project experience.",
+        "I usually prefer green tea instead of cold lemonade."
       ],
-      "acceptedEn": [
-        "List your main qualifications.",
-        "List your main qualifications"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"List your main qualifications.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"Yes, could you tell me how the three-month probation period and mentoring work?\"."
     },
     {
       "id": "a2-u09-work-career-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ai ka diplomë në ekonomi.\"",
-      "acceptedEn": [
-        "He holds a degree in economics.",
-        "He holds a degree in economics"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Laura në «Pyetje në një intervistë pune» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Welcome! What interested you most about this vacancy in our department?",
+      "options": [
+        "Shkëlqyeshëm! Cilat kualifikime apo aftësi të bëjnë një kandidat të fortë?",
+        "A ke ndonjë pyetje për ne rreth kontratës apo orarit të punës?",
+        "A mund të më tregosh sa kushton bileta e trenit?",
+        "Mirë se erdhe! Çfarë të tërhoqi më shumë te ky vend i lirë pune në departamentin tonë?"
       ],
-      "hintSq": "Përdor fjalën \"degree\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"He holds a degree in economics.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Laura tha: \"Welcome! What interested you most about this vacancy in our department?\" → \"Mirë se erdhe! Çfarë të tërhoqi më shumë te ky vend i lirë pune në departamentin tonë?\"."
     },
     {
       "id": "a2-u09-work-career-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"training\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Pyetje në një intervistë pune» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "I applied for this vacancy because I enjoy teamwork.",
       "options": [
-        "pozicion pune",
-        "kandidat",
-        "punëdhënës",
-        "trajnim"
+        "I applied for this vacancy because I enjoy teamwork.",
+        "I have strong qualifications in design and communication.",
+        "Could you tell me more about the probation period?",
+        "My cousin bought a yellow bicycle last winter."
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "errorTags": [
-        "ALB_FALSE_FRIEND"
+        "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "\"training\" në shqip do të thotë \"trajnim\". Shembull: \"New staff complete two-week training.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"I applied for this vacancy because I enjoy teamwork.\"."
     },
     {
       "id": "a2-u09-work-career-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "strength",
+      "promptSq": "Dëgjo pyetjen e tretë të Laura në «Pyetje në një intervistë pune» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Do you have any questions for us about the contract or working hours?",
       "options": [
-        "position",
-        "candidate",
-        "employer",
-        "strength"
+        "Welcome! What interested you most about this vacancy in our department?",
+        "Do you have any questions for us about the contract or working hours?",
+        "Great! What qualifications or skills make you a strong candidate?",
+        "I applied for this vacancy because I enjoy teamwork."
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"strength\" (pikë e fortë)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"Do you have any questions for us about the contract or working hours?\" (A ke ndonjë pyetje për ne rreth kontratës apo orarit të punës?)."
     },
     {
       "id": "a2-u09-work-career-l03d-speaking-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ji i sinqertë për një pikë të dobët.\"",
-      "tokens": [
-        "Be",
-        "honest",
-        "about",
-        "one",
-        "small",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Pyetje në një intervistë pune» (Trego motivimin tënd për pozicionin):",
+      "sentenceWithBlank": "I applied for this ___ because I admire your department and want to grow with a mentor.",
+      "accepted": [
+        "position"
+      ],
+      "options": [
+        "position",
+        "probation",
+        "overtime",
+        "candidate"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I applied for this position because I admire your department and want to grow with a mentor.\"."
+    },
+    {
+      "id": "a2-u09-work-career-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Pyetje në një intervistë pune» (Përmend kualifikimet ose përvojën):",
+      "sentenceWithBlank": "I have strong communication ___ and two years of practical project experience.",
+      "accepted": [
+        "qualifications"
+      ],
+      "options": [
+        "qualifications",
+        "strength",
         "weakness",
-        "is",
-        "are",
-        "to"
+        "responsibility"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I have strong communication qualifications and two years of practical project experience.\"."
+    },
+    {
+      "id": "a2-u09-work-career-l03d-speaking-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Pyetje në një intervistë pune» (Trego motivimin tënd për pozicionin):",
+      "tokens": [
+        "because",
+        "I",
+        "this",
+        "admire",
+        "to",
+        "position",
+        "department",
+        "mentor",
+        "your",
+        "in",
+        "applied",
+        "on",
+        "want",
+        "I",
+        "a",
+        "at",
+        "grow",
+        "with",
+        "and",
+        "for"
       ],
       "acceptedEn": [
-        "Be honest about one small weakness.",
-        "Be honest about one small weakness"
+        "I applied for this position because I admire your department and want to grow with a mentor.",
+        "I applied for this position because I admire your department and want to grow with a mentor"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"I applied for this position because I admire your department and want to grow with a mentor.\"."
+    },
+    {
+      "id": "a2-u09-work-career-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Pyetje në një intervistë pune» (Përmend kualifikimet ose përvojën):",
+      "tokens": [
+        "communication",
+        "practical",
+        "have",
+        "and",
+        "I",
+        "experience",
+        "years",
+        "strong",
+        "qualifications",
+        "of",
+        "two",
+        "project"
+      ],
+      "acceptedEn": [
+        "I have strong communication qualifications and two years of practical project experience.",
+        "I have strong communication qualifications and two years of practical project experience"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Be honest about one small weakness.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u09-work-career-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Përgjegjësia e saj kryesore është cilësia.\"",
-      "acceptedEn": [
-        "Her main responsibility is quality.",
-        "Her main responsibility is quality"
-      ],
-      "hintSq": "Përdor fjalën \"responsibility\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Her main responsibility is quality.\"."
-    },
-    {
-      "id": "a2-u09-work-career-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"achievement\" në kontekstin e mësimit?",
-      "options": [
-        "arritje",
-        "pozicion pune",
-        "kandidat",
-        "punëdhënës"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"achievement\" në shqip do të thotë \"arritje\". Shembull: \"Highlight one measurable achievement.\""
-    },
-    {
-      "id": "a2-u09-work-career-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "reference",
-      "options": [
-        "reference",
-        "position",
-        "candidate",
-        "employer"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"reference\" (referencë)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"I have strong communication qualifications and two years of practical project experience.\"."
     },
     {
       "id": "a2-u09-work-career-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ai fitoi ngritje në detyrë pranverën e kaluar.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Pyetje në një intervistë pune» (Bëj një pyetje profesionale):",
       "tokens": [
-        "He",
-        "earned",
-        "a",
-        "promotion",
-        "last",
-        "spring",
-        "is",
-        "are",
-        "to"
+        "could",
+        "were",
+        "how",
+        "work",
+        "tell",
+        "the",
+        "probation",
+        "period",
+        "three-month",
+        "and",
+        "in",
+        "Yes",
+        "mentoring",
+        "do",
+        "you",
+        "me"
       ],
       "acceptedEn": [
-        "He earned a promotion last spring.",
-        "He earned a promotion last spring"
+        "Yes, could you tell me how the three-month probation period and mentoring work?",
+        "Yes could you tell me how the three-month probation period and mentoring work"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"He earned a promotion last spring.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"Yes, could you tell me how the three-month probation period and mentoring work?\"."
     },
     {
       "id": "a2-u09-work-career-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Bashkëpuno me mirësjellje me kolegët.\"",
-      "acceptedEn": [
-        "Collaborate politely with colleagues.",
-        "Collaborate politely with colleagues"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Laura në «Pyetje në një intervistë pune» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a2-u09-work-career-l03d-speaking-ex12-p1",
+          "en": "Welcome! What interested you most about this vacancy in our department?",
+          "sq": "Trego motivimin tënd për pozicionin"
+        },
+        {
+          "id": "a2-u09-work-career-l03d-speaking-ex12-p2",
+          "en": "Great! What qualifications or skills make you a strong candidate?",
+          "sq": "Përmend kualifikimet ose përvojën"
+        },
+        {
+          "id": "a2-u09-work-career-l03d-speaking-ex12-p3",
+          "en": "Do you have any questions for us about the contract or working hours?",
+          "sq": "Bëj një pyetje profesionale"
+        }
       ],
-      "hintSq": "Përdor fjalën \"colleague\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Collaborate politely with colleagues.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Pyetje në një intervistë pune»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Pyetje në një intervistë pune",
+      "en": "I applied for this vacancy because I enjoy teamwork.  •  I have strong qualifications in design and communication.  •  Could you tell me more about the probation period?",
+      "noteSq": "Je në një intervistë të shkurtër për një pozicion fillestar dhe menaxherja të pyet për kualifikimet dhe synimet e tua. Objektivat: Shpjego pse aplikove për këtë vend pune; Përmend një kualifikim ose përvojë të mëparshme; Bëj një pyetje profesionale për ekipin ose orarin."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Laura (Menaxherja e rekrutimit)",
+      "items": [
+        {
+          "en": "Laura: \"Welcome! What interested you most about this vacancy in our department?\"  →  Ti: \"I applied for this position because I admire your department and want to grow with a mentor.\"",
+          "sq": "Mirë se erdhe! Çfarë të tërhoqi më shumë te ky vend i lirë pune në departamentin tonë? (Objektivi: Trego motivimin tënd për pozicionin)"
+        },
+        {
+          "en": "Laura: \"Great! What qualifications or skills make you a strong candidate?\"  →  Ti: \"I have strong communication qualifications and two years of practical project experience.\"",
+          "sq": "Shkëlqyeshëm! Cilat kualifikime apo aftësi të bëjnë një kandidat të fortë? (Objektivi: Përmend kualifikimet ose përvojën)"
+        },
+        {
+          "en": "Laura: \"Do you have any questions for us about the contract or working hours?\"  →  Ti: \"Yes, could you tell me how the three-month probation period and mentoring work?\"",
+          "sq": "A ke ndonjë pyetje për ne rreth kontratës apo orarit të punës? (Objektivi: Bëj një pyetje profesionale)"
+        }
+      ]
     }
   ]
 }

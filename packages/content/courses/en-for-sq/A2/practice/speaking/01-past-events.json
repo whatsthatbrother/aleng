@@ -1,52 +1,70 @@
 {
   "id": "a2-speak-01-past-events",
   "cefr": "A2",
-  "titleSq": "Bisedë: Ngjarjet e shkuara (Past Simple)",
-  "settingSq": "Praktiko një bisedë reale mbi \"Ngjarjet e shkuara (Past Simple)\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Të tregosh si kalove në fundjavë",
+  "settingSq": "Të hënën në mëngjes, kolegia jote të pyet ku shkove dhe çfarë bëre fundjavën e kaluar.",
+  "aiPersonaName": "Hannah",
+  "aiPersonaRoleSq": "Kolegia e zyrës",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Ngjarjet e shkuara (Past Simple)\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Përdor Past Simple për të treguar ku shkove",
+    "Përshkruaj me kë u takove ose çfarë ndodhi",
+    "Trego pjesën tënde të preferuar të fundjavës"
   ],
   "targetPhrases": [
-    "I spent my childhood near the sea.",
-    "That summer is a happy memory."
+    "Last weekend I visited my family.",
+    "We went to a quiet restaurant by the lake.",
+    "The best moment was seeing my old friends."
   ],
   "turns": [
     {
       "id": "a2-speak-01-past-events-t1",
-      "aiTextEn": "Hi! Let's talk about past events. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"childhood\"",
-      "hintEn": "I spent my childhood near the sea.",
+      "aiTextEn": "Morning! Did you do anything fun last weekend?",
+      "aiTranslationSq": "Mirëmëngjes! A bëre diçka argëtuese fundjavën e kaluar?",
+      "goalSq": "Përgjigju me folje në Past Simple",
+      "hintEn": "Yes, I went to Shkodër with my friends.",
       "acceptedKeywords": [
-        "childhood"
+        "went",
+        "visited",
+        "stayed",
+        "weekend",
+        "saturday",
+        "sunday"
       ],
-      "sampleReplyEn": "I spent my childhood near the sea."
+      "sampleReplyEn": "Yes! Last Saturday I visited my cousins in Shkodër."
     },
     {
       "id": "a2-speak-01-past-events-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"memory\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"memory\"?",
-      "goalSq": "Përdor \"memory\" në fjali",
-      "hintEn": "That summer is a happy memory.",
+      "aiTextEn": "That sounds great! What did you do there?",
+      "aiTranslationSq": "Tingëllon bukur! Çfarë bëtë atje?",
+      "goalSq": "Përmend dy aktivitete në kohën e shkuar",
+      "hintEn": "We walked by the lake and had lunch together.",
       "acceptedKeywords": [
-        "memory"
+        "walked",
+        "ate",
+        "had",
+        "saw",
+        "met",
+        "talked",
+        "laughed"
       ],
-      "sampleReplyEn": "That summer is a happy memory."
+      "sampleReplyEn": "We walked near the lake, took photos, and ate lunch together."
     },
     {
       "id": "a2-speak-01-past-events-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"diary\"",
-      "hintEn": "She wrote in her diary every night.",
+      "aiTextEn": "Did anything unexpected happen on the trip?",
+      "aiTranslationSq": "A ndodhi gjë e papritur gjatë udhëtimit?",
+      "goalSq": "Rrëfe një detaj të vogël ose kujtim",
+      "hintEn": "I forgot my umbrella, so we ran into a cozy café!",
       "acceptedKeywords": [
-        "diary"
+        "forgot",
+        "happened",
+        "surprise",
+        "memory",
+        "rain",
+        "found"
       ],
-      "sampleReplyEn": "She wrote in her diary every night."
+      "sampleReplyEn": "Yes, I forgot my jacket at a café, but the owner kept it safe for me!"
     }
   ]
 }

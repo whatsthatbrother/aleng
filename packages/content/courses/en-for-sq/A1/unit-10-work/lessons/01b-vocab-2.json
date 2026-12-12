@@ -132,16 +132,16 @@
     },
     {
       "id": "v-a1-u10-work-meeting",
-      "lemma": "meeting",
+      "lemma": "receptionist",
       "pos": "noun",
-      "ipaUs": "/meeting/",
-      "ipaUk": "/meeting/",
+      "ipaUs": "/receptionist/",
+      "ipaUk": "/receptionist/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "takim pune",
-          "exampleEn": "We have a team meeting at ten.",
-          "exampleSq": "Kemi takim ekipi në dhjetë.",
+          "meaningSq": "recepsionist",
+          "exampleEn": "The receptionist greeted every visitor.",
+          "exampleSq": "Recepsionisti përshëndeti çdo vizitor.",
           "collocations": []
         }
       ]
@@ -155,7 +155,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "email",
+          "meaningSq": "postë elektronike",
           "exampleEn": "Reply to that client email today.",
           "exampleSq": "Përgjigju atij emaili të klientit sot.",
           "collocations": []
@@ -171,7 +171,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "laptop",
+          "meaningSq": "kompjuter portativ",
           "exampleEn": "Bring your laptop to the meeting.",
           "exampleSq": "Sill laptopin në takim.",
           "collocations": []
@@ -187,7 +187,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "printer",
+          "meaningSq": "pajisje printimi",
           "exampleEn": "The office printer needs paper.",
           "exampleSq": "Printeri i zyrës ka nevojë për letër.",
           "collocations": []
@@ -196,16 +196,16 @@
     },
     {
       "id": "v-a1-u10-work-desk",
-      "lemma": "desk",
+      "lemma": "mechanic",
       "pos": "noun",
-      "ipaUs": "/desk/",
-      "ipaUk": "/desk/",
+      "ipaUs": "/mechanic/",
+      "ipaUk": "/mechanic/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "tavolinë zyre",
-          "exampleEn": "Keep your desk organized.",
-          "exampleSq": "Mbaje tavolinën e zyrës të organizuar.",
+          "meaningSq": "mekanik",
+          "exampleEn": "The mechanic checked the car brakes.",
+          "exampleSq": "Mekaniku kontrolloi frenat e makinës.",
           "collocations": []
         }
       ]
@@ -537,15 +537,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"salary\" në kontekstin e mësimit?",
       "options": [
-        "punë / vend pune",
-        "karrierë",
-        "zyrë",
-        "pagë mujore"
+        "arkitekt",
+        "pagë mujore",
+        "kontabilist",
+        "detyrë"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"salary\" në shqip do të thotë \"pagë mujore\". Shembull: \"The monthly salary is paid on time.\""
     },
     {
@@ -554,12 +552,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "meeting",
       "options": [
-        "job",
         "meeting",
-        "career",
-        "office"
+        "accountant",
+        "laptop",
+        "resume"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -599,8 +597,7 @@
       ],
       "hintSq": "Përdor fjalën \"laptop\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Bring your laptop to the meeting.\"."
     },
@@ -609,15 +606,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"printer\" në kontekstin e mësimit?",
       "options": [
-        "printer",
-        "punë / vend pune",
-        "karrierë",
-        "zyrë"
+        "projekt",
+        "aftësi",
+        "pajisje printimi",
+        "CV / jetëshkrim"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"printer\" në shqip do të thotë \"printer\". Shembull: \"The office printer needs paper.\""
     },
     {
@@ -626,12 +621,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "desk",
       "options": [
-        "job",
-        "career",
+        "earn",
         "desk",
-        "office"
+        "plumber",
+        "doctor"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -671,8 +666,7 @@
       ],
       "hintSq": "Përdor fjalën \"client\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Always listen to the client.\"."
     },
@@ -681,15 +675,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"project\" në kontekstin e mësimit?",
       "options": [
-        "punë / vend pune",
-        "projekt",
-        "karrierë",
-        "zyrë"
+        "me kohë të pjesshme",
+        "takim / mbledhje",
+        "bukëpjekës",
+        "projekt"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"project\" në shqip do të thotë \"projekt\". Shembull: \"Our new project starts in May.\""
     },
     {
@@ -698,12 +690,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "task",
       "options": [
-        "job",
-        "career",
-        "office",
-        "task"
+        "artist",
+        "developer",
+        "task",
+        "goal"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -742,8 +734,7 @@
       ],
       "hintSq": "Përdor fjalën \"skill\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Communication is an important skill.\"."
     }

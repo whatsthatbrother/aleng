@@ -1,52 +1,67 @@
 {
   "id": "a1-speak-07-city",
   "cefr": "A1",
-  "titleSq": "Bisedë: Qyteti dhe drejtimet",
-  "settingSq": "Praktiko një bisedë reale mbi \"Qyteti dhe drejtimet\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Si të shkosh te stacioni qendror",
+  "settingSq": "Ndodhesh në qendër të një qyteti të ri dhe pyet një kalimtar për rrugën drejt stacionit.",
+  "aiPersonaName": "Liam",
+  "aiPersonaRoleSq": "Kalimtari vendas",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Qyteti dhe drejtimet\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Pyet me mirësjellje ku ndodhet stacioni",
+    "Konfirmo drejtimin (majtas, djathtas, drejt)",
+    "Pyet sa minuta larg është në këmbë"
   ],
   "targetPhrases": [
-    "Cross the street at the lights.",
-    "The museum is on the main avenue."
+    "Excuse me, where is the central station?",
+    "Do I turn left at the traffic light?",
+    "How many minutes is it on foot?"
   ],
   "turns": [
     {
       "id": "a1-speak-07-city-t1",
-      "aiTextEn": "Hi! Let's talk about city. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"street\"",
-      "hintEn": "Cross the street at the lights.",
+      "aiTextEn": "Hello! You look a bit lost. Can I help you find a place?",
+      "aiTranslationSq": "Përshëndetje! Dukesh pak i humbur. A mund të të ndihmoj të gjesh ndonjë vend?",
+      "goalSq": "Pyet për stacionin ose farmacinë",
+      "hintEn": "Excuse me, where is the central station?",
       "acceptedKeywords": [
+        "station",
+        "pharmacy",
+        "where",
+        "excuse",
         "street"
       ],
-      "sampleReplyEn": "Cross the street at the lights."
+      "sampleReplyEn": "Excuse me, could you tell me where the central station is?"
     },
     {
       "id": "a1-speak-07-city-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"avenue\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"avenue\"?",
-      "goalSq": "Përdor \"avenue\" në fjali",
-      "hintEn": "The museum is on the main avenue.",
+      "aiTextEn": "Sure! Walk straight along this street and turn right at the square.",
+      "aiTranslationSq": "Patjetër! Ec drejt përgjatë kësaj rruge dhe kthehu djathtas te sheshi.",
+      "goalSq": "Konfirmo drejtimin ose semaforin",
+      "hintEn": "So I go straight and turn right at the square?",
       "acceptedKeywords": [
-        "avenue"
+        "straight",
+        "right",
+        "left",
+        "square",
+        "traffic",
+        "corner"
       ],
-      "sampleReplyEn": "The museum is on the main avenue."
+      "sampleReplyEn": "So I go straight to the square and turn right at the corner?"
     },
     {
       "id": "a1-speak-07-city-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"square\"",
-      "hintEn": "Let's meet in the city square.",
+      "aiTextEn": "Yes, exactly! You will see the bridge right after that.",
+      "aiTranslationSq": "Po, pikërisht! Do ta shohësh urën menjëherë pas saj.",
+      "goalSq": "Pyet sa larg është dhe falëndero",
+      "hintEn": "How far is it? Thank you so much!",
       "acceptedKeywords": [
-        "square"
+        "minutes",
+        "far",
+        "thank",
+        "walk",
+        "foot"
       ],
-      "sampleReplyEn": "Let's meet in the city square."
+      "sampleReplyEn": "How many minutes is it on foot? Thank you so much!"
     }
   ]
 }

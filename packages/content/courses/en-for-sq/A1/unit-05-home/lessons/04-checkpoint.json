@@ -13,11 +13,11 @@
       "promptSq": "Cila fjali është e saktë?",
       "options": [
         "In my room has a desk.",
-        "There is a desk in my room.",
         "There are a desk in my room.",
-        "I am in home."
+        "I am in home.",
+        "There is a desk in my room."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Përdor 'There is' për njëjës dhe 'in my room'.",
       "errorTags": []
     },
@@ -79,12 +79,12 @@
       "promptSq": "Dëgjo dhe zgjidh:",
       "audioTextEn": "There is a big table in the kitchen.",
       "options": [
-        "Ka dy karrige në dhomë.",
         "Ka një tavolinë të madhe në kuzhinë.",
+        "Ka dy karrige në dhomë.",
         "Jam në shtëpi tani.",
         "Ku është banjoja?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Big table' = tavolinë e madhe; 'kitchen' = kuzhinë.",
       "errorTags": []
     },
@@ -93,16 +93,14 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"key\"?",
       "options": [
-        "familje",
-        "bibliotekë",
         "çelës",
-        "faturë"
+        "i rregullt",
+        "laj",
+        "poshtë (në katin përdhes)"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "\"key\" do të thotë \"çelës\". Shembull: \"Where is my house key?\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u05-l04-checkpoint-ex07",
@@ -128,18 +126,16 @@
     {
       "id": "a1-u05-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"living room\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Old books are stored in the attic.\", çfarë do të thotë \"attic\"?",
       "options": [
-        "dhomë",
-        "kuzhinë",
-        "dhomë gjumi",
-        "dhomë ndenjeje"
+        "tavolinë pune",
+        "papafingo",
+        "peshqir",
+        "qilim"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"living room\" në shqip do të thotë \"dhomë ndenjeje\". Shembull: \"We watch films in the living room.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "\"attic\" në shqip do të thotë \"papafingo\" («Librat e vjetër ruhen në papafingo.»)."
     },
     {
       "id": "a1-u05-l04-checkpoint-ex09",
@@ -147,12 +143,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "balcony",
       "options": [
-        "room",
-        "kitchen",
+        "curtain",
         "balcony",
-        "bedroom"
+        "comfortable",
+        "spacious"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -192,8 +188,7 @@
       ],
       "hintSq": "Përdor fjalën \"door\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Please close the front door.\"."
     },
@@ -202,15 +197,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"window\" në kontekstin e mësimit?",
       "options": [
+        "i rehatshëm",
+        "marr / jap me qira",
         "dritare",
-        "dhomë",
-        "kuzhinë",
-        "dhomë gjumi"
+        "brenda"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"window\" në shqip do të thotë \"dritare\". Shembull: \"Open the window for fresh air.\""
     }
   ]

@@ -125,12 +125,12 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh fjalinë e saktë:",
       "options": [
+        "This advice is great.",
         "These advices are great.",
         "Those luggages were heavy.",
-        "This advice is great.",
         "This advices is great."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_UNCOUNTABLE"
       ],
@@ -216,11 +216,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "The flight delayed yesterday.",
+        "The flight was delayed yesterday.",
         "The flight were delayed yesterday.",
-        "Where is my luggage?",
-        "The flight was delayed yesterday."
+        "Where is my luggage?"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "Fluturimi u vonua nga kushtet/kompania, prandaj duhet forma pësore 'was delayed'. Forma e saktë: \"The flight was delayed yesterday.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
@@ -259,15 +259,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"luggage\" në kontekstin e mësimit?",
       "options": [
+        "për çdo rast",
+        "zgjidh / rregulloj",
         "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "doganë",
-        "kontroll sigurie"
+        "ambasadë"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"luggage\" në shqip do të thotë \"bagazhe (e panumërueshme)\". Shembull: \"Keep your luggage close by.\""
     },
     {
@@ -276,12 +274,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "baggage claim",
       "options": [
-        "luggage",
-        "customs",
-        "security",
-        "baggage claim"
+        "unexpected",
+        "calmly",
+        "baggage claim",
+        "detour"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -318,10 +316,7 @@
         "Remove liquids at airport security"
       ],
       "hintSq": "Përdor fjalën \"security\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Remove liquids at airport security.\"."
     },
     {
@@ -329,15 +324,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"lounge\" në kontekstin e mësimit?",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "sallë pritjeje",
-        "marrja e bagazheve",
-        "doganë"
+        "me qetësi",
+        "zgjidh / rregulloj",
+        "sipas orarit",
+        "sallë pritjeje"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"lounge\" në shqip do të thotë \"sallë pritjeje\". Shembull: \"We waited in the departure lounge.\""
     }
   ]

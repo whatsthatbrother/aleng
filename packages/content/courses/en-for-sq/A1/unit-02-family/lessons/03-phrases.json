@@ -55,11 +55,11 @@
       "promptSq": "Si thua 'Të fala familjes!' në anglisht?",
       "options": [
         "Tell hello your family.",
-        "Say hi to your family!",
         "Give family hello.",
-        "How old is your family?"
+        "How old is your family?",
+        "Say hi to your family!"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Say hi to...' është shprehja e saktë për 'bëj të fala'.",
       "errorTags": [
         "ALB_SAY_TELL"
@@ -71,12 +71,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "How old are you?",
       "options": [
-        "Si je?",
         "Sa vjeç je?",
-        "Nga je?",
-        "Si quhesh?"
+        "proud",
+        "age",
+        "parents"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'How old are you?' pyet për moshën.",
       "errorTags": []
     },
@@ -148,15 +148,13 @@
       "audioTextEn": "This is my brother, Besnik.",
       "options": [
         "Ata nuk janë nga Londra.",
-        "Kur hyn në një intervistë pune",
         "Ky është vëllai im, Besniku.",
+        "Kur hyn në një intervistë pune",
         "Prindërit e mi jetojnë në Kosovë."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "\"This is my brother, Besnik.\" do të thotë \"Ky është vëllai im, Besniku.\". Mënyra më natyrale për të prezantuar dikë në grup.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u02-l03-phrases-ex07",
@@ -184,15 +182,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"child\" në kontekstin e mësimit?",
       "options": [
-        "bir / djalë",
-        "bijë / vajzë",
         "fëmijë",
-        "bashkëshort / burrë"
+        "bashkëshorte / grua",
+        "mbesë (vajza e vëllait/motrës)",
+        "i afërm"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"child\" në shqip do të thotë \"fëmijë\". Shembull: \"Every child needs care.\""
     },
     {
@@ -201,12 +197,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "twin",
       "options": [
+        "sister",
         "son",
-        "daughter",
-        "husband",
-        "twin"
+        "twin",
+        "uncle"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -244,10 +240,7 @@
         "All our relatives came to dinner"
       ],
       "hintSq": "Përdor fjalën \"relative\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"All our relatives came to dinner.\"."
     },
     {
@@ -255,15 +248,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"guest\" në kontekstin e mësimit?",
       "options": [
-        "bir / djalë",
-        "bijë / vajzë",
-        "bashkëshort / burrë",
-        "mysafir"
+        "mbiemër",
+        "mysafir",
+        "i gjatë",
+        "dua / dashuroj"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"guest\" në shqip do të thotë \"mysafir\". Shembull: \"We prepare coffee for every guest.\""
     }
   ]

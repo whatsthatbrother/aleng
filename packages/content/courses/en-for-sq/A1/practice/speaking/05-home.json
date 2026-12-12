@@ -1,52 +1,68 @@
 {
   "id": "a1-speak-05-home",
   "cefr": "A1",
-  "titleSq": "Bisedë: Shtëpia dhe dhomat",
-  "settingSq": "Praktiko një bisedë reale mbi \"Shtëpia dhe dhomat\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Përshkrimi i apartamentit tënd",
+  "settingSq": "Po flet me një agjent imobiliar për llojin e shtëpisë ose apartamentit që kërkon.",
+  "aiPersonaName": "David",
+  "aiPersonaRoleSq": "Agjenti imobiliar",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Shtëpia dhe dhomat\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Thuaj sa dhoma gjumi të duhen",
+    "Përmend nëse dëshiron ballkon ose kopsht",
+    "Pyet për kuzhinën ose banjon"
   ],
   "targetPhrases": [
-    "This room is bright and clean.",
-    "We cook dinner in the kitchen."
+    "I am looking for a bright apartment.",
+    "I need two bedrooms and a small balcony.",
+    "Is there a table in the kitchen?"
   ],
   "turns": [
     {
       "id": "a1-speak-05-home-t1",
-      "aiTextEn": "Hi! Let's talk about home. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"room\"",
-      "hintEn": "This room is bright and clean.",
+      "aiTextEn": "Welcome to our office! How many bedrooms do you need in your new home?",
+      "aiTranslationSq": "Mirë se vini në zyrën tonë! Sa dhoma gjumi ju duhen në shtëpinë e re?",
+      "goalSq": "Trego numrin e dhomave të gjumit",
+      "hintEn": "I need two bedrooms and a sunny living room.",
       "acceptedKeywords": [
-        "room"
+        "bedroom",
+        "bedrooms",
+        "room",
+        "living",
+        "house",
+        "apartment"
       ],
-      "sampleReplyEn": "This room is bright and clean."
+      "sampleReplyEn": "I need two bedrooms and a bright living room."
     },
     {
       "id": "a1-speak-05-home-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"kitchen\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"kitchen\"?",
-      "goalSq": "Përdor \"kitchen\" në fjali",
-      "hintEn": "We cook dinner in the kitchen.",
+      "aiTextEn": "Got it. Is a balcony or a small garden important to you?",
+      "aiTranslationSq": "E kuptova. A është i rëndësishëm për ju një ballkon apo një kopsht i vogël?",
+      "goalSq": "Përgjigju për ballkonin ose kopshtin",
+      "hintEn": "Yes, I would love a small balcony.",
       "acceptedKeywords": [
-        "kitchen"
+        "balcony",
+        "garden",
+        "yes",
+        "quiet",
+        "window"
       ],
-      "sampleReplyEn": "We cook dinner in the kitchen."
+      "sampleReplyEn": "Yes, a quiet balcony is very important to me."
     },
     {
       "id": "a1-speak-05-home-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"bedroom\"",
-      "hintEn": "My bedroom has a small balcony.",
+      "aiTextEn": "I have a great place on Oak Street! Do you have any questions about the kitchen or bathroom?",
+      "aiTranslationSq": "Kam një vend të shkëlqyer në rrugën Oak! A keni ndonjë pyetje për kuzhinën apo banjon?",
+      "goalSq": "Bëj një pyetje për kuzhinën ose mobiljet",
+      "hintEn": "Is there a table and chairs in the kitchen?",
       "acceptedKeywords": [
-        "bedroom"
+        "kitchen",
+        "bathroom",
+        "table",
+        "chair",
+        "chairs",
+        "there"
       ],
-      "sampleReplyEn": "My bedroom has a small balcony."
+      "sampleReplyEn": "Yes, is there a dining table and chairs in the kitchen?"
     }
   ]
 }

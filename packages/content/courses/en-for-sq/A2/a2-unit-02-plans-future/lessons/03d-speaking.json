@@ -11,215 +11,256 @@
     {
       "id": "a2-u02-plans-future-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"agenda\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Planet e tua për muajin e ardhshëm», Ben të thotë: \"So, what are your main plans for next month?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "plan",
-        "synim / qëllim",
-        "rend dite",
-        "objektiv"
+        "Yes, my top priority is sending the documents before Friday's deadline.",
+        "I am going to apply for a summer language course in Vienna.",
+        "I will probably take a short weekend trip to the coast.",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"agenda\" në shqip do të thotë \"rend dite\". Shembull: \"Check the meeting agenda first.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Trego një plan me 'am going to'\", përgjigjja model është: \"I am going to apply for a summer language course in Vienna.\"."
     },
     {
       "id": "a2-u02-plans-future-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "deadline",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Planet e tua për muajin e ardhshëm», Ben pyet: \"Nice! Do you have a specific deadline or priority to finish first?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "deadline",
-        "plan",
-        "intention",
-        "goal"
+        "I am going to apply for a summer language course in Vienna.",
+        "I will probably take a short weekend trip to the coast.",
+        "Yes, my top priority is sending the documents before Friday's deadline.",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"deadline\" (afat përfundimtar)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Përmend përparësinë ose afatin\" është: \"Yes, my top priority is sending the documents before Friday's deadline.\"."
     },
     {
       "id": "a2-u02-plans-future-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mbaje premtimin ndaj ekipit.\"",
-      "tokens": [
-        "Keep",
-        "your",
-        "promise",
-        "to",
-        "the",
-        "team",
-        "is",
-        "are",
-        "a"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Planet e tua për muajin e ardhshëm», Ben thotë: \"And how will you relax once that is done?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "I am going to apply for a summer language course in Vienna.",
+        "Yes, my top priority is sending the documents before Friday's deadline.",
+        "I usually prefer green tea instead of cold lemonade.",
+        "I will probably take a short weekend trip to the coast."
       ],
-      "acceptedEn": [
-        "Keep your promise to the team.",
-        "Keep your promise to the team"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Keep your promise to the team.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"I will probably take a short weekend trip to the coast.\"."
     },
     {
       "id": "a2-u02-plans-future-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Cili është parashikimi yt për ndeshjen?\"",
-      "acceptedEn": [
-        "What is your prediction for the match?",
-        "What is your prediction for the match"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Ben në «Planet e tua për muajin e ardhshëm» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "So, what are your main plans for next month?",
+      "options": [
+        "Pra, cilat janë planet e tua kryesore për muajin e ardhshëm?",
+        "Shkëlqyeshëm! A ke ndonjë afat ose përparësi që duhet ta mbarosh më parë?",
+        "Po si do të çlodhesh pasi ta mbarosh këtë?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
       ],
-      "hintSq": "Përdor fjalën \"prediction\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"What is your prediction for the match?\"."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Ben tha: \"So, what are your main plans for next month?\" → \"Pra, cilat janë planet e tua kryesore për muajin e ardhshëm?\"."
     },
     {
       "id": "a2-u02-plans-future-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"arrangement\" në kontekstin e mësimit?",
-      "options": [
-        "plan",
-        "synim / qëllim",
-        "objektiv",
-        "marrëveshje / organizim"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"arrangement\" në shqip do të thotë \"marrëveshje / organizim\". Shembull: \"We made arrangements for the trip.\""
-    },
-    {
-      "id": "a2-u02-plans-future-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "opportunity",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Planet e tua për muajin e ardhshëm» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "I am going to take an English exam next month.",
       "options": [
-        "plan",
-        "opportunity",
-        "intention",
-        "goal"
+        "My deadline is on the fifteenth.",
+        "I am going to take an English exam next month.",
+        "I will probably celebrate with my friends.",
+        "My cousin bought a yellow bicycle last winter."
       ],
       "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"opportunity\" (mundësi)."
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"I am going to take an English exam next month.\"."
+    },
+    {
+      "id": "a2-u02-plans-future-l03d-speaking-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e tretë të Ben në «Planet e tua për muajin e ardhshëm» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "And how will you relax once that is done?",
+      "options": [
+        "So, what are your main plans for next month?",
+        "Nice! Do you have a specific deadline or priority to finish first?",
+        "And how will you relax once that is done?",
+        "I am going to take an English exam next month."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"And how will you relax once that is done?\" (Po si do të çlodhesh pasi ta mbarosh këtë?)."
     },
     {
       "id": "a2-u02-plans-future-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Planet e tua për muajin e ardhshëm» (Trego një plan me 'am going to'):",
+      "sentenceWithBlank": "I am ___ to apply for a summer language course in Vienna.",
+      "accepted": [
+        "going"
+      ],
+      "options": [
+        "going",
+        "tonight",
+        "someday",
+        "probably"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I am going to apply for a summer language course in Vienna.\"."
+    },
+    {
+      "id": "a2-u02-plans-future-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Planet e tua për muajin e ardhshëm» (Përmend përparësinë ose afatin):",
+      "sentenceWithBlank": "Yes, my top priority is sending the documents before Friday's ___.",
+      "accepted": [
+        "deadline"
+      ],
+      "options": [
+        "deadline",
+        "arrangement",
+        "opportunity",
+        "intend"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Yes, my top priority is sending the documents before Friday's deadline.\"."
+    },
+    {
+      "id": "a2-u02-plans-future-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kam ndërmend të studioj jashtë.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Planet e tua për muajin e ardhshëm» (Trego një plan me 'am going to'):",
       "tokens": [
-        "I",
-        "intend",
         "to",
-        "study",
-        "abroad",
-        "is",
-        "are",
-        "the"
+        "course",
+        "am",
+        "Vienna",
+        "have",
+        "apply",
+        "going",
+        "a",
+        "summer",
+        "I",
+        "for",
+        "in",
+        "on",
+        "language",
+        "at"
       ],
       "acceptedEn": [
-        "I intend to study abroad.",
-        "I intend to study abroad"
+        "I am going to apply for a summer language course in Vienna.",
+        "I am going to apply for a summer language course in Vienna"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"I am going to apply for a summer language course in Vienna.\"."
+    },
+    {
+      "id": "a2-u02-plans-future-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Planet e tua për muajin e ardhshëm» (Përmend përparësinë ose afatin):",
+      "tokens": [
+        "my",
+        "priority",
+        "top",
+        "sending",
+        "before",
+        "Yes",
+        "the",
+        "Friday's",
+        "documents",
+        "deadline",
+        "is"
+      ],
+      "acceptedEn": [
+        "Yes, my top priority is sending the documents before Friday's deadline.",
+        "Yes my top priority is sending the documents before Friday's deadline"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"I intend to study abroad.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u02-plans-future-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Presim pesëdhjetë mysafirë sonte.\"",
-      "acceptedEn": [
-        "We expect fifty guests tonight.",
-        "We expect fifty guests tonight"
-      ],
-      "hintSq": "Përdor fjalën \"expect\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We expect fifty guests tonight.\"."
-    },
-    {
-      "id": "a2-u02-plans-future-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"hope\" në kontekstin e mësimit?",
-      "options": [
-        "shpresoj",
-        "plan",
-        "synim / qëllim",
-        "objektiv"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"hope\" në shqip do të thotë \"shpresoj\". Shembull: \"I hope the weather stays warm.\""
-    },
-    {
-      "id": "a2-u02-plans-future-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "arrange",
-      "options": [
-        "plan",
-        "intention",
-        "arrange",
-        "goal"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"arrange\" (organizoj / caktoj)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"Yes, my top priority is sending the documents before Friday's deadline.\"."
     },
     {
       "id": "a2-u02-plans-future-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ju lutem konfirmoni pjesëmarrjen.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Planet e tua për muajin e ardhshëm» (Përdor 'will probably'):",
       "tokens": [
-        "Please",
-        "confirm",
-        "your",
-        "attendance",
+        "I",
+        "to",
+        "weekend",
+        "will",
+        "a",
         "is",
+        "probably",
         "are",
-        "to"
+        "trip",
+        "coast",
+        "short",
+        "the",
+        "take",
+        "did"
       ],
       "acceptedEn": [
-        "Please confirm your attendance.",
-        "Please confirm your attendance"
+        "I will probably take a short weekend trip to the coast.",
+        "I will probably take a short weekend trip to the coast"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Please confirm your attendance.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"I will probably take a short weekend trip to the coast.\"."
     },
     {
       "id": "a2-u02-plans-future-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Na u desh ta shtynim piknikun.\"",
-      "acceptedEn": [
-        "We had to postpone the picnic.",
-        "We had to postpone the picnic"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Ben në «Planet e tua për muajin e ardhshëm» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a2-u02-plans-future-l03d-speaking-ex12-p1",
+          "en": "So, what are your main plans for next month?",
+          "sq": "Trego një plan me 'am going to'"
+        },
+        {
+          "id": "a2-u02-plans-future-l03d-speaking-ex12-p2",
+          "en": "Nice! Do you have a specific deadline or priority to finish first?",
+          "sq": "Përmend përparësinë ose afatin"
+        },
+        {
+          "id": "a2-u02-plans-future-l03d-speaking-ex12-p3",
+          "en": "And how will you relax once that is done?",
+          "sq": "Përdor 'will probably'"
+        }
       ],
-      "hintSq": "Përdor fjalën \"postpone\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We had to postpone the picnic.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Planet e tua për muajin e ardhshëm»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Planet e tua për muajin e ardhshëm",
+      "en": "I am going to take an English exam next month.  •  My deadline is on the fifteenth.  •  I will probably celebrate with my friends.",
+      "noteSq": "Një mik të pyet çfarë planesh ke për muajin e ardhshëm dhe si po i organizon. Objektivat: Përdor 'going to' për një plan të vendosur; Përmend një afat ose datë specifike; Përdor 'will probably' për një parashikim."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Ben (Miku yt)",
+      "items": [
+        {
+          "en": "Ben: \"So, what are your main plans for next month?\"  →  Ti: \"I am going to apply for a summer language course in Vienna.\"",
+          "sq": "Pra, cilat janë planet e tua kryesore për muajin e ardhshëm? (Objektivi: Trego një plan me 'am going to')"
+        },
+        {
+          "en": "Ben: \"Nice! Do you have a specific deadline or priority to finish first?\"  →  Ti: \"Yes, my top priority is sending the documents before Friday's deadline.\"",
+          "sq": "Shkëlqyeshëm! A ke ndonjë afat ose përparësi që duhet ta mbarosh më parë? (Objektivi: Përmend përparësinë ose afatin)"
+        },
+        {
+          "en": "Ben: \"And how will you relax once that is done?\"  →  Ti: \"I will probably take a short weekend trip to the coast.\"",
+          "sq": "Po si do të çlodhesh pasi ta mbarosh këtë? (Objektivi: Përdor 'will probably')"
+        }
+      ]
     }
   ]
 }

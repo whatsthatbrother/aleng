@@ -69,12 +69,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "Are you free this weekend?",
       "options": [
+        "A je i lirë këtë fundjavë?",
         "Çfarë bën në kohën e lirë?",
         "Shohim një film sonte?",
-        "A je i lirë këtë fundjavë?",
         "Ndoshta herën tjetër!"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "'Free this weekend' = i lirë këtë fundjavë.",
       "errorTags": []
     },
@@ -146,15 +146,13 @@
       "audioTextEn": "Are you free this weekend?",
       "options": [
         "Është shumë ftohtë në dimër.",
+        "A je i/e lirë këtë fundjavë?",
         "Bibliotekë (ku lexon e huazon libra)",
-        "Shkojmë në palestër çdo ditë.",
-        "A je i/e lirë këtë fundjavë?"
+        "Shkojmë në palestër çdo ditë."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "\"Are you free this weekend?\" do të thotë \"A je i/e lirë këtë fundjavë?\". Hapi i parë kur do të ftosh një mik për kafe ose film.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u11-l03-phrases-ex07",
@@ -183,14 +181,12 @@
       "promptSq": "Çfarë do të thotë \"swimming\" në kontekstin e mësimit?",
       "options": [
         "not",
-        "hobi",
-        "muzikë",
-        "këngë"
+        "roman",
+        "çiklizëm",
+        "ecje në natyrë / mal"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"swimming\" në shqip do të thotë \"not\". Shembull: \"Swimming keeps your body strong.\""
     },
     {
@@ -199,12 +195,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "cycling",
       "options": [
+        "practice",
+        "exciting",
         "cycling",
-        "hobby",
-        "music",
-        "song"
+        "creative"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -242,10 +238,7 @@
         "Morning running gives me energy"
       ],
       "hintSq": "Përdor fjalën \"running\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Morning running gives me energy.\"."
     },
     {
@@ -253,15 +246,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"chess\" në kontekstin e mësimit?",
       "options": [
-        "hobi",
+        "kopshtari",
         "shah",
-        "muzikë",
-        "këngë"
+        "koncert",
+        "luaj"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"chess\" në shqip do të thotë \"shah\". Shembull: \"My grandfather taught me chess.\""
     }
   ]

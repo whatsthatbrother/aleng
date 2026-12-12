@@ -11,215 +11,236 @@
     {
       "id": "a1-u01-hello-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"question\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Mesazh prezantimi për grupin e kursit» (mesazh), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "pyetje",
-        "mirëseardhje",
-        "student / nxënës",
-        "mësues / mësuese"
+        "Sincerely yours, signed at the beginning,",
+        "Hello everyone!",
+        "Please find attached invoice number four.",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"question\" në shqip do të thotë \"pyetje\". Shembull: \"Can I ask a question?\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë mesazh është: \"Hello everyone!\"."
     },
     {
       "id": "a1-u01-hello-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "answer",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Mesazh prezantimi për grupin e kursit»: \"My name is Era, ___ I am from Durrës.\"",
       "options": [
-        "welcome",
-        "student",
-        "teacher",
-        "answer"
+        "because",
+        "but",
+        "and",
+        "so"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"answer\" (përgjigje)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a1-u01-hello-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Njerëzit buzëqeshin kur takohen.\"",
-      "tokens": [
-        "People",
-        "smile",
-        "when",
-        "they",
-        "meet",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Mesazh prezantimi për grupin e kursit» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "I is a new student in this English class because I want to travel and make new friends.",
+        "am a new student in this English class because I want to travel and make new friends.",
+        "I am a new student on this English class because I want to travel and make new friends.",
+        "I am a new student in this English class because I want to travel and make new friends."
       ],
-      "acceptedEn": [
-        "People smile when they meet.",
-        "People smile when they meet"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"People smile when they meet.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"I am a new student in this English class because I want to travel and make new friends.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a1-u01-hello-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Gëzohem që po njihemi sot.\"",
-      "acceptedEn": [
-        "Nice to meet you today.",
-        "Nice to meet you today"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Mesazh prezantimi për grupin e kursit»?",
+      "options": [
+        "Nice to meet you all!",
+        "Hello! My name is new and I start here.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"meet\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Nice to meet you today.\"."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"Nice to meet you all!\"."
     },
     {
       "id": "a1-u01-hello-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"speak\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Mesazh prezantimi për grupin e kursit» — Përshëndetje në fillim (\"hello\"):",
+      "sentenceWithBlank": "___ everyone!",
+      "accepted": [
+        "Hello",
+        "hello"
+      ],
       "options": [
-        "mirëseardhje",
-        "flas",
-        "student / nxënës",
-        "mësues / mësuese"
+        "Hello",
+        "good morning",
+        "goodbye",
+        "please"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"speak\" në shqip do të thotë \"flas\". Shembull: \"Do you speak English?\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"Hello\": \"Hello everyone!\"."
     },
     {
       "id": "a1-u01-hello-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "learn",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Mesazh prezantimi për grupin e kursit» — Trego emrin tënd (\"name\"):",
+      "sentenceWithBlank": "My ___ is Era, and I am from Durrës.",
+      "accepted": [
+        "name"
+      ],
       "options": [
-        "learn",
-        "welcome",
-        "student",
-        "teacher"
+        "name",
+        "good evening",
+        "good night",
+        "excuse me"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"learn\" (mësoj)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"name\": \"My name is Era, and I am from Durrës.\"."
     },
     {
       "id": "a1-u01-hello-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Unë jetoj pranë qendrës.\"",
-      "tokens": [
-        "I",
-        "live",
-        "near",
-        "the",
-        "center",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Mesazh prezantimi për grupin e kursit» — Mbyll me një frazë të sjellshme (\"nice\"):",
+      "sentenceWithBlank": "___ to meet you all!",
+      "accepted": [
+        "Nice",
+        "nice"
       ],
-      "acceptedEn": [
-        "I live near the center.",
-        "I live near the center"
+      "options": [
+        "Nice",
+        "greeting",
+        "classmate",
+        "nickname"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I live near the center.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"Nice\": \"Nice to meet you all!\"."
     },
     {
       "id": "a1-u01-hello-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ata punojnë në bankë.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Mesazh prezantimi për grupin e kursit»: \"Emri im është Era dhe jam nga Durrësi.\"",
+      "tokens": [
+        "name",
+        "and",
+        "My",
+        "from",
+        "to",
+        "was",
+        "Durrës",
+        "am",
+        "I",
+        "is",
+        "Era",
+        "are"
+      ],
       "acceptedEn": [
-        "They work in a bank.",
-        "They work in a bank"
+        "My name is Era, and I am from Durrës.",
+        "My name is Era and I am from Durrës"
       ],
-      "hintSq": "Përdor fjalën \"work\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"They work in a bank.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"My name is Era, and I am from Durrës.\"."
     },
     {
       "id": "a1-u01-hello-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"study\" në kontekstin e mësimit?",
-      "options": [
-        "mirëseardhje",
-        "student / nxënës",
-        "studioj",
-        "mësues / mësuese"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"study\" në shqip do të thotë \"studioj\". Shembull: \"I study every evening.\""
-    },
-    {
-      "id": "a1-u01-hello-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "listen",
-      "options": [
-        "welcome",
-        "listen",
-        "student",
-        "teacher"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"listen\" (dëgjoj)."
-    },
-    {
-      "id": "a1-u01-hello-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A mund ta përsërisni atë fjalë?\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Mesazh prezantimi për grupin e kursit»: \"Jam studente e re në këtë klasë anglishteje sepse dua të udhëtoj dhe të bëj miq të rinj.\"",
       "tokens": [
-        "Could",
-        "you",
-        "repeat",
-        "that",
-        "word",
-        "is",
-        "are",
-        "to"
+        "because",
+        "make",
+        "this",
+        "in",
+        "and",
+        "English",
+        "new",
+        "want",
+        "travel",
+        "I",
+        "to",
+        "I",
+        "friends",
+        "a",
+        "new",
+        "class",
+        "am",
+        "student"
       ],
       "acceptedEn": [
-        "Could you repeat that word?",
-        "Could you repeat that word"
+        "I am a new student in this English class because I want to travel and make new friends.",
+        "I am a new student in this English class because I want to travel and make new friends"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Could you repeat that word?\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"I am a new student in this English class because I want to travel and make new friends.\"."
+    },
+    {
+      "id": "a1-u01-hello-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Mesazh prezantimi për grupin e kursit»: \"Gëzohem që njihemi të gjithë!\"",
+      "tokens": [
+        "to",
+        "you",
+        "meet",
+        "the",
+        "is",
+        "a",
+        "Nice",
+        "all"
+      ],
+      "acceptedEn": [
+        "Nice to meet you all!",
+        "Nice to meet you all"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"Nice to meet you all!\"."
+    },
+    {
+      "id": "a1-u01-hello-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Mesazh prezantimi për grupin e kursit» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "My name is Era, and I am from Durrës.",
+      "options": [
+        "My name is Era, and I am from Durrës.",
+        "I am a new student in this English class because I want to travel and make new friends.",
+        "Nice to meet you all!",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"My name is Era, and I am from Durrës.\"."
     },
     {
       "id": "a1-u01-hello-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"E kuptoj mirë mësimin.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Mesazh prezantimi për grupin e kursit»: \"Emri im është Era dhe jam nga Durrësi.\"",
       "acceptedEn": [
-        "I understand the lesson well.",
-        "I understand the lesson well"
+        "My name is Era, and I am from Durrës.",
+        "My name is Era and I am from Durrës",
+        "My name is Era, and I am from Durrës"
       ],
-      "hintSq": "Përdor fjalën \"understand\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I understand the lesson well.\"."
+      "hintSq": "Përdor fjalorin e detyrës («hello», «name»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"My name is Era, and I am from Durrës.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Mesazh prezantimi për grupin e kursit",
+      "en": "Fjalët kyçe: hello  •  name  •  nice (min. 25 fjalë)",
+      "noteSq": "Shkruaj një mesazh të shkurtër (të paktën 25 fjalë) në grupin e klasës ku përshëndet shokët e rinj, tregon emrin, qytetin nga vjen dhe pse po mëson anglisht. Kontrollo: Fillove me përshëndetje dhe shkronjë të madhe; Përdore përemrin vetor 'I' para çdo foljeje; Lidhje fjalitë natyrshëm me 'and' ose 'because'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hello everyone! My name is Era, and I am from Durrës. I am a new student in this English class because I want to travel and make new friends. Nice to meet you all!",
+          "sq": "Përshëndetje të gjithëve! Emri im është Era dhe jam nga Durrësi. Jam studente e re në këtë klasë anglishteje sepse dua të udhëtoj dhe të bëj miq të rinj. Gëzohem që njihemi të gjithë!"
+        }
+      ]
     }
   ]
 }

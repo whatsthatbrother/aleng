@@ -1,52 +1,68 @@
 {
   "id": "a1-speak-08-shopping",
   "cefr": "A1",
-  "titleSq": "Bisedë: Blerjet dhe çmimet",
-  "settingSq": "Praktiko një bisedë reale mbi \"Blerjet dhe çmimet\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Blerja e një xhakete në dyqan",
+  "settingSq": "Je në një dyqan rrobash dhe kërkon masën dhe çmimin e një xhakete ose këmishe.",
+  "aiPersonaName": "Sophie",
+  "aiPersonaRoleSq": "Shitësja e dyqanit",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Blerjet dhe çmimet\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Kërko masën e duhur për rrobën",
+    "Pyet ku ndodhet kabina e provës",
+    "Pyet për çmimin dhe mënyrën e pagesës"
   ],
   "targetPhrases": [
-    "This clothes shop opens at nine.",
-    "Fresh vegetables are at the market."
+    "Do you have this shirt in medium?",
+    "Where is the fitting room, please?",
+    "How much is it? Can I pay by card?"
   ],
   "turns": [
     {
       "id": "a1-speak-08-shopping-t1",
-      "aiTextEn": "Hi! Let's talk about shopping. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"shop\"",
-      "hintEn": "This clothes shop opens at nine.",
+      "aiTextEn": "Hi there! Are you looking for anything special today?",
+      "aiTranslationSq": "Përshëndetje! A po kërkoni diçka të veçantë sot?",
+      "goalSq": "Thuaj çfarë rrobe dhe mase po kërkon",
+      "hintEn": "Yes, do you have this shirt in size medium?",
       "acceptedKeywords": [
-        "shop"
+        "shirt",
+        "size",
+        "medium",
+        "large",
+        "small",
+        "jacket"
       ],
-      "sampleReplyEn": "This clothes shop opens at nine."
+      "sampleReplyEn": "Yes, please. Do you have this shirt in size medium?"
     },
     {
       "id": "a1-speak-08-shopping-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"market\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"market\"?",
-      "goalSq": "Përdor \"market\" në fjali",
-      "hintEn": "Fresh vegetables are at the market.",
+      "aiTextEn": "Yes, here is a medium! Would you like to try it on?",
+      "aiTranslationSq": "Po, ja një masë M! A dëshironi ta provoni?",
+      "goalSq": "Pyet ku është kabina e provës",
+      "hintEn": "Yes, where is the fitting room, please?",
       "acceptedKeywords": [
-        "market"
+        "fitting",
+        "room",
+        "where",
+        "try",
+        "please"
       ],
-      "sampleReplyEn": "Fresh vegetables are at the market."
+      "sampleReplyEn": "Yes, please! Where is the fitting room?"
     },
     {
       "id": "a1-speak-08-shopping-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"mall\"",
-      "hintEn": "The shopping mall is busy today.",
+      "aiTextEn": "It looks great on you! Would you like to buy it?",
+      "aiTranslationSq": "Ju rri shkëlqyeshëm! A dëshironi ta blini?",
+      "goalSq": "Pyet për çmimin dhe si mund të paguash",
+      "hintEn": "How much is it? Can I pay by card?",
       "acceptedKeywords": [
-        "mall"
+        "much",
+        "price",
+        "card",
+        "cash",
+        "discount",
+        "take"
       ],
-      "sampleReplyEn": "The shopping mall is busy today."
+      "sampleReplyEn": "How much is it? I will take it and pay by card."
     }
   ]
 }

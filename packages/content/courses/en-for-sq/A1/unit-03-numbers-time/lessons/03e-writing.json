@@ -11,218 +11,223 @@
     {
       "id": "a1-u03-numbers-time-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"noon\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Mesazh për të caktuar një takim» (mesazh), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "mesditë",
-        "minutë",
-        "sekondë",
-        "gjysmë"
+        "Sincerely yours, signed at the beginning,",
+        "Hi Andi!",
+        "Please find attached invoice number four.",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"noon\" në shqip do të thotë \"mesditë\". Shembull: \"We eat lunch at noon.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë mesazh është: \"Hi Andi!\"."
     },
     {
       "id": "a1-u03-numbers-time-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "week",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Mesazh për të caktuar një takim»: \"I finish my class at ten thirty, ___ we can meet near the square at eleven o'clock.\"",
       "options": [
-        "minute",
-        "second",
-        "half",
-        "week"
+        "because",
+        "but",
+        "so",
+        "and"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"week\" (javë)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"so\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a1-u03-numbers-time-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Gushti është muaj i nxehtë.\"",
-      "tokens": [
-        "August",
-        "is",
-        "a",
-        "hot",
-        "month",
-        "are",
-        "to",
-        "the"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Mesazh për të caktuar një takim» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "I finish my class in ten thirty, so we can meet near the square at eleven o'clock.",
+        "I finish my class at ten thirty, so we can meet near square at eleven o'clock.",
+        "I finish my class at ten thirty, so we can to meet near the square at eleven o'clock.",
+        "I finish my class at ten thirty, so we can meet near the square at eleven o'clock."
       ],
-      "acceptedEn": [
-        "August is a hot month.",
-        "August is a hot month"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"August is a hot month.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"I finish my class at ten thirty, so we can meet near the square at eleven o'clock.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a1-u03-numbers-time-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Këtë vit po mësoj anglisht.\"",
-      "acceptedEn": [
-        "This year I am learning English.",
-        "This year I am learning English"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Mesazh për të caktuar një takim»?",
+      "options": [
+        "Please tell me if that time works for you!",
+        "Hello! My name is new and I start here.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"year\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"This year I am learning English.\"."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"Please tell me if that time works for you!\"."
     },
     {
       "id": "a1-u03-numbers-time-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"calendar\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Mesazh për të caktuar një takim» — Përmend ditën (\"tomorrow\"):",
+      "sentenceWithBlank": "Are you free ___ morning for coffee?",
+      "accepted": [
+        "tomorrow"
+      ],
       "options": [
-        "minutë",
-        "kalendar",
-        "sekondë",
-        "gjysmë"
+        "tomorrow",
+        "week",
+        "Monday",
+        "minute"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"calendar\" në shqip do të thotë \"kalendar\". Shembull: \"Check the date on the calendar.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"tomorrow\": \"Are you free tomorrow morning for coffee?\"."
     },
     {
       "id": "a1-u03-numbers-time-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "schedule",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Mesazh për të caktuar një takim» — Përmend kohën e ditës (\"morning\"):",
+      "sentenceWithBlank": "Are you free tomorrow ___ for coffee?",
+      "accepted": [
+        "morning"
+      ],
       "options": [
-        "schedule",
-        "minute",
-        "second",
-        "half"
+        "morning",
+        "midnight",
+        "noon",
+        "fortnight"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"schedule\" (orar)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"morning\": \"Are you free tomorrow morning for coffee?\"."
     },
     {
       "id": "a1-u03-numbers-time-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"E vendos alarmin në 6:45.\"",
-      "tokens": [
-        "I",
-        "set",
-        "my",
-        "alarm",
-        "for",
-        "6:45",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Mesazh për të caktuar një takim» — Pyet ose konfirmo orën (\"time\"):",
+      "sentenceWithBlank": "Please tell me if that ___ works for you!",
+      "accepted": [
+        "time"
       ],
-      "acceptedEn": [
-        "I set my alarm for 6:45.",
-        "I set my alarm for 6:45"
+      "options": [
+        "time",
+        "watch",
+        "Tuesday",
+        "Wednesday"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I set my alarm for 6:45.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"time\": \"Please tell me if that time works for you!\"."
     },
     {
       "id": "a1-u03-numbers-time-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ora në mur shkon para.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Mesazh për të caktuar një takim»: \"A je i lirë nesër në mëngjes për kafe?\"",
+      "tokens": [
+        "you",
+        "for",
+        "in",
+        "do",
+        "free",
+        "Are",
+        "were",
+        "coffee",
+        "tomorrow",
+        "morning"
+      ],
       "acceptedEn": [
-        "The clock on the wall is fast.",
-        "The clock on the wall is fast"
+        "Are you free tomorrow morning for coffee?",
+        "Are you free tomorrow morning for coffee"
       ],
-      "hintSq": "Përdor fjalën \"clock\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The clock on the wall is fast.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"Are you free tomorrow morning for coffee?\"."
     },
     {
       "id": "a1-u03-numbers-time-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"watch\" në kontekstin e mësimit?",
-      "options": [
-        "minutë",
-        "sekondë",
-        "orë dore",
-        "gjysmë"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"watch\" në shqip do të thotë \"orë dore\". Shembull: \"My watch shows ten o'clock.\""
-    },
-    {
-      "id": "a1-u03-numbers-time-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "Tuesday",
-      "options": [
-        "minute",
-        "Tuesday",
-        "second",
-        "half"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"Tuesday\" (e martë)."
-    },
-    {
-      "id": "a1-u03-numbers-time-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"E mërkura është mesi i javës.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Mesazh për të caktuar një takim»: \"Unë e mbaroj mësimin në dhjetë e gjysmë\"",
       "tokens": [
-        "Wednesday",
-        "is",
-        "the",
-        "middle",
-        "of",
-        "the",
-        "week",
-        "are",
-        "to",
-        "a"
+        "thirty",
+        "ten",
+        "I",
+        "at",
+        "finish",
+        "class",
+        "my"
       ],
       "acceptedEn": [
-        "Wednesday is the middle of the week.",
-        "Wednesday is the middle of the week"
+        "I finish my class at ten thirty"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Wednesday is the middle of the week.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"I finish my class at ten thirty\"."
+    },
+    {
+      "id": "a1-u03-numbers-time-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Mesazh për të caktuar një takim»: \"Të lutem më thuaj nëse të përshtatet kjo orë!\"",
+      "tokens": [
+        "you",
+        "Please",
+        "for",
+        "time",
+        "tell",
+        "in",
+        "if",
+        "at",
+        "that",
+        "works",
+        "me",
+        "on"
+      ],
+      "acceptedEn": [
+        "Please tell me if that time works for you!",
+        "Please tell me if that time works for you"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"Please tell me if that time works for you!\"."
+    },
+    {
+      "id": "a1-u03-numbers-time-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Mesazh për të caktuar një takim» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Are you free tomorrow morning for coffee?",
+      "options": [
+        "I finish my class at ten thirty, so we can meet near the square at eleven o'clock.",
+        "Please tell me if that time works for you!",
+        "Are you free tomorrow morning for coffee?",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Are you free tomorrow morning for coffee?\"."
     },
     {
       "id": "a1-u03-numbers-time-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Më telefono të enjten në mëngjes.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Mesazh për të caktuar një takim»: \"A je i lirë nesër në mëngjes për kafe?\"",
       "acceptedEn": [
-        "Call me on Thursday morning.",
-        "Call me on Thursday morning"
+        "Are you free tomorrow morning for coffee?",
+        "Are you free tomorrow morning for coffee"
       ],
-      "hintSq": "Përdor fjalën \"Thursday\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Call me on Thursday morning.\"."
+      "hintSq": "Përdor fjalorin e detyrës («tomorrow», «morning»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"Are you free tomorrow morning for coffee?\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Mesazh për të caktuar një takim",
+      "en": "Fjalët kyçe: tomorrow  •  morning  •  time (min. 25 fjalë)",
+      "noteSq": "Shkruaji një miku (të paktën 25 fjalë) për të propozuar ditën, orën dhe vendin ku do të takoheni këtë javë. Kontrollo: Përdore 'at' para orës dhe 'on' para ditëve të javës; Shkrove ditët e javës me shkronjë të madhe; Mbylle mesazhin me një pyetje konfirmimi."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hi Andi! Are you free tomorrow morning for coffee? I finish my class at ten thirty, so we can meet near the square at eleven o'clock. Please tell me if that time works for you!",
+          "sq": "Tung Andi! A je i lirë nesër në mëngjes për kafe? Unë e mbaroj mësimin në dhjetë e gjysmë, ndaj mund të takohemi pranë sheshit në orën njëmbëdhjetë. Të lutem më thuaj nëse të përshtatet kjo orë!"
+        }
+      ]
     }
   ]
 }

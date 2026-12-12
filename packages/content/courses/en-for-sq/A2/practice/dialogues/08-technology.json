@@ -1,85 +1,97 @@
 {
   "id": "a2-dial-08-technology",
   "cefr": "A2",
-  "titleEn": "Teknologjia dhe komunikimi online — Conversation",
-  "titleSq": "Dialog: Teknologjia dhe komunikimi online",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Teknologjia dhe komunikimi online\".",
-  "estMinutes": 3,
-  "xp": 20,
+  "titleEn": "Fixing a Slow Wi-Fi Connection",
+  "titleSq": "Zgjidhja e lidhjes së ngadaltë me Wi-Fi",
+  "settingSq": "Vesa nuk po arrin të bashkëngjitë një skedar në email sepse interneti i shtëpisë është shkëputur, ndaj i kërkon ndihmë vëllait.",
+  "estMinutes": 4,
+  "xp": 25,
   "speakers": [
     {
       "id": "a",
-      "name": "Arben",
-      "roleSq": "Folësi A"
+      "name": "Vesa",
+      "roleSq": "Motra"
     },
     {
       "id": "b",
-      "name": "Elena",
-      "roleSq": "Folësi B"
+      "name": "Dorian",
+      "roleSq": "Vëllai"
     }
   ],
   "transcript": [
     {
       "id": "a2-dial-08-technology-t1",
       "speakerId": "a",
-      "textEn": "Hi Elena! Restart your device if it freezes.",
-      "translationSq": "Përshëndetje Elena! Rinis pajisjen nëse ngrin."
+      "textEn": "Dorian, can you look at my laptop? I am trying to attach my presentation, but the Wi-Fi signal keeps dropping.",
+      "translationSq": "Dorian, a mund ta shohësh laptopin tim? Po përpiqem të bashkëngjit prezantimin, por sinjali i Wi-Fi po bie vazhdimisht."
     },
     {
       "id": "a2-dial-08-technology-t2",
       "speakerId": "b",
-      "textEn": "That sounds great. Lower the screen brightness at night.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Ul ndriçimin e ekranit natën."
+      "textEn": "Sure. First, let's check the router in the hallway and see if the green light is blinking.",
+      "translationSq": "Patjetër. Së pari, le të kontrollojmë ruterin në korridor dhe të shohim nëse drita jeshile po pulson."
     },
     {
       "id": "a2-dial-08-technology-t3",
       "speakerId": "a",
-      "textEn": "This wireless keyboard is quiet.",
-      "translationSq": "Kjo tastierë pa kabllo është e qetë."
+      "textEn": "The light is steady, and my phone can download messages fine, so maybe my device needs a software update.",
+      "translationSq": "Drita është e qëndrueshme dhe telefoni im i shkarkon mesazhet normalisht, ndaj mbase pajisja ime ka nevojë për përditësim."
     },
     {
       "id": "a2-dial-08-technology-t4",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "Look at the top of your screen: you accidentally switched on airplane mode! Also, plug in your charger because the battery is at eight percent.",
+      "translationSq": "Shiko në krye të ekranit: ke ndezur gabimisht modalitetin e avionit! Gjithashtu, lidh karikuesin sepse bateria është në tetë për qind."
+    },
+    {
+      "id": "a2-dial-08-technology-t5",
+      "speakerId": "a",
+      "textEn": "Haha, what a silly mistake! Let me type my password again and reconnect to the home network.",
+      "translationSq": "Haha, çfarë gabimi qesharak! Më lër ta shkruaj sërish fjalëkalimin dhe të rilidhem me rrjetin e shtëpisë."
+    },
+    {
+      "id": "a2-dial-08-technology-t6",
+      "speakerId": "b",
+      "textEn": "There you go! The file attached in two seconds. Remember to save a backup copy on the cloud too.",
+      "translationSq": "Ja ku u bë! Skedari u bashkëngjit brenda dy sekondash. Mos harro të ruash edhe një kopje rezervë në cloud."
     }
   ],
   "quiz": [
     {
       "id": "a2-dial-08-technology-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Çfarë po përpiqej të bënte Vesa në email?",
       "options": [
-        "device",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Të ndryshonte fjalëkalimin",
+        "Të bashkëngjiste prezantimin e saj",
+        "Të fshinte mesazhet e vjetra",
+        "Të shkarkonte një aplikacion"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"device\" (pajisje)."
+      "correctIndex": 1,
+      "explanationSq": "Vesa thotë: \"I am trying to attach my presentation\"."
     },
     {
       "id": "a2-dial-08-technology-q2",
-      "promptSq": "Çfarë do të thotë \"screen\"?",
+      "promptSq": "Cila ishte arsyeja e vërtetë pse laptopi nuk kishte internet?",
       "options": [
-        "udhëtim detar",
-        "ekran",
-        "kështjellë",
-        "akullore"
+        "Ruteri ishte i prishur",
+        "Ishte ndezur gabimisht modaliteti i avionit",
+        "Kablloja ishte këputur",
+        "Fjalëkalimi kishte skaduar"
       ],
       "correctIndex": 1,
-      "explanationSq": "\"screen\" do të thotë \"ekran\"."
+      "explanationSq": "Doriani vëren: \"you accidentally switched on airplane mode!\""
     },
     {
       "id": "a2-dial-08-technology-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Sa për qind kishte mbetur bateria e laptopit të Vesës?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "18%",
+        "12%",
+        "8%",
+        "2%"
       ],
-      "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "correctIndex": 2,
+      "explanationSq": "Doriani thotë: \"because the battery is at eight percent.\""
     }
   ]
 }

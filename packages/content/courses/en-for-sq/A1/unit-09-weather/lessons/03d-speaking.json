@@ -11,218 +11,244 @@
     {
       "id": "a1-u09-weather-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"wind\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Recepsioni i hotelit», Claire të thotë: \"Good evening! Welcome to Horizon Hotel. Do you have a reservation?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "mot",
-        "diell",
-        "shi",
-        "erë"
+        "Yes, I have a reservation under Ardit.",
+        "Thank you! What time is breakfast in the morning?",
+        "Sounds great, thank you for your help!",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"wind\" në shqip do të thotë \"erë\". Shembull: \"A strong wind blew all night.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Konfirmo që ke një rezervim dhe thuaj emrin tënd.\", përgjigjja model është: \"Yes, I have a reservation under Ardit.\"."
     },
     {
       "id": "a1-u09-weather-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "cloud",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Recepsioni i hotelit», Claire pyet: \"Found it! Here is your room key on the second floor. Do you have any questions?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "weather",
-        "sun",
-        "rain",
-        "cloud"
+        "Yes, I have a reservation under Ardit.",
+        "Thank you! What time is breakfast in the morning?",
+        "Sounds great, thank you for your help!",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"cloud\" (re)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Pyet në çfarë ore është mëngjesi ('What time is breakfast?').\" është: \"Thank you! What time is breakfast in the morning?\"."
     },
     {
       "id": "a1-u09-weather-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Qëndro brenda gjatë stuhisë.\"",
-      "tokens": [
-        "Stay",
-        "inside",
-        "during",
-        "the",
-        "storm",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Recepsioni i hotelit», Claire thotë: \"Breakfast is from seven to ten o'clock in the kitchen on the first floor.\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Yes, I have a reservation under Ardit.",
+        "Thank you! What time is breakfast in the morning?",
+        "Sounds great, thank you for your help!",
+        "I usually prefer green tea instead of cold lemonade."
       ],
-      "acceptedEn": [
-        "Stay inside during the storm.",
-        "Stay inside during the storm"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Stay inside during the storm.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"Sounds great, thank you for your help!\"."
     },
     {
       "id": "a1-u09-weather-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Nga makina ngadalë në mjegull të dendur.\"",
-      "acceptedEn": [
-        "Drive slowly in thick fog.",
-        "Drive slowly in thick fog"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Claire në «Recepsioni i hotelit» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Good evening! Welcome to Horizon Hotel. Do you have a reservation?",
+      "options": [
+        "Mirëmbrëma! Mirë se vini te Horizon Hotel. A keni një rezervim?",
+        "E gjeta! Ja çelësi i dhomës suaj në katin e dytë. A keni ndonjë pyetje?",
+        "Mëngjesi është nga ora shtatë deri në dhjetë në kuzhinën e katit të parë.",
+        "A mund të më tregosh sa kushton bileta e trenit?"
       ],
-      "hintSq": "Përdor fjalën \"fog\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Drive slowly in thick fog.\"."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Claire tha: \"Good evening! Welcome to Horizon Hotel. Do you have a reservation?\" → \"Mirëmbrëma! Mirë se vini te Horizon Hotel. A keni një rezervim?\"."
     },
     {
       "id": "a1-u09-weather-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"sky\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Recepsioni i hotelit» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "I have a reservation.",
       "options": [
-        "qiell",
-        "mot",
-        "diell",
-        "shi"
+        "What time is breakfast?",
+        "I have a reservation.",
+        "Thank you for your help!",
+        "My cousin bought a yellow bicycle last winter."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
-        "ALB_FALSE_FRIEND"
+        "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "\"sky\" në shqip do të thotë \"qiell\". Shembull: \"The sky is clear and blue.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"I have a reservation.\"."
     },
     {
       "id": "a1-u09-weather-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "temperature",
+      "promptSq": "Dëgjo pyetjen e tretë të Claire në «Recepsioni i hotelit» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Breakfast is from seven to ten o'clock in the kitchen on the first floor.",
       "options": [
-        "temperature",
-        "weather",
-        "sun",
-        "rain"
+        "Good evening! Welcome to Horizon Hotel. Do you have a reservation?",
+        "Found it! Here is your room key on the second floor. Do you have any questions?",
+        "Breakfast is from seven to ten o'clock in the kitchen on the first floor.",
+        "I have a reservation."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"temperature\" (temperaturë)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"Breakfast is from seven to ten o'clock in the kitchen on the first floor.\" (Mëngjesi është nga ora shtatë deri në dhjetë në kuzhinën e katit të parë.)."
     },
     {
       "id": "a1-u09-weather-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Recepsioni i hotelit» (Konfirmo që ke një rezervim dhe thuaj emrin tënd.):",
+      "sentenceWithBlank": "___, I have a reservation under Ardit.",
+      "accepted": [
+        "Yes",
+        "yes"
+      ],
+      "options": [
+        "Yes",
+        "winter",
+        "drizzle",
+        "sun"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Yes, I have a reservation under Ardit.\"."
+    },
+    {
+      "id": "a1-u09-weather-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Recepsioni i hotelit» (Pyet në çfarë ore është mëngjesi ('What time is breakfast?').):",
+      "sentenceWithBlank": "Thank you! What time is ___ in the morning?",
+      "accepted": [
+        "breakfast"
+      ],
+      "options": [
+        "breakfast",
+        "degree",
+        "spring",
+        "hail"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Thank you! What time is breakfast in the morning?\"."
+    },
+    {
+      "id": "a1-u09-weather-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Është pesë gradë nën zero.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Recepsioni i hotelit» (Konfirmo që ke një rezervim dhe thuaj emrin tënd.):",
       "tokens": [
-        "It",
-        "is",
-        "five",
-        "degrees",
-        "below",
-        "zero",
-        "are",
-        "to",
-        "the"
+        "under",
+        "a",
+        "I",
+        "Ardit",
+        "at",
+        "in",
+        "Yes",
+        "reservation",
+        "on",
+        "have"
       ],
       "acceptedEn": [
-        "It is five degrees below zero.",
-        "It is five degrees below zero"
+        "Yes, I have a reservation under Ardit.",
+        "Yes I have a reservation under Ardit"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"Yes, I have a reservation under Ardit.\"."
+    },
+    {
+      "id": "a1-u09-weather-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Recepsioni i hotelit» (Pyet në çfarë ore është mëngjesi ('What time is breakfast?').):",
+      "tokens": [
+        "is",
+        "time",
+        "What",
+        "morning",
+        "breakfast",
+        "the",
+        "in"
+      ],
+      "acceptedEn": [
+        "What time is breakfast in the morning?",
+        "What time is breakfast in the morning"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"It is five degrees below zero.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u09-weather-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Lulet çelin në pranverë.\"",
-      "acceptedEn": [
-        "Flowers bloom in spring.",
-        "Flowers bloom in spring"
-      ],
-      "hintSq": "Përdor fjalën \"spring\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Flowers bloom in spring.\"."
-    },
-    {
-      "id": "a1-u09-weather-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"summer\" në kontekstin e mësimit?",
-      "options": [
-        "mot",
-        "verë",
-        "diell",
-        "shi"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"summer\" në shqip do të thotë \"verë\". Shembull: \"We swim at the beach in summer.\""
-    },
-    {
-      "id": "a1-u09-weather-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "autumn",
-      "options": [
-        "weather",
-        "autumn",
-        "sun",
-        "rain"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"autumn\" (vjeshtë)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"What time is breakfast in the morning?\"."
     },
     {
       "id": "a1-u09-weather-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Bie borë në male në dimër.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Recepsioni i hotelit» (Falëndero dhe thuaj 'Good night' ose 'Take care'.):",
       "tokens": [
-        "It",
-        "snows",
+        "you",
+        "your",
+        "great",
+        "were",
         "in",
-        "the",
-        "mountains",
-        "in",
-        "winter",
-        "is",
-        "are",
-        "to"
+        "Sounds",
+        "for",
+        "help",
+        "do",
+        "thank"
       ],
       "acceptedEn": [
-        "It snows in the mountains in winter.",
-        "It snows in the mountains in winter"
+        "Sounds great, thank you for your help!",
+        "Sounds great thank you for your help"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"It snows in the mountains in winter.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"Sounds great, thank you for your help!\"."
     },
     {
       "id": "a1-u09-weather-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Nesër do të jetë ngrohtë dhe me diell.\"",
-      "acceptedEn": [
-        "Tomorrow will be warm and sunny.",
-        "Tomorrow will be warm and sunny"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Claire në «Recepsioni i hotelit» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a1-u09-weather-l03d-speaking-ex12-p1",
+          "en": "Good evening! Welcome to Horizon Hotel. Do you have a reservation?",
+          "sq": "Konfirmo që ke një rezervim dhe thuaj emrin tënd."
+        },
+        {
+          "id": "a1-u09-weather-l03d-speaking-ex12-p2",
+          "en": "Found it! Here is your room key on the second floor. Do you have any questions?",
+          "sq": "Pyet në çfarë ore është mëngjesi ('What time is breakfast?')."
+        },
+        {
+          "id": "a1-u09-weather-l03d-speaking-ex12-p3",
+          "en": "Breakfast is from seven to ten o'clock in the kitchen on the first floor.",
+          "sq": "Falëndero dhe thuaj 'Good night' ose 'Take care'."
+        }
       ],
-      "hintSq": "Përdor fjalën \"sunny\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Tomorrow will be warm and sunny.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Recepsioni i hotelit»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Recepsioni i hotelit",
+      "en": "I have a reservation.  •  What time is breakfast?  •  Thank you for your help!",
+      "noteSq": "Sapo ke mbërritur në hotel dhe po flet me recepsionin. Objektivat: Thuaj që ke një rezervim; Pyet sa është ora e mëngjesit; Kërko informacion për Wi-Fi ose qytetin."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Claire (Recepsioniste hoteli)",
+      "items": [
+        {
+          "en": "Claire: \"Good evening! Welcome to Horizon Hotel. Do you have a reservation?\"  →  Ti: \"Yes, I have a reservation under Ardit.\"",
+          "sq": "Mirëmbrëma! Mirë se vini te Horizon Hotel. A keni një rezervim? (Objektivi: Konfirmo që ke një rezervim dhe thuaj emrin tënd.)"
+        },
+        {
+          "en": "Claire: \"Found it! Here is your room key on the second floor. Do you have any questions?\"  →  Ti: \"Thank you! What time is breakfast in the morning?\"",
+          "sq": "E gjeta! Ja çelësi i dhomës suaj në katin e dytë. A keni ndonjë pyetje? (Objektivi: Pyet në çfarë ore është mëngjesi ('What time is breakfast?').)"
+        },
+        {
+          "en": "Claire: \"Breakfast is from seven to ten o'clock in the kitchen on the first floor.\"  →  Ti: \"Sounds great, thank you for your help!\"",
+          "sq": "Mëngjesi është nga ora shtatë deri në dhjetë në kuzhinën e katit të parë. (Objektivi: Falëndero dhe thuaj 'Good night' ose 'Take care'.)"
+        }
+      ]
     }
   ]
 }

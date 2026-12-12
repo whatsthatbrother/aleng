@@ -55,11 +55,11 @@
       "promptSq": "Shokët organizojnë piknik dhe ti do të shkosh me patjetër. Çfarë thua?",
       "options": [
         "It slipped my mind.",
-        "Count me in!",
         "Long story short.",
-        "Count me for!"
+        "Count me for!",
+        "Count me in!"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'Count me in!' do të thotë 'Më fut dhe mua në plan'."
     },
@@ -100,10 +100,10 @@
       "options": [
         "Fundjava shkoi shumë shpejt.",
         "Më doli nga mendja fundjava.",
-        "Me shumë kënaqësi do të vij.",
-        "Mezi po e pres fundjavën."
+        "Mezi po e pres fundjavën.",
+        "Me shumë kënaqësi do të vij."
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [],
       "explanationSq": "'Looking forward to' shpreh pritje me kënaqësi."
     },
@@ -148,16 +148,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "I'm looking forward to it.",
       "options": [
-        "Mezi po e pres!",
         "I agree with you.",
         "The woman which works here speaks four languages.",
-        "harroj (e shkuara: forgot)"
+        "harroj (e shkuara: forgot)",
+        "Mezi po e pres!"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "\"I'm looking forward to it.\" do të thotë \"Mezi po e pres!\". Përdoret si në mesazhe pune ashtu edhe me miq kur diçka e bukur po afrohet.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u02-l03-phrases-ex07",
@@ -184,15 +182,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"hope\" në kontekstin e mësimit?",
       "options": [
-        "plan",
-        "synim / qëllim",
         "shpresoj",
-        "objektiv"
+        "kursej para për diçka",
+        "ndoshta / mundësisht",
+        "i vendosur"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"hope\" në shqip do të thotë \"shpresoj\". Shembull: \"I hope the weather stays warm.\""
     },
     {
@@ -201,12 +197,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "arrange",
       "options": [
-        "plan",
         "arrange",
-        "intention",
-        "goal"
+        "allocate",
+        "likely",
+        "upcoming"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -254,15 +250,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"prepare\" në kontekstin e mësimit?",
       "options": [
-        "plan",
-        "synim / qëllim",
-        "objektiv",
-        "përgatis"
+        "kam sukses",
+        "përgatis",
+        "plan i detajuar",
+        "rend dite"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"prepare\" në shqip do të thotë \"përgatis\". Shembull: \"Prepare your notes before Friday.\""
     }
   ]

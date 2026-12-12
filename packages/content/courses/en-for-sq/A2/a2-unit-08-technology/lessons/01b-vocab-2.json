@@ -128,16 +128,16 @@
     },
     {
       "id": "v-a2-u08-technology-signal",
-      "lemma": "signal",
+      "lemma": "webcam",
       "pos": "noun",
-      "ipaUs": "/signal/",
-      "ipaUk": "/signal/",
+      "ipaUs": "/webcam/",
+      "ipaUk": "/webcam/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "sinjal",
-          "exampleEn": "I have a weak signal here.",
-          "exampleSq": "Kam sinjal të dobët këtu.",
+          "meaningSq": "kamerë kompjuteri",
+          "exampleEn": "Test your webcam before the meeting.",
+          "exampleSq": "Testo kamerën e kompjuterit para takimit.",
           "collocations": []
         }
       ]
@@ -160,16 +160,16 @@
     },
     {
       "id": "v-a2-u08-technology-download",
-      "lemma": "download",
-      "pos": "verb",
-      "ipaUs": "/download/",
-      "ipaUk": "/download/",
+      "lemma": "touchscreen",
+      "pos": "noun",
+      "ipaUs": "/touchscreen/",
+      "ipaUk": "/touchscreen/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "shkarkoj",
-          "exampleEn": "Download the audio for offline use.",
-          "exampleSq": "Shkarko audion për përdorim offline.",
+          "meaningSq": "ekran me prekje",
+          "exampleEn": "Wipe the touchscreen with a soft cloth.",
+          "exampleSq": "Fshije ekranin me prekje me leckë të butë.",
           "collocations": []
         }
       ]
@@ -208,32 +208,32 @@
     },
     {
       "id": "v-a2-u08-technology-save",
-      "lemma": "save",
-      "pos": "verb",
-      "ipaUs": "/save/",
-      "ipaUk": "/save/",
+      "lemma": "storage",
+      "pos": "noun",
+      "ipaUs": "/storage/",
+      "ipaUk": "/storage/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "ruaj",
-          "exampleEn": "Save your work every ten minutes.",
-          "exampleSq": "Ruaj punën çdo dhjetë minuta.",
+          "meaningSq": "hapësirë ruajtjeje",
+          "exampleEn": "Clear old videos to free phone storage.",
+          "exampleSq": "Pastro videot e vjetra për të liruar hapësirë.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u08-technology-share",
-      "lemma": "share",
-      "pos": "verb",
-      "ipaUs": "/share/",
-      "ipaUk": "/share/",
+      "lemma": "firewall",
+      "pos": "noun",
+      "ipaUs": "/firewall/",
+      "ipaUk": "/firewall/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "ndaj / shpërndaj",
-          "exampleEn": "Share your screen during the call.",
-          "exampleSq": "Ndaj ekranin gjatë thirrjes.",
+          "meaningSq": "mur mbrojtës digjital",
+          "exampleEn": "The office firewall blocks unsafe sites.",
+          "exampleSq": "Muri mbrojtës bllokon faqet e pasigurta.",
           "collocations": []
         }
       ]
@@ -533,15 +533,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"network\" në kontekstin e mësimit?",
       "options": [
-        "pajisje",
-        "ekran",
-        "tastierë",
-        "rrjet"
+        "fik",
+        "rrjet",
+        "pa kabllo",
+        "problem i vogël teknik"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"network\" në shqip do të thotë \"rrjet\". Shembull: \"The office network is very fast.\""
     },
     {
@@ -550,12 +548,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "signal",
       "options": [
+        "restart",
         "signal",
-        "device",
-        "screen",
-        "keyboard"
+        "log in",
+        "offline"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -594,8 +592,7 @@
       ],
       "hintSq": "Përdor fjalën \"download\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Download the audio for offline use.\"."
     },
@@ -604,15 +601,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"install\" në kontekstin e mësimit?",
       "options": [
+        "fjalëkalim",
+        "sinjal / valë (telefoni ose Wi-Fi)",
         "instaloj",
-        "pajisje",
-        "ekran",
-        "tastierë"
+        "profil"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"install\" në shqip do të thotë \"instaloj\". Shembull: \"Install the latest security update.\""
     },
     {
@@ -621,12 +616,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "delete",
       "options": [
-        "device",
+        "signal",
+        "router",
         "delete",
-        "screen",
-        "keyboard"
+        "username"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -666,8 +661,7 @@
       ],
       "hintSq": "Përdor fjalën \"share\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Share your screen during the call.\"."
     },
@@ -676,15 +670,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"search\" në kontekstin e mësimit?",
       "options": [
-        "pajisje",
-        "kërkoj",
-        "ekran",
-        "tastierë"
+        "maus",
+        "karikues",
+        "profil",
+        "kërkoj"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"search\" në shqip do të thotë \"kërkoj\". Shembull: \"Search for verified sources.\""
     },
     {
@@ -693,12 +685,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "connect",
       "options": [
-        "device",
-        "screen",
-        "connect",
-        "keyboard"
+        "network",
+        "delete",
+        "log out",
+        "connect"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -736,8 +728,7 @@
       ],
       "hintSq": "Përdor fjalën \"restart\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Restart the router to fix it.\"."
     }

@@ -94,7 +94,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "meny",
+          "meaningSq": "lista e ushqimeve",
           "exampleEn": "Could we see the menu, please?",
           "exampleSq": "A mund ta shohim menynë, ju lutem?",
           "collocations": [
@@ -125,16 +125,16 @@
     },
     {
       "id": "v-a1-u04-food-bread",
-      "lemma": "bread",
+      "lemma": "bakery",
       "pos": "noun",
-      "ipaUs": "/bread/",
-      "ipaUk": "/bread/",
+      "ipaUs": "/bakery/",
+      "ipaUk": "/bakery/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "bukë",
-          "exampleEn": "We buy fresh bread every morning.",
-          "exampleSq": "Blejmë bukë të freskët çdo mëngjes.",
+          "meaningSq": "furrë buke",
+          "exampleEn": "The bakery smells of warm bread.",
+          "exampleSq": "Furra mban erë buke të ngrohtë.",
           "collocations": []
         }
       ]
@@ -397,16 +397,16 @@
     },
     {
       "id": "v-a1-u04-food-apple",
-      "lemma": "apple",
+      "lemma": "yogurt",
       "pos": "noun",
-      "ipaUs": "/apple/",
-      "ipaUk": "/apple/",
+      "ipaUs": "/yogurt/",
+      "ipaUk": "/yogurt/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "mollë",
-          "exampleEn": "An apple a day keeps you healthy.",
-          "exampleSq": "Një mollë në ditë të mban të shëndetshëm.",
+          "meaningSq": "kos",
+          "exampleEn": "Natural yogurt pairs well with honey.",
+          "exampleSq": "Kosi natyral shkon mirë me mjaltë.",
           "collocations": []
         }
       ]
@@ -450,12 +450,12 @@
       "promptSq": "Dëgjo dhe zgjidh porosinë e saktë:",
       "audioTextEn": "Could we see the menu, please?",
       "options": [
+        "A mund ta shohim menynë, ju lutem?",
         "A mund ta marrim llogarinë?",
         "Një kafe, ju lutem.",
-        "Buka është e freskët.",
-        "A mund ta shohim menynë, ju lutem?"
+        "Buka është e freskët."
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanationSq": "'Could we see the menu, please?' është mënyrë shumë e sjellshme në restorant.",
       "errorTags": []
     },
@@ -554,15 +554,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"coffee\" në kontekstin e mësimit?",
       "options": [
-        "bukë",
-        "djathë",
-        "vezë",
-        "kafe"
+        "sallatë",
+        "kafe",
+        "oriz",
+        "fruta"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"coffee\" në shqip do të thotë \"kafe\". Shembull: \"I would like a black coffee, please.\""
     },
     {
@@ -571,12 +569,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "water",
       "options": [
+        "fish",
         "water",
-        "bread",
-        "cheese",
-        "egg"
+        "pasta",
+        "glass"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -626,16 +624,14 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"menu\" në kontekstin e mësimit?",
       "options": [
-        "meny",
-        "bukë",
-        "djathë",
-        "vezë"
+        "gotë",
+        "drekë",
+        "lista e ushqimeve",
+        "i shijshëm"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"menu\" në shqip do të thotë \"meny\". Shembull: \"Could we see the menu, please?\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "\"lista e ushqimeve\" në shqip do të thotë \"lista e ushqimeve\". Shembull: \"Could we see the menu, please?\""
     }
   ],
   "learn": [

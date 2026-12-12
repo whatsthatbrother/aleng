@@ -123,16 +123,16 @@
     },
     {
       "id": "v-a1-u09-weather-weather",
-      "lemma": "weather",
+      "lemma": "drizzle",
       "pos": "noun",
-      "ipaUs": "/weather/",
-      "ipaUk": "/weather/",
+      "ipaUs": "/drizzle/",
+      "ipaUk": "/drizzle/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "mot",
-          "exampleEn": "What is the weather like today?",
-          "exampleSq": "Si është moti sot?",
+          "meaningSq": "shi i imët (vesë)",
+          "exampleEn": "A light drizzle fell all morning.",
+          "exampleSq": "Një shi i imët ra gjithë mëngjesin.",
           "collocations": []
         }
       ]
@@ -155,16 +155,16 @@
     },
     {
       "id": "v-a1-u09-weather-rain",
-      "lemma": "rain",
+      "lemma": "breeze",
       "pos": "noun",
-      "ipaUs": "/rain/",
-      "ipaUk": "/rain/",
+      "ipaUs": "/breeze/",
+      "ipaUk": "/breeze/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "shi",
-          "exampleEn": "The rain stopped an hour ago.",
-          "exampleSq": "Shiu pushoi para një ore.",
+          "meaningSq": "fllad i lehtë",
+          "exampleEn": "A cool sea breeze arrived at dusk.",
+          "exampleSq": "Një fllad i freskët deti erdhi në muzg.",
           "collocations": []
         }
       ]
@@ -315,16 +315,16 @@
     },
     {
       "id": "v-a1-u09-weather-summer",
-      "lemma": "summer",
+      "lemma": "hail",
       "pos": "noun",
-      "ipaUs": "/summer/",
-      "ipaUk": "/summer/",
+      "ipaUs": "/hail/",
+      "ipaUk": "/hail/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "verë",
-          "exampleEn": "We swim at the beach in summer.",
-          "exampleSq": "Notojmë në plazh në verë.",
+          "meaningSq": "breshër",
+          "exampleEn": "Sudden hail damaged the garden flowers.",
+          "exampleSq": "Breshëri i papritur dëmtoi lulet e kopshtit.",
           "collocations": []
         }
       ]
@@ -347,32 +347,32 @@
     },
     {
       "id": "v-a1-u09-weather-winter",
-      "lemma": "winter",
+      "lemma": "frost",
       "pos": "noun",
-      "ipaUs": "/winter/",
-      "ipaUk": "/winter/",
+      "ipaUs": "/frost/",
+      "ipaUk": "/frost/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "dimër",
-          "exampleEn": "It snows in the mountains in winter.",
-          "exampleSq": "Bie borë në male në dimër.",
+          "meaningSq": "ngricë mëngjesi",
+          "exampleEn": "White frost covered the car windshield.",
+          "exampleSq": "Ngrica e bardhë mbuloi xhamin e makinës.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a1-u09-weather-sunny",
-      "lemma": "sunny",
-      "pos": "adjective",
-      "ipaUs": "/sunny/",
-      "ipaUk": "/sunny/",
+      "lemma": "rainbow",
+      "pos": "noun",
+      "ipaUs": "/rainbow/",
+      "ipaUk": "/rainbow/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "me diell",
-          "exampleEn": "Tomorrow will be warm and sunny.",
-          "exampleSq": "Nesër do të jetë ngrohtë dhe me diell.",
+          "meaningSq": "ylber",
+          "exampleEn": "A bright rainbow arched over the hills.",
+          "exampleSq": "Një ylber i ndritshëm u shfaq mbi kodra.",
           "collocations": []
         }
       ]
@@ -558,15 +558,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"weather\" në kontekstin e mësimit?",
       "options": [
-        "diell",
-        "shi",
+        "ngrij",
+        "liqen",
         "mot",
-        "borë"
+        "bie shi"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"weather\" në shqip do të thotë \"mot\". Shembull: \"What is the weather like today?\""
     },
     {
@@ -575,10 +573,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "rain",
       "options": [
-        "weather",
-        "sun",
+        "shine",
+        "sea",
         "rain",
-        "snow"
+        "winter"
       ],
       "correctIndex": 2,
       "errorTags": [
@@ -621,7 +619,6 @@
       ],
       "hintSq": "Përdor fjalën \"cold\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"It is very cold in winter.\"."
@@ -631,15 +628,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"summer\" në kontekstin e mësimit?",
       "options": [
-        "mot",
-        "diell",
-        "shi",
+        "shi i imët (vesë)",
+        "fllad i lehtë",
+        "pranverë",
         "verë"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"summer\" në shqip do të thotë \"verë\". Shembull: \"We go to the beach in summer.\""
     }
   ],

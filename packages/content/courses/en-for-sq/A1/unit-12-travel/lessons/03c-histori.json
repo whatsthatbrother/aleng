@@ -11,219 +11,229 @@
     {
       "id": "a1-u12-travel-l03c-histori-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"travel\" në kontekstin e mësimit?",
+      "promptSq": "Nga tregimi «Te porta e aeroportit»: Sa kohë para fluturimit arrin Nora në aeroport?",
       "options": [
-        "udhëtim i shkurtër",
-        "udhëtoj",
-        "udhëtim (rrugëtim)",
-        "aeroport"
+        "30 minuta",
+        "2 orë",
+        "1 orë",
+        "3 orë"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"travel\" në shqip do të thotë \"udhëtoj\". Shembull: \"I love to travel by train.\""
+      "errorTags": [],
+      "explanationSq": "\"Nora arrives at the airport two hours before her flight.\""
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "trip",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Te porta e aeroportit»: Çfarë vendi zgjedh Nora në avion?",
       "options": [
-        "travel",
-        "journey",
-        "trip",
-        "airport"
+        "Te korridori",
+        "Në rreshtin e fundit",
+        "Te dritarja (window seat)",
+        "Nuk ka preferencë"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"trip\" (udhëtim i shkurtër)."
+      "errorTags": [],
+      "explanationSq": "\"Window seat, please!\""
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Udhëtimi me tren zgjati tre orë.\"",
-      "tokens": [
-        "The",
-        "train",
-        "journey",
-        "took",
-        "three",
-        "hours",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Përfundimi i tregimit «Te porta e aeroportit»: A ka vonesë fluturimi i Norës?",
+      "options": [
+        "Po, një orë vonesë",
+        "Është anuluar",
+        "Nuk dihet",
+        "Jo, është në kohë (on time)"
       ],
-      "acceptedEn": [
-        "The train journey took three hours.",
-        "The train journey took three hours"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The train journey took three hours.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "\"Everything is on time — no delay!\""
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Mbërrij në aeroport dy orë më herët.\"",
-      "acceptedEn": [
-        "Arrive at the airport two hours early.",
-        "Arrive at the airport two hours early"
+      "kind": "multiple_choice",
+      "promptSq": "Në tregimin «Te porta e aeroportit» lexohet: \"Her luggage is light.\". Çfarë kuptimi ka fjala \"luggage\" në këtë kontekst?",
+      "options": [
+        "bagazh (i panumërueshëm)",
+        "vend / ndenjëse",
+        "recepsion",
+        "vonesë"
       ],
-      "hintSq": "Përdor fjalën \"airport\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Arrive at the airport two hours early.\"."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Në tregim, \"luggage\" do të thotë \"bagazh (i panumërueshëm)\" («Bagazhi i saj është i lehtë.»)."
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex05",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"flight\" në kontekstin e mësimit?",
+      "promptSq": "Në tekstin «Te porta e aeroportit» shfaqet fjalia: \"Please show your passport.\". Çfarë do të thotë \"passport\"?",
       "options": [
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "fluturim",
-        "udhëtim (rrugëtim)"
+        "terminal aeroporti",
+        "pasaportë",
+        "udhëtim (rrugëtim)",
+        "avion"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"flight\" në shqip do të thotë \"fluturim\". Shembull: \"My flight leaves at ten a.m.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "\"passport\" në këtë kontekst ka kuptimin \"pasaportë\"."
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "plane",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas rendit të ngjarjeve në «Te porta e aeroportit», cila fjali ndodh në fund të tregimit?",
       "options": [
-        "travel",
-        "trip",
-        "journey",
-        "plane"
+        "Nora arrives at the airport two hours before her flight.",
+        "At the desk, she shows her passport and ticket.",
+        "Nora smiles and calls her parents to say goodbye.",
+        "Her luggage is light, only one small bag."
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"plane\" (avion)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Tregimi mbyllet me: \"Nora smiles and calls her parents to say goodbye.\"."
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Treni i mëngjesit është shumë i shpejtë.\"",
-      "tokens": [
-        "The",
-        "morning",
-        "train",
-        "is",
-        "very",
-        "fast",
-        "are",
-        "to",
-        "a"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga tregimi «Te porta e aeroportit»: \"Vend te dritarja apo te korridori?\"",
+      "sentenceWithBlank": "A window seat or an ___ seat?",
+      "accepted": [
+        "aisle"
       ],
-      "acceptedEn": [
-        "The morning train is very fast.",
-        "The morning train is very fast"
+      "options": [
+        "aisle",
+        "window seat",
+        "carry-on",
+        "plane"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The morning train is very fast.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"aisle\" (korridor (s-ja nuk lexohet)): \"A window seat or an aisle seat?\"."
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Morëm autobusin për në Berat.\"",
-      "acceptedEn": [
-        "We took the bus to Berat.",
-        "We took the bus to Berat"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në paragrafin e dytë të «Te porta e aeroportit»:",
+      "sentenceWithBlank": "At the desk, she shows her ___ and ticket.",
+      "accepted": [
+        "passport"
       ],
-      "hintSq": "Përdor fjalën \"bus\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "passport",
+        "seat",
+        "aisle",
+        "suitcase"
       ],
-      "explanationSq": "Në anglisht thuhet: \"We took the bus to Berat.\"."
+      "errorTags": [],
+      "explanationSq": "Në tregim fjalia është: \"At the desk, she shows her passport and ticket.\"."
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"taxi\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga tregimi «Te porta e aeroportit» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Her luggage is light.",
       "options": [
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)",
-        "taksi"
+        "Please show your passport.",
+        "A window seat or an aisle seat?",
+        "Her luggage is light.",
+        "Nora smiles and calls her parents to say goodbye."
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"taxi\" në shqip do të thotë \"taksi\". Shembull: \"Let's call a taxi to the station.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga tregimi është: \"Her luggage is light.\" (Bagazhi i saj është i lehtë.)."
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "ferry",
-      "options": [
-        "ferry",
-        "travel",
-        "trip",
-        "journey"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga tregimi «Te porta e aeroportit»: \"Ju lutem tregoni pasaportën.\"",
+      "tokens": [
+        "Please",
+        "your",
+        "do",
+        "passport",
+        "for",
+        "from",
+        "show"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
+      "acceptedEn": [
+        "Please show your passport.",
+        "Please show your passport"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"ferry\" (traget)."
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë nga tregimi është: \"Please show your passport.\"."
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mbaje pasaportën në një xhep të sigurt.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e tregimit «Te porta e aeroportit»: \"Bagazhi i saj është i lehtë.\"",
       "tokens": [
-        "Keep",
-        "your",
-        "passport",
-        "in",
-        "a",
-        "safe",
-        "pocket",
         "is",
-        "are",
-        "to"
+        "light",
+        "Her",
+        "luggage"
       ],
       "acceptedEn": [
-        "Keep your passport in a safe pocket.",
-        "Keep your passport in a safe pocket"
+        "Her luggage is light.",
+        "Her luggage is light"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Keep your passport in a safe pocket.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë është: \"Her luggage is light.\"."
     },
     {
       "id": "a1-u12-travel-l03c-histori-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kontrollo nëse të duhet vizë udhëtimi.\"",
-      "acceptedEn": [
-        "Check if you need a travel visa.",
-        "Check if you need a travel visa"
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët kyçe të tregimit «Te porta e aeroportit» me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u12-travel-l03c-histori-ex12-p1",
+          "en": "luggage",
+          "sq": "bagazh (i panumërueshëm)"
+        },
+        {
+          "id": "a1-u12-travel-l03c-histori-ex12-p2",
+          "en": "passport",
+          "sq": "pasaportë"
+        },
+        {
+          "id": "a1-u12-travel-l03c-histori-ex12-p3",
+          "en": "aisle",
+          "sq": "korridor (s-ja nuk lexohet)"
+        },
+        {
+          "id": "a1-u12-travel-l03c-histori-ex12-p4",
+          "en": "information",
+          "sq": "informacion (i panumërueshëm)"
+        }
       ],
-      "hintSq": "Përdor fjalën \"visa\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Check if you need a travel visa.\"."
+      "errorTags": [],
+      "explanationSq": "Këto fjalë përbëjnë fjalorin themelor të tregimit «Te porta e aeroportit»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Tregimi: Te porta e aeroportit",
+      "en": "At the Airport Gate",
+      "noteSq": "Nora bën check-in në aeroport, kontrollon informacionin e fluturimit dhe niset e qetë."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo tekstin e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Nora arrives at the airport two hours before her flight. Her luggage is light, only one small bag.",
+          "sq": "Nora arrin në aeroport dy orë para fluturimit të saj. Bagazhi i saj është i lehtë, vetëm një çantë e vogël."
+        },
+        {
+          "en": "At the desk, she shows her passport and ticket. \"Would you like a window seat or an aisle seat?\" asks the worker. \"Window seat, please!\"",
+          "sq": "Te sporteli, ajo tregon pasaportën dhe biletën. \"A doni vend te dritarja apo te korridori?\" pyet punonjësi. \"Te dritarja, ju lutem!\""
+        },
+        {
+          "en": "She asks for some information about Gate 4. Everything is on time — no delay! Nora smiles and calls her parents to say goodbye.",
+          "sq": "Ajo kërkon pak informacion për Portën 4. Gjithçka është në kohë — pa vonesë! Nora buzëqesh dhe telefonon prindërit për t'u thënë mirupafshim."
+        }
+      ]
     }
   ]
 }

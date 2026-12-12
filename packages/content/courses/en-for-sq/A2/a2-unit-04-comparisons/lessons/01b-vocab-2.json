@@ -287,16 +287,16 @@
     },
     {
       "id": "v-a2-u04-comparisons-crowded",
-      "lemma": "crowded",
-      "pos": "adjective",
-      "ipaUs": "/crowded/",
-      "ipaUk": "/crowded/",
+      "lemma": "spaciousness",
+      "pos": "noun",
+      "ipaUs": "/spaciousness/",
+      "ipaUk": "/spaciousness/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "i mbipopulluar",
-          "exampleEn": "Saturday is more crowded than Tuesday.",
-          "exampleSq": "E shtuna është më plot se e marta.",
+          "meaningSq": "hapësirë e bollshme",
+          "exampleEn": "Guests praised the room's spaciousness.",
+          "exampleSq": "Mysafirët vlerësuan hapësirën e dhomës.",
           "collocations": []
         }
       ]
@@ -319,16 +319,16 @@
     },
     {
       "id": "v-a2-u04-comparisons-prefer",
-      "lemma": "prefer",
-      "pos": "verb",
-      "ipaUs": "/prefer/",
-      "ipaUk": "/prefer/",
+      "lemma": "sturdier",
+      "pos": "adjective",
+      "ipaUs": "/sturdier/",
+      "ipaUk": "/sturdier/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "preferoj",
-          "exampleEn": "I prefer walking to driving.",
-          "exampleSq": "Preferoj ecjen para makinës.",
+          "meaningSq": "më i fortë / më i qëndrueshëm",
+          "exampleEn": "Oak tables are sturdier than pine.",
+          "exampleSq": "Tavolinat e lisit janë më të forta se pisha.",
           "collocations": []
         }
       ]
@@ -399,16 +399,16 @@
     },
     {
       "id": "v-a2-u04-comparisons-modern",
-      "lemma": "modern",
+      "lemma": "narrower",
       "pos": "adjective",
-      "ipaUs": "/modern/",
-      "ipaUk": "/modern/",
+      "ipaUs": "/narrower/",
+      "ipaUk": "/narrower/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "modern",
-          "exampleEn": "The new tram is more modern.",
-          "exampleSq": "Tramvaji i ri është më modern.",
+          "meaningSq": "më i ngushtë",
+          "exampleEn": "Old town lanes are narrower than avenues.",
+          "exampleSq": "Rrugicat e vjetra janë më të ngushta se bulevardet.",
           "collocations": []
         }
       ]
@@ -532,15 +532,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"simpler\" në kontekstin e mësimit?",
       "options": [
-        "krahasim",
-        "zgjedhje",
-        "opsion / mundësi",
-        "më i thjeshtë"
+        "ndjeshëm",
+        "më i thjeshtë",
+        "i përshtatshëm / praktik",
+        "rehati"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"simpler\" në shqip do të thotë \"më i thjeshtë\". Shembull: \"The new form is much simpler.\""
     },
     {
@@ -549,12 +547,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "heavier",
       "options": [
+        "whereas",
         "heavier",
-        "comparison",
-        "choice",
-        "option"
+        "cheaper",
+        "similarity"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -591,10 +589,7 @@
         "Trains are more reliable in snow"
       ],
       "hintSq": "Përdor fjalën \"more reliable\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Trains are more reliable in snow.\"."
     },
     {
@@ -602,15 +597,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"more affordable\" në kontekstin e mësimit?",
       "options": [
+        "vlerë",
+        "rehati",
         "më i përballueshëm",
-        "krahasim",
-        "zgjedhje",
-        "opsion / mundësi"
+        "më i keqi"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"more affordable\" në shqip do të thotë \"më i përballueshëm\". Shembull: \"Hostels are more affordable.\""
     },
     {
@@ -619,12 +612,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "more comfortable",
       "options": [
-        "comparison",
+        "faster",
+        "lighter",
         "more comfortable",
-        "choice",
-        "option"
+        "sturdier"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -664,8 +657,7 @@
       ],
       "hintSq": "Përdor fjalën \"similar\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Both routes take a similar time.\"."
     },
@@ -674,15 +666,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"equal\" në kontekstin e mësimit?",
       "options": [
-        "krahasim",
-        "i barabartë",
-        "zgjedhje",
-        "opsion / mundësi"
+        "më i besueshëm",
+        "i preferueshëm",
+        "tradicional",
+        "i barabartë"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"equal\" në shqip do të thotë \"i barabartë\". Shembull: \"Both options have equal value.\""
     },
     {
@@ -691,12 +681,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "preferable",
       "options": [
-        "comparison",
-        "choice",
-        "preferable",
-        "option"
+        "significantly",
+        "convenient",
+        "speed",
+        "preferable"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -735,10 +725,7 @@
         "Saturday is more crowded than Tuesday"
       ],
       "hintSq": "Përdor fjalën \"crowded\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Saturday is more crowded than Tuesday.\"."
     }
   ]

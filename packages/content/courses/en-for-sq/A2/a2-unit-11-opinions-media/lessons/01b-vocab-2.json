@@ -148,32 +148,32 @@
     },
     {
       "id": "v-a2-u11-opinions-media-agree",
-      "lemma": "agree",
-      "pos": "verb",
-      "ipaUs": "/agree/",
-      "ipaUk": "/agree/",
+      "lemma": "critic",
+      "pos": "noun",
+      "ipaUs": "/critic/",
+      "ipaUk": "/critic/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "bie dakord",
-          "exampleEn": "I completely agree with your point.",
-          "exampleSq": "Bie plotësisht dakord me pikën tënde.",
+          "meaningSq": "kritik arti/filmi",
+          "exampleEn": "Every critic praised the lead actress.",
+          "exampleSq": "Çdo kritik lavdëroi aktoren kryesore.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u11-opinions-media-disagree",
-      "lemma": "disagree",
-      "pos": "verb",
-      "ipaUs": "/disagree/",
-      "ipaUk": "/disagree/",
+      "lemma": "viewpoint",
+      "pos": "noun",
+      "ipaUs": "/viewpoint/",
+      "ipaUk": "/viewpoint/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "nuk bie dakord",
-          "exampleEn": "It is fine to disagree politely.",
-          "exampleSq": "Është normale të mos biesh dakord me mirësjellje.",
+          "meaningSq": "pikëpamje",
+          "exampleEn": "Listen closely to an opposing viewpoint.",
+          "exampleSq": "Dëgjo me vëmendje një pikëpamje tjetër.",
           "collocations": []
         }
       ]
@@ -228,32 +228,32 @@
     },
     {
       "id": "v-a2-u11-opinions-media-explain",
-      "lemma": "explain",
+      "lemma": "persuade",
       "pos": "verb",
-      "ipaUs": "/explain/",
-      "ipaUk": "/explain/",
+      "ipaUs": "/persuade/",
+      "ipaUk": "/persuade/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "shpjegoj",
-          "exampleEn": "Explain why you liked the film.",
-          "exampleSq": "Shpjego pse të pëlqeu filmi.",
+          "meaningSq": "bind",
+          "exampleEn": "Clear evidence can persuade skeptics.",
+          "exampleSq": "Provat e qarta mund t'i bindin skeptikët.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-u11-opinions-media-recommend",
-      "lemma": "recommend",
+      "lemma": "endorse",
       "pos": "verb",
-      "ipaUs": "/recommend/",
-      "ipaUk": "/recommend/",
+      "ipaUs": "/endorse/",
+      "ipaUk": "/endorse/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "rekomandoj",
-          "exampleEn": "I highly recommend this series.",
-          "exampleSq": "E rekomandoj shumë këtë serial.",
+          "meaningSq": "mbështes publikisht",
+          "exampleEn": "I warmly endorse this history series.",
+          "exampleSq": "E mbështes ngrohtësish këtë serial historik.",
           "collocations": []
         }
       ]
@@ -324,16 +324,16 @@
     },
     {
       "id": "v-a2-u11-opinions-media-boring",
-      "lemma": "boring",
-      "pos": "adjective",
-      "ipaUs": "/boring/",
-      "ipaUk": "/boring/",
+      "lemma": "summarize",
+      "pos": "verb",
+      "ipaUs": "/summarize/",
+      "ipaUk": "/summarize/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "i mërzitshëm",
-          "exampleEn": "The first chapter felt slow and boring.",
-          "exampleSq": "Kapitulli i parë ishte i ngadaltë dhe i mërzitshëm.",
+          "meaningSq": "përmbledh",
+          "exampleEn": "Summarize the main message in two lines.",
+          "exampleSq": "Përmblidh mesazhin kryesor në dy rreshta.",
           "collocations": []
         }
       ]
@@ -388,16 +388,16 @@
     },
     {
       "id": "v-a2-u11-opinions-media-realistic",
-      "lemma": "realistic",
+      "lemma": "compelling",
       "pos": "adjective",
-      "ipaUs": "/realistic/",
-      "ipaUk": "/realistic/",
+      "ipaUs": "/compelling/",
+      "ipaUk": "/compelling/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "realist",
-          "exampleEn": "The dialogue sounded very realistic.",
-          "exampleSq": "Dialogu tingëlloi shumë realist.",
+          "meaningSq": "bindës / tërheqës",
+          "exampleEn": "The documentary tells a compelling story.",
+          "exampleSq": "Dokumentari tregon një histori bindëse.",
           "collocations": []
         }
       ]
@@ -537,15 +537,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"trend\" në kontekstin e mësimit?",
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull",
+        "padyshim / dukshëm",
+        "pajtohem / jam dakord",
+        "kolumnist / opinionist",
         "prirje / trend"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"trend\" në shqip do të thotë \"prirje / trend\". Shembull: \"Short videos are a global trend.\""
     },
     {
@@ -554,12 +552,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "summary",
       "options": [
-        "opinion",
-        "review",
         "summary",
-        "article"
+        "actor",
+        "audience",
+        "debate"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -599,7 +597,6 @@
       ],
       "hintSq": "Përdor fjalën \"disagree\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"It is fine to disagree politely.\"."
@@ -610,14 +607,12 @@
       "promptSq": "Çfarë do të thotë \"believe\" në kontekstin e mësimit?",
       "options": [
         "besoj",
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull"
+        "i mërzitshëm (që të mërzit)",
+        "kolonë zanore",
+        "subjekt (filmi/libri)"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"believe\" në shqip do të thotë \"besoj\". Shembull: \"I believe education changes lives.\""
     },
     {
@@ -626,12 +621,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "suppose",
       "options": [
-        "opinion",
-        "review",
-        "article",
-        "suppose"
+        "biased",
+        "suppose",
+        "personally",
+        "in my view"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -671,26 +666,23 @@
       ],
       "hintSq": "Përdor fjalën \"explain\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Explain why you liked the film.\"."
     },
     {
       "id": "a2-u11-opinions-media-l01b-vocab-2-ex09",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"recommend\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"I politely disagree with that idea.\", çfarë do të thotë \"disagree\"?",
       "options": [
-        "opinion / mendim",
-        "rekomandoj",
-        "recension / vlerësim",
-        "artikull"
+        "fakt",
+        "nuk pajtohem",
+        "titra",
+        "prirje / trend"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"recommend\" në shqip do të thotë \"rekomandoj\". Shembull: \"I highly recommend this series.\""
+      "errorTags": [],
+      "explanationSq": "\"disagree\" në shqip do të thotë \"nuk pajtohem\" («Me mirësjellje nuk pajtohem me atë ide.»)."
     },
     {
       "id": "a2-u11-opinions-media-l01b-vocab-2-ex10",
@@ -698,12 +690,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "criticize",
       "options": [
+        "headline",
+        "fact",
         "criticize",
-        "opinion",
-        "review",
-        "article"
+        "character"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -741,10 +733,7 @@
         "Always verify quotes before sharing"
       ],
       "hintSq": "Përdor fjalën \"verify\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Always verify quotes before sharing.\"."
     }
   ]

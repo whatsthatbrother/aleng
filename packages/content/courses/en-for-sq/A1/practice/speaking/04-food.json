@@ -1,52 +1,68 @@
 {
   "id": "a1-speak-04-food",
   "cefr": "A1",
-  "titleSq": "Bisedë: Ushqimi dhe kafeneja",
-  "settingSq": "Praktiko një bisedë reale mbi \"Ushqimi dhe kafeneja\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Porosia në një restorant të vogël",
+  "settingSq": "Je ulur në një kafene në Londër dhe kamarieri vjen të marrë porosinë tënde.",
+  "aiPersonaName": "Tom",
+  "aiPersonaRoleSq": "Kamarieri",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Ushqimi dhe kafeneja\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Kërko listën e ushqimeve me mirësjellje",
+    "Porosit një ushqim dhe një pije",
+    "Kërko faturën në fund"
   ],
   "targetPhrases": [
-    "We buy fresh bread every morning.",
-    "White cheese is very popular here."
+    "Could I see the menu, please?",
+    "I would like a cheese sandwich and water.",
+    "Can I have the bill, please?"
   ],
   "turns": [
     {
       "id": "a1-speak-04-food-t1",
-      "aiTextEn": "Hi! Let's talk about food. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"bread\"",
-      "hintEn": "We buy fresh bread every morning.",
+      "aiTextEn": "Good afternoon! Would you like to see the menu or order a drink first?",
+      "aiTranslationSq": "Mirëdita! A dëshironi të shihni listën e ushqimeve apo të porosisni një pije më parë?",
+      "goalSq": "Kërko listën dhe një pije",
+      "hintEn": "Could I see the menu and have a glass of water, please?",
       "acceptedKeywords": [
-        "bread"
+        "menu",
+        "water",
+        "coffee",
+        "tea",
+        "please"
       ],
-      "sampleReplyEn": "We buy fresh bread every morning."
+      "sampleReplyEn": "Could I see the menu and have a bottle of water, please?"
     },
     {
       "id": "a1-speak-04-food-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"cheese\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"cheese\"?",
-      "goalSq": "Përdor \"cheese\" në fjali",
-      "hintEn": "White cheese is very popular here.",
+      "aiTextEn": "Here you are! What would you like to eat today?",
+      "aiTranslationSq": "Urdhëroni! Çfarë do të dëshironit të hanit sot?",
+      "goalSq": "Porosit ushqimin me 'I would like'",
+      "hintEn": "I would like a cheese sandwich and fresh bread.",
       "acceptedKeywords": [
-        "cheese"
+        "would",
+        "like",
+        "sandwich",
+        "cheese",
+        "soup",
+        "salad",
+        "bread"
       ],
-      "sampleReplyEn": "White cheese is very popular here."
+      "sampleReplyEn": "I would like a warm cheese sandwich and an apple, please."
     },
     {
       "id": "a1-speak-04-food-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"egg\"",
-      "hintEn": "I eat two eggs for breakfast.",
+      "aiTextEn": "Anything else, or would you like the bill now?",
+      "aiTranslationSq": "Diçka tjetër, apo dëshironi faturën tani?",
+      "goalSq": "Kërko faturën dhe mënyrën e pagesës",
+      "hintEn": "Just the bill, please. Can I pay by card?",
       "acceptedKeywords": [
-        "egg"
+        "bill",
+        "card",
+        "cash",
+        "pay",
+        "please"
       ],
-      "sampleReplyEn": "I eat two eggs for breakfast."
+      "sampleReplyEn": "Just the bill, please. Can I pay by card?"
     }
   ]
 }

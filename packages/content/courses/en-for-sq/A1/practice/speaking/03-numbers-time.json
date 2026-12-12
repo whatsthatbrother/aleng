@@ -1,52 +1,68 @@
 {
   "id": "a1-speak-03-numbers-time",
   "cefr": "A1",
-  "titleSq": "Bisedë: Numrat, ora dhe datat",
-  "settingSq": "Praktiko një bisedë reale mbi \"Numrat, ora dhe datat\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Rezervimi i orarit për kursin",
+  "settingSq": "Flet me sekretaren e një qendre gjuhësh për të zgjedhur ditën dhe orën e kursit.",
+  "aiPersonaName": "Rachel",
+  "aiPersonaRoleSq": "Sekretarja e shkollës",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Numrat, ora dhe datat\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Thuaj ditët kur je i lirë",
+    "Përdor orën saktë në anglisht",
+    "Jep numrin tënd të telefonit ose datën e fillimit"
   ],
   "targetPhrases": [
-    "Wait five minutes, please.",
-    "It takes only ten seconds."
+    "I am free on Monday and Wednesday.",
+    "Is six thirty in the evening possible?",
+    "Can I start on October fifth?"
   ],
   "turns": [
     {
       "id": "a1-speak-03-numbers-time-t1",
-      "aiTextEn": "Hi! Let's talk about numbers time. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"minute\"",
-      "hintEn": "Wait five minutes, please.",
+      "aiTextEn": "Hello! Which days of the week work best for your English lessons?",
+      "aiTranslationSq": "Përshëndetje! Cilat ditë të javës të përshtaten më mirë për mësimet e anglishtes?",
+      "goalSq": "Zgjidh dy ditë të javës",
+      "hintEn": "Monday and Wednesday work best for me.",
       "acceptedKeywords": [
-        "minute"
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
       ],
-      "sampleReplyEn": "Wait five minutes, please."
+      "sampleReplyEn": "Monday and Wednesday evenings work best for me."
     },
     {
       "id": "a1-speak-03-numbers-time-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"second\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"second\"?",
-      "goalSq": "Përdor \"second\" në fjali",
-      "hintEn": "It takes only ten seconds.",
+      "aiTextEn": "We have groups at five fifteen and six thirty. Which time do you prefer?",
+      "aiTranslationSq": "Kemi grupe në pesë e një çerek dhe në gjashtë e gjysmë. Cilën orë preferon?",
+      "goalSq": "Thuaj orën që preferon",
+      "hintEn": "I prefer six thirty in the evening.",
       "acceptedKeywords": [
-        "second"
+        "six",
+        "five",
+        "thirty",
+        "fifteen",
+        "quarter",
+        "half"
       ],
-      "sampleReplyEn": "It takes only ten seconds."
+      "sampleReplyEn": "I prefer six thirty in the evening, please."
     },
     {
       "id": "a1-speak-03-numbers-time-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"half\"",
-      "hintEn": "Half past seven is 7:30.",
+      "aiTextEn": "Perfect! Can I take your phone number to confirm the start date?",
+      "aiTranslationSq": "Perfekt! A mund të marr numrin tënd të telefonit për të konfirmuar datën e fillimit?",
+      "goalSq": "Jep numrin me fjalë ose shifra",
+      "hintEn": "Sure, my number is zero six eight, three two one.",
       "acceptedKeywords": [
-        "half"
+        "number",
+        "zero",
+        "one",
+        "two",
+        "six",
+        "phone"
       ],
-      "sampleReplyEn": "Half past seven is 7:30."
+      "sampleReplyEn": "Sure, my phone number is zero six eight, three two one."
     }
   ]
 }

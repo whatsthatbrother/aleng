@@ -11,215 +11,248 @@
     {
       "id": "a1-u02-family-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"grandmother\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Të flasësh për familjen tënde», Claire të thotë: \"Do you have a big family or a small family?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "bir / djalë",
-        "bijë / vajzë",
-        "gjyshe",
-        "bashkëshort / burrë"
+        "Yes, I have one older sister. She is twenty-six.",
+        "I have a small family: my parents, my sister, and me.",
+        "Yes, we visit my grandmother and grandfather every Sunday.",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"grandmother\" në shqip do të thotë \"gjyshe\". Shembull: \"My grandmother bakes fresh bread.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Trego madhësinë e familjes sate\", përgjigjja model është: \"I have a small family: my parents, my sister, and me.\"."
     },
     {
       "id": "a1-u02-family-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "grandfather",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Të flasësh për familjen tënde», Claire pyet: \"That is lovely! Do you have any brothers or sisters?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "son",
-        "daughter",
-        "grandfather",
-        "husband"
+        "I have a small family: my parents, my sister, and me.",
+        "Yes, we visit my grandmother and grandfather every Sunday.",
+        "Yes, I have one older sister. She is twenty-six.",
+        "The museum on the corner closes at five on Mondays."
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"grandfather\" (gjysh)."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Flit për vëllanë ose motrën tënde\" është: \"Yes, I have one older sister. She is twenty-six.\"."
     },
     {
       "id": "a1-u02-family-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Xhaxhai im jeton në Korçë.\"",
-      "tokens": [
-        "My",
-        "uncle",
-        "lives",
-        "in",
-        "Korçë",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Të flasësh për familjen tënde», Claire thotë: \"Do you see your grandparents often?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "I have a small family: my parents, my sister, and me.",
+        "Yes, I have one older sister. She is twenty-six.",
+        "I usually prefer green tea instead of cold lemonade.",
+        "Yes, we visit my grandmother and grandfather every Sunday."
       ],
-      "acceptedEn": [
-        "My uncle lives in Korçë.",
-        "My uncle lives in Korçë"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"My uncle lives in Korçë.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"Yes, we visit my grandmother and grandfather every Sunday.\"."
     },
     {
       "id": "a1-u02-family-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Tezja ime na viziton të dielave.\"",
-      "acceptedEn": [
-        "My aunt visits us on Sundays.",
-        "My aunt visits us on Sundays"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Claire në «Të flasësh për familjen tënde» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Do you have a big family or a small family?",
+      "options": [
+        "Sa bukur! A ke vëllezër apo motra?",
+        "A i takon shpesh gjyshërit e tu?",
+        "A ke familje të madhe apo të vogël?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
       ],
-      "hintSq": "Përdor fjalën \"aunt\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"My aunt visits us on Sundays.\"."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Claire tha: \"Do you have a big family or a small family?\" → \"A ke familje të madhe apo të vogël?\"."
     },
     {
       "id": "a1-u02-family-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"cousin\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Të flasësh për familjen tënde» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "There are four people in my family.",
       "options": [
-        "bir / djalë",
-        "bijë / vajzë",
-        "bashkëshort / burrë",
-        "kushëri / kushërirë"
+        "I have one sister and one brother.",
+        "We visit our grandparents on Sunday.",
+        "My cousin bought a yellow bicycle last winter.",
+        "There are four people in my family."
       ],
       "correctIndex": 3,
       "errorTags": [
-        "ALB_FALSE_FRIEND"
+        "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "\"cousin\" në shqip do të thotë \"kushëri / kushërirë\". Shembull: \"I have four cousins in Vlorë.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"There are four people in my family.\"."
     },
     {
       "id": "a1-u02-family-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "nephew",
+      "promptSq": "Dëgjo pyetjen e tretë të Claire në «Të flasësh për familjen tënde» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Do you see your grandparents often?",
       "options": [
-        "son",
-        "daughter",
-        "husband",
-        "nephew"
+        "Do you see your grandparents often?",
+        "Do you have a big family or a small family?",
+        "That is lovely! Do you have any brothers or sisters?",
+        "There are four people in my family."
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"nephew\" (nip (djali i vëllait/motrës))."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"Do you see your grandparents often?\" (A i takon shpesh gjyshërit e tu?)."
     },
     {
       "id": "a1-u02-family-l03d-speaking-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mbesa e saj luan në piano.\"",
-      "tokens": [
-        "Her",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Të flasësh për familjen tënde» (Trego madhësinë e familjes sate):",
+      "sentenceWithBlank": "I have a small ___: my parents, my sister, and me.",
+      "accepted": [
+        "family"
+      ],
+      "options": [
+        "family",
+        "parents",
+        "son",
+        "daughter"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I have a small family: my parents, my sister, and me.\"."
+    },
+    {
+      "id": "a1-u02-family-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Të flasësh për familjen tënde» (Flit për vëllanë ose motrën tënde):",
+      "sentenceWithBlank": "Yes, I have one older ___. She is twenty-six.",
+      "accepted": [
+        "sister"
+      ],
+      "options": [
+        "sister",
+        "nephew",
         "niece",
-        "plays",
-        "the",
-        "piano",
-        "is",
-        "are",
-        "to"
+        "baby"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Yes, I have one older sister. She is twenty-six.\"."
+    },
+    {
+      "id": "a1-u02-family-l03d-speaking-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Të flasësh për familjen tënde» (Trego madhësinë e familjes sate):",
+      "tokens": [
+        "me",
+        "sister",
+        "a",
+        "and",
+        "my",
+        "on",
+        "parents",
+        "small",
+        "family",
+        "my",
+        "I",
+        "at",
+        "have",
+        "in"
       ],
       "acceptedEn": [
-        "Her niece plays the piano.",
-        "Her niece plays the piano"
+        "I have a small family: my parents, my sister, and me.",
+        "I have a small family my parents my sister and me"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"I have a small family: my parents, my sister, and me.\"."
+    },
+    {
+      "id": "a1-u02-family-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Të flasësh për familjen tënde» (Flit për vëllanë ose motrën tënde):",
+      "tokens": [
+        "Yes",
+        "have",
+        "one",
+        "I",
+        "older",
+        "sister"
+      ],
+      "acceptedEn": [
+        "Yes, I have one older sister.",
+        "Yes I have one older sister"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Her niece plays the piano.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u02-family-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Foshnja fle pas dreke.\"",
-      "acceptedEn": [
-        "The baby sleeps after lunch.",
-        "The baby sleeps after lunch"
-      ],
-      "hintSq": "Përdor fjalën \"baby\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The baby sleeps after lunch.\"."
-    },
-    {
-      "id": "a1-u02-family-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"child\" në kontekstin e mësimit?",
-      "options": [
-        "fëmijë",
-        "bir / djalë",
-        "bijë / vajzë",
-        "bashkëshort / burrë"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"child\" në shqip do të thotë \"fëmijë\". Shembull: \"Every child needs care.\""
-    },
-    {
-      "id": "a1-u02-family-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "twin",
-      "options": [
-        "twin",
-        "son",
-        "daughter",
-        "husband"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"twin\" (binjak)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"Yes, I have one older sister.\"."
     },
     {
       "id": "a1-u02-family-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Fqinji ynë është shumë i gatshëm të ndihmojë.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Të flasësh për familjen tënde» (Trego kur i takon gjyshërit):",
       "tokens": [
-        "Our",
-        "neighbor",
+        "Yes",
+        "visit",
+        "we",
         "is",
-        "very",
-        "helpful",
+        "and",
+        "grandfather",
+        "every",
+        "Sunday",
         "are",
         "to",
-        "the"
+        "grandmother",
+        "my"
       ],
       "acceptedEn": [
-        "Our neighbor is very helpful.",
-        "Our neighbor is very helpful"
+        "Yes, we visit my grandmother and grandfather every Sunday.",
+        "Yes we visit my grandmother and grandfather every Sunday"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Our neighbor is very helpful.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"Yes, we visit my grandmother and grandfather every Sunday.\"."
     },
     {
       "id": "a1-u02-family-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Të gjithë të afërmit tanë erdhën për darkë.\"",
-      "acceptedEn": [
-        "All our relatives came to dinner.",
-        "All our relatives came to dinner"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Claire në «Të flasësh për familjen tënde» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a1-u02-family-l03d-speaking-ex12-p1",
+          "en": "Do you have a big family or a small family?",
+          "sq": "Trego madhësinë e familjes sate"
+        },
+        {
+          "id": "a1-u02-family-l03d-speaking-ex12-p2",
+          "en": "That is lovely! Do you have any brothers or sisters?",
+          "sq": "Flit për vëllanë ose motrën tënde"
+        },
+        {
+          "id": "a1-u02-family-l03d-speaking-ex12-p3",
+          "en": "Do you see your grandparents often?",
+          "sq": "Trego kur i takon gjyshërit"
+        }
       ],
-      "hintSq": "Përdor fjalën \"relative\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"All our relatives came to dinner.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Të flasësh për familjen tënde»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Të flasësh për familjen tënde",
+      "en": "There are four people in my family.  •  I have one sister and one brother.  •  We visit our grandparents on Sunday.",
+      "noteSq": "Një kolege e re të pyet për familjen tënde gjatë pushimit të drekës. Objektivat: Trego sa persona ka familja jote; Përshkruaj vëllanë, motrën ose prindërit; Përmend një aktivitet që bëni bashkë në fundjavë."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Claire (Kolegia e zyrës)",
+      "items": [
+        {
+          "en": "Claire: \"Do you have a big family or a small family?\"  →  Ti: \"I have a small family: my parents, my sister, and me.\"",
+          "sq": "A ke familje të madhe apo të vogël? (Objektivi: Trego madhësinë e familjes sate)"
+        },
+        {
+          "en": "Claire: \"That is lovely! Do you have any brothers or sisters?\"  →  Ti: \"Yes, I have one older sister. She is twenty-six.\"",
+          "sq": "Sa bukur! A ke vëllezër apo motra? (Objektivi: Flit për vëllanë ose motrën tënde)"
+        },
+        {
+          "en": "Claire: \"Do you see your grandparents often?\"  →  Ti: \"Yes, we visit my grandmother and grandfather every Sunday.\"",
+          "sq": "A i takon shpesh gjyshërit e tu? (Objektivi: Trego kur i takon gjyshërit)"
+        }
+      ]
     }
   ]
 }

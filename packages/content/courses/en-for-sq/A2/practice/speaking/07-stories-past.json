@@ -1,52 +1,70 @@
 {
   "id": "a2-speak-07-stories-past",
   "cefr": "A2",
-  "titleSq": "Bisedë: Tregime dhe ndodhi (Past Continuous)",
-  "settingSq": "Praktiko një bisedë reale mbi \"Tregime dhe ndodhi (Past Continuous)\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Rrëfimi i një ngjarjeje të papritur",
+  "settingSq": "Po i tregon mikut tënd një situatë qesharake që të ndodhi ndërsa po ktheheshe në shtëpi.",
+  "aiPersonaName": "Dan",
+  "aiPersonaRoleSq": "Miku",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Tregime dhe ndodhi (Past Continuous)\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Përdor Past Continuous për sfondin ('was walking')",
+    "Përdor 'when' + Past Simple për ngjarjen e papritur",
+    "Trego si përfundoi historia"
   ],
   "targetPhrases": [
-    "The sunset created a calm scene.",
-    "Music was playing in the background."
+    "While I was walking home, a downpour started.",
+    "I was carrying my bag when I dropped my keys.",
+    "A kind stranger helped me find them."
   ],
   "turns": [
     {
       "id": "a2-speak-07-stories-past-t1",
-      "aiTextEn": "Hi! Let's talk about stories past. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"scene\"",
-      "hintEn": "The sunset created a calm scene.",
+      "aiTextEn": "Hey! You said something funny happened yesterday afternoon. Where were you going?",
+      "aiTranslationSq": "Hej! The se ndodhi diçka qesharake dje pasdite. Ku po shkoje?",
+      "goalSq": "Vendos sfondin me 'was walking / was waiting'",
+      "hintEn": "I was walking home from the supermarket when it started raining.",
       "acceptedKeywords": [
-        "scene"
+        "was",
+        "were",
+        "walking",
+        "waiting",
+        "going",
+        "while"
       ],
-      "sampleReplyEn": "The sunset created a calm scene."
+      "sampleReplyEn": "I was walking home across the square when a sudden downpour began."
     },
     {
       "id": "a2-speak-07-stories-past-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"background\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"background\"?",
-      "goalSq": "Përdor \"background\" në fjali",
-      "hintEn": "Music was playing in the background.",
+      "aiTextEn": "Oh no! What happened next?",
+      "aiTranslationSq": "Oh jo! Çfarë ndodhi pastaj?",
+      "goalSq": "Përdor Past Simple për veprimin që ndërpreu",
+      "hintEn": "I dropped my bag of apples on the sidewalk!",
       "acceptedKeywords": [
-        "background"
+        "dropped",
+        "heard",
+        "thunder",
+        "ran",
+        "started",
+        "fell",
+        "when"
       ],
-      "sampleReplyEn": "Music was playing in the background."
+      "sampleReplyEn": "A loud clap of thunder startled me and I dropped my bag of oranges!"
     },
     {
       "id": "a2-speak-07-stories-past-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"crowd\"",
-      "hintEn": "A friendly crowd cheered outside.",
+      "aiTextEn": "How did the story end?",
+      "aiTranslationSq": "Si përfundoi historia?",
+      "goalSq": "Mbyll rrëfimin natyrshëm",
+      "hintEn": "A friendly stranger helped me pick them up and we laughed.",
       "acceptedKeywords": [
-        "crowd"
+        "stranger",
+        "helped",
+        "laughed",
+        "explained",
+        "home",
+        "fine"
       ],
-      "sampleReplyEn": "A friendly crowd cheered outside."
+      "sampleReplyEn": "A kind stranger helped me collect them, and we both ended up laughing."
     }
   ]
 }

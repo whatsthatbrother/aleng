@@ -11,217 +11,226 @@
     {
       "id": "a1-u10-work-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"dentist\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Prezanto veten» (prezantim), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "punë / vend pune",
-        "karrierë",
-        "dentist",
-        "zyrë"
+        "Sincerely yours, signed at the beginning,",
+        "Hello!",
+        "Please find attached invoice number four.",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"dentist\" në shqip do të thotë \"dentist\". Shembull: \"Visit the dentist twice a year.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë prezantim është: \"Hello!\"."
     },
     {
       "id": "a1-u10-work-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "engineer",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Prezanto veten»: \"I am from Tirana ___ I am 25 years old.\"",
       "options": [
-        "engineer",
-        "job",
-        "career",
-        "office"
+        "because",
+        "but",
+        "and",
+        "so"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"engineer\" (inxhinier)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a1-u10-work-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Arkitekti projektoi këtë shkollë.\"",
-      "tokens": [
-        "The",
-        "architect",
-        "designed",
-        "this",
-        "school",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Prezanto veten» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "I is from Tirana and I am 25 years old.",
+        "am from Tirana and I am 25 years old.",
+        "I from am Tirana and I am 25 years old.",
+        "I am from Tirana and I am 25 years old."
       ],
-      "acceptedEn": [
-        "The architect designed this school.",
-        "The architect designed this school"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The architect designed this school.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"I am from Tirana and I am 25 years old.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a1-u10-work-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Shoferi i autobusit njeh çdo rrugë.\"",
-      "acceptedEn": [
-        "The bus driver knows every street.",
-        "The bus driver knows every street"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Prezanto veten»?",
+      "options": [
+        "I am a software developer and I live with my family.",
+        "Hello! My name is new and I start here.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"driver\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The bus driver knows every street.\"."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"I am a software developer and I live with my family.\"."
     },
     {
       "id": "a1-u10-work-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"chef\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Prezanto veten» — Përmend emrin ('My name is...'):",
+      "sentenceWithBlank": "My ___ is Ardit.",
+      "accepted": [
+        "name"
+      ],
       "options": [
-        "punë / vend pune",
-        "karrierë",
-        "zyrë",
-        "shef kuzhine"
+        "name",
+        "carpenter",
+        "pharmacist",
+        "career"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"chef\" në shqip do të thotë \"shef kuzhine\". Shembull: \"The chef prepares fresh pasta.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"name\": \"My name is Ardit.\"."
     },
     {
       "id": "a1-u10-work-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "lawyer",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Prezanto veten» — Trego vendin ('I am from...'):",
+      "sentenceWithBlank": "I am ___ Tirana and I am 25 years old.",
+      "accepted": [
+        "from"
+      ],
       "options": [
-        "job",
-        "lawyer",
-        "career",
-        "office"
+        "from",
+        "dentist",
+        "engineer",
+        "architect"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"lawyer\" (avokat)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"from\": \"I am from Tirana and I am 25 years old.\"."
     },
     {
       "id": "a1-u10-work-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Gazetari shkruan lajme lokale.\"",
-      "tokens": [
-        "The",
-        "journalist",
-        "writes",
-        "local",
-        "news",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Prezanto veten» — Trego moshën ('... years old'):",
+      "sentenceWithBlank": "I am from Tirana and I am 25 ___ old.",
+      "accepted": [
+        "years"
       ],
-      "acceptedEn": [
-        "The journalist writes local news.",
-        "The journalist writes local news"
+      "options": [
+        "years",
+        "accountant",
+        "salary",
+        "receptionist"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The journalist writes local news.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"years\": \"I am from Tirana and I am 25 years old.\"."
     },
     {
       "id": "a1-u10-work-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ai është piktor dhe artist i talentuar.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Prezanto veten»: \"Unë quhem Ardit.\"",
+      "tokens": [
+        "name",
+        "for",
+        "from",
+        "My",
+        "does",
+        "is",
+        "Ardit"
+      ],
       "acceptedEn": [
-        "He is a talented painter and artist.",
-        "He is a talented painter and artist"
+        "My name is Ardit.",
+        "My name is Ardit"
       ],
-      "hintSq": "Përdor fjalën \"artist\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"He is a talented painter and artist.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"My name is Ardit.\"."
     },
     {
       "id": "a1-u10-work-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"developer\" në kontekstin e mësimit?",
-      "options": [
-        "zhvillues softueri",
-        "punë / vend pune",
-        "karrierë",
-        "zyrë"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"developer\" në shqip do të thotë \"zhvillues softueri\". Shembull: \"My cousin is a web developer.\""
-    },
-    {
-      "id": "a1-u10-work-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "accountant",
-      "options": [
-        "job",
-        "career",
-        "accountant",
-        "office"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"accountant\" (kontabilist)."
-    },
-    {
-      "id": "a1-u10-work-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Paga mujore paguhet në kohë.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Prezanto veten»: \"Jam nga Tirana dhe jam 25 vjeç.\"",
       "tokens": [
-        "The",
-        "monthly",
-        "salary",
-        "is",
-        "paid",
-        "on",
-        "time",
-        "are",
-        "to",
-        "a"
+        "from",
+        "Tirana",
+        "I",
+        "and",
+        "am",
+        "25",
+        "years",
+        "I",
+        "am",
+        "old"
       ],
       "acceptedEn": [
-        "The monthly salary is paid on time.",
-        "The monthly salary is paid on time"
+        "I am from Tirana and I am 25 years old.",
+        "I am from Tirana and I am 25 years old"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"The monthly salary is paid on time.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"I am from Tirana and I am 25 years old.\"."
+    },
+    {
+      "id": "a1-u10-work-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Prezanto veten»: \"Jam zhvillues softueri dhe jetoj me familjen time.\"",
+      "tokens": [
+        "a",
+        "family",
+        "I",
+        "live",
+        "software",
+        "I",
+        "and",
+        "with",
+        "at",
+        "did",
+        "have",
+        "am",
+        "developer",
+        "my"
+      ],
+      "acceptedEn": [
+        "I am a software developer and I live with my family.",
+        "I am a software developer and I live with my family"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"I am a software developer and I live with my family.\"."
+    },
+    {
+      "id": "a1-u10-work-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Prezanto veten» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "My name is Ardit.",
+      "options": [
+        "My name is Ardit.",
+        "I am from Tirana and I am 25 years old.",
+        "I am a software developer and I live with my family.",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"My name is Ardit.\"."
     },
     {
       "id": "a1-u10-work-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kemi takim ekipi në dhjetë.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Prezanto veten»: \"Unë quhem Ardit.\"",
       "acceptedEn": [
-        "We have a team meeting at ten.",
-        "We have a team meeting at ten"
+        "My name is Ardit.",
+        "My name is Ardit"
       ],
-      "hintSq": "Përdor fjalën \"meeting\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We have a team meeting at ten.\"."
+      "hintSq": "Përdor fjalorin e detyrës («name», «from»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"My name is Ardit.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Prezanto veten",
+      "en": "Fjalët kyçe: name  •  from  •  years (min. 15 fjalë)",
+      "noteSq": "Shkruaj një paragraf të shkurtër (të paktën 15 fjalë) duke prezantuar veten: emrin, qytetin nga vjen, profesionin ose studimet dhe moshën me 'I am'. Kontrollo: Përdor përemrin 'I' para çdo foljeje (kurrë 'Am from...'); Mos harro nyjën 'a / an' para profesionit (I am a student / an engineer); Thuaj moshën me 'I am ... years old', jo me 'have'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hello! My name is Ardit. I am from Tirana and I am 25 years old. I am a software developer and I live with my family.",
+          "sq": "Përshëndetje! Unë quhem Ardit. Jam nga Tirana dhe jam 25 vjeç. Jam zhvillues softueri dhe jetoj me familjen time."
+        }
+      ]
     }
   ]
 }

@@ -119,15 +119,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"broadcast\" në kontekstin e mësimit?",
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
+        "i mërzitshëm (që të mërzit)",
+        "vazhdim (filmi/libri)",
         "transmetim",
-        "artikull"
+        "titull lajmi"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"broadcast\" në shqip do të thotë \"transmetim\". Shembull: \"The morning broadcast starts at seven.\""
     },
     {
@@ -136,12 +134,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "journalist",
       "options": [
-        "opinion",
-        "review",
         "journalist",
-        "article"
+        "podcast",
+        "director",
+        "subtitles"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -181,10 +179,7 @@
         "Separate facts from opinions"
       ],
       "hintSq": "Përdor fjalën \"fact\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Separate facts from opinions.\"."
     },
     {
@@ -192,15 +187,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"plot\" në kontekstin e mësimit?",
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull",
+        "burim",
+        "publik / audiencë",
+        "besoj",
         "subjekt (filmi/libri)"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"plot\" në shqip do të thotë \"subjekt (filmi/libri)\". Shembull: \"The film had a surprising plot.\""
     },
     {
@@ -209,12 +202,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "character",
       "options": [
-        "opinion",
-        "review",
-        "article",
-        "character"
+        "headline",
+        "character",
+        "podcast",
+        "trailer"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -254,8 +247,7 @@
       ],
       "hintSq": "Përdor fjalën \"actor\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The lead actor gave a great performance.\"."
     },
@@ -265,14 +257,12 @@
       "promptSq": "Çfarë do të thotë \"subtitles\" në kontekstin e mësimit?",
       "options": [
         "titra",
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull"
+        "përmbledhje",
+        "pikëpamje",
+        "besoj"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"subtitles\" në shqip do të thotë \"titra\". Shembull: \"Watch English films with English subtitles.\""
     },
     {
@@ -281,12 +271,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "audience",
       "options": [
+        "argue",
+        "publish",
         "audience",
-        "opinion",
-        "review",
-        "article"
+        "interesting"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],

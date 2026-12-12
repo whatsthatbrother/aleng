@@ -11,217 +11,249 @@
     {
       "id": "a2-u03-experiences-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"just\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Aventura udhëtimesh nëpër Evropë»: Sa herë ka ecur Albani nga Valbona në Theth?",
       "options": [
-        "sapo",
-        "përvojë",
-        "aventurë",
-        "arritje"
+        "Dy herë",
+        "Një herë",
+        "Tre herë",
+        "Asnjëherë"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"just\" në shqip do të thotë \"sapo\". Shembull: \"We have just arrived home.\""
+      "errorTags": [],
+      "explanationSq": "Albani thotë: \"I have walked from Valbona to Theth twice!\""
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "recently",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Aventura udhëtimesh nëpër Evropë»: Çfarë kujtimi ka sjellë Noemi nga Lisbona?",
       "options": [
-        "recently",
-        "experience",
-        "adventure",
-        "achievement"
+        "Një libër gatimi",
+        "Një pllakë të vogël qeramike",
+        "Një kartolinë të vjetër",
+        "Një pikturë uji"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"recently\" (kohët e fundit)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Noemi thotë: \"a tiny ceramic tile from a local souvenir shop\"."
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ai jeton këtu që nga viti 2021.\"",
-      "tokens": [
-        "He",
-        "has",
-        "lived",
-        "here",
-        "since",
-        "2021",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Aventura udhëtimesh nëpër Evropë»: Çfarë i sugjeron Albani Noemit në fund?",
+      "options": [
+        "Të vizitojë Madridin",
+        "Të blejë këpucë të reja vrapi",
+        "T'i bashkohet ecjes malore të grupit muajin tjetër",
+        "Të hapë një blog udhëtimesh"
       ],
-      "acceptedEn": [
-        "He has lived here since 2021.",
-        "He has lived here since 2021"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"He has lived here since 2021.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Albani thotë: \"You should join our group hike next month!\""
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Njihemi prej pesë vitesh.\"",
-      "acceptedEn": [
-        "We have known each other for five years.",
-        "We have known each other for five years"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Aventura udhëtimesh nëpër Evropë», Noemi thotë: \"I have never tried mountain hiking yet, though I have already visited six European capitals.\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "A ke bërë ndonjëherë ecje malore në Alpet Shqiptare, Alban?",
+        "Po, kam ecur nga Valbona në Theth dy herë! Pamja në majë ishte momenti kulmor i vitit tim.",
+        "Cili qytet i huaj të mësoi më shumë për një kulturë tjetër?",
+        "Unë nuk e kam provuar ende ecjen malore, megjithëse kam vizituar tashmë gjashtë kryeqytete evropiane."
       ],
-      "hintSq": "Përdor fjalën \"for\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We have known each other for five years.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Replika \"I have never tried mountain hiking yet, though I have already visited six European capitals.\" në shqip do të thotë: \"Unë nuk e kam provuar ende ecjen malore, megjithëse kam vizituar tashmë gjashtë kryeqytete evropiane.\"."
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"been\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Aventura udhëtimesh nëpër Evropë» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Have you ever hiked in the Albanian Alps, Alban?",
       "options": [
-        "përvojë",
-        "qenë (V3 of be)",
-        "aventurë",
-        "arritje"
+        "Yes, I have walked from Valbona to Theth twice! The view at the top was the highlight of my year.",
+        "I have never tried mountain hiking yet, though I have already visited six European capitals.",
+        "Have you ever hiked in the Albanian Alps, Alban?",
+        "Which foreign city taught you the most about a different culture?"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"been\" në shqip do të thotë \"qenë (V3 of be)\". Shembull: \"I have been to Vienna twice.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Have you ever hiked in the Albanian Alps, Alban?\" (A ke bërë ndonjëherë ecje malore në Alpet Shqiptare, Alban?)."
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "seen",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Aventura udhëtimesh nëpër Evropë» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "You should join our group hike next month! It is a wonderful challenge for beginners too.",
       "options": [
-        "experience",
-        "seen",
-        "adventure",
-        "achievement"
+        "Definitely Lisbon. I have kept a tiny ceramic tile from a local souvenir shop on my desk since 2023.",
+        "Which foreign city taught you the most about a different culture?",
+        "Thank you for your help, see you next week!",
+        "You should join our group hike next month! It is a wonderful challenge for beginners too."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"seen\" (parë (V3 of see))."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"You should join our group hike next month! It is a wonderful challenge for beginners too.\" (Duhet t'i bashkohesh ecjes së grupit tonë muajin tjetër! Është një sfidë e mrekullueshme edhe për fillestarët.)."
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ke bërë një punë të shkëlqyer!\"",
-      "tokens": [
-        "You",
-        "have",
-        "done",
-        "a",
-        "great",
-        "job",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Alban («Aventura udhëtimesh nëpër Evropë»): \"Po, kam ecur nga Valbona në Theth dy herë! Pamja në majë ishte momenti kulmor i vitit tim.\"",
+      "sentenceWithBlank": "Yes, I have walked from Valbona to Theth twice! The ___ at the top was the highlight of my year.",
+      "accepted": [
+        "view"
       ],
-      "acceptedEn": [
-        "You have done a great job!",
-        "You have done a great job"
+      "options": [
+        "view",
+        "already",
+        "yet",
+        "since"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"You have done a great job!\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"view\": \"Yes, I have walked from Valbona to Theth twice! The view at the top was the highlight of my year.\"."
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ajo ka shkruar tre emaile sot.\"",
-      "acceptedEn": [
-        "She has written three emails today.",
-        "She has written three emails today"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Aventura udhëtimesh nëpër Evropë»: \"Cili qytet i huaj të mësoi më shumë për një kulturë tjetër?\"",
+      "sentenceWithBlank": "Which foreign city taught you the ___ about a different culture?",
+      "accepted": [
+        "most"
       ],
-      "hintSq": "Përdor fjalën \"written\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "most",
+        "tradition",
+        "cuisine",
+        "landmark"
       ],
-      "explanationSq": "Në anglisht thuhet: \"She has written three emails today.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Which foreign city taught you the most about a different culture?\"."
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"spoken\" në kontekstin e mësimit?",
-      "options": [
-        "përvojë",
-        "aventurë",
-        "folur (V3 of speak)",
-        "arritje"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Aventura udhëtimesh nëpër Evropë»: \"Unë nuk e kam provuar ende ecjen malore\"",
+      "tokens": [
+        "hiking",
+        "does",
+        "I",
+        "was",
+        "have",
+        "mountain",
+        "from",
+        "never",
+        "tried",
+        "yet"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "I have never tried mountain hiking yet"
       ],
-      "explanationSq": "\"spoken\" në shqip do të thotë \"folur (V3 of speak)\". Shembull: \"I have spoken with the manager.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"I have never tried mountain hiking yet\"."
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "met",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Aventura udhëtimesh nëpër Evropë», Noemi thotë: \"Definitely Lisbon. I have kept a tiny ceramic tile from a local souvenir shop on my desk since 2023.\". Si i përgjigjet Alban?",
       "options": [
-        "experience",
-        "adventure",
-        "met",
-        "achievement"
+        "You should join our group hike next month! It is a wonderful challenge for beginners too.",
+        "Have you ever hiked in the Albanian Alps, Alban?",
+        "Yes, I have walked from Valbona to Theth twice! The view at the top was the highlight of my year.",
+        "I am afraid I left my notebook on the bus."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"met\" (takuar (V3 of meet))."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Alban i përgjigjet natyrshëm: \"You should join our group hike next month! It is a wonderful challenge for beginners too.\"."
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ai ka bërë shumë foto.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Aventura udhëtimesh nëpër Evropë»: \"A ke bërë ndonjëherë ecje malore në Alpet Shqiptare, Alban?\"",
       "tokens": [
-        "He",
-        "has",
-        "taken",
-        "many",
-        "photos",
-        "is",
-        "are",
-        "to"
+        "Alps",
+        "hiked",
+        "you",
+        "the",
+        "ever",
+        "Have",
+        "Albanian",
+        "in",
+        "Alban"
       ],
       "acceptedEn": [
-        "He has taken many photos.",
-        "He has taken many photos"
+        "Have you ever hiked in the Albanian Alps, Alban?",
+        "Have you ever hiked in the Albanian Alps Alban"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"He has taken many photos.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"Have you ever hiked in the Albanian Alps, Alban?\"."
     },
     {
       "id": "a2-u03-experiences-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kam provuar gatimin tradicional.\"",
-      "acceptedEn": [
-        "I have tried traditional baking.",
-        "I have tried traditional baking"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Aventura udhëtimesh nëpër Evropë» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a2-u03-experiences-l03b-dialog-ex12-p1",
+          "en": "Have you ever hiked in the Albanian Alps, Alban?",
+          "sq": "A ke bërë ndonjëherë ecje malore në Alpet Shqiptare, Alban?"
+        },
+        {
+          "id": "a2-u03-experiences-l03b-dialog-ex12-p2",
+          "en": "Yes, I have walked from Valbona to Theth twice! The view at the top was the highlight of my year.",
+          "sq": "Po, kam ecur nga Valbona në Theth dy herë! Pamja në majë ishte momenti kulmor i vitit tim."
+        },
+        {
+          "id": "a2-u03-experiences-l03b-dialog-ex12-p3",
+          "en": "I have never tried mountain hiking yet, though I have already visited six European capitals.",
+          "sq": "Unë nuk e kam provuar ende ecjen malore, megjithëse kam vizituar tashmë gjashtë kryeqytete evropiane."
+        },
+        {
+          "id": "a2-u03-experiences-l03b-dialog-ex12-p4",
+          "en": "You should join our group hike next month! It is a wonderful challenge for beginners too.",
+          "sq": "Duhet t'i bashkohesh ecjes së grupit tonë muajin tjetër! Është një sfidë e mrekullueshme edhe për fillestarët."
+        }
       ],
-      "hintSq": "Përdor fjalën \"tried\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I have tried traditional baking.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Aventura udhëtimesh nëpër Evropë»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Aventura udhëtimesh nëpër Evropë",
+      "en": "Travel Adventures Across Europe",
+      "noteSq": "Noemi dhe Albani ndajnë përvojat e tyre të udhëtimeve gjatë një takimi në klubin e gjuhës."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Noemi: Have you ever hiked in the Albanian Alps, Alban?",
+          "sq": "Noemi: A ke bërë ndonjëherë ecje malore në Alpet Shqiptare, Alban?"
+        },
+        {
+          "en": "Alban: Yes, I have walked from Valbona to Theth twice! The view at the top was the highlight of my year.",
+          "sq": "Alban: Po, kam ecur nga Valbona në Theth dy herë! Pamja në majë ishte momenti kulmor i vitit tim."
+        },
+        {
+          "en": "Noemi: I have never tried mountain hiking yet, though I have already visited six European capitals.",
+          "sq": "Noemi: Unë nuk e kam provuar ende ecjen malore, megjithëse kam vizituar tashmë gjashtë kryeqytete evropiane."
+        },
+        {
+          "en": "Alban: Which foreign city taught you the most about a different culture?",
+          "sq": "Alban: Cili qytet i huaj të mësoi më shumë për një kulturë tjetër?"
+        },
+        {
+          "en": "Noemi: Definitely Lisbon. I have kept a tiny ceramic tile from a local souvenir shop on my desk since 2023.",
+          "sq": "Noemi: Patjetër Lisbona. Kam mbajtur një pllakë të vogël qeramike nga një dyqan kujtimesh vendas në tryezën time që nga viti 2023."
+        },
+        {
+          "en": "Alban: You should join our group hike next month! It is a wonderful challenge for beginners too.",
+          "sq": "Alban: Duhet t'i bashkohesh ecjes së grupit tonë muajin tjetër! Është një sfidë e mrekullueshme edhe për fillestarët."
+        }
+      ]
     }
   ]
 }

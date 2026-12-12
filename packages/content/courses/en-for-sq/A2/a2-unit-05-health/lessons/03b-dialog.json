@@ -11,215 +11,248 @@
     {
       "id": "a2-u05-health-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"patient\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Në farmacinë e lagjes»: Çfarë simptomash ka Renato që dje në mbrëmje?",
       "options": [
-        "pacient",
-        "shëndet",
-        "simptomë",
-        "temperaturë / ethe"
+        "Dhimbje të lehtë koke, kollë të thatë dhe dhimbje fyti",
+        "Dhimbje dhëmbi dhe ethe të larta",
+        "Dhimbje stomaku dhe marramendje",
+        "Dhimbje shpine nga qëndrimi"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"patient\" në shqip do të thotë \"pacient\". Shembull: \"The patient feels much better.\""
+      "errorTags": [],
+      "explanationSq": "Ai përmend \"a mild headache\", \"a dry cough\" dhe \"a sore throat\"."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "appointment",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Në farmacinë e lagjes»: Sa ishte temperatura e Renatos sot në mëngjes?",
       "options": [
-        "appointment",
-        "health",
-        "symptom",
-        "fever"
+        "36.5 gradë",
+        "37.2 gradë",
+        "38.4 gradë",
+        "39.0 gradë"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"appointment\" (vizitë / takim mjekësor)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Renato thotë: \"it was thirty-seven point two this morning\"."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Telefono 112 në rast urgjence.\"",
-      "tokens": [
-        "Call",
-        "112",
-        "in",
-        "an",
-        "emergency",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Në farmacinë e lagjes»: Sa herë në ditë duhet ta marrë shurupin bimor?",
+      "options": [
+        "Një herë para gjumit",
+        "Tre herë para mëngjesit",
+        "Dy herë në ditë pas vakteve",
+        "Çdo dy orë"
       ],
-      "acceptedEn": [
-        "Call 112 in an emergency.",
-        "Call 112 in an emergency"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Call 112 in an emergency.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Farmacistja këshillon: \"twice a day after meals\"."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Mbaj kartën e sigurimit shëndetësor.\"",
-      "acceptedEn": [
-        "Carry your health insurance card.",
-        "Carry your health insurance card"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Në farmacinë e lagjes», Pharmacist thotë: \"Have you checked your temperature with a thermometer? Do you have a fever?\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Mirëmëngjes! Si mund t'ju ndihmoj sot?",
+        "Përshëndetje. Kam pasur një dhimbje të lehtë koke dhe kollë të thatë që dje në mbrëmje.",
+        "Po, ishte tridhjetë e shtatë pikë dy sot në mëngjes, kështu që nuk kam temperaturë të lartë, vetëm dhimbje fyti.",
+        "A e keni matur temperaturën me termometër? A keni ethe?"
       ],
-      "hintSq": "Përdor fjalën \"insurance\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Carry your health insurance card.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Replika \"Have you checked your temperature with a thermometer? Do you have a fever?\" në shqip do të thotë: \"A e keni matur temperaturën me termometër? A keni ethe?\"."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"diet\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Në farmacinë e lagjes» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Good morning! How can I help you today?",
       "options": [
-        "shëndet",
-        "ushqyerje / dietë",
-        "simptomë",
-        "temperaturë / ethe"
+        "Good morning! How can I help you today?",
+        "Hello. I have had a mild headache and a dry cough since yesterday evening.",
+        "Have you checked your temperature with a thermometer? Do you have a fever?",
+        "Yes, it was thirty-seven point two this morning, so no high fever, just a sore throat."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"diet\" në shqip do të thotë \"ushqyerje / dietë\". Shembull: \"A balanced diet keeps you strong.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Good morning! How can I help you today?\" (Mirëmëngjes! Si mund t'ju ndihmoj sot?)."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "vitamin",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Në farmacinë e lagjes» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Thank you! Should I see a doctor for a prescription if my symptoms do not improve in three days?",
       "options": [
-        "health",
-        "vitamin",
-        "symptom",
-        "fever"
+        "You should take one spoon of this herbal syrup twice a day after meals and drink plenty of warm water.",
+        "Thank you! Should I see a doctor for a prescription if my symptoms do not improve in three days?",
+        "Yes, it was thirty-seven point two this morning, so no high fever, just a sore throat.",
+        "Thank you for your help, see you next week!"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"vitamin\" (vitaminë)."
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Thank you! Should I see a doctor for a prescription if my symptoms do not improve in three days?\" (Faleminderit! A duhet të shkoj te mjeku për recetë nëse simptomat nuk përmirësohen brenda tre ditësh?)."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ecja rrit energjinë e përditshme.\"",
-      "tokens": [
-        "Walking",
-        "boosts",
-        "daily",
-        "energy",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Renato («Në farmacinë e lagjes»): \"Përshëndetje. Kam pasur një dhimbje të lehtë koke dhe kollë të thatë që dje në mbrëmje.\"",
+      "sentenceWithBlank": "Hello. I have had a mild headache and a dry cough ___ yesterday evening.",
+      "accepted": [
+        "since"
       ],
-      "acceptedEn": [
-        "Walking boosts daily energy.",
-        "Walking boosts daily energy"
+      "options": [
+        "since",
+        "symptom",
+        "health",
+        "checkup"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Walking boosts daily energy.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"since\": \"Hello. I have had a mild headache and a dry cough since yesterday evening.\"."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Frymëmarrja e thellë ul stresin.\"",
-      "acceptedEn": [
-        "Deep breathing reduces stress.",
-        "Deep breathing reduces stress"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Në farmacinë e lagjes»: \"Po, ishte tridhjetë e shtatë pikë dy sot në mëngjes, kështu që nuk kam temperaturë të lartë, vetëm dhimbje fyti.\"",
+      "sentenceWithBlank": "Yes, it was thirty-seven point two this morning, so no high ___, just a sore throat.",
+      "accepted": [
+        "fever"
       ],
-      "hintSq": "Përdor fjalën \"stress\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "fever",
+        "flu",
+        "allergy",
+        "medicine"
       ],
-      "explanationSq": "Në anglisht thuhet: \"Deep breathing reduces stress.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Yes, it was thirty-seven point two this morning, so no high fever, just a sore throat.\"."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"advice\" në kontekstin e mësimit?",
-      "options": [
-        "shëndet",
-        "simptomë",
-        "këshillë (e panumërueshme)",
-        "temperaturë / ethe"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Në farmacinë e lagjes»: \"A e keni matur temperaturën me termometër?\"",
+      "tokens": [
+        "checked",
+        "do",
+        "temperature",
+        "your",
+        "from",
+        "a",
+        "with",
+        "for",
+        "you",
+        "thermometer",
+        "Have"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "Have you checked your temperature with a thermometer?",
+        "Have you checked your temperature with a thermometer"
       ],
-      "explanationSq": "\"advice\" në shqip do të thotë \"këshillë (e panumërueshme)\". Shembull: \"Thank you for the helpful advice.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"Have you checked your temperature with a thermometer?\"."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "examine",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Në farmacinë e lagjes», Pharmacist thotë: \"You should take one spoon of this herbal syrup twice a day after meals and drink plenty of warm water.\". Si i përgjigjet Renato?",
       "options": [
-        "health",
-        "symptom",
-        "examine",
-        "fever"
+        "Thank you! Should I see a doctor for a prescription if my symptoms do not improve in three days?",
+        "Good morning! How can I help you today?",
+        "Hello. I have had a mild headache and a dry cough since yesterday evening.",
+        "I am afraid I left my notebook on the bus."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"examine\" (kontrolloj / ekzaminoj)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Renato i përgjigjet natyrshëm: \"Thank you! Should I see a doctor for a prescription if my symptoms do not improve in three days?\"."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Pusho mirë që të shërohesh shpejt.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Në farmacinë e lagjes»: \"Si mund t'ju ndihmoj sot?\"",
       "tokens": [
-        "Rest",
-        "well",
-        "so",
+        "I",
         "you",
-        "recover",
-        "fast",
-        "is",
-        "are",
-        "to"
+        "How",
+        "can",
+        "today",
+        "help"
       ],
       "acceptedEn": [
-        "Rest well so you recover fast.",
-        "Rest well so you recover fast"
+        "How can I help you today?",
+        "How can I help you today"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Rest well so you recover fast.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"How can I help you today?\"."
     },
     {
       "id": "a2-u05-health-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Merr frymë ngadalë dhe çlodhu.\"",
-      "acceptedEn": [
-        "Breathe slowly and relax.",
-        "Breathe slowly and relax"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Në farmacinë e lagjes» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a2-u05-health-l03b-dialog-ex12-p1",
+          "en": "Good morning! How can I help you today?",
+          "sq": "Mirëmëngjes! Si mund t'ju ndihmoj sot?"
+        },
+        {
+          "id": "a2-u05-health-l03b-dialog-ex12-p2",
+          "en": "Hello. I have had a mild headache and a dry cough since yesterday evening.",
+          "sq": "Përshëndetje. Kam pasur një dhimbje të lehtë koke dhe kollë të thatë që dje në mbrëmje."
+        },
+        {
+          "id": "a2-u05-health-l03b-dialog-ex12-p3",
+          "en": "Have you checked your temperature with a thermometer? Do you have a fever?",
+          "sq": "A e keni matur temperaturën me termometër? A keni ethe?"
+        },
+        {
+          "id": "a2-u05-health-l03b-dialog-ex12-p4",
+          "en": "Thank you! Should I see a doctor for a prescription if my symptoms do not improve in three days?",
+          "sq": "Faleminderit! A duhet të shkoj te mjeku për recetë nëse simptomat nuk përmirësohen brenda tre ditësh?"
+        }
       ],
-      "hintSq": "Përdor fjalën \"breathe\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Breathe slowly and relax.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Në farmacinë e lagjes»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Në farmacinë e lagjes",
+      "en": "At the Local Pharmacy",
+      "noteSq": "Renato ka dhimbje koke dhe kollë të lehtë, ndaj kërkon këshillë nga farmacistja."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Pharmacist: Good morning! How can I help you today?",
+          "sq": "Pharmacist: Mirëmëngjes! Si mund t'ju ndihmoj sot?"
+        },
+        {
+          "en": "Renato: Hello. I have had a mild headache and a dry cough since yesterday evening.",
+          "sq": "Renato: Përshëndetje. Kam pasur një dhimbje të lehtë koke dhe kollë të thatë që dje në mbrëmje."
+        },
+        {
+          "en": "Pharmacist: Have you checked your temperature with a thermometer? Do you have a fever?",
+          "sq": "Pharmacist: A e keni matur temperaturën me termometër? A keni ethe?"
+        },
+        {
+          "en": "Renato: Yes, it was thirty-seven point two this morning, so no high fever, just a sore throat.",
+          "sq": "Renato: Po, ishte tridhjetë e shtatë pikë dy sot në mëngjes, kështu që nuk kam temperaturë të lartë, vetëm dhimbje fyti."
+        },
+        {
+          "en": "Pharmacist: You should take one spoon of this herbal syrup twice a day after meals and drink plenty of warm water.",
+          "sq": "Pharmacist: Duhet të merrni një lugë nga ky shurup bimor dy herë në ditë pas vakteve dhe të pini shumë ujë të ngrohtë."
+        },
+        {
+          "en": "Renato: Thank you! Should I see a doctor for a prescription if my symptoms do not improve in three days?",
+          "sq": "Renato: Faleminderit! A duhet të shkoj te mjeku për recetë nëse simptomat nuk përmirësohen brenda tre ditësh?"
+        }
+      ]
     }
   ]
 }

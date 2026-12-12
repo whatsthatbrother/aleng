@@ -9,20 +9,17 @@
   "vocabItems": [
     {
       "id": "v-a2-yesterday",
-      "lemma": "yesterday",
-      "pos": "adverb",
-      "ipaUs": "/ˈjɛstərdeɪ/",
-      "ipaUk": "/ˈjɛstədeɪ/",
+      "lemma": "episode",
+      "pos": "noun",
+      "ipaUs": "/episode/",
+      "ipaUk": "/episode/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "dje",
-          "exampleEn": "I arrived in London yesterday morning.",
-          "exampleSq": "Mbërrita në Londër dje në mëngjes.",
-          "collocations": [
-            "yesterday morning",
-            "the day before yesterday"
-          ]
+          "meaningSq": "episod / ndodhi",
+          "exampleEn": "We laughed about that funny episode.",
+          "exampleSq": "Qeshëm me atë episod zbavitës.",
+          "collocations": []
         }
       ]
     },
@@ -86,59 +83,49 @@
     },
     {
       "id": "v-a2-choose",
-      "lemma": "choose",
-      "pos": "verb",
-      "ipaUs": "/tʃuːz/",
-      "ipaUk": "/tʃuːz/",
+      "lemma": "milestone",
+      "pos": "noun",
+      "ipaUs": "/milestone/",
+      "ipaUk": "/milestone/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "zgjedh (e shkuara: chose)",
-          "exampleEn": "She chose the blue jacket instead of the black one.",
-          "exampleSq": "Ajo zgjodhi xhaketën blu në vend të së zezës.",
-          "collocations": [
-            "choose between",
-            "carefully choose"
-          ]
+          "meaningSq": "ngjarje shënuese",
+          "exampleEn": "Her graduation was a proud milestone.",
+          "exampleSq": "Diplomimi i saj ishte ngjarje krenare.",
+          "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-arrive",
-      "lemma": "arrive",
-      "pos": "verb",
-      "ipaUs": "/əˈraɪv/",
-      "ipaUk": "/əˈraɪv/",
+      "lemma": "anniversary",
+      "pos": "noun",
+      "ipaUs": "/anniversary/",
+      "ipaUk": "/anniversary/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "mbërrij / arrij",
-          "exampleEn": "The train arrived five minutes late.",
-          "exampleSq": "Treni mbërriti pesë minuta me vonesë.",
-          "collocations": [
-            "arrive at",
-            "arrive in",
-            "arrive on time"
-          ]
+          "meaningSq": "përvjetor",
+          "exampleEn": "They celebrated their tenth anniversary.",
+          "exampleSq": "Ata festuan përvjetorin e dhjetë.",
+          "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-return",
-      "lemma": "return",
-      "pos": "verb",
-      "ipaUs": "/rɪˈtɜːrn/",
-      "ipaUk": "/rɪˈtɜːn/",
+      "lemma": "reunion",
+      "pos": "noun",
+      "ipaUs": "/reunion/",
+      "ipaUk": "/reunion/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "kthehem / kthej",
-          "exampleEn": "They returned home before midnight.",
-          "exampleSq": "Ata u kthyen në shtëpi para mesnatës.",
-          "collocations": [
-            "return home",
-            "return a call"
-          ]
+          "meaningSq": "ribashkim (shokësh/familjeje)",
+          "exampleEn": "Our high-school reunion was lively.",
+          "exampleSq": "Ribashkimi ynë i gjimnazit ishte i gjallë.",
+          "collocations": []
         }
       ]
     },
@@ -288,16 +275,16 @@
     },
     {
       "id": "v-a2-u01-past-simple-neighbor",
-      "lemma": "neighbor",
+      "lemma": "journal",
       "pos": "noun",
-      "ipaUs": "/neighbor/",
-      "ipaUk": "/neighbor/",
+      "ipaUs": "/journal/",
+      "ipaUk": "/journal/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "fqinj",
-          "exampleEn": "Our old neighbor moved to Durrës.",
-          "exampleSq": "Fqinji ynë i vjetër u shpërngul në Durrës.",
+          "meaningSq": "fletore ditari",
+          "exampleEn": "He kept a travel journal in 2020.",
+          "exampleSq": "Ai mbajti një fletore udhëtimi më 2020.",
           "collocations": []
         }
       ]
@@ -384,16 +371,16 @@
     },
     {
       "id": "v-a2-u01-past-simple-happen",
-      "lemma": "happen",
+      "lemma": "recall",
       "pos": "verb",
-      "ipaUs": "/happen/",
-      "ipaUk": "/happen/",
+      "ipaUs": "/recall/",
+      "ipaUk": "/recall/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "ndodh",
-          "exampleEn": "What happened after the rain?",
-          "exampleSq": "Çfarë ndodhi pas shiut?",
+          "meaningSq": "rikujtoj",
+          "exampleEn": "I recall that snowy winter clearly.",
+          "exampleSq": "E rikujtoj qartë atë dimër me borë.",
           "collocations": []
         }
       ]
@@ -566,15 +553,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"yesterday\" në kontekstin e mësimit?",
       "options": [
-        "fëmijëri",
+        "ngjarje",
         "dje",
-        "kujtim",
-        "ditar"
+        "diplomohem",
+        "harrova (Past of forget)"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"yesterday\" në shqip do të thotë \"dje\". Shembull: \"I arrived in London yesterday morning.\""
     },
     {
@@ -583,10 +568,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "last week",
       "options": [
-        "childhood",
+        "nervous",
         "last week",
-        "memory",
-        "diary"
+        "memorable",
+        "happen"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -627,10 +612,7 @@
         "Sorry, I forgot to bring my charger"
       ],
       "hintSq": "Përdor fjalën \"forget\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Sorry, I forgot to bring my charger.\"."
     },
     {
@@ -638,15 +620,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"choose\" në kontekstin e mësimit?",
       "options": [
-        "fëmijëri",
-        "kujtim",
+        "histori / tregim",
+        "shpërngulem",
         "zgjedh (e shkuara: chose)",
-        "ditar"
+        "marr pjesë"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"choose\" në shqip do të thotë \"zgjedh (e shkuara: chose)\". Shembull: \"She chose the blue jacket instead of the black one.\""
     }
   ],

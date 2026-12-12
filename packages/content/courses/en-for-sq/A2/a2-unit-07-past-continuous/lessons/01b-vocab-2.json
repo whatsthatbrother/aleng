@@ -257,16 +257,16 @@
     },
     {
       "id": "v-a2-u07-past-continuous-quiet",
-      "lemma": "quiet",
-      "pos": "adjective",
-      "ipaUs": "/quiet/",
-      "ipaUk": "/quiet/",
+      "lemma": "glance",
+      "pos": "verb",
+      "ipaUs": "/glance/",
+      "ipaUk": "/glance/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "i qetë",
-          "exampleEn": "The street was completely quiet.",
-          "exampleSq": "Rruga ishte krejtësisht e qetë.",
+          "meaningSq": "hedh një sy shpejt",
+          "exampleEn": "He glanced at his watch nervously.",
+          "exampleSq": "Ai i hodhi një sy orës me ankth.",
           "collocations": []
         }
       ]
@@ -337,16 +337,16 @@
     },
     {
       "id": "v-a2-u07-past-continuous-curious",
-      "lemma": "curious",
-      "pos": "adjective",
-      "ipaUs": "/curious/",
-      "ipaUk": "/curious/",
+      "lemma": "pause",
+      "pos": "verb",
+      "ipaUs": "/pause/",
+      "ipaUk": "/pause/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "kureshtar",
-          "exampleEn": "Everyone was curious to know more.",
-          "exampleSq": "Të gjithë ishin kureshtarë të dinin më shumë.",
+          "meaningSq": "ndalem për një çast",
+          "exampleEn": "She paused when she heard footsteps.",
+          "exampleSq": "Ajo u ndal kur dëgjoi hapa.",
           "collocations": []
         }
       ]
@@ -369,16 +369,16 @@
     },
     {
       "id": "v-a2-u07-past-continuous-while",
-      "lemma": "while",
-      "pos": "conjunction",
-      "ipaUs": "/while/",
-      "ipaUk": "/while/",
+      "lemma": "startle",
+      "pos": "verb",
+      "ipaUs": "/startle/",
+      "ipaUk": "/startle/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "ndërsa / teksa",
-          "exampleEn": "While I was reading, he cooked.",
-          "exampleSq": "Teksa unë lexoja, ai gatuan.",
+          "meaningSq": "tremb papritmas",
+          "exampleEn": "The loud thunder startled the puppy.",
+          "exampleSq": "Bubullima e fortë e trembi këlyshin.",
           "collocations": []
         }
       ]
@@ -534,15 +534,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"slip\" në kontekstin e mësimit?",
       "options": [
-        "skenë / pamje",
+        "qesh",
         "sfond",
-        "turmë",
+        "rrugicë e ngushtë",
         "rrëshqas"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"slip\" në shqip do të thotë \"rrëshqas\". Shembull: \"Be careful not to slip on wet stones.\""
     },
     {
@@ -551,12 +549,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "chase",
       "options": [
-        "scene",
-        "background",
         "chase",
-        "crowd"
+        "startle",
+        "luckily",
+        "flashlight"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -607,14 +605,12 @@
       "promptSq": "Çfarë do të thotë \"escape\" në kontekstin e mësimit?",
       "options": [
         "shpëtoj / iki",
-        "skenë / pamje",
-        "sfond",
-        "turmë"
+        "gjurmë / indicie",
+        "shikim i shpejtë",
+        "rrëshqas"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"escape\" në shqip do të thotë \"shpëtoj / iki\". Shembull: \"The cat escaped into the garden.\""
     },
     {
@@ -623,12 +619,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "rescue",
       "options": [
-        "scene",
-        "background",
-        "crowd",
-        "rescue"
+        "noise",
+        "rescue",
+        "clue",
+        "bystander"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -667,8 +663,7 @@
       ],
       "hintSq": "Përdor fjalën \"appear\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"A rainbow appeared after the storm.\"."
     },
@@ -677,15 +672,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"dark\" në kontekstin e mësimit?",
       "options": [
-        "skenë / pamje",
+        "rrëshqas",
         "i errët",
-        "sfond",
-        "turmë"
+        "thërras me zë të lartë",
+        "i qetë"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"dark\" në shqip do të thotë \"i errët\". Shembull: \"It was getting dark outside.\""
     },
     {
@@ -694,12 +687,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "quiet",
       "options": [
+        "explain",
+        "shadow",
         "quiet",
-        "scene",
-        "background",
-        "crowd"
+        "witness"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -739,8 +732,7 @@
       ],
       "hintSq": "Përdor fjalën \"sudden\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"A sudden gust of wind blew.\"."
     }

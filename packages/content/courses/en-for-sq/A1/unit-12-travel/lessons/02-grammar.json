@@ -120,12 +120,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë?",
       "options": [
-        "Where is my luggage?",
         "Where are my luggages?",
         "I need two informations.",
+        "Where is my luggage?",
         "My informations is here."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Luggage' është i panumërueshëm: pa '-s' dhe me 'is'.",
       "errorTags": [
         "ALB_UNCOUNTABLE"
@@ -206,11 +206,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "Please say me the gate number.",
-        "Please tell me the gate number.",
         "Please tell to me the gate number.",
-        "Please speak me the gate number."
+        "Please speak me the gate number.",
+        "Please tell me the gate number."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Kur përmend kujt po i flet ('me', 'him', 'us'), përdor 'tell', jo 'say'. Forma e saktë: \"Please tell me the gate number.\".",
       "errorTags": [
         "ALB_SAY_TELL"
@@ -246,15 +246,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"travel\" në kontekstin e mësimit?",
       "options": [
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)",
         "udhëtoj",
-        "aeroport"
+        "traget",
+        "valixhe",
+        "udhërrëfyes"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"travel\" në shqip do të thotë \"udhëtoj\". Shembull: \"I love to travel by train.\""
     },
     {
@@ -263,12 +261,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "trip",
       "options": [
+        "one-way",
         "trip",
-        "travel",
-        "journey",
-        "airport"
+        "luggage",
+        "journey"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -308,8 +306,7 @@
       ],
       "hintSq": "Përdor fjalën \"airport\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Arrive at the airport two hours early.\"."
     },
@@ -318,15 +315,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"flight\" në kontekstin e mësimit?",
       "options": [
-        "udhëtoj",
-        "udhëtim i shkurtër",
-        "udhëtim (rrugëtim)",
-        "fluturim"
+        "peron",
+        "fluturim",
+        "turist",
+        "humbas (trenin/fluturimin)"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"flight\" në shqip do të thotë \"fluturim\". Shembull: \"My flight leaves at ten a.m.\""
     }
   ]

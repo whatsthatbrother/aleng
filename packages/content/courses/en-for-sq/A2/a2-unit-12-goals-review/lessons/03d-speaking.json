@@ -6,219 +6,263 @@
   "titleSq": "Të folur: Qëllimet, zakonet e dikurshme dhe Përsëritja A2",
   "estMinutes": 4,
   "xp": 15,
-  "refId": "a2-speak-02-interview",
+  "refId": "a2-speak-12-goals",
   "exercises": [
     {
       "id": "a2-u12-goals-review-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"fluency\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Reflektim mbi përparimin A2 dhe synimet B1», Daniel të thotë: \"Welcome! Looking back six months, how did you use to study English?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "pikë kyçe / arritje",
-        "zakon",
-        "rrjedhshmëri",
-        "disiplinë"
+        "Now I usually review my flashcards on the bus and read one short story daily.",
+        "I used to translate every word slowly, and I rarely listened to audio.",
+        "My main goal for B1 is to hold smooth conversations and write clear work emails.",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"fluency\" në shqip do të thotë \"rrjedhshmëri\". Shembull: \"Fluency grows with real conversations.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Përdor 'used to' për zakonin e dikurshëm\", përgjigjja model është: \"I used to translate every word slowly, and I rarely listened to audio.\"."
     },
     {
       "id": "a2-u12-goals-review-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "accuracy",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Reflektim mbi përparimin A2 dhe synimet B1», Daniel pyet: \"That is a big shift! What do you usually do now each week?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "accuracy",
-        "milestone",
-        "habit",
-        "discipline"
+        "I used to translate every word slowly, and I rarely listened to audio.",
+        "My main goal for B1 is to hold smooth conversations and write clear work emails.",
+        "Now I usually review my flashcards on the bus and read one short story daily.",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"accuracy\" (saktësi)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Përdor 'usually' për zakonin aktual\" është: \"Now I usually review my flashcards on the bus and read one short story daily.\"."
     },
     {
       "id": "a2-u12-goals-review-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Fjalori yt në anglisht është dyfishuar.\"",
-      "tokens": [
-        "Your",
-        "English",
-        "vocabulary",
-        "has",
-        "doubled",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Reflektim mbi përparimin A2 dhe synimet B1», Daniel thotë: \"Impressive consistency! What is your main goal as you prepare for B1?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "I used to translate every word slowly, and I rarely listened to audio.",
+        "Now I usually review my flashcards on the bus and read one short story daily.",
+        "I usually prefer green tea instead of cold lemonade.",
+        "My main goal for B1 is to hold smooth conversations and write clear work emails."
       ],
-      "acceptedEn": [
-        "Your English vocabulary has doubled.",
-        "Your English vocabulary has doubled"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Your English vocabulary has doubled.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"My main goal for B1 is to hold smooth conversations and write clear work emails.\"."
     },
     {
       "id": "a2-u12-goals-review-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Përsërit kohët e shkuara para provimit.\"",
-      "acceptedEn": [
-        "Review past tenses before the exam.",
-        "Review past tenses before the exam"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Daniel në «Reflektim mbi përparimin A2 dhe synimet B1» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Welcome! Looking back six months, how did you use to study English?",
+      "options": [
+        "Ky është ndryshim i madh! Çfarë bën zakonisht tani çdo javë?",
+        "Vazhdimësi mbresëlënëse! Cili është synimi yt kryesor teksa përgatitesh për B1?",
+        "Mirë se erdhe! Duke parë gjashtë muaj prapa, si studioje dikur anglisht?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
       ],
-      "hintSq": "Përdor fjalën \"grammar\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Review past tenses before the exam.\"."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Daniel tha: \"Welcome! Looking back six months, how did you use to study English?\" → \"Mirë se erdhe! Duke parë gjashtë muaj prapa, si studioje dikur anglisht?\"."
     },
     {
       "id": "a2-u12-goals-review-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"pronunciation\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Reflektim mbi përparimin A2 dhe synimet B1» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "I used to translate every word, but now I usually read faster.",
       "options": [
-        "pikë kyçe / arritje",
-        "zakon",
-        "disiplinë",
-        "shqiptim"
+        "My next goal is to speak confidently in work meetings.",
+        "My main goal for B1 is to hold smooth conversations and write clear work emails.",
+        "My cousin bought a yellow bicycle last winter.",
+        "I used to translate every word, but now I usually read faster."
       ],
       "correctIndex": 3,
       "errorTags": [
-        "ALB_FALSE_FRIEND"
+        "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "\"pronunciation\" në shqip do të thotë \"shqiptim\". Shembull: \"Clear pronunciation helps listeners.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"I used to translate every word, but now I usually read faster.\"."
     },
     {
       "id": "a2-u12-goals-review-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "listening",
+      "promptSq": "Dëgjo pyetjen e tretë të Daniel në «Reflektim mbi përparimin A2 dhe synimet B1» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Impressive consistency! What is your main goal as you prepare for B1?",
       "options": [
-        "milestone",
-        "listening",
-        "habit",
-        "discipline"
+        "Impressive consistency! What is your main goal as you prepare for B1?",
+        "Welcome! Looking back six months, how did you use to study English?",
+        "That is a big shift! What do you usually do now each week?",
+        "I used to translate every word, but now I usually read faster."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"listening\" (dëgjim)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"Impressive consistency! What is your main goal as you prepare for B1?\" (Vazhdimësi mbresëlënëse! Cili është synimi yt kryesor teksa përgatitesh për B1?)."
     },
     {
       "id": "a2-u12-goals-review-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Reflektim mbi përparimin A2 dhe synimet B1» (Përdor 'used to' për zakonin e dikurshëm):",
+      "sentenceWithBlank": "I ___ to translate every word slowly, and I rarely listened to audio.",
+      "accepted": [
+        "used"
+      ],
+      "options": [
+        "used",
+        "discipline",
+        "confidence",
+        "fluency"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I used to translate every word slowly, and I rarely listened to audio.\"."
+    },
+    {
+      "id": "a2-u12-goals-review-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Reflektim mbi përparimin A2 dhe synimet B1» (Përdor 'usually' për zakonin aktual):",
+      "sentenceWithBlank": "Now I ___ review my flashcards on the bus and read one short story daily.",
+      "accepted": [
+        "usually"
+      ],
+      "options": [
+        "usually",
+        "effort",
+        "patience",
+        "motivation"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Now I usually review my flashcards on the bus and read one short story daily.\"."
+    },
+    {
+      "id": "a2-u12-goals-review-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Reflektimi javor tregon çfarë funksionoi.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Reflektim mbi përparimin A2 dhe synimet B1» (Përdor 'used to' për zakonin e dikurshëm):",
       "tokens": [
-        "Weekly",
-        "reflection",
-        "shows",
-        "what",
-        "worked",
-        "is",
-        "are",
-        "to"
+        "to",
+        "does",
+        "I",
+        "used",
+        "slowly",
+        "for",
+        "every",
+        "word",
+        "from",
+        "translate"
       ],
       "acceptedEn": [
-        "Weekly reflection shows what worked.",
-        "Weekly reflection shows what worked"
+        "I used to translate every word slowly"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"I used to translate every word slowly\"."
+    },
+    {
+      "id": "a2-u12-goals-review-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Reflektim mbi përparimin A2 dhe synimet B1» (Përdor 'usually' për zakonin aktual):",
+      "tokens": [
+        "one",
+        "Now",
+        "I",
+        "bus",
+        "the",
+        "story",
+        "and",
+        "usually",
+        "daily",
+        "on",
+        "review",
+        "read",
+        "my",
+        "short",
+        "flashcards"
+      ],
+      "acceptedEn": [
+        "Now I usually review my flashcards on the bus and read one short story daily.",
+        "Now I usually review my flashcards on the bus and read one short story daily"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Weekly reflection shows what worked.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u12-goals-review-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Përsëritja e shpërndarë është strategji e zgjuar.\"",
-      "acceptedEn": [
-        "Spaced repetition is a smart strategy.",
-        "Spaced repetition is a smart strategy"
-      ],
-      "hintSq": "Përdor fjalën \"strategy\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Spaced repetition is a smart strategy.\"."
-    },
-    {
-      "id": "a2-u12-goals-review-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"routine\" në kontekstin e mësimit?",
-      "options": [
-        "rutinë",
-        "pikë kyçe / arritje",
-        "zakon",
-        "disiplinë"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"routine\" në shqip do të thotë \"rutinë\". Shembull: \"Keep a twenty-minute study routine.\""
-    },
-    {
-      "id": "a2-u12-goals-review-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "effort",
-      "options": [
-        "milestone",
-        "habit",
-        "effort",
-        "discipline"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"effort\" (përpjekje)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"Now I usually review my flashcards on the bus and read one short story daily.\"."
     },
     {
       "id": "a2-u12-goals-review-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mësimi i gjuhës shpërblen durimin.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Reflektim mbi përparimin A2 dhe synimet B1» (Përmend synimin për B1):",
       "tokens": [
-        "Language",
-        "learning",
-        "rewards",
-        "patience",
+        "smooth",
         "is",
-        "are",
-        "to"
+        "goal",
+        "at",
+        "conversations",
+        "main",
+        "My",
+        "and",
+        "to",
+        "for",
+        "on",
+        "clear",
+        "have",
+        "write",
+        "B1",
+        "hold",
+        "emails",
+        "work"
       ],
       "acceptedEn": [
-        "Language learning rewards patience.",
-        "Language learning rewards patience"
+        "My main goal for B1 is to hold smooth conversations and write clear work emails.",
+        "My main goal for B1 is to hold smooth conversations and write clear work emails"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Language learning rewards patience.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"My main goal for B1 is to hold smooth conversations and write clear work emails.\"."
     },
     {
       "id": "a2-u12-goals-review-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ndiq serinë ditore për motivim.\"",
-      "acceptedEn": [
-        "Track your streak for motivation.",
-        "Track your streak for motivation"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Daniel në «Reflektim mbi përparimin A2 dhe synimet B1» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a2-u12-goals-review-l03d-speaking-ex12-p1",
+          "en": "Welcome! Looking back six months, how did you use to study English?",
+          "sq": "Përdor 'used to' për zakonin e dikurshëm"
+        },
+        {
+          "id": "a2-u12-goals-review-l03d-speaking-ex12-p2",
+          "en": "That is a big shift! What do you usually do now each week?",
+          "sq": "Përdor 'usually' për zakonin aktual"
+        },
+        {
+          "id": "a2-u12-goals-review-l03d-speaking-ex12-p3",
+          "en": "Impressive consistency! What is your main goal as you prepare for B1?",
+          "sq": "Përmend synimin për B1"
+        }
       ],
-      "hintSq": "Përdor fjalën \"motivation\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Track your streak for motivation.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Reflektim mbi përparimin A2 dhe synimet B1»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Reflektim mbi përparimin A2 dhe synimet B1",
+      "en": "I used to translate every word, but now I usually read faster.  •  My next goal is to speak confidently in work meetings.",
+      "noteSq": "Po bisedon me mentorin e anglishtes për zakonet e tua të mëparshme dhe planin për B1. Objektivat: Krahaso zakonin e vjetër ('used to') me rutinën e sotme ('usually'); Përmend një arritje konkrete nga niveli A2; Trego synimin tënd kryesor për nivelin B1."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Daniel (Mentor i gjuhës angleze)",
+      "items": [
+        {
+          "en": "Daniel: \"Welcome! Looking back six months, how did you use to study English?\"  →  Ti: \"I used to translate every word slowly, and I rarely listened to audio.\"",
+          "sq": "Mirë se erdhe! Duke parë gjashtë muaj prapa, si studioje dikur anglisht? (Objektivi: Përdor 'used to' për zakonin e dikurshëm)"
+        },
+        {
+          "en": "Daniel: \"That is a big shift! What do you usually do now each week?\"  →  Ti: \"Now I usually review my flashcards on the bus and read one short story daily.\"",
+          "sq": "Ky është ndryshim i madh! Çfarë bën zakonisht tani çdo javë? (Objektivi: Përdor 'usually' për zakonin aktual)"
+        },
+        {
+          "en": "Daniel: \"Impressive consistency! What is your main goal as you prepare for B1?\"  →  Ti: \"My main goal for B1 is to hold smooth conversations and write clear work emails.\"",
+          "sq": "Vazhdimësi mbresëlënëse! Cili është synimi yt kryesor teksa përgatitesh për B1? (Objektivi: Përmend synimin për B1)"
+        }
+      ]
     }
   ]
 }

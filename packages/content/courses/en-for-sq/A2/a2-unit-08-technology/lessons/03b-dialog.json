@@ -11,215 +11,244 @@
     {
       "id": "a2-u08-technology-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"file\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Zgjidhja e lidhjes së ngadaltë me Wi-Fi»: Çfarë po përpiqej të bënte Vesa në email?",
       "options": [
-        "skedar",
-        "pajisje",
-        "ekran",
-        "tastierë"
+        "Të ndryshonte fjalëkalimin",
+        "Të fshinte mesazhet e vjetra",
+        "Të bashkëngjiste prezantimin e saj",
+        "Të shkarkonte një aplikacion"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"file\" në shqip do të thotë \"skedar\". Shembull: \"Rename the file before sending.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Vesa thotë: \"I am trying to attach my presentation\"."
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "link",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Zgjidhja e lidhjes së ngadaltë me Wi-Fi»: Cila ishte arsyeja e vërtetë pse laptopi nuk kishte internet?",
       "options": [
-        "device",
-        "screen",
-        "link",
-        "keyboard"
+        "Ruteri ishte i prishur",
+        "Kablloja ishte këputur",
+        "Fjalëkalimi kishte skaduar",
+        "Ishte ndezur gabimisht modaliteti i avionit"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"link\" (lidhje / link)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Doriani vëren: \"you accidentally switched on airplane mode!\""
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Rrjeti i zyrës është shumë i shpejtë.\"",
-      "tokens": [
-        "The",
-        "office",
-        "network",
-        "is",
-        "very",
-        "fast",
-        "are",
-        "to",
-        "a"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Zgjidhja e lidhjes së ngadaltë me Wi-Fi»: Sa për qind kishte mbetur bateria e laptopit të Vesës?",
+      "options": [
+        "8%",
+        "18%",
+        "12%",
+        "2%"
       ],
-      "acceptedEn": [
-        "The office network is very fast.",
-        "The office network is very fast"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The office network is very fast.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Doriani thotë: \"because the battery is at eight percent.\""
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kam sinjal të dobët këtu.\"",
-      "acceptedEn": [
-        "I have a weak signal here.",
-        "I have a weak signal here"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Zgjidhja e lidhjes së ngadaltë me Wi-Fi», Vesa thotë: \"The light is steady, and my phone can download messages fine, so maybe my device needs a software update.\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Dorian, a mund ta shohësh laptopin tim? Po përpiqem të bashkëngjit prezantimin, por sinjali i Wi-Fi po bie vazhdimisht.",
+        "Drita është e qëndrueshme dhe telefoni im i shkarkon mesazhet normalisht, ndaj mbase pajisja ime ka nevojë për përditësim.",
+        "Patjetër. Së pari, le të kontrollojmë ruterin në korridor dhe të shohim nëse drita jeshile po pulson.",
+        "Shiko në krye të ekranit: ke ndezur gabimisht modalitetin e avionit! Gjithashtu, lidh karikuesin sepse bateria është në tetë për qind."
       ],
-      "hintSq": "Përdor fjalën \"signal\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I have a weak signal here.\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Replika \"The light is steady, and my phone can download messages fine, so maybe my device needs a software update.\" në shqip do të thotë: \"Drita është e qëndrueshme dhe telefoni im i shkarkon mesazhet normalisht, ndaj mbase pajisja ime ka nevojë për përditësim.\"."
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"upload\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Zgjidhja e lidhjes së ngadaltë me Wi-Fi» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Dorian, can you look at my laptop? I am trying to attach my presentation, but the Wi-Fi signal keeps dropping.",
       "options": [
-        "pajisje",
-        "ngarkoj (në internet)",
-        "ekran",
-        "tastierë"
+        "Sure. First, let's check the router in the hallway and see if the green light is blinking.",
+        "The light is steady, and my phone can download messages fine, so maybe my device needs a software update.",
+        "Look at the top of your screen: you accidentally switched on airplane mode! Also, plug in your charger because the battery is at eight percent.",
+        "Dorian, can you look at my laptop? I am trying to attach my presentation, but the Wi-Fi signal keeps dropping."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"upload\" në shqip do të thotë \"ngarkoj (në internet)\". Shembull: \"Upload your homework by Friday.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Dorian, can you look at my laptop? I am trying to attach my presentation, but the Wi-Fi signal keeps dropping.\" (Dorian, a mund ta shohësh laptopin tim? Po përpiqem të bashkëngjit prezantimin, por sinjali i Wi-Fi po bie vazhdimisht.)."
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "download",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Zgjidhja e lidhjes së ngadaltë me Wi-Fi» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "There you go! The file attached in two seconds. Remember to save a backup copy on the cloud too.",
       "options": [
-        "device",
-        "screen",
-        "keyboard",
-        "download"
+        "There you go! The file attached in two seconds. Remember to save a backup copy on the cloud too.",
+        "Haha, what a silly mistake! Let me type my password again and reconnect to the home network.",
+        "Look at the top of your screen: you accidentally switched on airplane mode! Also, plug in your charger because the battery is at eight percent.",
+        "Thank you for your help, see you next week!"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"download\" (shkarkoj)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"There you go! The file attached in two seconds. Remember to save a backup copy on the cloud too.\" (Ja ku u bë! Skedari u bashkëngjit brenda dy sekondash. Mos harro të ruash edhe një kopje rezervë në cloud.)."
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Instalo përditësimin e fundit të sigurisë.\"",
-      "tokens": [
-        "Install",
-        "the",
-        "latest",
-        "security",
-        "update",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Dorian («Zgjidhja e lidhjes së ngadaltë me Wi-Fi»): \"Patjetër. Së pari, le të kontrollojmë ruterin në korridor dhe të shohim nëse drita jeshile po pulson.\"",
+      "sentenceWithBlank": "Sure. First, let's check the router in the ___ and see if the green light is blinking.",
+      "accepted": [
+        "hallway"
       ],
-      "acceptedEn": [
-        "Install the latest security update.",
-        "Install the latest security update"
+      "options": [
+        "hallway",
+        "battery",
+        "signal",
+        "screen"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Install the latest security update.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"hallway\": \"Sure. First, let's check the router in the hallway and see if the green light is blinking.\"."
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Mos fshij emaile të rëndësishme.\"",
-      "acceptedEn": [
-        "Don't delete important emails.",
-        "Don't delete important emails"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Zgjidhja e lidhjes së ngadaltë me Wi-Fi»: \"Shiko në krye të ekranit: ke ndezur gabimisht modalitetin e avionit! Gjithashtu, lidh karikuesin sepse bateria është në tetë për qind.\"",
+      "sentenceWithBlank": "Look at the top of your screen: you accidentally switched on airplane mode! Also, ___ in your charger because the battery is at eight percent.",
+      "accepted": [
+        "plug"
       ],
-      "hintSq": "Përdor fjalën \"delete\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "plug",
+        "account",
+        "username",
+        "profile"
       ],
-      "explanationSq": "Në anglisht thuhet: \"Don't delete important emails.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Look at the top of your screen: you accidentally switched on airplane mode! Also, plug in your charger because the battery is at eight percent.\"."
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"save\" në kontekstin e mësimit?",
-      "options": [
-        "pajisje",
-        "ekran",
-        "ruaj",
-        "tastierë"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Zgjidhja e lidhjes së ngadaltë me Wi-Fi»: \"Drita është e qëndrueshme dhe telefoni im i shkarkon mesazhet normalisht\"",
+      "tokens": [
+        "light",
+        "to",
+        "steady",
+        "The",
+        "is",
+        "are",
+        "a"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "The light is steady"
       ],
-      "explanationSq": "\"save\" në shqip do të thotë \"ruaj\". Shembull: \"Save your work every ten minutes.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"The light is steady\"."
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "share",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Zgjidhja e lidhjes së ngadaltë me Wi-Fi», Vesa thotë: \"Haha, what a silly mistake! Let me type my password again and reconnect to the home network.\". Si i përgjigjet Dorian?",
       "options": [
-        "share",
-        "device",
-        "screen",
-        "keyboard"
+        "Dorian, can you look at my laptop? I am trying to attach my presentation, but the Wi-Fi signal keeps dropping.",
+        "Sure. First, let's check the router in the hallway and see if the green light is blinking.",
+        "There you go! The file attached in two seconds. Remember to save a backup copy on the cloud too.",
+        "I am afraid I left my notebook on the bus."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"share\" (ndaj / shpërndaj)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Dorian i përgjigjet natyrshëm: \"There you go! The file attached in two seconds. Remember to save a backup copy on the cloud too.\"."
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kërko burime të verifikuara.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Zgjidhja e lidhjes së ngadaltë me Wi-Fi»: \"Dorian, a mund ta shohësh laptopin tim?\"",
       "tokens": [
-        "Search",
-        "for",
-        "verified",
-        "sources",
-        "is",
-        "are",
-        "to"
+        "Dorian",
+        "laptop",
+        "look",
+        "my",
+        "at",
+        "can",
+        "you"
       ],
       "acceptedEn": [
-        "Search for verified sources.",
-        "Search for verified sources"
+        "Dorian, can you look at my laptop?",
+        "Dorian can you look at my laptop"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Search for verified sources.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"Dorian, can you look at my laptop?\"."
     },
     {
       "id": "a2-u08-technology-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Lidhu me Wi-Fi e hotelit.\"",
-      "acceptedEn": [
-        "Connect to the hotel Wi-Fi.",
-        "Connect to the hotel Wi-Fi"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Zgjidhja e lidhjes së ngadaltë me Wi-Fi» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a2-u08-technology-l03b-dialog-ex12-p1",
+          "en": "Dorian, can you look at my laptop? I am trying to attach my presentation, but the Wi-Fi signal keeps dropping.",
+          "sq": "Dorian, a mund ta shohësh laptopin tim? Po përpiqem të bashkëngjit prezantimin, por sinjali i Wi-Fi po bie vazhdimisht."
+        },
+        {
+          "id": "a2-u08-technology-l03b-dialog-ex12-p2",
+          "en": "Sure. First, let's check the router in the hallway and see if the green light is blinking.",
+          "sq": "Patjetër. Së pari, le të kontrollojmë ruterin në korridor dhe të shohim nëse drita jeshile po pulson."
+        },
+        {
+          "id": "a2-u08-technology-l03b-dialog-ex12-p3",
+          "en": "The light is steady, and my phone can download messages fine, so maybe my device needs a software update.",
+          "sq": "Drita është e qëndrueshme dhe telefoni im i shkarkon mesazhet normalisht, ndaj mbase pajisja ime ka nevojë për përditësim."
+        },
+        {
+          "id": "a2-u08-technology-l03b-dialog-ex12-p4",
+          "en": "There you go! The file attached in two seconds. Remember to save a backup copy on the cloud too.",
+          "sq": "Ja ku u bë! Skedari u bashkëngjit brenda dy sekondash. Mos harro të ruash edhe një kopje rezervë në cloud."
+        }
       ],
-      "hintSq": "Përdor fjalën \"connect\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Connect to the hotel Wi-Fi.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Zgjidhja e lidhjes së ngadaltë me Wi-Fi»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Zgjidhja e lidhjes së ngadaltë me Wi-Fi",
+      "en": "Fixing a Slow Wi-Fi Connection",
+      "noteSq": "Vesa nuk po arrin të bashkëngjitë një skedar në email sepse interneti i shtëpisë është shkëputur, ndaj i kërkon ndihmë vëllait."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Vesa: Dorian, can you look at my laptop? I am trying to attach my presentation, but the Wi-Fi signal keeps dropping.",
+          "sq": "Vesa: Dorian, a mund ta shohësh laptopin tim? Po përpiqem të bashkëngjit prezantimin, por sinjali i Wi-Fi po bie vazhdimisht."
+        },
+        {
+          "en": "Dorian: Sure. First, let's check the router in the hallway and see if the green light is blinking.",
+          "sq": "Dorian: Patjetër. Së pari, le të kontrollojmë ruterin në korridor dhe të shohim nëse drita jeshile po pulson."
+        },
+        {
+          "en": "Vesa: The light is steady, and my phone can download messages fine, so maybe my device needs a software update.",
+          "sq": "Vesa: Drita është e qëndrueshme dhe telefoni im i shkarkon mesazhet normalisht, ndaj mbase pajisja ime ka nevojë për përditësim."
+        },
+        {
+          "en": "Dorian: Look at the top of your screen: you accidentally switched on airplane mode! Also, plug in your charger because the battery is at eight percent.",
+          "sq": "Dorian: Shiko në krye të ekranit: ke ndezur gabimisht modalitetin e avionit! Gjithashtu, lidh karikuesin sepse bateria është në tetë për qind."
+        },
+        {
+          "en": "Vesa: Haha, what a silly mistake! Let me type my password again and reconnect to the home network.",
+          "sq": "Vesa: Haha, çfarë gabimi qesharak! Më lër ta shkruaj sërish fjalëkalimin dhe të rilidhem me rrjetin e shtëpisë."
+        },
+        {
+          "en": "Dorian: There you go! The file attached in two seconds. Remember to save a backup copy on the cloud too.",
+          "sq": "Dorian: Ja ku u bë! Skedari u bashkëngjit brenda dy sekondash. Mos harro të ruash edhe një kopje rezervë në cloud."
+        }
+      ]
     }
   ]
 }

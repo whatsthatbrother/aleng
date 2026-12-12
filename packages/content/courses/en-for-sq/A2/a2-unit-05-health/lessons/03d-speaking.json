@@ -11,219 +11,257 @@
     {
       "id": "a2-u05-health-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"headache\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Këshilla shëndetësore te mjeku», Dr. Patel të thotë: \"Hello! Come in and take a seat. What symptoms have you noticed lately?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "shëndet",
-        "simptomë",
-        "dhimbje koke",
-        "temperaturë / ethe"
+        "Yes, I checked with a thermometer this morning and I have no fever.",
+        "Should I take cough syrup and stay home for two days?",
+        "Sorry, I forgot my umbrella on the train yesterday.",
+        "I have had a headache and a dry cough since yesterday."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"headache\" në shqip do të thotë \"dhimbje koke\". Shembull: \"Fresh air helps my headache.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Përshkruaj dy simptoma\", përgjigjja model është: \"I have had a headache and a dry cough since yesterday.\"."
     },
     {
       "id": "a2-u05-health-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "stomachache",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Këshilla shëndetësore te mjeku», Dr. Patel pyet: \"Have you checked your temperature or noticed a fever?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "health",
-        "symptom",
-        "stomachache",
-        "fever"
+        "Yes, I checked with a thermometer this morning and I have no fever.",
+        "I have had a headache and a dry cough since yesterday.",
+        "Should I take cough syrup and stay home for two days?",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"stomachache\" (dhimbje stomaku)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Trego rezultatin e termometrit\" është: \"Yes, I checked with a thermometer this morning and I have no fever.\"."
     },
     {
       "id": "a2-u05-health-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Shko te dentisti për dhimbje dhëmbi.\"",
-      "tokens": [
-        "See",
-        "a",
-        "dentist",
-        "for",
-        "a",
-        "toothache",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Këshilla shëndetësore te mjeku», Dr. Patel thotë: \"It looks like a mild cold. Do you have any questions about treatment?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "I have had a headache and a dry cough since yesterday.",
+        "Should I take cough syrup and stay home for two days?",
+        "Yes, I checked with a thermometer this morning and I have no fever.",
+        "I usually prefer green tea instead of cold lemonade."
       ],
-      "acceptedEn": [
-        "See a dentist for a toothache.",
-        "See a dentist for a toothache"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"See a dentist for a toothache.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"Should I take cough syrup and stay home for two days?\"."
     },
     {
       "id": "a2-u05-health-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Mjalti qetëson dhimbjen e fytit.\"",
-      "acceptedEn": [
-        "Honey soothes a sore throat.",
-        "Honey soothes a sore throat"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Dr. Patel në «Këshilla shëndetësore te mjeku» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Hello! Come in and take a seat. What symptoms have you noticed lately?",
+      "options": [
+        "A e ke matur temperaturën apo ke pasur ethe?",
+        "Duket si një ftohje e lehtë. A ke ndonjë pyetje për trajtimin?",
+        "A mund të më tregosh sa kushton bileta e trenit?",
+        "Përshëndetje! Hyr dhe ulu. Çfarë simptomash ke vënë re kohët e fundit?"
       ],
-      "hintSq": "Përdor fjalën \"sore throat\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Honey soothes a sore throat.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Dr. Patel tha: \"Hello! Come in and take a seat. What symptoms have you noticed lately?\" → \"Përshëndetje! Hyr dhe ulu. Çfarë simptomash ke vënë re kohët e fundit?\"."
     },
     {
       "id": "a2-u05-health-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"cold\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Këshilla shëndetësore te mjeku» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "I have had a headache and a cough since Tuesday.",
       "options": [
-        "shëndet",
-        "simptomë",
-        "temperaturë / ethe",
-        "ftohje"
+        "I have had a headache and a cough since Tuesday.",
+        "My temperature is normal, no fever.",
+        "Should I take any syrup or rest at home?",
+        "My cousin bought a yellow bicycle last winter."
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "errorTags": [
-        "ALB_FALSE_FRIEND"
+        "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "\"cold\" në shqip do të thotë \"ftohje\". Shembull: \"I caught a cold last week.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"I have had a headache and a cough since Tuesday.\"."
     },
     {
       "id": "a2-u05-health-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "flu",
+      "promptSq": "Dëgjo pyetjen e tretë të Dr. Patel në «Këshilla shëndetësore te mjeku» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "It looks like a mild cold. Do you have any questions about treatment?",
       "options": [
-        "health",
-        "symptom",
-        "fever",
-        "flu"
+        "Hello! Come in and take a seat. What symptoms have you noticed lately?",
+        "It looks like a mild cold. Do you have any questions about treatment?",
+        "Have you checked your temperature or noticed a fever?",
+        "I have had a headache and a cough since Tuesday."
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"flu\" (grip)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"It looks like a mild cold. Do you have any questions about treatment?\" (Duket si një ftohje e lehtë. A ke ndonjë pyetje për trajtimin?)."
     },
     {
       "id": "a2-u05-health-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Këshilla shëndetësore te mjeku» (Përshkruaj dy simptoma):",
+      "sentenceWithBlank": "I have had a ___ and a dry cough since yesterday.",
+      "accepted": [
+        "headache"
+      ],
+      "options": [
+        "headache",
+        "health",
+        "checkup",
+        "thermometer"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I have had a headache and a dry cough since yesterday.\"."
+    },
+    {
+      "id": "a2-u05-health-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Këshilla shëndetësore te mjeku» (Trego rezultatin e termometrit):",
+      "sentenceWithBlank": "Yes, I checked with a thermometer this morning and I have no ___.",
+      "accepted": [
+        "fever"
+      ],
+      "options": [
+        "fever",
+        "medicine",
+        "sprain",
+        "tablet"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Yes, I checked with a thermometer this morning and I have no fever.\"."
+    },
+    {
+      "id": "a2-u05-health-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A ke ndonjë alergji ushqimore?\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Këshilla shëndetësore te mjeku» (Përshkruaj dy simptoma):",
       "tokens": [
-        "Do",
-        "you",
+        "and",
+        "a",
+        "do",
+        "since",
+        "from",
+        "dry",
+        "yesterday",
+        "headache",
+        "a",
+        "I",
         "have",
-        "any",
-        "food",
-        "allergy",
-        "is",
-        "are",
-        "to"
+        "for",
+        "cough",
+        "had"
       ],
       "acceptedEn": [
-        "Do you have any food allergy?",
-        "Do you have any food allergy"
+        "I have had a headache and a dry cough since yesterday.",
+        "I have had a headache and a dry cough since yesterday"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"I have had a headache and a dry cough since yesterday.\"."
+    },
+    {
+      "id": "a2-u05-health-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Këshilla shëndetësore te mjeku» (Trego rezultatin e termometrit):",
+      "tokens": [
+        "Yes",
+        "checked",
+        "a",
+        "I",
+        "this",
+        "morning",
+        "with",
+        "and",
+        "no",
+        "I",
+        "have",
+        "thermometer",
+        "fever"
+      ],
+      "acceptedEn": [
+        "Yes, I checked with a thermometer this morning and I have no fever.",
+        "Yes I checked with a thermometer this morning and I have no fever"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Do you have any food allergy?\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u05-health-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Merre këtë ilaç pas buke.\"",
-      "acceptedEn": [
-        "Take this medicine after meals.",
-        "Take this medicine after meals"
-      ],
-      "hintSq": "Përdor fjalën \"medicine\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Take this medicine after meals.\"."
-    },
-    {
-      "id": "a2-u05-health-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"prescription\" në kontekstin e mësimit?",
-      "options": [
-        "recetë mjekësore",
-        "shëndet",
-        "simptomë",
-        "temperaturë / ethe"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"prescription\" në shqip do të thotë \"recetë mjekësore\". Shembull: \"The pharmacy needs a prescription.\""
-    },
-    {
-      "id": "a2-u05-health-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "tablet",
-      "options": [
-        "tablet",
-        "health",
-        "symptom",
-        "fever"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"tablet\" (kokërr ilaçi / tabletë)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"Yes, I checked with a thermometer this morning and I have no fever.\"."
     },
     {
       "id": "a2-u05-health-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Vendos një fashë të pastër te prerja.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Këshilla shëndetësore te mjeku» (Pyet me 'Should I...?'):",
       "tokens": [
-        "Put",
-        "a",
-        "clean",
-        "bandage",
-        "on",
-        "the",
-        "cut",
-        "is",
-        "are",
-        "to"
+        "home",
+        "cough",
+        "Should",
+        "two",
+        "and",
+        "from",
+        "days",
+        "was",
+        "syrup",
+        "for",
+        "I",
+        "take",
+        "stay",
+        "does"
       ],
       "acceptedEn": [
-        "Put a clean bandage on the cut.",
-        "Put a clean bandage on the cut"
+        "Should I take cough syrup and stay home for two days?",
+        "Should I take cough syrup and stay home for two days"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Put a clean bandage on the cut.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"Should I take cough syrup and stay home for two days?\"."
     },
     {
       "id": "a2-u05-health-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Klinika lokale hapet në tetë.\"",
-      "acceptedEn": [
-        "The local clinic opens at eight.",
-        "The local clinic opens at eight"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Dr. Patel në «Këshilla shëndetësore te mjeku» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a2-u05-health-l03d-speaking-ex12-p1",
+          "en": "Hello! Come in and take a seat. What symptoms have you noticed lately?",
+          "sq": "Përshkruaj dy simptoma"
+        },
+        {
+          "id": "a2-u05-health-l03d-speaking-ex12-p2",
+          "en": "Have you checked your temperature or noticed a fever?",
+          "sq": "Trego rezultatin e termometrit"
+        },
+        {
+          "id": "a2-u05-health-l03d-speaking-ex12-p3",
+          "en": "It looks like a mild cold. Do you have any questions about treatment?",
+          "sq": "Pyet me 'Should I...?'"
+        }
       ],
-      "hintSq": "Përdor fjalën \"clinic\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The local clinic opens at eight.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Këshilla shëndetësore te mjeku»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Këshilla shëndetësore te mjeku",
+      "en": "I have had a headache and a cough since Tuesday.  •  My temperature is normal, no fever.  •  Should I take any syrup or rest at home?",
+      "noteSq": "Ke shkuar te mjeku i familjes sepse ndihesh i lodhur dhe ke dhimbje koke prej dy ditësh. Objektivat: Përshkruaj simptomat e tua qartë; Përgjigju pyetjeve për temperaturën dhe gjumin; Kërko këshillë me 'Should I...?'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Dr. Patel (Mjeku i familjes)",
+      "items": [
+        {
+          "en": "Dr. Patel: \"Hello! Come in and take a seat. What symptoms have you noticed lately?\"  →  Ti: \"I have had a headache and a dry cough since yesterday.\"",
+          "sq": "Përshëndetje! Hyr dhe ulu. Çfarë simptomash ke vënë re kohët e fundit? (Objektivi: Përshkruaj dy simptoma)"
+        },
+        {
+          "en": "Dr. Patel: \"Have you checked your temperature or noticed a fever?\"  →  Ti: \"Yes, I checked with a thermometer this morning and I have no fever.\"",
+          "sq": "A e ke matur temperaturën apo ke pasur ethe? (Objektivi: Trego rezultatin e termometrit)"
+        },
+        {
+          "en": "Dr. Patel: \"It looks like a mild cold. Do you have any questions about treatment?\"  →  Ti: \"Should I take cough syrup and stay home for two days?\"",
+          "sq": "Duket si një ftohje e lehtë. A ke ndonjë pyetje për trajtimin? (Objektivi: Pyet me 'Should I...?')"
+        }
+      ]
     }
   ]
 }

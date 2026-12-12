@@ -139,32 +139,32 @@
     },
     {
       "id": "v-a1-u05-home-kitchen",
-      "lemma": "kitchen",
+      "lemma": "hallway",
       "pos": "noun",
-      "ipaUs": "/kitchen/",
-      "ipaUk": "/kitchen/",
+      "ipaUs": "/hallway/",
+      "ipaUk": "/hallway/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "kuzhinë",
-          "exampleEn": "We cook dinner in the kitchen.",
-          "exampleSq": "Gatuajmë darkën në kuzhinë.",
+          "meaningSq": "korridor hyrës",
+          "exampleEn": "Leave wet umbrellas in the hallway.",
+          "exampleSq": "Lër çadrat e lagura në korridor.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a1-u05-home-bedroom",
-      "lemma": "bedroom",
+      "lemma": "attic",
       "pos": "noun",
-      "ipaUs": "/bedroom/",
-      "ipaUk": "/bedroom/",
+      "ipaUs": "/attic/",
+      "ipaUk": "/attic/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "dhomë gjumi",
-          "exampleEn": "My bedroom has a small balcony.",
-          "exampleSq": "Dhoma ime e gjumit ka një ballkon të vogël.",
+          "meaningSq": "papafingo",
+          "exampleEn": "Old books are stored in the attic.",
+          "exampleSq": "Librat e vjetër ruhen në papafingo.",
           "collocations": []
         }
       ]
@@ -363,32 +363,32 @@
     },
     {
       "id": "v-a1-u05-home-table",
-      "lemma": "table",
+      "lemma": "basement",
       "pos": "noun",
-      "ipaUs": "/table/",
-      "ipaUk": "/table/",
+      "ipaUs": "/basement/",
+      "ipaUk": "/basement/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "tavolinë",
-          "exampleEn": "Put the keys on the table.",
-          "exampleSq": "Vëri çelësat mbi tavolinë.",
+          "meaningSq": "bodrum / kat nëntokë",
+          "exampleEn": "The heating boiler sits in the basement.",
+          "exampleSq": "Kaldaja ndodhet në bodrum.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a1-u05-home-chair",
-      "lemma": "chair",
+      "lemma": "wardrobe",
       "pos": "noun",
-      "ipaUs": "/chair/",
-      "ipaUk": "/chair/",
+      "ipaUs": "/wardrobe/",
+      "ipaUk": "/wardrobe/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "karrige",
-          "exampleEn": "Pull up a chair and sit.",
-          "exampleSq": "Afro një karrige dhe ulu.",
+          "meaningSq": "dollap rrobash",
+          "exampleEn": "Hang your coat in the wardrobe.",
+          "exampleSq": "Var pallton në dollapin e rrobave.",
           "collocations": []
         }
       ]
@@ -551,15 +551,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"house\" në kontekstin e mësimit?",
       "options": [
-        "dhomë",
-        "kuzhinë",
+        "ballkon",
+        "dritare",
         "shtëpi",
-        "dhomë gjumi"
+        "divan"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"house\" në shqip do të thotë \"shtëpi\". Shembull: \"They live in a quiet house.\""
     },
     {
@@ -568,10 +566,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "kitchen",
       "options": [
-        "room",
-        "bedroom",
+        "wardrobe",
+        "sofa",
         "kitchen",
-        "bathroom"
+        "desk"
       ],
       "correctIndex": 2,
       "errorTags": [
@@ -612,8 +610,7 @@
       ],
       "hintSq": "Përdor fjalën \"table\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The keys are on the table.\"."
     },
@@ -622,15 +619,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"chair\" në kontekstin e mësimit?",
       "options": [
-        "dhomë",
-        "kuzhinë",
-        "dhomë gjumi",
+        "pasqyrë",
+        "qilim",
+        "apartament",
         "karrige"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"chair\" në shqip do të thotë \"karrige\". Shembull: \"There are four chairs around the table.\""
     }
   ],

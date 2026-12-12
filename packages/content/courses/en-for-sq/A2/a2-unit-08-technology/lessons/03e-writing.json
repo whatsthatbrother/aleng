@@ -11,219 +11,233 @@
     {
       "id": "a2-u08-technology-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"username\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Email mbështetjes teknike» (email), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "pajisje",
-        "emër përdoruesi",
-        "ekran",
-        "tastierë"
+        "Dear IT Team, I am having trouble with my study device in the library today.",
+        "Hey dude, answer me right now!",
+        "Best regards, thank you very much.",
+        "Goodbye and see you next year!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"username\" në shqip do të thotë \"emër përdoruesi\". Shembull: \"Choose a simple username.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë email është: \"Dear IT Team, I am having trouble with my study device in the library today.\"."
     },
     {
       "id": "a2-u08-technology-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "profile",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Email mbështetjes teknike»: \"The Wi-Fi signal disconnects every few minutes, ___ I cannot attach my report to my email.\"",
       "options": [
-        "device",
-        "screen",
-        "keyboard",
-        "profile"
+        "because",
+        "so",
+        "but",
+        "and"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"profile\" (profil)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"so\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a2-u08-technology-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Hape lidhjen në shfletuesin tënd.\"",
-      "tokens": [
-        "Open",
-        "the",
-        "link",
-        "in",
-        "your",
-        "browser",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Email mbështetjes teknike» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "The signal Wi-Fi disconnects every few minutes, so I cannot attach my report to my email.",
+        "The Wi-Fi signal disconnects every few minutes, so I cannot attach my report to my email ?",
+        "The Wi-Fi signal disconnects every few minutes, so I cannot attach my report to my email.",
+        "Please send the package to the northern station before noon."
       ],
-      "acceptedEn": [
-        "Open the link in your browser.",
-        "Open the link in your browser"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Open the link in your browser.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"The Wi-Fi signal disconnects every few minutes, so I cannot attach my report to my email.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a2-u08-technology-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Vizito faqen zyrtare.\"",
-      "acceptedEn": [
-        "Visit the official website.",
-        "Visit the official website"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Email mbështetjes teknike»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about.",
+        "Best regards, Vesa"
       ],
-      "hintSq": "Përdor fjalën \"website\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Visit the official website.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"Best regards, Vesa\"."
     },
     {
       "id": "a2-u08-technology-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"app\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Email mbështetjes teknike» — Përdor fjalën \"device\" (pajisje):",
+      "sentenceWithBlank": "Dear IT Team, I am having trouble with my study ___ in the library today.",
+      "accepted": [
+        "device"
+      ],
       "options": [
-        "pajisje",
-        "ekran",
-        "aplikacion",
-        "tastierë"
+        "device",
+        "update",
+        "battery",
+        "signal"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"app\" në shqip do të thotë \"aplikacion\". Shembull: \"Download the learning app for free.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"device\": \"Dear IT Team, I am having trouble with my study device in the library today.\"."
     },
     {
       "id": "a2-u08-technology-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "notification",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Email mbështetjes teknike» — Përdor fjalën \"signal\" (sinjal):",
+      "sentenceWithBlank": "The Wi-Fi ___ disconnects every few minutes, so I cannot attach my report to my email.",
+      "accepted": [
+        "signal"
+      ],
       "options": [
-        "notification",
-        "device",
-        "screen",
-        "keyboard"
+        "signal",
+        "cable",
+        "headset",
+        "account"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"notification\" (njoftim)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"signal\": \"The Wi-Fi signal disconnects every few minutes, so I cannot attach my report to my email.\"."
     },
     {
       "id": "a2-u08-technology-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Dërgova PDF-në si bashkëngjitje.\"",
-      "tokens": [
-        "I",
-        "sent",
-        "the",
-        "PDF",
-        "as",
-        "an",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Email mbështetjes teknike» — Përdor foljen \"attach\" (bashkëngjit):",
+      "sentenceWithBlank": "The Wi-Fi signal disconnects every few minutes, so I cannot ___ my report to my email.",
+      "accepted": [
+        "attach"
+      ],
+      "options": [
+        "attach",
         "attachment",
-        "is",
-        "are",
-        "to"
+        "folder",
+        "file"
       ],
-      "acceptedEn": [
-        "I sent the PDF as an attachment.",
-        "I sent the PDF as an attachment"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I sent the PDF as an attachment.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"attach\": \"The Wi-Fi signal disconnects every few minutes, so I cannot attach my report to my email.\"."
     },
     {
       "id": "a2-u08-technology-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ruaj të gjitha faturat në një dosje.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Email mbështetjes teknike»: \"I nderuar ekip i IT-së, po has problem me pajisjen time të studimit në bibliotekë sot.\"",
+      "tokens": [
+        "trouble",
+        "my",
+        "am",
+        "having",
+        "the",
+        "library",
+        "Team",
+        "device",
+        "IT",
+        "in",
+        "did",
+        "with",
+        "Dear",
+        "study",
+        "today",
+        "I",
+        "a",
+        "to"
+      ],
       "acceptedEn": [
-        "Save all invoices in one folder.",
-        "Save all invoices in one folder"
+        "Dear IT Team, I am having trouble with my study device in the library today.",
+        "Dear IT Team I am having trouble with my study device in the library today"
       ],
-      "hintSq": "Përdor fjalën \"folder\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Save all invoices in one folder.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"Dear IT Team, I am having trouble with my study device in the library today.\"."
     },
     {
       "id": "a2-u08-technology-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"file\" në kontekstin e mësimit?",
-      "options": [
-        "pajisje",
-        "ekran",
-        "tastierë",
-        "skedar"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"file\" në shqip do të thotë \"skedar\". Shembull: \"Rename the file before sending.\""
-    },
-    {
-      "id": "a2-u08-technology-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "link",
-      "options": [
-        "device",
-        "link",
-        "screen",
-        "keyboard"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"link\" (lidhje / link)."
-    },
-    {
-      "id": "a2-u08-technology-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Rrjeti i zyrës është shumë i shpejtë.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Email mbështetjes teknike»: \"Sinjali i Wi-Fi shkëputet çdo pak minuta\"",
       "tokens": [
-        "The",
-        "office",
-        "network",
-        "is",
-        "very",
-        "fast",
-        "are",
-        "to",
-        "a"
+        "every",
+        "disconnects",
+        "few",
+        "signal",
+        "Wi-Fi",
+        "minutes",
+        "The"
       ],
       "acceptedEn": [
-        "The office network is very fast.",
-        "The office network is very fast"
+        "The Wi-Fi signal disconnects every few minutes"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"The office network is very fast.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"The Wi-Fi signal disconnects every few minutes\"."
+    },
+    {
+      "id": "a2-u08-technology-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Email mbështetjes teknike»: \"A mund ta kontrolloni ruterin kur të keni mundësi?\"",
+      "tokens": [
+        "does",
+        "the",
+        "when",
+        "you",
+        "moment",
+        "check",
+        "have",
+        "router",
+        "was",
+        "are",
+        "you",
+        "a",
+        "Could"
+      ],
+      "acceptedEn": [
+        "Could you check the router when you have a moment?",
+        "Could you check the router when you have a moment"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"Could you check the router when you have a moment?\"."
+    },
+    {
+      "id": "a2-u08-technology-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Email mbështetjes teknike» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Dear IT Team, I am having trouble with my study device in the library today.",
+      "options": [
+        "The Wi-Fi signal disconnects every few minutes, so I cannot attach my report to my email.",
+        "Dear IT Team, I am having trouble with my study device in the library today.",
+        "Best regards, Vesa",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Dear IT Team, I am having trouble with my study device in the library today.\"."
     },
     {
       "id": "a2-u08-technology-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kam sinjal të dobët këtu.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Email mbështetjes teknike»: \"I nderuar ekip i IT-së, po has problem me pajisjen time të studimit në bibliotekë sot.\"",
       "acceptedEn": [
-        "I have a weak signal here.",
-        "I have a weak signal here"
+        "Dear IT Team, I am having trouble with my study device in the library today.",
+        "Dear IT Team I am having trouble with my study device in the library today",
+        "Dear IT Team, I am having trouble with my study device in the library today"
       ],
-      "hintSq": "Përdor fjalën \"signal\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I have a weak signal here.\"."
+      "hintSq": "Përdor fjalorin e detyrës («device», «signal»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"Dear IT Team, I am having trouble with my study device in the library today.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Email mbështetjes teknike",
+      "en": "Fjalët kyçe: device  •  signal  •  attach (min. 35 fjalë)",
+      "noteSq": "Shkruaj një email të qartë (të paktën 35 fjalë) drejtuar departamentit IT ku shpjegon një problem me Wi-Fi ose me bashkëngjitjen e skedarëve. Kontrollo: Përshkrove qartë problemin dhe çfarë ke provuar tashmë; Përdore ton të sjellshëm profesional ('Dear IT Team', 'Could you...'); Mbylle me 'Best regards' dhe emrin tënd."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Dear IT Team, I am having trouble with my study device in the library today. The Wi-Fi signal disconnects every few minutes, so I cannot attach my report to my email. Could you check the router when you have a moment? Best regards, Vesa",
+          "sq": "I nderuar ekip i IT-së, po has problem me pajisjen time të studimit në bibliotekë sot. Sinjali i Wi-Fi shkëputet çdo pak minuta, kështu që nuk arrij ta bashkëngjit raportin tim në email. A mund ta kontrolloni ruterin kur të keni mundësi? Me respekt, Vesa"
+        }
+      ]
     }
   ]
 }

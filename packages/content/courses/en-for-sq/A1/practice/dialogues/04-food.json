@@ -1,85 +1,97 @@
 {
   "id": "a1-dial-04-food",
   "cefr": "A1",
-  "titleEn": "Ushqimi dhe kafeneja — Conversation",
-  "titleSq": "Dialog: Ushqimi dhe kafeneja",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Ushqimi dhe kafeneja\".",
+  "titleEn": "Lunch at a Neighborhood Café",
+  "titleSq": "Dreka në një kafene lagjeje",
+  "settingSq": "Besa porosit drekë dhe pije në një kafene të qetë dhe kërkon faturën në fund.",
   "estMinutes": 3,
   "xp": 20,
   "speakers": [
     {
       "id": "a",
-      "name": "Arben",
-      "roleSq": "Folësi A"
+      "name": "Waiter",
+      "roleSq": "Kamarieri"
     },
     {
       "id": "b",
-      "name": "Elena",
-      "roleSq": "Folësi B"
+      "name": "Besa",
+      "roleSq": "Klientja"
     }
   ],
   "transcript": [
     {
       "id": "a1-dial-04-food-t1",
       "speakerId": "a",
-      "textEn": "Hi Elena! We buy fresh bread every morning.",
-      "translationSq": "Përshëndetje Elena! Blejmë bukë të freskët çdo mëngjes."
+      "textEn": "Welcome! Here is the menu. Would you like something to drink first?",
+      "translationSq": "Mirë se vini! Ja lista e ushqimeve. A dëshironi diçka për të pirë në fillim?"
     },
     {
       "id": "a1-dial-04-food-t2",
       "speakerId": "b",
-      "textEn": "That sounds great. White cheese is very popular here.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Djathi i bardhë është shumë popullor këtu."
+      "textEn": "Yes, please. I would like a glass of fresh orange juice and a bottle of still water.",
+      "translationSq": "Po, ju lutem. Do të doja një gotë lëng portokalli të freskët dhe një shishe ujë pa gaz."
     },
     {
       "id": "a1-dial-04-food-t3",
       "speakerId": "a",
-      "textEn": "I eat two eggs for breakfast.",
-      "translationSq": "Ha dy vezë për mëngjes."
+      "textEn": "Great choice. Are you ready to order food as well?",
+      "translationSq": "Zgjedhje e shkëlqyer. A jeni gati të porosisni edhe ushqimin?"
     },
     {
       "id": "a1-dial-04-food-t4",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "Yes. Can I have a cheese sandwich on warm bread and a small tomato soup?",
+      "translationSq": "Po. A mund të marr një sanduiç me djathë në bukë të ngrohtë dhe një supë të vogël me domate?"
+    },
+    {
+      "id": "a1-dial-04-food-t5",
+      "speakerId": "a",
+      "textEn": "Of course. Would you like any coffee or dessert after lunch?",
+      "translationSq": "Sigurisht. A dëshironi kafe ose ëmbëlsirë pas drekës?"
+    },
+    {
+      "id": "a1-dial-04-food-t6",
+      "speakerId": "b",
+      "textEn": "Just a black coffee without sugar, and then the bill, please. I will pay by card.",
+      "translationSq": "Vetëm një kafe të zezë pa sheqer, dhe pastaj faturën, ju lutem. Do të paguaj me kartë."
     }
   ],
   "quiz": [
     {
       "id": "a1-dial-04-food-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Çfarë pijesh porosit Besa në fillim?",
       "options": [
-        "bread",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Çaj jeshil dhe ujë me gaz",
+        "Lëng portokalli dhe ujë pa gaz",
+        "Kafe me qumësht dhe limonadë",
+        "Lëng molle dhe kakao"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"bread\" (bukë)."
+      "correctIndex": 1,
+      "explanationSq": "Besa kërkon \"a glass of fresh orange juice and a bottle of still water\"."
     },
     {
       "id": "a1-dial-04-food-q2",
-      "promptSq": "Çfarë do të thotë \"cheese\"?",
+      "promptSq": "Si e kërkon Besa kafenë e saj?",
       "options": [
-        "udhëtim detar",
-        "djathë",
-        "kështjellë",
-        "akullore"
+        "Me qumësht të ftohtë",
+        "Me dy lugë sheqer",
+        "Kafe të zezë pa sheqer",
+        "Kafe të gjatë me akull"
       ],
-      "correctIndex": 1,
-      "explanationSq": "\"cheese\" do të thotë \"djathë\"."
+      "correctIndex": 2,
+      "explanationSq": "Ajo thotë: \"Just a black coffee without sugar\"."
     },
     {
       "id": "a1-dial-04-food-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Si do ta paguajë Besa faturën?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "Me para në dorë",
+        "Me kartë bankare",
+        "Me kupon zbritjeje",
+        "Përmes një miku"
       ],
       "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "explanationSq": "Besa thotë në fund: \"I will pay by card.\""
     }
   ]
 }

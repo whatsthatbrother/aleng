@@ -11,215 +11,248 @@
     {
       "id": "a1-u10-work-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"manager\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Intervistë e shkurtër pune», Anna të thotë: \"Hello! Welcome to our office. I am Anna. Nice to meet you!\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "punë / vend pune",
-        "karrierë",
-        "zyrë",
-        "menaxher"
+        "I am from Prishtina and I am a software student.",
+        "I can speak Albanian and English.",
+        "Nice to meet you, Anna! My name is Ardit.",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"manager\" në shqip do të thotë \"menaxher\". Shembull: \"The manager leads morning meetings.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Përshëndetu, thuaj 'Nice to meet you' dhe trego emrin tënd.\", përgjigjja model është: \"Nice to meet you, Anna! My name is Ardit.\"."
     },
     {
       "id": "a1-u10-work-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "colleague",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Intervistë e shkurtër pune», Anna pyet: \"Great! Where are you from, and what do you do for a living?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "job",
-        "colleague",
-        "career",
-        "office"
+        "Nice to meet you, Anna! My name is Ardit.",
+        "I can speak Albanian and English.",
+        "The museum on the corner closes at five on Mondays.",
+        "I am from Prishtina and I am a software student."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"colleague\" (koleg)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Thuaj nga je ('I am from...') dhe profesionin ose studimet.\" është: \"I am from Prishtina and I am a software student.\"."
     },
     {
       "id": "a1-u10-work-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mjeku kontrollon pacientët çdo ditë.\"",
-      "tokens": [
-        "The",
-        "doctor",
-        "checks",
-        "patients",
-        "daily",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Intervistë e shkurtër pune», Anna thotë: \"That sounds awesome! Which languages can you speak?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "I can speak Albanian and English.",
+        "Nice to meet you, Anna! My name is Ardit.",
+        "I am from Prishtina and I am a software student.",
+        "I usually prefer green tea instead of cold lemonade."
       ],
-      "acceptedEn": [
-        "The doctor checks patients daily.",
-        "The doctor checks patients daily"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The doctor checks patients daily.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"I can speak Albanian and English.\"."
     },
     {
       "id": "a1-u10-work-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Infermierja punon në klinikën e qytetit.\"",
-      "acceptedEn": [
-        "The nurse works at the city clinic.",
-        "The nurse works at the city clinic"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Anna në «Intervistë e shkurtër pune» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Hello! Welcome to our office. I am Anna. Nice to meet you!",
+      "options": [
+        "Shkëlqyeshëm! Nga jeni dhe çfarë pune bëni?",
+        "Përshëndetje! Mirë se vini në zyrën tonë. Unë jam Anna. Gëzohem që u njohëm!",
+        "Duket super! Cilat gjuhë dini të flisni?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
       ],
-      "hintSq": "Përdor fjalën \"nurse\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The nurse works at the city clinic.\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Anna tha: \"Hello! Welcome to our office. I am Anna. Nice to meet you!\" → \"Përshëndetje! Mirë se vini në zyrën tonë. Unë jam Anna. Gëzohem që u njohëm!\"."
     },
     {
       "id": "a1-u10-work-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"dentist\" në kontekstin e mësimit?",
-      "options": [
-        "dentist",
-        "punë / vend pune",
-        "karrierë",
-        "zyrë"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"dentist\" në shqip do të thotë \"dentist\". Shembull: \"Visit the dentist twice a year.\""
-    },
-    {
-      "id": "a1-u10-work-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "engineer",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Intervistë e shkurtër pune» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Nice to meet you!",
       "options": [
-        "job",
-        "career",
-        "engineer",
-        "office"
+        "I am from...",
+        "I can speak English.",
+        "Nice to meet you!",
+        "My cousin bought a yellow bicycle last winter."
       ],
       "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"engineer\" (inxhinier)."
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"Nice to meet you!\"."
+    },
+    {
+      "id": "a1-u10-work-l03d-speaking-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e tretë të Anna në «Intervistë e shkurtër pune» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "That sounds awesome! Which languages can you speak?",
+      "options": [
+        "Hello! Welcome to our office. I am Anna. Nice to meet you!",
+        "Great! Where are you from, and what do you do for a living?",
+        "Nice to meet you!",
+        "That sounds awesome! Which languages can you speak?"
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"That sounds awesome! Which languages can you speak?\" (Duket super! Cilat gjuhë dini të flisni?)."
     },
     {
       "id": "a1-u10-work-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Intervistë e shkurtër pune» (Përshëndetu, thuaj 'Nice to meet you' dhe trego emrin tënd.):",
+      "sentenceWithBlank": "___ to meet you, Anna! My name is Ardit.",
+      "accepted": [
+        "Nice",
+        "nice"
+      ],
+      "options": [
+        "Nice",
+        "pharmacist",
+        "career",
+        "tailor"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Nice to meet you, Anna! My name is Ardit.\"."
+    },
+    {
+      "id": "a1-u10-work-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Intervistë e shkurtër pune» (Thuaj nga je ('I am from...') dhe profesionin ose studimet.):",
+      "sentenceWithBlank": "I am ___ Prishtina and I am a software student.",
+      "accepted": [
+        "from"
+      ],
+      "options": [
+        "from",
+        "driver",
+        "chef",
+        "lawyer"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I am from Prishtina and I am a software student.\"."
+    },
+    {
+      "id": "a1-u10-work-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Arkitekti projektoi këtë shkollë.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Intervistë e shkurtër pune» (Përshëndetu, thuaj 'Nice to meet you' dhe trego emrin tënd.):",
       "tokens": [
-        "The",
-        "architect",
-        "designed",
-        "this",
-        "school",
-        "is",
+        "Nice",
+        "meet",
+        "was",
+        "to",
+        "Anna",
+        "you",
         "are",
-        "to"
+        "does"
       ],
       "acceptedEn": [
-        "The architect designed this school.",
-        "The architect designed this school"
+        "Nice to meet you, Anna!",
+        "Nice to meet you Anna"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"Nice to meet you, Anna!\"."
+    },
+    {
+      "id": "a1-u10-work-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Intervistë e shkurtër pune» (Thuaj nga je ('I am from...') dhe profesionin ose studimet.):",
+      "tokens": [
+        "I",
+        "and",
+        "I",
+        "a",
+        "software",
+        "Prishtina",
+        "from",
+        "student",
+        "am",
+        "am"
+      ],
+      "acceptedEn": [
+        "I am from Prishtina and I am a software student.",
+        "I am from Prishtina and I am a software student"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"The architect designed this school.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u10-work-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Shoferi i autobusit njeh çdo rrugë.\"",
-      "acceptedEn": [
-        "The bus driver knows every street.",
-        "The bus driver knows every street"
-      ],
-      "hintSq": "Përdor fjalën \"driver\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The bus driver knows every street.\"."
-    },
-    {
-      "id": "a1-u10-work-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"chef\" në kontekstin e mësimit?",
-      "options": [
-        "punë / vend pune",
-        "shef kuzhine",
-        "karrierë",
-        "zyrë"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"chef\" në shqip do të thotë \"shef kuzhine\". Shembull: \"The chef prepares fresh pasta.\""
-    },
-    {
-      "id": "a1-u10-work-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "lawyer",
-      "options": [
-        "job",
-        "career",
-        "office",
-        "lawyer"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"lawyer\" (avokat)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"I am from Prishtina and I am a software student.\"."
     },
     {
       "id": "a1-u10-work-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Gazetari shkruan lajme lokale.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Intervistë e shkurtër pune» (Përdor 'I can speak...' (pa 'to').):",
       "tokens": [
-        "The",
-        "journalist",
-        "writes",
-        "local",
-        "news",
-        "is",
-        "are",
-        "to"
+        "can",
+        "Albanian",
+        "and",
+        "on",
+        "I",
+        "in",
+        "English",
+        "were",
+        "speak"
       ],
       "acceptedEn": [
-        "The journalist writes local news.",
-        "The journalist writes local news"
+        "I can speak Albanian and English.",
+        "I can speak Albanian and English"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The journalist writes local news.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"I can speak Albanian and English.\"."
     },
     {
       "id": "a1-u10-work-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ai është piktor dhe artist i talentuar.\"",
-      "acceptedEn": [
-        "He is a talented painter and artist.",
-        "He is a talented painter and artist"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Anna në «Intervistë e shkurtër pune» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a1-u10-work-l03d-speaking-ex12-p1",
+          "en": "Hello! Welcome to our office. I am Anna. Nice to meet you!",
+          "sq": "Përshëndetu, thuaj 'Nice to meet you' dhe trego emrin tënd."
+        },
+        {
+          "id": "a1-u10-work-l03d-speaking-ex12-p2",
+          "en": "Great! Where are you from, and what do you do for a living?",
+          "sq": "Thuaj nga je ('I am from...') dhe profesionin ose studimet."
+        },
+        {
+          "id": "a1-u10-work-l03d-speaking-ex12-p3",
+          "en": "That sounds awesome! Which languages can you speak?",
+          "sq": "Përdor 'I can speak...' (pa 'to')."
+        }
       ],
-      "hintSq": "Përdor fjalën \"artist\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"He is a talented painter and artist.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Intervistë e shkurtër pune»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Intervistë e shkurtër pune",
+      "en": "Nice to meet you!  •  I am from...  •  I can speak English.",
+      "noteSq": "Po njihesh në anglisht me drejtuesen e burimeve njerëzore. Objektivat: Prezanto veten me emër dhe nga je; Trego çfarë pune bën ose çfarë di të bësh me 'can'; Përmend një orar ose ditë pune."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Anna (Menaxhere HR)",
+      "items": [
+        {
+          "en": "Anna: \"Hello! Welcome to our office. I am Anna. Nice to meet you!\"  →  Ti: \"Nice to meet you, Anna! My name is Ardit.\"",
+          "sq": "Përshëndetje! Mirë se vini në zyrën tonë. Unë jam Anna. Gëzohem që u njohëm! (Objektivi: Përshëndetu, thuaj 'Nice to meet you' dhe trego emrin tënd.)"
+        },
+        {
+          "en": "Anna: \"Great! Where are you from, and what do you do for a living?\"  →  Ti: \"I am from Prishtina and I am a software student.\"",
+          "sq": "Shkëlqyeshëm! Nga jeni dhe çfarë pune bëni? (Objektivi: Thuaj nga je ('I am from...') dhe profesionin ose studimet.)"
+        },
+        {
+          "en": "Anna: \"That sounds awesome! Which languages can you speak?\"  →  Ti: \"I can speak Albanian and English.\"",
+          "sq": "Duket super! Cilat gjuhë dini të flisni? (Objektivi: Përdor 'I can speak...' (pa 'to').)"
+        },
+        {
+          "en": "Anna: \"Perfect! Can you start on Monday morning at nine o'clock?\"  →  Ti: \"Yes, I can! Thank you, see you on Monday!\"",
+          "sq": "Perfekt! A mund të filloni të hënën në mëngjes në orën nëntë? (Objektivi: Konfirmo dhe falëndero.)"
+        }
+      ]
     }
   ]
 }

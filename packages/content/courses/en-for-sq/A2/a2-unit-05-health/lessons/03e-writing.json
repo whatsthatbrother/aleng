@@ -11,218 +11,229 @@
     {
       "id": "a2-u05-health-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"cold\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Mesazh me këshilla për një mik të ftohur» (mesazh), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "shëndet",
-        "ftohje",
-        "simptomë",
-        "temperaturë / ethe"
+        "Sincerely yours, signed at the beginning,",
+        "Please find attached invoice number four.",
+        "Hi Renato!",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"cold\" në shqip do të thotë \"ftohje\". Shembull: \"I caught a cold last week.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë mesazh është: \"Hi Renato!\"."
     },
     {
       "id": "a2-u05-health-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "flu",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Mesazh me këshilla për një mik të ftohur»: \"I am sorry to hear about your headache ___ dry cough.\"",
       "options": [
-        "health",
-        "flu",
-        "symptom",
-        "fever"
+        "because",
+        "but",
+        "so",
+        "and"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"flu\" (grip)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a2-u05-health-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A ke ndonjë alergji ushqimore?\"",
-      "tokens": [
-        "Do",
-        "you",
-        "have",
-        "any",
-        "food",
-        "allergy",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Mesazh me këshilla për një mik të ftohur» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "You should drink warm herbal tea, rest early, and check your temperature tonight.",
+        "You should to drink warm herbal tea, rest early, and check your temperature tonight.",
+        "You drink should warm herbal tea, rest early, and check your temperature tonight.",
+        "You should drink warm herbal tea, rest early, and check your temperature tonight ?"
       ],
-      "acceptedEn": [
-        "Do you have any food allergy?",
-        "Do you have any food allergy"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Do you have any food allergy?\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"You should drink warm herbal tea, rest early, and check your temperature tonight.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a2-u05-health-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Merre këtë ilaç pas buke.\"",
-      "acceptedEn": [
-        "Take this medicine after meals.",
-        "Take this medicine after meals"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Mesazh me këshilla për një mik të ftohur»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "Get well soon!",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"medicine\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Take this medicine after meals.\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"Get well soon!\"."
     },
     {
       "id": "a2-u05-health-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"prescription\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Mesazh me këshilla për një mik të ftohur» — Përmend \"headache\" (dhimbje koke):",
+      "sentenceWithBlank": "I am sorry to hear about your ___ and dry cough.",
+      "accepted": [
+        "headache"
+      ],
       "options": [
-        "shëndet",
-        "simptomë",
-        "recetë mjekësore",
-        "temperaturë / ethe"
+        "headache",
+        "symptom",
+        "health",
+        "checkup"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"prescription\" në shqip do të thotë \"recetë mjekësore\". Shembull: \"The pharmacy needs a prescription.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"headache\": \"I am sorry to hear about your headache and dry cough.\"."
     },
     {
       "id": "a2-u05-health-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "tablet",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Mesazh me këshilla për një mik të ftohur» — Përmend \"cough\" (kollë):",
+      "sentenceWithBlank": "I am sorry to hear about your headache and dry ___.",
+      "accepted": [
+        "cough"
+      ],
       "options": [
-        "health",
-        "symptom",
-        "tablet",
-        "fever"
+        "cough",
+        "ointment",
+        "flu",
+        "allergy"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"tablet\" (kokërr ilaçi / tabletë)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"cough\": \"I am sorry to hear about your headache and dry cough.\"."
     },
     {
       "id": "a2-u05-health-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Vendos një fashë të pastër te prerja.\"",
-      "tokens": [
-        "Put",
-        "a",
-        "clean",
-        "bandage",
-        "on",
-        "the",
-        "cut",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Mesazh me këshilla për një mik të ftohur» — Përdor fjalën \"health\" (shëndet):",
+      "sentenceWithBlank": "You shouldn't work late on your laptop because your ___ comes first.",
+      "accepted": [
+        "health"
       ],
-      "acceptedEn": [
-        "Put a clean bandage on the cut.",
-        "Put a clean bandage on the cut"
+      "options": [
+        "health",
+        "pulse",
+        "emergency",
+        "insurance"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Put a clean bandage on the cut.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"health\": \"You shouldn't work late on your laptop because your health comes first.\"."
     },
     {
       "id": "a2-u05-health-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Klinika lokale hapet në tetë.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Mesazh me këshilla për një mik të ftohur»: \"Më vjen keq që dëgjova për dhimbjen e kokës dhe kollën e thatë.\"",
+      "tokens": [
+        "am",
+        "dry",
+        "did",
+        "cough",
+        "and",
+        "I",
+        "to",
+        "the",
+        "headache",
+        "sorry",
+        "about",
+        "hear",
+        "your",
+        "a"
+      ],
       "acceptedEn": [
-        "The local clinic opens at eight.",
-        "The local clinic opens at eight"
+        "I am sorry to hear about your headache and dry cough.",
+        "I am sorry to hear about your headache and dry cough"
       ],
-      "hintSq": "Përdor fjalën \"clinic\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The local clinic opens at eight.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"I am sorry to hear about your headache and dry cough.\"."
     },
     {
       "id": "a2-u05-health-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"patient\" në kontekstin e mësimit?",
-      "options": [
-        "shëndet",
-        "simptomë",
-        "temperaturë / ethe",
-        "pacient"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"patient\" në shqip do të thotë \"pacient\". Shembull: \"The patient feels much better.\""
-    },
-    {
-      "id": "a2-u05-health-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "appointment",
-      "options": [
-        "health",
-        "symptom",
-        "fever",
-        "appointment"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"appointment\" (vizitë / takim mjekësor)."
-    },
-    {
-      "id": "a2-u05-health-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Telefono 112 në rast urgjence.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Mesazh me këshilla për një mik të ftohur»: \"Duhet të pish çaj bimor të ngrohtë\"",
       "tokens": [
-        "Call",
-        "112",
-        "in",
-        "an",
-        "emergency",
-        "is",
-        "are",
-        "to"
+        "should",
+        "warm",
+        "herbal",
+        "You",
+        "tea",
+        "drink"
       ],
       "acceptedEn": [
-        "Call 112 in an emergency.",
-        "Call 112 in an emergency"
+        "You should drink warm herbal tea"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Call 112 in an emergency.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"You should drink warm herbal tea\"."
+    },
+    {
+      "id": "a2-u05-health-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Mesazh me këshilla për një mik të ftohur»: \"Nuk duhet të punosh vonë në laptop sepse shëndeti vjen i pari.\"",
+      "tokens": [
+        "You",
+        "late",
+        "comes",
+        "shouldn't",
+        "on",
+        "laptop",
+        "because",
+        "your",
+        "first",
+        "was",
+        "work",
+        "your",
+        "health",
+        "does",
+        "from"
+      ],
+      "acceptedEn": [
+        "You shouldn't work late on your laptop because your health comes first.",
+        "You shouldn't work late on your laptop because your health comes first"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"You shouldn't work late on your laptop because your health comes first.\"."
+    },
+    {
+      "id": "a2-u05-health-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Mesazh me këshilla për një mik të ftohur» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "I am sorry to hear about your headache and dry cough.",
+      "options": [
+        "You should drink warm herbal tea, rest early, and check your temperature tonight.",
+        "Get well soon!",
+        "I am sorry to hear about your headache and dry cough.",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"I am sorry to hear about your headache and dry cough.\"."
     },
     {
       "id": "a2-u05-health-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Mbaj kartën e sigurimit shëndetësor.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Mesazh me këshilla për një mik të ftohur»: \"Më vjen keq që dëgjova për dhimbjen e kokës dhe kollën e thatë.\"",
       "acceptedEn": [
-        "Carry your health insurance card.",
-        "Carry your health insurance card"
+        "I am sorry to hear about your headache and dry cough.",
+        "I am sorry to hear about your headache and dry cough"
       ],
-      "hintSq": "Përdor fjalën \"insurance\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Carry your health insurance card.\"."
+      "hintSq": "Përdor fjalorin e detyrës («headache», «cough»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"I am sorry to hear about your headache and dry cough.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Mesazh me këshilla për një mik të ftohur",
+      "en": "Fjalët kyçe: headache  •  cough  •  health (min. 35 fjalë)",
+      "noteSq": "Shkruaji një miku (të paktën 35 fjalë) që ka dhimbje koke dhe kollë, duke i dhënë tre këshilla praktike me 'should' dhe 'shouldn't'. Kontrollo: Përdore 'should' dhe 'shouldn't' pa 'to' pas tyre; Dhënie këshillash konkrete dhe të kujdesshme; Mbylle mesazhin me urim për shërim të shpejtë."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hi Renato! I am sorry to hear about your headache and dry cough. You should drink warm herbal tea, rest early, and check your temperature tonight. You shouldn't work late on your laptop because your health comes first. Get well soon!",
+          "sq": "Tung Renato! Më vjen keq që dëgjova për dhimbjen e kokës dhe kollën e thatë. Duhet të pish çaj bimor të ngrohtë, të pushosh herët dhe të matësh temperaturën sonte. Nuk duhet të punosh vonë në laptop sepse shëndeti vjen i pari. Të shkuara sa më shpejt!"
+        }
+      ]
     }
   ]
 }

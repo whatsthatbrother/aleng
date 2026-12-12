@@ -29,20 +29,17 @@
     },
     {
       "id": "v-u03-today",
-      "lemma": "today",
-      "pos": "adverb",
-      "ipaUs": "/təˈdeɪ/",
-      "ipaUk": "/təˈdeɪ/",
+      "lemma": "century",
+      "pos": "noun",
+      "ipaUs": "/century/",
+      "ipaUk": "/century/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "sot",
-          "exampleEn": "Today is Monday.",
-          "exampleSq": "Sot është e hënë.",
-          "collocations": [
-            "today morning",
-            "until today"
-          ]
+          "meaningSq": "shekull",
+          "exampleEn": "That bridge is a century old.",
+          "exampleSq": "Ajo urë është një shekull e vjetër.",
+          "collocations": []
         }
       ]
     },
@@ -189,16 +186,16 @@
     },
     {
       "id": "v-a1-u03-numbers-time-morning",
-      "lemma": "morning",
+      "lemma": "decade",
       "pos": "noun",
-      "ipaUs": "/morning/",
-      "ipaUk": "/morning/",
+      "ipaUs": "/decade/",
+      "ipaUk": "/decade/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "mëngjes",
-          "exampleEn": "I drink water every morning.",
-          "exampleSq": "Pi ujë çdo mëngjes.",
+          "meaningSq": "dekadë (dhjetë vjet)",
+          "exampleEn": "A decade has ten years.",
+          "exampleSq": "Një dekadë ka dhjetë vjet.",
           "collocations": []
         }
       ]
@@ -269,16 +266,16 @@
     },
     {
       "id": "v-a1-u03-numbers-time-week",
-      "lemma": "week",
+      "lemma": "fortnight",
       "pos": "noun",
-      "ipaUs": "/week/",
-      "ipaUk": "/week/",
+      "ipaUs": "/fortnight/",
+      "ipaUk": "/fortnight/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "javë",
-          "exampleEn": "There are seven days in a week.",
-          "exampleSq": "Ka shtatë ditë në javë.",
+          "meaningSq": "dy javë",
+          "exampleEn": "We return in a fortnight.",
+          "exampleSq": "Kthehemi pas dy javësh.",
           "collocations": []
         }
       ]
@@ -356,7 +353,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "alarm",
+          "meaningSq": "zile zgjimi",
           "exampleEn": "I set my alarm for 6:45.",
           "exampleSq": "E vendos alarmin në 6:45.",
           "collocations": []
@@ -448,12 +445,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "See you tomorrow morning.",
       "options": [
+        "Shihemi nesër në mëngjes.",
         "Shihemi sot në mbrëmje.",
         "Shihemi të hënën.",
-        "Shihemi nesër në mëngjes.",
         "Sa është ora?"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "'Tomorrow morning' do të thotë nesër në mëngjes.",
       "errorTags": []
     },
@@ -544,14 +541,12 @@
       "promptSq": "Çfarë do të thotë \"time\" në kontekstin e mësimit?",
       "options": [
         "kohë / orë",
-        "minutë",
-        "sekondë",
-        "gjysmë"
+        "orë muri",
+        "e premte",
+        "prill"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"time\" në shqip do të thotë \"kohë / orë\". Shembull: \"What time is it?\""
     },
     {
@@ -560,12 +555,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "today",
       "options": [
-        "minute",
-        "second",
-        "half",
-        "today"
+        "on time",
+        "today",
+        "never",
+        "date"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -614,15 +609,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"week\" në kontekstin e mësimit?",
       "options": [
-        "minutë",
+        "dje",
         "javë",
-        "sekondë",
-        "gjysmë"
+        "agim",
+        "datë"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"week\" në shqip do të thotë \"javë\". Shembull: \"I work five days a week.\""
     }
   ],

@@ -11,214 +11,242 @@
     {
       "id": "a1-u09-weather-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"rainy\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Pyetja për stacionin e autobusit»: Cili autobus shkon në qendër të qytetit?",
       "options": [
-        "mot",
-        "me shi",
-        "diell",
-        "shi"
+        "Numri 12",
+        "Numri 5",
+        "Numri 10",
+        "Asnjëri"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"rainy\" në shqip do të thotë \"me shi\". Shembull: \"Take an umbrella on rainy days.\""
+      "errorTags": [],
+      "explanationSq": "\"You need bus number 5 across the street.\""
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "windy",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Pyetja për stacionin e autobusit»: Çdo sa minuta kalon autobusi numër 5?",
       "options": [
-        "weather",
-        "windy",
-        "sun",
-        "rain"
+        "Çdo 5 minuta",
+        "Çdo 20 minuta",
+        "Çdo 10 minuta",
+        "Një herë në orë"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"windy\" (me erë)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "\"Every ten minutes.\""
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mëngjesi nisi me re.\"",
-      "tokens": [
-        "The",
-        "morning",
-        "started",
-        "cloudy",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Pyetja për stacionin e autobusit»: Çfarë ka ngjitur me stacionin?",
+      "options": [
+        "Një shkollë",
+        "Një hotel",
+        "Një bibliotekë",
+        "Një farmaci"
       ],
-      "acceptedEn": [
-        "The morning started cloudy.",
-        "The morning started cloudy"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The morning started cloudy.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "\"There is a pharmacy right next to the stop.\""
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Rruga malore është me mjegull.\"",
-      "acceptedEn": [
-        "The mountain road is foggy.",
-        "The mountain road is foggy"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Pyetja për stacionin e autobusit», Dren thotë: \"Oh, thank you! How often does bus 5 come?\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Oh, faleminderit! Sa shpesh vjen autobusi 5?",
+        "Më falni, a shkon ky autobus në qendër të qytetit?",
+        "Jo, ky është numri 12. Ju duhet autobusi numër 5 matanë rrugës.",
+        "Çdo dhjetë minuta. Dhe ka një farmaci ngjitur me stacionin nëse të duhet ujë."
       ],
-      "hintSq": "Përdor fjalën \"foggy\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The mountain road is foggy.\"."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Replika \"Oh, thank you! How often does bus 5 come?\" në shqip do të thotë: \"Oh, faleminderit! Sa shpesh vjen autobusi 5?\"."
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"hot\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Pyetja për stacionin e autobusit» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Excuse me, does this bus go to the city center?",
       "options": [
-        "mot",
-        "diell",
-        "i nxehtë",
-        "shi"
+        "No, this is number 12. You need bus number 5 across the street.",
+        "Excuse me, does this bus go to the city center?",
+        "Oh, thank you! How often does bus 5 come?",
+        "Every ten minutes. And there is a pharmacy right next to the stop if you need water."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"hot\" në shqip do të thotë \"i nxehtë\". Shembull: \"Drink plenty of water when hot.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Excuse me, does this bus go to the city center?\" (Më falni, a shkon ky autobus në qendër të qytetit?)."
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "warm",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Pyetja për stacionin e autobusit» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Every ten minutes. And there is a pharmacy right next to the stop if you need water.",
       "options": [
-        "weather",
-        "sun",
-        "warm",
-        "rain"
+        "Oh, thank you! How often does bus 5 come?",
+        "No, this is number 12. You need bus number 5 across the street.",
+        "Every ten minutes. And there is a pharmacy right next to the stop if you need water.",
+        "Thank you for your help, see you next week!"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"warm\" (i ngrohtë)."
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Every ten minutes. And there is a pharmacy right next to the stop if you need water.\" (Çdo dhjetë minuta. Dhe ka një farmaci ngjitur me stacionin nëse të duhet ujë.)."
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mëngjeset e vjeshtës janë të freskëta.\"",
-      "tokens": [
-        "Autumn",
-        "mornings",
-        "feel",
-        "cool",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Emma («Pyetja për stacionin e autobusit»): \"Jo, ky është numri 12. Ju duhet autobusi numër 5 matanë rrugës.\"",
+      "sentenceWithBlank": "No, this is ___ 12. You need bus number 5 across the street.",
+      "accepted": [
+        "number"
       ],
-      "acceptedEn": [
-        "Autumn mornings feel cool.",
-        "Autumn mornings feel cool"
+      "options": [
+        "number",
+        "winter",
+        "drizzle",
+        "sun"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Autumn mornings feel cool.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"number\": \"No, this is number 12. You need bus number 5 across the street.\"."
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Mbaj doreza në mot të ftohtë.\"",
-      "acceptedEn": [
-        "Wear gloves in cold weather.",
-        "Wear gloves in cold weather"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Pyetja për stacionin e autobusit»: \"Çdo dhjetë minuta. Dhe ka një farmaci ngjitur me stacionin nëse të duhet ujë.\"",
+      "sentenceWithBlank": "Every ten minutes. And there is a pharmacy right ___ to the stop if you need water.",
+      "accepted": [
+        "next"
       ],
-      "hintSq": "Përdor fjalën \"cold\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "next",
+        "temperature",
+        "degree",
+        "spring"
       ],
-      "explanationSq": "Në anglisht thuhet: \"Wear gloves in cold weather.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Every ten minutes. And there is a pharmacy right next to the stop if you need water.\"."
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"freezing\" në kontekstin e mësimit?",
-      "options": [
-        "mot",
-        "diell",
-        "shi",
-        "acar / ngricë"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Pyetja për stacionin e autobusit»: \"Sa shpesh vjen autobusi 5?\"",
+      "tokens": [
+        "How",
+        "bus",
+        "at",
+        "on",
+        "does",
+        "come",
+        "in",
+        "often",
+        "5"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "How often does bus 5 come?",
+        "How often does bus 5 come"
       ],
-      "explanationSq": "\"freezing\" në shqip do të thotë \"acar / ngricë\". Shembull: \"It is freezing outside tonight.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"How often does bus 5 come?\"."
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "dry",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Pyetja për stacionin e autobusit», Dren thotë: \"Oh, thank you! How often does bus 5 come?\". Si i përgjigjet Emma?",
       "options": [
-        "weather",
-        "sun",
-        "rain",
-        "dry"
+        "Excuse me, does this bus go to the city center?",
+        "Every ten minutes. And there is a pharmacy right next to the stop if you need water.",
+        "No, this is number 12. You need bus number 5 across the street.",
+        "I am afraid I left my notebook on the bus."
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"dry\" (i thatë)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Emma i përgjigjet natyrshëm: \"Every ten minutes. And there is a pharmacy right next to the stop if you need water.\"."
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Rruga është e lagur pas shiut.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Pyetja për stacionin e autobusit»: \"Më falni, a shkon ky autobus në qendër të qytetit?\"",
       "tokens": [
-        "The",
-        "street",
-        "is",
-        "wet",
-        "after",
-        "rain",
-        "are",
+        "city",
         "to",
-        "a"
+        "does",
+        "bus",
+        "me",
+        "the",
+        "this",
+        "center",
+        "Excuse",
+        "go"
       ],
       "acceptedEn": [
-        "The street is wet after rain.",
-        "The street is wet after rain"
+        "Excuse me, does this bus go to the city center?",
+        "Excuse me does this bus go to the city center"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"The street is wet after rain.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"Excuse me, does this bus go to the city center?\"."
     },
     {
       "id": "a1-u09-weather-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Mos harro çadrën tënde.\"",
-      "acceptedEn": [
-        "Don't forget your umbrella.",
-        "Don't forget your umbrella"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Pyetja për stacionin e autobusit» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u09-weather-l03b-dialog-ex12-p1",
+          "en": "Excuse me, does this bus go to the city center?",
+          "sq": "Më falni, a shkon ky autobus në qendër të qytetit?"
+        },
+        {
+          "id": "a1-u09-weather-l03b-dialog-ex12-p2",
+          "en": "No, this is number 12. You need bus number 5 across the street.",
+          "sq": "Jo, ky është numri 12. Ju duhet autobusi numër 5 matanë rrugës."
+        },
+        {
+          "id": "a1-u09-weather-l03b-dialog-ex12-p3",
+          "en": "Oh, thank you! How often does bus 5 come?",
+          "sq": "Oh, faleminderit! Sa shpesh vjen autobusi 5?"
+        },
+        {
+          "id": "a1-u09-weather-l03b-dialog-ex12-p4",
+          "en": "Every ten minutes. And there is a pharmacy right next to the stop if you need water.",
+          "sq": "Çdo dhjetë minuta. Dhe ka një farmaci ngjitur me stacionin nëse të duhet ujë."
+        }
       ],
-      "hintSq": "Përdor fjalën \"umbrella\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Don't forget your umbrella.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Pyetja për stacionin e autobusit»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Pyetja për stacionin e autobusit",
+      "en": "Asking for Directions",
+      "noteSq": "Në rrugë, duke pyetur për linjën e autobusit drejt qendrës."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Dren: Excuse me, does this bus go to the city center?",
+          "sq": "Dren: Më falni, a shkon ky autobus në qendër të qytetit?"
+        },
+        {
+          "en": "Emma: No, this is number 12. You need bus number 5 across the street.",
+          "sq": "Emma: Jo, ky është numri 12. Ju duhet autobusi numër 5 matanë rrugës."
+        },
+        {
+          "en": "Dren: Oh, thank you! How often does bus 5 come?",
+          "sq": "Dren: Oh, faleminderit! Sa shpesh vjen autobusi 5?"
+        },
+        {
+          "en": "Emma: Every ten minutes. And there is a pharmacy right next to the stop if you need water.",
+          "sq": "Emma: Çdo dhjetë minuta. Dhe ka një farmaci ngjitur me stacionin nëse të duhet ujë."
+        }
+      ]
     }
   ]
 }

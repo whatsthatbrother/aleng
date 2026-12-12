@@ -194,16 +194,16 @@
     },
     {
       "id": "v-a1-u09-weather-cold",
-      "lemma": "cold",
-      "pos": "adjective",
-      "ipaUs": "/cold/",
-      "ipaUk": "/cold/",
+      "lemma": "heatwave",
+      "pos": "noun",
+      "ipaUs": "/heatwave/",
+      "ipaUk": "/heatwave/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "i ftohtë",
-          "exampleEn": "Wear gloves in cold weather.",
-          "exampleSq": "Mbaj doreza në mot të ftohtë.",
+          "meaningSq": "valë të nxehti",
+          "exampleEn": "Stay shaded during the August heatwave.",
+          "exampleSq": "Qëndro në hije gjatë valës së të nxehtit.",
           "collocations": []
         }
       ]
@@ -498,16 +498,16 @@
     },
     {
       "id": "v-a1-u09-weather-coat",
-      "lemma": "coat",
+      "lemma": "humidity",
       "pos": "noun",
-      "ipaUs": "/coat/",
-      "ipaUk": "/coat/",
+      "ipaUs": "/humidity/",
+      "ipaUk": "/humidity/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "pallto",
-          "exampleEn": "Button up your coat.",
-          "exampleSq": "Mbërthe pallton tënde.",
+          "meaningSq": "lagështi ajri",
+          "exampleEn": "Coastal humidity rises in July.",
+          "exampleSq": "Lagështia bregdetare rritet në korrik.",
           "collocations": []
         }
       ]
@@ -536,14 +536,12 @@
       "promptSq": "Çfarë do të thotë \"cloudy\" në kontekstin e mësimit?",
       "options": [
         "me re",
-        "mot",
-        "diell",
-        "shi"
+        "ylber",
+        "me shi",
+        "me mjegull"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"cloudy\" në shqip do të thotë \"me re\". Shembull: \"The morning started cloudy.\""
     },
     {
@@ -552,9 +550,9 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "foggy",
       "options": [
-        "weather",
-        "sun",
-        "rain",
+        "hail",
+        "cloudy",
+        "scarf",
         "foggy"
       ],
       "correctIndex": 3,
@@ -596,10 +594,7 @@
         "Spring evenings are pleasantly warm"
       ],
       "hintSq": "Përdor fjalën \"warm\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Spring evenings are pleasantly warm.\"."
     },
     {
@@ -607,15 +602,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"cool\" në kontekstin e mësimit?",
       "options": [
-        "mot",
+        "syze dielli",
         "i freskët",
-        "diell",
-        "shi"
+        "shkrij",
+        "lagështi ajri"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"cool\" në shqip do të thotë \"i freskët\". Shembull: \"Autumn mornings feel cool.\""
     },
     {
@@ -625,9 +618,9 @@
       "audioTextEn": "cold",
       "options": [
         "cold",
-        "weather",
-        "sun",
-        "rain"
+        "beach",
+        "mountain",
+        "summer"
       ],
       "correctIndex": 0,
       "errorTags": [
@@ -667,10 +660,7 @@
         "July is usually dry and sunny"
       ],
       "hintSq": "Përdor fjalën \"dry\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"July is usually dry and sunny.\"."
     },
     {
@@ -678,15 +668,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"wet\" në kontekstin e mësimit?",
       "options": [
-        "mot",
-        "diell",
+        "me diell",
+        "borë",
         "i lagur",
-        "shi"
+        "erë"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"wet\" në shqip do të thotë \"i lagur\". Shembull: \"The street is wet after rain.\""
     },
     {
@@ -695,10 +683,10 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "umbrella",
       "options": [
-        "weather",
+        "spring",
         "umbrella",
-        "sun",
-        "rain"
+        "frost",
+        "heatwave"
       ],
       "correctIndex": 1,
       "errorTags": [
@@ -739,10 +727,7 @@
         "Put on your gloves outside"
       ],
       "hintSq": "Përdor fjalën \"gloves\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Put on your gloves outside.\"."
     }
   ]

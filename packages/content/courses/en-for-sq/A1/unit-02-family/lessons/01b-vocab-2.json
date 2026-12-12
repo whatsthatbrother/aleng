@@ -382,16 +382,16 @@
     },
     {
       "id": "v-a1-u02-family-together",
-      "lemma": "together",
-      "pos": "adverb",
-      "ipaUs": "/together/",
-      "ipaUk": "/together/",
+      "lemma": "sibling",
+      "pos": "noun",
+      "ipaUs": "/sibling/",
+      "ipaUk": "/sibling/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "bashkë",
-          "exampleEn": "The whole family eats together.",
-          "exampleSq": "E gjithë familja ha bashkë.",
+          "meaningSq": "vëlla ose motër",
+          "exampleEn": "Do you have any siblings?",
+          "exampleSq": "A ke vëllezër apo motra?",
           "collocations": []
         }
       ]
@@ -531,15 +531,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"birthday\" në kontekstin e mësimit?",
       "options": [
-        "bir / djalë",
         "bijë / vajzë",
+        "ditëlindje",
         "bashkëshort / burrë",
-        "ditëlindje"
+        "mbesë (vajza e vëllait/motrës)"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"birthday\" në shqip do të thotë \"ditëlindje\". Shembull: \"Happy birthday to my sister!\""
     },
     {
@@ -548,12 +546,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "surname",
       "options": [
-        "son",
-        "daughter",
+        "celebrate",
         "surname",
-        "husband"
+        "home",
+        "brother"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -591,10 +589,7 @@
         "My grandfather is eighty years old"
       ],
       "hintSq": "Përdor fjalën \"old\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"My grandfather is eighty years old.\"."
     },
     {
@@ -602,15 +597,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"tall\" në kontekstin e mësimit?",
       "options": [
+        "mysafir",
+        "i ri (në moshë)",
         "i gjatë",
-        "bir / djalë",
-        "bijë / vajzë",
-        "bashkëshort / burrë"
+        "i shkurtër"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"tall\" në shqip do të thotë \"i gjatë\". Shembull: \"Her father is very tall.\""
     },
     {
@@ -619,12 +612,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "short",
       "options": [
-        "son",
-        "daughter",
-        "husband",
-        "short"
+        "cousin",
+        "nephew",
+        "short",
+        "relative"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -662,10 +655,7 @@
         "My uncle is very funny"
       ],
       "hintSq": "Përdor fjalën \"funny\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"My uncle is very funny.\"."
     },
     {
@@ -673,15 +663,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"married\" në kontekstin e mësimit?",
       "options": [
-        "bir / djalë",
-        "i martuar",
-        "bijë / vajzë",
-        "bashkëshort / burrë"
+        "ndihmoj",
+        "krenar",
+        "vëlla",
+        "i martuar"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"married\" në shqip do të thotë \"i martuar\". Shembull: \"Are you married or single?\""
     },
     {
@@ -690,12 +678,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "single",
       "options": [
-        "single",
-        "son",
-        "daughter",
-        "husband"
+        "share",
+        "always",
+        "age",
+        "single"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -734,7 +722,6 @@
       ],
       "hintSq": "Përdor fjalën \"visit\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"We visit our family every month.\"."

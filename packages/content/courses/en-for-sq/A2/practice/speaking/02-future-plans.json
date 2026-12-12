@@ -1,52 +1,69 @@
 {
   "id": "a2-speak-02-future-plans",
   "cefr": "A2",
-  "titleSq": "Bisedë: Planet dhe e ardhmja",
-  "settingSq": "Praktiko një bisedë reale mbi \"Planet dhe e ardhmja\".",
-  "aiPersonaName": "Maya",
-  "aiPersonaRoleSq": "Bashkëbiseduese",
+  "titleSq": "Planet e tua për muajin e ardhshëm",
+  "settingSq": "Një mik të pyet çfarë planesh ke për muajin e ardhshëm dhe si po i organizon.",
+  "aiPersonaName": "Ben",
+  "aiPersonaRoleSq": "Miku yt",
   "xp": 25,
   "goalsSq": [
-    "Përdor fjalorin e njësisë \"Planet dhe e ardhmja\"",
-    "Përgjigju me fjali të plota në anglisht"
+    "Përdor 'going to' për një plan të vendosur",
+    "Përmend një afat ose datë specifike",
+    "Përdor 'will probably' për një parashikim"
   ],
   "targetPhrases": [
-    "What is your plan for the summer?",
-    "My intention is to finish early."
+    "I am going to take an English exam next month.",
+    "My deadline is on the fifteenth.",
+    "I will probably celebrate with my friends."
   ],
   "turns": [
     {
       "id": "a2-speak-02-future-plans-t1",
-      "aiTextEn": "Hi! Let's talk about future plans. How do you start?",
-      "aiTranslationSq": "Përshëndetje! Le të flasim për këtë temë. Si do ta nisje?",
-      "goalSq": "Përdor fjalën \"plan\"",
-      "hintEn": "What is your plan for the summer?",
+      "aiTextEn": "So, what are your main plans for next month?",
+      "aiTranslationSq": "Pra, cilat janë planet e tua kryesore për muajin e ardhshëm?",
+      "goalSq": "Trego një plan me 'am going to'",
+      "hintEn": "I am going to start a new course next month.",
       "acceptedKeywords": [
-        "plan"
+        "going",
+        "plan",
+        "decide",
+        "start",
+        "travel",
+        "course"
       ],
-      "sampleReplyEn": "What is your plan for the summer?"
+      "sampleReplyEn": "I am going to apply for a summer language course in Vienna."
     },
     {
       "id": "a2-speak-02-future-plans-t2",
-      "aiTextEn": "Nice! Can you give one more example using \"intention\"?",
-      "aiTranslationSq": "Shkëlqyeshëm! A mund të japësh edhe një shembull me \"intention\"?",
-      "goalSq": "Përdor \"intention\" në fjali",
-      "hintEn": "My intention is to finish early.",
+      "aiTextEn": "Nice! Do you have a specific deadline or priority to finish first?",
+      "aiTranslationSq": "Shkëlqyeshëm! A ke ndonjë afat ose përparësi që duhet ta mbarosh më parë?",
+      "goalSq": "Përmend përparësinë ose afatin",
+      "hintEn": "Yes, my priority is finishing my application before Friday.",
       "acceptedKeywords": [
-        "intention"
+        "deadline",
+        "priority",
+        "friday",
+        "tonight",
+        "target",
+        "agenda"
       ],
-      "sampleReplyEn": "My intention is to finish early."
+      "sampleReplyEn": "Yes, my top priority is sending the documents before Friday's deadline."
     },
     {
       "id": "a2-speak-02-future-plans-t3",
-      "aiTextEn": "Great job! Wrap up with one final thought.",
-      "aiTranslationSq": "Punë e shkëlqyer! Përmbylle me një mendim të fundit.",
-      "goalSq": "Përdor \"goal\"",
-      "hintEn": "Set a clear weekly goal.",
+      "aiTextEn": "And how will you relax once that is done?",
+      "aiTranslationSq": "Po si do të çlodhesh pasi ta mbarosh këtë?",
+      "goalSq": "Përdor 'will probably'",
+      "hintEn": "I will probably visit the coast for two days.",
       "acceptedKeywords": [
-        "goal"
+        "will",
+        "probably",
+        "relax",
+        "visit",
+        "trip",
+        "friends"
       ],
-      "sampleReplyEn": "Set a clear weekly goal."
+      "sampleReplyEn": "I will probably take a short weekend trip to the coast."
     }
   ]
 }

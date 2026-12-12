@@ -28,39 +28,33 @@
     },
     {
       "id": "v-a2-comfortable",
-      "lemma": "comfortable",
-      "pos": "adjective",
-      "ipaUs": "/ˈkʌmftərbəl/",
-      "ipaUk": "/ˈkʌmftəbəl/",
+      "lemma": "benchmark",
+      "pos": "noun",
+      "ipaUs": "/benchmark/",
+      "ipaUk": "/benchmark/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "komod / i rehatshëm",
-          "exampleEn": "This chair is more comfortable than the wooden one.",
-          "exampleSq": "Kjo karrige është më e rehatshme se ajo prej druri.",
-          "collocations": [
-            "more comfortable",
-            "feel comfortable"
-          ]
+          "meaningSq": "pikë krahasimi",
+          "exampleEn": "Use last year's cost as a benchmark.",
+          "exampleSq": "Përdor koston e vitit të kaluar si pikë krahasimi.",
+          "collocations": []
         }
       ]
     },
     {
       "id": "v-a2-crowded",
-      "lemma": "crowded",
-      "pos": "adjective",
-      "ipaUs": "/ˈkraʊdɪd/",
-      "ipaUk": "/ˈkraʊdɪd/",
+      "lemma": "alternative",
+      "pos": "noun",
+      "ipaUs": "/alternative/",
+      "ipaUk": "/alternative/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "i mbushur me njerëz / plot trafik",
-          "exampleEn": "The beach was too crowded in August.",
-          "exampleSq": "Plazhi ishte shumë i mbushur me njerëz në gusht.",
-          "collocations": [
-            "crowded street",
-            "less crowded"
-          ]
+          "meaningSq": "alternativë",
+          "exampleEn": "Taking the train is a green alternative.",
+          "exampleSq": "Treni është një alternativë e gjelbër.",
+          "collocations": []
         }
       ]
     },
@@ -105,20 +99,17 @@
     },
     {
       "id": "v-a2-prefer",
-      "lemma": "prefer",
-      "pos": "verb",
-      "ipaUs": "/prɪˈfɜːr/",
-      "ipaUk": "/prɪˈfɜː/",
+      "lemma": "contrast",
+      "pos": "noun",
+      "ipaUs": "/contrast/",
+      "ipaUk": "/contrast/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "preferoj / parapëlqej",
-          "exampleEn": "I prefer walking to driving in the city center.",
-          "exampleSq": "Preferoj ecjen në këmbë sesa makinën në qendër.",
-          "collocations": [
-            "prefer A to B",
-            "I'd prefer to"
-          ]
+          "meaningSq": "kontrast / dallim",
+          "exampleEn": "Notice the contrast between both models.",
+          "exampleSq": "Vër re kontrastin mes dy modeleve.",
+          "collocations": []
         }
       ]
     },
@@ -204,16 +195,16 @@
     },
     {
       "id": "v-a2-u04-comparisons-quality",
-      "lemma": "quality",
+      "lemma": "ratio",
       "pos": "noun",
-      "ipaUs": "/quality/",
-      "ipaUk": "/quality/",
+      "ipaUs": "/ratio/",
+      "ipaUk": "/ratio/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "cilësi",
-          "exampleEn": "Quality matters more than price.",
-          "exampleSq": "Cilësia ka më shumë rëndësi se çmimi.",
+          "meaningSq": "raport (çmim-cilësi)",
+          "exampleEn": "This phone has a strong price ratio.",
+          "exampleSq": "Ky telefon ka raport të fortë çmim-cilësi.",
           "collocations": []
         }
       ]
@@ -364,16 +355,16 @@
     },
     {
       "id": "v-a2-u04-comparisons-cheaper",
-      "lemma": "cheaper",
-      "pos": "adjective",
-      "ipaUs": "/cheaper/",
-      "ipaUk": "/cheaper/",
+      "lemma": "durability",
+      "pos": "noun",
+      "ipaUs": "/durability/",
+      "ipaUk": "/durability/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "më i lirë",
-          "exampleEn": "Cooking at home is cheaper.",
-          "exampleSq": "Gatimi në shtëpi është më i lirë.",
+          "meaningSq": "qëndrueshmëri",
+          "exampleEn": "Check leather durability before buying.",
+          "exampleSq": "Kontrollo qëndrueshmërinë e lëkurës para blerjes.",
           "collocations": []
         }
       ]
@@ -417,12 +408,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë 'crowded'?",
       "options": [
-        "i mbushur me njerëz",
         "i zbrazët",
         "i qetë",
+        "i mbushur me njerëz",
         "i shpejtë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [],
       "explanationSq": "'Crowded' vjen nga 'crowd' (turmë) dhe tregon vend me shumë njerëz."
     },
@@ -463,10 +454,10 @@
       "options": [
         "Qendra është shumë e shtrenjtë.",
         "Preferoj të banoj në fshat.",
-        "Të jetosh pranë qendrës është më praktike.",
-        "Sipas mendimit tim, ai artikull ia vlen vërtet të lexohet."
+        "Sipas mendimit tim, ai artikull ia vlen vërtet të lexohet.",
+        "Të jetosh pranë qendrës është më praktike."
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'More convenient' = më e përshtatshme / praktike."
     },
@@ -545,15 +536,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"cheaper\" në kontekstin e mësimit?",
       "options": [
-        "krahasim",
-        "më i lirë (nga 'cheap')",
-        "zgjedhje",
-        "opsion / mundësi"
+        "më i mirë",
+        "më larg",
+        "më i shpejtë",
+        "më i lirë (nga 'cheap')"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"cheaper\" në shqip do të thotë \"më i lirë (nga 'cheap')\". Shembull: \"Taking the bus is cheaper than taking a taxi.\""
     },
     {
@@ -562,12 +551,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "comfortable",
       "options": [
-        "comparison",
-        "choice",
-        "option",
-        "comfortable"
+        "comfortable",
+        "as ... as",
+        "preferable",
+        "traditional"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -608,8 +597,7 @@
       ],
       "hintSq": "Përdor fjalën \"convenient\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Living near the station is very convenient.\"."
     },
@@ -618,15 +606,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"quality\" në kontekstin e mësimit?",
       "options": [
-        "krahasim",
-        "zgjedhje",
         "cilësi",
-        "opsion / mundësi"
+        "i ngjashëm",
+        "përzgjedh",
+        "efikas"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"quality\" në shqip do të thotë \"cilësi\". Shembull: \"This jacket has better quality than the other one.\""
     }
   ],

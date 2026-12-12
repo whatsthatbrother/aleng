@@ -28,58 +28,49 @@
     },
     {
       "id": "v-u06-work",
-      "lemma": "work",
-      "pos": "verb",
-      "ipaUs": "/wɜːrk/",
-      "ipaUk": "/wɜːk/",
+      "lemma": "weekday",
+      "pos": "noun",
+      "ipaUs": "/weekday/",
+      "ipaUk": "/weekday/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "punoj",
-          "exampleEn": "She works in a hospital.",
-          "exampleSq": "Ajo punon në një spital.",
-          "collocations": [
-            "work hard",
-            "go to work"
-          ]
+          "meaningSq": "ditë jave (pune)",
+          "exampleEn": "Traffic peaks on every weekday.",
+          "exampleSq": "Trafiku arrin kulmin çdo ditë pune.",
+          "collocations": []
         }
       ]
     },
     {
       "id": "v-u06-study",
-      "lemma": "study",
-      "pos": "verb",
-      "ipaUs": "/ˈstʌdi/",
-      "ipaUk": "/ˈstʌdi/",
+      "lemma": "toothbrush",
+      "pos": "noun",
+      "ipaUs": "/toothbrush/",
+      "ipaUk": "/toothbrush/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "studioj",
-          "exampleEn": "He studies English after work.",
-          "exampleSq": "Ai studion anglisht pas pune.",
-          "collocations": [
-            "study hard",
-            "study together"
-          ]
+          "meaningSq": "furçë dhëmbësh",
+          "exampleEn": "Replace your toothbrush every three months.",
+          "exampleSq": "Ndërro furçën e dhëmbëve çdo tre muaj.",
+          "collocations": []
         }
       ]
     },
     {
       "id": "v-u06-breakfast",
-      "lemma": "breakfast",
+      "lemma": "toothpaste",
       "pos": "noun",
-      "ipaUs": "/ˈbrekfəst/",
-      "ipaUk": "/ˈbrekfəst/",
+      "ipaUs": "/toothpaste/",
+      "ipaUk": "/toothpaste/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "mëngjes (vakti)",
-          "exampleEn": "I make breakfast at eight.",
-          "exampleSq": "Përgatis mëngjesin në tetë.",
-          "collocations": [
-            "have breakfast",
-            "make breakfast"
-          ]
+          "meaningSq": "pastë dhëmbësh",
+          "exampleEn": "We need a fresh tube of toothpaste.",
+          "exampleSq": "Na duhet një tub i ri paste dhëmbësh.",
+          "collocations": []
         }
       ]
     },
@@ -122,16 +113,16 @@
     },
     {
       "id": "v-a1-u06-daily-routine-wake-up",
-      "lemma": "wake up",
-      "pos": "phrase",
-      "ipaUs": "/wake-up/",
-      "ipaUk": "/wake-up/",
+      "lemma": "comb",
+      "pos": "verb",
+      "ipaUs": "/comb/",
+      "ipaUk": "/comb/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "zgjohem",
-          "exampleEn": "I wake up at seven every day.",
-          "exampleSq": "Zgjohem në orën shtatë çdo ditë.",
+          "meaningSq": "kreh (flokët)",
+          "exampleEn": "She combs her hair before school.",
+          "exampleSq": "Ajo kreh flokët para shkollës.",
           "collocations": []
         }
       ]
@@ -266,16 +257,16 @@
     },
     {
       "id": "v-a1-u06-daily-routine-check",
-      "lemma": "check",
+      "lemma": "iron",
       "pos": "verb",
-      "ipaUs": "/check/",
-      "ipaUk": "/check/",
+      "ipaUs": "/iron/",
+      "ipaUk": "/iron/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "kontrolloj",
-          "exampleEn": "I check my emails first.",
-          "exampleSq": "Kontrolloj fillimisht emailet.",
+          "meaningSq": "hekuros",
+          "exampleEn": "He irons his shirt on Sunday night.",
+          "exampleSq": "Ai hekuros këmishën të dielën mbrëma.",
           "collocations": []
         }
       ]
@@ -394,16 +385,16 @@
     },
     {
       "id": "v-a1-u06-daily-routine-clean",
-      "lemma": "clean",
-      "pos": "verb",
-      "ipaUs": "/clean/",
-      "ipaUk": "/clean/",
+      "lemma": "tidy up",
+      "pos": "phrase",
+      "ipaUs": "/tidy-up/",
+      "ipaUk": "/tidy-up/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "pastroj",
-          "exampleEn": "We clean the apartment on Saturday.",
-          "exampleSq": "Pastrojmë apartamentin të shtunën.",
+          "meaningSq": "vë në rregull",
+          "exampleEn": "Let's tidy up the kitchen first.",
+          "exampleSq": "Le ta vëmë në rregull kuzhinën fillimisht.",
           "collocations": []
         }
       ]
@@ -447,10 +438,10 @@
       "options": [
         "Fle në shtatë çdo ditë.",
         "Ha mëngjes në tetë.",
-        "Punoj çdo ditë.",
-        "Zgjohem në shtatë çdo ditë."
+        "Zgjohem në shtatë çdo ditë.",
+        "Punoj çdo ditë."
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanationSq": "Kujdes shqiptimin e 'wake' (/w/, jo /v/).",
       "errorTags": [
         "ALB_V_FOR_W"
@@ -546,15 +537,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"wake up\" në kontekstin e mësimit?",
       "options": [
-        "ngrihem nga shtrati",
-        "zgjohem",
+        "kreh (flokët)",
         "dush",
-        "laj (dhëmbët) / kreh"
+        "ngas makinën",
+        "zgjohem"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"wake up\" në shqip do të thotë \"zgjohem\". Shembull: \"I wake up at seven every day.\""
     },
     {
@@ -563,12 +552,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "work",
       "options": [
-        "work",
-        "wake up",
-        "get up",
-        "shower"
+        "rest",
+        "nap",
+        "log off",
+        "work"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -607,7 +596,6 @@
       ],
       "hintSq": "Përdor fjalën \"breakfast\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"I make breakfast at eight.\"."
@@ -617,15 +605,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"sleep\" në kontekstin e mësimit?",
       "options": [
-        "zgjohem",
-        "ngrihem nga shtrati",
         "fle",
-        "dush"
+        "bëj pazar",
+        "sy gjumë i shkurtër",
+        "bëj kafe"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"sleep\" në shqip do të thotë \"fle\". Shembull: \"We sleep eight hours a night.\""
     }
   ],

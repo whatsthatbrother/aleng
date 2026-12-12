@@ -1,85 +1,97 @@
 {
   "id": "a1-dial-03-numbers-time",
   "cefr": "A1",
-  "titleEn": "Numrat, ora dhe datat — Conversation",
-  "titleSq": "Dialog: Numrat, ora dhe datat",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Numrat, ora dhe datat\".",
+  "titleEn": "Booking a Dentist Appointment",
+  "titleSq": "Caktimi i një takimi te dentisti",
+  "settingSq": "Dritani telefonon klinikën dentare për të caktuar orën dhe datën e vizitës.",
   "estMinutes": 3,
   "xp": 20,
   "speakers": [
     {
       "id": "a",
-      "name": "Arben",
-      "roleSq": "Folësi A"
+      "name": "Receptionist",
+      "roleSq": "Recepsionistja"
     },
     {
       "id": "b",
-      "name": "Elena",
-      "roleSq": "Folësi B"
+      "name": "Dritan",
+      "roleSq": "Pacienti"
     }
   ],
   "transcript": [
     {
       "id": "a1-dial-03-numbers-time-t1",
       "speakerId": "a",
-      "textEn": "Hi Elena! Wait five minutes, please.",
-      "translationSq": "Përshëndetje Elena! Prisni pesë minuta, ju lutem."
+      "textEn": "Good afternoon, Bright Smile Clinic. How can I help you today?",
+      "translationSq": "Mirëdita, Klinika Bright Smile. Si mund t'ju ndihmoj sot?"
     },
     {
       "id": "a1-dial-03-numbers-time-t2",
       "speakerId": "b",
-      "textEn": "That sounds great. It takes only ten seconds.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Zgjat vetëm dhjetë sekonda."
+      "textEn": "Hello! I would like to book a checkup for this Thursday morning, please.",
+      "translationSq": "Përshëndetje! Do të doja të rezervoja një kontroll për këtë të enjte në mëngjes, ju lutem."
     },
     {
       "id": "a1-dial-03-numbers-time-t3",
       "speakerId": "a",
-      "textEn": "Half past seven is 7:30.",
-      "translationSq": "Shtatë e gjysmë është 7:30."
+      "textEn": "Let me check our schedule. We have an opening on Thursday, October twelfth, at nine thirty.",
+      "translationSq": "Më lejoni të kontrolloj orarin tonë. Kemi një orar të lirë të enjten, dymbëdhjetë tetor, në nëntë e gjysmë."
     },
     {
       "id": "a1-dial-03-numbers-time-t4",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "Nine thirty is a bit early for me. Do you have anything at a quarter past eleven?",
+      "translationSq": "Nëntë e gjysmë është pak herët për mua. A keni gjë në njëmbëdhjetë e një çerek?"
+    },
+    {
+      "id": "a1-dial-03-numbers-time-t5",
+      "speakerId": "a",
+      "textEn": "Yes, eleven fifteen is free. Can I take your phone number, please?",
+      "translationSq": "Po, njëmbëdhjetë e pesëmbëdhjetë është e lirë. A mund të marr numrin tuaj të telefonit, ju lutem?"
+    },
+    {
+      "id": "a1-dial-03-numbers-time-t6",
+      "speakerId": "b",
+      "textEn": "Sure, it is zero six nine, four two zero, eight one five. Thank you very much!",
+      "translationSq": "Patjetër, është zero gjashtë nëntë, katër dy zero, tetë një pesë. Faleminderit shumë!"
     }
   ],
   "quiz": [
     {
       "id": "a1-dial-03-numbers-time-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Për cilën ditë të javës kërkon Dritani takim?",
       "options": [
-        "minute",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Për të martën",
+        "Për të mërkurën",
+        "Për të enjten",
+        "Për të premten"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"minute\" (minutë)."
+      "correctIndex": 2,
+      "explanationSq": "Ai thotë: \"for this Thursday morning\"."
     },
     {
       "id": "a1-dial-03-numbers-time-q2",
-      "promptSq": "Çfarë do të thotë \"second\"?",
+      "promptSq": "Në cilën orë caktohet përfundimisht vizita?",
       "options": [
-        "udhëtim detar",
-        "sekondë",
-        "kështjellë",
-        "akullore"
+        "Në 09:30",
+        "Në 10:15",
+        "Në 11:15",
+        "Në 12:30"
       ],
-      "correctIndex": 1,
-      "explanationSq": "\"second\" do të thotë \"sekondë\"."
+      "correctIndex": 2,
+      "explanationSq": "Recepsionistja konfirmon: \"Yes, eleven fifteen is free.\""
     },
     {
       "id": "a1-dial-03-numbers-time-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Cila është data e takimit?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "10 tetor",
+        "12 tetor",
+        "15 tetor",
+        "20 tetor"
       ],
       "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "explanationSq": "Recepsionistja thotë: \"on Thursday, October twelfth\"."
     }
   ]
 }

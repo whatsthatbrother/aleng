@@ -49,11 +49,11 @@
       "promptSq": "Cila është e saktë?",
       "options": [
         "Is ten o'clock.",
+        "It is ten o'clock.",
         "It are ten o'clock.",
-        "Ten o'clock is.",
-        "It is ten o'clock."
+        "Ten o'clock is."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "Duhet kryefjala 'It' + 'is'.",
       "errorTags": [
         "ALB_SUBJECT_DROP"
@@ -100,16 +100,14 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"Monday\"?",
       "options": [
+        "shekull",
+        "minutë",
         "e hënë",
-        "i qetë",
-        "i shpejtë",
-        "i rëndësishëm"
+        "sekondë"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "\"Monday\" do të thotë \"e hënë\". Shembull: \"The meeting is on Monday.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u03-l04-checkpoint-ex07",
@@ -135,18 +133,16 @@
     {
       "id": "a1-u03-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"morning\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"That bridge is a century old.\", çfarë do të thotë \"century\"?",
       "options": [
-        "minutë",
-        "mëngjes",
-        "sekondë",
-        "gjysmë"
+        "vonë",
+        "dje",
+        "filloj",
+        "shekull"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"morning\" në shqip do të thotë \"mëngjes\". Shembull: \"I drink water every morning.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "\"century\" në shqip do të thotë \"shekull\" («Ajo urë është një shekull e vjetër.»)."
     },
     {
       "id": "a1-u03-l04-checkpoint-ex09",
@@ -154,12 +150,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "afternoon",
       "options": [
-        "minute",
-        "second",
-        "afternoon",
-        "half"
+        "Thursday",
+        "Sunday",
+        "yesterday",
+        "afternoon"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -199,8 +195,7 @@
       ],
       "hintSq": "Përdor fjalën \"midnight\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The bus arrives before midnight.\"."
     },
@@ -209,15 +204,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"noon\" në kontekstin e mësimit?",
       "options": [
-        "minutë",
-        "sekondë",
         "mesditë",
-        "gjysmë"
+        "fundjavë",
+        "javë",
+        "sekondë"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"noon\" në shqip do të thotë \"mesditë\". Shembull: \"We eat lunch at noon.\""
     }
   ]

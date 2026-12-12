@@ -11,215 +11,229 @@
     {
       "id": "a1-u02-family-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"cousin\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Përshkruaj familjen tënde një miku» (mesazh), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "bir / djalë",
-        "kushëri / kushërirë",
-        "bijë / vajzë",
-        "bashkëshort / burrë"
+        "Hi Sara!",
+        "Sincerely yours, signed at the beginning,",
+        "Please find attached invoice number four.",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"cousin\" në shqip do të thotë \"kushëri / kushërirë\". Shembull: \"I have four cousins in Vlorë.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë mesazh është: \"Hi Sara!\"."
     },
     {
       "id": "a1-u02-family-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "nephew",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Përshkruaj familjen tënde një miku»: \"I live in Tirana with my parents ___ my younger sister, Bora.\"",
       "options": [
-        "son",
-        "nephew",
-        "daughter",
-        "husband"
+        "because",
+        "and",
+        "but",
+        "so"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"nephew\" (nip (djali i vëllait/motrës))."
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a1-u02-family-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mbesa e saj luan në piano.\"",
-      "tokens": [
-        "Her",
-        "niece",
-        "plays",
-        "the",
-        "piano",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Përshkruaj familjen tënde një miku» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "live in Tirana with my parents and my younger sister, Bora.",
+        "I live on Tirana with my parents and my younger sister, Bora.",
+        "I live in Tirana with my parents and my younger sister, Bora.",
+        "I in live Tirana with my parents and my younger sister, Bora."
       ],
-      "acceptedEn": [
-        "Her niece plays the piano.",
-        "Her niece plays the piano"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Her niece plays the piano.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"I live in Tirana with my parents and my younger sister, Bora.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a1-u02-family-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Foshnja fle pas dreke.\"",
-      "acceptedEn": [
-        "The baby sleeps after lunch.",
-        "The baby sleeps after lunch"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Përshkruaj familjen tënde një miku»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about.",
+        "On Sundays we always visit our grandmother for lunch."
       ],
-      "hintSq": "Përdor fjalën \"baby\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The baby sleeps after lunch.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"On Sundays we always visit our grandmother for lunch.\"."
     },
     {
       "id": "a1-u02-family-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"child\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Përshkruaj familjen tënde një miku» — Përdor fjalën \"family\" (familje):",
+      "sentenceWithBlank": "There are four people in my ___.",
+      "accepted": [
+        "family"
+      ],
       "options": [
-        "bir / djalë",
-        "bijë / vajzë",
-        "fëmijë",
-        "bashkëshort / burrë"
+        "family",
+        "sister",
+        "parents",
+        "son"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"child\" në shqip do të thotë \"fëmijë\". Shembull: \"Every child needs care.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"family\": \"There are four people in my family.\"."
     },
     {
       "id": "a1-u02-family-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "twin",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Përshkruaj familjen tënde një miku» — Përmend prindërit (\"parents\"):",
+      "sentenceWithBlank": "I live in Tirana with my ___ and my younger sister, Bora.",
+      "accepted": [
+        "parents"
+      ],
       "options": [
-        "son",
-        "daughter",
-        "twin",
-        "husband"
+        "parents",
+        "uncle",
+        "aunt",
+        "cousin"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"twin\" (binjak)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"parents\": \"I live in Tirana with my parents and my younger sister, Bora.\"."
     },
     {
       "id": "a1-u02-family-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Fqinji ynë është shumë i gatshëm të ndihmojë.\"",
-      "tokens": [
-        "Our",
-        "neighbor",
-        "is",
-        "very",
-        "helpful",
-        "are",
-        "to",
-        "the"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Përshkruaj familjen tënde një miku» — Përmend motrën ose vëllanë (\"sister\"):",
+      "sentenceWithBlank": "I live in Tirana with my parents and my younger ___, Bora.",
+      "accepted": [
+        "sister"
       ],
-      "acceptedEn": [
-        "Our neighbor is very helpful.",
-        "Our neighbor is very helpful"
+      "options": [
+        "sister",
+        "relative",
+        "guest",
+        "wedding"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Our neighbor is very helpful.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"sister\": \"I live in Tirana with my parents and my younger sister, Bora.\"."
     },
     {
       "id": "a1-u02-family-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Të gjithë të afërmit tanë erdhën për darkë.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Përshkruaj familjen tënde një miku»: \"Në familjen time ka katër persona.\"",
+      "tokens": [
+        "did",
+        "family",
+        "people",
+        "in",
+        "a",
+        "have",
+        "four",
+        "my",
+        "There",
+        "are"
+      ],
       "acceptedEn": [
-        "All our relatives came to dinner.",
-        "All our relatives came to dinner"
+        "There are four people in my family.",
+        "There are four people in my family"
       ],
-      "hintSq": "Përdor fjalën \"relative\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"All our relatives came to dinner.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"There are four people in my family.\"."
     },
     {
       "id": "a1-u02-family-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"guest\" në kontekstin e mësimit?",
-      "options": [
-        "bir / djalë",
-        "bijë / vajzë",
-        "bashkëshort / burrë",
-        "mysafir"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"guest\" në shqip do të thotë \"mysafir\". Shembull: \"We prepare coffee for every guest.\""
-    },
-    {
-      "id": "a1-u02-family-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "wedding",
-      "options": [
-        "son",
-        "daughter",
-        "husband",
-        "wedding"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"wedding\" (dasmë)."
-    },
-    {
-      "id": "a1-u02-family-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Gëzuar ditëlindjen motrës sime!\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Përshkruaj familjen tënde një miku»: \"Unë jetoj në Tiranë me prindërit e mi dhe motrën time më të vogël, Borën.\"",
       "tokens": [
-        "Happy",
-        "birthday",
-        "to",
+        "I",
+        "younger",
+        "parents",
+        "Tirana",
+        "with",
         "my",
+        "in",
+        "Bora",
+        "my",
+        "live",
         "sister",
-        "is",
-        "are",
-        "the"
+        "and"
       ],
       "acceptedEn": [
-        "Happy birthday to my sister!",
-        "Happy birthday to my sister"
+        "I live in Tirana with my parents and my younger sister, Bora.",
+        "I live in Tirana with my parents and my younger sister Bora"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Happy birthday to my sister!\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"I live in Tirana with my parents and my younger sister, Bora.\"."
+    },
+    {
+      "id": "a1-u02-family-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Përshkruaj familjen tënde një miku»: \"Të dielave gjithmonë vizitojmë gjyshen për drekë.\"",
+      "tokens": [
+        "does",
+        "we",
+        "lunch",
+        "was",
+        "visit",
+        "from",
+        "grandmother",
+        "for",
+        "Sundays",
+        "our",
+        "On",
+        "always"
+      ],
+      "acceptedEn": [
+        "On Sundays we always visit our grandmother for lunch.",
+        "On Sundays we always visit our grandmother for lunch"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"On Sundays we always visit our grandmother for lunch.\"."
+    },
+    {
+      "id": "a1-u02-family-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Përshkruaj familjen tënde një miku» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "There are four people in my family.",
+      "options": [
+        "I live in Tirana with my parents and my younger sister, Bora.",
+        "There are four people in my family.",
+        "On Sundays we always visit our grandmother for lunch.",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"There are four people in my family.\"."
     },
     {
       "id": "a1-u02-family-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Si shkruhet mbiemri juaj?\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Përshkruaj familjen tënde një miku»: \"Në familjen time ka katër persona.\"",
       "acceptedEn": [
-        "How do you spell your surname?",
-        "How do you spell your surname"
+        "There are four people in my family.",
+        "There are four people in my family"
       ],
-      "hintSq": "Përdor fjalën \"surname\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"How do you spell your surname?\"."
+      "hintSq": "Përdor fjalorin e detyrës («family», «parents»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"There are four people in my family.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Përshkruaj familjen tënde një miku",
+      "en": "Fjalët kyçe: family  •  parents  •  sister (min. 25 fjalë)",
+      "noteSq": "Shkruaj një paragraf të shkurtër (të paktën 25 fjalë) për familjen tënde: kush jeton me ty, sa vjeç janë dhe çfarë bëni bashkë në fundjavë. Kontrollo: Përdore 'he' dhe 'she' saktë për pjesëtarët e familjes; Përdore foljen 'is' ose 'are' me moshën (jo 'have'); Përdore pikë në fund të çdo fjalie."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hi Sara! There are four people in my family. I live in Tirana with my parents and my younger sister, Bora. She is nineteen and studies art. On Sundays we always visit our grandmother for lunch.",
+          "sq": "Tung Sara! Në familjen time ka katër persona. Unë jetoj në Tiranë me prindërit e mi dhe motrën time më të vogël, Borën. Ajo është nëntëmbëdhjetë vjeçe dhe studion art. Të dielave gjithmonë vizitojmë gjyshen për drekë."
+        }
+      ]
     }
   ]
 }

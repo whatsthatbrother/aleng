@@ -82,12 +82,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
       "audioTextEn": "All passengers need a boarding pass and a valid passport.",
       "options": [
+        "Të gjithë pasagjerët kanë nevojë për kartë imbarkimi dhe pasaportë të vlefshme.",
         "Fluturimi u anulua për shkak të shiut.",
         "Mëngjesi shërbehet në orën shtatë.",
-        "Të gjithë pasagjerët kanë nevojë për kartë imbarkimi dhe pasaportë të vlefshme.",
         "Unë nuk shkova në intervistë."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'Boarding pass' = kartë imbarkimi."
     },
@@ -115,32 +115,28 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"reservation\"?",
       "options": [
-        "udhëtoj",
+        "i mbirezervuar",
         "rezervim",
-        "blej",
-        "shkruaj"
+        "menjëherë / pa vonesë",
+        "devijim rruge"
       ],
       "correctIndex": 1,
       "explanationSq": "\"reservation\" do të thotë \"rezervim\". Shembull: \"I have a reservation under the name Krasniqi.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u10-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"lounge\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"The airport shuttle leaves every twenty minutes.\", çfarë do të thotë \"shuttle\"?",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "sallë pritjeje",
-        "doganë"
+        "bëj daljen nga hoteli",
+        "me vonesë / i vonuar",
+        "autobus lidhës aeroporti",
+        "rimbursim (kthim parash)"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"lounge\" në shqip do të thotë \"sallë pritjeje\". Shembull: \"We waited in the departure lounge.\""
+      "errorTags": [],
+      "explanationSq": "\"shuttle\" në shqip do të thotë \"autobus lidhës aeroporti\" («Autobusi i aeroportit niset çdo njëzet minuta.»)."
     },
     {
       "id": "a2-u10-l04-checkpoint-ex09",
@@ -148,12 +144,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "boarding",
       "options": [
-        "luggage",
-        "baggage claim",
-        "customs",
-        "boarding"
+        "detour",
+        "boarding",
+        "concierge",
+        "solution"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -193,26 +189,23 @@
       ],
       "hintSq": "Përdor fjalën \"voucher\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The airline gave us a meal voucher.\"."
     },
     {
       "id": "a2-u10-l04-checkpoint-ex12",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"refund\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Roadwork forced a scenic mountain detour.\", çfarë do të thotë \"detour\"?",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "doganë",
-        "rimbursim"
+        "kartë itinerari",
+        "kaloj në klasë më të lartë",
+        "ri-rezervoj",
+        "devijim rruge"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"refund\" në shqip do të thotë \"rimbursim\". Shembull: \"Ask for a refund if canceled.\""
+      "errorTags": [],
+      "explanationSq": "\"detour\" në shqip do të thotë \"devijim rruge\" («Punimet detyruan një devijim piktoresk malor.»)."
     }
   ]
 }

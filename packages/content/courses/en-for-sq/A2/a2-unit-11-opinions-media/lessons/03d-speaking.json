@@ -11,218 +11,253 @@
     {
       "id": "a2-u11-opinions-media-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"documentary\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Intervistë e shkurtër pune», Claire të thotë: \"Good afternoon! Thanks for applying for this position. Could you tell me about your work experience?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "dokumentar",
-        "artikull"
+        "I enjoy working in a team, and I am good at meeting deadlines.",
+        "Yes, is it possible to work from home one day a week?",
+        "Sorry, I forgot my umbrella on the train yesterday.",
+        "Thank you! I have worked part-time in customer support for two years."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"documentary\" në shqip do të thotë \"dokumentar\". Shembull: \"We watched a nature documentary.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Trego shkurt ku ke punuar ose çfarë ke studiuar.\", përgjigjja model është: \"Thank you! I have worked part-time in customer support for two years.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "podcast",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Intervistë e shkurtër pune», Claire pyet: \"Nice! What skills make you a good match for our team?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "opinion",
-        "review",
-        "podcast",
-        "article"
+        "I enjoy working in a team, and I am good at meeting deadlines.",
+        "Thank you! I have worked part-time in customer support for two years.",
+        "Yes, is it possible to work from home one day a week?",
+        "The museum on the corner closes at five on Mondays."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Përmend një pikë të fortë me 'enjoy + -ing' ose 'good at + -ing'.\" është: \"I enjoy working in a team, and I am good at meeting deadlines.\"."
+    },
+    {
+      "id": "a2-u11-opinions-media-l03d-speaking-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Intervistë e shkurtër pune», Claire thotë: \"That's great to hear. Do you have any questions for me about the schedule or salary?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Thank you! I have worked part-time in customer support for two years.",
+        "Yes, is it possible to work from home one day a week?",
+        "I enjoy working in a team, and I am good at meeting deadlines.",
+        "I usually prefer green tea instead of cold lemonade."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"Yes, is it possible to work from home one day a week?\"."
+    },
+    {
+      "id": "a2-u11-opinions-media-l03d-speaking-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Claire në «Intervistë e shkurtër pune» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Good afternoon! Thanks for applying for this position. Could you tell me about your work experience?",
+      "options": [
+        "Bukuri! Cilat aftësi ju bëjnë të përshtatshëm për ekipin tonë?",
+        "Mirëdita! Faleminderit që aplikuat për këtë pozicion. A mund të më tregoni për përvojën tuaj të punës?",
+        "Shumë mirë ta dëgjoj këtë. A keni ndonjë pyetje për mua rreth orarit ose pagës?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Claire tha: \"Good afternoon! Thanks for applying for this position. Could you tell me about your work experience?\" → \"Mirëdita! Faleminderit që aplikuat për këtë pozicion. A mund të më tregoni për përvojën tuaj të punës?\"."
+    },
+    {
+      "id": "a2-u11-opinions-media-l03d-speaking-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Intervistë e shkurtër pune» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "I have worked for...",
+      "options": [
+        "I enjoy working with people",
+        "Can we work from home?",
+        "I have worked for...",
+        "My cousin bought a yellow bicycle last winter."
       ],
       "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"podcast\" (podkast)."
-    },
-    {
-      "id": "a2-u11-opinions-media-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Transmetimi i mëngjesit fillon në shtatë.\"",
-      "tokens": [
-        "The",
-        "morning",
-        "broadcast",
-        "starts",
-        "at",
-        "seven",
-        "is",
-        "are",
-        "to"
-      ],
-      "acceptedEn": [
-        "The morning broadcast starts at seven.",
-        "The morning broadcast starts at seven"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The morning broadcast starts at seven.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u11-opinions-media-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Gazetari verifikoi çdo fakt.\"",
-      "acceptedEn": [
-        "The journalist verified every fact.",
-        "The journalist verified every fact"
-      ],
-      "hintSq": "Përdor fjalën \"journalist\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The journalist verified every fact.\"."
-    },
-    {
-      "id": "a2-u11-opinions-media-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"source\" në kontekstin e mësimit?",
-      "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull",
-        "burim"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"source\" në shqip do të thotë \"burim\". Shembull: \"Check if the news source is reliable.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"I have worked for...\"."
     },
     {
       "id": "a2-u11-opinions-media-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "fact",
+      "promptSq": "Dëgjo pyetjen e tretë të Claire në «Intervistë e shkurtër pune» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "That's great to hear. Do you have any questions for me about the schedule or salary?",
       "options": [
-        "opinion",
-        "review",
-        "article",
-        "fact"
+        "Good afternoon! Thanks for applying for this position. Could you tell me about your work experience?",
+        "Nice! What skills make you a good match for our team?",
+        "I have worked for...",
+        "That's great to hear. Do you have any questions for me about the schedule or salary?"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"fact\" (fakt)."
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"That's great to hear. Do you have any questions for me about the schedule or salary?\" (Shumë mirë ta dëgjoj këtë. A keni ndonjë pyetje për mua rreth orarit ose pagës?)."
     },
     {
       "id": "a2-u11-opinions-media-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Intervistë e shkurtër pune» (Trego shkurt ku ke punuar ose çfarë ke studiuar.):",
+      "sentenceWithBlank": "Thank you! I have ___ part-time in customer support for two years.",
+      "accepted": [
+        "worked"
+      ],
+      "options": [
+        "worked",
+        "soundtrack",
+        "sequel",
+        "article"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Thank you! I have worked part-time in customer support for two years.\"."
+    },
+    {
+      "id": "a2-u11-opinions-media-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Intervistë e shkurtër pune» (Përmend një pikë të fortë me 'enjoy + -ing' ose 'good at + -ing'.):",
+      "sentenceWithBlank": "I ___ working in a team, and I am good at meeting deadlines.",
+      "accepted": [
+        "enjoy"
+      ],
+      "options": [
+        "enjoy",
+        "character",
+        "director",
+        "actor"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I enjoy working in a team, and I am good at meeting deadlines.\"."
+    },
+    {
+      "id": "a2-u11-opinions-media-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Filmi kishte një subjekt befasues.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Intervistë e shkurtër pune» (Trego shkurt ku ke punuar ose çfarë ke studiuar.):",
       "tokens": [
-        "The",
-        "film",
-        "had",
-        "a",
-        "surprising",
-        "plot",
-        "is",
-        "are",
-        "to"
+        "did",
+        "have",
+        "I",
+        "years",
+        "on",
+        "support",
+        "customer",
+        "part-time",
+        "two",
+        "for",
+        "worked",
+        "at",
+        "in"
       ],
       "acceptedEn": [
-        "The film had a surprising plot.",
-        "The film had a surprising plot"
+        "I have worked part-time in customer support for two years.",
+        "I have worked part-time in customer support for two years"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"I have worked part-time in customer support for two years.\"."
+    },
+    {
+      "id": "a2-u11-opinions-media-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Intervistë e shkurtër pune» (Përmend një pikë të fortë me 'enjoy + -ing' ose 'good at + -ing'.):",
+      "tokens": [
+        "in",
+        "I",
+        "a",
+        "team",
+        "enjoy",
+        "working"
+      ],
+      "acceptedEn": [
+        "I enjoy working in a team"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"The film had a surprising plot.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u11-opinions-media-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kush është personazhi yt i preferuar?\"",
-      "acceptedEn": [
-        "Who is your favorite character?",
-        "Who is your favorite character"
-      ],
-      "hintSq": "Përdor fjalën \"character\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Who is your favorite character?\"."
-    },
-    {
-      "id": "a2-u11-opinions-media-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"director\" në kontekstin e mësimit?",
-      "options": [
-        "regjisor",
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"director\" në shqip do të thotë \"regjisor\". Shembull: \"The director won a festival prize.\""
-    },
-    {
-      "id": "a2-u11-opinions-media-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "actor",
-      "options": [
-        "actor",
-        "opinion",
-        "review",
-        "article"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"actor\" (aktor)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"I enjoy working in a team\"."
     },
     {
       "id": "a2-u11-opinions-media-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Shiko filma anglisht me titra anglisht.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Intervistë e shkurtër pune» (Bëj një pyetje për orarin, punën nga shtëpia ose ekipin.):",
       "tokens": [
-        "Watch",
-        "English",
-        "films",
-        "with",
-        "English",
-        "subtitles",
+        "it",
         "is",
-        "are",
-        "to"
+        "one",
+        "from",
+        "to",
+        "at",
+        "day",
+        "home",
+        "in",
+        "on",
+        "work",
+        "week",
+        "a",
+        "possible",
+        "Yes"
       ],
       "acceptedEn": [
-        "Watch English films with English subtitles.",
-        "Watch English films with English subtitles"
+        "Yes, is it possible to work from home one day a week?",
+        "Yes is it possible to work from home one day a week"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Watch English films with English subtitles.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"Yes, is it possible to work from home one day a week?\"."
     },
     {
       "id": "a2-u11-opinions-media-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Publiku duartrokiti për minuta të tëra.\"",
-      "acceptedEn": [
-        "The audience applauded for minutes.",
-        "The audience applauded for minutes"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Claire në «Intervistë e shkurtër pune» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a2-u11-opinions-media-l03d-speaking-ex12-p1",
+          "en": "Good afternoon! Thanks for applying for this position. Could you tell me about your work experience?",
+          "sq": "Trego shkurt ku ke punuar ose çfarë ke studiuar."
+        },
+        {
+          "id": "a2-u11-opinions-media-l03d-speaking-ex12-p2",
+          "en": "Nice! What skills make you a good match for our team?",
+          "sq": "Përmend një pikë të fortë me 'enjoy + -ing' ose 'good at + -ing'."
+        },
+        {
+          "id": "a2-u11-opinions-media-l03d-speaking-ex12-p3",
+          "en": "That's great to hear. Do you have any questions for me about the schedule or salary?",
+          "sq": "Bëj një pyetje për orarin, punën nga shtëpia ose ekipin."
+        }
       ],
-      "hintSq": "Përdor fjalën \"audience\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The audience applauded for minutes.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Intervistë e shkurtër pune»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Intervistë e shkurtër pune",
+      "en": "I have worked for...  •  I enjoy working with people  •  Can we work from home?  •  Looking forward to hearing from you",
+      "noteSq": "Po prezanton përvojën dhe pikat e forta para një menaxhereje pune. Objektivat: Trego përvojën tënde të mëparshme me 'have worked / worked'; Përdor 'good at + -ing' ose 'enjoy + -ing'; Pyet me mirësjellje për orarin ose punën nga shtëpia."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Claire (Menaxherja HR)",
+      "items": [
+        {
+          "en": "Claire: \"Good afternoon! Thanks for applying for this position. Could you tell me about your work experience?\"  →  Ti: \"Thank you! I have worked part-time in customer support for two years.\"",
+          "sq": "Mirëdita! Faleminderit që aplikuat për këtë pozicion. A mund të më tregoni për përvojën tuaj të punës? (Objektivi: Trego shkurt ku ke punuar ose çfarë ke studiuar.)"
+        },
+        {
+          "en": "Claire: \"Nice! What skills make you a good match for our team?\"  →  Ti: \"I enjoy working in a team, and I am good at meeting deadlines.\"",
+          "sq": "Bukuri! Cilat aftësi ju bëjnë të përshtatshëm për ekipin tonë? (Objektivi: Përmend një pikë të fortë me 'enjoy + -ing' ose 'good at + -ing'.)"
+        },
+        {
+          "en": "Claire: \"That's great to hear. Do you have any questions for me about the schedule or salary?\"  →  Ti: \"Yes, is it possible to work from home one day a week?\"",
+          "sq": "Shumë mirë ta dëgjoj këtë. A keni ndonjë pyetje për mua rreth orarit ose pagës? (Objektivi: Bëj një pyetje për orarin, punën nga shtëpia ose ekipin.)"
+        },
+        {
+          "en": "Claire: \"Yes, once a week is included after the first month. We'll reply by Friday!\"  →  Ti: \"That sounds great, thank you! I look forward to hearing from you.\"",
+          "sq": "Po, një herë në javë përfshihet pas muajit të parë. Do t'ju përgjigjemi deri të premten! (Objektivi: Falëndero dhe thuaj se pret me kënaqësi përgjigjen.)"
+        }
+      ]
     }
   ]
 }

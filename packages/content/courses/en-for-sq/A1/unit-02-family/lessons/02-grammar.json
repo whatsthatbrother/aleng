@@ -121,12 +121,12 @@
       "kind": "multiple_choice",
       "promptSq": "Si thua saktë 'Jam 25 vjeç' në anglisht?",
       "options": [
+        "I am 25 years old.",
         "I have 25 years.",
         "Am 25 years.",
-        "I am 25 years old.",
         "I has 25."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "Mosha thuhet me 'I am 25' ose 'I am 25 years old', jo me 'have'.",
       "errorTags": [
         "ALB_SUBJECT_DROP"
@@ -215,11 +215,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "The sister of Arben.",
+        "Arben's sister.",
         "Arben sister's.",
-        "Sister's Arben.",
-        "Arben's sister."
+        "Sister's Arben."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "Për njerëzit përdorim 's (Arben's sister), jo 'of'. Forma e saktë: \"Arben's sister.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
@@ -253,15 +253,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"son\" në kontekstin e mësimit?",
       "options": [
+        "fëmijë",
+        "i afërm",
         "bir / djalë",
-        "bijë / vajzë",
-        "bashkëshort / burrë",
-        "bashkëshorte / grua"
+        "i gjatë"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"son\" në shqip do të thotë \"bir / djalë\". Shembull: \"Their son is seven years old.\""
     },
     {
@@ -270,12 +268,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "daughter",
       "options": [
-        "son",
         "daughter",
-        "husband",
-        "wife"
+        "son",
+        "uncle",
+        "child"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -314,8 +312,7 @@
       ],
       "hintSq": "Përdor fjalën \"wife\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"His wife is a doctor.\"."
     },
@@ -324,15 +321,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"grandmother\" në kontekstin e mësimit?",
       "options": [
-        "bir / djalë",
-        "gjyshe",
-        "bijë / vajzë",
-        "bashkëshort / burrë"
+        "beqar",
+        "ndaj",
+        "festoj",
+        "gjyshe"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"grandmother\" në shqip do të thotë \"gjyshe\". Shembull: \"My grandmother bakes fresh bread.\""
     }
   ]

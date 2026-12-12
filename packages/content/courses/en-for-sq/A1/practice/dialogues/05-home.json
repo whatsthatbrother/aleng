@@ -1,85 +1,97 @@
 {
   "id": "a1-dial-05-home",
   "cefr": "A1",
-  "titleEn": "Shtëpia dhe dhomat — Conversation",
-  "titleSq": "Dialog: Shtëpia dhe dhomat",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Shtëpia dhe dhomat\".",
+  "titleEn": "Showing a New Apartment",
+  "titleSq": "Duke treguar apartamentin e ri",
+  "settingSq": "Genti sapo ka marrë me qira një apartament të ri dhe ia tregon dhomat shokut të tij Jonit.",
   "estMinutes": 3,
   "xp": 20,
   "speakers": [
     {
       "id": "a",
-      "name": "Arben",
-      "roleSq": "Folësi A"
+      "name": "Gent",
+      "roleSq": "Qiramarrësi"
     },
     {
       "id": "b",
-      "name": "Elena",
-      "roleSq": "Folësi B"
+      "name": "Jon",
+      "roleSq": "Miku vizitor"
     }
   ],
   "transcript": [
     {
       "id": "a1-dial-05-home-t1",
       "speakerId": "a",
-      "textEn": "Hi Elena! This room is bright and clean.",
-      "translationSq": "Përshëndetje Elena! Kjo dhomë është e ndritshme dhe e pastër."
+      "textEn": "Come in, Jon! Let me show you around my new apartment.",
+      "translationSq": "Hyr brenda, Jon! Më lejo të të tregoj apartamentin tim të ri."
     },
     {
       "id": "a1-dial-05-home-t2",
       "speakerId": "b",
-      "textEn": "That sounds great. We cook dinner in the kitchen.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Gatuajmë darkën në kuzhinë."
+      "textEn": "Wow, the living room is so bright! I love the big window and the balcony.",
+      "translationSq": "Uau, dhoma e ndenjes është kaq e ndriçuar! Më pëlqen shumë dritarja e madhe dhe ballkoni."
     },
     {
       "id": "a1-dial-05-home-t3",
       "speakerId": "a",
-      "textEn": "My bedroom has a small balcony.",
-      "translationSq": "Dhoma ime e gjumit ka një ballkon të vogël."
+      "textEn": "Thanks! The kitchen is right next to the hallway. There is a new table and four chairs.",
+      "translationSq": "Faleminderit! Kuzhina është mu pranë korridorit. Ka një tavolinë të re dhe katër karrige."
     },
     {
       "id": "a1-dial-05-home-t4",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "Is the bedroom quiet at night? This street looks quite busy.",
+      "translationSq": "A është e qetë dhoma e gjumit natën? Kjo rrugë duket goxha e zhurmshme."
+    },
+    {
+      "id": "a1-dial-05-home-t5",
+      "speakerId": "a",
+      "textEn": "Yes, the bedroom faces the back garden, so you cannot hear the traffic at all.",
+      "translationSq": "Po, dhoma e gjumit sheh nga kopshti i pasmë, kështu që nuk dëgjohet fare trafiku."
+    },
+    {
+      "id": "a1-dial-05-home-t6",
+      "speakerId": "b",
+      "textEn": "That is wonderful! Where did you put the extra key in case you lock the door?",
+      "translationSq": "Kjo është fantastike! Ku e vure çelësin rezervë në rast se mbyll derën?"
     }
   ],
   "quiz": [
     {
       "id": "a1-dial-05-home-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Çfarë i bën përshtypje Jonit në dhomën e ndenjes?",
       "options": [
-        "room",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Televizori i madh",
+        "Ndriçimi, dritarja e madhe dhe ballkoni",
+        "Ngjyra e kuqe e mureve",
+        "Oxhaqet e vjetra"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"room\" (dhomë)."
+      "correctIndex": 1,
+      "explanationSq": "Joni thotë: \"the living room is so bright! I love the big window and the balcony.\""
     },
     {
       "id": "a1-dial-05-home-q2",
-      "promptSq": "Çfarë do të thotë \"kitchen\"?",
+      "promptSq": "Sa karrige ka në kuzhinën e Gentit?",
       "options": [
-        "udhëtim detar",
-        "kuzhinë",
-        "kështjellë",
-        "akullore"
+        "Dy karrige",
+        "Tre karrige",
+        "Katër karrige",
+        "Gjashtë karrige"
       ],
-      "correctIndex": 1,
-      "explanationSq": "\"kitchen\" do të thotë \"kuzhinë\"."
+      "correctIndex": 2,
+      "explanationSq": "Genti thotë: \"There is a new table and four chairs.\""
     },
     {
       "id": "a1-dial-05-home-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Pse është e qetë dhoma e gjumit natën?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "Sepse banon në katin e dhjetë",
+        "Sepse sheh nga kopshti i pasmë",
+        "Sepse rruga mbyllet në mbrëmje",
+        "Sepse dritaret janë të vogla"
       ],
       "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "explanationSq": "Genti shpjegon: \"the bedroom faces the back garden, so you cannot hear the traffic at all.\""
     }
   ]
 }

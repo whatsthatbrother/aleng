@@ -132,7 +132,6 @@
       ],
       "correctIndex": 2,
       "errorTags": [
-        "ALB_FALSE_FRIEND",
         "ALB_ADJ_POSITION"
       ],
       "explanationSq": "'Agree' është folje (pa 'am'), dhe 'interested in' përdoret për njerëz."
@@ -229,9 +228,7 @@
       ],
       "correctIndex": 3,
       "explanationSq": "'Agree' është folje, jo mbiemër! Mos vendos kurrë 'am' para 'agree' ose 'disagree'. Forma e saktë: \"I agree with you.\".",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u11-l02-grammar-ex07",
@@ -263,18 +260,16 @@
     {
       "id": "a2-u11-l02-grammar-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"opinion\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Read Sunday's editorial on city parks.\", çfarë do të thotë \"editorial\"?",
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull",
-        "titull lajmi"
+        "artikull kryeredaktorial",
+        "argumentoj",
+        "bind",
+        "verifikoj"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"opinion\" në shqip do të thotë \"opinion / mendim\". Shembull: \"In my opinion, the book is better.\""
+      "errorTags": [],
+      "explanationSq": "\"editorial\" në shqip do të thotë \"artikull kryeredaktorial\" («Lexo kryeredaktorialin e së dielës për parqet.»)."
     },
     {
       "id": "a2-u11-l02-grammar-ex09",
@@ -282,12 +277,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "review",
       "options": [
-        "opinion",
-        "review",
-        "article",
-        "headline"
+        "fact",
+        "plot",
+        "director",
+        "review"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -327,8 +322,7 @@
       ],
       "hintSq": "Përdor fjalën \"headline\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Don't judge an article by its headline.\"."
     },
@@ -337,15 +331,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"documentary\" në kontekstin e mësimit?",
       "options": [
-        "opinion / mendim",
+        "i njëanshëm",
         "dokumentar",
-        "recension / vlerësim",
-        "artikull"
+        "personalisht",
+        "vlerësim / recension"
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"documentary\" në shqip do të thotë \"dokumentar\". Shembull: \"We watched a nature documentary.\""
     }
   ]

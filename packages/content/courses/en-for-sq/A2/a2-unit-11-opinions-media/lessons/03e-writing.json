@@ -11,218 +11,233 @@
     {
       "id": "a2-u11-opinions-media-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"source\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Prezantim profesional për intervistë pune» (prezantim), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "opinion / mendim",
-        "burim",
-        "recension / vlerësim",
-        "artikull"
+        "Sincerely yours, signed at the beginning,",
+        "Please find attached invoice number four.",
+        "Hello, my name is Dritan.",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"source\" në shqip do të thotë \"burim\". Shembull: \"Check if the news source is reliable.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë prezantim është: \"Hello, my name is Dritan.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "fact",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Prezantim profesional për intervistë pune»: \"I have worked in customer service for two years, ___ I have good experience with clients.\"",
       "options": [
-        "opinion",
-        "fact",
-        "review",
-        "article"
+        "because",
+        "but",
+        "and",
+        "so"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"fact\" (fakt)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"so\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a2-u11-opinions-media-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Filmi kishte një subjekt befasues.\"",
-      "tokens": [
-        "The",
-        "film",
-        "had",
-        "a",
-        "surprising",
-        "plot",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Prezantim profesional për intervistë pune» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "I have worked in customer service for two years, so I have good experience with clients.",
+        "I has worked in customer service for two years, so I have good experience with clients.",
+        "have worked in customer service for two years, so I have good experience with clients.",
+        "I have worked on customer service for two years, so I have good experience with clients."
       ],
-      "acceptedEn": [
-        "The film had a surprising plot.",
-        "The film had a surprising plot"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The film had a surprising plot.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"I have worked in customer service for two years, so I have good experience with clients.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a2-u11-opinions-media-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kush është personazhi yt i preferuar?\"",
-      "acceptedEn": [
-        "Who is your favorite character?",
-        "Who is your favorite character"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Prezantim profesional për intervistë pune»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "My goal this year is to improve my English skills and achieve great results in your company.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"character\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Who is your favorite character?\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"My goal this year is to improve my English skills and achieve great results in your company.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"director\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Prezantim profesional për intervistë pune» — experience (përvojë):",
+      "sentenceWithBlank": "I have worked in customer service for two years, so I have good ___ with clients.",
+      "accepted": [
+        "experience"
+      ],
       "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "regjisor",
-        "artikull"
+        "experience",
+        "columnist",
+        "soundtrack",
+        "sequel"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"director\" në shqip do të thotë \"regjisor\". Shembull: \"The director won a festival prize.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"experience\": \"I have worked in customer service for two years, so I have good experience with clients.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "actor",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Prezantim profesional për intervistë pune» — have (kam):",
+      "sentenceWithBlank": "I ___ worked in customer service for two years, so I have good experience with clients.",
+      "accepted": [
+        "have"
+      ],
       "options": [
-        "opinion",
-        "review",
-        "actor",
-        "article"
+        "have",
+        "source",
+        "fact",
+        "plot"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"actor\" (aktor)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"have\": \"I have worked in customer service for two years, so I have good experience with clients.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Shiko filma anglisht me titra anglisht.\"",
-      "tokens": [
-        "Watch",
-        "English",
-        "films",
-        "with",
-        "English",
-        "subtitles",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Prezantim profesional për intervistë pune» — work (punoj / punë):",
+      "sentenceWithBlank": "I have ___ in customer service for two years, so I have good experience with clients.",
+      "accepted": [
+        "worked",
+        "work"
       ],
-      "acceptedEn": [
-        "Watch English films with English subtitles.",
-        "Watch English films with English subtitles"
+      "options": [
+        "worked",
+        "debate",
+        "trend",
+        "summary"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Watch English films with English subtitles.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"worked\": \"I have worked in customer service for two years, so I have good experience with clients.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Publiku duartrokiti për minuta të tëra.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Prezantim profesional për intervistë pune»: \"Përshëndetje, unë quhem Dritan.\"",
+      "tokens": [
+        "the",
+        "is",
+        "to",
+        "a",
+        "Hello",
+        "name",
+        "my",
+        "Dritan"
+      ],
       "acceptedEn": [
-        "The audience applauded for minutes.",
-        "The audience applauded for minutes"
+        "Hello, my name is Dritan.",
+        "Hello my name is Dritan"
       ],
-      "hintSq": "Përdor fjalën \"audience\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The audience applauded for minutes.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"Hello, my name is Dritan.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"comment\" në kontekstin e mësimit?",
-      "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull",
-        "koment"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"comment\" në shqip do të thotë \"koment\". Shembull: \"Leave a constructive comment.\""
-    },
-    {
-      "id": "a2-u11-opinions-media-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "debate",
-      "options": [
-        "opinion",
-        "review",
-        "article",
-        "debate"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"debate\" (debat)."
-    },
-    {
-      "id": "a2-u11-opinions-media-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Videot e shkurtra janë trend global.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Prezantim profesional për intervistë pune»: \"Kam punuar në shërbim klienti për dy vjet\"",
       "tokens": [
-        "Short",
-        "videos",
-        "are",
-        "a",
-        "global",
-        "trend",
-        "is",
-        "to",
-        "the"
+        "customer",
+        "have",
+        "I",
+        "for",
+        "worked",
+        "service",
+        "in",
+        "two",
+        "years"
       ],
       "acceptedEn": [
-        "Short videos are a global trend.",
-        "Short videos are a global trend"
+        "I have worked in customer service for two years"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Short videos are a global trend.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"I have worked in customer service for two years\"."
+    },
+    {
+      "id": "a2-u11-opinions-media-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Prezantim profesional për intervistë pune»: \"Synimi im këtë vit është të përmirësoj anglishten dhe të arrij rezultate të shkëlqyera në kompaninë tuaj.\"",
+      "tokens": [
+        "company",
+        "English",
+        "goal",
+        "results",
+        "my",
+        "in",
+        "the",
+        "was",
+        "is",
+        "achieve",
+        "skills",
+        "your",
+        "year",
+        "this",
+        "My",
+        "improve",
+        "great",
+        "and",
+        "to",
+        "are"
+      ],
+      "acceptedEn": [
+        "My goal this year is to improve my English skills and achieve great results in your company.",
+        "My goal this year is to improve my English skills and achieve great results in your company"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"My goal this year is to improve my English skills and achieve great results in your company.\"."
+    },
+    {
+      "id": "a2-u11-opinions-media-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Prezantim profesional për intervistë pune» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Hello, my name is Dritan.",
+      "options": [
+        "Hello, my name is Dritan.",
+        "I have worked in customer service for two years, so I have good experience with clients.",
+        "My goal this year is to improve my English skills and achieve great results in your company.",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Hello, my name is Dritan.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Shkruaj një përmbledhje tre-rreshtore.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Prezantim profesional për intervistë pune»: \"Përshëndetje, unë quhem Dritan.\"",
       "acceptedEn": [
-        "Write a three-line summary.",
-        "Write a three-line summary"
+        "Hello, my name is Dritan.",
+        "Hello my name is Dritan",
+        "Hello, my name is Dritan"
       ],
-      "hintSq": "Përdor fjalën \"summary\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Write a three-line summary.\"."
+      "hintSq": "Përdor fjalorin e detyrës («experience», «have»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"Hello, my name is Dritan.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Prezantim profesional për intervistë pune",
+      "en": "Fjalët kyçe: experience  •  have  •  work  •  improve (min. 45 fjalë)",
+      "noteSq": "Shkruaj një prezantim të shkurtër (të paktën 45 fjalë) për një intervistë pune: trego përvojën tënde, çfarë aftësish ke dhe si dëshiron të përmirësohesh. Kontrollo: Emri yt dhe fusha ku ke punuar ose studiuar; Një përvojë me Present Perfect ose Past Simple ('I have worked...'); Çfarë synon të përmirësosh dhe si i menaxhon detyrat."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hello, my name is Dritan. I have worked in customer service for two years, so I have good experience with clients. I enjoy working in a friendly team and I always meet deadlines. My goal this year is to improve my English skills and achieve great results in your company.",
+          "sq": "Përshëndetje, unë quhem Dritan. Kam punuar në shërbim klienti për dy vjet, kështu që kam përvojë të mirë me klientët. Më pëlqen të punoj në një ekip miqësor dhe i respektoj gjithmonë afatet. Synimi im këtë vit është të përmirësoj anglishten dhe të arrij rezultate të shkëlqyera në kompaninë tuaj."
+        }
+      ]
     }
   ]
 }

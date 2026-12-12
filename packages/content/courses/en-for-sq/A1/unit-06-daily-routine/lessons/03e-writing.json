@@ -11,218 +11,228 @@
     {
       "id": "a1-u06-daily-routine-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"arrive\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Një ditë e zakonshme e imja» (mesazh), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "zgjohem",
-        "mbërrij",
-        "ngrihem nga shtrati",
-        "dush"
+        "On weekdays I wake up at seven o'clock and take a quick shower.",
+        "Sincerely yours, signed at the beginning,",
+        "Please find attached invoice number four.",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"arrive\" në shqip do të thotë \"mbërrij\". Shembull: \"We arrive at the office at nine.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë mesazh është: \"On weekdays I wake up at seven o'clock and take a quick shower.\"."
     },
     {
       "id": "a1-u06-daily-routine-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "check",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Një ditë e zakonshme e imja»: \"On weekdays I wake up at seven o'clock ___ take a quick shower.\"",
       "options": [
-        "check",
-        "wake up",
-        "get up",
-        "shower"
+        "because",
+        "and",
+        "but",
+        "so"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"check\" (kontrolloj)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a1-u06-daily-routine-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo shkruan shënime në fletore.\"",
-      "tokens": [
-        "She",
-        "writes",
-        "notes",
-        "in",
-        "her",
-        "notebook",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Një ditë e zakonshme e imja» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "Then I get dressed and walk to bus stop.",
+        "Then get I dressed and walk to the bus stop.",
+        "Then I get dressed and walk to the bus stop.",
+        "Then I get dressed and walk to the bus stop ?"
       ],
-      "acceptedEn": [
-        "She writes notes in her notebook.",
-        "She writes notes in her notebook"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"She writes notes in her notebook.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"Then I get dressed and walk to the bus stop.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a1-u06-daily-routine-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Lexoj lajmet duke pirë kafe.\"",
-      "acceptedEn": [
-        "I read the news over coffee.",
-        "I read the news over coffee"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Një ditë e zakonshme e imja»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about.",
+        "I come home at six, cook dinner, and go to sleep at eleven."
       ],
-      "hintSq": "Përdor fjalën \"read\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I read the news over coffee.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"I come home at six, cook dinner, and go to sleep at eleven.\"."
     },
     {
       "id": "a1-u06-daily-routine-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"break\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Një ditë e zakonshme e imja» — Përdor \"wake up\" (zgjohem):",
+      "sentenceWithBlank": "On weekdays I ___ at seven o'clock and take a quick shower.",
+      "accepted": [
+        "wake up"
+      ],
       "options": [
-        "zgjohem",
-        "ngrihem nga shtrati",
-        "pushim i shkurtër",
-        "dush"
+        "wake up",
+        "get up",
+        "shower",
+        "brush"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"break\" në shqip do të thotë \"pushim i shkurtër\". Shembull: \"Let's take a ten-minute break.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"wake up\": \"On weekdays I wake up at seven o'clock and take a quick shower.\"."
     },
     {
       "id": "a1-u06-daily-routine-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "exercise",
-      "options": [
-        "wake up",
-        "exercise",
-        "get up",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Një ditë e zakonshme e imja» — Përdor \"shower\" (dush):",
+      "sentenceWithBlank": "On weekdays I wake up at seven o'clock and take a quick ___.",
+      "accepted": [
         "shower"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
+      "options": [
+        "shower",
+        "write",
+        "read",
+        "break"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"exercise\" (ushtrohem / bëj sport)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"shower\": \"On weekdays I wake up at seven o'clock and take a quick shower.\"."
     },
     {
       "id": "a1-u06-daily-routine-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Pushoj për gjysmë ore.\"",
-      "tokens": [
-        "I",
-        "rest",
-        "for",
-        "half",
-        "an",
-        "hour",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Një ditë e zakonshme e imja» — Përdor \"sleep\" (fle):",
+      "sentenceWithBlank": "I come home at six, cook dinner, and go to ___ at eleven.",
+      "accepted": [
+        "sleep"
       ],
-      "acceptedEn": [
-        "I rest for half an hour.",
-        "I rest for half an hour"
+      "options": [
+        "sleep",
+        "set off",
+        "nap",
+        "habit"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I rest for half an hour.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"sleep\": \"I come home at six, cook dinner, and go to sleep at eleven.\"."
     },
     {
       "id": "a1-u06-daily-routine-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Bëjmë pazar të premteve.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Një ditë e zakonshme e imja»: \"Në ditët e javës zgjohem në orën shtatë dhe bëj një dush të shpejtë.\"",
+      "tokens": [
+        "On",
+        "I",
+        "and",
+        "take",
+        "were",
+        "wake",
+        "seven",
+        "in",
+        "up",
+        "a",
+        "at",
+        "shower",
+        "do",
+        "quick",
+        "weekdays",
+        "o'clock"
+      ],
       "acceptedEn": [
-        "We shop for groceries on Friday.",
-        "We shop for groceries on Friday"
+        "On weekdays I wake up at seven o'clock and take a quick shower.",
+        "On weekdays I wake up at seven o'clock and take a quick shower"
       ],
-      "hintSq": "Përdor fjalën \"shop\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We shop for groceries on Friday.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"On weekdays I wake up at seven o'clock and take a quick shower.\"."
     },
     {
       "id": "a1-u06-daily-routine-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"prepare\" në kontekstin e mësimit?",
-      "options": [
-        "zgjohem",
-        "ngrihem nga shtrati",
-        "dush",
-        "përgatis"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"prepare\" në shqip do të thotë \"përgatis\". Shembull: \"He prepares lunch for tomorrow.\""
-    },
-    {
-      "id": "a1-u06-daily-routine-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "clean",
-      "options": [
-        "wake up",
-        "get up",
-        "clean",
-        "shower"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"clean\" (pastroj)."
-    },
-    {
-      "id": "a1-u06-daily-routine-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Çlodhem me një libër të mirë.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Një ditë e zakonshme e imja»: \"Pastaj vishem dhe eci deri te stacioni i autobusit.\"",
       "tokens": [
+        "Then",
+        "get",
+        "and",
+        "the",
+        "stop",
+        "to",
+        "bus",
         "I",
-        "relax",
-        "with",
-        "a",
-        "good",
-        "book",
-        "is",
-        "are",
-        "to"
+        "dressed",
+        "walk"
       ],
       "acceptedEn": [
-        "I relax with a good book.",
-        "I relax with a good book"
+        "Then I get dressed and walk to the bus stop.",
+        "Then I get dressed and walk to the bus stop"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"I relax with a good book.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"Then I get dressed and walk to the bus stop.\"."
+    },
+    {
+      "id": "a1-u06-daily-routine-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Një ditë e zakonshme e imja»: \"Kthehem në shtëpi në orën gjashtë\"",
+      "tokens": [
+        "in",
+        "home",
+        "on",
+        "at",
+        "I",
+        "come",
+        "six",
+        "were"
+      ],
+      "acceptedEn": [
+        "I come home at six"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"I come home at six\"."
+    },
+    {
+      "id": "a1-u06-daily-routine-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Një ditë e zakonshme e imja» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "On weekdays I wake up at seven o'clock and take a quick shower.",
+      "options": [
+        "On weekdays I wake up at seven o'clock and take a quick shower.",
+        "Then I get dressed and walk to the bus stop.",
+        "I come home at six, cook dinner, and go to sleep at eleven.",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"On weekdays I wake up at seven o'clock and take a quick shower.\"."
     },
     {
       "id": "a1-u06-daily-routine-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Të rriturit duhet të flenë tetë orë.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Një ditë e zakonshme e imja»: \"Në ditët e javës zgjohem në orën shtatë dhe bëj një dush të shpejtë.\"",
       "acceptedEn": [
-        "Adults should sleep eight hours.",
-        "Adults should sleep eight hours"
+        "On weekdays I wake up at seven o'clock and take a quick shower.",
+        "On weekdays I wake up at seven o'clock and take a quick shower"
       ],
-      "hintSq": "Përdor fjalën \"sleep\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Adults should sleep eight hours.\"."
+      "hintSq": "Përdor fjalorin e detyrës («wake up», «shower»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"On weekdays I wake up at seven o'clock and take a quick shower.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Një ditë e zakonshme e imja",
+      "en": "Fjalët kyçe: wake up  •  shower  •  sleep (min. 25 fjalë)",
+      "noteSq": "Shkruaj një paragraf (të paktën 25 fjalë) për rutinën tënde nga mëngjesi deri në darkë në një ditë pune. Kontrollo: Përdore Present Simple me ndajfolje shpeshtësie (always, usually); Rendite veprimet në rend kronologjik (First, then, after that); Kontrollove pikësimin dhe shkronjat e mëdha."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "On weekdays I wake up at seven o'clock and take a quick shower. Then I get dressed and walk to the bus stop. I come home at six, cook dinner, and go to sleep at eleven.",
+          "sq": "Në ditët e javës zgjohem në orën shtatë dhe bëj një dush të shpejtë. Pastaj vishem dhe eci deri te stacioni i autobusit. Kthehem në shtëpi në orën gjashtë, gatuaj darkën dhe bie të fle në njëmbëdhjetë."
+        }
+      ]
     }
   ]
 }

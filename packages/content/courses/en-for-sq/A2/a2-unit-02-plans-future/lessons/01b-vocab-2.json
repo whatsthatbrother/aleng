@@ -209,16 +209,16 @@
     },
     {
       "id": "v-a2-u02-plans-future-probably",
-      "lemma": "probably",
-      "pos": "adverb",
-      "ipaUs": "/probably/",
-      "ipaUk": "/probably/",
+      "lemma": "allocate",
+      "pos": "verb",
+      "ipaUs": "/allocate/",
+      "ipaUk": "/allocate/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "me gjasë / ndoshta",
-          "exampleEn": "It will probably rain later.",
-          "exampleSq": "Me gjasë do të bjerë shi më vonë.",
+          "meaningSq": "caktoj / ndaj (kohë/buxhet)",
+          "exampleEn": "Allocate twenty minutes each evening.",
+          "exampleSq": "Cakto njëzet minuta çdo mbrëmje.",
           "collocations": []
         }
       ]
@@ -385,16 +385,16 @@
     },
     {
       "id": "v-a2-u02-plans-future-ticket",
-      "lemma": "ticket",
-      "pos": "noun",
-      "ipaUs": "/ticket/",
-      "ipaUk": "/ticket/",
+      "lemma": "commit",
+      "pos": "verb",
+      "ipaUs": "/commit/",
+      "ipaUk": "/commit/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "biletë",
-          "exampleEn": "I'll book the tickets tonight.",
-          "exampleSq": "Do t'i rezervoj biletat sonte.",
+          "meaningSq": "angazhohem",
+          "exampleEn": "Commit to one small habit first.",
+          "exampleSq": "Angazhohu fillimisht te një zakon i vogël.",
           "collocations": []
         }
       ]
@@ -465,16 +465,16 @@
     },
     {
       "id": "v-a2-u02-plans-future-decide",
-      "lemma": "decide",
+      "lemma": "anticipate",
       "pos": "verb",
-      "ipaUs": "/decide/",
-      "ipaUk": "/decide/",
+      "ipaUs": "/anticipate/",
+      "ipaUk": "/anticipate/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "vendos",
-          "exampleEn": "Have you decided where to go?",
-          "exampleSq": "A ke vendosur ku të shkosh?",
+          "meaningSq": "parashikoj / pres",
+          "exampleEn": "We anticipate sunny weather on Sunday.",
+          "exampleSq": "Parashikojmë mot me diell të dielën.",
           "collocations": []
         }
       ]
@@ -497,16 +497,16 @@
     },
     {
       "id": "v-a2-u02-plans-future-join",
-      "lemma": "join",
-      "pos": "verb",
-      "ipaUs": "/join/",
-      "ipaUk": "/join/",
+      "lemma": "tentative",
+      "pos": "adjective",
+      "ipaUs": "/tentative/",
+      "ipaUk": "/tentative/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "bashkohem",
-          "exampleEn": "Will you join us for coffee?",
-          "exampleSq": "A do të bashkohesh me ne për kafe?",
+          "meaningSq": "paraprak / i përkohshëm",
+          "exampleEn": "Let's set a tentative date for May.",
+          "exampleSq": "Le të vendosim një datë paraprake në maj.",
           "collocations": []
         }
       ]
@@ -534,15 +534,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"achieve\" në kontekstin e mësimit?",
       "options": [
-        "plan",
-        "synim / qëllim",
-        "objektiv",
-        "arrij (qëllimin)"
+        "caktoj / ndaj (kohë/buxhet)",
+        "arrij (qëllimin)",
+        "patjetër / me siguri",
+        "i ardhshëm / që po vjen"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"achieve\" në shqip do të thotë \"arrij (qëllimin)\". Shembull: \"You can achieve fluency step by step.\""
     },
     {
@@ -551,12 +549,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "save up",
       "options": [
-        "save up",
-        "plan",
-        "intention",
-        "goal"
+        "arrangement",
+        "confirm",
+        "next month",
+        "save up"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -596,7 +594,6 @@
       ],
       "hintSq": "Përdor fjalën \"next month\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"We are launching next month.\"."
@@ -606,15 +603,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"in two weeks\" në kontekstin e mësimit?",
       "options": [
+        "buxhet",
+        "hap",
         "pas dy javësh",
-        "plan",
-        "synim / qëllim",
-        "objektiv"
+        "parashikoj / pres"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"in two weeks\" në shqip do të thotë \"pas dy javësh\". Shembull: \"The exam is in two weeks.\""
     },
     {
@@ -623,12 +618,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "eventually",
       "options": [
-        "plan",
         "eventually",
-        "intention",
-        "goal"
+        "ambitious",
+        "determined",
+        "itinerary"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -667,7 +662,6 @@
       ],
       "hintSq": "Përdor fjalën \"definitely\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
         "ALB_SUBJECT_DROP"
       ],
       "explanationSq": "Në anglisht thuhet: \"I will definitely call you back.\"."
@@ -677,15 +671,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"possibly\" në kontekstin e mësimit?",
       "options": [
-        "plan",
-        "ndoshta / mundësisht",
-        "synim / qëllim",
-        "objektiv"
+        "planifikoj / plan",
+        "përparësi",
+        "parashikim",
+        "ndoshta / mundësisht"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"possibly\" në shqip do të thotë \"ndoshta / mundësisht\". Shembull: \"Could we possibly meet at four?\""
     },
     {
@@ -694,12 +686,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "likely",
       "options": [
-        "plan",
-        "intention",
+        "someday",
         "likely",
-        "goal"
+        "intention",
+        "prediction"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -738,8 +730,7 @@
       ],
       "hintSq": "Përdor fjalën \"ambitious\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"That is an ambitious goal.\"."
     }

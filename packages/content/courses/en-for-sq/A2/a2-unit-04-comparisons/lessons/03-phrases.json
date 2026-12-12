@@ -55,11 +55,11 @@
       "promptSq": "Cila parafjalë përdoret gjithmonë pas 'depends'?",
       "options": [
         "depends from",
-        "depends on",
         "depends to",
-        "depends at"
+        "depends at",
+        "depends on"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_PREPOSITION"
       ],
@@ -100,12 +100,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
       "audioTextEn": "The sooner we finish, the better.",
       "options": [
+        "Sa më shpejt ta mbarojmë, aq më mirë.",
         "Varet nga moti.",
         "Është shumë vonë tani.",
-        "Jam përgjegjës / në krye të projektit.",
-        "Sa më shpejt ta mbarojmë, aq më mirë."
+        "Jam përgjegjës / në krye të projektit."
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "errorTags": [],
       "explanationSq": "'The sooner..., the better' = Sa më shpejt, aq më mirë."
     },
@@ -152,16 +152,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "It depends on the price.",
       "options": [
+        "contrast",
         "Varet nga çmimi.",
-        "ndonjëherë (në pyetje)",
-        "Varet nga moti.",
-        "reply me"
+        "comparison",
+        "better"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "\"It depends on the price.\" do të thotë \"Varet nga çmimi.\". Pas 'depend' përdoret gjithmonë parafjala 'on' (jo 'from').",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u04-l03-phrases-ex07",
@@ -189,15 +187,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"worse\" në kontekstin e mësimit?",
       "options": [
-        "krahasim",
-        "zgjedhje",
         "më i keq",
-        "opsion / mundësi"
+        "në vend të",
+        "cilësi",
+        "raport (çmim-cilësi)"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"worse\" në shqip do të thotë \"më i keq\". Shembull: \"Traffic is worse during rain.\""
     },
     {
@@ -206,12 +202,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "worst",
       "options": [
-        "comparison",
+        "ratio",
+        "best",
         "worst",
-        "choice",
-        "option"
+        "more affordable"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -251,10 +247,7 @@
         "Cooking at home is cheaper"
       ],
       "hintSq": "Përdor fjalën \"cheaper\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Cooking at home is cheaper.\"."
     },
     {
@@ -262,15 +255,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"faster\" në kontekstin e mësimit?",
       "options": [
-        "krahasim",
-        "zgjedhje",
-        "opsion / mundësi",
-        "më i shpejtë"
+        "rehati",
+        "më i shpejtë",
+        "komoditet / lehtësi",
+        "më i mirë"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"faster\" në shqip do të thotë \"më i shpejtë\". Shembull: \"The metro is faster than a taxi.\""
     }
   ]

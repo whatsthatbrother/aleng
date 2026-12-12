@@ -1,85 +1,97 @@
 {
   "id": "a1-dial-02-family",
   "cefr": "A1",
-  "titleEn": "Familja dhe njerëzit — Conversation",
-  "titleSq": "Dialog: Familja dhe njerëzit",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Familja dhe njerëzit\".",
+  "titleEn": "Looking at a Family Photo",
+  "titleSq": "Duke parë një foto familjare",
+  "settingSq": "Lira i tregon shoqes së saj Sarës një fotografi të familjes në telefon.",
   "estMinutes": 3,
   "xp": 20,
   "speakers": [
     {
       "id": "a",
-      "name": "Arben",
-      "roleSq": "Folësi A"
+      "name": "Lira",
+      "roleSq": "Shoqja"
     },
     {
       "id": "b",
-      "name": "Elena",
-      "roleSq": "Folësi B"
+      "name": "Sara",
+      "roleSq": "Mikja nga Londra"
     }
   ],
   "transcript": [
     {
       "id": "a1-dial-02-family-t1",
-      "speakerId": "a",
-      "textEn": "Hi Elena! Their son is seven years old.",
-      "translationSq": "Përshëndetje Elena! Djali i tyre është shtatë vjeç."
+      "speakerId": "b",
+      "textEn": "That is a lovely photo, Lira! Who is the tall man next to your mother?",
+      "translationSq": "Sa foto e bukur, Lira! Kush është burri i gjatë pranë nënës sate?"
     },
     {
       "id": "a1-dial-02-family-t2",
-      "speakerId": "b",
-      "textEn": "That sounds great. My daughter loves reading.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Vajza ime e do shumë leximin."
+      "speakerId": "a",
+      "textEn": "That is my older brother, Andi. He is thirty-two and he is an engineer.",
+      "translationSq": "Ai është vëllai im i madh, Andi. Ai është tridhjetë e dy vjeç dhe është inxhinier."
     },
     {
       "id": "a1-dial-02-family-t3",
-      "speakerId": "a",
-      "textEn": "Her husband works in IT.",
-      "translationSq": "Bashkëshorti i saj punon në IT."
+      "speakerId": "b",
+      "textEn": "Does he live with your parents, or does he have his own family?",
+      "translationSq": "A jeton ai me prindërit e tu, apo ka familjen e vet?"
     },
     {
       "id": "a1-dial-02-family-t4",
+      "speakerId": "a",
+      "textEn": "He is married! His wife is next to him, and their little daughter is three years old.",
+      "translationSq": "Ai është i martuar! Gruaja e tij është pranë tij, dhe vajza e tyre e vogël është tre vjeçe."
+    },
+    {
+      "id": "a1-dial-02-family-t5",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "She looks so happy! And who are the couple sitting in front?",
+      "translationSq": "Ajo duket kaq e lumtur! Po çifti që rri ulur përpara kush janë?"
+    },
+    {
+      "id": "a1-dial-02-family-t6",
+      "speakerId": "a",
+      "textEn": "Those are my grandparents. Every Sunday we have lunch together at their house.",
+      "translationSq": "Ata janë gjyshërit e mi. Çdo të diel hamë drekë bashkë në shtëpinë e tyre."
     }
   ],
   "quiz": [
     {
       "id": "a1-dial-02-family-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Çfarë profesioni ka vëllai i Lirës, Andi?",
       "options": [
-        "son",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Mjek",
+        "Inxhinier",
+        "Mësues",
+        "Arkitekt"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"son\" (bir / djalë)."
+      "correctIndex": 1,
+      "explanationSq": "Lira thotë: \"He is thirty-two and he is an engineer.\""
     },
     {
       "id": "a1-dial-02-family-q2",
-      "promptSq": "Çfarë do të thotë \"daughter\"?",
+      "promptSq": "Sa vjeçe është vajza e Andit?",
       "options": [
-        "udhëtim detar",
-        "bijë / vajzë",
-        "kështjellë",
-        "akullore"
+        "Dy vjeçe",
+        "Tre vjeçe",
+        "Pesë vjeçe",
+        "Gjashtë vjeçe"
       ],
       "correctIndex": 1,
-      "explanationSq": "\"daughter\" do të thotë \"bijë / vajzë\"."
+      "explanationSq": "Lira shpjegon: \"their little daughter is three years old.\""
     },
     {
       "id": "a1-dial-02-family-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Kur mblidhet familja te shtëpia e gjyshërve?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "Çdo të shtunë në darkë",
+        "Çdo të premte pas pune",
+        "Çdo të diel për drekë",
+        "Një herë në muaj"
       ],
-      "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "correctIndex": 2,
+      "explanationSq": "Lira thotë: \"Every Sunday we have lunch together at their house.\""
     }
   ]
 }

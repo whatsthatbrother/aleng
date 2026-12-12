@@ -99,11 +99,11 @@
       "audioTextEn": "Have you finished reading the book? Not yet.",
       "options": [
         "E mbaroi librin dje.",
-        "Ende nuk e ka mbaruar librin.",
         "Nuk do ta lexojë kurrë.",
-        "Kërkoj falje për vonesën."
+        "Kërkoj falje për vonesën.",
+        "Ende nuk e ka mbaruar librin."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [],
       "explanationSq": "'Not yet' = ende jo."
     },
@@ -148,16 +148,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "Have you ever tried it?",
       "options": [
+        "A e ke provuar ndonjëherë?",
         "Orari im është i ngarkuar nesër në mëngjes.",
         "Fundjava shkoi shumë shpejt.",
-        "A e ke provuar ndonjëherë?",
         "ende / akoma (në fund të pyetjes/mohimit)"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "\"Have you ever tried it?\" do të thotë \"A e ke provuar ndonjëherë?\". Pyetje miqësore për ushqim, sport ose eksperiencë të re.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u03-l03-phrases-ex07",
@@ -185,15 +183,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"ever\" në kontekstin e mësimit?",
       "options": [
-        "përvojë",
-        "aventurë",
+        "certifikatë",
+        "ekspozitë",
         "ndonjëherë (në pyetje)",
-        "arritje"
+        "parë (V3 of see)"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"ever\" në shqip do të thotë \"ndonjëherë (në pyetje)\". Shembull: \"Have you ever ridden a horse?\""
     },
     {
@@ -202,12 +198,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "never",
       "options": [
-        "experience",
-        "adventure",
-        "achievement",
-        "never"
+        "impressive",
+        "never",
+        "familiar",
+        "yet"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -247,8 +243,7 @@
       ],
       "hintSq": "Përdor fjalën \"yet\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Have you booked the hotel yet?\"."
     },
@@ -257,15 +252,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"just\" në kontekstin e mësimit?",
       "options": [
-        "përvojë",
-        "aventurë",
-        "arritje",
+        "kanion",
+        "zjarr kampingu",
+        "parë (V3 of see)",
         "sapo"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"just\" në shqip do të thotë \"sapo\". Shembull: \"We have just arrived home.\""
     }
   ]

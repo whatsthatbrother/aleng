@@ -11,218 +11,220 @@
     {
       "id": "a2-u03-experiences-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"cuisine\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Postim për përvojat e tua më të bukura» (mesazh), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "përvojë",
-        "kuzhinë (traditë gatimi)",
-        "aventurë",
-        "arritje"
+        "Sincerely yours, signed at the beginning,",
+        "Please find attached invoice number four.",
+        "I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure.",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"cuisine\" në shqip do të thotë \"kuzhinë (traditë gatimi)\". Shembull: \"Have you tried Italian cuisine?\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë mesazh është: \"I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure.\"."
     },
     {
       "id": "a2-u03-experiences-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "landmark",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Postim për përvojat e tua më të bukura»: \"I have already visited four European cities, ___ hiking from Valbona to Theth was my favorite outdoor adventure.\"",
       "options": [
-        "experience",
-        "landmark",
-        "adventure",
-        "achievement"
+        "because",
+        "but",
+        "so",
+        "and"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"landmark\" (monument / pikë referimi)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a2-u03-experiences-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kemi vizituar tre muze sot.\"",
-      "tokens": [
-        "We",
-        "have",
-        "visited",
-        "three",
-        "museums",
-        "today",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Postim për përvojat e tua më të bukura» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "I have improved my English since January, although I have not traveled to London yet.",
+        "I has improved my English since January, although I have not traveled to London yet.",
+        "have improved my English since January, although I have not traveled to London yet.",
+        "I improved have my English since January, although I have not traveled to London yet."
       ],
-      "acceptedEn": [
-        "We have visited three museums today.",
-        "We have visited three museums today"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"We have visited three museums today.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"I have improved my English since January, although I have not traveled to London yet.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a2-u03-experiences-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"A ke qenë ndonjëherë në koncert live?\"",
-      "acceptedEn": [
-        "Have you ever been to a live concert?",
-        "Have you ever been to a live concert"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Postim për përvojat e tua më të bukura»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "I hope to go next spring!",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"concert\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Have you ever been to a live concert?\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"I hope to go next spring!\"."
     },
     {
       "id": "a2-u03-experiences-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"ever\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Postim për përvojat e tua më të bukura» — Përdor \"already\" me Present Perfect:",
+      "sentenceWithBlank": "I have ___ visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure.",
+      "accepted": [
+        "already"
+      ],
       "options": [
-        "përvojë",
-        "aventurë",
-        "ndonjëherë (në pyetje)",
-        "arritje"
+        "already",
+        "yet",
+        "since",
+        "souvenir shop"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"ever\" në shqip do të thotë \"ndonjëherë (në pyetje)\". Shembull: \"Have you ever ridden a horse?\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"already\": \"I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure.\"."
     },
     {
       "id": "a2-u03-experiences-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "never",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Postim për përvojat e tua më të bukura» — Përdor \"yet\" në fund të fjalisë mohore:",
+      "sentenceWithBlank": "I have improved my English since January, although I have not traveled to London ___.",
+      "accepted": [
+        "yet"
+      ],
       "options": [
-        "experience",
-        "adventure",
-        "never",
-        "achievement"
+        "yet",
+        "culture",
+        "tradition",
+        "cuisine"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"never\" (kurrë)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"yet\": \"I have improved my English since January, although I have not traveled to London yet.\"."
     },
     {
       "id": "a2-u03-experiences-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo i ka mbaruar tashmë detyrat.\"",
-      "tokens": [
-        "She",
-        "has",
-        "already",
-        "finished",
-        "her",
-        "homework",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Postim për përvojat e tua më të bukura» — Përdor fjalën \"adventure\":",
+      "sentenceWithBlank": "I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor ___.",
+      "accepted": [
+        "adventure"
       ],
-      "acceptedEn": [
-        "She has already finished her homework.",
-        "She has already finished her homework"
+      "options": [
+        "adventure",
+        "campfire",
+        "just",
+        "recently"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"She has already finished her homework.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"adventure\": \"I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure.\"."
     },
     {
       "id": "a2-u03-experiences-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"A e ke rezervuar hotelin ende?\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Postim për përvojat e tua më të bukura»: \"Kam vizituar tashmë katër qytete evropiane dhe ecja nga Valbona në Theth ishte aventura ime e preferuar në natyrë.\"",
+      "tokens": [
+        "have",
+        "European",
+        "in",
+        "do",
+        "already",
+        "I",
+        "were",
+        "cities",
+        "visited",
+        "four"
+      ],
       "acceptedEn": [
-        "Have you booked the hotel yet?",
-        "Have you booked the hotel yet"
+        "I have already visited four European cities"
       ],
-      "hintSq": "Përdor fjalën \"yet\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Have you booked the hotel yet?\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"I have already visited four European cities\"."
     },
     {
       "id": "a2-u03-experiences-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"just\" në kontekstin e mësimit?",
-      "options": [
-        "përvojë",
-        "aventurë",
-        "arritje",
-        "sapo"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"just\" në shqip do të thotë \"sapo\". Shembull: \"We have just arrived home.\""
-    },
-    {
-      "id": "a2-u03-experiences-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "recently",
-      "options": [
-        "experience",
-        "adventure",
-        "achievement",
-        "recently"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"recently\" (kohët e fundit)."
-    },
-    {
-      "id": "a2-u03-experiences-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ai jeton këtu që nga viti 2021.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Postim për përvojat e tua më të bukura»: \"E kam përmirësuar anglishten që nga janari\"",
       "tokens": [
-        "He",
-        "has",
-        "lived",
-        "here",
+        "January",
         "since",
-        "2021",
-        "is",
-        "are",
-        "to"
+        "I",
+        "English",
+        "have",
+        "my",
+        "improved"
       ],
       "acceptedEn": [
-        "He has lived here since 2021.",
-        "He has lived here since 2021"
+        "I have improved my English since January"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"He has lived here since 2021.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"I have improved my English since January\"."
+    },
+    {
+      "id": "a2-u03-experiences-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Postim për përvojat e tua më të bukura»: \"Shpresoj të shkoj pranverën tjetër!\"",
+      "tokens": [
+        "I",
+        "go",
+        "to",
+        "spring",
+        "in",
+        "at",
+        "on",
+        "hope",
+        "next"
+      ],
+      "acceptedEn": [
+        "I hope to go next spring!",
+        "I hope to go next spring"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"I hope to go next spring!\"."
+    },
+    {
+      "id": "a2-u03-experiences-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Postim për përvojat e tua më të bukura» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure.",
+      "options": [
+        "I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure.",
+        "I have improved my English since January, although I have not traveled to London yet.",
+        "I hope to go next spring!",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure.\"."
     },
     {
       "id": "a2-u03-experiences-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Njihemi prej pesë vitesh.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Postim për përvojat e tua më të bukura»: \"Kam vizituar tashmë katër qytete evropiane dhe ecja nga Valbona në Theth ishte aventura ime e preferuar në natyrë.\"",
       "acceptedEn": [
-        "We have known each other for five years.",
-        "We have known each other for five years"
+        "I have already visited four European cities",
+        "I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure.",
+        "I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure"
       ],
-      "hintSq": "Përdor fjalën \"for\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We have known each other for five years.\"."
+      "hintSq": "Përdor fjalorin e detyrës («already», «yet»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"I have already visited four European cities\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Postim për përvojat e tua më të bukura",
+      "en": "Fjalët kyçe: already  •  yet  •  adventure (min. 35 fjalë)",
+      "noteSq": "Shkruaj një paragraf (të paktën 35 fjalë) për vendet që ke vizituar, një arritje tënde dhe një aventurë që nuk e ke provuar ende. Kontrollo: Përdore 'have/has + Past Participle' për përvojat e jetës; Vendose 'yet' në fund të fjalisë mohore; Shpjegove arsyen me 'because' ose 'although'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "I have already visited four European cities, and hiking from Valbona to Theth was my favorite outdoor adventure. I have improved my English since January, although I have not traveled to London yet. I hope to go next spring!",
+          "sq": "Kam vizituar tashmë katër qytete evropiane dhe ecja nga Valbona në Theth ishte aventura ime e preferuar në natyrë. E kam përmirësuar anglishten që nga janari, megjithëse nuk kam udhëtuar ende në Londër. Shpresoj të shkoj pranverën tjetër!"
+        }
+      ]
     }
   ]
 }

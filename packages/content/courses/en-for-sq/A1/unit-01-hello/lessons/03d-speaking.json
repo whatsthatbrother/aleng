@@ -11,215 +11,237 @@
     {
       "id": "a1-u01-hello-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"city\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Prezantimi me një fqinj të ri», Maya të thotë: \"Good morning! I think you are our new neighbor. What is your name?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "mirëseardhje",
-        "qytet",
-        "student / nxënës",
-        "mësues / mësuese"
+        "I am from Tirana, in Albania.",
+        "Thank you very much, Maya! Have a nice day.",
+        "Good morning! My name is Arben. Nice to meet you.",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"city\" në shqip do të thotë \"qytet\". Shembull: \"Shkodër is a lively city.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Përshëndet dhe thuaj emrin tënd\", përgjigjja model është: \"Good morning! My name is Arben. Nice to meet you.\"."
     },
     {
       "id": "a1-u01-hello-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "country",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Prezantimi me një fqinj të ri», Maya pyet: \"Nice to meet you too! Where are you from?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "country",
-        "welcome",
-        "student",
-        "teacher"
+        "Good morning! My name is Arben. Nice to meet you.",
+        "Thank you very much, Maya! Have a nice day.",
+        "The museum on the corner closes at five on Mondays.",
+        "I am from Tirana, in Albania."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"country\" (vend / shtet)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Trego qytetin ose vendin nga vjen\" është: \"I am from Tirana, in Albania.\"."
     },
     {
       "id": "a1-u01-hello-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Anglishtja është gjuhë ndërkombëtare.\"",
-      "tokens": [
-        "English",
-        "is",
-        "an",
-        "international",
-        "language",
-        "are",
-        "to",
-        "the"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Prezantimi me një fqinj të ri», Maya thotë: \"Welcome to the building! Let me know if you need any help.\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Thank you very much, Maya! Have a nice day.",
+        "Good morning! My name is Arben. Nice to meet you.",
+        "I am from Tirana, in Albania.",
+        "I usually prefer green tea instead of cold lemonade."
       ],
-      "acceptedEn": [
-        "English is an international language.",
-        "English is an international language"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"English is an international language.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"Thank you very much, Maya! Have a nice day.\"."
     },
     {
       "id": "a1-u01-hello-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ora e mësimit fillon në nëntë.\"",
-      "acceptedEn": [
-        "The class starts at nine.",
-        "The class starts at nine"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Maya në «Prezantimi me një fqinj të ri» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Good morning! I think you are our new neighbor. What is your name?",
+      "options": [
+        "Gëzohem edhe unë! Nga je?",
+        "Mirëmëngjes! Mendoj se je fqinji ynë i ri. Si quhesh?",
+        "Mirë se erdhe në pallat! Më thuaj nëse ke nevojë për ndihmë.",
+        "A mund të më tregosh sa kushton bileta e trenit?"
       ],
-      "hintSq": "Përdor fjalën \"class\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The class starts at nine.\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Maya tha: \"Good morning! I think you are our new neighbor. What is your name?\" → \"Mirëmëngjes! Mendoj se je fqinji ynë i ri. Si quhesh?\"."
     },
     {
       "id": "a1-u01-hello-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"question\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Prezantimi me një fqinj të ri» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Good morning! My name is...",
       "options": [
-        "mirëseardhje",
-        "student / nxënës",
-        "pyetje",
-        "mësues / mësuese"
+        "I am from Albania.",
+        "Nice to meet you! Thank you very much.",
+        "Good morning! My name is...",
+        "My cousin bought a yellow bicycle last winter."
       ],
       "correctIndex": 2,
       "errorTags": [
-        "ALB_FALSE_FRIEND"
+        "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "\"question\" në shqip do të thotë \"pyetje\". Shembull: \"Can I ask a question?\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"Good morning! My name is...\"."
     },
     {
       "id": "a1-u01-hello-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "answer",
+      "promptSq": "Dëgjo pyetjen e tretë të Maya në «Prezantimi me një fqinj të ri» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Welcome to the building! Let me know if you need any help.",
       "options": [
-        "welcome",
-        "answer",
-        "student",
-        "teacher"
+        "Good morning! I think you are our new neighbor. What is your name?",
+        "Nice to meet you too! Where are you from?",
+        "Good morning! My name is...",
+        "Welcome to the building! Let me know if you need any help."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"answer\" (përgjigje)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"Welcome to the building! Let me know if you need any help.\" (Mirë se erdhe në pallat! Më thuaj nëse ke nevojë për ndihmë.)."
     },
     {
       "id": "a1-u01-hello-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Prezantimi me një fqinj të ri» (Përshëndet dhe thuaj emrin tënd):",
+      "sentenceWithBlank": "Good morning! My ___ is Arben. Nice to meet you.",
+      "accepted": [
+        "name"
+      ],
+      "options": [
+        "name",
+        "goodbye",
+        "please",
+        "thank you"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Good morning! My name is Arben. Nice to meet you.\"."
+    },
+    {
+      "id": "a1-u01-hello-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Prezantimi me një fqinj të ri» (Trego qytetin ose vendin nga vjen):",
+      "sentenceWithBlank": "I am ___ Tirana, in Albania.",
+      "accepted": [
+        "from"
+      ],
+      "options": [
+        "from",
+        "welcome",
+        "teacher",
+        "student"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I am from Tirana, in Albania.\"."
+    },
+    {
+      "id": "a1-u01-hello-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Njerëzit buzëqeshin kur takohen.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Prezantimi me një fqinj të ri» (Përshëndet dhe thuaj emrin tënd):",
       "tokens": [
-        "People",
-        "smile",
-        "when",
-        "they",
-        "meet",
-        "is",
+        "My",
         "are",
-        "to"
+        "was",
+        "to",
+        "is",
+        "name",
+        "Arben"
       ],
       "acceptedEn": [
-        "People smile when they meet.",
-        "People smile when they meet"
+        "My name is Arben.",
+        "My name is Arben"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"My name is Arben.\"."
+    },
+    {
+      "id": "a1-u01-hello-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Prezantimi me një fqinj të ri» (Trego qytetin ose vendin nga vjen):",
+      "tokens": [
+        "from",
+        "Tirana",
+        "am",
+        "I",
+        "Albania",
+        "in"
+      ],
+      "acceptedEn": [
+        "I am from Tirana, in Albania.",
+        "I am from Tirana in Albania"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"People smile when they meet.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u01-hello-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Gëzohem që po njihemi sot.\"",
-      "acceptedEn": [
-        "Nice to meet you today.",
-        "Nice to meet you today"
-      ],
-      "hintSq": "Përdor fjalën \"meet\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Nice to meet you today.\"."
-    },
-    {
-      "id": "a1-u01-hello-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"speak\" në kontekstin e mësimit?",
-      "options": [
-        "mirëseardhje",
-        "student / nxënës",
-        "mësues / mësuese",
-        "flas"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"speak\" në shqip do të thotë \"flas\". Shembull: \"Do you speak English?\""
-    },
-    {
-      "id": "a1-u01-hello-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "learn",
-      "options": [
-        "welcome",
-        "student",
-        "learn",
-        "teacher"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"learn\" (mësoj)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"I am from Tirana, in Albania.\"."
     },
     {
       "id": "a1-u01-hello-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Unë jetoj pranë qendrës.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Prezantimi me një fqinj të ri» (Falëndero me mirësjellje dhe përshëndet):",
       "tokens": [
-        "I",
-        "live",
-        "near",
-        "the",
-        "center",
+        "you",
+        "much",
+        "very",
+        "to",
         "is",
-        "are",
-        "to"
+        "the",
+        "Thank",
+        "Maya"
       ],
       "acceptedEn": [
-        "I live near the center.",
-        "I live near the center"
+        "Thank you very much, Maya!",
+        "Thank you very much Maya"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I live near the center.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"Thank you very much, Maya!\"."
     },
     {
       "id": "a1-u01-hello-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ata punojnë në bankë.\"",
-      "acceptedEn": [
-        "They work in a bank.",
-        "They work in a bank"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Maya në «Prezantimi me një fqinj të ri» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a1-u01-hello-l03d-speaking-ex12-p1",
+          "en": "Good morning! I think you are our new neighbor. What is your name?",
+          "sq": "Përshëndet dhe thuaj emrin tënd"
+        },
+        {
+          "id": "a1-u01-hello-l03d-speaking-ex12-p2",
+          "en": "Nice to meet you too! Where are you from?",
+          "sq": "Trego qytetin ose vendin nga vjen"
+        },
+        {
+          "id": "a1-u01-hello-l03d-speaking-ex12-p3",
+          "en": "Welcome to the building! Let me know if you need any help.",
+          "sq": "Falëndero me mirësjellje dhe përshëndet"
+        }
       ],
-      "hintSq": "Përdor fjalën \"work\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"They work in a bank.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Prezantimi me një fqinj të ri»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Prezantimi me një fqinj të ri",
+      "en": "Good morning! My name is...  •  I am from Albania.  •  Nice to meet you! Thank you very much.",
+      "noteSq": "Sapo je shpërngulur në një pallat të ri dhe takon fqinjën tënde Majën në korridor. Objektivat: Përshëndet fqinjën dhe trego emrin tënd; Thuaj nga cili qytet vjen; Përdor një shprehje mirësjelljeje në fund të bisedës."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Maya (Fqinja e re)",
+      "items": [
+        {
+          "en": "Maya: \"Good morning! I think you are our new neighbor. What is your name?\"  →  Ti: \"Good morning! My name is Arben. Nice to meet you.\"",
+          "sq": "Mirëmëngjes! Mendoj se je fqinji ynë i ri. Si quhesh? (Objektivi: Përshëndet dhe thuaj emrin tënd)"
+        },
+        {
+          "en": "Maya: \"Nice to meet you too! Where are you from?\"  →  Ti: \"I am from Tirana, in Albania.\"",
+          "sq": "Gëzohem edhe unë! Nga je? (Objektivi: Trego qytetin ose vendin nga vjen)"
+        },
+        {
+          "en": "Maya: \"Welcome to the building! Let me know if you need any help.\"  →  Ti: \"Thank you very much, Maya! Have a nice day.\"",
+          "sq": "Mirë se erdhe në pallat! Më thuaj nëse ke nevojë për ndihmë. (Objektivi: Falëndero me mirësjellje dhe përshëndet)"
+        }
+      ]
     }
   ]
 }

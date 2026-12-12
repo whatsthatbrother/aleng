@@ -13,11 +13,11 @@
       "promptSq": "Cila fjali është e saktë?",
       "options": [
         "Is raining outside.",
-        "It is raining outside.",
         "It raining outside.",
-        "Outside is rain."
+        "Outside is rain.",
+        "It is raining outside."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Duhet 'It' + 'is' + 'raining'.",
       "errorTags": [
         "ALB_SUBJECT_DROP"
@@ -61,12 +61,12 @@
       "promptSq": "Dëgjo dhe zgjidh:",
       "audioTextEn": "It is very cold in winter.",
       "options": [
-        "Është ngrohtë në verë.",
         "Është shumë ftohtë në dimër.",
+        "Është ngrohtë në verë.",
         "Po bie shi jashtë.",
         "Mos e harro çadrën."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Cold in winter' = ftohtë në dimër.",
       "errorTags": []
     },
@@ -94,16 +94,14 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"winter\"?",
       "options": [
-        "familje",
-        "bibliotekë",
         "dimër",
-        "faturë"
+        "ylber",
+        "i nxehtë",
+        "çizme"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "\"winter\" do të thotë \"dimër\". Shembull: \"It snows a lot in winter.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u09-l04-checkpoint-ex07",
@@ -130,18 +128,16 @@
     {
       "id": "a1-u09-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"wind\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Children love playing in the snow.\", çfarë do të thotë \"snow\"?",
       "options": [
-        "mot",
-        "diell",
-        "shi",
-        "erë"
+        "ftohtë",
+        "borë",
+        "shi i imët (vesë)",
+        "qiell"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"wind\" në shqip do të thotë \"erë\". Shembull: \"A strong wind blew all night.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "\"snow\" në shqip do të thotë \"borë\" («Fëmijët e duan lojën në borë.»)."
     },
     {
       "id": "a1-u09-l04-checkpoint-ex09",
@@ -149,12 +145,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "cloud",
       "options": [
-        "weather",
-        "sun",
+        "clear",
         "cloud",
-        "rain"
+        "summer",
+        "sky"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -192,10 +188,7 @@
         "Drive slowly in thick fog"
       ],
       "hintSq": "Përdor fjalën \"fog\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Drive slowly in thick fog.\"."
     },
     {
@@ -203,15 +196,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"sky\" në kontekstin e mësimit?",
       "options": [
+        "vjeshtë",
+        "me mjegull",
         "qiell",
-        "mot",
-        "diell",
-        "shi"
+        "i nxehtë"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"sky\" në shqip do të thotë \"qiell\". Shembull: \"The sky is clear and blue.\""
     }
   ]

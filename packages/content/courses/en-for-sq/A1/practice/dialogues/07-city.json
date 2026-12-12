@@ -1,85 +1,97 @@
 {
   "id": "a1-dial-07-city",
   "cefr": "A1",
-  "titleEn": "Qyteti dhe drejtimet — Conversation",
-  "titleSq": "Dialog: Qyteti dhe drejtimet",
-  "settingSq": "Një bisedë praktike e përditshme mbi temën \"Qyteti dhe drejtimet\".",
+  "titleEn": "Asking for Directions to the Pharmacy",
+  "titleSq": "Kërkimi i drejtimit për te farmacia",
+  "settingSq": "Një turist pyet një banore vendase në shesh se si të shkojë te farmacia më e afërt.",
   "estMinutes": 3,
   "xp": 20,
   "speakers": [
     {
       "id": "a",
-      "name": "Arben",
-      "roleSq": "Folësi A"
+      "name": "Tourist",
+      "roleSq": "Turisti"
     },
     {
       "id": "b",
-      "name": "Elena",
-      "roleSq": "Folësi B"
+      "name": "Nora",
+      "roleSq": "Banorja vendase"
     }
   ],
   "transcript": [
     {
       "id": "a1-dial-07-city-t1",
       "speakerId": "a",
-      "textEn": "Hi Elena! Cross the street at the lights.",
-      "translationSq": "Përshëndetje Elena! Kalo rrugën te semafori."
+      "textEn": "Excuse me, could you help me? I am looking for a pharmacy near the central station.",
+      "translationSq": "Më falni, a mund të më ndihmoni? Po kërkoj një farmaci pranë stacionit qendror."
     },
     {
       "id": "a1-dial-07-city-t2",
       "speakerId": "b",
-      "textEn": "That sounds great. The museum is on the main avenue.",
-      "translationSq": "Tingëllon shkëlqyeshëm. Muzeu është në bulevardin kryesor."
+      "textEn": "Of course! Go straight along this avenue until you reach the traffic light.",
+      "translationSq": "Sigurisht! Shkoni drejt përgjatë këtij bulevardi derisa të arrini te semafori."
     },
     {
       "id": "a1-dial-07-city-t3",
       "speakerId": "a",
-      "textEn": "Let's meet in the city square.",
-      "translationSq": "Le të takohemi në sheshin e qytetit."
+      "textEn": "Do I cross the bridge or turn before it?",
+      "translationSq": "A ta kaloj urën apo të kthehem para saj?"
     },
     {
       "id": "a1-dial-07-city-t4",
       "speakerId": "b",
-      "textEn": "Thanks for sharing! Let's stay in touch.",
-      "translationSq": "Faleminderit që e ndave! Le të mbajmë lidhje."
+      "textEn": "Turn left at the traffic light, before the bridge. Walk past the main square for two minutes.",
+      "translationSq": "Kthehuni majtas te semafori, para urës. Ecni përtej sheshit kryesor për dy minuta."
+    },
+    {
+      "id": "a1-dial-07-city-t5",
+      "speakerId": "a",
+      "textEn": "Is the pharmacy on the right side of the street?",
+      "translationSq": "A është farmacia në anën e djathtë të rrugës?"
+    },
+    {
+      "id": "a1-dial-07-city-t6",
+      "speakerId": "b",
+      "textEn": "Yes, it is right on the corner next to the bakery, with a big green sign outside.",
+      "translationSq": "Po, është pikërisht në cep pranë furrës së bukës, me një tabelë të madhe jeshile jashtë."
     }
   ],
   "quiz": [
     {
       "id": "a1-dial-07-city-q1",
-      "promptSq": "Cila fjalë kyçe përdoret në këtë dialog?",
+      "promptSq": "Çfarë po kërkon turisti?",
       "options": [
-        "street",
-        "spaceship",
-        "volcano",
-        "submarine"
+        "Stacionin e trenit",
+        "Një farmaci",
+        "Një hotel qendror",
+        "Postën e qytetit"
       ],
-      "correctIndex": 0,
-      "explanationSq": "Në fjalinë e parë përdoret \"street\" (rrugë)."
+      "correctIndex": 1,
+      "explanationSq": "Ai thotë: \"I am looking for a pharmacy near the central station.\""
     },
     {
       "id": "a1-dial-07-city-q2",
-      "promptSq": "Çfarë do të thotë \"avenue\"?",
+      "promptSq": "Ku duhet të kthehet majtas turisti?",
       "options": [
-        "udhëtim detar",
-        "bulevard",
-        "kështjellë",
-        "akullore"
+        "Pas urës së madhe",
+        "Te semafori, para urës",
+        "Pranë parkut të vogël",
+        "Te rrethrrotullimi i dytë"
       ],
       "correctIndex": 1,
-      "explanationSq": "\"avenue\" do të thotë \"bulevard\"."
+      "explanationSq": "Nora i thotë: \"Turn left at the traffic light, before the bridge.\""
     },
     {
       "id": "a1-dial-07-city-q3",
-      "promptSq": "Sa folës marrin pjesë në këtë bisedë?",
+      "promptSq": "Pranë cilit dyqan ndodhet farmacia?",
       "options": [
-        "Një folës",
-        "Dy folës (Arben dhe Elena)",
-        "Tre folës",
-        "Katër folës"
+        "Pranë librarisë",
+        "Pranë bankës",
+        "Pranë furrës së bukës",
+        "Pranë supermarketit"
       ],
-      "correctIndex": 1,
-      "explanationSq": "Dialogu zhvillohet mes dy folësve: Arben dhe Elena."
+      "correctIndex": 2,
+      "explanationSq": "Nora shton: \"it is right on the corner next to the bakery\"."
     }
   ]
 }

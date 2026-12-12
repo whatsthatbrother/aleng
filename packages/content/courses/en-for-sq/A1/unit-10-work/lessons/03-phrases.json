@@ -54,12 +54,12 @@
       "kind": "multiple_choice",
       "promptSq": "Si pyet natyrshëm dikë 'Çfarë pune bën?'",
       "options": [
+        "What do you do for a living?",
         "What work you make?",
         "Who is your job?",
-        "What do you do for a living?",
         "Can you drive?"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "'What do you do for a living?' (ose shkurt 'What do you do?') është pyetja standarde.",
       "errorTags": [
         "ALB_MAKE_DO"
@@ -71,12 +71,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin:",
       "audioTextEn": "I'm working from home today.",
       "options": [
-        "Po punoj nga shtëpia sot.",
         "Jam në mbledhje tani.",
         "E dua punën time të re.",
-        "Asnjë problem fare!"
+        "Asnjë problem fare!",
+        "Po punoj nga shtëpia sot."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Working from home' = duke punuar nga shtëpia.",
       "errorTags": []
     },
@@ -150,16 +150,14 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
       "audioTextEn": "What do you do for a living?",
       "options": [
-        "nxënës / student",
         "Çfarë pune bën?",
-        "Kam dy vëllezër.",
-        "llogari / faturë"
+        "receptionist",
+        "printer",
+        "apply"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "\"What do you do for a living?\" do të thotë \"Çfarë pune bën?\". Mënyra më natyrale për të pyetur dikë për profesionin e tij.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u10-l03-phrases-ex07",
@@ -189,12 +187,12 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"chef\" në kontekstin e mësimit?",
       "options": [
-        "punë / vend pune",
-        "karrierë",
-        "zyrë",
-        "shef kuzhine"
+        "avokat",
+        "shef kuzhine",
+        "recepsionist",
+        "ekip"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
@@ -206,12 +204,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "lawyer",
       "options": [
-        "job",
-        "career",
+        "experience",
         "lawyer",
-        "office"
+        "interview",
+        "hardworking"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -260,15 +258,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"developer\" në kontekstin e mësimit?",
       "options": [
+        "objektiv / qëllim",
+        "përvojë",
         "zhvillues softueri",
-        "punë / vend pune",
-        "karrierë",
-        "zyrë"
+        "me kohë të plotë"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "\"developer\" në shqip do të thotë \"zhvillues softueri\". Shembull: \"My cousin is a web developer.\""
     }
   ]

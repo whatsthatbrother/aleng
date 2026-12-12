@@ -11,217 +11,248 @@
     {
       "id": "a2-u09-work-career-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"training\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Email i shkurtër aplikimi për punë» (email), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "pozicion pune",
-        "trajnim",
-        "kandidat",
-        "punëdhënës"
+        "Hey dude, answer me right now!",
+        "Best regards, thank you very much.",
+        "Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department.",
+        "Goodbye and see you next year!"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"training\" në shqip do të thotë \"trajnim\". Shembull: \"New staff complete two-week training.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë email është: \"Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department.\"."
     },
     {
       "id": "a2-u09-work-career-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "strength",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Email i shkurtër aplikimi për punë»: \"I have attached my CV showing my design qualification ___ two years of teamwork experience.\"",
       "options": [
-        "position",
-        "strength",
-        "candidate",
-        "employer"
+        "because",
+        "but",
+        "so",
+        "and"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"strength\" (pikë e fortë)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a2-u09-work-career-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ji i sinqertë për një pikë të dobët.\"",
-      "tokens": [
-        "Be",
-        "honest",
-        "about",
-        "one",
-        "small",
-        "weakness",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Email i shkurtër aplikimi për punë» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "I have attached my CV showing my design qualification and two years of teamwork experience.",
+        "I has attached my CV showing my design qualification and two years of teamwork experience.",
+        "have attached my CV showing my design qualification and two years of teamwork experience.",
+        "I attached have my CV showing my design qualification and two years of teamwork experience."
       ],
-      "acceptedEn": [
-        "Be honest about one small weakness.",
-        "Be honest about one small weakness"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Be honest about one small weakness.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"I have attached my CV showing my design qualification and two years of teamwork experience.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a2-u09-work-career-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Përgjegjësia e saj kryesore është cilësia.\"",
-      "acceptedEn": [
-        "Her main responsibility is quality.",
-        "Her main responsibility is quality"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Email i shkurtër aplikimi për punë»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "Sincerely, Ermal",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"responsibility\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Her main responsibility is quality.\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"Sincerely, Ermal\"."
     },
     {
       "id": "a2-u09-work-career-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"achievement\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Email i shkurtër aplikimi për punë» — Përdor \"vacancy\" (vend i lirë pune):",
+      "sentenceWithBlank": "Dear Hiring Manager, I am writing to apply for the junior designer ___ in your department.",
+      "accepted": [
+        "vacancy"
+      ],
       "options": [
-        "pozicion pune",
-        "kandidat",
-        "arritje",
-        "punëdhënës"
+        "vacancy",
+        "apprentice",
+        "probation",
+        "overtime"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"achievement\" në shqip do të thotë \"arritje\". Shembull: \"Highlight one measurable achievement.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"vacancy\": \"Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department.\"."
     },
     {
       "id": "a2-u09-work-career-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "reference",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Email i shkurtër aplikimi për punë» — Përdor \"qualification\" ose \"qualifications\":",
+      "sentenceWithBlank": "I have attached my CV showing my design ___ and two years of teamwork experience.",
+      "accepted": [
+        "qualification"
+      ],
       "options": [
-        "position",
-        "candidate",
-        "reference",
-        "employer"
+        "qualification",
+        "raise",
+        "training",
+        "strength"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"reference\" (referencë)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"qualification\": \"I have attached my CV showing my design qualification and two years of teamwork experience.\"."
     },
     {
       "id": "a2-u09-work-career-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ai fitoi ngritje në detyrë pranverën e kaluar.\"",
-      "tokens": [
-        "He",
-        "earned",
-        "a",
-        "promotion",
-        "last",
-        "spring",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Email i shkurtër aplikimi për punë» — Përdor \"contract\" ose \"position\":",
+      "sentenceWithBlank": "I would be glad to discuss the ___ and role in an interview next week.",
+      "accepted": [
+        "contract"
       ],
-      "acceptedEn": [
-        "He earned a promotion last spring.",
-        "He earned a promotion last spring"
+      "options": [
+        "contract",
+        "briefing",
+        "supervisor",
+        "internship"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"He earned a promotion last spring.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"contract\": \"I would be glad to discuss the contract and role in an interview next week.\"."
     },
     {
       "id": "a2-u09-work-career-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Bashkëpuno me mirësjellje me kolegët.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Email i shkurtër aplikimi për punë»: \"I nderuar Menaxher i Rekrutimit, po ju shkruaj për të aplikuar për vendin e lirë të dizajnerit fillestar në departamentin tuaj.\"",
+      "tokens": [
+        "vacancy",
+        "for",
+        "were",
+        "to",
+        "at",
+        "in",
+        "am",
+        "junior",
+        "Manager",
+        "the",
+        "department",
+        "your",
+        "Dear",
+        "Hiring",
+        "I",
+        "designer",
+        "apply",
+        "writing",
+        "on"
+      ],
       "acceptedEn": [
-        "Collaborate politely with colleagues.",
-        "Collaborate politely with colleagues"
+        "Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department.",
+        "Dear Hiring Manager I am writing to apply for the junior designer vacancy in your department"
       ],
-      "hintSq": "Përdor fjalën \"colleague\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Collaborate politely with colleagues.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department.\"."
     },
     {
       "id": "a2-u09-work-career-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"supervisor\" në kontekstin e mësimit?",
-      "options": [
-        "pozicion pune",
-        "kandidat",
-        "punëdhënës",
-        "mbikëqyrës"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"supervisor\" në shqip do të thotë \"mbikëqyrës\". Shembull: \"Ask your supervisor for clarity.\""
-    },
-    {
-      "id": "a2-u09-work-career-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "internship",
-      "options": [
-        "position",
-        "candidate",
-        "employer",
-        "internship"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"internship\" (praktikë pune)."
-    },
-    {
-      "id": "a2-u09-work-career-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Shumë dizajnerë punojnë si të pavarur.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Email i shkurtër aplikimi për punë»: \"Kam bashkëngjitur CV-në me kualifikimin tim në dizajn dhe dy vjet përvojë pune në ekip.\"",
       "tokens": [
-        "Many",
-        "designers",
-        "do",
-        "freelance",
-        "work",
-        "is",
-        "are",
-        "to"
+        "attached",
+        "my",
+        "I",
+        "of",
+        "two",
+        "design",
+        "experience",
+        "years",
+        "CV",
+        "and",
+        "teamwork",
+        "my",
+        "showing",
+        "have",
+        "qualification"
       ],
       "acceptedEn": [
-        "Many designers do freelance work.",
-        "Many designers do freelance work"
+        "I have attached my CV showing my design qualification and two years of teamwork experience.",
+        "I have attached my CV showing my design qualification and two years of teamwork experience"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Many designers do freelance work.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"I have attached my CV showing my design qualification and two years of teamwork experience.\"."
+    },
+    {
+      "id": "a2-u09-work-career-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Email i shkurtër aplikimi për punë»: \"Do të isha i lumtur të diskutojmë kontratën dhe rolin në një intervistë javën e ardhshme.\"",
+      "tokens": [
+        "contract",
+        "discuss",
+        "and",
+        "an",
+        "role",
+        "I",
+        "glad",
+        "week",
+        "would",
+        "interview",
+        "be",
+        "do",
+        "next",
+        "to",
+        "were",
+        "the",
+        "for",
+        "in"
+      ],
+      "acceptedEn": [
+        "I would be glad to discuss the contract and role in an interview next week.",
+        "I would be glad to discuss the contract and role in an interview next week"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"I would be glad to discuss the contract and role in an interview next week.\"."
+    },
+    {
+      "id": "a2-u09-work-career-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Email i shkurtër aplikimi për punë» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department.",
+      "options": [
+        "I have attached my CV showing my design qualification and two years of teamwork experience.",
+        "Sincerely, Ermal",
+        "Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department.",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department.\"."
     },
     {
       "id": "a2-u09-work-career-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Puna në distancë kursen kohë udhëtimi.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Email i shkurtër aplikimi për punë»: \"I nderuar Menaxher i Rekrutimit, po ju shkruaj për të aplikuar për vendin e lirë të dizajnerit fillestar në departamentin tuaj.\"",
       "acceptedEn": [
-        "Remote work saves commute time.",
-        "Remote work saves commute time"
+        "Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department.",
+        "Dear Hiring Manager I am writing to apply for the junior designer vacancy in your department",
+        "Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department"
       ],
-      "hintSq": "Përdor fjalën \"remote\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Remote work saves commute time.\"."
+      "hintSq": "Përdor fjalorin e detyrës («vacancy», «qualification»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Email i shkurtër aplikimi për punë",
+      "en": "Fjalët kyçe: vacancy  •  qualification  •  contract (min. 35 fjalë)",
+      "noteSq": "Shkruaj një email zyrtar aplikimi (të paktën 35 fjalë) për një vend të lirë pune, duke përmendur pozicionin, kualifikimet dhe disponueshmërinë për intervistë. Kontrollo: Përdore gjuhë profesionale pa shkurtime joformale; Tregove pse je kandidat i përshtatshëm; Shprehe gatishmërinë për intervistë në mbyllje."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Dear Hiring Manager, I am writing to apply for the junior designer vacancy in your department. I have attached my CV showing my design qualification and two years of teamwork experience. I would be glad to discuss the contract and role in an interview next week. Sincerely, Ermal",
+          "sq": "I nderuar Menaxher i Rekrutimit, po ju shkruaj për të aplikuar për vendin e lirë të dizajnerit fillestar në departamentin tuaj. Kam bashkëngjitur CV-në me kualifikimin tim në dizajn dhe dy vjet përvojë pune në ekip. Do të isha i lumtur të diskutojmë kontratën dhe rolin në një intervistë javën e ardhshme. Sinqerisht, Ermali"
+        }
+      ]
     }
   ]
 }

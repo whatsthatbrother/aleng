@@ -11,216 +11,239 @@
     {
       "id": "a1-u11-hobbies-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"piano\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Porosit në kafene», Liam të thotë: \"Good morning! Welcome to Green Cafe. What can I get for you today?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "piano",
-        "hobi",
-        "muzikë",
-        "këngë"
+        "To go, please.",
+        "Good morning! I'd like a black coffee, please.",
+        "No, thank you. How much is that?",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"piano\" në shqip do të thotë \"piano\". Shembull: \"She practices piano every afternoon.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Porosit një kafe ose ujë duke përdorur 'please'.\", përgjigjja model është: \"Good morning! I'd like a black coffee, please.\"."
     },
     {
       "id": "a1-u11-hobbies-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "film",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Porosit në kafene», Liam pyet: \"Sure! Is that for here or to go?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "hobby",
-        "music",
-        "song",
-        "film"
+        "Good morning! I'd like a black coffee, please.",
+        "No, thank you. How much is that?",
+        "To go, please.",
+        "The museum on the corner closes at five on Mondays."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Thuaj nëse e do 'for here' apo 'to go'.\" është: \"To go, please.\"."
+    },
+    {
+      "id": "a1-u11-hobbies-l03d-speaking-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Porosit në kafene», Liam thotë: \"No problem. Anything else? Maybe some fresh bread or a sandwich?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Good morning! I'd like a black coffee, please.",
+        "To go, please.",
+        "I usually prefer green tea instead of cold lemonade.",
+        "No, thank you. How much is that?"
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"No, thank you. How much is that?\"."
+    },
+    {
+      "id": "a1-u11-hobbies-l03d-speaking-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Liam në «Porosit në kafene» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Good morning! Welcome to Green Cafe. What can I get for you today?",
+      "options": [
+        "Patjetër! Për këtu apo me vete?",
+        "Asnjë problem. Ndonjë gjë tjetër? Ndoshta pak bukë të freskët ose një sanduiç?",
+        "Mirëmëngjes! Mirë se vini te Green Cafe. Çfarë mund t'ju sjell sot?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Liam tha: \"Good morning! Welcome to Green Cafe. What can I get for you today?\" → \"Mirëmëngjes! Mirë se vini te Green Cafe. Çfarë mund t'ju sjell sot?\"."
+    },
+    {
+      "id": "a1-u11-hobbies-l03d-speaking-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Porosit në kafene» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "I'd like a coffee, please.",
+      "options": [
+        "To go, please.",
+        "How much is that?",
+        "My cousin bought a yellow bicycle last winter.",
+        "I'd like a coffee, please."
       ],
       "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"film\" (film)."
-    },
-    {
-      "id": "a1-u11-hobbies-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mbaj gjithmonë një libër kur udhëton.\"",
-      "tokens": [
-        "Always",
-        "carry",
-        "a",
-        "book",
-        "when",
-        "traveling",
-        "is",
-        "are",
-        "to"
-      ],
-      "acceptedEn": [
-        "Always carry a book when traveling.",
-        "Always carry a book when traveling"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Always carry a book when traveling.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u11-hobbies-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Po lexoj një roman aventurash.\"",
-      "acceptedEn": [
-        "I am reading an adventure novel.",
-        "I am reading an adventure novel"
-      ],
-      "hintSq": "Përdor fjalën \"novel\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I am reading an adventure novel.\"."
-    },
-    {
-      "id": "a1-u11-hobbies-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"sport\" në kontekstin e mësimit?",
-      "options": [
-        "hobi",
-        "sport",
-        "muzikë",
-        "këngë"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"sport\" në shqip do të thotë \"sport\". Shembull: \"Which sport do you enjoy most?\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"I'd like a coffee, please.\"."
     },
     {
       "id": "a1-u11-hobbies-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "football",
+      "promptSq": "Dëgjo pyetjen e tretë të Liam në «Porosit në kafene» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "No problem. Anything else? Maybe some fresh bread or a sandwich?",
       "options": [
-        "football",
-        "hobby",
-        "music",
-        "song"
+        "No problem. Anything else? Maybe some fresh bread or a sandwich?",
+        "Good morning! Welcome to Green Cafe. What can I get for you today?",
+        "Sure! Is that for here or to go?",
+        "I'd like a coffee, please."
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"football\" (futboll)."
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"No problem. Anything else? Maybe some fresh bread or a sandwich?\" (Asnjë problem. Ndonjë gjë tjetër? Ndoshta pak bukë të freskët ose një sanduiç?)."
     },
     {
       "id": "a1-u11-hobbies-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Porosit në kafene» (Porosit një kafe ose ujë duke përdorur 'please'.):",
+      "sentenceWithBlank": "Good morning! I'd like a black ___, please.",
+      "accepted": [
+        "coffee"
+      ],
+      "options": [
+        "coffee",
+        "pottery",
+        "song",
+        "guitar"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Good morning! I'd like a black coffee, please.\"."
+    },
+    {
+      "id": "a1-u11-hobbies-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Porosit në kafene» (Thuaj nëse e do 'for here' apo 'to go'.):",
+      "sentenceWithBlank": "To ___, please.",
+      "accepted": [
+        "go"
+      ],
+      "options": [
+        "go",
+        "swimming",
+        "cycling",
+        "hiking"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"To go, please.\"."
+    },
+    {
+      "id": "a1-u11-hobbies-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Basketbolli është popullor në shkollë.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Porosit në kafene» (Porosit një kafe ose ujë duke përdorur 'please'.):",
       "tokens": [
-        "Basketball",
-        "is",
-        "popular",
+        "I'd",
+        "a",
+        "like",
+        "coffee",
         "at",
-        "school",
-        "are",
-        "to",
-        "the"
+        "please",
+        "did",
+        "have",
+        "black"
       ],
       "acceptedEn": [
-        "Basketball is popular at school.",
-        "Basketball is popular at school"
+        "I'd like a black coffee, please.",
+        "I'd like a black coffee please"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"I'd like a black coffee, please.\"."
+    },
+    {
+      "id": "a1-u11-hobbies-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Porosit në kafene» (Thuaj nëse e do 'for here' apo 'to go'.):",
+      "tokens": [
+        "go",
+        "To",
+        "please"
+      ],
+      "acceptedEn": [
+        "To go, please.",
+        "To go please"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Basketball is popular at school.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u11-hobbies-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Le të luajmë tenis këtë fundjavë.\"",
-      "acceptedEn": [
-        "Let's play tennis this weekend.",
-        "Let's play tennis this weekend"
-      ],
-      "hintSq": "Përdor fjalën \"tennis\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Let's play tennis this weekend.\"."
-    },
-    {
-      "id": "a1-u11-hobbies-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"swimming\" në kontekstin e mësimit?",
-      "options": [
-        "hobi",
-        "muzikë",
-        "not",
-        "këngë"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"swimming\" në shqip do të thotë \"not\". Shembull: \"Swimming keeps your body strong.\""
-    },
-    {
-      "id": "a1-u11-hobbies-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "cycling",
-      "options": [
-        "hobby",
-        "cycling",
-        "music",
-        "song"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"cycling\" (çiklizëm)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"To go, please.\"."
     },
     {
       "id": "a1-u11-hobbies-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Shkojmë për ecje në mal në Theth.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Porosit në kafene» (Përgjigju me mirësjellje (p.sh. 'No, thank you' ose 'Yes, a sandwich, please') dhe pyet për çmimin.):",
       "tokens": [
-        "We",
-        "go",
-        "hiking",
-        "in",
-        "Theth",
+        "How",
         "is",
-        "are",
-        "to"
+        "much",
+        "on",
+        "at",
+        "in",
+        "that"
       ],
       "acceptedEn": [
-        "We go hiking in Theth.",
-        "We go hiking in Theth"
+        "How much is that?",
+        "How much is that"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"We go hiking in Theth.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"How much is that?\"."
     },
     {
       "id": "a1-u11-hobbies-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Vrapimi i mëngjesit më jep energji.\"",
-      "acceptedEn": [
-        "Morning running gives me energy.",
-        "Morning running gives me energy"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Liam në «Porosit në kafene» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a1-u11-hobbies-l03d-speaking-ex12-p1",
+          "en": "Good morning! Welcome to Green Cafe. What can I get for you today?",
+          "sq": "Porosit një kafe ose ujë duke përdorur 'please'."
+        },
+        {
+          "id": "a1-u11-hobbies-l03d-speaking-ex12-p2",
+          "en": "Sure! Is that for here or to go?",
+          "sq": "Thuaj nëse e do 'for here' apo 'to go'."
+        },
+        {
+          "id": "a1-u11-hobbies-l03d-speaking-ex12-p3",
+          "en": "No problem. Anything else? Maybe some fresh bread or a sandwich?",
+          "sq": "Përgjigju me mirësjellje (p.sh. 'No, thank you' ose 'Yes, a sandwich, please') dhe pyet për çmimin."
+        }
       ],
-      "hintSq": "Përdor fjalën \"running\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Morning running gives me energy.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Porosit në kafene»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Porosit në kafene",
+      "en": "I'd like a coffee, please.  •  To go, please.  •  How much is that?",
+      "noteSq": "Je në një kafene në mëngjes dhe po flet me baristin. Objektivat: Përshëndetu dhe porosit pijen tënde me 'please'; Trego nëse e do kafen për këtu apo me vete; Pyet sa kushton dhe paguaj me kartë."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Liam (Barist në kafene)",
+      "items": [
+        {
+          "en": "Liam: \"Good morning! Welcome to Green Cafe. What can I get for you today?\"  →  Ti: \"Good morning! I'd like a black coffee, please.\"",
+          "sq": "Mirëmëngjes! Mirë se vini te Green Cafe. Çfarë mund t'ju sjell sot? (Objektivi: Porosit një kafe ose ujë duke përdorur 'please'.)"
+        },
+        {
+          "en": "Liam: \"Sure! Is that for here or to go?\"  →  Ti: \"To go, please.\"",
+          "sq": "Patjetër! Për këtu apo me vete? (Objektivi: Thuaj nëse e do 'for here' apo 'to go'.)"
+        },
+        {
+          "en": "Liam: \"No problem. Anything else? Maybe some fresh bread or a sandwich?\"  →  Ti: \"No, thank you. How much is that?\"",
+          "sq": "Asnjë problem. Ndonjë gjë tjetër? Ndoshta pak bukë të freskët ose një sanduiç? (Objektivi: Përgjigju me mirësjellje (p.sh. 'No, thank you' ose 'Yes, a sandwich, please') dhe pyet për çmimin.)"
+        },
+        {
+          "en": "Liam: \"That is three euros, please. Would you like to pay by card or cash?\"  →  Ti: \"By card, please. Thank you, have a good one!\"",
+          "sq": "Janë tre euro, ju lutem. A dëshironi të paguani me kartë apo kesh? (Objektivi: Zgjidh kartën ose para kesh dhe falëndero baristin.)"
+        }
+      ]
     }
   ]
 }

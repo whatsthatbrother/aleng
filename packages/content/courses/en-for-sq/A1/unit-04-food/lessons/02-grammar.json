@@ -140,12 +140,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë?",
       "options": [
-        "I need some water.",
         "I need a water.",
         "I need waters.",
+        "I need some water.",
         "Need water."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Water' është i panumërueshëm: përdorim 'some water' ose 'a glass of water'.",
       "errorTags": [
         "ALB_UNCOUNTABLE"
@@ -213,11 +213,11 @@
       "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
       "options": [
         "Give me a apple.",
-        "Give me an apple.",
         "Give me apple.",
-        "Give to me an apple."
+        "Give to me an apple.",
+        "Give me an apple."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Para tingullit zanor përdor 'an', jo 'a'. Forma e saktë: \"Give me an apple.\".",
       "errorTags": [
         "ALB_ARTICLE_MISUSE"
@@ -255,15 +255,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"bread\" në kontekstin e mësimit?",
       "options": [
-        "djathë",
-        "vezë",
         "bukë",
-        "gjalpë"
+        "vezë",
+        "gjalpë",
+        "mish"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"bread\" në shqip do të thotë \"bukë\". Shembull: \"We buy fresh bread every morning.\""
     },
     {
@@ -272,12 +270,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "cheese",
       "options": [
+        "soup",
         "cheese",
-        "bread",
-        "egg",
-        "butter"
+        "salad",
+        "potato"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -317,8 +315,7 @@
       ],
       "hintSq": "Përdor fjalën \"butter\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Pass me the butter, please.\"."
     },
@@ -327,15 +324,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"milk\" në kontekstin e mësimit?",
       "options": [
-        "bukë",
-        "djathë",
-        "vezë",
-        "qumësht"
+        "kos",
+        "qumësht",
+        "tortë / kek",
+        "gotë"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"milk\" në shqip do të thotë \"qumësht\". Shembull: \"Do you want milk in your coffee?\""
     }
   ]

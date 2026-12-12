@@ -67,20 +67,17 @@
     },
     {
       "id": "v-a2-reply",
-      "lemma": "reply",
-      "pos": "verb",
-      "ipaUs": "/rɪˈplaɪ/",
-      "ipaUk": "/rɪˈplaɪ/",
+      "lemma": "hospitality",
+      "pos": "noun",
+      "ipaUs": "/hospitality/",
+      "ipaUk": "/hospitality/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "përgjigjem",
-          "exampleEn": "Please reply to the invitation by Thursday.",
-          "exampleSq": "Ju lutem përgjigjuni ftesës deri të enjten.",
-          "collocations": [
-            "reply to",
-            "quick reply"
-          ]
+          "meaningSq": "mikpritje",
+          "exampleEn": "Albanian hospitality warms every traveler.",
+          "exampleSq": "Mikpritja shqiptare ngroh çdo udhëtar.",
+          "collocations": []
         }
       ]
     },
@@ -124,16 +121,16 @@
     },
     {
       "id": "v-a2-u06-invitations-invitation",
-      "lemma": "invitation",
+      "lemma": "courtesy",
       "pos": "noun",
-      "ipaUs": "/invitation/",
-      "ipaUk": "/invitation/",
+      "ipaUs": "/courtesy/",
+      "ipaUk": "/courtesy/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "ftesë",
-          "exampleEn": "Thank you for the dinner invitation.",
-          "exampleSq": "Faleminderit për ftesën në darkë.",
+          "meaningSq": "mirësjellje",
+          "exampleEn": "Hold the door open out of courtesy.",
+          "exampleSq": "Mbaje derën hapur nga mirësjellja.",
           "collocations": []
         }
       ]
@@ -156,16 +153,16 @@
     },
     {
       "id": "v-a2-u06-invitations-favor",
-      "lemma": "favor",
+      "lemma": "etiquette",
       "pos": "noun",
-      "ipaUs": "/favor/",
-      "ipaUk": "/favor/",
+      "ipaUs": "/etiquette/",
+      "ipaUk": "/etiquette/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "nder / shërbim",
-          "exampleEn": "Could you do me a quick favor?",
-          "exampleSq": "A mund të më bësh një nder të shpejtë?",
+          "meaningSq": "rregulla sjelljeje",
+          "exampleEn": "Good email etiquette saves confusion.",
+          "exampleSq": "Rregullat e mira të emailit shmangin keqkuptimet.",
           "collocations": []
         }
       ]
@@ -236,16 +233,16 @@
     },
     {
       "id": "v-a2-u06-invitations-guest",
-      "lemma": "guest",
+      "lemma": "toast",
       "pos": "noun",
-      "ipaUs": "/guest/",
-      "ipaUk": "/guest/",
+      "ipaUs": "/toast/",
+      "ipaUk": "/toast/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "i ftuar / mysafir",
-          "exampleEn": "Every guest felt welcomed.",
-          "exampleSq": "Çdo i ftuar u ndie i mirëpritur.",
+          "meaningSq": "dolli",
+          "exampleEn": "They raised a toast to the hosts.",
+          "exampleSq": "Ata ngritën një dolli për mikpritësit.",
           "collocations": []
         }
       ]
@@ -284,16 +281,16 @@
     },
     {
       "id": "v-a2-u06-invitations-invite",
-      "lemma": "invite",
-      "pos": "verb",
-      "ipaUs": "/invite/",
-      "ipaUk": "/invite/",
+      "lemma": "greeting card",
+      "pos": "noun",
+      "ipaUs": "/greeting-card/",
+      "ipaUk": "/greeting-card/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "ftoj",
-          "exampleEn": "I'd love to invite you for lunch.",
-          "exampleSq": "Do të doja të të ftoja për drekë.",
+          "meaningSq": "kartolinë urimi",
+          "exampleEn": "Write a warm note in the greeting card.",
+          "exampleSq": "Shkruaj një urim të ngrohtë në kartolinë.",
           "collocations": []
         }
       ]
@@ -380,16 +377,16 @@
     },
     {
       "id": "v-a2-u06-invitations-apologize",
-      "lemma": "apologize",
-      "pos": "verb",
-      "ipaUs": "/apologize/",
-      "ipaUk": "/apologize/",
+      "lemma": "hostess",
+      "pos": "noun",
+      "ipaUs": "/hostess/",
+      "ipaUk": "/hostess/",
       "cefr": "A2",
       "senses": [
         {
-          "meaningSq": "kërkoj falje",
-          "exampleEn": "I apologize for the delay.",
-          "exampleSq": "Kërkoj falje për vonesën.",
+          "meaningSq": "zonjë shtëpie / mikpritëse",
+          "exampleEn": "The hostess offered homemade baklava.",
+          "exampleSq": "Mikpritësja ofroi bakllava shtëpie.",
           "collocations": []
         }
       ]
@@ -417,15 +414,13 @@
       "kind": "multiple_choice",
       "promptSq": "Kur dikush të jep diçka hua ty, cila folje përdoret?",
       "options": [
-        "lend me",
         "borrow me",
         "reply me",
+        "lend me",
         "Para disa ditësh"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 2,
+      "errorTags": [],
       "explanationSq": "'Borrow' = marr hua; 'Lend' = i jap hua dikujt ('Could you lend me...?')."
     },
     {
@@ -464,11 +459,11 @@
       "audioTextEn": "Could you do me a quick favor?",
       "options": [
         "A mund të më kthesh librin?",
-        "Kërkoj falje për vonesën.",
         "A mund të më bësh një nder të shpejtë?",
+        "Kërkoj falje për vonesën.",
         "Bagazhi im nuk ka mbërritur ende."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_MAKE_DO"
       ],
@@ -549,15 +544,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"invitation\" në kontekstin e mësimit?",
       "options": [
-        "leje",
-        "ftesë",
-        "nder / shërbim",
-        "kërkesë"
+        "refuzoj me mirësjellje",
+        "lejoj",
+        "kompliment",
+        "ftesë"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 3,
+      "errorTags": [],
       "explanationSq": "\"invitation\" në shqip do të thotë \"ftesë\". Shembull: \"Thank you for the invitation to your birthday dinner.\""
     },
     {
@@ -566,12 +559,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "borrow",
       "options": [
-        "invitation",
-        "permission",
-        "favor",
-        "borrow"
+        "remind",
+        "cordial",
+        "borrow",
+        "glad"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -611,8 +604,7 @@
       ],
       "hintSq": "Përdor fjalën \"reply\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"Please reply to the invitation by Thursday.\"."
     },
@@ -621,15 +613,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"favor\" në kontekstin e mësimit?",
       "options": [
-        "ftesë",
-        "leje",
         "nder / favor",
-        "nder / shërbim"
+        "joformal / i lirshëm",
+        "a do t'ju shqetësonte",
+        "kërkoj falje"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"favor\" në shqip do të thotë \"nder / favor\". Shembull: \"Could you do me a quick favor?\""
     }
   ],

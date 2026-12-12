@@ -11,216 +11,252 @@
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"prepare\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Krahasimi i rutinave të mëngjesit»: Në ç'orë zgjohet Marku gjatë ditëve të javës?",
       "options": [
-        "përgatis",
-        "zgjohem",
-        "ngrihem nga shtrati",
-        "dush"
+        "Në 06:00",
+        "Në 07:30",
+        "Në 06:30",
+        "Në 08:00"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"prepare\" në shqip do të thotë \"përgatis\". Shembull: \"He prepares lunch for tomorrow.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Marku thotë: \"On weekdays I wake up at six thirty.\""
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "clean",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Krahasimi i rutinave të mëngjesit»: Si shkon Marku në zyrë?",
       "options": [
-        "wake up",
-        "get up",
-        "shower",
-        "clean"
+        "Me makinën e tij",
+        "Me autobusin e orës tetë",
+        "Me biçikletë",
+        "Në këmbë përmes parkut"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"clean\" (pastroj)."
+      "errorTags": [],
+      "explanationSq": "Ai thotë: \"I walk to the office because it only takes twenty minutes through the park.\""
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Çlodhem me një libër të mirë.\"",
-      "tokens": [
-        "I",
-        "relax",
-        "with",
-        "a",
-        "good",
-        "book",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Krahasimi i rutinave të mëngjesit»: Çfarë këshille i jep Marku Anës në fund?",
+      "options": [
+        "Të flejë para orës 11 dhe ta vërë alarmin 10 minuta më herët",
+        "Të pijë dy kafe në mëngjes",
+        "Të blejë një makinë të vogël",
+        "Të punojë vetëm nga shtëpia"
       ],
-      "acceptedEn": [
-        "I relax with a good book.",
-        "I relax with a good book"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I relax with a good book.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Ai thotë: \"Going to sleep before eleven helps a lot. Try setting your alarm ten minutes earlier tomorrow!\""
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Të rriturit duhet të flenë tetë orë.\"",
-      "acceptedEn": [
-        "Adults should sleep eight hours.",
-        "Adults should sleep eight hours"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Krahasimi i rutinave të mëngjesit», Ana thotë: \"Do you drive to work or take the bus?\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Dukesh gjithmonë kaq i kthjellët në orën nëntë, Mark! Në ç'orë zgjohesh?",
+        "A vjen me makinë në punë apo merr autobusin?",
+        "Në ditët e javës zgjohem në gjashtë e gjysmë. Bëj një dush të shpejtë dhe laj dhëmbët menjëherë.",
+        "Asnjërën! Eci në këmbë deri në zyrë sepse zgjat vetëm njëzet minuta përmes parkut."
       ],
-      "hintSq": "Përdor fjalën \"sleep\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Adults should sleep eight hours.\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Replika \"Do you drive to work or take the bus?\" në shqip do të thotë: \"A vjen me makinë në punë apo merr autobusin?\"."
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"nap\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Krahasimi i rutinave të mëngjesit» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "You always look so awake at nine o'clock, Mark! What time do you wake up?",
       "options": [
-        "zgjohem",
-        "sy gjumë i shkurtër",
-        "ngrihem nga shtrati",
-        "dush"
+        "On weekdays I wake up at six thirty. I take a quick shower and brush my teeth right away.",
+        "Do you drive to work or take the bus?",
+        "You always look so awake at nine o'clock, Mark! What time do you wake up?",
+        "Neither! I walk to the office because it only takes twenty minutes through the park."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"nap\" në shqip do të thotë \"sy gjumë i shkurtër\". Shembull: \"A short nap helps my focus.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"You always look so awake at nine o'clock, Mark! What time do you wake up?\" (Dukesh gjithmonë kaq i kthjellët në orën nëntë, Mark! Në ç'orë zgjohesh?)."
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "habit",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Krahasimi i rutinave të mëngjesit» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Going to sleep before eleven helps a lot. Try setting your alarm ten minutes earlier tomorrow!",
       "options": [
-        "habit",
-        "wake up",
-        "get up",
-        "shower"
+        "That is a great habit. I usually get dressed in a hurry and barely catch the eight o'clock bus.",
+        "Neither! I walk to the office because it only takes twenty minutes through the park.",
+        "Thank you for your help, see you next week!",
+        "Going to sleep before eleven helps a lot. Try setting your alarm ten minutes earlier tomorrow!"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"habit\" (zakon)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Going to sleep before eleven helps a lot. Try setting your alarm ten minutes earlier tomorrow!\" (Të flesh para orës njëmbëdhjetë ndihmon shumë. Provo ta vësh alarmin dhjetë minuta më herët nesër!)."
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Një rutinë e qetë ul stresin.\"",
-      "tokens": [
-        "A",
-        "calm",
-        "routine",
-        "reduces",
-        "stress",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Mark («Krahasimi i rutinave të mëngjesit»): \"Në ditët e javës zgjohem në gjashtë e gjysmë. Bëj një dush të shpejtë dhe laj dhëmbët menjëherë.\"",
+      "sentenceWithBlank": "On weekdays I wake up at six thirty. I take a quick ___ and brush my teeth right away.",
+      "accepted": [
+        "shower"
       ],
-      "acceptedEn": [
-        "A calm routine reduces stress.",
-        "A calm routine reduces stress"
+      "options": [
+        "shower",
+        "toothbrush",
+        "toothpaste",
+        "sleep"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"A calm routine reduces stress.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"shower\": \"On weekdays I wake up at six thirty. I take a quick shower and brush my teeth right away.\"."
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Në ditët e punës zgjohem herët.\"",
-      "acceptedEn": [
-        "On weekdays I wake up early.",
-        "On weekdays I wake up early"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Krahasimi i rutinave të mëngjesit»: \"Asnjërën! Eci në këmbë deri në zyrë sepse zgjat vetëm njëzet minuta përmes parkut.\"",
+      "sentenceWithBlank": "Neither! I walk to the office because it only ___ twenty minutes through the park.",
+      "accepted": [
+        "takes"
       ],
-      "hintSq": "Përdor fjalën \"weekday\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "takes",
+        "walk",
+        "drive",
+        "arrive"
       ],
-      "explanationSq": "Në anglisht thuhet: \"On weekdays I wake up early.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Neither! I walk to the office because it only takes twenty minutes through the park.\"."
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"shift\" në kontekstin e mësimit?",
-      "options": [
-        "zgjohem",
-        "ngrihem nga shtrati",
-        "turn pune",
-        "dush"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Krahasimi i rutinave të mëngjesit»: \"A vjen me makinë në punë apo merr autobusin?\"",
+      "tokens": [
+        "take",
+        "work",
+        "the",
+        "have",
+        "drive",
+        "to",
+        "Do",
+        "bus",
+        "or",
+        "a",
+        "did",
+        "you"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "Do you drive to work or take the bus?",
+        "Do you drive to work or take the bus"
       ],
-      "explanationSq": "\"shift\" në shqip do të thotë \"turn pune\". Shembull: \"Her morning shift ends at two.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"Do you drive to work or take the bus?\"."
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "appointment",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Krahasimi i rutinave të mëngjesit», Ana thotë: \"That is a great habit. I usually get dressed in a hurry and barely catch the eight o'clock bus.\". Si i përgjigjet Mark?",
       "options": [
-        "wake up",
-        "appointment",
-        "get up",
-        "shower"
+        "You always look so awake at nine o'clock, Mark! What time do you wake up?",
+        "On weekdays I wake up at six thirty. I take a quick shower and brush my teeth right away.",
+        "Going to sleep before eleven helps a lot. Try setting your alarm ten minutes earlier tomorrow!",
+        "I am afraid I left my notebook on the bus."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"appointment\" (takim i caktuar)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Mark i përgjigjet natyrshëm: \"Going to sleep before eleven helps a lot. Try setting your alarm ten minutes earlier tomorrow!\"."
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"I mbarojmë shpejt punët e shtëpisë.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Krahasimi i rutinave të mëngjesit»: \"Dukesh gjithmonë kaq i kthjellët në orën nëntë, Mark!\"",
       "tokens": [
-        "We",
-        "finish",
-        "our",
-        "chores",
-        "quickly",
-        "is",
-        "are",
-        "to"
+        "You",
+        "so",
+        "awake",
+        "Mark",
+        "nine",
+        "always",
+        "look",
+        "at",
+        "o'clock"
       ],
       "acceptedEn": [
-        "We finish our chores quickly.",
-        "We finish our chores quickly"
+        "You always look so awake at nine o'clock, Mark!",
+        "You always look so awake at nine o'clock Mark"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"We finish our chores quickly.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"You always look so awake at nine o'clock, Mark!\"."
     },
     {
       "id": "a1-u06-daily-routine-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Laj rrobat të dielën.\"",
-      "acceptedEn": [
-        "I do the laundry on Sunday.",
-        "I do the laundry on Sunday"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Krahasimi i rutinave të mëngjesit» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u06-daily-routine-l03b-dialog-ex12-p1",
+          "en": "You always look so awake at nine o'clock, Mark! What time do you wake up?",
+          "sq": "Dukesh gjithmonë kaq i kthjellët në orën nëntë, Mark! Në ç'orë zgjohesh?"
+        },
+        {
+          "id": "a1-u06-daily-routine-l03b-dialog-ex12-p2",
+          "en": "On weekdays I wake up at six thirty. I take a quick shower and brush my teeth right away.",
+          "sq": "Në ditët e javës zgjohem në gjashtë e gjysmë. Bëj një dush të shpejtë dhe laj dhëmbët menjëherë."
+        },
+        {
+          "id": "a1-u06-daily-routine-l03b-dialog-ex12-p3",
+          "en": "Do you drive to work or take the bus?",
+          "sq": "A vjen me makinë në punë apo merr autobusin?"
+        },
+        {
+          "id": "a1-u06-daily-routine-l03b-dialog-ex12-p4",
+          "en": "Going to sleep before eleven helps a lot. Try setting your alarm ten minutes earlier tomorrow!",
+          "sq": "Të flesh para orës njëmbëdhjetë ndihmon shumë. Provo ta vësh alarmin dhjetë minuta më herët nesër!"
+        }
       ],
-      "hintSq": "Përdor fjalën \"laundry\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I do the laundry on Sunday.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Krahasimi i rutinave të mëngjesit»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Krahasimi i rutinave të mëngjesit",
+      "en": "Comparing Morning Routines",
+      "noteSq": "Ana dhe Marku flasin gjatë pushimit të kafesë për orarin e tyre të përditshëm."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Ana: You always look so awake at nine o'clock, Mark! What time do you wake up?",
+          "sq": "Ana: Dukesh gjithmonë kaq i kthjellët në orën nëntë, Mark! Në ç'orë zgjohesh?"
+        },
+        {
+          "en": "Mark: On weekdays I wake up at six thirty. I take a quick shower and brush my teeth right away.",
+          "sq": "Mark: Në ditët e javës zgjohem në gjashtë e gjysmë. Bëj një dush të shpejtë dhe laj dhëmbët menjëherë."
+        },
+        {
+          "en": "Ana: Do you drive to work or take the bus?",
+          "sq": "Ana: A vjen me makinë në punë apo merr autobusin?"
+        },
+        {
+          "en": "Mark: Neither! I walk to the office because it only takes twenty minutes through the park.",
+          "sq": "Mark: Asnjërën! Eci në këmbë deri në zyrë sepse zgjat vetëm njëzet minuta përmes parkut."
+        },
+        {
+          "en": "Ana: That is a great habit. I usually get dressed in a hurry and barely catch the eight o'clock bus.",
+          "sq": "Ana: Ky është zakon i shkëlqyer. Unë zakonisht vishem me nxitim dhe mezi kap autobusin e orës tetë."
+        },
+        {
+          "en": "Mark: Going to sleep before eleven helps a lot. Try setting your alarm ten minutes earlier tomorrow!",
+          "sq": "Mark: Të flesh para orës njëmbëdhjetë ndihmon shumë. Provo ta vësh alarmin dhjetë minuta më herët nesër!"
+        }
+      ]
     }
   ]
 }

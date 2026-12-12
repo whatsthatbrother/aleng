@@ -11,217 +11,254 @@
     {
       "id": "a2-u07-past-continuous-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"shadow\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Rrëfimi i një ngjarjeje të papritur», Dan të thotë: \"Hey! You said something funny happened yesterday afternoon. Where were you going?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "skenë / pamje",
-        "sfond",
-        "hije",
-        "turmë"
+        "A loud clap of thunder startled me and I dropped my bag of oranges!",
+        "A kind stranger helped me collect them, and we both ended up laughing.",
+        "Sorry, I forgot my umbrella on the train yesterday.",
+        "I was walking home across the square when a sudden downpour began."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"shadow\" në shqip do të thotë \"hije\". Shembull: \"Trees cast long shadows at dusk.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Vendos sfondin me 'was walking / was waiting'\", përgjigjja model është: \"I was walking home across the square when a sudden downpour began.\"."
     },
     {
       "id": "a2-u07-past-continuous-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "flash",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Rrëfimi i një ngjarjeje të papritur», Dan pyet: \"Oh no! What happened next?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "scene",
-        "background",
-        "flash",
-        "crowd"
+        "A loud clap of thunder startled me and I dropped my bag of oranges!",
+        "I was walking home across the square when a sudden downpour began.",
+        "A kind stranger helped me collect them, and we both ended up laughing.",
+        "The museum on the corner closes at five on Mondays."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Përdor Past Simple për veprimin që ndërpreu\" është: \"A loud clap of thunder startled me and I dropped my bag of oranges!\"."
+    },
+    {
+      "id": "a2-u07-past-continuous-l03d-speaking-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Rrëfimi i një ngjarjeje të papritur», Dan thotë: \"How did the story end?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "I was walking home across the square when a sudden downpour began.",
+        "A kind stranger helped me collect them, and we both ended up laughing.",
+        "A loud clap of thunder startled me and I dropped my bag of oranges!",
+        "I usually prefer green tea instead of cold lemonade."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"A kind stranger helped me collect them, and we both ended up laughing.\"."
+    },
+    {
+      "id": "a2-u07-past-continuous-l03d-speaking-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Dan në «Rrëfimi i një ngjarjeje të papritur» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Hey! You said something funny happened yesterday afternoon. Where were you going?",
+      "options": [
+        "Oh jo! Çfarë ndodhi pastaj?",
+        "Hej! The se ndodhi diçka qesharake dje pasdite. Ku po shkoje?",
+        "Si përfundoi historia?",
+        "A mund të më tregosh sa kushton bileta e trenit?"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Dan tha: \"Hey! You said something funny happened yesterday afternoon. Where were you going?\" → \"Hej! The se ndodhi diçka qesharake dje pasdite. Ku po shkoje?\"."
+    },
+    {
+      "id": "a2-u07-past-continuous-l03d-speaking-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Rrëfimi i një ngjarjeje të papritur» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "While I was walking home, a downpour started.",
+      "options": [
+        "I was carrying my bag when I dropped my keys.",
+        "A kind stranger helped me find them.",
+        "While I was walking home, a downpour started.",
+        "My cousin bought a yellow bicycle last winter."
       ],
       "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"flash\" (vetëtimë / ndriçim i shpejtë)."
-    },
-    {
-      "id": "a2-u07-past-continuous-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Bubullima e fortë tundi dritaret.\"",
-      "tokens": [
-        "Loud",
-        "thunder",
-        "shook",
-        "the",
-        "windows",
-        "is",
-        "are",
-        "to"
-      ],
-      "acceptedEn": [
-        "Loud thunder shook the windows.",
-        "Loud thunder shook the windows"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Loud thunder shook the windows.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u07-past-continuous-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Dëgjova hapa në korridor.\"",
-      "acceptedEn": [
-        "I heard footsteps in the hall.",
-        "I heard footsteps in the hall"
-      ],
-      "hintSq": "Përdor fjalën \"footstep\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"I heard footsteps in the hall.\"."
-    },
-    {
-      "id": "a2-u07-past-continuous-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"clue\" në kontekstin e mësimit?",
-      "options": [
-        "skenë / pamje",
-        "sfond",
-        "turmë",
-        "gjurmë / indicie"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"clue\" në shqip do të thotë \"gjurmë / indicie\". Shembull: \"The note gave us a clear clue.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"While I was walking home, a downpour started.\"."
     },
     {
       "id": "a2-u07-past-continuous-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "witness",
+      "promptSq": "Dëgjo pyetjen e tretë të Dan në «Rrëfimi i një ngjarjeje të papritur» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "How did the story end?",
       "options": [
-        "scene",
-        "background",
-        "crowd",
-        "witness"
+        "Hey! You said something funny happened yesterday afternoon. Where were you going?",
+        "Oh no! What happened next?",
+        "While I was walking home, a downpour started.",
+        "How did the story end?"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"witness\" (dëshmitar)."
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"How did the story end?\" (Si përfundoi historia?)."
     },
     {
       "id": "a2-u07-past-continuous-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Rrëfimi i një ngjarjeje të papritur» (Vendos sfondin me 'was walking / was waiting'):",
+      "sentenceWithBlank": "I ___ walking home across the square when a sudden downpour began.",
+      "accepted": [
+        "was"
+      ],
+      "options": [
+        "was",
+        "drop",
+        "explain",
+        "laugh"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I was walking home across the square when a sudden downpour began.\"."
+    },
+    {
+      "id": "a2-u07-past-continuous-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Rrëfimi i një ngjarjeje të papritur» (Përdor Past Simple për veprimin që ndërpreu):",
+      "sentenceWithBlank": "A loud clap of thunder startled me and I ___ my bag of oranges!",
+      "accepted": [
+        "dropped"
+      ],
+      "options": [
+        "dropped",
+        "footstep",
+        "clue",
+        "witness"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"A loud clap of thunder startled me and I dropped my bag of oranges!\"."
+    },
+    {
+      "id": "a2-u07-past-continuous-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Po ecnim buzë lumit.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Rrëfimi i një ngjarjeje të papritur» (Vendos sfondin me 'was walking / was waiting'):",
       "tokens": [
-        "We",
-        "were",
+        "I",
+        "began",
+        "square",
+        "when",
         "walking",
-        "by",
+        "home",
+        "a",
+        "do",
+        "across",
+        "sudden",
+        "in",
+        "were",
+        "downpour",
         "the",
-        "river",
-        "is",
-        "are",
-        "to"
+        "was"
       ],
       "acceptedEn": [
-        "We were walking by the river.",
-        "We were walking by the river"
+        "I was walking home across the square when a sudden downpour began.",
+        "I was walking home across the square when a sudden downpour began"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"I was walking home across the square when a sudden downpour began.\"."
+    },
+    {
+      "id": "a2-u07-past-continuous-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Rrëfimi i një ngjarjeje të papritur» (Përdor Past Simple për veprimin që ndërpreu):",
+      "tokens": [
+        "bag",
+        "startled",
+        "loud",
+        "and",
+        "of",
+        "A",
+        "oranges",
+        "of",
+        "thunder",
+        "clap",
+        "my",
+        "me",
+        "dropped",
+        "I"
+      ],
+      "acceptedEn": [
+        "A loud clap of thunder startled me and I dropped my bag of oranges!",
+        "A loud clap of thunder startled me and I dropped my bag of oranges"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"We were walking by the river.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u07-past-continuous-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Ajo po priste te porta.\"",
-      "acceptedEn": [
-        "She was waiting at the gate.",
-        "She was waiting at the gate"
-      ],
-      "hintSq": "Përdor fjalën \"wait\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"She was waiting at the gate.\"."
-    },
-    {
-      "id": "a2-u07-past-continuous-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"watch\" në kontekstin e mësimit?",
-      "options": [
-        "shikoj",
-        "skenë / pamje",
-        "sfond",
-        "turmë"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"watch\" në shqip do të thotë \"shikoj\". Shembull: \"They were watching the match.\""
-    },
-    {
-      "id": "a2-u07-past-continuous-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "cook",
-      "options": [
-        "cook",
-        "scene",
-        "background",
-        "crowd"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"cook\" (gatuaj)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"A loud clap of thunder startled me and I dropped my bag of oranges!\"."
     },
     {
       "id": "a2-u07-past-continuous-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ai po ngiste makinën përmes luginës.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Rrëfimi i një ngjarjeje të papritur» (Mbyll rrëfimin natyrshëm):",
       "tokens": [
-        "He",
-        "was",
-        "driving",
-        "through",
-        "the",
-        "valley",
-        "is",
-        "are",
-        "to"
+        "for",
+        "them",
+        "helped",
+        "collect",
+        "do",
+        "me",
+        "stranger",
+        "from",
+        "kind",
+        "A"
       ],
       "acceptedEn": [
-        "He was driving through the valley.",
-        "He was driving through the valley"
+        "A kind stranger helped me collect them"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"He was driving through the valley.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"A kind stranger helped me collect them\"."
     },
     {
       "id": "a2-u07-past-continuous-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Telefoni ra gjatë darkës.\"",
-      "acceptedEn": [
-        "The phone rang during dinner.",
-        "The phone rang during dinner"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Dan në «Rrëfimi i një ngjarjeje të papritur» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a2-u07-past-continuous-l03d-speaking-ex12-p1",
+          "en": "Hey! You said something funny happened yesterday afternoon. Where were you going?",
+          "sq": "Vendos sfondin me 'was walking / was waiting'"
+        },
+        {
+          "id": "a2-u07-past-continuous-l03d-speaking-ex12-p2",
+          "en": "Oh no! What happened next?",
+          "sq": "Përdor Past Simple për veprimin që ndërpreu"
+        },
+        {
+          "id": "a2-u07-past-continuous-l03d-speaking-ex12-p3",
+          "en": "How did the story end?",
+          "sq": "Mbyll rrëfimin natyrshëm"
+        }
       ],
-      "hintSq": "Përdor fjalën \"ring\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The phone rang during dinner.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Rrëfimi i një ngjarjeje të papritur»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Rrëfimi i një ngjarjeje të papritur",
+      "en": "While I was walking home, a downpour started.  •  I was carrying my bag when I dropped my keys.  •  A kind stranger helped me find them.",
+      "noteSq": "Po i tregon mikut tënd një situatë qesharake që të ndodhi ndërsa po ktheheshe në shtëpi. Objektivat: Përdor Past Continuous për sfondin ('was walking'); Përdor 'when' + Past Simple për ngjarjen e papritur; Trego si përfundoi historia."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Dan (Miku)",
+      "items": [
+        {
+          "en": "Dan: \"Hey! You said something funny happened yesterday afternoon. Where were you going?\"  →  Ti: \"I was walking home across the square when a sudden downpour began.\"",
+          "sq": "Hej! The se ndodhi diçka qesharake dje pasdite. Ku po shkoje? (Objektivi: Vendos sfondin me 'was walking / was waiting')"
+        },
+        {
+          "en": "Dan: \"Oh no! What happened next?\"  →  Ti: \"A loud clap of thunder startled me and I dropped my bag of oranges!\"",
+          "sq": "Oh jo! Çfarë ndodhi pastaj? (Objektivi: Përdor Past Simple për veprimin që ndërpreu)"
+        },
+        {
+          "en": "Dan: \"How did the story end?\"  →  Ti: \"A kind stranger helped me collect them, and we both ended up laughing.\"",
+          "sq": "Si përfundoi historia? (Objektivi: Mbyll rrëfimin natyrshëm)"
+        }
+      ]
     }
   ]
 }

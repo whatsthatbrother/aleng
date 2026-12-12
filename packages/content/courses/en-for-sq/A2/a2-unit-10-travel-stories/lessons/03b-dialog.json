@@ -11,215 +11,248 @@
     {
       "id": "a2-u10-travel-stories-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"border\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Fluturimi i vonuar në aeroport»: Pse është i shqetësuar Luani në fillim?",
       "options": [
-        "kufi",
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "doganë"
+        "Harroi pasaportën në shtëpi.",
+        "Nuk gjen kafenenë.",
+        "Ndoshta humbet avionin lidhës sepse fluturimi u vonua.",
+        "Valixhja e tij ishte shumë e rëndë."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"border\" në shqip do të thotë \"kufi\". Shembull: \"Show passports at the border.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'I might miss my connecting plane.'"
     },
     {
       "id": "a2-u10-travel-stories-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "currency",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Fluturimi i vonuar në aeroport»: Çfarë përfshihet me dhomën e hotelit për sonte?",
       "options": [
-        "luggage",
-        "baggage claim",
-        "currency",
-        "customs"
+        "Vetëm parkimi",
+        "Asgjë tjetër",
+        "Darka dhe transporti me taksi",
+        "Mëngjesi ('breakfast')"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"currency\" (monedhë)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'A hotel room near the airport and breakfast are included.'"
     },
     {
       "id": "a2-u10-travel-stories-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Paketo një përshtatës prize universal.\"",
-      "tokens": [
-        "Pack",
-        "a",
-        "universal",
-        "power",
-        "adapter",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Fluturimi i vonuar në aeroport»: Cilin fluturim zgjodhi Luani në fund?",
+      "options": [
+        "Fluturimin e nesërm në mëngjes",
+        "Fluturimin e mbrëmjes",
+        "U kthye në shtëpi me tren",
+        "Fluturimin e pasdites tjetër"
       ],
-      "acceptedEn": [
-        "Pack a universal power adapter.",
-        "Pack a universal power adapter"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Pack a universal power adapter.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Let's choose tomorrow morning's flight then.'"
     },
     {
       "id": "a2-u10-travel-stories-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Guida jonë lokale fliste anglisht shkëlqyeshëm.\"",
-      "acceptedEn": [
-        "Our local guide spoke great English.",
-        "Our local guide spoke great English"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Fluturimi i vonuar në aeroport», Luan thotë: \"Sure, here you go. Will my luggage move automatically to the next plane?\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Më falni. Fluturimi im për në Frankfurt u vonua dhe ndoshta e humbas avionin tjetër lidhës.",
+        "Sigurisht, ja ku i keni. A do të kalojë bagazhi im automatikisht në avionin tjetër?",
+        "Kërkoj falje për shqetësimin. A mund ta shoh pasaportën dhe kartën e imbarkimit, ju lutem?",
+        "Po, nëse ju rezervojmë në fluturimin e mbrëmjes, bagazhi juaj do të transferohet automatikisht."
       ],
-      "hintSq": "Përdor fjalën \"guide\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Our local guide spoke great English.\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Replika \"Sure, here you go. Will my luggage move automatically to the next plane?\" në shqip do të thotë: \"Sigurisht, ja ku i keni. A do të kalojë bagazhi im automatikisht në avionin tjetër?\"."
     },
     {
       "id": "a2-u10-travel-stories-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"delay\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Fluturimi i vonuar në aeroport» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Excuse me. My flight to Frankfurt was delayed, and I might miss my connecting plane.",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "vonoj",
-        "marrja e bagazheve",
-        "doganë"
+        "I apologize for the inconvenience. May I see your passport and boarding pass, please?",
+        "Excuse me. My flight to Frankfurt was delayed, and I might miss my connecting plane.",
+        "Sure, here you go. Will my luggage move automatically to the next plane?",
+        "Yes, if we book you on the evening flight, your luggage will be transferred automatically."
       ],
       "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"delay\" në shqip do të thotë \"vonoj\". Shembull: \"Fog delayed several morning flights.\""
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Excuse me. My flight to Frankfurt was delayed, and I might miss my connecting plane.\" (Më falni. Fluturimi im për në Frankfurt u vonua dhe ndoshta e humbas avionin tjetër lidhës.)."
     },
     {
       "id": "a2-u10-travel-stories-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "rebook",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Fluturimi i vonuar në aeroport» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "All done! Here is your new boarding pass and voucher. Safe travels!",
       "options": [
-        "luggage",
-        "baggage claim",
-        "customs",
-        "rebook"
+        "That's much more convenient! Let's choose tomorrow morning's flight then.",
+        "Let me check. Yes, a hotel room near the airport and breakfast are included for tonight.",
+        "All done! Here is your new boarding pass and voucher. Safe travels!",
+        "Thank you for your help, see you next week!"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"rebook\" (ri-rezervoj)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"All done! Here is your new boarding pass and voucher. Safe travels!\" (Gjithçka gati! Ja karta e re e imbarkimit dhe kuponi. Udhëtim të mbarë!)."
     },
     {
       "id": "a2-u10-travel-stories-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ata zëvendësuan kartën e thyer.\"",
-      "tokens": [
-        "They",
-        "replaced",
-        "the",
-        "broken",
-        "keycard",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Mark («Fluturimi i vonuar në aeroport»): \"Kërkoj falje për shqetësimin. A mund ta shoh pasaportën dhe kartën e imbarkimit, ju lutem?\"",
+      "sentenceWithBlank": "I apologize for the inconvenience. May I see your passport and ___ pass, please?",
+      "accepted": [
+        "boarding"
       ],
-      "acceptedEn": [
-        "They replaced the broken keycard.",
-        "They replaced the broken keycard"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"They replaced the broken keycard.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u10-travel-stories-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Linja ajrore gjeti valixhen e tij.\"",
-      "acceptedEn": [
-        "The airline located his suitcase.",
-        "The airline located his suitcase"
-      ],
-      "hintSq": "Përdor fjalën \"locate\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The airline located his suitcase.\"."
-    },
-    {
-      "id": "a2-u10-travel-stories-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"deliver\" në kontekstin e mësimit?",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "dorëzoj",
-        "doganë"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"deliver\" në shqip do të thotë \"dorëzoj\". Shembull: \"They delivered the bag to his hotel.\""
-    },
-    {
-      "id": "a2-u10-travel-stories-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "inform",
-      "options": [
-        "inform",
-        "luggage",
+        "boarding",
+        "concierge",
         "baggage claim",
         "customs"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"boarding\": \"I apologize for the inconvenience. May I see your passport and boarding pass, please?\"."
+    },
+    {
+      "id": "a2-u10-travel-stories-l03b-dialog-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Fluturimi i vonuar në aeroport»: \"Po, nëse ju rezervojmë në fluturimin e mbrëmjes, bagazhi juaj do të transferohet automatikisht.\"",
+      "sentenceWithBlank": "Yes, if we book you on the evening flight, your ___ will be transferred automatically.",
+      "accepted": [
+        "luggage"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"inform\" (informoj)."
+      "options": [
+        "luggage",
+        "lost and found",
+        "complaint",
+        "solution"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Yes, if we book you on the evening flight, your luggage will be transferred automatically.\"."
+    },
+    {
+      "id": "a2-u10-travel-stories-l03b-dialog-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Fluturimi i vonuar në aeroport»: \"Sigurisht, ja ku i keni.\"",
+      "tokens": [
+        "go",
+        "Sure",
+        "here",
+        "you",
+        "was",
+        "does",
+        "are"
+      ],
+      "acceptedEn": [
+        "Sure, here you go.",
+        "Sure here you go"
+      ],
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"Sure, here you go.\"."
+    },
+    {
+      "id": "a2-u10-travel-stories-l03b-dialog-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Fluturimi i vonuar në aeroport», Luan thotë: \"That's much more convenient! Let's choose tomorrow morning's flight then.\". Si i përgjigjet Mark?",
+      "options": [
+        "Excuse me. My flight to Frankfurt was delayed, and I might miss my connecting plane.",
+        "I apologize for the inconvenience. May I see your passport and boarding pass, please?",
+        "All done! Here is your new boarding pass and voucher. Safe travels!",
+        "I am afraid I left my notebook on the bus."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Mark i përgjigjet natyrshëm: \"All done! Here is your new boarding pass and voucher. Safe travels!\"."
     },
     {
       "id": "a2-u10-travel-stories-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ajo e menaxhoi vonesën me qetësi.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Fluturimi i vonuar në aeroport»: \"Më falni.\"",
       "tokens": [
-        "She",
-        "handled",
-        "the",
-        "delay",
-        "calmly",
-        "is",
-        "are",
-        "to"
+        "me",
+        "Excuse"
       ],
       "acceptedEn": [
-        "She handled the delay calmly.",
-        "She handled the delay calmly"
+        "Excuse me.",
+        "Excuse me"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"She handled the delay calmly.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"Excuse me.\"."
     },
     {
       "id": "a2-u10-travel-stories-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kapërcyem çdo pengesë udhëtimi.\"",
-      "acceptedEn": [
-        "We overcame every travel hurdle.",
-        "We overcame every travel hurdle"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Fluturimi i vonuar në aeroport» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a2-u10-travel-stories-l03b-dialog-ex12-p1",
+          "en": "Excuse me. My flight to Frankfurt was delayed, and I might miss my connecting plane.",
+          "sq": "Më falni. Fluturimi im për në Frankfurt u vonua dhe ndoshta e humbas avionin tjetër lidhës."
+        },
+        {
+          "id": "a2-u10-travel-stories-l03b-dialog-ex12-p2",
+          "en": "I apologize for the inconvenience. May I see your passport and boarding pass, please?",
+          "sq": "Kërkoj falje për shqetësimin. A mund ta shoh pasaportën dhe kartën e imbarkimit, ju lutem?"
+        },
+        {
+          "id": "a2-u10-travel-stories-l03b-dialog-ex12-p3",
+          "en": "Sure, here you go. Will my luggage move automatically to the next plane?",
+          "sq": "Sigurisht, ja ku i keni. A do të kalojë bagazhi im automatikisht në avionin tjetër?"
+        },
+        {
+          "id": "a2-u10-travel-stories-l03b-dialog-ex12-p4",
+          "en": "All done! Here is your new boarding pass and voucher. Safe travels!",
+          "sq": "Gjithçka gati! Ja karta e re e imbarkimit dhe kuponi. Udhëtim të mbarë!"
+        }
       ],
-      "hintSq": "Përdor fjalën \"overcome\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"We overcame every travel hurdle.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Fluturimi i vonuar në aeroport»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Fluturimi i vonuar në aeroport",
+      "en": "At the Airport Help Desk",
+      "noteSq": "Një udhëtar pyet në sportelin e linjës ajrore pasi fluturimi i tij u vonua."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Luan: Excuse me. My flight to Frankfurt was delayed, and I might miss my connecting plane.",
+          "sq": "Luan: Më falni. Fluturimi im për në Frankfurt u vonua dhe ndoshta e humbas avionin tjetër lidhës."
+        },
+        {
+          "en": "Mark: I apologize for the inconvenience. May I see your passport and boarding pass, please?",
+          "sq": "Mark: Kërkoj falje për shqetësimin. A mund ta shoh pasaportën dhe kartën e imbarkimit, ju lutem?"
+        },
+        {
+          "en": "Luan: Sure, here you go. Will my luggage move automatically to the next plane?",
+          "sq": "Luan: Sigurisht, ja ku i keni. A do të kalojë bagazhi im automatikisht në avionin tjetër?"
+        },
+        {
+          "en": "Mark: Yes, if we book you on the evening flight, your luggage will be transferred automatically.",
+          "sq": "Mark: Po, nëse ju rezervojmë në fluturimin e mbrëmjes, bagazhi juaj do të transferohet automatikisht."
+        },
+        {
+          "en": "Luan: What if I prefer traveling tomorrow morning instead? Could I get a hotel voucher?",
+          "sq": "Luan: Po sikur të preferoj të udhëtoj nesër në mëngjes? A mund të marr kupon hoteli?"
+        },
+        {
+          "en": "Mark: Let me check. Yes, a hotel room near the airport and breakfast are included for tonight.",
+          "sq": "Mark: Më lër të kontrolloj. Po, një dhomë hoteli pranë aeroportit dhe mëngjesi janë të përfshira për sonte."
+        },
+        {
+          "en": "Luan: That's much more convenient! Let's choose tomorrow morning's flight then.",
+          "sq": "Luan: Kjo është shumë më praktike! Le ta zgjedhim fluturimin e nesërm në mëngjes atëherë."
+        },
+        {
+          "en": "Mark: All done! Here is your new boarding pass and voucher. Safe travels!",
+          "sq": "Mark: Gjithçka gati! Ja karta e re e imbarkimit dhe kuponi. Udhëtim të mbarë!"
+        }
+      ]
     }
   ]
 }

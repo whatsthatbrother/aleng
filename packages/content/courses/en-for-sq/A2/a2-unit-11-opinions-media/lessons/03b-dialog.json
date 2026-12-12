@@ -11,216 +11,257 @@
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"comment\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Vizita te mjeku»: Që kur nuk është ndier mirë Genti?",
       "options": [
-        "koment",
-        "opinion / mendim",
-        "recension / vlerësim",
-        "artikull"
+        "Që nga e marta",
+        "Vetëm këtë mëngjes",
+        "Që nga muaji i kaluar",
+        "Që nga java e kaluar"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"comment\" në shqip do të thotë \"koment\". Shembull: \"Leave a constructive comment.\""
+      "errorTags": [],
+      "explanationSq": "'I've felt under the weather since Tuesday.'"
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "debate",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Vizita te mjeku»: Çfarë thotë doktoresha për antibiotikët?",
       "options": [
-        "debate",
-        "opinion",
-        "review",
-        "article"
+        "Duhet t'i marrë patjetër për 10 ditë.",
+        "Nuk ka nevojë t'i marrë ('don't have to take antibiotics').",
+        "Duhet të shkojë në spital.",
+        "Duhet të bëjë analizë gjaku menjëherë."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"debate\" (debat)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'You don't have to take antibiotics.'"
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Videot e shkurtra janë trend global.\"",
-      "tokens": [
-        "Short",
-        "videos",
-        "are",
-        "a",
-        "global",
-        "trend",
-        "is",
-        "to",
-        "the"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Vizita te mjeku»: Çfarë këshille i jep doktoresha?",
+      "options": [
+        "Të shkojë në punë normalisht.",
+        "Të vrapojë në park.",
+        "Të rrijë në shtëpi, të pushojë dhe të pijë çaj të ngrohtë.",
+        "Të udhëtojë menjëherë në mal."
       ],
-      "acceptedEn": [
-        "Short videos are a global trend.",
-        "Short videos are a global trend"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Short videos are a global trend.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'You should stay home and rest... drink warm tea.'"
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Shkruaj një përmbledhje tre-rreshtore.\"",
-      "acceptedEn": [
-        "Write a three-line summary.",
-        "Write a three-line summary"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Vizita te mjeku», Dr. Sarah thotë: \"Do you have a fever or any other symptoms?\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Mirëmëngjes, Genti. Faleminderit që caktove terminin. Si je ndier?",
+        "Jo shumë mirë, doktoreshë. Jam ndier pa qejf që nga e marta dhe kam dhimbje të fortë koke.",
+        "Po, mbrëmë kisha pak temperaturë dhe më dhemb pak fyti.",
+        "A ke temperaturë apo ndonjë simptomë tjetër?"
       ],
-      "hintSq": "Përdor fjalën \"summary\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Write a three-line summary.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Replika \"Do you have a fever or any other symptoms?\" në shqip do të thotë: \"A ke temperaturë apo ndonjë simptomë tjetër?\"."
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"agree\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Vizita te mjeku» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Good morning, Genti. Thank you for making an appointment. How have you been feeling?",
       "options": [
-        "opinion / mendim",
-        "bie dakord",
-        "recension / vlerësim",
-        "artikull"
+        "Not great, doctor. I've felt under the weather since Tuesday, and I have a bad headache.",
+        "Do you have a fever or any other symptoms?",
+        "Good morning, Genti. Thank you for making an appointment. How have you been feeling?",
+        "Yes, I had a mild fever last night, and my throat hurts a little."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"agree\" në shqip do të thotë \"bie dakord\". Shembull: \"I completely agree with your point.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Good morning, Genti. Thank you for making an appointment. How have you been feeling?\" (Mirëmëngjes, Genti. Faleminderit që caktove terminin. Si je ndier?)."
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "disagree",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Vizita te mjeku» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Thank you very much, doctor! I'll take it easy for the next two days.",
       "options": [
-        "opinion",
-        "disagree",
-        "review",
-        "article"
+        "No, you don't have to take antibiotics. Just drink warm tea and take these vitamins for five days.",
+        "Do I need a prescription for antibiotics?",
+        "Thank you for your help, see you next week!",
+        "Thank you very much, doctor! I'll take it easy for the next two days."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"disagree\" (nuk bie dakord)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Thank you very much, doctor! I'll take it easy for the next two days.\" (Faleminderit shumë, doktoreshë! Do ta marr shtruar këto dy ditët e ardhshme.)."
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Besoj se arsimi ndryshon jetët.\"",
-      "tokens": [
-        "I",
-        "believe",
-        "education",
-        "changes",
-        "lives",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Genti («Vizita te mjeku»): \"Jo shumë mirë, doktoreshë. Jam ndier pa qejf që nga e marta dhe kam dhimbje të fortë koke.\"",
+      "sentenceWithBlank": "Not great, doctor. I've felt ___ the weather since Tuesday, and I have a bad headache.",
+      "accepted": [
+        "under"
       ],
-      "acceptedEn": [
-        "I believe education changes lives.",
-        "I believe education changes lives"
+      "options": [
+        "under",
+        "disagree",
+        "review",
+        "editorial"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I believe education changes lives.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"under\": \"Not great, doctor. I've felt under the weather since Tuesday, and I have a bad headache.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Mendoj se ke të drejtë për këtë.\"",
-      "acceptedEn": [
-        "I suppose you are right about that.",
-        "I suppose you are right about that"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Vizita te mjeku»: \"Po, mbrëmë kisha pak temperaturë dhe më dhemb pak fyti.\"",
+      "sentenceWithBlank": "Yes, I had a mild fever last ___, and my throat hurts a little.",
+      "accepted": [
+        "night"
       ],
-      "hintSq": "Përdor fjalën \"suppose\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "night",
+        "podcast",
+        "broadcast",
+        "trailer"
       ],
-      "explanationSq": "Në anglisht thuhet: \"I suppose you are right about that.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Yes, I had a mild fever last night, and my throat hurts a little.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"argue\" në kontekstin e mësimit?",
-      "options": [
-        "opinion / mendim",
-        "recension / vlerësim",
-        "argumentoj",
-        "artikull"
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu «Vizita te mjeku»: \"A ke temperaturë apo ndonjë simptomë tjetër?\"",
+      "tokens": [
+        "you",
+        "other",
+        "a",
+        "symptoms",
+        "or",
+        "did",
+        "have",
+        "on",
+        "Do",
+        "at",
+        "any",
+        "fever"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
+      "acceptedEn": [
+        "Do you have a fever or any other symptoms?",
+        "Do you have a fever or any other symptoms"
       ],
-      "explanationSq": "\"argue\" në shqip do të thotë \"argumentoj\". Shembull: \"She argued her case with data.\""
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"Do you have a fever or any other symptoms?\"."
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "explain",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Vizita te mjeku», Dr. Sarah thotë: \"No, you don't have to take antibiotics. Just drink warm tea and take these vitamins for five days.\". Si i përgjigjet Genti?",
       "options": [
-        "opinion",
-        "review",
-        "explain",
-        "article"
+        "Thank you very much, doctor! I'll take it easy for the next two days.",
+        "Good morning, Genti. Thank you for making an appointment. How have you been feeling?",
+        "Not great, doctor. I've felt under the weather since Tuesday, and I have a bad headache.",
+        "I am afraid I left my notebook on the bus."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"explain\" (shpjegoj)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Genti i përgjigjet natyrshëm: \"Thank you very much, doctor! I'll take it easy for the next two days.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"E rekomandoj shumë këtë serial.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Vizita te mjeku»: \"Faleminderit që caktove terminin.\"",
       "tokens": [
-        "I",
-        "highly",
-        "recommend",
-        "this",
-        "series",
-        "is",
-        "are",
-        "to"
+        "for",
+        "an",
+        "Thank",
+        "making",
+        "you",
+        "appointment"
       ],
       "acceptedEn": [
-        "I highly recommend this series.",
-        "I highly recommend this series"
+        "Thank you for making an appointment.",
+        "Thank you for making an appointment"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"I highly recommend this series.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"Thank you for making an appointment.\"."
     },
     {
       "id": "a2-u11-opinions-media-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kritiko idetë, jo njerëzit.\"",
-      "acceptedEn": [
-        "Criticize ideas, not people.",
-        "Criticize ideas, not people"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Vizita te mjeku» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a2-u11-opinions-media-l03b-dialog-ex12-p1",
+          "en": "Good morning, Genti. Thank you for making an appointment. How have you been feeling?",
+          "sq": "Mirëmëngjes, Genti. Faleminderit që caktove terminin. Si je ndier?"
+        },
+        {
+          "id": "a2-u11-opinions-media-l03b-dialog-ex12-p2",
+          "en": "Not great, doctor. I've felt under the weather since Tuesday, and I have a bad headache.",
+          "sq": "Jo shumë mirë, doktoreshë. Jam ndier pa qejf që nga e marta dhe kam dhimbje të fortë koke."
+        },
+        {
+          "id": "a2-u11-opinions-media-l03b-dialog-ex12-p3",
+          "en": "Do you have a fever or any other symptoms?",
+          "sq": "A ke temperaturë apo ndonjë simptomë tjetër?"
+        },
+        {
+          "id": "a2-u11-opinions-media-l03b-dialog-ex12-p4",
+          "en": "Thank you very much, doctor! I'll take it easy for the next two days.",
+          "sq": "Faleminderit shumë, doktoreshë! Do ta marr shtruar këto dy ditët e ardhshme."
+        }
       ],
-      "hintSq": "Përdor fjalën \"criticize\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Criticize ideas, not people.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Vizita te mjeku»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Vizita te mjeku",
+      "en": "At the Doctor's Clinic",
+      "noteSq": "Një pacient flet me doktoreshën për simptomat e gripit dhe recetën."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Dr. Sarah: Good morning, Genti. Thank you for making an appointment. How have you been feeling?",
+          "sq": "Dr. Sarah: Mirëmëngjes, Genti. Faleminderit që caktove terminin. Si je ndier?"
+        },
+        {
+          "en": "Genti: Not great, doctor. I've felt under the weather since Tuesday, and I have a bad headache.",
+          "sq": "Genti: Jo shumë mirë, doktoreshë. Jam ndier pa qejf që nga e marta dhe kam dhimbje të fortë koke."
+        },
+        {
+          "en": "Dr. Sarah: Do you have a fever or any other symptoms?",
+          "sq": "Dr. Sarah: A ke temperaturë apo ndonjë simptomë tjetër?"
+        },
+        {
+          "en": "Genti: Yes, I had a mild fever last night, and my throat hurts a little.",
+          "sq": "Genti: Po, mbrëmë kisha pak temperaturë dhe më dhemb pak fyti."
+        },
+        {
+          "en": "Dr. Sarah: Let me check your temperature. Hmm, it looks like a seasonal cold. You should stay home and rest.",
+          "sq": "Dr. Sarah: Më lër të të mas temperaturën. Hmm, duket si ftohje sezonale. Duhet të rrish në shtëpi dhe të pushosh."
+        },
+        {
+          "en": "Genti: Do I need a prescription for antibiotics?",
+          "sq": "Genti: A më duhet recetë për antibiotikë?"
+        },
+        {
+          "en": "Dr. Sarah: No, you don't have to take antibiotics. Just drink warm tea and take these vitamins for five days.",
+          "sq": "Dr. Sarah: Jo, nuk ke pse të marrësh antibiotikë. Vetëm pi çaj të ngrohtë dhe merr këto vitamina për pesë ditë."
+        },
+        {
+          "en": "Genti: Thank you very much, doctor! I'll take it easy for the next two days.",
+          "sq": "Genti: Faleminderit shumë, doktoreshë! Do ta marr shtruar këto dy ditët e ardhshme."
+        }
+      ]
     }
   ]
 }

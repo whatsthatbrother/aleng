@@ -11,217 +11,231 @@
     {
       "id": "a1-u04-food-l03e-writing-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"juice\" në kontekstin e mësimit?",
+      "promptSq": "Për detyrën «Ushqimet e tua të preferuara» (mesazh), cila fjali hyrëse ka tonin dhe strukturën më të përshtatshme?",
       "options": [
-        "bukë",
-        "djathë",
-        "vezë",
-        "lëng frutash"
+        "Sincerely yours, signed at the beginning,",
+        "Please find attached invoice number four.",
+        "For breakfast I love warm bread with white cheese and fresh tomatoes.",
+        "Goodbye everyone, thanks for reading!"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"juice\" në shqip do të thotë \"lëng frutash\". Shembull: \"Fresh orange juice is sweet.\""
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Hyrja model e përshtatshme për këtë mesazh është: \"For breakfast I love warm bread with white cheese and fresh tomatoes.\"."
     },
     {
       "id": "a1-u04-food-l03e-writing-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "soup",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar idetë në tekstin «Ushqimet e tua të preferuara»: \"For breakfast I love warm bread with white cheese ___ fresh tomatoes.\"",
       "options": [
-        "soup",
-        "bread",
-        "cheese",
-        "egg"
+        "because",
+        "but",
+        "so",
+        "and"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"soup\" (supë)."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Lidhëza e saktë është \"and\" sepse lidh logjikisht pjesët e fjalisë."
     },
     {
       "id": "a1-u04-food-l03e-writing-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Do të doja një sallatë greke.\"",
-      "tokens": [
-        "I",
-        "would",
-        "like",
-        "a",
-        "Greek",
-        "salad",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Ushqimet e tua të preferuara» është e saktë gramatikisht dhe në pikësim?",
+      "options": [
+        "I usually drink black coffee without sugar, and I always add a glass of cold water.",
+        "usually drink black coffee without sugar, and I always add a glass of cold water.",
+        "I usually drink black coffee without sugar, and I always add glass of cold water.",
+        "I drink usually black coffee without sugar, and I always add a glass of cold water."
       ],
-      "acceptedEn": [
-        "I would like a Greek salad.",
-        "I would like a Greek salad"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"I would like a Greek salad.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjalia e saktë është: \"I usually drink black coffee without sugar, and I always add a glass of cold water.\". Kujdes përshtatjen kryefjalë-folje, parafjalët dhe pikësimin."
     },
     {
       "id": "a1-u04-food-l03e-writing-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Pula e pjekur me oriz është e shëndetshme.\"",
-      "acceptedEn": [
-        "Grilled chicken with rice is healthy.",
-        "Grilled chicken with rice is healthy"
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i përshtatet më mirë detyrës «Ushqimet e tua të preferuara»?",
+      "options": [
+        "Hello! My name is new and I start here.",
+        "In the afternoon I prefer green tea and a sweet red apple.",
+        "Dear Sir or Madam, I am opening this note.",
+        "Wait, I forgot what this message was about."
       ],
-      "hintSq": "Përdor fjalën \"chicken\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Grilled chicken with rice is healthy.\"."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Mbyllja model është: \"In the afternoon I prefer green tea and a sweet red apple.\"."
     },
     {
       "id": "a1-u04-food-l03e-writing-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"fish\" në kontekstin e mësimit?",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në tekstin model të «Ushqimet e tua të preferuara» — Përdor fjalën \"bread\" (bukë):",
+      "sentenceWithBlank": "For breakfast I love warm ___ with white cheese and fresh tomatoes.",
+      "accepted": [
+        "bread"
+      ],
       "options": [
-        "peshk",
-        "bukë",
-        "djathë",
-        "vezë"
+        "bread",
+        "bill",
+        "bakery",
+        "cheese"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"fish\" në shqip do të thotë \"peshk\". Shembull: \"We eat fresh fish near the sea.\""
+      "errorTags": [],
+      "explanationSq": "Në tekstin model përdoret \"bread\": \"For breakfast I love warm bread with white cheese and fresh tomatoes.\"."
     },
     {
       "id": "a1-u04-food-l03e-writing-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "meat",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë për «Ushqimet e tua të preferuara» — Përdor fjalën \"cheese\" (djathë):",
+      "sentenceWithBlank": "For breakfast I love warm bread with white ___ and fresh tomatoes.",
+      "accepted": [
+        "cheese"
+      ],
       "options": [
-        "bread",
-        "meat",
         "cheese",
-        "egg"
+        "juice",
+        "soup",
+        "salad"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"meat\" (mish)."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"cheese\": \"For breakfast I love warm bread with white cheese and fresh tomatoes.\"."
     },
     {
       "id": "a1-u04-food-l03e-writing-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Shto pak oriz anash.\"",
-      "tokens": [
-        "Add",
-        "some",
-        "rice",
-        "on",
-        "the",
-        "side",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë për «Ushqimet e tua të preferuara» — Përdor fjalën \"coffee\" (kafe):",
+      "sentenceWithBlank": "I usually drink black ___ without sugar, and I always add a glass of cold water.",
+      "accepted": [
+        "coffee"
       ],
-      "acceptedEn": [
-        "Add some rice on the side.",
-        "Add some rice on the side"
+      "options": [
+        "coffee",
+        "yogurt",
+        "orange",
+        "tomato"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Add some rice on the side.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur është \"coffee\": \"I usually drink black coffee without sugar, and I always add a glass of cold water.\"."
     },
     {
       "id": "a1-u04-food-l03e-writing-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Fëmijët i duan makaronat me salcë domate.\"",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për detyrën e shkrimit «Ushqimet e tua të preferuara»: \"Për mëngjes më pëlqen shumë buka e ngrohtë me djathë të bardhë dhe domate të freskëta.\"",
+      "tokens": [
+        "breakfast",
+        "tomatoes",
+        "love",
+        "I",
+        "For",
+        "and",
+        "warm",
+        "with",
+        "white",
+        "are",
+        "bread",
+        "was",
+        "does",
+        "fresh",
+        "cheese"
+      ],
       "acceptedEn": [
-        "Children love pasta with tomato sauce.",
-        "Children love pasta with tomato sauce"
+        "For breakfast I love warm bread with white cheese and fresh tomatoes.",
+        "For breakfast I love warm bread with white cheese and fresh tomatoes"
       ],
-      "hintSq": "Përdor fjalën \"pasta\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Children love pasta with tomato sauce.\"."
+      "errorTags": [],
+      "explanationSq": "Fjalia model është: \"For breakfast I love warm bread with white cheese and fresh tomatoes.\"."
     },
     {
       "id": "a1-u04-food-l03e-writing-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"fruit\" në kontekstin e mësimit?",
-      "options": [
-        "bukë",
-        "fruta",
-        "djathë",
-        "vezë"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"fruit\" në shqip do të thotë \"fruta\". Shembull: \"Eat fresh fruit every day.\""
-    },
-    {
-      "id": "a1-u04-food-l03e-writing-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "apple",
-      "options": [
-        "bread",
-        "cheese",
-        "apple",
-        "egg"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"apple\" (mollë)."
-    },
-    {
-      "id": "a1-u04-food-l03e-writing-ex11",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ky portokall është shumë i lëngshëm.\"",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë zhvilluese të «Ushqimet e tua të preferuara»: \"Zakonisht pi kafe të zezë pa sheqer dhe shtoj gjithmonë një gotë ujë të ftohtë.\"",
       "tokens": [
-        "This",
-        "orange",
-        "is",
-        "very",
-        "juicy",
-        "are",
-        "to",
-        "the"
+        "black",
+        "I",
+        "coffee",
+        "without",
+        "usually",
+        "sugar",
+        "drink"
       ],
       "acceptedEn": [
-        "This orange is very juicy.",
-        "This orange is very juicy"
+        "I usually drink black coffee without sugar"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"This orange is very juicy.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalisë është: \"I usually drink black coffee without sugar\"."
+    },
+    {
+      "id": "a1-u04-food-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse model për «Ushqimet e tua të preferuara»: \"Pasdite preferoj çaj jeshil dhe një mollë të kuqe të ëmbël.\"",
+      "tokens": [
+        "the",
+        "In",
+        "I",
+        "tea",
+        "and",
+        "prefer",
+        "to",
+        "have",
+        "green",
+        "did",
+        "apple",
+        "red",
+        "sweet",
+        "a",
+        "afternoon"
+      ],
+      "acceptedEn": [
+        "In the afternoon I prefer green tea and a sweet red apple.",
+        "In the afternoon I prefer green tea and a sweet red apple"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalia mbyllëse model është: \"In the afternoon I prefer green tea and a sweet red apple.\"."
+    },
+    {
+      "id": "a1-u04-food-l03e-writing-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga detyra «Ushqimet e tua të preferuara» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "For breakfast I love warm bread with white cheese and fresh tomatoes.",
+      "options": [
+        "I usually drink black coffee without sugar, and I always add a glass of cold water.",
+        "In the afternoon I prefer green tea and a sweet red apple.",
+        "For breakfast I love warm bread with white cheese and fresh tomatoes.",
+        "Please send the package to the northern station before noon."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"For breakfast I love warm bread with white cheese and fresh tomatoes.\"."
     },
     {
       "id": "a1-u04-food-l03e-writing-ex12",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Laji domatet para se t'i presësh.\"",
+      "promptSq": "Përkthe në anglisht këtë fjali model për «Ushqimet e tua të preferuara»: \"Për mëngjes më pëlqen shumë buka e ngrohtë me djathë të bardhë dhe domate të freskëta.\"",
       "acceptedEn": [
-        "Wash the tomatoes before slicing.",
-        "Wash the tomatoes before slicing"
+        "For breakfast I love warm bread with white cheese and fresh tomatoes.",
+        "For breakfast I love warm bread with white cheese and fresh tomatoes"
       ],
-      "hintSq": "Përdor fjalën \"tomato\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Wash the tomatoes before slicing.\"."
+      "hintSq": "Përdor fjalorin e detyrës («bread», «cheese»).",
+      "errorTags": [],
+      "explanationSq": "Përkthimi model në anglisht: \"For breakfast I love warm bread with white cheese and fresh tomatoes.\"."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Ushqimet e tua të preferuara",
+      "en": "Fjalët kyçe: bread  •  cheese  •  coffee (min. 25 fjalë)",
+      "noteSq": "Shkruaj një postim të shkurtër (të paktën 25 fjalë) për mëngjesin dhe drekën tënde të preferuar, duke përmendur pijen që zgjedh zakonisht. Kontrollo: Lidhje fjalitë me 'and' dhe 'but'; Përdore saktë fjalët e panumërueshme (bread, cheese, water); Kontrollove drejtshkrimin dhe shenjat e pikësimit."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "For breakfast I love warm bread with white cheese and fresh tomatoes. I usually drink black coffee without sugar, and I always add a glass of cold water. In the afternoon I prefer green tea and a sweet red apple.",
+          "sq": "Për mëngjes më pëlqen shumë buka e ngrohtë me djathë të bardhë dhe domate të freskëta. Zakonisht pi kafe të zezë pa sheqer dhe shtoj gjithmonë një gotë ujë të ftohtë. Pasdite preferoj çaj jeshil dhe një mollë të kuqe të ëmbël."
+        }
+      ]
     }
   ]
 }

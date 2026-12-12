@@ -11,218 +11,249 @@
     {
       "id": "a2-u10-travel-stories-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"lounge\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Zgjidhja e një fluturimi të vonuar», Mark të thotë: \"Good evening! How can I assist you today?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "sallë pritjeje",
-        "doganë"
+        "Okay, where is my luggage now, and can I get a hotel room for tonight?",
+        "Good evening. My flight was delayed by two hours, and I missed my next plane.",
+        "Great, thank you! Is breakfast included at the hotel?",
+        "Sorry, I forgot my umbrella on the train yesterday."
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"lounge\" në shqip do të thotë \"sallë pritjeje\". Shembull: \"We waited in the departure lounge.\""
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Shpjego se fluturimi yt u vonua ose u anulua.\", përgjigjja model është: \"Good evening. My flight was delayed by two hours, and I missed my next plane.\"."
     },
     {
       "id": "a2-u10-travel-stories-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "boarding",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Zgjidhja e një fluturimi të vonuar», Mark pyet: \"I'm sorry about that. Let me check your reservation. The next flight leaves tomorrow morning at 8 AM.\". Si përgjigjesh natyrshëm?",
       "options": [
-        "boarding",
-        "luggage",
-        "baggage claim",
-        "customs"
+        "Good evening. My flight was delayed by two hours, and I missed my next plane.",
+        "Great, thank you! Is breakfast included at the hotel?",
+        "Okay, where is my luggage now, and can I get a hotel room for tonight?",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"boarding\" (hipja në avion)."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Pyet për bagazhin tënd ('luggage') ose nëse ka hotel për sonte.\" është: \"Okay, where is my luggage now, and can I get a hotel room for tonight?\"."
     },
     {
       "id": "a2-u10-travel-stories-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ekuipazhi i kabinës ishte shumë ndihmues.\"",
-      "tokens": [
-        "The",
-        "cabin",
-        "crew",
-        "was",
-        "very",
-        "helpful",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Zgjidhja e një fluturimi të vonuar», Mark thotë: \"Your luggage is safe with us, and yes, we have reserved a hotel room near the terminal.\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Good evening. My flight was delayed by two hours, and I missed my next plane.",
+        "Okay, where is my luggage now, and can I get a hotel room for tonight?",
+        "I usually prefer green tea instead of cold lemonade.",
+        "Great, thank you! Is breakfast included at the hotel?"
       ],
-      "acceptedEn": [
-        "The cabin crew was very helpful.",
-        "The cabin crew was very helpful"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The cabin crew was very helpful.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"Great, thank you! Is breakfast included at the hotel?\"."
     },
     {
       "id": "a2-u10-travel-stories-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Linja ajrore na dha kupon ushqimi.\"",
-      "acceptedEn": [
-        "The airline gave us a meal voucher.",
-        "The airline gave us a meal voucher"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Mark në «Zgjidhja e një fluturimi të vonuar» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Good evening! How can I assist you today?",
+      "options": [
+        "Mirëmbrëma! Si mund t'ju ndihmoj sot?",
+        "Më vjen keq për këtë. Më lër të kontrolloj rezervimin. Fluturimi tjetër niset nesër në 8 të mëngjesit.",
+        "Bagazhi juaj është i sigurt te ne, dhe po, kemi rezervuar një dhomë hoteli pranë terminalit.",
+        "A mund të më tregosh sa kushton bileta e trenit?"
       ],
-      "hintSq": "Përdor fjalën \"voucher\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"The airline gave us a meal voucher.\"."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Mark tha: \"Good evening! How can I assist you today?\" → \"Mirëmbrëma! Si mund t'ju ndihmoj sot?\"."
     },
     {
       "id": "a2-u10-travel-stories-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"refund\" në kontekstin e mësimit?",
-      "options": [
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "doganë",
-        "rimbursim"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"refund\" në shqip do të thotë \"rimbursim\". Shembull: \"Ask for a refund if canceled.\""
-    },
-    {
-      "id": "a2-u10-travel-stories-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "compensation",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Zgjidhja e një fluturimi të vonuar» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "My flight was delayed",
       "options": [
-        "luggage",
-        "compensation",
-        "baggage claim",
-        "customs"
+        "Is my luggage safe?",
+        "My flight was delayed",
+        "Is breakfast included?",
+        "My cousin bought a yellow bicycle last winter."
       ],
       "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Fjala e dëgjuar është \"compensation\" (dëmshpërblim)."
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"My flight was delayed\"."
+    },
+    {
+      "id": "a2-u10-travel-stories-l03d-speaking-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e tretë të Mark në «Zgjidhja e një fluturimi të vonuar» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Your luggage is safe with us, and yes, we have reserved a hotel room near the terminal.",
+      "options": [
+        "Good evening! How can I assist you today?",
+        "I'm sorry about that. Let me check your reservation. The next flight leaves tomorrow morning at 8 AM.",
+        "Your luggage is safe with us, and yes, we have reserved a hotel room near the terminal.",
+        "My flight was delayed"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"Your luggage is safe with us, and yes, we have reserved a hotel room near the terminal.\" (Bagazhi juaj është i sigurt te ne, dhe po, kemi rezervuar një dhomë hoteli pranë terminalit.)."
     },
     {
       "id": "a2-u10-travel-stories-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Zgjidhja e një fluturimi të vonuar» (Shpjego se fluturimi yt u vonua ose u anulua.):",
+      "sentenceWithBlank": "Good evening. My ___ was delayed by two hours, and I missed my next plane.",
+      "accepted": [
+        "flight"
+      ],
+      "options": [
+        "flight",
+        "concierge",
+        "baggage claim",
+        "customs"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Good evening. My flight was delayed by two hours, and I missed my next plane.\"."
+    },
+    {
+      "id": "a2-u10-travel-stories-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Zgjidhja e një fluturimi të vonuar» (Pyet për bagazhin tënd ('luggage') ose nëse ka hotel për sonte.):",
+      "sentenceWithBlank": "Okay, where is my ___ now, and can I get a hotel room for tonight?",
+      "accepted": [
+        "luggage"
+      ],
+      "options": [
+        "luggage",
+        "complaint",
+        "solution",
+        "upgrade"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Okay, where is my luggage now, and can I get a hotel room for tonight?\"."
+    },
+    {
+      "id": "a2-u10-travel-stories-l03d-speaking-ex09",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kontrollo te sendet e humbura për çantën.\"",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Zgjidhja e një fluturimi të vonuar» (Shpjego se fluturimi yt u vonua ose u anulua.):",
       "tokens": [
-        "Check",
-        "lost",
-        "and",
-        "found",
-        "for",
-        "your",
-        "bag",
-        "is",
+        "evening",
         "are",
-        "to"
+        "was",
+        "Good",
+        "does"
       ],
       "acceptedEn": [
-        "Check lost and found for your bag.",
-        "Check lost and found for your bag"
+        "Good evening.",
+        "Good evening"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"Good evening.\"."
+    },
+    {
+      "id": "a2-u10-travel-stories-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Zgjidhja e një fluturimi të vonuar» (Pyet për bagazhin tënd ('luggage') ose nëse ka hotel për sonte.):",
+      "tokens": [
+        "a",
+        "and",
+        "my",
+        "now",
+        "can",
+        "tonight",
+        "I",
+        "room",
+        "get",
+        "is",
+        "where",
+        "luggage",
+        "for",
+        "Okay",
+        "hotel"
+      ],
+      "acceptedEn": [
+        "Okay, where is my luggage now, and can I get a hotel room for tonight?",
+        "Okay where is my luggage now and can I get a hotel room for tonight"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"Check lost and found for your bag.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a2-u10-travel-stories-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Paraqit një ankesë të sjellshme me shkrim.\"",
-      "acceptedEn": [
-        "Submit a polite written complaint.",
-        "Submit a polite written complaint"
-      ],
-      "hintSq": "Përdor fjalën \"complaint\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Submit a polite written complaint.\"."
-    },
-    {
-      "id": "a2-u10-travel-stories-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"solution\" në kontekstin e mësimit?",
-      "options": [
-        "zgjidhje",
-        "bagazhe (e panumërueshme)",
-        "marrja e bagazheve",
-        "doganë"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"solution\" në shqip do të thotë \"zgjidhje\". Shembull: \"Staff offered a quick solution.\""
-    },
-    {
-      "id": "a2-u10-travel-stories-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "insurance",
-      "options": [
-        "luggage",
-        "baggage claim",
-        "insurance",
-        "customs"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"insurance\" (sigurim udhëtimi)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"Okay, where is my luggage now, and can I get a hotel room for tonight?\"."
     },
     {
       "id": "a2-u10-travel-stories-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Milano ishte destinacioni i tij përfundimtar.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Zgjidhja e një fluturimi të vonuar» (Pyet nëse mëngjesi është i përfshirë.):",
       "tokens": [
-        "Milan",
-        "was",
-        "his",
-        "final",
-        "destination",
-        "is",
-        "are",
-        "to"
+        "breakfast",
+        "at",
+        "the",
+        "on",
+        "Is",
+        "in",
+        "hotel",
+        "were",
+        "included"
       ],
       "acceptedEn": [
-        "Milan was his final destination.",
-        "Milan was his final destination"
+        "Is breakfast included at the hotel?",
+        "Is breakfast included at the hotel"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Milan was his final destination.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"Is breakfast included at the hotel?\"."
     },
     {
       "id": "a2-u10-travel-stories-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Merr rrugën bregdetare drejt jugut.\"",
-      "acceptedEn": [
-        "Take the coastal route south.",
-        "Take the coastal route south"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Mark në «Zgjidhja e një fluturimi të vonuar» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a2-u10-travel-stories-l03d-speaking-ex12-p1",
+          "en": "Good evening! How can I assist you today?",
+          "sq": "Shpjego se fluturimi yt u vonua ose u anulua."
+        },
+        {
+          "id": "a2-u10-travel-stories-l03d-speaking-ex12-p2",
+          "en": "I'm sorry about that. Let me check your reservation. The next flight leaves tomorrow morning at 8 AM.",
+          "sq": "Pyet për bagazhin tënd ('luggage') ose nëse ka hotel për sonte."
+        },
+        {
+          "id": "a2-u10-travel-stories-l03d-speaking-ex12-p3",
+          "en": "Your luggage is safe with us, and yes, we have reserved a hotel room near the terminal.",
+          "sq": "Pyet nëse mëngjesi është i përfshirë."
+        }
       ],
-      "hintSq": "Përdor fjalën \"route\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Take the coastal route south.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Zgjidhja e një fluturimi të vonuar»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Zgjidhja e një fluturimi të vonuar",
+      "en": "My flight was delayed  •  Is my luggage safe?  •  Is breakfast included?  •  Could I get a refund?",
+      "noteSq": "Fluturimi yt u vonua në aeroport dhe po rregullon biletën tjetër e hotelin. Objektivat: Shpjego që fluturimi u vonua ('My flight was delayed'); Pyet për bagazhin ('luggage') pa e vënë në shumës; Kërko një hotel ose rimbursim me 'Could I...?'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Mark (Agjenti në sportelin e aeroportit)",
+      "items": [
+        {
+          "en": "Mark: \"Good evening! How can I assist you today?\"  →  Ti: \"Good evening. My flight was delayed by two hours, and I missed my next plane.\"",
+          "sq": "Mirëmbrëma! Si mund t'ju ndihmoj sot? (Objektivi: Shpjego se fluturimi yt u vonua ose u anulua.)"
+        },
+        {
+          "en": "Mark: \"I'm sorry about that. Let me check your reservation. The next flight leaves tomorrow morning at 8 AM.\"  →  Ti: \"Okay, where is my luggage now, and can I get a hotel room for tonight?\"",
+          "sq": "Më vjen keq për këtë. Më lër të kontrolloj rezervimin. Fluturimi tjetër niset nesër në 8 të mëngjesit. (Objektivi: Pyet për bagazhin tënd ('luggage') ose nëse ka hotel për sonte.)"
+        },
+        {
+          "en": "Mark: \"Your luggage is safe with us, and yes, we have reserved a hotel room near the terminal.\"  →  Ti: \"Great, thank you! Is breakfast included at the hotel?\"",
+          "sq": "Bagazhi juaj është i sigurt te ne, dhe po, kemi rezervuar një dhomë hoteli pranë terminalit. (Objektivi: Pyet nëse mëngjesi është i përfshirë.)"
+        },
+        {
+          "en": "Mark: \"Yes, breakfast is included! Here is your new boarding pass for tomorrow. Safe travels!\"  →  Ti: \"Thank you so much for your help! Have a good evening.\"",
+          "sq": "Po, mëngjesi është i përfshirë! Ja karta e re e imbarkimit për nesër. Udhëtim të mbarë! (Objektivi: Falëndero agjentin dhe thuaj natën e mirë.)"
+        }
+      ]
     }
   ]
 }

@@ -139,7 +139,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "parking",
+          "meaningSq": "vendqëndrim makinash",
           "exampleEn": "Is there free parking near here?",
           "exampleSq": "A ka parking falas këtu afër?",
           "collocations": []
@@ -148,48 +148,48 @@
     },
     {
       "id": "v-a1-u07-city-left",
-      "lemma": "left",
-      "pos": "adverb",
-      "ipaUs": "/left/",
-      "ipaUk": "/left/",
+      "lemma": "fountain",
+      "pos": "noun",
+      "ipaUs": "/fountain/",
+      "ipaUk": "/fountain/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "majtas",
-          "exampleEn": "Turn left at the second street.",
-          "exampleSq": "Kthehu majtas te rruga e dytë.",
+          "meaningSq": "shatërvan",
+          "exampleEn": "Children gather by the stone fountain.",
+          "exampleSq": "Fëmijët mblidhen pranë shatërvanit prej guri.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a1-u07-city-right",
-      "lemma": "right",
-      "pos": "adverb",
-      "ipaUs": "/right/",
-      "ipaUk": "/right/",
+      "lemma": "monument",
+      "pos": "noun",
+      "ipaUs": "/monument/",
+      "ipaUk": "/monument/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "djathtas",
-          "exampleEn": "The shop is on your right.",
-          "exampleSq": "Dyqani është në të djathtën tënde.",
+          "meaningSq": "kuptimi shqip: monument",
+          "exampleEn": "The bronze monument stands downtown.",
+          "exampleSq": "Monumenti prej bronzi qëndron në qendër.",
           "collocations": []
         }
       ]
     },
     {
       "id": "v-a1-u07-city-straight",
-      "lemma": "straight",
-      "pos": "adverb",
-      "ipaUs": "/straight/",
-      "ipaUk": "/straight/",
+      "lemma": "town hall",
+      "pos": "noun",
+      "ipaUs": "/town-hall/",
+      "ipaUk": "/town-hall/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "drejt",
-          "exampleEn": "Go straight for two blocks.",
-          "exampleSq": "Ec drejt për dy blloqe.",
+          "meaningSq": "bashki",
+          "exampleEn": "The town hall faces the central park.",
+          "exampleSq": "Bashkia sheh nga parku qendror.",
           "collocations": []
         }
       ]
@@ -411,7 +411,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "modern",
+          "meaningSq": "bashkëkohor / i kohës",
           "exampleEn": "They built a modern library.",
           "exampleSq": "Ndërtuan një bibliotekë moderne.",
           "collocations": []
@@ -537,15 +537,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"train station\" në kontekstin e mësimit?",
       "options": [
-        "rrugë",
-        "bulevard",
+        "prapa",
+        "bllok ndërtesash",
         "stacion treni",
-        "shesh"
+        "kthehem"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"train station\" në shqip do të thotë \"stacion treni\". Shembull: \"Where is the main train station?\""
     },
     {
@@ -554,12 +552,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "parking",
       "options": [
-        "street",
-        "avenue",
-        "square",
-        "parking"
+        "bridge",
+        "parking",
+        "sidewalk",
+        "museum"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -599,8 +597,7 @@
       ],
       "hintSq": "Përdor fjalën \"right\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The shop is on your right.\"."
     },
@@ -609,15 +606,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"straight\" në kontekstin e mësimit?",
       "options": [
-        "rrugë",
-        "bulevard",
+        "arrij (një vend)",
+        "majtas",
         "shesh",
         "drejt"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"straight\" në shqip do të thotë \"drejt\". Shembull: \"Go straight for two blocks.\""
     },
     {
@@ -626,12 +621,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "near",
       "options": [
+        "block",
+        "crowded",
         "near",
-        "street",
-        "avenue",
-        "square"
+        "turn"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -671,8 +666,7 @@
       ],
       "hintSq": "Përdor fjalën \"between\".",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
       "explanationSq": "Në anglisht thuhet: \"The café is between two banks.\"."
     },
@@ -682,14 +676,12 @@
       "promptSq": "Çfarë do të thotë \"behind\" në kontekstin e mësimit?",
       "options": [
         "prapa",
-        "rrugë",
-        "bulevard",
-        "shesh"
+        "vija të bardha",
+        "bankë",
+        "stacion autobusi"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"behind\" në shqip do të thotë \"prapa\". Shembull: \"The garden is behind the house.\""
     },
     {
@@ -698,12 +690,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "opposite",
       "options": [
-        "street",
-        "opposite",
-        "avenue",
-        "square"
+        "corner",
+        "intersection",
+        "library",
+        "opposite"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -741,10 +733,7 @@
         "Walk three blocks north"
       ],
       "hintSq": "Përdor fjalën \"block\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Walk three blocks north.\"."
     }
   ]

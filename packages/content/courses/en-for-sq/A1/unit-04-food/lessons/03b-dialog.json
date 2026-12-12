@@ -11,218 +11,246 @@
     {
       "id": "a1-u04-food-l03b-dialog-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"fruit\" në kontekstin e mësimit?",
+      "promptSq": "Nga dialogu «Dreka në një kafene lagjeje»: Çfarë pijesh porosit Besa në fillim?",
       "options": [
-        "bukë",
-        "djathë",
-        "fruta",
-        "vezë"
+        "Lëng portokalli dhe ujë pa gaz",
+        "Çaj jeshil dhe ujë me gaz",
+        "Kafe me qumësht dhe limonadë",
+        "Lëng molle dhe kakao"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"fruit\" në shqip do të thotë \"fruta\". Shembull: \"Eat fresh fruit every day.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Besa kërkon \"a glass of fresh orange juice and a bottle of still water\"."
     },
     {
       "id": "a1-u04-food-l03b-dialog-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "apple",
+      "kind": "multiple_choice",
+      "promptSq": "Detaj nga «Dreka në një kafene lagjeje»: Si e kërkon Besa kafenë e saj?",
       "options": [
-        "bread",
-        "cheese",
-        "egg",
-        "apple"
+        "Me qumësht të ftohtë",
+        "Kafe të zezë pa sheqer",
+        "Me dy lugë sheqer",
+        "Kafe të gjatë me akull"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"apple\" (mollë)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Ajo thotë: \"Just a black coffee without sugar\"."
     },
     {
       "id": "a1-u04-food-l03b-dialog-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ky portokall është shumë i lëngshëm.\"",
-      "tokens": [
-        "This",
-        "orange",
-        "is",
-        "very",
-        "juicy",
-        "are",
-        "to",
-        "the"
+      "kind": "multiple_choice",
+      "promptSq": "Kuptimi i bisedës «Dreka në një kafene lagjeje»: Si do ta paguajë Besa faturën?",
+      "options": [
+        "Me para në dorë",
+        "Me kupon zbritjeje",
+        "Me kartë bankare",
+        "Përmes një miku"
       ],
-      "acceptedEn": [
-        "This orange is very juicy.",
-        "This orange is very juicy"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"This orange is very juicy.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Besa thotë në fund: \"I will pay by card.\""
     },
     {
       "id": "a1-u04-food-l03b-dialog-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Laji domatet para se t'i presësh.\"",
-      "acceptedEn": [
-        "Wash the tomatoes before slicing.",
-        "Wash the tomatoes before slicing"
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Dreka në një kafene lagjeje», Waiter thotë: \"Great choice. Are you ready to order food as well?\". Çfarë kuptimi ka kjo replikë?",
+      "options": [
+        "Mirë se vini! Ja lista e ushqimeve. A dëshironi diçka për të pirë në fillim?",
+        "Po, ju lutem. Do të doja një gotë lëng portokalli të freskët dhe një shishe ujë pa gaz.",
+        "Po. A mund të marr një sanduiç me djathë në bukë të ngrohtë dhe një supë të vogël me domate?",
+        "Zgjedhje e shkëlqyer. A jeni gati të porosisni edhe ushqimin?"
       ],
-      "hintSq": "Përdor fjalën \"tomato\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Wash the tomatoes before slicing.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Replika \"Great choice. Are you ready to order food as well?\" në shqip do të thotë: \"Zgjedhje e shkëlqyer. A jeni gati të porosisni edhe ushqimin?\"."
     },
     {
       "id": "a1-u04-food-l03b-dialog-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"potato\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën hyrëse të dialogut «Dreka në një kafene lagjeje» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Welcome! Here is the menu. Would you like something to drink first?",
       "options": [
-        "bukë",
-        "djathë",
-        "vezë",
-        "patate"
+        "Welcome! Here is the menu. Would you like something to drink first?",
+        "Yes, please. I would like a glass of fresh orange juice and a bottle of still water.",
+        "Great choice. Are you ready to order food as well?",
+        "Yes. Can I have a cheese sandwich on warm bread and a small tomato soup?"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"potato\" në shqip do të thotë \"patate\". Shembull: \"Baked potatoes taste delicious.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Në hapje të dialogut dëgjohet: \"Welcome! Here is the menu. Would you like something to drink first?\" (Mirë se vini! Ja lista e ushqimeve. A dëshironi diçka për të pirë në fillim?)."
     },
     {
       "id": "a1-u04-food-l03b-dialog-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "cake",
+      "promptSq": "Dëgjo replikën mbyllëse të dialogut «Dreka në një kafene lagjeje» dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Just a black coffee without sugar, and then the bill, please. I will pay by card.",
       "options": [
-        "cake",
-        "bread",
-        "cheese",
-        "egg"
+        "Of course. Would you like any coffee or dessert after lunch?",
+        "Just a black coffee without sugar, and then the bill, please. I will pay by card.",
+        "Yes. Can I have a cheese sandwich on warm bread and a small tomato soup?",
+        "Thank you for your help, see you next week!"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"cake\" (tortë / kek)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut thuhet: \"Just a black coffee without sugar, and then the bill, please. I will pay by card.\" (Vetëm një kafe të zezë pa sheqer, dhe pastaj faturën, ju lutem. Do të paguaj me kartë.)."
     },
     {
       "id": "a1-u04-food-l03b-dialog-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A mund ta shohim menunë, ju lutem?\"",
-      "tokens": [
-        "Could",
-        "we",
-        "see",
-        "the",
-        "menu",
-        "please",
-        "is",
-        "are",
-        "to"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Besa («Dreka në një kafene lagjeje»): \"Po, ju lutem. Do të doja një gotë lëng portokalli të freskët dhe një shishe ujë pa gaz.\"",
+      "sentenceWithBlank": "Yes, please. I would like a glass of fresh ___ juice and a bottle of still water.",
+      "accepted": [
+        "orange"
       ],
-      "acceptedEn": [
-        "Could we see the menu, please?",
-        "Could we see the menu, please"
+      "options": [
+        "orange",
+        "bill",
+        "bakery",
+        "cheese"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Could we see the menu, please?\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Fjala e duhur në dialog është \"orange\": \"Yes, please. I would like a glass of fresh orange juice and a bottle of still water.\"."
     },
     {
       "id": "a1-u04-food-l03b-dialog-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Kamarieri sjell pijet tona.\"",
-      "acceptedEn": [
-        "The waiter brings our drinks.",
-        "The waiter brings our drinks"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso frazën nga dialogu «Dreka në një kafene lagjeje»: \"Po. A mund të marr një sanduiç me djathë në bukë të ngrohtë dhe një supë të vogël me domate?\"",
+      "sentenceWithBlank": "Yes. Can I have a cheese sandwich on warm ___ and a small tomato soup?",
+      "accepted": [
+        "bread"
       ],
-      "hintSq": "Përdor fjalën \"waiter\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+      "options": [
+        "bread",
+        "soup",
+        "salad",
+        "chicken"
       ],
-      "explanationSq": "Në anglisht thuhet: \"The waiter brings our drinks.\"."
+      "errorTags": [],
+      "explanationSq": "Në dialog fjalia e plotë është: \"Yes. Can I have a cheese sandwich on warm bread and a small tomato soup?\"."
     },
     {
       "id": "a1-u04-food-l03b-dialog-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"cup\" në kontekstin e mësimit?",
-      "options": [
-        "filxhan",
-        "bukë",
-        "djathë",
-        "vezë"
-      ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"cup\" në shqip do të thotë \"filxhan\". Shembull: \"A cup of espresso costs one euro.\""
-    },
-    {
-      "id": "a1-u04-food-l03b-dialog-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "glass",
-      "options": [
-        "bread",
-        "glass",
-        "cheese",
-        "egg"
-      ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"glass\" (gotë)."
-    },
-    {
-      "id": "a1-u04-food-l03b-dialog-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Na duhet një shishe ujë natyral.\"",
+      "promptSq": "Ndërto fjalinë nga dialogu «Dreka në një kafene lagjeje»: \"A jeni gati të porosisni edhe ushqimin?\"",
       "tokens": [
-        "We",
-        "need",
+        "did",
+        "as",
+        "have",
+        "well",
+        "you",
+        "order",
+        "ready",
+        "Are",
+        "food",
         "a",
-        "bottle",
-        "of",
-        "still",
-        "water",
-        "is",
-        "are",
         "to"
       ],
       "acceptedEn": [
-        "We need a bottle of still water.",
-        "We need a bottle of still water"
+        "Are you ready to order food as well?",
+        "Are you ready to order food as well"
+      ],
+      "errorTags": [],
+      "explanationSq": "Replika e saktë në dialog është: \"Are you ready to order food as well?\"."
+    },
+    {
+      "id": "a1-u04-food-l03b-dialog-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Në «Dreka në një kafene lagjeje», Waiter thotë: \"Of course. Would you like any coffee or dessert after lunch?\". Si i përgjigjet Besa?",
+      "options": [
+        "Just a black coffee without sugar, and then the bill, please. I will pay by card.",
+        "Welcome! Here is the menu. Would you like something to drink first?",
+        "Yes, please. I would like a glass of fresh orange juice and a bottle of still water.",
+        "I am afraid I left my notebook on the bus."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Besa i përgjigjet natyrshëm: \"Just a black coffee without sugar, and then the bill, please. I will pay by card.\"."
+    },
+    {
+      "id": "a1-u04-food-l03b-dialog-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës nga dialogu «Dreka në një kafene lagjeje»: \"Ja lista e ushqimeve.\"",
+      "tokens": [
+        "is",
+        "menu",
+        "the",
+        "Here"
+      ],
+      "acceptedEn": [
+        "Here is the menu.",
+        "Here is the menu"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"We need a bottle of still water.\". Kujdes rendin e fjalëve dhe nyjet."
+      "explanationSq": "Rendi i saktë i fjalëve është: \"Here is the menu.\"."
     },
     {
       "id": "a1-u04-food-l03b-dialog-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Vëre bukën në pjatë.\"",
-      "acceptedEn": [
-        "Put the bread on the plate.",
-        "Put the bread on the plate"
+      "kind": "match_pairs",
+      "promptSq": "Lidh replikat e dialogut «Dreka në një kafene lagjeje» me përkthimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u04-food-l03b-dialog-ex12-p1",
+          "en": "Welcome! Here is the menu. Would you like something to drink first?",
+          "sq": "Mirë se vini! Ja lista e ushqimeve. A dëshironi diçka për të pirë në fillim?"
+        },
+        {
+          "id": "a1-u04-food-l03b-dialog-ex12-p2",
+          "en": "Yes, please. I would like a glass of fresh orange juice and a bottle of still water.",
+          "sq": "Po, ju lutem. Do të doja një gotë lëng portokalli të freskët dhe një shishe ujë pa gaz."
+        },
+        {
+          "id": "a1-u04-food-l03b-dialog-ex12-p3",
+          "en": "Great choice. Are you ready to order food as well?",
+          "sq": "Zgjedhje e shkëlqyer. A jeni gati të porosisni edhe ushqimin?"
+        },
+        {
+          "id": "a1-u04-food-l03b-dialog-ex12-p4",
+          "en": "Just a black coffee without sugar, and then the bill, please. I will pay by card.",
+          "sq": "Vetëm një kafe të zezë pa sheqer, dhe pastaj faturën, ju lutem. Do të paguaj me kartë."
+        }
       ],
-      "hintSq": "Përdor fjalën \"plate\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Put the bread on the plate.\"."
+      "errorTags": [],
+      "explanationSq": "Këto janë replikat kryesore nga dialogu «Dreka në një kafene lagjeje»."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Dreka në një kafene lagjeje",
+      "en": "Lunch at a Neighborhood Café",
+      "noteSq": "Besa porosit drekë dhe pije në një kafene të qetë dhe kërkon faturën në fund."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Waiter: Welcome! Here is the menu. Would you like something to drink first?",
+          "sq": "Waiter: Mirë se vini! Ja lista e ushqimeve. A dëshironi diçka për të pirë në fillim?"
+        },
+        {
+          "en": "Besa: Yes, please. I would like a glass of fresh orange juice and a bottle of still water.",
+          "sq": "Besa: Po, ju lutem. Do të doja një gotë lëng portokalli të freskët dhe një shishe ujë pa gaz."
+        },
+        {
+          "en": "Waiter: Great choice. Are you ready to order food as well?",
+          "sq": "Waiter: Zgjedhje e shkëlqyer. A jeni gati të porosisni edhe ushqimin?"
+        },
+        {
+          "en": "Besa: Yes. Can I have a cheese sandwich on warm bread and a small tomato soup?",
+          "sq": "Besa: Po. A mund të marr një sanduiç me djathë në bukë të ngrohtë dhe një supë të vogël me domate?"
+        },
+        {
+          "en": "Waiter: Of course. Would you like any coffee or dessert after lunch?",
+          "sq": "Waiter: Sigurisht. A dëshironi kafe ose ëmbëlsirë pas drekës?"
+        },
+        {
+          "en": "Besa: Just a black coffee without sugar, and then the bill, please. I will pay by card.",
+          "sq": "Besa: Vetëm një kafe të zezë pa sheqer, dhe pastaj faturën, ju lutem. Do të paguaj me kartë."
+        }
+      ]
     }
   ]
 }

@@ -12,12 +12,12 @@
       "kind": "multiple_choice",
       "promptSq": "Cila fjali është e saktë?",
       "options": [
+        "I always go to the gym.",
         "I go always to the gym.",
         "I never don't go to the gym.",
-        "I always go to the gym.",
         "She go to the gym."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "'Always' vendoset para foljes kryesore 'go'.",
       "errorTags": [
         "ALB_WORD_ORDER"
@@ -29,11 +29,11 @@
       "promptSq": "Te fjala 'walk', cila shkronjë NUK lexohet?",
       "options": [
         "w",
+        "l",
         "a",
-        "k",
-        "l"
+        "k"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "'Walk' shqiptohet /wɔːk/ — shkronja 'l' është e heshtur.",
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
@@ -58,11 +58,11 @@
       "audioTextEn": "Sounds good to me!",
       "options": [
         "Ndoshta herën tjetër!",
-        "Më duket ide e mirë!",
         "Jam i zënë sonte.",
+        "Më duket ide e mirë!",
         "Shkoj në palestër."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Sounds good to me!' përdoret kur pranon një propozim.",
       "errorTags": []
     },
@@ -92,16 +92,14 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"travel\"?",
       "options": [
+        "prodhim kinematografik",
+        "aktivitet fizik garues",
         "udhëtoj",
-        "blej",
-        "shkruaj",
-        "lexoj"
+        "basketboll"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "\"travel\" do të thotë \"udhëtoj\". Shembull: \"They love traveling in summer.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u11-l04-checkpoint-ex07",
@@ -128,18 +126,16 @@
     {
       "id": "a1-u11-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"piano\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"She practices the violin every evening.\", çfarë do të thotë \"violin\"?",
       "options": [
-        "hobi",
-        "piano",
-        "muzikë",
-        "këngë"
+        "fitoj (garën)",
+        "humbas",
+        "udhëtoj",
+        "violinë"
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"piano\" në shqip do të thotë \"piano\". Shembull: \"She practices piano every afternoon.\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "\"violin\" në shqip do të thotë \"violinë\" («Ajo praktikon violinën çdo mbrëmje.»)."
     },
     {
       "id": "a1-u11-l04-checkpoint-ex09",
@@ -147,12 +143,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "film",
       "options": [
-        "hobby",
-        "music",
-        "film",
-        "song"
+        "pottery",
+        "song",
+        "piano",
+        "film"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -202,15 +198,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"sport\" në kontekstin e mësimit?",
       "options": [
-        "hobi",
-        "muzikë",
-        "sport",
-        "këngë"
+        "aktivitet fizik garues",
+        "këngë",
+        "libër",
+        "tenis"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 0,
+      "errorTags": [],
       "explanationSq": "\"sport\" në shqip do të thotë \"sport\". Shembull: \"Which sport do you enjoy most?\""
     }
   ]

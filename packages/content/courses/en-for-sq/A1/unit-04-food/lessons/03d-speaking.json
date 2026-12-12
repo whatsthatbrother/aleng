@@ -11,218 +11,249 @@
     {
       "id": "a1-u04-food-l03d-speaking-ex01",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"milk\" në kontekstin e mësimit?",
+      "promptSq": "Në bisedën «Porosia në një restorant të vogël», Tom të thotë: \"Good afternoon! Would you like to see the menu or order a drink first?\". Cila është përgjigjja më e përshtatshme?",
       "options": [
-        "qumësht",
-        "bukë",
-        "djathë",
-        "vezë"
+        "I would like a warm cheese sandwich and an apple, please.",
+        "Just the bill, please. Can I pay by card?",
+        "Sorry, I forgot my umbrella on the train yesterday.",
+        "Could I see the menu and have a bottle of water, please?"
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"milk\" në shqip do të thotë \"qumësht\". Shembull: \"Do you want milk in your coffee?\""
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Për objektivin \"Kërko listën dhe një pije\", përgjigjja model është: \"Could I see the menu and have a bottle of water, please?\"."
     },
     {
       "id": "a1-u04-food-l03d-speaking-ex02",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "sugar",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin e dytë të «Porosia në një restorant të vogël», Tom pyet: \"Here you are! What would you like to eat today?\". Si përgjigjesh natyrshëm?",
       "options": [
-        "bread",
-        "sugar",
-        "cheese",
-        "egg"
+        "I would like a warm cheese sandwich and an apple, please.",
+        "Could I see the menu and have a bottle of water, please?",
+        "Just the bill, please. Can I pay by card?",
+        "The museum on the corner closes at five on Mondays."
       ],
-      "correctIndex": 1,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"sugar\" (sheqer)."
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja që përmbush objektivin \"Porosit ushqimin me 'I would like'\" është: \"I would like a warm cheese sandwich and an apple, please.\"."
     },
     {
       "id": "a1-u04-food-l03d-speaking-ex03",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Supa ka nevojë për pak kripë.\"",
-      "tokens": [
-        "The",
-        "soup",
-        "needs",
-        "a",
-        "little",
-        "salt",
-        "is",
-        "are",
-        "to"
+      "kind": "multiple_choice",
+      "promptSq": "Në mbyllje të «Porosia në një restorant të vogël», Tom thotë: \"Anything else, or would you like the bill now?\". Cila replikë e mbyll mirë bisedën?",
+      "options": [
+        "Could I see the menu and have a bottle of water, please?",
+        "Just the bill, please. Can I pay by card?",
+        "I would like a warm cheese sandwich and an apple, please.",
+        "I usually prefer green tea instead of cold lemonade."
       ],
-      "acceptedEn": [
-        "The soup needs a little salt.",
-        "The soup needs a little salt"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"The soup needs a little salt.\". Kujdes rendin e fjalëve dhe nyjet."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e duhur mbyllëse është: \"Just the bill, please. Can I pay by card?\"."
     },
     {
       "id": "a1-u04-food-l03d-speaking-ex04",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Një filxhan çaj i ngrohtë bën mirë.\"",
-      "acceptedEn": [
-        "A cup of hot tea feels great.",
-        "A cup of hot tea feels great"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Tom në «Porosia në një restorant të vogël» dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Good afternoon! Would you like to see the menu or order a drink first?",
+      "options": [
+        "Urdhëroni! Çfarë do të dëshironit të hanit sot?",
+        "Diçka tjetër, apo dëshironi faturën tani?",
+        "A mund të më tregosh sa kushton bileta e trenit?",
+        "Mirëdita! A dëshironi të shihni listën e ushqimeve apo të porosisni një pije më parë?"
       ],
-      "hintSq": "Përdor fjalën \"tea\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"A cup of hot tea feels great.\"."
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Tom tha: \"Good afternoon! Would you like to see the menu or order a drink first?\" → \"Mirëdita! A dëshironi të shihni listën e ushqimeve apo të porosisni një pije më parë?\"."
     },
     {
       "id": "a1-u04-food-l03d-speaking-ex05",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"juice\" në kontekstin e mësimit?",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën kyçe të shqiptimit për «Porosia në një restorant të vogël» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Could I see the menu, please?",
       "options": [
-        "bukë",
-        "lëng frutash",
-        "djathë",
-        "vezë"
+        "Could I see the menu, please?",
+        "I would like a cheese sandwich and water.",
+        "Can I have the bill, please?",
+        "My cousin bought a yellow bicycle last winter."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [
-        "ALB_FALSE_FRIEND"
+        "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "\"juice\" në shqip do të thotë \"lëng frutash\". Shembull: \"Fresh orange juice is sweet.\""
+      "explanationSq": "Fraza kyçe e shqiptimit është: \"Could I see the menu, please?\"."
     },
     {
       "id": "a1-u04-food-l03d-speaking-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "soup",
+      "promptSq": "Dëgjo pyetjen e tretë të Tom në «Porosia në një restorant të vogël» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Anything else, or would you like the bill now?",
       "options": [
-        "bread",
-        "cheese",
-        "soup",
-        "egg"
+        "Good afternoon! Would you like to see the menu or order a drink first?",
+        "Anything else, or would you like the bill now?",
+        "Here you are! What would you like to eat today?",
+        "Could I see the menu, please?"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"soup\" (supë)."
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Pyetja e dëgjuar është: \"Anything else, or would you like the bill now?\" (Diçka tjetër, apo dëshironi faturën tani?)."
     },
     {
       "id": "a1-u04-food-l03d-speaking-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Do të doja një sallatë greke.\"",
-      "tokens": [
-        "I",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 për «Porosia në një restorant të vogël» (Kërko listën dhe një pije):",
+      "sentenceWithBlank": "Could I see the ___ and have a bottle of water, please?",
+      "accepted": [
+        "menu"
+      ],
+      "options": [
+        "menu",
+        "bakery",
+        "cheese",
+        "egg"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"Could I see the menu and have a bottle of water, please?\"."
+    },
+    {
+      "id": "a1-u04-food-l03d-speaking-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 2 për «Porosia në një restorant të vogël» (Porosit ushqimin me 'I would like'):",
+      "sentenceWithBlank": "I ___ like a warm cheese sandwich and an apple, please.",
+      "accepted": [
+        "would"
+      ],
+      "options": [
         "would",
-        "like",
+        "chicken",
+        "fish",
+        "meat"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e plotë model është: \"I would like a warm cheese sandwich and an apple, please.\"."
+    },
+    {
+      "id": "a1-u04-food-l03d-speaking-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto me fjalë përgjigjen tënde për hapin 1 në «Porosia në një restorant të vogël» (Kërko listën dhe një pije):",
+      "tokens": [
+        "water",
+        "at",
+        "the",
+        "and",
+        "see",
+        "have",
+        "please",
+        "of",
         "a",
-        "Greek",
-        "salad",
-        "is",
-        "are",
-        "to"
+        "menu",
+        "did",
+        "Could",
+        "I",
+        "bottle",
+        "on"
       ],
       "acceptedEn": [
-        "I would like a Greek salad.",
-        "I would like a Greek salad"
+        "Could I see the menu and have a bottle of water, please?",
+        "Could I see the menu and have a bottle of water please"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fraza model për hapin 1 është: \"Could I see the menu and have a bottle of water, please?\"."
+    },
+    {
+      "id": "a1-u04-food-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 2 në «Porosia në një restorant të vogël» (Porosit ushqimin me 'I would like'):",
+      "tokens": [
+        "please",
+        "I",
+        "cheese",
+        "like",
+        "a",
+        "and",
+        "warm",
+        "apple",
+        "an",
+        "sandwich",
+        "would"
+      ],
+      "acceptedEn": [
+        "I would like a warm cheese sandwich and an apple, please.",
+        "I would like a warm cheese sandwich and an apple please"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përkthimi i saktë është: \"I would like a Greek salad.\". Kujdes rendin e fjalëve dhe nyjet."
-    },
-    {
-      "id": "a1-u04-food-l03d-speaking-ex08",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Pula e pjekur me oriz është e shëndetshme.\"",
-      "acceptedEn": [
-        "Grilled chicken with rice is healthy.",
-        "Grilled chicken with rice is healthy"
-      ],
-      "hintSq": "Përdor fjalën \"chicken\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Grilled chicken with rice is healthy.\"."
-    },
-    {
-      "id": "a1-u04-food-l03d-speaking-ex09",
-      "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"fish\" në kontekstin e mësimit?",
-      "options": [
-        "bukë",
-        "djathë",
-        "peshk",
-        "vezë"
-      ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"fish\" në shqip do të thotë \"peshk\". Shembull: \"We eat fresh fish near the sea.\""
-    },
-    {
-      "id": "a1-u04-food-l03d-speaking-ex10",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
-      "audioTextEn": "meat",
-      "options": [
-        "bread",
-        "cheese",
-        "egg",
-        "meat"
-      ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_SPELLING_PRONUNCIATION"
-      ],
-      "explanationSq": "Fjala e dëgjuar është \"meat\" (mish)."
+      "explanationSq": "Rendi i saktë i përgjigjes është: \"I would like a warm cheese sandwich and an apple, please.\"."
     },
     {
       "id": "a1-u04-food-l03d-speaking-ex11",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Shto pak oriz anash.\"",
+      "promptSq": "Ndërto përgjigjen mbyllëse për bisedën «Porosia në një restorant të vogël» (Kërko faturën dhe mënyrën e pagesës):",
       "tokens": [
-        "Add",
-        "some",
-        "rice",
-        "on",
         "the",
-        "side",
-        "is",
+        "please",
+        "Just",
+        "does",
+        "was",
         "are",
-        "to"
+        "bill"
       ],
       "acceptedEn": [
-        "Add some rice on the side.",
-        "Add some rice on the side"
+        "Just the bill, please.",
+        "Just the bill please"
       ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Përkthimi i saktë është: \"Add some rice on the side.\". Kujdes rendin e fjalëve dhe nyjet."
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse model është: \"Just the bill, please.\"."
     },
     {
       "id": "a1-u04-food-l03d-speaking-ex12",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe në anglisht: \"Fëmijët i duan makaronat me salcë domate.\"",
-      "acceptedEn": [
-        "Children love pasta with tomato sauce.",
-        "Children love pasta with tomato sauce"
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet e Tom në «Porosia në një restorant të vogël» me objektivin e duhur të përgjigjes sate:",
+      "pairs": [
+        {
+          "id": "a1-u04-food-l03d-speaking-ex12-p1",
+          "en": "Good afternoon! Would you like to see the menu or order a drink first?",
+          "sq": "Kërko listën dhe një pije"
+        },
+        {
+          "id": "a1-u04-food-l03d-speaking-ex12-p2",
+          "en": "Here you are! What would you like to eat today?",
+          "sq": "Porosit ushqimin me 'I would like'"
+        },
+        {
+          "id": "a1-u04-food-l03d-speaking-ex12-p3",
+          "en": "Anything else, or would you like the bill now?",
+          "sq": "Kërko faturën dhe mënyrën e pagesës"
+        }
       ],
-      "hintSq": "Përdor fjalën \"pasta\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
-      "explanationSq": "Në anglisht thuhet: \"Children love pasta with tomato sauce.\"."
+      "errorTags": [],
+      "explanationSq": "Tani je plotësisht gati të nisësh skenarin e të folurit «Porosia në një restorant të vogël»!"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën: Porosia në një restorant të vogël",
+      "en": "Could I see the menu, please?  •  I would like a cheese sandwich and water.  •  Can I have the bill, please?",
+      "noteSq": "Je ulur në një kafene në Londër dhe kamarieri vjen të marrë porosinë tënde. Objektivat: Kërko listën e ushqimeve me mirësjellje; Porosit një ushqim dhe një pije; Kërko faturën në fund."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model bisede me Tom (Kamarieri)",
+      "items": [
+        {
+          "en": "Tom: \"Good afternoon! Would you like to see the menu or order a drink first?\"  →  Ti: \"Could I see the menu and have a bottle of water, please?\"",
+          "sq": "Mirëdita! A dëshironi të shihni listën e ushqimeve apo të porosisni një pije më parë? (Objektivi: Kërko listën dhe një pije)"
+        },
+        {
+          "en": "Tom: \"Here you are! What would you like to eat today?\"  →  Ti: \"I would like a warm cheese sandwich and an apple, please.\"",
+          "sq": "Urdhëroni! Çfarë do të dëshironit të hanit sot? (Objektivi: Porosit ushqimin me 'I would like')"
+        },
+        {
+          "en": "Tom: \"Anything else, or would you like the bill now?\"  →  Ti: \"Just the bill, please. Can I pay by card?\"",
+          "sq": "Diçka tjetër, apo dëshironi faturën tani? (Objektivi: Kërko faturën dhe mënyrën e pagesës)"
+        }
+      ]
     }
   ]
 }

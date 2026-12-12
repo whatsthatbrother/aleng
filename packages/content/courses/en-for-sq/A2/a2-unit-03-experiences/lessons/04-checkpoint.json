@@ -12,12 +12,12 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh fjalinë e saktë:",
       "options": [
-        "I have worked here since 2022.",
         "I work here since 2022.",
         "I have worked here yesterday.",
+        "I have worked here since 2022.",
         "I have worked here from 2022."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_PRESENT_PERFECT"
       ],
@@ -85,12 +85,12 @@
       "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
       "audioTextEn": "They haven't replied to my message yet.",
       "options": [
-        "Ata nuk i janë përgjigjur ende mesazhit tim.",
         "Ata u përgjigjën dje.",
+        "Ata nuk i janë përgjigjur ende mesazhit tim.",
         "Ata më telefonuan menjëherë.",
         "Jam përgjegjës për trajnimin e kolegëve të rinj."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [],
       "explanationSq": "'Haven't ... yet' = ende jo."
     },
@@ -120,32 +120,28 @@
       "kind": "multiple_choice",
       "promptSq": "Përsëritje fjalori — çfarë do të thotë \"since\"?",
       "options": [
-        "çdo ditë",
-        "që nga (një pikë fikse në kohë)",
-        "në kohë",
-        "në mëngjes"
+        "kurioz",
+        "i pazakontë",
+        "momenti kulmor",
+        "që nga (një pikë fikse në kohë)"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "\"since\" do të thotë \"që nga (një pikë fikse në kohë)\". Shembull: \"We have lived here since 2021.\"",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a2-u03-l04-checkpoint-ex08",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë \"certificate\" në kontekstin e mësimit?",
+      "promptSq": "Në fjalinë \"Every trip brings a small discovery.\", çfarë do të thotë \"discovery\"?",
       "options": [
-        "përvojë",
-        "aventurë",
+        "zbulim",
         "certifikatë",
-        "arritje"
+        "kulturë",
+        "zjarr kampingu"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "\"certificate\" në shqip do të thotë \"certifikatë\". Shembull: \"She earned an A2 certificate.\""
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"discovery\" në shqip do të thotë \"zbulim\" («Çdo udhëtim sjell një zbulim të vogël.»)."
     },
     {
       "id": "a2-u03-l04-checkpoint-ex09",
@@ -153,12 +149,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "foreign",
       "options": [
-        "experience",
+        "for",
+        "done",
         "foreign",
-        "adventure",
-        "achievement"
+        "won"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -196,10 +192,7 @@
         "Every region has unique traditions"
       ],
       "hintSq": "Përdor fjalën \"tradition\".",
-      "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
-      ],
+      "errorTags": [],
       "explanationSq": "Në anglisht thuhet: \"Every region has unique traditions.\"."
     },
     {
@@ -207,15 +200,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"cuisine\" në kontekstin e mësimit?",
       "options": [
-        "përvojë",
-        "aventurë",
-        "arritje",
-        "kuzhinë (traditë gatimi)"
+        "ujëvarë",
+        "kuzhinë (traditë gatimi)",
+        "për (kohëzgjatje)",
+        "bërë (V3 of do)"
       ],
-      "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "correctIndex": 1,
+      "errorTags": [],
       "explanationSq": "\"cuisine\" në shqip do të thotë \"kuzhinë (traditë gatimi)\". Shembull: \"Have you tried Italian cuisine?\""
     }
   ]

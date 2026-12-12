@@ -66,39 +66,33 @@
     },
     {
       "id": "v-u11-walk",
-      "lemma": "walk",
-      "pos": "verb",
-      "ipaUs": "/wɔːk/",
-      "ipaUk": "/wɔːk/",
+      "lemma": "violin",
+      "pos": "noun",
+      "ipaUs": "/violin/",
+      "ipaUk": "/violin/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "eci (l-ja NUK lexohet!)",
-          "exampleEn": "We walk in the park every Sunday.",
-          "exampleSq": "Ecim në park çdo të diel.",
-          "collocations": [
-            "go for a walk",
-            "walk home"
-          ]
+          "meaningSq": "violinë",
+          "exampleEn": "She practices the violin every evening.",
+          "exampleSq": "Ajo praktikon violinën çdo mbrëmje.",
+          "collocations": []
         }
       ]
     },
     {
       "id": "v-u11-cook",
-      "lemma": "cook",
-      "pos": "verb",
-      "ipaUs": "/kʊk/",
-      "ipaUk": "/kʊk/",
+      "lemma": "drums",
+      "pos": "noun",
+      "ipaUs": "/drums/",
+      "ipaUk": "/drums/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "gatuaj",
-          "exampleEn": "Do you like cooking?",
-          "exampleSq": "A të pëlqen të gatuash?",
-          "collocations": [
-            "cook dinner",
-            "good cook"
-          ]
+          "meaningSq": "bateri (instrument)",
+          "exampleEn": "His cousin plays the drums in a band.",
+          "exampleSq": "Kushëriri i tij luan në bateri në grup.",
+          "collocations": []
         }
       ]
     },
@@ -139,16 +133,16 @@
     },
     {
       "id": "v-a1-u11-hobbies-music",
-      "lemma": "music",
+      "lemma": "pottery",
       "pos": "noun",
-      "ipaUs": "/music/",
-      "ipaUk": "/music/",
+      "ipaUs": "/pottery/",
+      "ipaUk": "/pottery/",
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "muzikë",
-          "exampleEn": "I listen to music while walking.",
-          "exampleSq": "Dëgjoj muzikë duke ecur.",
+          "meaningSq": "qeramikë (punim balte)",
+          "exampleEn": "Pottery classes relax the mind.",
+          "exampleSq": "Kurset e qeramikës çlodhin mendjen.",
           "collocations": []
         }
       ]
@@ -194,7 +188,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "piano",
+          "meaningSq": "instrument muzikor me tastierë",
           "exampleEn": "She practices piano every afternoon.",
           "exampleSq": "Ajo praktikon pianon çdo pasdite.",
           "collocations": []
@@ -210,7 +204,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "film",
+          "meaningSq": "prodhim kinematografik",
           "exampleEn": "We watched an old comedy film.",
           "exampleSq": "Pamë një film të vjetër komedi.",
           "collocations": []
@@ -258,7 +252,7 @@
       "cefr": "A1",
       "senses": [
         {
-          "meaningSq": "sport",
+          "meaningSq": "aktivitet fizik garues",
           "exampleEn": "Which sport do you enjoy most?",
           "exampleSq": "Cilin sport e shijon më shumë?",
           "collocations": []
@@ -438,9 +432,7 @@
         }
       ],
       "explanationSq": "Kujdes: 'gym' është palestër, ndërsa shkolla e mesme është 'high school'.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ]
+      "errorTags": []
     },
     {
       "id": "a1-u11-l01-ex02",
@@ -449,11 +441,11 @@
       "audioTextEn": "We walk in the park every Sunday.",
       "options": [
         "Shkojmë në palestër çdo ditë.",
-        "Ecim në park çdo të diel.",
         "Shohim një film sonte.",
-        "Gatuajmë darkë."
+        "Gatuajmë darkë.",
+        "Ecim në park çdo të diel."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "Te 'walk' (/wɔːk/), shkronja 'l' NUK shqiptohet!",
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION",
@@ -553,15 +545,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"music\" në kontekstin e mësimit?",
       "options": [
-        "hobi",
-        "këngë",
+        "koncert",
+        "biletë",
         "muzikë",
-        "kitarrë"
+        "mbledh / koleksionoj"
       ],
       "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"music\" në shqip do të thotë \"muzikë\". Shembull: \"I love listening to music.\""
     },
     {
@@ -570,12 +560,12 @@
       "promptSq": "Dëgjo fjalën ose frazën dhe zgjidh shkrimin e saktë:",
       "audioTextEn": "movie",
       "options": [
-        "hobby",
-        "music",
         "movie",
-        "song"
+        "exciting",
+        "active",
+        "gym"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
@@ -628,15 +618,13 @@
       "kind": "multiple_choice",
       "promptSq": "Çfarë do të thotë \"cook\" në kontekstin e mësimit?",
       "options": [
-        "hobi",
-        "muzikë",
-        "këngë",
+        "koncert",
+        "thurje me shtiza",
+        "shijoj / pëlqej",
         "gatuaj"
       ],
       "correctIndex": 3,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
+      "errorTags": [],
       "explanationSq": "\"cook\" në shqip do të thotë \"gatuaj\". Shembull: \"Do you like cooking?\""
     }
   ],
