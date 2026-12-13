@@ -3,9 +3,194 @@
   "unitId": "b1-u05-modals-deduction",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Provat, logjika dhe supozimet",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Provat, logjika dhe shkallët e sigurisë",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Shkalla e sigurisë në arsyetimin logjik (B1)",
+      "en": "100% certain / definite / unmistakable  ->  70% probable / plausible / apparent  ->  50% uncertain / doubtful  ->  0% impossible",
+      "noteSq": "Në nivelin B1 nuk mjafton të thuash vetëm 'sure' ose 'maybe'. Anglishtja përdor mbiemra të saktë sigurie dhe folje arsyetimi ('deduce', 'infer', 'speculate', 'validate') që lidhen drejtpërdrejt me modalet 'must', 'might' dhe 'can't'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Foljet dhe mbiemrat kyçë të deduksionit",
+      "headers": [
+        "Anglisht",
+        "Shqip",
+        "Kolokacion natyral B1"
+      ],
+      "rows": [
+        [
+          "certain / definite",
+          "i sigurt / i prerë",
+          "make certain • a definite answer"
+        ],
+        [
+          "plausible / probable",
+          "i besueshëm / me gjasa",
+          "a plausible explanation • the probable cause"
+        ],
+        [
+          "apparent / evident",
+          "i dukshëm / i qartë",
+          "become apparent • immediately evident"
+        ],
+        [
+          "puzzling / baffling",
+          "enigmatik / hutues",
+          "a puzzling detail • a baffling result"
+        ],
+        [
+          "deduce / infer",
+          "nxjerr përfundim / nënkuptoj",
+          "deduce from the facts • infer the reason"
+        ],
+        [
+          "assume / speculate",
+          "supozoj (pa provë) / hamendësoj",
+          "wrongly assume • speculate about the cause"
+        ],
+        [
+          "probe / validate",
+          "hetoj thellë / vërtetoj",
+          "probe the incident • validate a theory"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjalori i deduksionit në fjali autentike",
+      "items": [
+        {
+          "en": "There must be a plausible explanation for this puzzling billing error.",
+          "sq": "Duhet të ketë një shpjegim të besueshëm për këtë gabim enigmatik faturimi.",
+          "tokens": [
+            "There",
+            "must",
+            "be",
+            "a",
+            "plausible",
+            "explanation",
+            "for",
+            "this",
+            "puzzling",
+            "billing",
+            "error"
+          ]
+        },
+        {
+          "en": "From the wet umbrellas by the door, we can deduce that it started raining.",
+          "sq": "Nga çadrat e lagura te dera, mund të nxjerrim përfundimin se ka nisur shiu.",
+          "tokens": [
+            "From",
+            "the",
+            "wet",
+            "umbrellas",
+            "by",
+            "the",
+            "door",
+            "we",
+            "can",
+            "deduce",
+            "that",
+            "it",
+            "started",
+            "raining"
+          ]
+        },
+        {
+          "en": "Never assume the server crashed before you validate the network logs.",
+          "sq": "Mos supozo kurrë se serveri ra para se të vërtetosh regjistrat e rrjetit.",
+          "tokens": [
+            "Never",
+            "assume",
+            "the",
+            "server",
+            "crashed",
+            "before",
+            "you",
+            "validate",
+            "the",
+            "network",
+            "logs"
+          ]
+        },
+        {
+          "en": "The engineer gave a subtle hint, and the solution soon became evident.",
+          "sq": "Inxhinieri dha një sugjerim të lehtë dhe zgjidhja u bë shpejt e qartë.",
+          "tokens": [
+            "The",
+            "engineer",
+            "gave",
+            "a",
+            "subtle",
+            "hint",
+            "and",
+            "the",
+            "solution",
+            "soon",
+            "became",
+            "evident"
+          ]
+        },
+        {
+          "en": "It is doubtful that anyone could finish such a complex investigation in one hour.",
+          "sq": "Është e dyshimtë që dikush të mund ta përfundojë një hetim kaq të ndërlikuar brenda një ore.",
+          "tokens": [
+            "It",
+            "is",
+            "doubtful",
+            "that",
+            "anyone",
+            "could",
+            "finish",
+            "such",
+            "a",
+            "complex",
+            "investigation",
+            "in",
+            "one",
+            "hour"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes: kryefjala 'It' dhe parafjalët pas foljeve të mendimit",
+      "wrong": "Is obvious that they speculated for the missing file.",
+      "right": "It is obvious that they speculated about the missing file.",
+      "whySq": "Në anglisht nuk hiqet kurrë kryefjala 'It' para mbiemrave ('It is obvious / evident / probable'), dhe folja 'speculate' merr parafjalën 'about' (ose 'on'), kurrë 'for'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila folje do të thotë 'marr diçka si të mirëqenë pa pasur ende provë'?",
+      "options": [
+        "validate",
+        "assume",
+        "investigate",
+        "conclude"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Assume' = supozoj / marr si të mirëqenë pa e verifikuar, ndërsa 'validate' = vërtetoj me prova."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Zgjidh fjalinë me kolokacion dhe parafjalë 100% të saktë:",
+      "options": [
+        "Is probable that she knows the answer.",
+        "We should not speculate for the cause without proof.",
+        "It soon became apparent that the cable was loose.",
+        "They concluded to the mistake after checking the bill."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'It soon became apparent that...' përdor kryefjalën 'It' dhe kolokacionin natyral 'become apparent'."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-certain",
@@ -17,8 +202,8 @@
       "senses": [
         {
           "meaningSq": "i sigurt (100%)",
-          "exampleEn": "I am certain that we locked the front door.",
-          "exampleSq": "Jam i sigurt që e kyçëm derën kryesore.",
+          "exampleEn": "I am certain that we locked the office cabinet before leaving.",
+          "exampleSq": "Jam i sigurt që e kyçëm dollapin e zyrës para se të dilnim.",
           "collocations": [
             "make certain",
             "certain about"
@@ -35,9 +220,9 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "e qartë / e dukshme",
-          "exampleEn": "It's obvious that she practiced a lot before the talk.",
-          "exampleSq": "Është e dukshme që ajo u ushtrua shumë para fjalimit.",
+          "meaningSq": "i dukshëm / i qartë",
+          "exampleEn": "It is obvious that she checked every number before the presentation.",
+          "exampleSq": "Është e dukshme që ajo kontrolloi çdo shifër para prezantimit.",
           "collocations": [
             "obvious reason",
             "become obvious"
@@ -47,19 +232,19 @@
     },
     {
       "id": "v-b1-clue",
-      "lemma": "clue",
+      "lemma": "hint",
       "pos": "noun",
-      "ipaUs": "/kluː/",
-      "ipaUk": "/kluː/",
+      "ipaUs": "/hɪnt/",
+      "ipaUk": "/hɪnt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "gjurmë / e dhënë / ide",
-          "exampleEn": "Have you got any clue where Arben went?",
-          "exampleSq": "A ke ndonjë ide se ku shkoi Arbeni?",
+          "meaningSq": "shenjë e lehtë / sugjerim / gjurmë",
+          "exampleEn": "The pencil marks near the meter gave Besnik a subtle hint.",
+          "exampleSq": "Shenjat e lapsit pranë matësit i dhanë Besnikut një gjurmë të lehtë.",
           "collocations": [
-            "not a clue",
-            "find a clue"
+            "give a hint",
+            "subtle hint"
           ]
         }
       ]
@@ -73,12 +258,12 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "dyshoj (mendoj se diçka është e vërtetë)",
-          "exampleEn": "I suspect he forgot about today's reschedule.",
-          "exampleSq": "Dyshoj se ai harroi për shtyrjen e sotme.",
+          "meaningSq": "dyshoj (mendoj se diçka mund të jetë e vërtetë)",
+          "exampleEn": "I suspect someone unplugged the cable while moving the desk.",
+          "exampleSq": "Dyshoj se dikush e hoqi kabllon nga priza teksa lëvizte tavolinën.",
           "collocations": [
             "suspect that",
-            "suspect someone"
+            "strongly suspect"
           ]
         }
       ]
@@ -93,11 +278,11 @@
       "senses": [
         {
           "meaningSq": "shpjegim",
-          "exampleEn": "There must be a simple explanation for this error.",
-          "exampleSq": "Duhet të ketë një shpjegim të thjeshtë për këtë gabim.",
+          "exampleEn": "There must be a simple explanation for this sudden delay.",
+          "exampleSq": "Duhet të ketë një shpjegim të thjeshtë për këtë vonesë të papritur.",
           "collocations": [
             "logical explanation",
-            "clear explanation"
+            "plausible explanation"
           ]
         }
       ]
@@ -111,11 +296,11 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "e pamundur",
-          "exampleEn": "That can't be true—it's completely impossible!",
-          "exampleSq": "Ajo s'mund të jetë e vërtetë — është krejt e pamundur!",
+          "meaningSq": "i pamundur",
+          "exampleEn": "That bill can't be accurate—using that much water in ten days is impossible.",
+          "exampleSq": "Ajo faturë nuk mund të jetë e saktë — të harxhosh aq ujë për dhjetë ditë është e pamundur.",
           "collocations": [
-            "almost impossible",
+            "virtually impossible",
             "seem impossible"
           ]
         }
@@ -123,19 +308,380 @@
     },
     {
       "id": "v-b1-likely",
-      "lemma": "likely",
+      "lemma": "probable",
       "pos": "adjective",
-      "ipaUs": "/ˈlaɪkli/",
-      "ipaUk": "/ˈlaɪkli/",
+      "ipaUs": "/ˈprɑːbəbəl/",
+      "ipaUk": "/ˈprɒbəbəl/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "me gjasa / e mundshme",
-          "exampleEn": "It is likely to snow in the mountains tonight.",
-          "exampleSq": "Ka gjasa të bjerë borë në male sonte.",
+          "meaningSq": "me gjasa të larta / i mundshëm",
+          "exampleEn": "A tight airport transfer is the most probable cause of the missing bag.",
+          "exampleSq": "Një transferim i ngushtë në aeroport është shkaku më i mundshëm i çantës së humbur.",
           "collocations": [
-            "very likely",
-            "most likely"
+            "most probable",
+            "probable cause"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-08",
+      "lemma": "definite",
+      "pos": "adjective",
+      "ipaUs": "/ˈdɛfənət/",
+      "ipaUk": "/ˈdɛfɪnət/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i prerë / i përcaktuar qartë",
+          "exampleEn": "We won't have a definite answer until the IT engineer inspects the router.",
+          "exampleSq": "Nuk do të kemi një përgjigje të prerë derisa inxhinieri i IT-së ta inspektojë ruterin.",
+          "collocations": [
+            "definite answer",
+            "definite proof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-09",
+      "lemma": "doubtful",
+      "pos": "adjective",
+      "ipaUs": "/ˈdaʊtfəl/",
+      "ipaUk": "/ˈdaʊtfəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i dyshimtë / me pak gjasa",
+          "exampleEn": "It is doubtful that the package will arrive before Monday afternoon.",
+          "exampleSq": "Është e dyshimtë që pakoja të mbërrijë para të hënës pasdite.",
+          "collocations": [
+            "remain doubtful",
+            "highly doubtful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-10",
+      "lemma": "uncertain",
+      "pos": "adjective",
+      "ipaUs": "/ʌnˈsɜːrtən/",
+      "ipaUk": "/ʌnˈsɜːtən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i pasigurt",
+          "exampleEn": "The team remained uncertain about whether the issue started overnight.",
+          "exampleSq": "Ekipi mbeti i pasigurt nëse problemi kishte nisur gjatë natës.",
+          "collocations": [
+            "uncertain about",
+            "remain uncertain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-11",
+      "lemma": "plausible",
+      "pos": "adjective",
+      "ipaUs": "/ˈplɔːzəbəl/",
+      "ipaUk": "/ˈplɔːzəbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i besueshëm / bindës logjikisht",
+          "exampleEn": "Her theory about swapped labels sounded far more plausible than a hidden leak.",
+          "exampleSq": "Teoria e saj për etiketat e ngatërruara tingëlloi shumë më e besueshme sesa një rrjedhje e fshehur.",
+          "collocations": [
+            "plausible theory",
+            "sound plausible"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-12",
+      "lemma": "logical",
+      "pos": "adjective",
+      "ipaUs": "/ˈlɑːdʒɪkəl/",
+      "ipaUk": "/ˈlɒdʒɪkəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "logjik / i arsyeshëm",
+          "exampleEn": "Checking the basement meter first was the only logical step.",
+          "exampleSq": "Kontrollimi i matësit të bodrumit në fillim ishte hapi i vetëm logjik.",
+          "collocations": [
+            "logical conclusion",
+            "logical step"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-13",
+      "lemma": "puzzling",
+      "pos": "adjective",
+      "ipaUs": "/ˈpʌzlɪŋ/",
+      "ipaUk": "/ˈpʌzlɪŋ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "enigmatik / që të vë në mendime",
+          "exampleEn": "The most puzzling detail was why the warning light kept blinking after a reboot.",
+          "exampleSq": "Detaji më enigmatik ishte pse drita e paralajmërimit vazhdonte të pulsonte pas rindezjes.",
+          "collocations": [
+            "puzzling detail",
+            "find puzzling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-14",
+      "lemma": "baffling",
+      "pos": "adjective",
+      "ipaUs": "/ˈbæflɪŋ/",
+      "ipaUk": "/ˈbæflɪŋ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "tejet hutues / i pashpjegueshëm",
+          "exampleEn": "Even the senior technician found the sudden drop in speed baffling.",
+          "exampleSq": "Edhe tekniku me përvojë e gjeti tejet hutuese rënien e papritur të shpejtësisë.",
+          "collocations": [
+            "baffling mystery",
+            "completely baffling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-15",
+      "lemma": "apparent",
+      "pos": "adjective",
+      "ipaUs": "/əˈpærənt/",
+      "ipaUk": "/əˈpærənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i dukshëm / i qartë në shikim",
+          "exampleEn": "It quickly became apparent that the flight had departed without our luggage.",
+          "exampleSq": "U bë shpejt e dukshme se fluturimi ishte nisur pa bagazhin tonë.",
+          "collocations": [
+            "become apparent",
+            "for no apparent reason"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-16",
+      "lemma": "evident",
+      "pos": "adjective",
+      "ipaUs": "/ˈɛvɪdənt/",
+      "ipaUk": "/ˈɛvɪdənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i qartë nga provat / evident",
+          "exampleEn": "From his tired voice, it was evident that he had been traveling all night.",
+          "exampleSq": "Nga zëri i tij i lodhur, ishte e qartë se kishte udhëtuar gjithë natën.",
+          "collocations": [
+            "clearly evident",
+            "become evident"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-17",
+      "lemma": "unmistakable",
+      "pos": "adjective",
+      "ipaUs": "/ˌʌnmɪˈsteɪkəbəl/",
+      "ipaUk": "/ˌʌnmɪˈsteɪkəbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i pagabueshëm / që dallohet menjëherë",
+          "exampleEn": "My suitcase has a bright yellow strap, so its appearance is unmistakable.",
+          "exampleSq": "Valixhja ime ka një rrip të verdhë të ndezur, kështu që pamja e saj është e pagabueshme.",
+          "collocations": [
+            "unmistakable sign",
+            "unmistakable proof"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-18",
+      "lemma": "deduce",
+      "pos": "verb",
+      "ipaUs": "/dɪˈduːs/",
+      "ipaUk": "/dɪˈdjuːs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "nxjerr përfundim logjik (me deduksion)",
+          "exampleEn": "From the barcode scan in Vienna, we can deduce where the bag stayed.",
+          "exampleSq": "Nga skanimi i barkodit në Vjenë, mund të nxjerrim përfundimin ku mbeti çanta.",
+          "collocations": [
+            "deduce from",
+            "logically deduce"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-19",
+      "lemma": "infer",
+      "pos": "verb",
+      "ipaUs": "/ɪnˈfɜːr/",
+      "ipaUk": "/ɪnˈfɜː/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "nënkuptoj / nxjerr si përfundim të tërthortë",
+          "exampleEn": "What did you infer from the landlord's short email?",
+          "exampleSq": "Çfarë nënkuptove nga emaili i shkurtër i pronarit?",
+          "collocations": [
+            "infer from",
+            "infer that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-20",
+      "lemma": "assume",
+      "pos": "verb",
+      "ipaUs": "/əˈsuːm/",
+      "ipaUk": "/əˈsjuːm/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "supozoj (pa verifikim të plotë)",
+          "exampleEn": "Don't assume the invoice is accurate until you compare it with the meter.",
+          "exampleSq": "Mos supozo se fatura është e saktë derisa ta krahasosh me matësin.",
+          "collocations": [
+            "wrongly assume",
+            "safely assume"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-21",
+      "lemma": "speculate",
+      "pos": "verb",
+      "ipaUs": "/ˈspɛkjəleɪt/",
+      "ipaUk": "/ˈspɛkjʊleɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "hamendësoj / bëj supozime pa fakte të plota",
+          "exampleEn": "Colleagues began to speculate about what had triggered the sudden outage.",
+          "exampleSq": "Kolegët nisën të hamendësojnë se çfarë e kishte shkaktuar ndërprerjen e papritur.",
+          "collocations": [
+            "speculate about",
+            "wildly speculate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-22",
+      "lemma": "conclude",
+      "pos": "verb",
+      "ipaUs": "/kənˈkluːd/",
+      "ipaUk": "/kənˈkluːd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "arrij në përfundimin / mbyll arsyetimin",
+          "exampleEn": "After checking both floors, Nora concluded that the main server was fine.",
+          "exampleSq": "Pasi kontrolloi të dy katet, Nora arriti në përfundimin se serveri kryesor ishte në rregull.",
+          "collocations": [
+            "conclude that",
+            "reasonably conclude"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-23",
+      "lemma": "presume",
+      "pos": "verb",
+      "ipaUs": "/prɪˈzuːm/",
+      "ipaUk": "/prɪˈzjuːm/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "prezumoj / mendoj si gjënë më të natyrshme",
+          "exampleEn": "Since the lights are off and the door is locked, I presume everyone has left.",
+          "exampleSq": "Meqë dritat janë fikur dhe dera është e kyçur, prezumoj se të gjithë janë larguar.",
+          "collocations": [
+            "presume that",
+            "reasonably presume"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-24",
+      "lemma": "validate",
+      "pos": "verb",
+      "ipaUs": "/ˈvælɪdeɪt/",
+      "ipaUk": "/ˈvælɪdeɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "vërtetoj / konfirmoj vlefshmërinë",
+          "exampleEn": "The shower test helped Besnik validate his theory within sixty seconds.",
+          "exampleSq": "Testi i dushit e ndihmoi Besnikun të vërtetonte teorinë e tij brenda gjashtëdhjetë sekondash.",
+          "collocations": [
+            "validate a theory",
+            "validate the data"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-25",
+      "lemma": "probe",
+      "pos": "verb",
+      "ipaUs": "/proʊb/",
+      "ipaUk": "/prəʊb/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "hetoj me kujdes / gërmoj për shkakun",
+          "exampleEn": "Technicians will probe the system logs to find why the signal dropped.",
+          "exampleSq": "Teknikët do të hetojnë regjistrat e sistemit për të gjetur pse ra sinjali.",
+          "collocations": [
+            "probe deeper",
+            "probe the cause"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u05-26",
+      "lemma": "investigate",
+      "pos": "verb",
+      "ipaUs": "/ɪnˈvɛstɪɡeɪt/",
+      "ipaUk": "/ɪnˈvɛstɪɡeɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "hetoj / shqyrtoj zyrtarisht",
+          "exampleEn": "The airline promised to investigate why the luggage missed the Vienna transfer.",
+          "exampleSq": "Linja ajrore premtoi të hetonte pse bagazhi humbi transferimin në Vjenë.",
+          "collocations": [
+            "investigate an incident",
+            "thoroughly investigate"
           ]
         }
       ]
@@ -145,131 +691,199 @@
     {
       "id": "b1-u05-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë 'I have no clue'?",
+      "promptSq": "Kolegu thotë: \"That sounds like a plausible explanation.\" Çfarë do të thotë 'plausible' në këtë kontekst?",
       "options": [
-        "Nuk kam asnjë ide / s'e di fare",
-        "Jam 100% i sigurt",
-        "Kam një shpjegim të qartë",
-        "Të dyja ekipet arritën një kompromis të drejtë për afatin."
+        "i besueshëm dhe logjik sipas provave",
+        "plotësisht i gabuar",
+        "i pakuptueshëm dhe tejet i ndërlikuar për t'u verifikuar",
+        "i vjetër ose i harruar prej kohësh"
       ],
       "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'Clue' = gjurmë ose ide; 'no clue' = s'kam ide fare."
+      "explanationSq": "'Plausible' do të thotë i besueshëm, që tingëllon logjik dhe i mundshëm duke parë provat."
     },
     {
       "id": "b1-u05-l1-ex2",
       "kind": "match_pairs",
-      "promptSq": "Lidh fjalët me kuptimin në shqip:",
+      "promptSq": "Lidh fjalët kryesore të deduksionit B1 me kuptimin e tyre në shqip:",
       "pairs": [
         {
           "id": "p1",
-          "en": "obvious",
-          "sq": "e dukshme / e qartë"
+          "en": "baffling",
+          "sq": "tejet hutues / i pashpjegueshëm"
         },
         {
           "id": "p2",
-          "en": "certain",
-          "sq": "i sigurt"
+          "en": "deduce",
+          "sq": "nxjerr përfundim logjik"
         },
         {
           "id": "p3",
-          "en": "explanation",
-          "sq": "shpjegim"
+          "en": "validate",
+          "sq": "vërtetoj me prova"
         },
         {
           "id": "p4",
-          "en": "likely",
-          "sq": "me gjasa"
+          "en": "doubtful",
+          "sq": "i dyshimtë / me pak gjasa"
         }
       ],
       "errorTags": [],
-      "explanationSq": "Fjalë të shpeshta në arsyetimin logjik."
+      "explanationSq": "Katër fjalë kyçe B1 për të përshkruar paqartësinë, deduksionin dhe konfirmimin me prova."
     },
     {
       "id": "b1-u05-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "There must be a logical explanation for this delay.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "There must be a logical explanation for why the corridor lights turned off.",
       "options": [
-        "Duhet të ketë një shpjegim logjik për këtë vonesë.",
-        "Është e pamundur të shpjegohet.",
-        "Nuk jam i sigurt ku shkuan.",
-        "stil jetese / mënyrë jetese"
+        "Duhet të ketë një shpjegim logjik pse u fikën dritat e korridorit.",
+        "Është e dyshimtë nëse dritat e korridorit kanë punuar ndonjëherë.",
+        "Nuk kemi asnjë mundësi të hetojmë pse u fikën dritat në korridor.",
+        "Dikush e vërtetoi tashmë se dritat e korridorit nuk ishin ndezur fare."
       ],
       "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'Must be a logical explanation' = sigurisht ka një shpjegim logjik."
+      "explanationSq": "'There must be a logical explanation' = Duhet të ketë / sigurisht ka një shpjegim logjik."
     },
     {
       "id": "b1-u05-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me fjalën e duhur:",
-      "sentenceWithBlank": "It is very ___ that the prices will drop in winter.",
+      "promptSq": "Plotëso me mbiemrin që do të thotë 'me gjasa të larta / i mundshëm' (fillon me 'p', një fjalë):",
+      "sentenceWithBlank": "A thirty-minute layover is the most ___ cause of the missing suitcase.",
       "accepted": [
-        "likely"
-      ],
-      "options": [
-        "likely",
-        "clue",
-        "suspect",
-        "impossible"
+        "probable"
       ],
       "errorTags": [],
-      "explanationSq": "'Very likely' = me shumë gjasa."
+      "explanationSq": "'The most probable cause' = shkaku më i mundshëm (kolokacion tipik B1)."
     },
     {
       "id": "b1-u05-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Është e dukshme.",
+      "promptSq": "Përkthe: Është e dukshme që dikush harroi ta mbyllte dritaren.",
       "acceptedEn": [
-        "It is obvious.",
-        "It's obvious."
+        "It is obvious that someone forgot to close the window.",
+        "It's obvious that someone forgot to close the window.",
+        "It is evident that someone forgot to close the window.",
+        "It's evident that someone forgot to close the window."
       ],
-      "hintSq": "Përdor 'It's obvious.'",
+      "hintSq": "Përdor kryefjalën e detyrueshme 'It is obvious / It's obvious that...'",
       "errorTags": [
         "ALB_SUBJECT_DROP"
       ],
-      "explanationSq": "Kryefjala 'It' është e detyrueshme."
+      "explanationSq": "Mos e hiq kryefjalën 'It' (kurrë 'Is obvious that...'). Forma e saktë: 'It is obvious that someone forgot to close the window.'"
     },
     {
       "id": "b1-u05-l01-vocab-ex06",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalën që mungon (\"Jam i sigurt që e kyçëm derën kryesore.\"):",
-      "sentenceWithBlank": "I am ____ that we locked the front door.",
+      "promptSq": "Plotëso me mbiemrin që do të thotë 'i sigurt (100%)' (një fjalë):",
+      "sentenceWithBlank": "I am ___ that we saved the updated report before the power went out.",
       "accepted": [
         "certain"
       ],
-      "explanationSq": "\"certain\" do të thotë \"i sigurt (100%)\". Shembull: \"I am certain that we locked the front door.\"",
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+      "errorTags": [],
+      "explanationSq": "'I am certain that...' shpreh siguri të plotë (100%)."
     },
     {
       "id": "b1-u05-l01-vocab-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Është e dukshme që ajo u ushtrua shumë para fjalimit.\"",
+      "promptSq": "Ndërto fjalinë: \"U bë shpejt e dukshme që ne na duhej një shpjegim më i qartë.\"",
       "tokens": [
-        "It's",
-        "obvious",
+        "became",
+        "It",
+        "apparent",
+        "soon",
+        "needed",
         "that",
-        "she",
-        "practiced",
+        "clearer",
+        "we",
         "a",
-        "lot",
-        "before",
-        "the",
-        "talk",
-        "to",
+        "explanation",
         "is",
-        "are"
+        "to",
+        "obviously"
       ],
       "acceptedEn": [
-        "It's obvious that she practiced a lot before the talk."
+        "It soon became apparent that we needed a clearer explanation."
       ],
-      "explanationSq": "Përkthimi i saktë: \"It's obvious that she practiced a lot before the talk.\".",
       "errorTags": [
+        "ALB_SUBJECT_DROP",
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'It soon became apparent that...' është strukturë elegante B1 për zbulimin gradual të një fakti."
+    },
+    {
+      "id": "b1-u05-l01-vocab-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Në një hetim teknik, cili është dallimi mes foljeve 'assume' dhe 'validate'?",
+      "options": [
+        "Të dyja foljet përdoren vetëm për pyetje.",
+        "'Assume' supozon pa provë; 'validate' e vërteton.",
+        "'Assume' do të thotë hetoj me imtësi në laborator, ndërsa 'validate' do të thotë dyshoj.",
+        "'Assume' përjashton një fakt; 'validate' e mohon."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Assume' = marr diçka si të mirëqenë pa provë; 'validate' = e konfirmoj dhe e vërtetoj me fakte."
+    },
+    {
+      "id": "b1-u05-l01-vocab-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me parafjalën e saktë pas foljes 'speculate' (një fjalë):",
+      "sentenceWithBlank": "We shouldn't speculate ___ the cause of the failure until the report is ready.",
+      "accepted": [
+        "about",
+        "on"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Në anglisht thuhet 'speculate about (ose on) something', kurrë 'speculate for'."
+    },
+    {
+      "id": "b1-u05-l01-vocab-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh mbiemrin më të saktë për fjalinë: \"Her suitcase has a bright yellow strap, so it is ___.\"",
+      "options": [
+        "doubtful",
+        "uncertain",
+        "unmistakable",
+        "unexplainable"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Unmistakable' do të thotë i pagabueshëm, që dallohet menjëherë pa asnjë ngatërresë."
+    },
+    {
+      "id": "b1-u05-l01-vocab-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Dyshoj se dikush e ndryshoi fjalëkalimin pa na njoftuar.",
+      "acceptedEn": [
+        "I suspect that someone changed the password without telling us.",
+        "I suspect someone changed the password without telling us.",
+        "I suspect that someone changed the password without notifying us.",
+        "I suspect someone changed the password without notifying us.",
+        "I suspect that someone changed the password without informing us."
+      ],
+      "hintSq": "Përdor 'I suspect (that) someone changed...' + 'without + -ing'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Suspect (that)' shpreh dyshimin se diçka ka ndodhur, dhe pas parafjalës 'without' folja merr '-ing' ('without telling / notifying us')."
+    },
+    {
+      "id": "b1-u05-l01-vocab-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ekipi premtoi ta hetonte gabimin para se të arrinte në një përfundim të prerë.",
+      "acceptedEn": [
+        "The team promised to investigate the error before reaching a definite conclusion.",
+        "The team promised to investigate the mistake before reaching a definite conclusion.",
+        "The team promised to investigate the error before concluding.",
+        "The team promised to probe the error before reaching a definite conclusion."
+      ],
+      "hintSq": "Përdor 'promised to investigate ... before reaching a definite conclusion'.",
+      "errorTags": [],
+      "explanationSq": "Kombinon 'investigate' (hetoj) dhe kolokacionin 'a definite conclusion' (përfundim i prerë)."
     }
   ]
 }

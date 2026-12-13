@@ -1,132 +1,217 @@
 {
   "id": "b1-u07-l04-checkpoint",
   "unitId": "b1-u07-passive-voice",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Forma pësore (Passive Voice)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 7,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u07-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë e saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë në Past Simple Passive:",
       "options": [
-        "The film was directed by a young Albanian director.",
-        "The film was directed from a young Albanian director.",
-        "The film was direct by a young Albanian director.",
-        "The film were directed by a young Albanian director."
+        "The documentary was directed by a young Albanian director.",
+        "The documentary was directed from a young Albanian director last autumn.",
+        "The documentary was direct by a director.",
+        "The documentary were directed by a young Albanian director."
       ],
       "correctIndex": 0,
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Pësore: 'was directed by' (jo 'from')."
+      "explanationSq": "Kryefjala në njëjës ('The documentary') + 'was directed' (V3) + 'by' (kurrë 'from')."
     },
     {
       "id": "b1-u07-l4-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me foljen e saktë V3:",
-      "sentenceWithBlank": "Over two thousand bikes are ___ in this factory each week.",
+      "promptSq": "Plotëso me pjesoren V3 të foljes 'manufacture' (prodhohen në fabrikë):",
+      "sentenceWithBlank": "Over two thousand electric bicycles are ___ in this factory each month.",
       "accepted": [
-        "manufactured",
-        "produced",
-        "made",
-        "repaired"
-      ],
-      "options": [
-        "manufactured",
-        "manufacture",
-        "announced",
-        "approved"
+        "manufactured"
       ],
       "errorTags": [],
-      "explanationSq": "'Are manufactured' = prodhohen."
+      "explanationSq": "Present Simple Passive për proces të rregullt prodhimi: 'are manufactured'."
     },
     {
       "id": "b1-u07-l4-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Këtu supozohet të mbajmë qetësi.",
+      "promptSq": "Ndërto fjalinë: \"Supozohet të inspektojmë çdo seri para se të vuloset.\"",
       "tokens": [
         "We",
         "are",
         "supposed",
         "to",
-        "be",
-        "quiet",
-        "here",
+        "inspect",
+        "every",
+        "batch",
+        "before",
+        "it",
         "is",
-        "the",
-        "a"
+        "sealed",
+        "suppose",
+        "sealing",
+        "from"
       ],
       "acceptedEn": [
-        "We are supposed to be quiet here."
+        "We are supposed to inspect every batch before it is sealed."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Are supposed to' + folje bazë."
+      "explanationSq": "Kombinon shprehjen 'are supposed to + V1' me Present Simple Passive 'before it is sealed'."
     },
     {
       "id": "b1-u07-l4-ex4",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Paketa u dorëzua dje.",
+      "promptSq": "Rishkruaj në formën pësore (Passive): \"An accredited lab certified the Berat olive oil batch yesterday.\"",
       "acceptedEn": [
-        "The package was delivered yesterday.",
-        "The parcel was delivered yesterday."
+        "The Berat olive oil batch was certified by an accredited lab yesterday.",
+        "The Berat olive oil batch was certified yesterday by an accredited lab."
       ],
-      "hintSq": "Përdor 'was delivered'.",
-      "errorTags": [],
-      "explanationSq": "Past Simple Passive."
+      "hintSq": "Fillo me 'The Berat olive oil batch was certified by...'",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Past Simple Passive me veprues konkret: 'was certified by an accredited lab yesterday'."
     },
     {
       "id": "b1-u07-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
-      "audioTextEn": "The updated schedule was announced early this morning.",
+      "promptSq": "Dëgjo njoftimin zyrtar dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "The updated customs tariff was announced early this morning and will be applied starting next Monday.",
       "options": [
-        "Orari nuk është miratuar ende.",
-        "Rruga kryesore është në ndërtim.",
-        "me vetëbesim (kujdes: jo 'konfidencial'!)",
-        "Orari i përditësuar u njoftua herët këtë mëngjes."
+        "Tarifa doganore u hoq plotësisht javën e kaluar nga magazina e Durrësit.",
+        "Tarifa e përditësuar doganore u shpall herët këtë mëngjes dhe do të zbatohet nga e hëna tjetër.",
+        "Shërbimi i doganës refuzoi ta certifikonte dërgesën e vajit të ullirit.",
+        "Furnizuesit vendas po protestojnë sepse zhdoganimi u mbyll përgjithmonë."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "'Was announced' = u shpall / u njoftua."
+      "explanationSq": "'Was announced' (Past Simple Passive) + 'will be applied' (Future Passive)."
     },
     {
       "id": "b1-u07-l4-ex6",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë për njoftimin e faqes së internetit:",
       "tokens": [
-        "The",
-        "website",
+        "portal",
         "is",
-        "currently",
         "under",
+        "the",
+        "currently",
+        "claims",
         "construction"
       ],
       "acceptedEn": [
-        "The website is currently under construction."
+        "The claims portal is currently under construction."
       ],
       "errorTags": [
-        "ALB_WORD_ORDER"
+        "ALB_WORD_ORDER",
+        "ALB_FALSE_FRIEND"
       ],
-      "explanationSq": "Shprehje shumë e zakonshme në faqe interneti."
+      "explanationSq": "'Currently' (aktualisht) vendoset pas 'is' dhe para shprehjes 'under construction'."
     },
     {
       "id": "b1-u07-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"repair\"?",
+      "promptSq": "Cila fjali zbaton saktë Modal Passive ('duhet të inspektohet nga tekniku ynë kryesor')?",
       "options": [
-        "çdo ditë",
-        "riparoj / rregulloj",
-        "në kohë",
-        "në mëngjes"
+        "The display must inspected by a technician.",
+        "The display panel must be inspecting by our technician.",
+        "The display panel must be inspected by our senior technician.",
+        "The display panel must to be inspected from our technician."
       ],
-      "correctIndex": 1,
-      "explanationSq": "\"repair\" do të thotë \"riparoj / rregulloj\". Shembull: \"The old stone bridge is being repaired this month.\"",
-      "errorTags": []
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas foljes modale 'must' përdoret 'be + V3' ('must be inspected') dhe vepruesi futet me 'by'."
+    },
+    {
+      "id": "b1-u07-l04-checkpoint-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me Present Continuous Passive të foljes 'service' (tri fjalë: po futet në servis tani):",
+      "sentenceWithBlank": "Our delivery van cannot leave yet because the brakes ___ right now.",
+      "accepted": [
+        "are being serviced"
+      ],
+      "errorTags": [],
+      "explanationSq": "'The brakes' (shumës) + 'are being serviced' (Present Continuous Passive për veprim që po zhvillohet tani)."
+    },
+    {
+      "id": "b1-u07-l04-checkpoint-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me Present Perfect Passive të foljes 'repay' (tri fjalë: është kthyer shuma e plotë):",
+      "sentenceWithBlank": "Good news—the full purchase amount ___ to your account as a fair compromise.",
+      "accepted": [
+        "has been repaid",
+        "'s been repaid"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "Folja 'repay' bën V3 'repaid': 'the full purchase amount has been repaid' (dhe kujdes 'compromise' = zgjidhje e drejtë e mesme)."
+    },
+    {
+      "id": "b1-u07-l04-checkpoint-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Një njësi zëvendësuese do të niset nesër në mëngjes pa pagesë.\"",
+      "tokens": [
+        "A",
+        "replacement",
+        "unit",
+        "will",
+        "be",
+        "shipped",
+        "tomorrow",
+        "morning",
+        "free",
+        "of",
+        "charge",
+        "ship",
+        "was",
+        "with"
+      ],
+      "acceptedEn": [
+        "A replacement unit will be shipped tomorrow morning free of charge."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Future Passive ('will be shipped') + shprehja fikse 'free of charge'."
+    },
+    {
+      "id": "b1-u07-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në formën pësore (Passive): \"Warehouse staff are currently double-boxing your replacement parcel.\"",
+      "acceptedEn": [
+        "Your replacement parcel is currently being double-boxed by warehouse staff.",
+        "Your replacement parcel is currently being double-boxed.",
+        "Your replacement parcel is being double-boxed by warehouse staff currently."
+      ],
+      "hintSq": "Përdor 'Your replacement parcel is currently being double-boxed...'",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "Present Continuous Active ('are currently double-boxing') kalon në Present Continuous Passive ('is currently being double-boxed')."
+    },
+    {
+      "id": "b1-u07-l04-checkpoint-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Korrigjo të tri gabimet në këtë fjali (kujdes 'machinery', 'by' dhe V3): \"Heavy machineries are not use from Berat farmers during the olive harvest.\"",
+      "acceptedEn": [
+        "Heavy machinery is not used by Berat farmers during the olive harvest.",
+        "Heavy machinery isn't used by Berat farmers during the olive harvest."
+      ],
+      "hintSq": "'Machinery' është i panumërueshëm ('is not used') dhe vepruesi futet me 'by'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Tri rregulla kyçe të njësisë së bashku: 'machinery' merr njëjës ('is not'), folja kryesore duhet V3 ('used') dhe vepruesi merr 'by' (kurrë 'from')."
     }
   ]
 }

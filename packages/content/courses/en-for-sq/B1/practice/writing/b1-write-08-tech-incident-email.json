@@ -1,0 +1,39 @@
+{
+  "id": "b1-write-08-tech-incident-email",
+  "cefr": "B1",
+  "genre": "email",
+  "titleSq": "Email te mbështetja IT: Raportimi i ndërprerjes së rrjetit me deduksione logjike",
+  "instructionsSq": "Shkruaj një email zyrtar (të paktën 120 fjalë) drejtuar ekipit të mbështetjes IT për të raportuar një ndërprerje të papritur të internetit në katin tënd të zyrës. Përshkruaj simptomat e vërejtura dhe jep deduksionet e tua logjike për shkakun duke përdorur 'can't be', 'must be' dhe 'might have'.",
+  "minWords": 120,
+  "xp": 35,
+  "requiredKeywords": [
+    {
+      "word": "outage",
+      "labelSq": "Përmend ndërprerjen e shërbimit (outage)"
+    },
+    {
+      "word": "malfunction",
+      "labelSq": "Përmend defektin e mundshëm teknik (malfunction)"
+    },
+    {
+      "word": "must be",
+      "labelSq": "Shpreh një deduksion me siguri të lartë (must be)"
+    },
+    {
+      "word": "can't be",
+      "labelSq": "Përjashto logjikisht një shkak të pamundur (can't be)"
+    },
+    {
+      "word": "might have",
+      "labelSq": "Shpreh një hipotezë për të shkuarën (might have + V3)"
+    }
+  ],
+  "checklistSq": [
+    "Ke raportuar qartë kohën, vendndodhjen dhe ndikimin e ndërprerjes së lidhjes (connectivity outage).",
+    "Ke përjashtuar të paktën një shkak me 'can't be' (kurrë 'mustn't be!') duke dhënë provën përkatëse.",
+    "Ke dhënë një deduksion të fortë ('must be') dhe një hipotezë për të shkuarën ('might have + V3').",
+    "Emaili ka Subject të qartë, përshëndetje profesionale, kërkesë të sjellshme për ndihmë dhe të paktën 120 fjalë."
+  ],
+  "modelAnswerEn": "Subject: Urgent: Third-Floor Network Outage and Initial Deductions\n\nDear IT Support Team,\n\nI am writing to report a sudden network outage on the third floor that began around 10:15 a.m. today. All twelve workstations in the product zone have lost connectivity, interrupting our preparation for this afternoon's client demonstration.\n\nBased on what we have checked so far, it can't be the main server, because our colleagues on the second floor are still accessing shared files without any slowdown. Instead, it must be a local hardware malfunction or a fault in our floor's gateway. The orange warning light on the corridor modem has been flashing nonstop even after we rebooted it twice. Furthermore, electricians were adjusting ceiling wiring near the storage closet earlier this morning, so someone might have accidentally disconnected a primary cable.\n\nCould a technician inspect the corridor cabinet before 1:00 p.m.? Thank you for your prompt assistance.\n\nBest regards,\nElira",
+  "modelAnswerSq": "Subjekti: Urgjente: Ndërprerja e rrjetit në katin e tretë dhe deduksionet fillestare\n\nI nderuar Ekip i Mbështetjes IT,\n\nPo ju shkruaj për të raportuar një ndërprerje të papritur të rrjetit në katin e tretë që nisi rreth orës 10:15 sot. Të dymbëdhjetë stacionet e punës në zonën e produktit kanë humbur lidhjen, duke ndërprerë përgatitjen tonë për prezantimin me klientin këtë pasdite.\n\nBazuar në atë që kemi kontrolluar deri tani, nuk mund të jetë serveri kryesor, sepse kolegët tanë në katin e dytë po i qasen ende skedarëve të përbashkët pa asnjë ngadalësim. Në vend të kësaj, duhet të jetë një defekt lokal harduerik ose një avari në portën e rrjetit të katit tonë. Drita portokalli e paralajmërimit në modemin e korridorit po pulson pa pushim edhe pasi e rindezëm dy herë. Për më tepër, elektricistët po rregullonin kabllimin e tavanit pranë dhomës së magazinimit më herët këtë mëngjes, kështu që dikush mund ta ketë shkëputur aksidentalisht një kabllo kryesore.\n\nA mundet një teknik ta inspektojë dollapin e korridorit para orës 13:00? Ju falënderoj për ndihmën tuaj të shpejtë.\n\nMe respekt,\nElira"
+}

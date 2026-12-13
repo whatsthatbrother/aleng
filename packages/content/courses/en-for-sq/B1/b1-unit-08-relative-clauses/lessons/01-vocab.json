@@ -3,44 +3,207 @@
   "unitId": "b1-u08-relative-clauses",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Njerëzit, vendet dhe cilësitë",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Specialistët, komuniteti dhe tiparet e besueshmërisë",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si t'i përshkruash profesionistët dhe anëtarët e komunitetit në B1",
+      "en": "a reliable advisor who...  •  a pediatrician whose clinic...  •  an association that guides newcomers",
+      "noteSq": "Kur rekomandon një mjek, këshilltar apo themelues, përdor emra të saktë profesionistësh ('specialist', 'therapist', 'chemist', 'consultant') dhe mbiemra karakteri ('trustworthy', 'approachable', 'resourceful') të lidhur me 'who' ose 'whose'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Grupet kryesore të fjalorit në këtë mësim",
+      "headers": [
+        "Kategoria",
+        "Fjalët kyçe B1",
+        "Shembull me fjali lidhore"
+      ],
+      "rows": [
+        [
+          "Mjekësi & kujdes",
+          "specialist, therapist, surgeon, pediatrician, chemist",
+          "She is the pediatrician who treats our twins."
+        ],
+        [
+          "Karrierë & këshillim",
+          "advisor, consultant, planner, founder, intern",
+          "He is a resourceful founder whose startup grew fast."
+        ],
+        [
+          "Komunitet & rrjete",
+          "resident, newcomer, expatriate, diaspora, circle, guild, association",
+          "It is an association that helps every newcomer settle in."
+        ],
+        [
+          "Cilësi profesionale",
+          "reliable, talented, trustworthy, approachable, observant, knowledgeable",
+          "We need a trustworthy advisor who listens carefully."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjalët e reja në fjali reale me përemra lidhorë",
+      "items": [
+        {
+          "en": "Nora Kola is a knowledgeable pediatrician who never rushes appointments.",
+          "sq": "Nora Kola është një pediatre e ditur që nuk i bën kurrë vizitat me nxitim.",
+          "tokens": [
+            "Nora",
+            "Kola",
+            "is",
+            "a",
+            "knowledgeable",
+            "pediatrician",
+            "who",
+            "never",
+            "rushes",
+            "appointments"
+          ]
+        },
+        {
+          "en": "Elira is the resourceful founder whose headquarters moved to Zurich.",
+          "sq": "Elira është themeluesja e shkathët, selia qendrore e së cilës u zhvendos në Cyrih.",
+          "tokens": [
+            "Elira",
+            "is",
+            "the",
+            "resourceful",
+            "founder",
+            "whose",
+            "headquarters",
+            "moved",
+            "to",
+            "Zurich"
+          ]
+        },
+        {
+          "en": "Our diaspora association connects every newcomer with an approachable advisor.",
+          "sq": "Shoqata jonë e diasporës lidh çdo të ardhur të ri me një këshilltar të afrueshëm.",
+          "tokens": [
+            "Our",
+            "diaspora",
+            "association",
+            "connects",
+            "every",
+            "newcomer",
+            "with",
+            "an",
+            "approachable",
+            "advisor"
+          ]
+        },
+        {
+          "en": "The chemist who works near the old citadel always explains dosages clearly.",
+          "sq": "Farmacisti që punon pranë kalasë së vjetër i shpjegon gjithmonë qartë dozat.",
+          "tokens": [
+            "The",
+            "chemist",
+            "who",
+            "works",
+            "near",
+            "the",
+            "old",
+            "citadel",
+            "always",
+            "explains",
+            "dosages",
+            "clearly"
+          ]
+        },
+        {
+          "en": "A talented intern who stays observant learns twice as fast as everyone else.",
+          "sq": "Një praktikant i talentuar që mbetet vëzhgues mëson dy herë më shpejt se të tjerët.",
+          "tokens": [
+            "A",
+            "talented",
+            "intern",
+            "who",
+            "stays",
+            "observant",
+            "learns",
+            "twice",
+            "as",
+            "fast",
+            "as",
+            "everyone",
+            "else"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes: 'chemist' (farmacist) dhe 'headquarters' (numri)",
+      "wrong": "The advisor which helped me is very trust. / The headquarters is on a person.",
+      "right": "The advisor who helped me is very trustworthy. / Our headquarters are in central Zurich.",
+      "whySq": "1) Për njerëz përdoret 'who', jo 'which', dhe mbiemri për 'i besueshëm' është 'trustworthy' ose 'reliable' (jo emri 'trust'). 2) 'Chemist' në anglishten britanike dhe të përditshme shpesh do të thotë farmacist ('pharmacist'), por edhe kimist. 3) 'Headquarters' merr gjithmonë '-s' në fund edhe kur flitet për një seli të vetme."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjalë përshkruan një person me të cilin ndihesh rehat të flasësh dhe të bësh pyetje?",
+      "options": [
+        "approachable",
+        "expatriate",
+        "pediatrician",
+        "citadel"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Approachable' = i afrueshëm, i hapur dhe miqësor kur i drejtohesh për ndihmë."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si quhet një person që sapo ka mbërritur në një qytet, lagje apo ekip të ri?",
+      "options": [
+        "founder",
+        "surgeon",
+        "newcomer",
+        "guild"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Newcomer' = i ardhur i ri / banor a anëtar i sapoardhur."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-colleague",
-      "lemma": "colleague",
+      "lemma": "advisor",
       "pos": "noun",
-      "ipaUs": "/ˈkɑːliːɡ/",
-      "ipaUk": "/ˈkɒliːɡ/",
+      "ipaUs": "/ədˈvaɪzər/",
+      "ipaUk": "/ədˈvaɪzə/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "koleg / kolege pune",
-          "exampleEn": "She is the colleague who organized the workshop.",
-          "exampleSq": "Ajo është kolegia që organizoi punëtorinë.",
+          "meaningSq": "këshilltar profesional / mentor",
+          "exampleEn": "She is the career advisor who helped me update my portfolio.",
+          "exampleSq": "Ajo është këshilltarja e karrierës që më ndihmoi të përditësoja portofolin.",
           "collocations": [
-            "former colleague",
-            "close colleague"
+            "financial advisor",
+            "trusted advisor"
           ]
         }
       ]
     },
     {
       "id": "v-b1-neighbor",
-      "lemma": "neighbor",
+      "lemma": "resident",
       "pos": "noun",
-      "ipaUs": "/ˈneɪbər/",
-      "ipaUk": "/ˈneɪbə/",
+      "ipaUs": "/ˈrɛzɪdənt/",
+      "ipaUk": "/ˈrɛzɪdənt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "fqinj / komshi",
-          "exampleEn": "Our neighbor, whose dog barks every morning, moved away.",
-          "exampleSq": "Fqinji ynë, qeni i të cilit leh çdo mëngjes, u shpërngul.",
+          "meaningSq": "banor (i një lagjeje, ndërtese ose qyteti)",
+          "exampleEn": "Arben is a longtime resident who knows every street in this district.",
+          "exampleSq": "Arbeni është një banor i vjetër që njeh çdo rrugë në këtë lagje.",
           "collocations": [
-            "next-door neighbor",
-            "friendly neighbor"
+            "local resident",
+            "permanent resident"
           ]
         }
       ]
@@ -55,8 +218,8 @@
       "senses": [
         {
           "meaningSq": "themelues / themeluese",
-          "exampleEn": "I met the founder who started the company in 2018.",
-          "exampleSq": "Takova themeluesin që e nisi kompaninë në vitin 2018.",
+          "exampleEn": "I met the founder who launched the software studio in 2019.",
+          "exampleSq": "Takova themeluesen që nisi studion e softuerit në vitin 2019.",
           "collocations": [
             "co-founder",
             "company founder"
@@ -66,19 +229,19 @@
     },
     {
       "id": "v-b1-landmark",
-      "lemma": "landmark",
+      "lemma": "citadel",
       "pos": "noun",
-      "ipaUs": "/ˈlændmɑːrk/",
-      "ipaUk": "/ˈlændmɑːk/",
+      "ipaUs": "/ˈsɪtədɛl/",
+      "ipaUk": "/ˈsɪtədəl/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "pikë referimi / monument i njohur",
-          "exampleEn": "Skanderbeg Square is the landmark that every visitor sees first.",
-          "exampleSq": "Sheshi Skënderbej është monumenti që çdo vizitor e sheh i pari.",
+          "meaningSq": "kala / kështjellë e vjetër mbrojtëse",
+          "exampleEn": "The stone citadel that overlooks the valley attracts thousands of visitors.",
+          "exampleSq": "Kalaja prej guri që shikon mbi luginë tërheq mijëra vizitorë.",
           "collocations": [
-            "famous landmark",
-            "historic landmark"
+            "ancient citadel",
+            "stone citadel"
           ]
         }
       ]
@@ -92,12 +255,12 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "selia qendrore (e një kompanie/organizate)",
-          "exampleEn": "This is the building where our headquarters are located.",
-          "exampleSq": "Kjo është ndërtesa ku ndodhet selia jonë qendrore.",
+          "meaningSq": "seli qendrore (e një kompanie ose organizate)",
+          "exampleEn": "This is the glass building where our regional headquarters are located.",
+          "exampleSq": "Kjo është ndërtesa prej xhami ku ndodhet selia jonë qendrore rajonale.",
           "collocations": [
-            "company headquarters",
-            "main headquarters"
+            "global headquarters",
+            "company headquarters"
           ]
         }
       ]
@@ -111,9 +274,9 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "i besueshëm / korrekt (që mban fjalën)",
-          "exampleEn": "Dritan is someone who is always reliable under pressure.",
-          "exampleSq": "Dritani është dikush që është gjithmonë i besueshëm nën presion.",
+          "meaningSq": "i besueshëm / korrekt (që nuk të zhgënjen)",
+          "exampleEn": "Dritan is a reliable partner who always delivers before the deadline.",
+          "exampleSq": "Dritani është një partner i besueshëm që dorëzon gjithmonë para afatit.",
           "collocations": [
             "reliable source",
             "completely reliable"
@@ -130,12 +293,373 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "i talentuar / i zoti",
-          "exampleEn": "They hired a talented designer whose portfolio won an award.",
-          "exampleSq": "Ata punësuan një dizajnere të talentuar, portofoli i së cilës fitoi çmim.",
+          "meaningSq": "i talentuar / me dhunti",
+          "exampleEn": "They hired a talented architect whose courtyard design won an award.",
+          "exampleSq": "Ata punësuan një arkitekte të talentuar, projekti i oborrit i së cilës fitoi çmim.",
           "collocations": [
-            "talented artist",
-            "young and talented"
+            "talented musician",
+            "highly talented"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-08",
+      "lemma": "specialist",
+      "pos": "noun",
+      "ipaUs": "/ˈspɛʃəlɪst/",
+      "ipaUk": "/ˈspɛʃəlɪst/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "specialist / ekspert në një fushë të caktuar",
+          "exampleEn": "We consulted a specialist who deals with knee injuries every day.",
+          "exampleSq": "U konsultuam me një specialist që merret çdo ditë me dëmtime të gjurit.",
+          "collocations": [
+            "medical specialist",
+            "leading specialist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-09",
+      "lemma": "consultant",
+      "pos": "noun",
+      "ipaUs": "/kənˈsʌltənt/",
+      "ipaUk": "/kənˈsʌltənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "konsulent / ekspert i jashtëm këshillues",
+          "exampleEn": "The consultant who reviewed our workflow saved us ten hours a week.",
+          "exampleSq": "Konsulenti që rishikoi procesin tonë të punës na kurseu dhjetë orë në javë.",
+          "collocations": [
+            "independent consultant",
+            "management consultant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-10",
+      "lemma": "planner",
+      "pos": "noun",
+      "ipaUs": "/ˈplænər/",
+      "ipaUk": "/ˈplænə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "planifikues (urban, eventesh ose sistemesh)",
+          "exampleEn": "Gentian is an urban planner whose ideas improved public transport.",
+          "exampleSq": "Gentiani është një planifikues urban, idetë e të cilit përmirësuan transportin publik.",
+          "collocations": [
+            "urban planner",
+            "event planner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-11",
+      "lemma": "chemist",
+      "pos": "noun",
+      "ipaUs": "/ˈkɛmɪst/",
+      "ipaUk": "/ˈkɛmɪst/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "farmacist / kimist",
+          "exampleEn": "There is a helpful chemist on the boulevard whose shop stays open late.",
+          "exampleSq": "Ka një farmacist të sjellshëm në bulevard, dyqani i të cilit rri hapur deri vonë.",
+          "collocations": [
+            "local chemist",
+            "research chemist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-12",
+      "lemma": "therapist",
+      "pos": "noun",
+      "ipaUs": "/ˈθɛrəpɪst/",
+      "ipaUk": "/ˈθɛrəpɪst/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "terapist / fizioterapist ose psikoterapist",
+          "exampleEn": "My husband sees a physical therapist whose studio overlooks the promenade.",
+          "exampleSq": "Bashkëshorti im vizitohet te një fizioterapist, studioja e të cilit shikon mbi shëtitoren.",
+          "collocations": [
+            "physical therapist",
+            "speech therapist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-13",
+      "lemma": "surgeon",
+      "pos": "noun",
+      "ipaUs": "/ˈsɜːrdʒən/",
+      "ipaUk": "/ˈsɜːdʒən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kirurg / kirurge",
+          "exampleEn": "She was operated on by a surgeon who trained in Vienna for ten years.",
+          "exampleSq": "Ajo u operua nga një kirurg që ishte specializuar në Vjenë për dhjetë vjet.",
+          "collocations": [
+            "heart surgeon",
+            "experienced surgeon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-14",
+      "lemma": "pediatrician",
+      "pos": "noun",
+      "ipaUs": "/ˌpiːdiəˈtrɪʃən/",
+      "ipaUk": "/ˌpiːdiəˈtrɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "pediatër / mjek fëmijësh",
+          "exampleEn": "We found a patient pediatrician whose clinic is right behind the plaza.",
+          "exampleSq": "Gjetëm një pediatre të duruar, klinika e së cilës është pikërisht pas sheshit.",
+          "collocations": [
+            "family pediatrician",
+            "consult a pediatrician"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-15",
+      "lemma": "intern",
+      "pos": "noun",
+      "ipaUs": "/ˈɪntɜːrn/",
+      "ipaUk": "/ˈɪntɜːn/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "praktikant / praktikante pune",
+          "exampleEn": "The summer intern who joined our branch was offered a full-time contract.",
+          "exampleSq": "Praktikantit të verës që iu bashkua degës sonë iu ofrua një kontratë me kohë të plotë.",
+          "collocations": [
+            "summer intern",
+            "junior intern"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-16",
+      "lemma": "newcomer",
+      "pos": "noun",
+      "ipaUs": "/ˈnuːkʌmər/",
+      "ipaUk": "/ˈnjuːkʌmə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i ardhur i ri / banor a anëtar i sapoardhur",
+          "exampleEn": "Every newcomer who attends the Thursday workshop gets paired with a mentor.",
+          "exampleSq": "Çdo i ardhur i ri që merr pjesë në punëtorinë e së enjtes lidhet me një mentor.",
+          "collocations": [
+            "welcome a newcomer",
+            "recent newcomer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-17",
+      "lemma": "expatriate",
+      "pos": "noun",
+      "ipaUs": "/ɛksˈpeɪtriət/",
+      "ipaUk": "/ɛksˈpætriət/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "emigrant profesionist / shtetas që jeton jashtë vendit",
+          "exampleEn": "The club was started by expatriates who moved to Switzerland for tech roles.",
+          "exampleSq": "Klubi u nis nga profesionistë jashtë vendit që u shpërngulën në Zvicër për role teknologjike.",
+          "collocations": [
+            "expatriate community",
+            "young expatriate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-18",
+      "lemma": "diaspora",
+      "pos": "noun",
+      "ipaUs": "/daɪˈæspərə/",
+      "ipaUk": "/daɪˈæspərə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "diasporë (komunitet bashkatdhetarësh jashtë vendit)",
+          "exampleEn": "The Albanian diaspora in Zurich runs an active network for young graduates.",
+          "exampleSq": "Diaspora shqiptare në Cyrih drejton një rrjet aktiv për të diplomuarit e rinj.",
+          "collocations": [
+            "diaspora network",
+            "global diaspora"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-19",
+      "lemma": "circle",
+      "pos": "noun",
+      "ipaUs": "/ˈsɜːrkəl/",
+      "ipaUk": "/ˈsɜːkəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "rreth shoqëror ose profesional",
+          "exampleEn": "She introduced me to a circle of designers who meet every Friday.",
+          "exampleSq": "Ajo më prezantoi me një rreth dizajnerësh që takohen çdo të premte.",
+          "collocations": [
+            "inner circle",
+            "social circle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-20",
+      "lemma": "guild",
+      "pos": "noun",
+      "ipaUs": "/ɡɪld/",
+      "ipaUk": "/ɡɪld/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "esnaf / shoqatë zejtarësh ose profesionistësh",
+          "exampleEn": "The local guild that protects traditional woodcarvers meets in the old bazaar.",
+          "exampleSq": "Shoqata vendase e zejtarëve që mbron gdhendësit tradicionalë të drurit mblidhet në pazarin e vjetër.",
+          "collocations": [
+            "craft guild",
+            "writers' guild"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-21",
+      "lemma": "association",
+      "pos": "noun",
+      "ipaUs": "/əˌsoʊsiˈeɪʃən/",
+      "ipaUk": "/əˌsəʊsiˈeɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "shoqatë / organizatë zyrtare anëtarësh",
+          "exampleEn": "The residents' association that maintains the courtyard meets twice a year.",
+          "exampleSq": "Shoqata e banorëve që mirëmban oborrin mblidhet dy herë në vit.",
+          "collocations": [
+            "residents' association",
+            "professional association"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-22",
+      "lemma": "trustworthy",
+      "pos": "adjective",
+      "ipaUs": "/ˈtrʌstˌwɜːrði/",
+      "ipaUk": "/ˈtrʌstˌwɜːði/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i denjë për besim / besnik",
+          "exampleEn": "We always leave our spare key with a trustworthy resident downstairs.",
+          "exampleSq": "Çelësin rezervë ia lëmë gjithmonë një banori të besueshëm në katin poshtë.",
+          "collocations": [
+            "trustworthy advisor",
+            "prove trustworthy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-23",
+      "lemma": "approachable",
+      "pos": "adjective",
+      "ipaUs": "/əˈproʊtʃəbəl/",
+      "ipaUk": "/əˈprəʊtʃəbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i afrueshëm / i lehtë për t'iu drejtuar",
+          "exampleEn": "Our new manager is approachable, so interns feel comfortable asking questions.",
+          "exampleSq": "Menaxherja jonë e re është e afrueshme, ndaj praktikantët ndihen rehat të bëjnë pyetje.",
+          "collocations": [
+            "warm and approachable",
+            "approachable leader"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-24",
+      "lemma": "resourceful",
+      "pos": "adjective",
+      "ipaUs": "/rɪˈsɔːrsfəl/",
+      "ipaUk": "/rɪˈzɔːsfəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i shkathët / që gjen zgjidhje me pak mjete",
+          "exampleEn": "Besnik is a resourceful planner who always finds a workaround under pressure.",
+          "exampleSq": "Besniku është një planifikues i shkathët që gjen gjithmonë zgjidhje nën presion.",
+          "collocations": [
+            "resourceful founder",
+            "highly resourceful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-25",
+      "lemma": "observant",
+      "pos": "adjective",
+      "ipaUs": "/əbˈzɜːrvənt/",
+      "ipaUk": "/əbˈzɜːvənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "vëzhgues / i vëmendshëm ndaj detajeve",
+          "exampleEn": "An observant consultant spotted a subtle flaw that everyone else had missed.",
+          "exampleSq": "Një konsulente vëzhguese pikasë një të metë të hollë që të gjithë të tjerët e kishin anashkaluar.",
+          "collocations": [
+            "keenly observant",
+            "observant eye"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u08-26",
+      "lemma": "knowledgeable",
+      "pos": "adjective",
+      "ipaUs": "/ˈnɑːlɪdʒəbəl/",
+      "ipaUk": "/ˈnɒlɪdʒəbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i ditur / shumë i informuar në fushën e vet",
+          "exampleEn": "The guide who showed us around the citadel was remarkably knowledgeable.",
+          "exampleSq": "Udhërrëfyesi që na tregoi kalanë ishte jashtëzakonisht i ditur.",
+          "collocations": [
+            "knowledgeable specialist",
+            "knowledgeable about"
           ]
         }
       ]
@@ -145,131 +669,192 @@
     {
       "id": "b1-u08-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Si quhet personi që i mban premtimet dhe mund të mbështetesh tek ai?",
+      "promptSq": "Cili mbiemër përshkruan dikë të shkathët që gjen shpejt zgjidhje praktike edhe me burime të kufizuara?",
       "options": [
-        "talented",
-        "landmark",
-        "reliable",
-        "productivity"
+        "resourceful",
+        "approachable",
+        "pediatrician",
+        "resident"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'Reliable' = i besueshëm / korrekt."
+      "explanationSq": "'Resourceful' = i shkathët, që di të gjejë zgjidhje praktike kur del një pengesë."
     },
     {
       "id": "b1-u08-l1-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh fjalët me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "colleague",
-          "sq": "koleg pune"
-        },
-        {
-          "id": "p2",
-          "en": "founder",
-          "sq": "themelues"
-        },
-        {
-          "id": "p3",
-          "en": "headquarters",
-          "sq": "seli qendrore"
-        },
-        {
-          "id": "p4",
-          "en": "landmark",
-          "sq": "pikë referimi / monument"
-        }
+      "kind": "multiple_choice",
+      "promptSq": "Pas një dëmtimi sportiv në gju, te cili profesionist të rekomandon mjeku për rehabilitim fizik?",
+      "options": [
+        "surgeon",
+        "therapist",
+        "pediatrician",
+        "consultant"
       ],
+      "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "Fjalor i dobishëm për prezantime dhe biseda pune."
+      "explanationSq": "'Physical therapist' (ose thjesht 'therapist') merret me rehabilitimin dhe ushtrimet e rikuperimit; 'surgeon' kryen operacione."
     },
     {
       "id": "b1-u08-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "That's the colleague whose advice saved our whole presentation.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "That is the advisor whose guidance helped our diaspora association grow.",
       "options": [
-        "Ai është kolegu, këshilla e të cilit na shpëtoi gjithë prezantimin.",
-        "Aty ndodhet selia qendrore e kompanisë.",
-        "Fqinji ynë ka një dyqan të vogël.",
-        "kujdesem për (dikë / kafshë / bimë)"
+        "Ai është këshilltari, udhëzimi i të cilit ndihmoi shoqatën tonë të diasporës të rritej.",
+        "Ai është banori i vjetër që jeton prapa kalasë së vjetër prej guri.",
+        "Kjo është selia qendrore ku punojnë praktikantët e verës këtë muaj.",
+        "Ajo është pediatrja e talentuar që hapi një klinikë të re në periferi."
       ],
       "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'Whose advice' = këshilla e të cilit."
+      "explanationSq": "'Advisor' = këshilltar; 'whose guidance' = udhëzimi i të cilit; 'diaspora association' = shoqatë e diasporës."
     },
     {
       "id": "b1-u08-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me fjalën e duhur për personin që krijoi kompaninë:",
-      "sentenceWithBlank": "Elena is the ___ who launched this startup five years ago.",
+      "promptSq": "Plotëso me emrin anglez për personin që themeloi një kompani ose shoqatë ('themeluesja'):",
+      "sentenceWithBlank": "Elira is the ___ who launched this software company five years ago.",
       "accepted": [
         "founder",
         "co-founder"
       ],
-      "options": [
-        "founder",
-        "neighbor",
-        "landmark",
-        "headquarters"
-      ],
       "errorTags": [],
-      "explanationSq": "'Founder' = themelues/e."
+      "explanationSq": "'Founder' = themelues / themeluese."
     },
     {
       "id": "b1-u08-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ai është shumë i besueshëm.",
+      "promptSq": "Përkthe: Ai është një këshilltar shumë i besueshëm që mban gjithmonë fjalën.",
       "acceptedEn": [
-        "He is very reliable.",
-        "He's very reliable."
+        "He is a very reliable advisor who always keeps his word.",
+        "He's a very reliable advisor who always keeps his word.",
+        "He is a very trustworthy advisor who always keeps his word.",
+        "He's a very trustworthy advisor who always keeps his word."
       ],
-      "hintSq": "Përdor mbiemrin 'reliable'.",
-      "errorTags": [
-        "ALB_GENDER_PRONOUN"
-      ],
-      "explanationSq": "'I besueshëm' (në sjellje/punë) = 'reliable'."
+      "hintSq": "Përdor 'reliable advisor who...' ose 'trustworthy advisor who...'.",
+      "errorTags": [],
+      "explanationSq": "'I besueshëm' = 'reliable' / 'trustworthy'; 'këshilltar' = 'advisor'."
     },
     {
       "id": "b1-u08-l01-vocab-ex06",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalën që mungon (\"Ajo është kolegia që organizoi punëtorinë.\"):",
-      "sentenceWithBlank": "She is the ____ who organized the workshop.",
+      "promptSq": "Plotëso emrin që mungon ('këshilltar'): \"Ajo është këshilltarja që organizoi punëtorinë.\"",
+      "sentenceWithBlank": "She is the ___ who organized the workshop.",
       "accepted": [
-        "colleague"
+        "advisor",
+        "adviser"
       ],
-      "explanationSq": "\"colleague\" do të thotë \"koleg / kolege pune\". Shembull: \"She is the colleague who organized the workshop.\"",
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+      "errorTags": [],
+      "explanationSq": "'Advisor' (edhe 'adviser') do të thotë 'këshilltar / këshilltare'."
     },
     {
       "id": "b1-u08-l01-vocab-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Fqinji ynë, qeni i të cilit leh çdo mëngjes, u shpërngul.\"",
+      "promptSq": "Ndërto fjalinë në anglisht (kujdes mos fut fjalë të tepërta!): \"Banori, klinika e të cilit është afër kalasë, na ndihmoi.\"",
       "tokens": [
-        "Our",
-        "neighbor",
         "whose",
-        "dog",
-        "barks",
-        "every",
-        "morning",
-        "moved",
-        "away",
-        "to",
+        "helped",
+        "clinic",
+        "The",
+        "citadel",
+        "resident",
         "is",
-        "are"
+        "near",
+        "the",
+        "us",
+        "his",
+        "there",
+        "who"
       ],
       "acceptedEn": [
-        "Our neighbor, whose dog barks every morning, moved away."
+        "The resident whose clinic is near the citadel helped us.",
+        "The resident, whose clinic is near the citadel, helped us."
       ],
-      "explanationSq": "Përkthimi i saktë: \"Our neighbor, whose dog barks every morning, moved away.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'Whose clinic' mban vetë pronësinë (nuk shtohet 'his'!), dhe 'near the citadel' nuk ka nevojë për 'there'."
+    },
+    {
+      "id": "b1-u08-l01-vocab-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cili mbiemër do të thotë 'vëzhgues' (dikush që vë re edhe detajet e vogla që të tjerët i anashkalojnë)?",
+      "options": [
+        "approachable",
+        "reliable",
+        "observant",
+        "knowledgeable"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Observant' = vëzhgues, i vëmendshëm ndaj hollësive."
+    },
+    {
+      "id": "b1-u08-l01-vocab-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso profesionin që mungon ('farmacist'): \"Ka një farmacist të sjellshëm në cep të bulevardit.\"",
+      "sentenceWithBlank": "There is a trustworthy ___ on the corner whose shop stays open past eight.",
+      "accepted": [
+        "chemist",
+        "pharmacist"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Chemist' (dhe 'pharmacist') përdoret për farmacistin që këshillon për ilaçet dhe dozat."
+    },
+    {
+      "id": "b1-u08-l01-vocab-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë (pa përsëritur përemra të tepërt): \"Ajo është një këshilltare e afrueshme që udhëzon çdo të ardhur të ri.\"",
+      "tokens": [
+        "guides",
+        "approachable",
+        "every",
+        "is",
+        "advisor",
+        "She",
+        "who",
+        "an",
+        "newcomer",
+        "which",
+        "them",
+        "her"
+      ],
+      "acceptedEn": [
+        "She is an approachable advisor who guides every newcomer.",
+        "She is an approachable advisor who guides every newcomer"
+      ],
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ],
+      "explanationSq": "Para zanores 'a-' të 'approachable' vihet nyja 'an', dhe për njerëz përdoret 'who' (jo 'which')."
+    },
+    {
+      "id": "b1-u08-l01-vocab-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy fjalitë me 'who': Dr. Leka is a knowledgeable specialist. He treats sports injuries.",
+      "acceptedEn": [
+        "Dr. Leka is a knowledgeable specialist who treats sports injuries.",
+        "Dr Leka is a knowledgeable specialist who treats sports injuries."
+      ],
+      "hintSq": "Zëvendëso 'He' me 'who' direkt pas 'specialist'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Duke zëvendësuar kryefjalën 'He' me 'who', marrim: \"Dr. Leka is a knowledgeable specialist who treats sports injuries.\""
+    },
+    {
+      "id": "b1-u08-l01-vocab-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy fjalitë me 'whose': She is a talented intern. Her project won first prize.",
+      "acceptedEn": [
+        "She is a talented intern whose project won first prize.",
+        "She's a talented intern whose project won first prize."
+      ],
+      "hintSq": "Zëvendëso 'Her' me 'whose' direkt pas 'intern'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Her project' bëhet 'whose project': \"She is a talented intern whose project won first prize.\""
     }
   ]
 }

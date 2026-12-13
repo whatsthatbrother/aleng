@@ -1,0 +1,322 @@
+{
+  "id": "b1-u07-passive-voice-l03d-speaking",
+  "unitId": "b1-u07-passive-voice",
+  "order": 8,
+  "type": "speaking",
+  "titleSq": "Të folur në praktikë: Te sporteli i riparimit në garanci",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-speak-08-warranty-repair-desk",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si të komunikosh qartë te sporteli i garancisë (me Kledin)",
+      "en": "1. Blerja: was purchased 6 months ago  |  2. Garancia: has never been dropped / is covered under warranty  |  3. Riparimi: will it be repaired free of charge?  |  4. Njoftimi: have been backed up / will I be notified?",
+      "noteSq": "Kur flet në një servis teknik ose dyqan elektronik, forma pësore të ndihmon të tingëllosh i qetë, objektiv dhe i saktë: përqendrohesh te gjendja e pajisjes dhe te detyrimet e garancisë pa krijuar tension."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Përgjigje model nga skenari i të folurit me Kledin",
+      "items": [
+        {
+          "en": "This laptop was purchased at your store six months ago, and vertical lines appeared on the screen.",
+          "sq": "Ky laptop u ble në dyqanin tuaj para gjashtë muajsh dhe në ekran u shfaqën vija vertikale.",
+          "tokens": [
+            "This",
+            "laptop",
+            "was",
+            "purchased",
+            "at",
+            "your",
+            "store",
+            "six",
+            "months",
+            "ago",
+            "and",
+            "vertical",
+            "lines",
+            "appeared",
+            "on",
+            "the",
+            "screen"
+          ]
+        },
+        {
+          "en": "No, it has never been dropped or opened by anyone, and it is still covered under the two-year warranty.",
+          "sq": "Jo, nuk është rrëzuar apo hapur kurrë nga askush dhe mbulohet ende nga garancia dyvjeçare.",
+          "tokens": [
+            "No",
+            "it",
+            "has",
+            "never",
+            "been",
+            "dropped",
+            "or",
+            "opened",
+            "by",
+            "anyone",
+            "and",
+            "it",
+            "is",
+            "still",
+            "covered",
+            "under",
+            "the",
+            "two-year",
+            "warranty"
+          ]
+        },
+        {
+          "en": "How long will the inspection take, and will the defective screen be repaired or replaced free of charge?",
+          "sq": "Sa kohë do të zgjasë inspektimi dhe a do të riparohet apo zëvendësohet falas ekrani me defekt?",
+          "tokens": [
+            "How",
+            "long",
+            "will",
+            "the",
+            "inspection",
+            "take",
+            "and",
+            "will",
+            "the",
+            "defective",
+            "screen",
+            "be",
+            "repaired",
+            "or",
+            "replaced",
+            "free",
+            "of",
+            "charge"
+          ]
+        },
+        {
+          "en": "All my personal files have already been backed up, so how will I be notified once the laptop is ready?",
+          "sq": "Të gjitha dosjet e mia personale janë ruajtur tashmë, ndaj si do të njoftohem sapo laptopi të jetë gati?",
+          "tokens": [
+            "All",
+            "my",
+            "personal",
+            "files",
+            "have",
+            "already",
+            "been",
+            "backed",
+            "up",
+            "so",
+            "how",
+            "will",
+            "I",
+            "be",
+            "notified",
+            "once",
+            "the",
+            "laptop",
+            "is",
+            "ready"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u07-l03d-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Te sporteli i garancisë, Kledi pyet: \"Has the laptop ever been dropped or opened by another repair shop?\". Cila përgjigje është 100% e saktë gramatikisht?",
+      "options": [
+        "No, it has never been dropped or opened by anyone.",
+        "No, it never dropped yesterday.",
+        "No, it has never been dropping or opening from any repair shop in Tirana.",
+        "No, it was never drop by anyone at home."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Present Perfect Passive mohore me 'never': 'has never been dropped or opened by anyone' (kurrë 'from' dhe kurrë '-ing')."
+    },
+    {
+      "id": "b1-u07-l03d-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo shpjegimin e Kledit te sporteli i servisit dhe zgjidh çfarë do të ndodhë më pas:",
+      "audioTextEn": "The display panel must be inspected by our senior technician to confirm it is a factory defect.",
+      "options": [
+        "Paneli i ekranit duhet të inspektohet nga tekniku kryesor për të konfirmuar se është defekt fabrike.",
+        "Klienti duhet ta hapë vetë ekranin në shtëpi para se ta sjellë pajisjen te sporteli.",
+        "Garancia dyvjeçare ka skaduar para gjashtë muajsh dhe riparimi do të paguhet plotësisht.",
+        "Laptopi u dërgua tashmë në një fabrikë jashtë vendit pa u kontrolluar nga tekniku."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Kledi përdor Modal Passive me 'by': 'must be inspected by our senior technician to confirm it is a factory defect.'"
+    },
+    {
+      "id": "b1-u07-l03d-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë model për pyetjen e parë të Kledit (dy fjalë: Past Simple Passive e 'purchase'):",
+      "sentenceWithBlank": "This laptop ___ at your store six months ago, and yesterday vertical lines appeared on the screen.",
+      "accepted": [
+        "was purchased",
+        "was bought"
+      ],
+      "errorTags": [],
+      "explanationSq": "Me 'six months ago' (kohë e mbyllur në të shkuarën) përdoret Past Simple Passive: 'was purchased / was bought'."
+    },
+    {
+      "id": "b1-u07-l03d-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përgjigju Kledit te sporteli i garancisë: \"Mbulohet ende nga garancia dyvjeçare.\"",
+      "acceptedEn": [
+        "It is still covered under the two-year warranty.",
+        "It's still covered under the two-year warranty.",
+        "It is still covered by the two-year warranty.",
+        "It's still covered by the two-year warranty."
+      ],
+      "hintSq": "Përdor 'It is still covered under the two-year warranty.'",
+      "errorTags": [],
+      "explanationSq": "Shprehja standarde e garancisë në anglisht është 'is still covered under/by the two-year warranty'."
+    },
+    {
+      "id": "b1-u07-l03d-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Kledi pyet nëse dosjet e tua janë ruajtur para servisit. Plotëso formën Present Perfect Passive (tri fjalë: janë ruajtur — me 'backed'):",
+      "sentenceWithBlank": "Yes, all my personal files ___ up to an external drive already.",
+      "accepted": [
+        "have been backed",
+        "'ve been backed"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'All my personal files' (shumës) + 'have been backed up' (folja frazore 'back up' në pësore)."
+    },
+    {
+      "id": "b1-u07-l03d-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Si e pyet saktë Kledin nëse ekrani me defekt do të riparohet pa pagesë?",
+      "options": [
+        "Will the defective screen repairing free of charge today?",
+        "Will the defective screen to be repaired free of charge here?",
+        "Will the defective screen be repaired free of charge?",
+        "Does the defective screen be repaired free of charge now?"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetja në Future Passive renditet: 'Will + kryefjalë + be + V3?' -> 'Will the defective screen be repaired free of charge?'"
+    },
+    {
+      "id": "b1-u07-l03d-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen model për Kledin: \"A do të njoftohem me SMS apo email sapo laptopi të jetë gati?\"",
+      "tokens": [
+        "Will",
+        "I",
+        "be",
+        "notified",
+        "by",
+        "SMS",
+        "or",
+        "email",
+        "once",
+        "the",
+        "laptop",
+        "is",
+        "ready",
+        "notify",
+        "from",
+        "been"
+      ],
+      "acceptedEn": [
+        "Will I be notified by SMS or email once the laptop is ready?"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Future Passive në pyetje ('Will I be notified') + 'by SMS or email' + Present Simple ('once the laptop is ready')."
+    },
+    {
+      "id": "b1-u07-l03d-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen që përdor Kledi për ndërrimin e komponentit me defekt (pas 'will be', V3 e 'swap'):",
+      "sentenceWithBlank": "If a factory flaw is confirmed, the component will be ___ out within three working days at no cost.",
+      "accepted": [
+        "swapped"
+      ],
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Folja 'swap' dyfishon bashkëtingëlloren 'p' në pjesore: 'swapped' ('will be swapped out')."
+    },
+    {
+      "id": "b1-u07-l03d-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për udhëzimin e Kledit lidhur me fletën e servisit ('service slip'):",
+      "tokens": [
+        "shown",
+        "service",
+        "must",
+        "slip",
+        "this",
+        "be",
+        "when",
+        "collected",
+        "the",
+        "laptop",
+        "is"
+      ],
+      "acceptedEn": [
+        "This service slip must be shown when the laptop is collected."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Dy pësore në një fjali të qartë: 'This service slip must be shown when the laptop is collected.'"
+    },
+    {
+      "id": "b1-u07-l03d-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pyetjen për Kledin: \"Sa kohë do të zgjasë inspektimi dhe a do të zëvendësohet ekrani pa pagesë?\"",
+      "acceptedEn": [
+        "How long will the inspection take, and will the screen be replaced free of charge?",
+        "How long will the inspection take and will the screen be replaced free of charge?",
+        "How long will the inspection take, and will the display be replaced free of charge?"
+      ],
+      "hintSq": "Përdor 'How long will the inspection take' + 'will the screen be replaced free of charge?'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetje e natyrshme B1 te sporteli teknik: kombinon 'will ... take' me Future Passive 'will the screen be replaced free of charge'."
+    },
+    {
+      "id": "b1-u07-l03d-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në formën pësore (Passive) si në replikën e Kledit: \"Our system will send an SMS automatically once we test the new screen.\"",
+      "acceptedEn": [
+        "An SMS will be sent automatically once the new screen is tested.",
+        "An SMS will be sent automatically as soon as the new screen is tested."
+      ],
+      "hintSq": "Përdor 'An SMS will be sent automatically once the new screen is tested.'",
+      "errorTags": [],
+      "explanationSq": "Kledi thotë në hapin 5: 'An SMS will be sent automatically as soon as the new screen is tested and approved.'"
+    },
+    {
+      "id": "b1-u07-l03d-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe mbylljen e sjellshme për Kledin: \"Faleminderit që u morët me këtë; do ta sjell fletën e servisit kur laptopi të jetë gati për t'u marrë.\"",
+      "acceptedEn": [
+        "Thank you for taking care of this; I will bring the service slip when the laptop is ready to be collected.",
+        "Thank you for taking care of this. I will bring the service slip when the laptop is ready to be collected.",
+        "Thanks for taking care of this; I'll bring the service slip when the laptop is ready to be collected.",
+        "Thank you for taking care of this, I'll bring the service slip when the laptop is ready to be collected."
+      ],
+      "hintSq": "Përdor 'Thank you for taking care of this' dhe 'ready to be collected'.",
+      "errorTags": [],
+      "explanationSq": "Pas 'ready' përdoret infinitivi pësor 'to be collected' ('gati për t'u marrë')."
+    }
+  ]
+}

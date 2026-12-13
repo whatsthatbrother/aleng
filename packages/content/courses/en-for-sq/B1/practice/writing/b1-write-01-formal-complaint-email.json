@@ -2,33 +2,38 @@
   "id": "b1-write-01-formal-complaint-email",
   "cefr": "B1",
   "genre": "email",
-  "titleSq": "Email formal për një porosi të vonuar ose me problem",
-  "instructionsSq": "Shkruaj një email të sjellshëm por të qartë (të paktën 55 fjalë) drejtuar shërbimit të klientit duke përdorur formën pësore ('was delivered', 'was damaged') dhe mbylljen me '-ing' ('look forward to hearing from you').",
-  "minWords": 55,
-  "xp": 30,
+  "titleSq": "Email zyrtar ankese për një dërgesë të vonuar dhe të dëmtuar",
+  "instructionsSq": "Shkruaj një email zyrtar dhe të sjellshëm (të paktën 120 fjalë) drejtuar shërbimit të klientit për një porosi që mbërriti me vonesë dhe e dëmtuar. Përdor formën pësore në kohë të ndryshme ('was delivered', 'was not packaged', 'was inspected', 'be shipped', 'have been attached'), përfshi zgjidhje diplomatike ('compromise') dhe mbylle profesionalisht me 'I look forward to hearing from you.'",
+  "minWords": 120,
+  "xp": 35,
   "requiredKeywords": [
     {
-      "word": "order",
-      "labelSq": "Përmend porosinë (order)"
+      "word": "delivered",
+      "labelSq": "Përdor formën pësore në të shkuarën ('was delivered')"
     },
     {
-      "word": "delivered",
-      "labelSq": "Përdor 'delivered' (dorëzuar)"
+      "word": "damaged",
+      "labelSq": "Përshkruaj gjendjen e pakos ose produktit ('damaged')"
+    },
+    {
+      "word": "inspected",
+      "labelSq": "Përmend kontrollin e cilësisë në pësore ('was inspected')"
     },
     {
       "word": "compromise",
-      "labelSq": "Propozo zgjidhje ose përdor 'compromise' / 'refund'"
+      "labelSq": "Propozo një zgjidhje të drejtë duke përdorur 'compromise'"
     },
     {
       "word": "hearing",
-      "labelSq": "Mbyll me 'look forward to hearing...'"
+      "labelSq": "Mbylle emailin formal me 'I look forward to hearing from you.'"
     }
   ],
   "checklistSq": [
-    "Ke përdorur ton të sjellshëm formal ('Dear Customer Support').",
-    "Ke përdorur të paktën një fjali në formën pësore ('was delivered late').",
-    "Ke mbyllur me 'I look forward to hearing from you.'"
+    "Përfshin rresht subjekti të qartë ('Subject:'), numrin e porosisë dhe përshëndetje zyrtare ('Dear Customer Support,').",
+    "Përdor të paktën katër struktura të sakta të formës pësore ('was delivered', 'was opened', 'was inspected', 'have been attached').",
+    "Shpreh qartë zgjidhjen e kërkuar nën garanci (zëvendësim pa pagesë ose rimbursim të plotë si kompromis i drejtë).",
+    "Përmban të paktën 120 fjalë me ton formal dhe mbyllet me 'I look forward to hearing from you' e 'Best regards,'."
   ],
-  "modelAnswerEn": "Dear Customer Support, I am writing regarding my online order #4821, which was supposed to arrive on Monday. Unfortunately, the package was delivered four days late, and the headphones inside were slightly damaged. Although I usually enjoy shopping with your store, I would appreciate a partial refund or a quick replacement as a fair compromise. I look forward to hearing from you soon. Best regards, Arben.",
-  "modelAnswerSq": "I nderuar Shërbimi i Klientit, Po shkruaj lidhur me porosinë time online #4821, e cila supozohej të mbërrinte të hënën. Fatkeqësisht, pakoja u dorëzua katër ditë me vonesë dhe kufjet brenda ishin pak të dëmtuara. Edhe pse zakonisht më pëlqen të blej te dyqani juaj, do ta vlerësoja një rimbursim të pjesshëm ose zëvendësim të shpejtë si kompromis të drejtë. Pres me padurim përgjigjen tuaj. Me respekt, Arbeni."
+  "modelAnswerEn": "Subject: Formal Complaint Regarding Damaged Order #4821\n\nDear Customer Support,\n\nI am writing to report a serious issue with my online order #4821, which was placed on May 4 and was supposed to be delivered within two working days. Unfortunately, the parcel was delivered four days late, and the outer carton was noticeably crushed on arrival.\n\nWhen the package was opened at my office, I realized that the wireless headphones inside were cracked and the charging cable was missing. Clearly, the shipment was not packaged carefully before it left your warehouse, and this defect should have been caught when the batch was inspected.\n\nBecause the product is still covered under your two-year warranty, I kindly request that a replacement unit be shipped free of charge, or that the full amount be repaid as a fair compromise. Photos of the damaged box and receipt have been attached to this email.\n\nI look forward to hearing from you within two business days.\n\nBest regards,\nArben Krasniqi",
+  "modelAnswerSq": "Subjekti: Ankesë zyrtare lidhur me porosinë e dëmtuar #4821\n\nI nderuar Shërbimi i Klientit,\n\nPo ju shkruaj për të raportuar një problem serioz me porosinë time online #4821, e cila u krye më 4 maj dhe supozohej të dorëzohej brenda dy ditësh pune. Fatkeqësisht, pakoja u dorëzua katër ditë me vonesë dhe kutia e jashtme ishte dukshëm e shtypur në mbërritje.\n\nKur pakoja u hap në zyrën time, kuptova se kufjet pa tela brenda ishin të çara dhe kablloja e karikimit mungonte. Qartësisht, dërgesa nuk ishte paketuar me kujdes para se të largohej nga magazina juaj, dhe ky defekt duhej të ishte kapur kur u inspektua seria.\n\nMeqenëse produkti mbulohet ende nga garancia juaj dyvjeçare, ju kërkoj me mirësjellje që një njësi zëvendësuese të dërgohet pa pagesë, ose që shuma e plotë të kthehet mbrapsht si një kompromis i drejtë. Fotot e kutisë së dëmtuar dhe të faturës i janë bashkëngjitur këtij emaili.\n\nPres me kënaqësi përgjigjen tuaj brenda dy ditësh pune.\n\nMe respekt,\nArben Krasniqi"
 }

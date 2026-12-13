@@ -1,0 +1,114 @@
+{
+  "id": "b1-speak-09-introducing-neighborhood",
+  "cefr": "B1",
+  "titleSq": "Prezantimi i lagjes dhe banorëve te një fqinj i ri",
+  "settingSq": "Liam sapo është shpërngulur në lagjen tënde dhe po pini një kafe në qendër. Ti i prezanton zonën tënde të preferuar, vendet kryesore dhe banorët e besueshëm duke përdorur fjali lidhore me 'who', 'which', 'where' dhe 'whose'.",
+  "aiPersonaName": "Liam",
+  "aiPersonaRoleSq": "Banor i ri në lagje (Newcomer)",
+  "xp": 30,
+  "goalsSq": [
+    "Përshkruan lagjen tënde të preferuar duke dalluar 'where' (veprim brenda) nga 'which/that' (cilësi e vendit)",
+    "Rekomandon një vend lokal (shesh, shëtitore ose oborr) me klauzolë lidhore pa përsëritur 'there/it'",
+    "Prezanton një profesionist ose banor të besueshëm me 'who' dhe 'whose'",
+    "Shton një detaj ekstra me klauzolë jo-përcaktuese (', which ...' ose ', who ...') dhe shprehje bisedore B1"
+  ],
+  "targetPhrases": [
+    "The district where I live...",
+    "There is a quiet plaza which has...",
+    "A trustworthy resident whose shop...",
+    "Speaking of which...",
+    "As far as I know..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Thanks for grabbing coffee with me! I just unpacked my boxes yesterday, so I barely know this area yet. What makes this district special for you?",
+      "aiTranslationSq": "Faleminderit që dole për kafe me mua! Sapo i shpaketova kutitë dje, kështu që mezi e njoh ende këtë zonë. Çfarë e bën të veçantë këtë lagje për ty?",
+      "goalSq": "Përshkruaj lagjen duke përdorur 'where' ose 'which/that' (pa përsëritur 'it/there').",
+      "hintEn": "It is a lively district which has tree-lined boulevards and a quiet promenade where people walk every evening.",
+      "acceptedKeywords": [
+        "district",
+        "which",
+        "that",
+        "where",
+        "boulevard",
+        "promenade",
+        "plaza",
+        "quiet"
+      ],
+      "sampleReplyEn": "Welcome to the neighborhood! I love living here because it is a friendly district which has tree-lined boulevards and a peaceful promenade where residents walk every evening."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "That sounds right up my alley! Is there a favorite plaza, courtyard, or local venue where you usually spend your weekends?",
+      "aiTranslationSq": "Kjo tingëllon pikërisht siç më pëlqen mua! A ka ndonjë shesh, oborr apo vend të preferuar lokal ku i kalon zakonisht fundjavat?",
+      "goalSq": "Përshkruaj një shesh/oborr/qendër me 'where' (veprimi që ndodh atje) dhe një detaj me 'which'.",
+      "hintEn": "Yes, there is a sunny courtyard behind the old citadel where local musicians play on Sundays.",
+      "acceptedKeywords": [
+        "where",
+        "plaza",
+        "courtyard",
+        "venue",
+        "hub",
+        "citadel",
+        "which",
+        "weekends"
+      ],
+      "sampleReplyEn": "Yes, my favorite spot is the stone courtyard behind the old citadel, where local bands play on Sundays. Right next to it sits a community hub which hosts free film nights."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "I will definitely check that courtyard out this Sunday. Since I am a newcomer, could you recommend a reliable chemist or advisor in the vicinity?",
+      "aiTranslationSq": "Patjetër do ta vizitoj atë oborr këtë të diel. Meqë jam banor i ri, a mund të më rekomandosh ndonjë farmacist ose këshilltar të besueshëm në rrethinë?",
+      "goalSq": "Rekomando një person duke përdorur 'who' dhe/ose 'whose' (pronësi: 'whose pharmacy...').",
+      "hintEn": "You should visit the chemist on the main boulevard whose pharmacy stays open late and who always gives practical advice.",
+      "acceptedKeywords": [
+        "who",
+        "whose",
+        "chemist",
+        "advisor",
+        "reliable",
+        "trustworthy",
+        "boulevard",
+        "vicinity"
+      ],
+      "sampleReplyEn": "Sure! On the corner of the boulevard there is a trustworthy chemist whose pharmacy stays open until ten. She is someone who always takes time to answer questions patiently."
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "That is super helpful. Speaking of neighbors, what are the residents on our street like? Are people approachable?",
+      "aiTranslationSq": "Kjo më ndihmon jashtëzakonisht shumë. Meqë ra fjala për fqinjët, si janë banorët në rrugën tonë? A janë njerëz të afrueshëm?",
+      "goalSq": "Përshkruaj një banor ose komshi me 'who' / 'whose' dhe mbiemra B1 (approachable, considerate, supportive).",
+      "hintEn": "Most residents are very considerate, especially our downstairs neighbor Mr. Dema, who runs a small design studio nearby.",
+      "acceptedKeywords": [
+        "who",
+        "whose",
+        "residents",
+        "approachable",
+        "considerate",
+        "supportive",
+        "studio",
+        "helpful"
+      ],
+      "sampleReplyEn": "Most residents here are really considerate and supportive. For example, our downstairs neighbor Ardi, who runs a small architecture studio nearby, is always happy to help newcomers."
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "Awesome, I already feel more at home. One last thing—is there a good coworking hub or quiet branch library nearby where I can work remotely?",
+      "aiTranslationSq": "Fantastike, tashmë ndihem më shumë si në shtëpi. Edhe një gjë e fundit — a ka ndonjë qendër pune të përbashkët ose bibliotekë të qetë afër ku mund të punoj në distancë?",
+      "goalSq": "Mbyll rekomandimin me 'As far as I know...' dhe një fjali lidhore me 'where' ose 'which'.",
+      "hintEn": "As far as I know, the best place is the modern hub near the plaza where remote planners and consultants work every morning.",
+      "acceptedKeywords": [
+        "as far as i know",
+        "where",
+        "which",
+        "hub",
+        "branch",
+        "facility",
+        "plaza",
+        "remote"
+      ],
+      "sampleReplyEn": "As far as I know, the best option is the coworking hub by the central plaza, where several freelance consultants work every morning. It also has a quiet reading room which overlooks the park."
+    }
+  ]
+}

@@ -1,57 +1,57 @@
 {
   "id": "b1-u07-l02-grammar",
   "unitId": "b1-u07-passive-voice",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
-  "titleSq": "Forma pësore (is / was / will be + V3)",
-  "estMinutes": 5,
-  "xp": 15,
+  "titleSq": "Forma pësore: is / was / has been / will be + V3 dhe 'by'",
+  "estMinutes": 7,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
-      "titleSq": "Forma Pësore (am/is/was/will be + V3) dhe 'by' (jo 'from')",
-      "en": "Kryefjala + be (kohë) + V3 + BY + autori/vepruesi",
-      "noteSq": "Kur përmend kush e krijoi ose e kreu veprimin në pësore, përdor GJITHMONË 'by' ('written by Kadare'), kurrë 'from'."
+      "titleSq": "Formula e artë e Formës Pësore dhe vepruesi me 'by' (kurrë 'from')",
+      "en": "Kryefjala (objekti) + BE (në kohën e duhur) + V3 (pjesorja e tretë) + [BY + vepruesi]",
+      "noteSq": "Në anglisht koha e fjalisë bartet GJITHMONË nga folja 'be' (is/are, was/were, has/have been, will be), ndërsa folja kryesore mbetet gjithmonë V3 ('manufactured', 'written', 'sent'). Kur përmend kush e kreu veprimin, përdor 'by' — KURRË 'from'!"
     },
     {
       "kind": "table",
-      "titleSq": "Forma Pësore në tri kohët kryesore",
+      "titleSq": "Si shndërrohet fjalia aktive në pësore në 4 kohët kryesore",
       "headers": [
         "Koha",
-        "Formula",
-        "Shembull",
-        "Gabim tipik"
+        "Aktive (Active)",
+        "Pësore (Passive)",
+        "Kurth tipik shqipfolësish"
       ],
       "rows": [
         [
-          "E tashme",
-          "am/is/are + V3",
-          "English is spoken worldwide.",
-          "English speaks worldwide"
+          "Present Simple",
+          "Farmers harvest olives in November.",
+          "Olives are harvested in November.",
+          "Olives harvest / are harvest"
         ],
         [
-          "E shkuar",
-          "was/were + V3",
-          "This bridge was built in 1890.",
-          "was build / designed from"
-        ],
-        [
-          "E ardhme",
-          "will be + V3",
-          "The results will be sent tomorrow.",
-          "will send (pa 'be')"
+          "Past Simple",
+          "An architect designed this bridge.",
+          "This bridge was designed by an architect.",
+          "was designed FROM an architect"
         ],
         [
           "Present Perfect",
-          "has/have been + V3",
-          "The contract has been signed.",
-          "has signed (aktive)"
+          "The lab has certified every batch.",
+          "Every batch has been certified by the lab.",
+          "has certified (pa 'been')"
+        ],
+        [
+          "Future (will)",
+          "The courier will ship the parcel tomorrow.",
+          "The parcel will be shipped tomorrow.",
+          "will ship / will shipped (pa 'be')"
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Shiko si funksionon forma pësore në situata reale",
       "items": [
         {
           "en": "That stone bridge was built by local engineers two centuries ago.",
@@ -84,35 +84,111 @@
             "next",
             "Monday"
           ]
+        },
+        {
+          "en": "Every export batch is tested in Tirana before it leaves the country.",
+          "sq": "Çdo seri eksporti testohet në Tiranë para se të largohet nga vendi.",
+          "tokens": [
+            "Every",
+            "export",
+            "batch",
+            "is",
+            "tested",
+            "in",
+            "Tirana",
+            "before",
+            "it",
+            "leaves",
+            "the",
+            "country"
+          ]
+        },
+        {
+          "en": "Your replacement claim has already been approved by our supervisor.",
+          "sq": "Kërkesa juaj për zëvendësim është miratuar tashmë nga mbikëqyrësi ynë.",
+          "tokens": [
+            "Your",
+            "replacement",
+            "claim",
+            "has",
+            "already",
+            "been",
+            "approved",
+            "by",
+            "our",
+            "supervisor"
+          ]
+        },
+        {
+          "en": "The fragile box wasn't labeled properly at the Durrës warehouse.",
+          "sq": "Kutia e brishtë nuk u etiketua siç duhet në magazinën e Durrësit.",
+          "tokens": [
+            "The",
+            "fragile",
+            "box",
+            "wasn't",
+            "labeled",
+            "properly",
+            "at",
+            "the",
+            "Durrës",
+            "warehouse"
+          ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "The book was written from Kadare. / The email was send yesterday.",
-      "right": "The book was written by Kadare. / The email was sent yesterday.",
-      "whySq": "Autori në pësore futet me 'by' (jo 'from'), dhe folja kryesore duhet në formën e tretë V3 ('sent', 'built')."
+      "titleSq": "Dy gabime klasike të shqipfolësve në formën pësore",
+      "wrong": "The novel was written from Ismail Kadare, and the parcel was send yesterday.",
+      "right": "The novel was written by Ismail Kadare, and the parcel was sent yesterday.",
+      "whySq": "Shqipja thotë 'u shkrua NGA Kadareja', por në anglisht vepruesi në pësore futet gjithmonë me 'by' (jo 'from'). Gjithashtu, pas 'was/were/is/will be' nevojitet gjithmonë V3 ('sent', 'written', 'built')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjali përdor saktë Present Perfect Passive ('është certifikuar tashmë')?",
+      "options": [
+        "The olive oil batch has certified already.",
+        "The olive oil batch has been certified already.",
+        "The olive oil batch was been certified already.",
+        "The olive oil batch have been certify already."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Present Perfect Passive formohet me 'has/have + been + V3': 'has been certified'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si shndërrohet saktë në pësore fjalia 'A local studio restored the museum'?",
+      "options": [
+        "The museum restored by a local studio.",
+        "The museum was restored from a local studio.",
+        "The museum was restore by a local studio.",
+        "The museum was restored by a local studio."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Past Simple Passive kërkon 'was + V3' ('was restored') dhe 'by' para vepruesit ('by a local studio')."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-passive-voice",
     "slug": "b1-passive-voice",
-    "titleSq": "Forma pësore: am/is/are/was/will be + pjesorja V3",
-    "explanationSq": "Përdor Formën Pësore kur fokusi është te VEPRIMI ose OBJEKTI, jo te kush e kreu: 'Kryefjala + be (në kohën e duhur) + V3'. E tashme: 'English is spoken here'; E shkuar: 'This castle was built in 1400'; E ardhme: 'The results will be published soon'. Kur do të thuash prej kujt u bë, përdor 'by' ('written by Ismail Kadare').",
-    "albanianContrastSq": "Në shqip themi 'Ky libër u shkrua NGA Kadareja', prandaj shqipfolësit shpesh shkruajnë gabimisht 'from Kadare'. Në anglisht vepruesi në pësore futet GJITHMONË me 'by' ('written BY Kadare') — 'from' tregon origjinën/dërguesin, kurrë vepruesin e formës pësore!",
+    "titleSq": "Forma pësore: is / was / has been / will be + pjesorja V3",
+    "explanationSq": "Përdor Formën Pësore kur fokusi është te VEPRIMI ose OBJEKTI dhe jo te personi që e kreu: 'Kryefjala + be (në kohën e duhur) + V3'. Present Simple: 'Olives are harvested in November'; Past Simple: 'This castle was built in 1400'; Present Perfect: 'Your claim has been approved'; Future: 'The replacement will be shipped tomorrow'. Kur do të thuash kush e kreu veprimin, përdor gjithmonë 'by' ('designed by an Albanian architect').",
+    "albanianContrastSq": "Në shqip forma pësore shprehet shpesh me një fjalë të vetme ('prodhohet', 'u dorëzua') dhe vepruesi futet me 'nga' ('u shkrua nga Kadareja'). Prandaj shqipfolësit bëjnë dy gabime tipike: harrojnë foljen 'be' ose 'been' ('The parcel delivered' / 'has approved') dhe shkruajnë 'from' në vend të 'by' ('written from Kadare'). Mbaj mend rregullin: anglishtja kërkon GJITHMONË 'be + V3' dhe 'by + agent'!",
     "commonErrors": [
       {
         "wrong": "This museum was designed from a famous architect.",
         "right": "This museum was designed by a famous architect.",
-        "noteSq": "Para autorit/vepruesit në formën pësore përdoret 'by', jo 'from'.",
+        "noteSq": "Para autorit ose vepruesit në formën pësore përdoret gjithmonë 'by', kurrë 'from'.",
         "errorTag": "ALB_PREPOSITION"
       },
       {
-        "wrong": "The package was deliver yesterday.",
-        "right": "The package was delivered yesterday.",
-        "noteSq": "Pas 'was/is/were' në pësore përdoret gjithmonë pjesorja e tretë V3 ('delivered', 'written', 'built').",
-        "errorTag": "ALB_SPELLING_PRONUNCIATION"
+        "wrong": "The parcel was send yesterday and the claim has approved today.",
+        "right": "The parcel was sent yesterday and the claim has been approved today.",
+        "noteSq": "Pas 'was' duhet V3 ('sent'), ndërsa në Present Perfect Passive nuk hiqet kurrë 'been' ('has been approved').",
+        "errorTag": "ALB_PRESENT_PERFECT"
       }
     ],
     "cefr": "B1"
@@ -121,132 +197,185 @@
     {
       "id": "b1-u07-l2-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë në Past Simple Passive:",
       "options": [
         "The article was written from a journalist in Tirana.",
         "The article was written by a journalist in Tirana.",
         "The article written by a journalist in Tirana.",
-        "The article were written by a journalist in Tirana."
+        "The article were written by a local journalist in Tirana."
       ],
       "correctIndex": 1,
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Duhet folja 'was' + V3 ('written') + parafjala 'by'."
+      "explanationSq": "'The article' (njëjës) merr 'was' + V3 ('written') + parafjalën 'by' (jo 'from')."
     },
     {
       "id": "b1-u07-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso formën V3 të foljes 'speak' (flitet):",
-      "sentenceWithBlank": "English is ___ in dozens of countries.",
+      "promptSq": "Plotëso me pjesoren e tretë V3 të foljes së parregullt 'speak' (flitet):",
+      "sentenceWithBlank": "English is ___ in international logistics offices across dozens of countries.",
       "accepted": [
         "spoken"
       ],
-      "options": [
-        "spoken",
-        "spoke",
-        "speak",
-        "speaking"
-      ],
       "errorTags": [],
-      "explanationSq": "'Speak → spoke → spoken'."
+      "explanationSq": "Folja e parregullt bën 'speak -> spoke -> spoken': 'English is spoken'."
     },
     {
       "id": "b1-u07-l2-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Kjo shtëpi u ndërtua në vitin 1998.",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kjo shtëpi historike u ndërtua në vitin 1898.\"",
       "tokens": [
         "This",
+        "historic",
         "house",
         "was",
         "built",
         "in",
-        "1998",
-        "to",
-        "is",
-        "are"
+        "1898",
+        "build",
+        "were",
+        "from"
       ],
       "acceptedEn": [
-        "This house was built in 1998."
+        "This historic house was built in 1898."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Was built' = u ndërtua."
+      "explanationSq": "Past Simple Passive me foljen e parregullt 'build -> built': 'was built in 1898'."
     },
     {
       "id": "b1-u07-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë për fjalinë në Future Passive:",
       "tokens": [
-        "The",
-        "winners",
-        "will",
-        "be",
         "announced",
-        "soon"
+        "be",
+        "winners",
+        "the",
+        "tomorrow",
+        "will"
       ],
       "acceptedEn": [
-        "The winners will be announced soon."
+        "The winners will be announced tomorrow."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Will be + V3' formon të ardhmen në pësore."
+      "explanationSq": "Renditja e saktë e së ardhmes pësore: kryefjalë + 'will be' + V3 ('The winners will be announced tomorrow')."
     },
     {
       "id": "b1-u07-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Kërkesa u miratua.",
+      "promptSq": "Rishkruaj në formën pësore (Passive): \"Workers inspect every batch before export.\"",
       "acceptedEn": [
-        "The request was approved.",
-        "The application was approved."
+        "Every batch is inspected before export.",
+        "Every batch is inspected by workers before export.",
+        "Every batch is inspected before export by workers."
       ],
-      "hintSq": "Përdor 'The request was approved.'",
+      "hintSq": "Fillo me 'Every batch is inspected...'",
       "errorTags": [],
-      "explanationSq": "Past Simple Passive: 'was approved'."
+      "explanationSq": "Kundrinori 'every batch' (njëjës) bëhet kryefjalë dhe 'inspect' kalon në Present Simple Passive: 'is inspected before export'."
     },
     {
       "id": "b1-u07-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali zbaton saktë rregullin e Past Simple Passive?",
       "options": [
-        "The package was deliver yesterday.",
-        "The package were delivered yesterday.",
-        "The package was delivered yesterday.",
-        "As far as I know, how did it go?"
+        "The parcel was deliver late.",
+        "The parcel was delivering late to the office.",
+        "The parcel was delivered yesterday.",
+        "The parcel were delivered yesterday morning."
       ],
       "correctIndex": 2,
-      "explanationSq": "Pas 'was/is/were' në pësore përdoret gjithmonë pjesorja e tretë V3 ('delivered', 'written', 'built'). Forma e saktë: \"The package was delivered yesterday.\".",
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
-      ]
+      ],
+      "explanationSq": "Pas 'was' (për emër njëjës 'the parcel') vjen gjithmonë V3 ('delivered'): 'The parcel was delivered yesterday.'"
     },
     {
       "id": "b1-u07-l02-grammar-ex07",
-      "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Të gjithë kandidatët do të njoftohen me email të hënën e ardhshme.\"",
-      "tokens": [
-        "All",
-        "candidates",
-        "will",
-        "be",
-        "notified",
-        "by",
-        "email",
-        "next",
-        "Monday",
-        "to",
-        "is",
-        "are"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me kohën e ardhme pësore të foljes 'notify' (tri fjalë: do të njoftohen):",
+      "sentenceWithBlank": "All candidates ___ by email next Monday morning.",
+      "accepted": [
+        "will be notified"
       ],
-      "acceptedEn": [
-        "All candidates will be notified by email next Monday."
+      "errorTags": [],
+      "explanationSq": "E ardhmja pësore ka gjithmonë tri elemente: 'will' + 'be' + V3 ('will be notified')."
+    },
+    {
+      "id": "b1-u07-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë në Present Perfect Passive:",
+      "options": [
+        "The contract has signed by both directors.",
+        "The contract has been signing by both directors today.",
+        "The contract have been signed today.",
+        "The contract has been signed by both directors."
       ],
-      "explanationSq": "Fjalia e saktë është: \"All candidates will be notified by email next Monday.\".",
+      "correctIndex": 3,
       "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'The contract' (njëjës) + 'has been' + V3 ('signed') + 'by both directors'."
+    },
+    {
+      "id": "b1-u07-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "The fragile glassware wasn't wrapped in protective foam before it was loaded onto the truck.",
+      "options": [
+        "Pajisjet e brishta prej qelqi nuk u mbështollën me shkumë mbrojtëse para se të ngarkoheshin në kamion.",
+        "Shoferi i kamionit mbështolli çdo gotë me shkumë mbrojtëse para nisjes në Durrës.",
+        "Pajisjet prej qelqi do të paketohen me karton të hollë nesër në mëngjes.",
+        "Kamioni me mallra të brishta nuk ka mbërritur ende në magazinën e Tiranës."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Wasn't wrapped ... before it was loaded' = nuk u mbështollën ... para se të ngarkoheshin (Past Simple Passive mohore dhe pohore)."
+    },
+    {
+      "id": "b1-u07-l02-grammar-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me Present Perfect Passive të foljes 'approve' (tri fjalë: është miratuar):",
+      "sentenceWithBlank": "Good news—your warranty claim ___ by our supervisor this morning.",
+      "accepted": [
+        "has been approved",
+        "'s been approved"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Kërkesa ('your warranty claim', njëjës) merr 'has been approved' (mos harro 'been'!)."
+    },
+    {
+      "id": "b1-u07-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në formën pësore (Passive) duke ruajtur vepruesin me 'by': \"Ismail Kadare wrote this novel in 1963.\"",
+      "acceptedEn": [
+        "This novel was written by Ismail Kadare in 1963.",
+        "This novel was written in 1963 by Ismail Kadare."
+      ],
+      "hintSq": "Fillo me 'This novel was written by...' (kujdes: 'by', kurrë 'from'!).",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Past Simple Passive: 'was written' + 'by Ismail Kadare' (kurrë 'from Ismail Kadare')."
+    },
+    {
+      "id": "b1-u07-l02-grammar-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në formën pësore (Passive): \"The courier will deliver the replacement parcel tomorrow.\"",
+      "acceptedEn": [
+        "The replacement parcel will be delivered tomorrow.",
+        "The replacement parcel will be delivered by the courier tomorrow.",
+        "The replacement parcel will be delivered tomorrow by the courier."
+      ],
+      "hintSq": "Fillo me 'The replacement parcel will be delivered...'",
+      "errorTags": [],
+      "explanationSq": "Future Passive: kundrinori 'the replacement parcel' + 'will be delivered tomorrow'."
     }
   ]
 }

@@ -1,20 +1,104 @@
 {
   "id": "b1-u05-l03-phrases",
   "unitId": "b1-u05-modals-deduction",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
-  "titleSq": "Shprehje B1 për logjikën dhe hamendësimin",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Shprehje B1 për logjikën, intuitën dhe arsyetimin",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Shprehje natyrale për të mbështetur modalet e deduksionit",
+      "en": "Siguri: There is no doubt about it • It's bound to be...  |  Kujdes/Mundësi: Chances are that... • We can't rule out... • Let's not jump to conclusions.",
+      "noteSq": "Folësit amtarë i kombinojnë shpesh modalet ('must / might / can't') me këto tetë fraza idiomatike për ta bërë arsyetimin më bindës, më diplomatik dhe më natyral."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shprehjet e reja në biseda reale",
+      "items": [
+        {
+          "en": "Wait—let's not jump to conclusions before we inspect the status board.",
+          "sq": "Prit — të mos nxitohemi në përfundime para se të inspektojmë tabelën e statusit.",
+          "tokens": [
+            "Wait",
+            "let's",
+            "not",
+            "jump",
+            "to",
+            "conclusions",
+            "before",
+            "we",
+            "inspect",
+            "the",
+            "status",
+            "board"
+          ]
+        },
+        {
+          "en": "We can't rule out damaged wiring behind the corridor shelf.",
+          "sq": "Nuk mund të përjashtojmë kabllim të dëmtuar pas raftit të korridorit.",
+          "tokens": [
+            "We",
+            "can't",
+            "rule",
+            "out",
+            "damaged",
+            "wiring",
+            "behind",
+            "the",
+            "corridor",
+            "shelf"
+          ]
+        },
+        {
+          "en": "Chances are that the suitcase missed our tight connection in Vienna.",
+          "sq": "Ka shumë gjasa që valixhja humbi lidhjen tonë të ngushtë në Vjenë.",
+          "tokens": [
+            "Chances",
+            "are",
+            "that",
+            "the",
+            "suitcase",
+            "missed",
+            "our",
+            "tight",
+            "connection",
+            "in",
+            "Vienna"
+          ]
+        },
+        {
+          "en": "With all twelve workstations offline, it's bound to be a local gateway fault.",
+          "sq": "Me të dymbëdhjetë stacionet e punës jashtë linje, patjetër duhet të jetë një defekt i portës lokale.",
+          "tokens": [
+            "With",
+            "all",
+            "twelve",
+            "workstations",
+            "offline",
+            "it's",
+            "bound",
+            "to",
+            "be",
+            "a",
+            "local",
+            "gateway",
+            "fault"
+          ]
+        }
+      ]
+    }
+  ],
   "phrases": [
     {
       "id": "ph-b1-makes-sense",
       "textEn": "That makes sense.",
       "meaningSq": "Ka kuptim / Është logjike.",
       "register": "neutral",
-      "contextSq": "Kur dikush të jep një shpjegim bindës dhe ti pajtohesh.",
-      "exampleEn": "Oh, the road was closed? That makes sense why you were late.",
-      "exampleSq": "Oh, rruga ishte e mbyllur? Ka kuptim pse u vonove.",
+      "contextSq": "Kur dikush të jep një shpjegim bindës dhe ti pajtohesh me arsyetimin.",
+      "exampleEn": "Oh, the second floor is still online? That makes sense why it can't be the server.",
+      "exampleSq": "Oh, kati i dytë është ende në linjë? Ka kuptim pse nuk mund të jetë serveri.",
       "cefr": "B1"
     },
     {
@@ -22,9 +106,9 @@
       "textEn": "There is no doubt about it.",
       "meaningSq": "Nuk ka asnjë dyshim për këtë.",
       "register": "neutral",
-      "contextSq": "Kur je plotësisht i bindur për një fakt.",
-      "exampleEn": "She is the best speaker in the room—there is no doubt about it.",
-      "exampleSq": "Ajo është folësja më e mirë në sallë — s'ka asnjë dyshim.",
+      "contextSq": "Kur provat janë aq të forta sa je plotësisht i bindur.",
+      "exampleEn": "The meter jumped when she ran her shower—there is no doubt about it.",
+      "exampleSq": "Matësi kërceu kur ajo lëshoi dushin — nuk ka asnjë dyshim për këtë.",
       "cefr": "B1"
     },
     {
@@ -32,9 +116,9 @@
       "textEn": "I have a feeling that...",
       "meaningSq": "Kam një parandjenjë se...",
       "register": "informal",
-      "contextSq": "Kur shpreh një intuitë ose hamendësim miqësor.",
-      "exampleEn": "I have a feeling that this summer is going to be great.",
-      "exampleSq": "Kam një parandjenjë se kjo verë do të jetë e mrekullueshme.",
+      "contextSq": "Kur shpreh një intuitë ose hamendësim miqësor para se të kesh provë të plotë.",
+      "exampleEn": "I have a feeling that someone unplugged the cable while moving the cart.",
+      "exampleSq": "Kam një parandjenjë se dikush e hoqi kabllon nga priza teksa lëvizte karrocën.",
       "cefr": "B1"
     },
     {
@@ -42,9 +126,49 @@
       "textEn": "It's hard to tell.",
       "meaningSq": "Është e vështirë ta thuash me siguri.",
       "register": "neutral",
-      "contextSq": "Kur provat nuk mjaftojnë për të qenë i sigurt.",
-      "exampleEn": "Will the train arrive on time? It's hard to tell right now.",
-      "exampleSq": "A do të mbërrijë treni në kohë? Është e vështirë ta thuash tani.",
+      "contextSq": "Kur provat e momentit nuk mjaftojnë për të nxjerrë një përfundim të prerë.",
+      "exampleEn": "Is the modem broken or just disconnected? It's hard to tell from the front panel.",
+      "exampleSq": "A është prishur modemi apo thjesht është shkëputur? Është e vështirë ta thuash nga paneli i përparmë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-chances-are",
+      "textEn": "Chances are that...",
+      "meaningSq": "Ka shumë gjasa që...",
+      "register": "neutral",
+      "contextSq": "Kur vlerëson një skenar si shumë të mundshëm (rreth 75-85%).",
+      "exampleEn": "Chances are that your bag will arrive on the 7:30 evening flight from Vienna.",
+      "exampleSq": "Ka shumë gjasa që çanta jote të mbërrijë me fluturimin e mbrëmjes në 19:30 nga Vjena.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-rule-out",
+      "textEn": "We can't rule out...",
+      "meaningSq": "Nuk mund ta përjashtojmë...",
+      "register": "neutral",
+      "contextSq": "Kur mban hapur një mundësi derisa hetimi të provojë të kundërtën.",
+      "exampleEn": "Until IT checks the logs, we can't rule out a software malfunction.",
+      "exampleSq": "Derisa IT-ja të kontrollojë regjistrat, nuk mund të përjashtojmë një defekt softuerik.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-jump-to-conclusions",
+      "textEn": "Let's not jump to conclusions.",
+      "meaningSq": "Të mos nxitohemi në përfundime.",
+      "register": "neutral",
+      "contextSq": "Kur i këshillon të tjerët të presin provat para se të gjykojnë ose fajësojnë.",
+      "exampleEn": "Let's not jump to conclusions before we compare the meter reading with the invoice.",
+      "exampleSq": "Të mos nxitohemi në përfundime para se të krahasojmë leximin e matësit me faturën.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-bound-to",
+      "textEn": "It's bound to be...",
+      "meaningSq": "Patjetër / Me siguri do të jetë...",
+      "register": "informal",
+      "contextSq": "Kur je pothuajse 100% i bindur për një shkak ose rezultat të pashmangshëm.",
+      "exampleEn": "With a thirty-minute transfer, the bag is bound to be still in Vienna.",
+      "exampleSq": "Me një transferim tridhjetëminutësh, çanta patjetër duhet të jetë ende në Vjenë.",
       "cefr": "B1"
     }
   ],
@@ -52,136 +176,195 @@
     {
       "id": "b1-u05-l3-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Kolegu ta shpjegon pse u vonua raporti dhe arsyeja duket krejt logjike. Çfarë thua?",
+      "promptSq": "Kolegu të shpjegon me qetësi pse interneti ra vetëm në katin e katërt dhe arsyeja është plotësisht logjike. Çfarë i thua?",
       "options": [
         "It's hard to tell.",
-        "There must be impossible.",
-        "ta shkurtoj takimin",
-        "That makes sense."
+        "There is no doubt that we should never reboot anything again.",
+        "We can't jump to conclusions.",
+        "That makes complete sense."
       ],
       "correctIndex": 3,
-      "errorTags": [],
-      "explanationSq": "'That makes sense' = Kjo ka plotësisht kuptim."
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "'That makes (complete) sense' = Kjo ka plotësisht kuptim (gjithmonë me 'make', kurrë 'do sense')."
     },
     {
       "id": "b1-u05-l3-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh frazat me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "That makes sense.",
-          "sq": "Ka kuptim / Është logjike."
-        },
-        {
-          "id": "p2",
-          "en": "There's no doubt.",
-          "sq": "Nuk ka dyshim."
-        },
-        {
-          "id": "p3",
-          "en": "I have a feeling that...",
-          "sq": "Kam një parandjenjë se..."
-        },
-        {
-          "id": "p4",
-          "en": "It's hard to tell.",
-          "sq": "Është e vështirë ta thuash."
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen e saktë në shprehjen 'Ka kuptim' (kujdes: 'make' apo 'do', me '-s' në vetën III):",
+      "sentenceWithBlank": "Now that we checked the second floor, your explanation ___ total sense.",
+      "accepted": [
+        "makes"
       ],
-      "errorTags": [],
-      "explanationSq": "Shprehje shumë të përdorura në bisedat e përditshme."
+      "errorTags": [
+        "ALB_MAKE_DO",
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Kolokacioni fiks është gjithmonë 'make sense' (në vetën III njëjës: 'makes sense'), kurrë 'does sense'."
     },
     {
       "id": "b1-u05-l3-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "It's hard to tell without checking the numbers first.",
+      "promptSq": "Dëgjo shprehjen dhe zgjidh kuptimin e saj të saktë:",
+      "audioTextEn": "It's hard to tell without checking the basement meter first.",
       "options": [
-        "Nuk ka asnjë dyshim për shifrat.",
-        "Është e vështirë ta thuash pa i kontrolluar shifrat më parë.",
-        "Kam një parandjenjë të keqe.",
-        "Me sa di unë, themeluesi jeton ende në Prishtinë."
+        "Është e vështirë ta thuash me siguri pa kontrolluar më parë matësin e bodrumit.",
+        "Nuk ka asnjë dyshim se matësi i bodrumit është prishur plotësisht.",
+        "Ka shumë gjasa që nuk kemi nevojë fare ta kontrollojmë matësin e bodrumit.",
+        "Patjetër duhet të jetë faji i kompanisë së ujit që dërgoi faturën."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'It's hard to tell' = vështirë të thuhet."
+      "explanationSq": "'It's hard to tell' përdoret kur nuk mund të japim një përgjigje të sigurt pa më shumë prova."
     },
     {
       "id": "b1-u05-l3-ex4",
       "kind": "translate_en_sq",
-      "promptEn": "That makes total sense.",
+      "promptEn": "Let's not jump to conclusions before checking the facts.",
       "acceptedSq": [
-        "Kjo ka kuptim të plotë.",
-        "Ka plotësisht kuptim.",
-        "Është krejt logjike."
+        "Të mos nxitohemi në përfundime para se të kontrollojmë faktet.",
+        "Le të mos nxitohemi në përfundime para se të kontrollojmë faktet.",
+        "Mos të nxitohemi në përfundime para se t'i kontrollojmë faktet.",
+        "Le të mos dalim në përfundime të nxituara para se të kontrollojmë faktet."
       ],
-      "hintSq": "'Makes sense' = ka kuptim.",
+      "hintSq": "'Jump to conclusions' = nxitohem në përfundime.",
       "errorTags": [],
-      "explanationSq": "Fraze shumë e zakonshme pohimi."
+      "explanationSq": "'Let's not jump to conclusions' është shprehje kyçe B1 për të nxitur arsyetimin e qetë e të bazuar në fakte."
     },
     {
       "id": "b1-u05-l3-ex5",
       "kind": "word_bank",
-      "promptSq": "Formo frazën: Kam një parandjenjë se do të funksionojë.",
+      "promptSq": "Ndërto frazën: \"Kam një parandjenjë se kjo teori do të funksionojë.\"",
       "tokens": [
-        "I",
-        "have",
-        "a",
         "feeling",
-        "it",
-        "will",
+        "I",
+        "a",
+        "have",
+        "that",
+        "theory",
+        "this",
         "work",
+        "will",
+        "the",
         "to",
-        "is",
-        "are"
+        "works"
       ],
       "acceptedEn": [
-        "I have a feeling it will work."
+        "I have a feeling that this theory will work."
       ],
       "errorTags": [
         "ALB_ARTICLE_OMISSION",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Have a feeling' merr nyjën 'a'."
+      "explanationSq": "'Have a feeling that...' kërkon nyjën e pashquar 'a' ('a feeling')."
     },
     {
       "id": "b1-u05-l03-phrases-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
-      "audioTextEn": "That makes sense.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh çfarë nënkupton shprehja 'bound to be':",
+      "audioTextEn": "After two failed reboots, it's bound to be a wiring fault.",
       "options": [
-        "ia dal mbanë (të bëj diçka të vështirë)",
-        "Ata nuk munden ta përballojnë qiranë.",
-        "Ka kuptim / Është logjike.",
-        "Ai pranoi se kishte gabuar."
+        "Është pothuajse e pamundur që kabllimi të ketë defekt.",
+        "Patjetër / me siguri të lartë bëhet fjalë për një defekt kabllimi.",
+        "Nuk e kemi provuar ende ta rindezim modemin asnjë herë.",
+        "Nuk lejohet të kontrollojmë kabllimin pas dy rindezjeve."
       ],
-      "correctIndex": 2,
-      "explanationSq": "\"That makes sense.\" do të thotë \"Ka kuptim / Është logjike.\". Kur dikush të jep një shpjegim bindës dhe ti pajtohesh.",
-      "errorTags": []
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Be bound to + V1' shpreh bindje shumë të fortë se diçka është e pashmangshme ose patjetër e vërtetë."
     },
     {
       "id": "b1-u05-l03-phrases-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto frazën reale në anglisht: \"Nuk ka asnjë dyshim për këtë.\"",
+      "promptSq": "Ndërto shprehjen reale në anglisht: \"Nuk ka asnjë dyshim për këtë.\"",
       "tokens": [
-        "There",
-        "is",
         "no",
+        "There",
         "doubt",
-        "about",
+        "is",
         "it",
-        "to",
+        "about",
         "are",
-        "the"
+        "for",
+        "not"
       ],
       "acceptedEn": [
         "There is no doubt about it."
       ],
-      "explanationSq": "Shprehja natyrale është: \"There is no doubt about it.\".",
       "errorTags": [
+        "ALB_PREPOSITION",
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Shprehja natyrale me parafjalë fikse është 'There is no doubt about it' (me 'about', jo 'for')."
+    },
+    {
+      "id": "b1-u05-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Kur ekipi nis të fajësojë serverin pa parë ende asnjë provë, cila shprehje B1 u kujton të jenë të kujdesshëm?",
+      "options": [
+        "Let's not jump to conclusions yet.",
+        "There is no doubt!",
+        "It is bound to be a permanent malfunction inside every office laptop.",
+        "Chances are that we should leave."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Let's not jump to conclusions yet' përdoret për të frenuar supozimet e nxituara para se të mblidhen provat."
+    },
+    {
+      "id": "b1-u05-l03-phrases-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen e shprehjes 'nuk mund të përjashtojmë' (një fjalë para 'out'):",
+      "sentenceWithBlank": "Until the engineer opens the cabinet, we can't ___ out a hardware malfunction.",
+      "accepted": [
+        "rule"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Rule out' (përjashtoj si mundësi): 'We can't rule out a hardware malfunction.'"
+    },
+    {
+      "id": "b1-u05-l03-phrases-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur 'Chances are...': Ka shumë gjasa që çanta të jetë ende në Vjenë.",
+      "acceptedEn": [
+        "Chances are that the bag is still in Vienna.",
+        "Chances are the bag is still in Vienna.",
+        "Chances are that the suitcase is still in Vienna.",
+        "Chances are the suitcase is still in Vienna."
+      ],
+      "hintSq": "Fillo me 'Chances are (that) the bag is still in Vienna.'",
+      "errorTags": [],
+      "explanationSq": "'Chances are (that)...' është një mënyrë shumë natyrale e nivelit B1 për të thënë 'Ka shumë gjasa që...'."
+    },
+    {
+      "id": "b1-u05-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk mund ta përjashtojmë një gabim në leximin e matësit.",
+      "acceptedEn": [
+        "We can't rule out an error in the meter reading.",
+        "We cannot rule out an error in the meter reading.",
+        "We can't rule out a mistake in the meter reading.",
+        "We cannot rule out a mistake in the meter reading."
+      ],
+      "hintSq": "Përdor 'We can't rule out an error/mistake in the meter reading.'",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'Rule out' + emër ('an error / a mistake in the meter reading') përdoret shpesh në analiza teknike dhe financiare."
+    },
+    {
+      "id": "b1-u05-l03-phrases-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Patjetër duhet të ketë një shpjegim logjik për këtë mospërputhje.",
+      "acceptedEn": [
+        "There is bound to be a logical explanation for this discrepancy.",
+        "There's bound to be a logical explanation for this discrepancy.",
+        "There must be a logical explanation for this discrepancy."
+      ],
+      "hintSq": "Përdor 'There is bound to be a logical explanation for this discrepancy.' (ose 'There must be...').",
+      "errorTags": [],
+      "explanationSq": "'There is bound to be...' (ose 'There must be...') shpreh bindje të fortë se ekziston një shpjegim logjik."
     }
   ]
 }

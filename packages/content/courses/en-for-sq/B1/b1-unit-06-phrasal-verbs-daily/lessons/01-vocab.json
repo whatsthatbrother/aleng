@@ -3,24 +3,189 @@
   "unitId": "b1-u06-phrasal-verbs-daily",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Foljet frazore më të përdorura",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Foljet frazore më të përdorura në punë dhe përditshmëri",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si funksionon një Phrasal Verb (Folje + Pjesëz)",
+      "en": "Verb + Particle (out / up / off / down / in / into / over)  →  kuptim i ri, shpesh i ndryshëm nga folja bazë!",
+      "noteSq": "Në anglishten reale B1, njerëzit thonë 'put off' në vend të 'postpone', 'call off' në vend të 'cancel', dhe 'figure out' në vend të 'solve'. Mos e përkthe pjesëzën fjalë për fjalë: 'look up' (kërkoj në fjalor), 'look after' (kujdesem), 'look into' (hetoj) kanë tri kuptime krejt të ndryshme!"
+    },
+    {
+      "kind": "table",
+      "titleSq": "Çifte kyçe: folje formale vs. folje frazore natyrale B1",
+      "headers": [
+        "Folja frazore B1",
+        "Ekuivalenti formal",
+        "Kuptimi në shqip"
+      ],
+      "rows": [
+        [
+          "figure out / work out",
+          "solve / calculate",
+          "gjej zgjidhjen / kuptoj / hartoj"
+        ],
+        [
+          "put off vs. call off",
+          "postpone vs. cancel",
+          "shtyj për më vonë vs. anuloj fare"
+        ],
+        [
+          "turn down",
+          "reject / lower volume",
+          "refuzoj (ofertë) / ul zërin"
+        ],
+        [
+          "carry out / set up",
+          "conduct / establish",
+          "kryej (plan/test) / instaloj, ngre"
+        ],
+        [
+          "look after / look into / look up",
+          "care for / investigate / search",
+          "kujdesem / hetoj / kërkoj informacion"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Foljet frazore themelore në fjali autentike B1",
+      "items": [
+        {
+          "en": "Give me ten minutes and I will figure out the error.",
+          "sq": "Më jep dhjetë minuta dhe do ta gjej zgjidhjen e gabimit.",
+          "tokens": [
+            "Give",
+            "me",
+            "ten",
+            "minutes",
+            "and",
+            "I",
+            "will",
+            "figure",
+            "out",
+            "the",
+            "error"
+          ]
+        },
+        {
+          "en": "They had to call off the outdoor concert because of rain.",
+          "sq": "Ata u detyruan ta anulonin koncertin në natyrë për shkak të shiut.",
+          "tokens": [
+            "They",
+            "had",
+            "to",
+            "call",
+            "off",
+            "the",
+            "outdoor",
+            "concert",
+            "because",
+            "of",
+            "rain"
+          ]
+        },
+        {
+          "en": "We finally straightened out the billing mistake with the landlord.",
+          "sq": "Më në fund e sqaruam gabimin e faturës me qiradhënësin.",
+          "tokens": [
+            "We",
+            "finally",
+            "straightened",
+            "out",
+            "the",
+            "billing",
+            "mistake",
+            "with",
+            "the",
+            "landlord"
+          ]
+        },
+        {
+          "en": "Could you look into this delivery complaint before lunch?",
+          "sq": "A mund ta hetosh këtë ankesë për dorëzimin para drekës?",
+          "tokens": [
+            "Could",
+            "you",
+            "look",
+            "into",
+            "this",
+            "delivery",
+            "complaint",
+            "before",
+            "lunch"
+          ]
+        },
+        {
+          "en": "She is trying to cut down on sugar and late-night coffee.",
+          "sq": "Ajo po përpiqet të pakësojë sheqerin dhe kafenë e mbrëmjes vonë.",
+          "tokens": [
+            "She",
+            "is",
+            "trying",
+            "to",
+            "cut",
+            "down",
+            "on",
+            "sugar",
+            "and",
+            "late-night",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes me pjesëzat pas 'look' dhe 'put/call'!",
+      "wrong": "Can you look for my cat while I travel? / We called off the meeting until Friday.",
+      "right": "Can you look after my cat while I travel? / We put off the meeting until Friday.",
+      "whySq": "'Look for' = kërkoj diçka të humbur, kurse 'look after' = kujdesem për dikë. Gjithashtu 'call off' = anuloj fare (nuk ka 'until Friday'), ndërsa 'put off' = shtyj për një datë tjetër."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila folje frazore do të thotë 'zë vendin / marr përsipër një rol ose detyrë nga dikush tjetër'?",
+      "options": [
+        "take over",
+        "hold on",
+        "get over",
+        "break down"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Take over' = marr përsipër një detyrë, projekt ose rol nga dikush tjetër."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Kur has rastësisht një artikull ose libër të vjetër, cila folje frazore përdoret?",
+      "options": [
+        "hand in",
+        "drop off",
+        "come across",
+        "bring up"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Come across' = has / gjej rastësisht diçka ose dikë."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-figure-out",
       "lemma": "figure out",
-      "pos": "verb",
+      "pos": "phrase",
       "ipaUs": "/ˈfɪɡjər aʊt/",
       "ipaUk": "/ˈfɪɡər aʊt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "zgjidh / gjej zgjidhjen / kuptoj",
+          "meaningSq": "gjej zgjidhjen / kuptoj (si funksionon diçka)",
           "exampleEn": "Give me five minutes and I'll figure it out.",
           "exampleSq": "Më jep pesë minuta dhe do ta gjej zgjidhjen.",
           "collocations": [
-            "figure out how",
+            "figure out a problem",
             "figure it out"
           ]
         }
@@ -29,37 +194,37 @@
     {
       "id": "v-b1-give-up",
       "lemma": "give up",
-      "pos": "verb",
+      "pos": "phrase",
       "ipaUs": "/ɡɪv ʌp/",
       "ipaUk": "/ɡɪv ʌp/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "dorëzohem / heq dorë",
-          "exampleEn": "Don't give up when grammar feels tricky!",
-          "exampleSq": "Mos u dorëzo kur gramatika duket e ndërlikuar!",
+          "meaningSq": "dorëzohem / heq dorë (nga një zakon ose synim)",
+          "exampleEn": "Don't give up when a project feels difficult!",
+          "exampleSq": "Mos u dorëzo kur një projekt duket i vështirë!",
           "collocations": [
             "never give up",
-            "give up smoking"
+            "give up a bad habit"
           ]
         }
       ]
     },
     {
       "id": "v-b1-run-out-of",
-      "lemma": "run out of",
-      "pos": "verb",
-      "ipaUs": "/rʌn aʊt əv/",
-      "ipaUk": "/rʌn aʊt əv/",
+      "lemma": "straighten out",
+      "pos": "phrase",
+      "ipaUs": "/ˈstreɪtn aʊt/",
+      "ipaUk": "/ˈstreɪtn aʊt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "mbetem pa / më mbaron (koha, paratë, kafja)",
-          "exampleEn": "We ran out of coffee, so I bought more on my way home.",
-          "exampleSq": "Mbetëm pa kafe, ndaj bleva më shumë rrugës për në shtëpi.",
+          "meaningSq": "sqaroj / vë në vijë (një keqkuptim, gabim ose faturë)",
+          "exampleEn": "We finally straightened out the billing mistake with the landlord.",
+          "exampleSq": "Më në fund e sqaruam gabimin e faturës me qiradhënësin.",
           "collocations": [
-            "run out of time",
-            "run out of battery"
+            "straighten out a misunderstanding",
+            "straighten it out"
           ]
         }
       ]
@@ -67,17 +232,17 @@
     {
       "id": "v-b1-look-after",
       "lemma": "look after",
-      "pos": "verb",
+      "pos": "phrase",
       "ipaUs": "/lʊk ˈæftər/",
       "ipaUk": "/lʊk ˈɑːftə/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "kujdesem për (dikë / kafshë / bimë)",
-          "exampleEn": "My neighbor looked after our cat while we were away.",
-          "exampleSq": "Fqinji ynë u kujdes për macen tonë sa ishim larg.",
+          "meaningSq": "kujdesem për (dikë, kafshë, bimë ose shëndetin)",
+          "exampleEn": "My neighbor looked after our cat while we were in Korça.",
+          "exampleSq": "Fqinji ynë u kujdes për macen tonë sa ishim në Korçë.",
           "collocations": [
-            "look after children",
+            "look after the kids",
             "look after yourself"
           ]
         }
@@ -86,17 +251,17 @@
     {
       "id": "v-b1-put-off",
       "lemma": "put off",
-      "pos": "verb",
+      "pos": "phrase",
       "ipaUs": "/pʊt ɔːf/",
       "ipaUk": "/pʊt ɒf/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "shtyj për më vonë (postponoj)",
+          "meaningSq": "shtyj për më vonë (një takim, detyrë ose vizitë)",
           "exampleEn": "Don't put off your doctor's appointment until next month.",
           "exampleSq": "Mos e shty terminin te mjeku deri muajin tjetër.",
           "collocations": [
-            "put off until",
+            "put off a meeting",
             "put it off"
           ]
         }
@@ -105,18 +270,398 @@
     {
       "id": "v-b1-turn-down",
       "lemma": "turn down",
-      "pos": "verb",
+      "pos": "phrase",
       "ipaUs": "/tɜːrn daʊn/",
       "ipaUk": "/tɜːn daʊn/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "ul zërin / refuzoj (një ofertë)",
-          "exampleEn": "He turned down the job offer because the commute was too long.",
-          "exampleSq": "Ai e refuzoi ofertën e punës sepse rruga ishte shumë e gjatë.",
+          "meaningSq": "refuzoj (një ofertë / kërkesë) / ul zërin",
+          "exampleEn": "He turned down the job offer because of the long commute.",
+          "exampleSq": "Ai e refuzoi ofertën e punës për shkak të rrugës së gjatë.",
           "collocations": [
-            "turn down the music",
-            "turn down an offer"
+            "turn down an offer",
+            "turn down the volume"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-07",
+      "lemma": "carry out",
+      "pos": "phrase",
+      "ipaUs": "/ˈkæri aʊt/",
+      "ipaUk": "/ˈkæri aʊt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kryej / zbatoj (një plan, studim, test ose riparim)",
+          "exampleEn": "The engineers carried out a safety check before launching the bridge.",
+          "exampleSq": "Inxhinierët kryen një kontroll sigurie para hapjes së urës.",
+          "collocations": [
+            "carry out research",
+            "carry out a plan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-08",
+      "lemma": "set up",
+      "pos": "phrase",
+      "ipaUs": "/sɛt ʌp/",
+      "ipaUk": "/sɛt ʌp/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "instaloj / konfiguroj / themeloj (Wi-Fi, takim, biznes)",
+          "exampleEn": "A technician came at nine to set up the Wi-Fi in our new office.",
+          "exampleSq": "Një teknik erdhi në orën nëntë për ta instaluar Wi-Fi-në në zyrën tonë të re.",
+          "collocations": [
+            "set up Wi-Fi",
+            "set up a business"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-09",
+      "lemma": "call off",
+      "pos": "phrase",
+      "ipaUs": "/kɔːl ɔːf/",
+      "ipaUk": "/kɔːl ɒf/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "anuloj plotësisht (një event, koncert ose takim)",
+          "exampleEn": "They had to call off the outdoor concert because of heavy rain.",
+          "exampleSq": "Ata u detyruan ta anulonin koncertin në natyrë për shkak të shiut të dendur.",
+          "collocations": [
+            "call off a match",
+            "call it off"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-10",
+      "lemma": "bring up",
+      "pos": "phrase",
+      "ipaUs": "/brɪŋ ʌp/",
+      "ipaUk": "/brɪŋ ʌp/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "hap / përmend një temë në bisedë; rris fëmijë",
+          "exampleEn": "She decided to bring up the salary question during her annual review.",
+          "exampleSq": "Ajo vendosi ta hapte çështjen e pagës gjatë vlerësimit vjetor.",
+          "collocations": [
+            "bring up a topic",
+            "bring up children"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-11",
+      "lemma": "take over",
+      "pos": "phrase",
+      "ipaUs": "/teɪk ˈoʊvər/",
+      "ipaUk": "/teɪk ˈəʊvə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "marr përsipër / zëvendësoj dikë në një rol ose detyrë",
+          "exampleEn": "When our team lead went on leave, Sara took over the client calls.",
+          "exampleSq": "Kur drejtuesi ynë shkoi me pushime, Sara i mori përsipër telefonatat me klientët.",
+          "collocations": [
+            "take over a project",
+            "take over the driving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-12",
+      "lemma": "get along",
+      "pos": "phrase",
+      "ipaUs": "/ɡɛt əˈlɔːŋ/",
+      "ipaUk": "/ɡɛt əˈlɒŋ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "shkoj mirë / merrem vesh mirë (me dikë)",
+          "exampleEn": "Luckily, I get along really well with my new flatmates in Tirana.",
+          "exampleSq": "Për fat të mirë, shkoj shumë mirë me bashkëbanorët e mi të rinj në Tiranë.",
+          "collocations": [
+            "get along with colleagues",
+            "get along well"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-13",
+      "lemma": "break down",
+      "pos": "phrase",
+      "ipaUs": "/breɪk daʊn/",
+      "ipaUk": "/breɪk daʊn/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "prishet (makinë / server); ndaj një detyrë në hapa më të vegjël",
+          "exampleEn": "My car broke down on the highway just outside Durrës.",
+          "exampleSq": "Makina ime u prish në autostradë pak jashtë Durrësit.",
+          "collocations": [
+            "car broke down",
+            "break down a task"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-14",
+      "lemma": "look up",
+      "pos": "phrase",
+      "ipaUs": "/lʊk ʌp/",
+      "ipaUk": "/lʊk ʌp/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kërkoj një fjalë, numër ose informacion (në fjalor / internet)",
+          "exampleEn": "Whenever I hear an unfamiliar idiom, I look it up right away.",
+          "exampleSq": "Sa herë që dëgjoj një shprehje të panjohur, e kërkoj menjëherë.",
+          "collocations": [
+            "look up a word",
+            "look up the schedule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-15",
+      "lemma": "fill in",
+      "pos": "phrase",
+      "ipaUs": "/fɪl ɪn/",
+      "ipaUk": "/fɪl ɪn/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "plotësoj (një formular); vë në dijeni / zëvendësoj përkohësisht",
+          "exampleEn": "Please fill in this registration form and sign at the bottom.",
+          "exampleSq": "Ju lutem plotësoni këtë formular regjistrimi dhe firmosni në fund.",
+          "collocations": [
+            "fill in a form",
+            "fill someone in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-16",
+      "lemma": "hand in",
+      "pos": "phrase",
+      "ipaUs": "/hænd ɪn/",
+      "ipaUk": "/hænd ɪn/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "dorëzoj (detyrë, raport, dorëheqje ose dokument)",
+          "exampleEn": "All students must hand in their research papers before five o'clock.",
+          "exampleSq": "Të gjithë studentët duhet t'i dorëzojnë punimet kërkimore para orës pesë.",
+          "collocations": [
+            "hand in a report",
+            "hand in notice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-17",
+      "lemma": "pick up",
+      "pos": "phrase",
+      "ipaUs": "/pɪk ʌp/",
+      "ipaUk": "/pɪk ʌp/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "marr dikë me makinë / blej rrugës / ngre nga toka / mësoj shpejt",
+          "exampleEn": "I can pick up some fresh bread on my way back from work.",
+          "exampleSq": "Mund të marr pak bukë të freskët rrugës duke u kthyer nga puna.",
+          "collocations": [
+            "pick up groceries",
+            "pick someone up at the airport"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-18",
+      "lemma": "drop off",
+      "pos": "phrase",
+      "ipaUs": "/drɑːp ɔːf/",
+      "ipaUk": "/drɒp ɒf/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "lë / dorëzoj dikë ose diçka në një vend gjatë rrugës",
+          "exampleEn": "I need to drop off the spare keys at the agency before five.",
+          "exampleSq": "Duhet t'i dorëzoj çelësat rezervë në agjenci para orës pesë.",
+          "collocations": [
+            "drop off a parcel",
+            "drop someone off at the station"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-19",
+      "lemma": "catch up",
+      "pos": "phrase",
+      "ipaUs": "/kætʃ ʌp/",
+      "ipaUk": "/kætʃ ʌp/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "arrij ritmin e detyrave të mbetura; takohem e bisedoj me dikë pas ca kohe",
+          "exampleEn": "After two days off, I spent Monday morning catching up on emails.",
+          "exampleSq": "Pas dy ditësh pushim, kalova mëngjesin e së hënës duke u kapur me emailet.",
+          "collocations": [
+            "catch up on work",
+            "catch up with an old friend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-20",
+      "lemma": "keep up",
+      "pos": "phrase",
+      "ipaUs": "/kiːp ʌp/",
+      "ipaUk": "/kiːp ʌp/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mbaj ritmin / eci në hap me (punën, lajmet ose dikë)",
+          "exampleEn": "Technology changes so quickly that it is hard to keep up with every update.",
+          "exampleSq": "Teknologjia ndryshon aq shpejt sa është e vështirë ta mbash ritmin me çdo përditësim.",
+          "collocations": [
+            "keep up with the pace",
+            "keep up the good work"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-21",
+      "lemma": "cut down",
+      "pos": "phrase",
+      "ipaUs": "/kʌt daʊn/",
+      "ipaUk": "/kʌt daʊn/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "pakësoj / ul konsumin (p.sh. sheqerin, kafenë, kohën para ekranit)",
+          "exampleEn": "We need practical habits to cut down on evening screen time.",
+          "exampleSq": "Na duhen zakone praktike për ta ulur kohën para ekranit në mbrëmje.",
+          "collocations": [
+            "cut down on screen time",
+            "cut down on sugar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-22",
+      "lemma": "work out",
+      "pos": "phrase",
+      "ipaUs": "/wɜːrk aʊt/",
+      "ipaUk": "/wɜːk aʊt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "gjej / llogaris një plan; stërvitem në palestër; dal me sukses",
+          "exampleEn": "Let's work out a realistic budget before we book the venue.",
+          "exampleSq": "Le të hartojmë një buxhet realist para se ta rezervojmë sallën.",
+          "collocations": [
+            "work out a plan",
+            "work out at the gym"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-23",
+      "lemma": "look into",
+      "pos": "phrase",
+      "ipaUs": "/lʊk ˈɪntuː/",
+      "ipaUk": "/lʊk ˈɪntuː/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "hetoj / shqyrtoj me kujdes (një problem, ankesë ose gabim)",
+          "exampleEn": "The support team promised to look into the payment bug immediately.",
+          "exampleSq": "Ekipi i mbështetjes premtoi ta hetonte menjëherë gabimin e pagesës.",
+          "collocations": [
+            "look into a complaint",
+            "look into the issue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-24",
+      "lemma": "come across",
+      "pos": "phrase",
+      "ipaUs": "/kʌm əˈkrɔːs/",
+      "ipaUk": "/kʌm əˈkrɒs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "has / gjej rastësisht (një artikull, foto, libër)",
+          "exampleEn": "While tidying the shelf, I came across my grandfather's old notebook.",
+          "exampleSq": "Duke rregulluar raftin, hasa rastësisht fletoren e vjetër të gjyshit tim.",
+          "collocations": [
+            "come across an article",
+            "come across old photos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-25",
+      "lemma": "get over",
+      "pos": "phrase",
+      "ipaUs": "/ɡɛt ˈoʊvər/",
+      "ipaUk": "/ɡɛt ˈəʊvə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kaloj / shërohem nga (një grip, zhgënjim ose tronditje)",
+          "exampleEn": "It took her nearly two weeks to get over that winter flu.",
+          "exampleSq": "Iu deshën pothuajse dy javë për ta kaluar atë grip dimri.",
+          "collocations": [
+            "get over a cold",
+            "get over a disappointment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u06-26",
+      "lemma": "hold on",
+      "pos": "phrase",
+      "ipaUs": "/hoʊld ɑːn/",
+      "ipaUk": "/həʊld ɒn/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "prit një sekondë (në telefon ose bisedë); mbahu fort",
+          "exampleEn": "Hold on a second while I grab a pen and check the invoice.",
+          "exampleSq": "Prit një sekondë sa të marr një stilolaps dhe të kontrolloj faturën.",
+          "collocations": [
+            "hold on a second",
+            "hold on tight"
           ]
         }
       ]
@@ -126,92 +671,88 @@
     {
       "id": "b1-u06-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë 'put off a meeting'?",
+      "promptSq": "Cili është dallimi i saktë mes 'call off a meeting' dhe 'put off a meeting'?",
       "options": [
-        "ta nisësh takimin herët",
-        "ta shkurtoj takimin",
-        "ta shtysh takimin për më vonë",
-        "Oraret fleksibël janë një disavantazh."
+        "Të dyja do të thonë ta shtysh takimin.",
+        "'Call off' = ta nisësh takimin; 'put off' = ta mbyllësh.",
+        "'Call off' = ta anulosh fare; 'put off' = ta shtysh për më vonë.",
+        "'Call off' = ta shkurtosh takimin; 'put off' = ta konfirmosh."
       ],
       "correctIndex": 2,
       "errorTags": [],
-      "explanationSq": "'Put off' = shtyj për më vonë / zgjas afatin."
+      "explanationSq": "'Call off' = anuloj plotësisht (cancel), ndërsa 'put off' = shtyj për një datë tjetër (postpone)."
     },
     {
       "id": "b1-u06-l1-ex2",
       "kind": "match_pairs",
-      "promptSq": "Lidh foljet frazore me kuptimin në shqip:",
+      "promptSq": "Lidh katër foljet frazore B1 me kuptimin e saktë në shqip:",
       "pairs": [
         {
           "id": "p1",
-          "en": "figure out",
-          "sq": "gjej zgjidhjen"
+          "en": "straighten out",
+          "sq": "sqaroj / vë në vijë një gabim"
         },
         {
           "id": "p2",
-          "en": "give up",
-          "sq": "dorëzohem"
+          "en": "carry out",
+          "sq": "kryej / zbatoj një plan"
         },
         {
           "id": "p3",
-          "en": "look after",
-          "sq": "kujdesem për"
+          "en": "come across",
+          "sq": "has / gjej rastësisht"
         },
         {
           "id": "p4",
-          "en": "turn down",
-          "sq": "ul zërin / refuzoj"
+          "en": "hand in",
+          "sq": "dorëzoj një raport ose detyrë"
         }
       ],
       "errorTags": [],
-      "explanationSq": "Katër foljet frazore më të shpeshta në nivelin B1."
+      "explanationSq": "Katër folje frazore shumë të dobishme për punën, studimet dhe përditshmërinë në B1."
     },
     {
       "id": "b1-u06-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "We ran out of time before finishing the last slide.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "We had to straighten out a billing mistake before setting up the new account.",
       "options": [
-        "Na mbaroi koha para se ta mbaronim slajdin e fundit.",
-        "E shtymë takimin për nesër.",
-        "Refuzuam ofertën e re.",
-        "If I was rich, I will travel."
+        "Na u desh të sqaronim një gabim faturimi para se të hapnim llogarinë e re.",
+        "Na u desh ta anulonim takimin e mëngjesit sepse interneti nuk punonte.",
+        "E shtymë pagesën e faturës deri muajin tjetër për shkak të udhëtimit.",
+        "E refuzuam ofertën e bankës sepse komisioni mujor ishte shumë i lartë."
       ],
       "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'Run out of time' = mbetem pa kohë."
+      "explanationSq": "'Straighten out a billing mistake' = sqaroj një gabim faturimi; 'set up an account' = krijoj / konfiguroj një llogari."
     },
     {
       "id": "b1-u06-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me pjesëzën e duhur pas 'look' (kujdesem):",
+      "promptSq": "Shkruaj pjesëzën e saktë pas 'look' (kujdesem për):",
       "sentenceWithBlank": "Could you look ___ my plants while I'm in Korça?",
       "accepted": [
         "after"
       ],
-      "options": [
-        "after",
-        "for",
-        "up",
-        "at"
-      ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Look for' = kërkoj; 'Look after' = kujdesem për!"
+      "explanationSq": "'Look after' = kujdesem për (kurse 'look for' = kërkoj)."
     },
     {
       "id": "b1-u06-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Mos u dorëzo!",
+      "promptSq": "Përkthe: Mos u dorëzo kur një projekt duket i vështirë! (përdor 'give up')",
       "acceptedEn": [
-        "Don't give up!",
-        "Do not give up!",
-        "Never give up!"
+        "Don't give up when a project feels difficult!",
+        "Do not give up when a project feels difficult!",
+        "Don't give up when a project seems difficult!",
+        "Don't give up when a project feels hard!",
+        "Don't give up when a project looks difficult!"
       ],
-      "hintSq": "Përdor 'give up'.",
+      "hintSq": "Përdor 'Don't give up when...'.",
       "errorTags": [],
-      "explanationSq": "'Don't give up!'"
+      "explanationSq": "'Don't give up when a project feels difficult!' — 'give up' = dorëzohem."
     },
     {
       "id": "b1-u06-l01-vocab-ex07",
@@ -227,14 +768,14 @@
         "figure",
         "it",
         "out",
-        "to",
-        "is",
-        "are"
+        "off",
+        "up",
+        "after"
       ],
       "acceptedEn": [
         "Give me five minutes and I'll figure it out."
       ],
-      "explanationSq": "Përkthimi i saktë: \"Give me five minutes and I'll figure it out.\".",
+      "explanationSq": "Përemri 'it' hyn në mes: \"Give me five minutes and I'll figure it out.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
@@ -242,26 +783,99 @@
     {
       "id": "b1-u06-l01-vocab-ex08",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Mos u dorëzo kur gramatika duket e ndërlikuar!\"",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Ai e refuzoi ofertën e punës për shkak të rrugës së gjatë.\"",
       "tokens": [
-        "Don't",
-        "give",
-        "up",
-        "when",
-        "grammar",
-        "feels",
-        "tricky",
-        "to",
-        "is",
-        "are"
+        "He",
+        "turned",
+        "down",
+        "the",
+        "job",
+        "offer",
+        "because",
+        "of",
+        "the",
+        "long",
+        "commute",
+        "off",
+        "out",
+        "over"
       ],
       "acceptedEn": [
-        "Don't give up when grammar feels tricky!"
+        "He turned down the job offer because of the long commute."
       ],
-      "explanationSq": "Përkthimi i saktë: \"Don't give up when grammar feels tricky!\".",
+      "explanationSq": "'Turn down an offer' = refuzoj një ofertë.",
       "errorTags": [
-        "ALB_WORD_ORDER"
+        "ALB_PREPOSITION"
       ]
+    },
+    {
+      "id": "b1-u06-l01-vocab-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje frazore do të thotë 'hetoj / shqyrtoj me kujdes problemin'?",
+      "options": [
+        "look into the issue",
+        "look up a word in the dictionary",
+        "look after the kids",
+        "get over the problem"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Look into the issue' = hetoj / shqyrtoj çështjen (jo 'look up' dhe jo 'look after')."
+    },
+    {
+      "id": "b1-u06-l01-vocab-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Shkruaj pjesëzën e saktë pas 'fill' (plotësoj një formular):",
+      "sentenceWithBlank": "Please fill ___ this registration form and hand it in at the front desk.",
+      "accepted": [
+        "in",
+        "out"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Fill in a form' (ose 'fill out a form') = plotësoj një formular."
+    },
+    {
+      "id": "b1-u06-l01-vocab-ex11",
+      "kind": "fill_blank",
+      "promptSq": "Shkruaj pjesëzën e saktë pas 'broke' (u prish makina):",
+      "sentenceWithBlank": "My car broke ___ on the highway, so my brother had to pick me up.",
+      "accepted": [
+        "down"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Break down' (past: 'broke down') = prishet një makinë, motor ose pajisje."
+    },
+    {
+      "id": "b1-u06-l01-vocab-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Zëvendëso foljen formale 'cancel' me foljen frazore 'call off': They had to cancel the outdoor concert.",
+      "acceptedEn": [
+        "They had to call off the outdoor concert.",
+        "They had to call the outdoor concert off."
+      ],
+      "hintSq": "Përdor 'call off' në vend të 'cancel'.",
+      "errorTags": [],
+      "explanationSq": "'Call off' zëvendëson natyrshëm 'cancel': \"They had to call off the outdoor concert.\""
+    },
+    {
+      "id": "b1-u06-l01-vocab-ex13",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo po përpiqet të pakësojë kafenë këtë muaj. (përdor 'cut down on')",
+      "acceptedEn": [
+        "She is trying to cut down on coffee this month.",
+        "She's trying to cut down on coffee this month."
+      ],
+      "hintSq": "Përdor 'trying to cut down on coffee'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Cut down on something' = pakësoj / ul konsumin e diçkaje."
     }
   ]
 }

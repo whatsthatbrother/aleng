@@ -1,130 +1,200 @@
 {
   "id": "b1-u08-l04-checkpoint",
   "unitId": "b1-u08-relative-clauses",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Fjalitë lidhore (Relative Clauses)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 7,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u08-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë (kujdes mos përsërit 'there' dhe zgjidh përemrin e duhur):",
       "options": [
-        "The restaurant where we had dinner it was amazing.",
-        "The restaurant whose we had dinner was amazing.",
-        "The restaurant where we had dinner was amazing.",
-        "The restaurant where we had dinner were amazing."
+        "The stone courtyard where we had coffee there was wonderfully quiet.",
+        "The stone courtyard whose we had coffee was quiet.",
+        "The stone courtyard where we had coffee was wonderfully quiet.",
+        "The stone courtyard which we had coffee was wonderfully quiet."
       ],
       "correctIndex": 2,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Pa 'it' pas 'dinner'!"
+      "explanationSq": "'Where we had coffee' — pa 'there' në fund dhe jo 'which' pa parafjalë!"
     },
     {
       "id": "b1-u08-l4-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso lidhëzen e duhur për pronësi:",
-      "sentenceWithBlank": "I work with a colleague ___ brother is a pilot.",
+      "promptSq": "Plotëso përemrin lidhor për pronësi ('vëllai i të cilit'):",
+      "sentenceWithBlank": "I work with a knowledgeable advisor ___ brother is a heart surgeon in Vienna.",
       "accepted": [
         "whose"
       ],
-      "options": [
-        "whose",
-        "who",
-        "which",
-        "where"
-      ],
       "errorTags": [],
-      "explanationSq": "'Whose brother' = vëllai i të cilit/cës."
+      "explanationSq": "'Whose brother' = vëllai i të cilit / së cilës."
     },
     {
       "id": "b1-u08-l4-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Ky është libri që më rekomandove.",
+      "promptSq": "Ndërto fjalinë (shmang përemrat kurth!): \"Kjo është klinika mjekësore që më rekomandove.\"",
       "tokens": [
-        "This",
-        "is",
-        "the",
-        "book",
         "that",
-        "you",
+        "is",
+        "facility",
         "recommended",
-        "to",
-        "are",
-        "a"
+        "This",
+        "you",
+        "medical",
+        "the",
+        "it",
+        "where",
+        "who"
       ],
       "acceptedEn": [
-        "This is the book that you recommended."
+        "This is the medical facility that you recommended.",
+        "This is the medical facility that you recommended"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Pa 'it' në fund."
+      "explanationSq": "'Recommended' merr kundrinor -> 'that you recommended', pa 'it' dhe pa 'where'!"
     },
     {
       "id": "b1-u08-l4-ex4",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Me sa di unë, ata mbërritën.",
+      "promptSq": "Përkthe: Me sa di unë, farmacisti në bulevardin kryesor rri hapur deri në dhjetë.",
       "acceptedEn": [
-        "As far as I know, they arrived.",
-        "As far as I know, they have arrived."
+        "As far as I know, the chemist on the main boulevard stays open until ten.",
+        "As far as I know, the pharmacist on the main boulevard stays open until ten.",
+        "As far as I know the chemist on the main boulevard stays open until ten.",
+        "As far as I know, the chemist on the main boulevard stays open until 10."
       ],
-      "hintSq": "Përdor 'As far as I know...'",
+      "hintSq": "Përdor 'As far as I know,' + 'chemist on the main boulevard'.",
       "errorTags": [],
-      "explanationSq": "Frazë kyçe bisedore."
+      "explanationSq": "'As far as I know, the chemist on the main boulevard stays open until ten.'"
     },
     {
       "id": "b1-u08-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "We visited the landmark that appears on every postcard.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "We visited the ancient citadel that overlooks the valley and preserves the city's heritage.",
       "options": [
-        "Ne humbëm trenin para se të fillonte.",
-        "Kolegu im është themeluesi i ri.",
-        "Dikur / Në atë kohë, ne zakonisht...",
-        "Ne vizituam monumentin që shfaqet në çdo kartolinë."
+        "Ne morëm me qira një shtëpi në periferi ku punojnë konsulentët e pavarur.",
+        "Themeluesi ynë hapi një filial të ri në qendër të Cyrihut vitin e kaluar.",
+        "Banorët e lagjes organizuan një punëtori karriere pranë stacionit të trenit.",
+        "Ne vizituam kalanë e lashtë që shikon mbi luginë dhe ruan trashëgiminë e qytetit."
       ],
       "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'Landmark that appears' = monumenti që shfaqet."
+      "explanationSq": "'Ancient citadel' = kala e lashtë; 'overlooks the valley' = shikon mbi luginë; 'heritage' = trashëgimi."
     },
     {
       "id": "b1-u08-l4-ex6",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë: \"Ai është themeluesi i shkathët që më punësoi mua.\"",
       "tokens": [
-        "He",
-        "is",
-        "the",
-        "founder",
         "who",
+        "the",
+        "He",
+        "founder",
         "hired",
-        "me"
+        "resourceful",
+        "me",
+        "is"
       ],
       "acceptedEn": [
-        "He is the founder who hired me."
+        "He is the resourceful founder who hired me.",
+        "He is the resourceful founder who hired me"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Who' për njerëz."
+      "explanationSq": "'Who' lidh njerëz; mbiemri 'resourceful' qëndron para emrit 'founder'."
     },
     {
       "id": "b1-u08-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"talented\"?",
+      "promptSq": "Zgjidh klauzolën jo-përcaktuese (me presje) që është plotësisht e saktë:",
       "options": [
-        "i qetë",
-        "i shpejtë",
-        "i rëndësishëm",
-        "i talentuar / i zoti"
+        "Our talented founder, that opened the Zurich branch, lives nearby.",
+        "Our talented founder, which opened the branch, lives here.",
+        "Our talented founder, who she opened the Zurich branch, lives nearby.",
+        "Our talented founder, who opened the Zurich branch, lives nearby."
       ],
       "correctIndex": 3,
-      "explanationSq": "\"talented\" do të thotë \"i talentuar / i zoti\". Shembull: \"They hired a talented designer whose portfolio won an award.\"",
-      "errorTags": []
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas presjes për një person përdoret 'who' — kurrë 'that', 'which' ose 'who she'."
+    },
+    {
+      "id": "b1-u08-l04-checkpoint-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'where' ose 'which' (kujdes: pas hapësirës vjen direkt folja 'offers'!):",
+      "sentenceWithBlank": "They moved to a leafy suburb ___ offers reliable trains and quiet streets.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Suburb' është kryefjala e foljes 'offers' -> përdoret 'which' (ose 'that'), JO 'where'."
+    },
+    {
+      "id": "b1-u08-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh çfarë tregon klauzola me ', which':",
+      "audioTextEn": "Our pediatrician always answers urgent messages promptly, which gives young parents huge peace of mind.",
+      "options": [
+        "Pediatrja nuk u përgjigjet kurrë mesazheve urgjente gjatë fundjavës.",
+        "Prindërit e rinj u ankuan për vonesat në klinikën e lagjes.",
+        "Pediatrja u përgjigjet gjithmonë shpejt mesazheve urgjente, gjë që u jep qetësi të madhe prindërve të rinj.",
+        "Pediatrja hapi një farmaci të re pranë bulevardit kryesor për prindërit e rinj."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "', which gives young parents huge peace of mind' = gjë që u jep prindërve të rinj qetësi të madhe."
+    },
+    {
+      "id": "b1-u08-l04-checkpoint-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy fjalitë me 'who' (hiqe 'him'!): That is the physical therapist. My brother met him along the promenade.",
+      "acceptedEn": [
+        "That is the physical therapist who my brother met along the promenade.",
+        "That is the physical therapist that my brother met along the promenade.",
+        "That is the physical therapist my brother met along the promenade.",
+        "That's the physical therapist who my brother met along the promenade."
+      ],
+      "hintSq": "Hiqe 'him' pas 'met'!",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Who my brother met along the promenade' — pa 'him' në fund!"
+    },
+    {
+      "id": "b1-u08-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy fjalitë me 'whose': We joined an association. Its mentors help every newcomer settle in.",
+      "acceptedEn": [
+        "We joined an association whose mentors help every newcomer settle in."
+      ],
+      "hintSq": "Zëvendëso 'Its' me 'whose' direkt pas 'association'.",
+      "errorTags": [],
+      "explanationSq": "'Its mentors' bëhet 'whose mentors': \"We joined an association whose mentors help every newcomer settle in.\""
+    },
+    {
+      "id": "b1-u08-l04-checkpoint-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy fjalitë me ', which' ('gjë që...'): The studio built a strong reputation in Zurich. This attracted two international firms.",
+      "acceptedEn": [
+        "The studio built a strong reputation in Zurich, which attracted two international firms.",
+        "The studio built a strong reputation in Zurich which attracted two international firms."
+      ],
+      "hintSq": "Zëvendëso '. This' me ', which'.",
+      "errorTags": [],
+      "explanationSq": "', which attracted two international firms' lidh rezultatin me gjithë fjalinë e mëparshme."
     }
   ]
 }

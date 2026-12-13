@@ -1,0 +1,114 @@
+{
+  "id": "b1-speak-08-warranty-repair-desk",
+  "cefr": "B1",
+  "titleSq": "Te sporteli i riparimit: Laptop nën garanci me defekt në ekran",
+  "settingSq": "Je te sporteli i servisit të një dyqani elektronik në Tiranë me Kledin, teknik i garancisë, sepse ekrani i laptopit tënd të ri ka shfaqur vija vertikale dhe duhet të inspektohet e riparohet falas.",
+  "aiPersonaName": "Kledi",
+  "aiPersonaRoleSq": "Teknik i Shërbimit të Garancisë",
+  "xp": 30,
+  "goalsSq": [
+    "Shpjegon kur u ble laptopi dhe çfarë defekti u shfaq duke përdorur Past Simple Passive ('was bought', 'was purchased')",
+    "Konfirmon se pajisja nuk është rrëzuar apo hapur dhe se mbulohet nga garancia ('is covered under warranty')",
+    "Pyet sa zgjat inspektimi dhe nëse ekrani do të riparohet apo zëvendësohet pa pagesë ('will be repaired free of charge')",
+    "Konfirmon se të dhënat janë ruajtur dhe pyet si do të njoftohesh kur pajisja të jetë gati ('will be notified')"
+  ],
+  "targetPhrases": [
+    "This laptop was purchased six months ago.",
+    "It is still covered under the two-year warranty.",
+    "Will the defective screen be repaired free of charge?",
+    "My files have already been backed up.",
+    "How will I be notified once it is ready?"
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Good afternoon! Welcome to the Technical Service Desk. What seems to be the problem with your laptop, and when was it purchased?",
+      "aiTranslationSq": "Mirëdita! Mirë se vini te Sporteli i Shërbimit Teknik. Cili duket se është problemi me laptopin tuaj dhe kur është blerë?",
+      "goalSq": "Trego kur u ble laptopi me 'was purchased / was bought' dhe përshkruaj defektin e ekranit.",
+      "hintEn": "This laptop was purchased six months ago, and strange lines appeared on the screen yesterday.",
+      "acceptedKeywords": [
+        "was",
+        "purchased",
+        "bought",
+        "screen",
+        "defect",
+        "lines",
+        "months",
+        "ago"
+      ],
+      "sampleReplyEn": "This laptop was purchased at your store six months ago, and yesterday vertical lines suddenly appeared on the screen."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "I can see the flickering lines clearly. Has the laptop ever been dropped or opened by another repair shop? Also, do you have the warranty card?",
+      "aiTranslationSq": "I shoh qartë vijat që dridhen. A është rrëzuar ndonjëherë laptopi apo a është hapur nga ndonjë servis tjetër? Gjithashtu, a e keni kartën e garancisë?",
+      "goalSq": "Siguro teknikun me pësore se pajisja nuk është rrëzuar as hapur dhe se mbulohet nga garancia.",
+      "hintEn": "No, it has never been dropped or opened, and it is still covered under the two-year warranty. Here is the receipt.",
+      "acceptedKeywords": [
+        "never",
+        "been",
+        "dropped",
+        "opened",
+        "covered",
+        "warranty",
+        "receipt",
+        "card"
+      ],
+      "sampleReplyEn": "No, it has never been dropped or opened by anyone, and it is still covered under the two-year warranty. Here are the receipt and warranty card."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Everything looks valid in our system. The display panel must be inspected by our senior technician to confirm it is a factory defect.",
+      "aiTranslationSq": "Gjithçka duket e vlefshme në sistemin tonë. Paneli i ekranit duhet të inspektohet nga tekniku ynë kryesor për të konfirmuar se është defekt fabrike.",
+      "goalSq": "Pyet sa kohë zgjat kontrolli dhe nëse ekrani do të riparohet ose zëvendësohet falas ('free of charge').",
+      "hintEn": "How long will the inspection take, and will the defective screen be repaired or replaced free of charge?",
+      "acceptedKeywords": [
+        "how",
+        "long",
+        "repaired",
+        "replaced",
+        "free",
+        "charge",
+        "cost",
+        "inspection"
+      ],
+      "sampleReplyEn": "Understood. How long will the inspection take, and will the defective screen be repaired or replaced free of charge?"
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "If a factory flaw is confirmed, the component will be swapped out within three working days at no cost to you. Have your personal files been backed up before the laptop is serviced?",
+      "aiTranslationSq": "Nëse konfirmohet një defekt fabrike, komponenti do të ndërrohet brenda tri ditësh pune pa asnjë kosto për ju. A janë ruajtur dosjet tuaja personale para se laptopi të futet në servis?",
+      "goalSq": "Konfirmo me Present Perfect Passive se dosjet janë ruajtur dhe pyet si do të njoftohesh kur pajisja të jetë gati.",
+      "hintEn": "Yes, all my files have already been backed up. Will I be notified by SMS or email once it is ready?",
+      "acceptedKeywords": [
+        "files",
+        "backed",
+        "been",
+        "notified",
+        "email",
+        "sms",
+        "message",
+        "ready"
+      ],
+      "sampleReplyEn": "Yes, all my personal files have already been backed up to an external drive. Will I be notified by SMS or email once the laptop is ready?"
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "An SMS will be sent automatically as soon as the new screen is tested and approved. Please keep this service slip—it must be shown when the laptop is collected.",
+      "aiTranslationSq": "Një SMS do të dërgohet automatikisht sapo ekrani i ri të testohet dhe miratohet. Ju lutem ruajeni këtë fletë servisi — duhet të tregohet kur të merret laptopi.",
+      "goalSq": "Falëndero Kledin me mirësjellje dhe konfirmo se do ta mbash fletën e servisit për marrjen e laptopit.",
+      "hintEn": "Thank you for your help, Kledi. I will keep the service slip safe and bring it when the laptop is ready to be collected.",
+      "acceptedKeywords": [
+        "thank",
+        "keep",
+        "slip",
+        "bring",
+        "ready",
+        "collected",
+        "help",
+        "appreciate"
+      ],
+      "sampleReplyEn": "Thank you very much for taking care of this, Kledi. I will keep the service slip safe and bring it when my laptop is ready to be collected."
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "id": "b1-u05-modals-deduction-l03c-histori",
+  "unitId": "b1-u05-modals-deduction",
+  "order": 7,
+  "type": "reading",
+  "titleSq": "Lexim & Analizë: Fatura e pashpjegueshme prej 480 eurosh në Berlin",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-read-06-unexplained-bill-berlin",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Zinxhiri i deduksionit në tregimin «The Unexplained €480 Bill in Berlin»",
+      "en": "couldn't have used (p1)  ->  couldn't have typed (p2)  ->  must be a hidden leak (p2)  ->  must have swapped the tags (p3)  ->  might have mislabeled (p4)",
+      "noteSq": "Vër re si Besniku eliminon hipotezat e gabuara me 'couldn't have + V3' dhe arrin te shpjegimi më i besueshëm ('plausible explanation') duke testuar parandjenjën ('hunch') derisa gjen provë të pagabueshme ('unmistakable proof')."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali kyçe nga tregimi i Besnikut në Berlin",
+      "items": [
+        {
+          "en": "Having spent ten days in Albania, he couldn't have used that much hot water.",
+          "sq": "Pasi kishte kaluar dhjetë ditë në Shqipëri, nuk kishte mundësi të kishte harxhuar aq shumë ujë të ngrohtë.",
+          "tokens": [
+            "Having",
+            "spent",
+            "ten",
+            "days",
+            "in",
+            "Albania",
+            "he",
+            "couldn't",
+            "have",
+            "used",
+            "that",
+            "much",
+            "hot",
+            "water"
+          ]
+        },
+        {
+          "en": "The reading matched the billed total, so the office couldn't have typed the wrong digits.",
+          "sq": "Leximi përputhej me totalin e faturuar, kështu që zyra nuk kishte mundësi të kishte shtypur shifrat gabim.",
+          "tokens": [
+            "The",
+            "reading",
+            "matched",
+            "the",
+            "billed",
+            "total",
+            "so",
+            "the",
+            "office",
+            "couldn't",
+            "have",
+            "typed",
+            "the",
+            "wrong",
+            "digits"
+          ]
+        },
+        {
+          "en": "The technician must have swapped the meter tags for 4A and 4B during the repairs.",
+          "sq": "Teknikut duhet t'i ketë ngatërruar etiketat e matësve për 4A dhe 4B gjatë riparimeve.",
+          "tokens": [
+            "The",
+            "technician",
+            "must",
+            "have",
+            "swapped",
+            "the",
+            "meter",
+            "tags",
+            "for",
+            "4A",
+            "and",
+            "4B",
+            "during",
+            "the",
+            "repairs"
+          ]
+        },
+        {
+          "en": "The property manager realized the plumbers might have mislabeled the pipes and canceled the extra fee.",
+          "sq": "Menaxheri i pronës kuptoi se hidraulikët mund t'i kishin etiketuar gabim tubat dhe anuloi tarifën shtesë.",
+          "tokens": [
+            "The",
+            "property",
+            "manager",
+            "realized",
+            "the",
+            "plumbers",
+            "might",
+            "have",
+            "mislabeled",
+            "the",
+            "pipes",
+            "and",
+            "canceled",
+            "the",
+            "extra",
+            "fee"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u05-l03c-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas paragrafit 2 të tregimit «Fatura e pashpjegueshme prej 480 eurosh në Berlin», pse arriti Besniku në përfundimin se zyra nuk i kishte shtypur shifrat gabim?",
+      "options": [
+        "Sepse pronari e konfirmoi faturën me telefon.",
+        "Sepse matësi i bodrumit nuk punonte fare.",
+        "Sepse fqinja i tha se tarifa ishte rritur.",
+        "Sepse leximi i matësit të ujit përputhej saktësisht me totalin e faturuar."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Paragrafi 2: 'The reading matched the billed total, so the office couldn't have typed the wrong digits.'"
+    },
+    {
+      "id": "b1-u05-l03c-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga fjalorthi i tregimit që do të thotë 'tarifë shtesë' (një fjalë):",
+      "sentenceWithBlank": "His monthly bill had jumped from ninety euros to €480, including an unexpected ___.",
+      "accepted": [
+        "surcharge"
+      ],
+      "errorTags": [],
+      "explanationSq": "Paragrafi 1: 'His monthly bill had jumped from ninety euros to €480, including an unexpected surcharge.'"
+    },
+    {
+      "id": "b1-u05-l03c-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga paragrafi 3 i tregimit dhe zgjidh çfarë tregon ajo:",
+      "audioTextEn": "Comparing the wall labels, a far more plausible explanation emerged: the technician must have swapped the meter tags for 4A and 4B.",
+      "options": [
+        "Doli një shpjegim më i besueshëm: tekniku sigurisht kishte ngatërruar etiketat e matësve 4A dhe 4B.",
+        "Besniku kuptoi se në mur nuk kishte asnjë etiketë për apartamentet 4A dhe 4B.",
+        "Teknikët konfirmuan se një rrjedhje nën dysheme ishte shkaku i vetëm i faturës.",
+        "Fqinja e apartamentit 4B kishte hequr me dashje etiketat e bodrumit."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'A far more plausible explanation emerged' + 'must have swapped the meter tags' = shpjegim shumë më i besueshëm për ngatërrimin e etiketave."
+    },
+    {
+      "id": "b1-u05-l03c-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Në paragrafin 4 lexohet: \"The property manager realized the plumbers might have mislabeled the pipes.\" Kujdes mikun e rremë 'realize' (këtu 'realized'): çfarë do të thotë?",
+      "options": [
+        "kuptoi / u bë i vetëdijshëm",
+        "ndërtoi një sistem të ri tubash",
+        "refuzoi ta anulonte tarifën shtesë prej 480 eurosh",
+        "pagoi faturën e bodrumit nga xhepi i tij"
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Realize' është mik i rremë: nuk do të thotë 'realizoj (ndërtoj)', por 'kuptoj / bëhem i vetëdijshëm'."
+    },
+    {
+      "id": "b1-u05-l03c-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e fjalorthit që do të thotë 'mospërputhje' në paragrafin 3 (një fjalë):",
+      "sentenceWithBlank": "Immediately, his meter raced forward, giving him unmistakable proof of the ___.",
+      "accepted": [
+        "discrepancy"
+      ],
+      "errorTags": [],
+      "explanationSq": "Paragrafi 3: 'Immediately, his meter raced forward, giving him unmistakable proof of the discrepancy.'"
+    },
+    {
+      "id": "b1-u05-l03c-ex06",
+      "kind": "translate_en_sq",
+      "promptEn": "Instead of paying the overcharge blindly, Besnik decided to investigate the anomaly himself.",
+      "acceptedSq": [
+        "Në vend që ta paguante mbifaturimin symbyllur, Besniku vendosi ta hetonte vetë anomalinë.",
+        "Në vend që ta paguante mbifaturimin verbërisht, Besniku vendosi ta hetonte vetë anomalinë.",
+        "Në vend se ta paguante mbifaturimin symbyllur, Besniku vendosi ta hetojë vetë anomalinë."
+      ],
+      "hintSq": "'Overcharge' = mbifaturim; 'investigate the anomaly' = hetoj anomalinë.",
+      "errorTags": [],
+      "explanationSq": "Fjali kyçe e paragrafit 2 që kombinon 'overcharge', 'investigate' dhe 'anomaly'."
+    },
+    {
+      "id": "b1-u05-l03c-ex07",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur fjalorin e tregimit: \"Me siguri duhet të ketë një rrjedhje të fshehur diku.\"",
+      "acceptedEn": [
+        "Surely there must be a hidden leak somewhere.",
+        "There must be a hidden leak somewhere.",
+        "Surely, there must be a hidden leak somewhere."
+      ],
+      "hintSq": "Përdor '(Surely) there must be a hidden leak somewhere.'",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "Në paragrafin 2, Besniku mendon fillimisht: 'Surely there must be a hidden leak somewhere.'"
+    },
+    {
+      "id": "b1-u05-l03c-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë e vërtetoi përfundimisht parandjenjën ('hunch') e Besnikut në paragrafin 3?",
+      "options": [
+        "Një faturë e dytë e dërguar me postë nga kompania e ujit të Berlinit.",
+        "Matësi i tij u rrotullua shpejt sapo fqinja lëshoi dushin.",
+        "Hidraulikët u kthyen të premten mbrëma për të ndërruar të gjitha tubat.",
+        "Pronari i apartamentit 4B telefonoi për të kërkuar falje personalisht."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Besniku i kërkoi fqinjës të lëshonte dushin për një minutë dhe matësi i tij u rrotullua menjëherë me shpejtësi."
+    },
+    {
+      "id": "b1-u05-l03c-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të paragrafit 2 për 'matësin e ujit' (një fjalë):",
+      "sentenceWithBlank": "He went down to the basement to inspect the water ___ and compare its serial number with his invoice.",
+      "accepted": [
+        "meter"
+      ],
+      "errorTags": [],
+      "explanationSq": "Paragrafi 2: 'inspect the water meter and compare its serial number with his invoice.'"
+    },
+    {
+      "id": "b1-u05-l03c-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e tregimit: \"Deduksioni i durueshëm e ktheu një mister hutues në një fitore logjike.\"",
+      "tokens": [
+        "turned",
+        "Patient",
+        "a",
+        "deduction",
+        "mystery",
+        "baffling",
+        "a",
+        "into",
+        "victory",
+        "logical",
+        "to",
+        "turn",
+        "baffled"
+      ],
+      "acceptedEn": [
+        "Patient deduction turned a baffling mystery into a logical victory."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Paragrafi 4: 'patient deduction had turned a baffling €480 mystery into a clear, logical victory.'"
+    },
+    {
+      "id": "b1-u05-l03c-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Besniku e provoi parandjenjën e tij duke i kërkuar fqinjës të lëshonte dushin për një minutë.",
+      "acceptedEn": [
+        "Besnik tested his hunch by asking his neighbor to run her shower for one minute.",
+        "Besnik tested his hunch by asking his neighbour to run her shower for one minute.",
+        "Besnik tested his hunch by asking his neighbor to turn on her shower for one minute."
+      ],
+      "hintSq": "Përdor 'tested his hunch by asking his neighbor to run her shower for one minute'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Mënyra se si kryhet testi shprehet me 'by + verb-ing' ('by asking his neighbor to run her shower')."
+    },
+    {
+      "id": "b1-u05-l03c-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Të nesërmen në mëngjes, Besniku fotografoi të dy matësit dhe i dërgoi email pronarit me gjetjet e tij.",
+      "acceptedEn": [
+        "The next morning, Besnik photographed both meters and emailed the landlord with his findings.",
+        "The next morning Besnik photographed both meters and emailed the landlord with his findings.",
+        "The next morning, Besnik took photos of both meters and emailed the landlord with his findings."
+      ],
+      "hintSq": "Përdor 'The next morning, Besnik photographed both meters and emailed the landlord with his findings.'",
+      "errorTags": [],
+      "explanationSq": "Paragrafi 4: 'The next morning, Besnik photographed both meters and emailed the landlord with his findings.'"
+    }
+  ]
+}

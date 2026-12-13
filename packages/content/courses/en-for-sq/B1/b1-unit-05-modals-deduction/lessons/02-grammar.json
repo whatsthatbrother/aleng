@@ -1,61 +1,73 @@
 {
   "id": "b1-u05-l02-grammar",
   "unitId": "b1-u05-modals-deduction",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
-  "titleSq": "Supozimet: must be / might be / can't be",
-  "estMinutes": 5,
-  "xp": 15,
+  "titleSq": "Supozimet e së tashmes: must / might / could / can't + V1",
+  "estMinutes": 7,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
-      "titleSq": "Supozimet e së tashmes: must / might / can't + V1",
-      "en": "95% PO: must be • 50%: might / could be • 95% JO: can't be (KURRË mustn't be!)",
-      "noteSq": "E kundërta e 'must be' për supozim logjik është GJITHMONË 'can't be'. 'Mustn't' do të thotë vetëm ndalim ('ndalohet')."
+      "titleSq": "Supozimet për të tashmen: must / might / could / can't + folje bazë",
+      "en": "~95% PO: must + V1 (or must be + -ing)  •  ~50%: might / may / could + V1  •  ~95% JO: can't + V1 (KURRË mustn't!)",
+      "noteSq": "Kur nxjerr një përfundim logjik nga provat e momentit: përdor 'must' kur je gati plotësisht i sigurt që PO, 'might / may / could' kur je i pasigurt (~50%), dhe GJITHMONË 'can't' kur je i sigurt që JO. Pas të gjitha modaleve vjen folja bazë pa 'to' dhe pa '-s'."
     },
     {
       "kind": "table",
-      "titleSq": "Shkalla e sigurisë kur supozon",
+      "titleSq": "Shkalla e sigurisë në kohën e tashme (Simple & Continuous)",
       "headers": [
-        "Modali",
+        "Struktura",
         "Siguria",
-        "Shembull",
+        "Shembull B1",
         "Shqip"
       ],
       "rows": [
         [
-          "must + be / verb",
-          "~95% e sigurt që PO",
-          "She has dark circles—she must be tired.",
-          "Duhet të jetë e lodhur."
+          "must + be / V1",
+          "~95% PO",
+          "The warning light is red—it must be the modem.",
+          "Duhet të jetë modemi."
         ],
         [
-          "might / may / could",
-          "~50% ndoshta po",
-          "He might be stuck in traffic.",
-          "Ndoshta ka ngecur në trafik."
+          "must be + verb-ing",
+          "~95% PO (tani)",
+          "All lights are on—they must be testing the server.",
+          "Sigurisht po testojnë serverin."
         ],
         [
-          "can't + be / verb",
-          "~95% e sigurt që JO",
-          "That can't be Besa—she's in Berlin!",
-          "S'ka mundësi të jetë Besa!"
+          "might / may / could + V1",
+          "~50% mundësi",
+          "The wiring behind the shelf could be loose.",
+          "Kabllimi pas raftit mund të jetë i liruar."
+        ],
+        [
+          "might not / may not + V1",
+          "~50% ndoshta JO",
+          "He might not know about the network outage.",
+          "Ndoshta ai nuk e di për ndërprerjen."
+        ],
+        [
+          "can't + be / V1",
+          "~95% JO (e pamundur)",
+          "It can't be the main server—floor two is online!",
+          "Nuk ka mundësi të jetë serveri kryesor!"
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Deduksioni i së tashmes në situata reale",
       "items": [
         {
-          "en": "He just ate a huge lunch, so he can't be hungry already.",
-          "sq": "Ai sapo hëngri një drekë të madhe, kështu që s'ka mundësi të jetë i uritur kaq shpejt.",
+          "en": "He just ate a massive lunch, so he can't be hungry already.",
+          "sq": "Ai sapo hëngri një drekë të madhe, kështu që nuk ka mundësi të jetë i uritur kaq shpejt.",
           "tokens": [
             "He",
             "just",
             "ate",
             "a",
-            "huge",
+            "massive",
             "lunch",
             "so",
             "he",
@@ -66,48 +78,132 @@
           ]
         },
         {
-          "en": "The lights are on inside—someone must be working late.",
-          "sq": "Dritat janë ndezur brenda — dikush duhet të jetë duke punuar vonë.",
+          "en": "The office lights are glowing—someone must be working late tonight.",
+          "sq": "Dritat e zyrës po ndriçojnë — dikush duhet të jetë duke punuar vonë sonte.",
           "tokens": [
             "The",
+            "office",
             "lights",
             "are",
-            "on",
-            "inside",
+            "glowing",
             "someone",
             "must",
             "be",
             "working",
-            "late"
+            "late",
+            "tonight"
+          ]
+        },
+        {
+          "en": "Nora isn't answering her desk phone; she might be checking the corridor cabinet.",
+          "sq": "Nora nuk po i përgjigjet telefonit të zyrës; mund të jetë duke kontrolluar dollapin e korridorit.",
+          "tokens": [
+            "Nora",
+            "isn't",
+            "answering",
+            "her",
+            "desk",
+            "phone",
+            "she",
+            "might",
+            "be",
+            "checking",
+            "the",
+            "corridor",
+            "cabinet"
+          ]
+        },
+        {
+          "en": "That suitcase can't belong to Arben because his has a bright yellow strap.",
+          "sq": "Ajo valixhe nuk mund t'i përkasë Arbenit sepse e tija ka një rrip të verdhë të ndezur.",
+          "tokens": [
+            "That",
+            "suitcase",
+            "can't",
+            "belong",
+            "to",
+            "Arben",
+            "because",
+            "his",
+            "has",
+            "a",
+            "bright",
+            "yellow",
+            "strap"
+          ]
+        },
+        {
+          "en": "This €480 bill must contain an error—nobody was home for ten days.",
+          "sq": "Kjo faturë prej 480 eurosh sigurisht përmban një gabim — askush nuk ishte në shtëpi për dhjetë ditë.",
+          "tokens": [
+            "This",
+            "€480",
+            "bill",
+            "must",
+            "contain",
+            "an",
+            "error",
+            "nobody",
+            "was",
+            "home",
+            "for",
+            "ten",
+            "days"
           ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "That mustn't be true! / He must to be at the office.",
-      "right": "That can't be true! / He must be at the office.",
-      "whySq": "Për pamundësi logjike thuhet 'can't be' (jo 'mustn't'), dhe pas 'must' nuk vihet kurrë 'to'."
+      "titleSq": "Dy kurthet kryesore të shqipfolësve me modalet e supozimit",
+      "wrong": "That mustn't be the server! / The modem must to be faulty.",
+      "right": "That can't be the server! / The modem must be faulty.",
+      "whySq": "1) Në shqip themi 's'duhet të jetë', por në anglisht 'mustn't' do të thotë VETËM ndalim ('ndalohet'). E kundërta e 'must be' për logjikë është GJITHMONË 'can't be'. 2) Pas modaleve (must, might, could, can't) nuk vihet kurrë 'to' dhe as '-s'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Të gjithë kolegët në katin e dytë kanë internet normal. Si e përjashton serverin kryesor?",
+      "options": [
+        "It mustn't be the main server.",
+        "It can't be the main server.",
+        "It doesn't must be the main server.",
+        "It must to not be the main server."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pamundësia logjike shprehet me 'can't be' (kurrë 'mustn't be')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Dëgjon muzikë dhe zëra nga salla e takimeve tani. Cila fjali shpreh supozim për një veprim në vazhdim?",
+      "options": [
+        "They must rehearsing for the demo.",
+        "They must to rehearse for the demo.",
+        "They must be rehearsing for the demo.",
+        "They can't rehearsed for the demo."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për një veprim që po ndodh pikërisht tani, struktura është 'must be + verb-ing' ('must be rehearsing')."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-modals-deduction",
     "slug": "b1-modals-deduction",
-    "titleSq": "Supozimi logjik: 'must', 'might/could' dhe 'can't' (jo 'mustn't'!)",
-    "explanationSq": "Kur supozon tani nga provat që sheh: 1) 'must + folje' kur je ~95% i sigurt që PO ('She worked 12 hours; she must be exhausted'); 2) 'might / may / could + folje' kur je ~50% ('He isn't answering; he might be driving'); 3) 'can't + folje' kur je 95% i sigurt që JO ('He just ate dinner—he can't be hungry!').",
-    "albanianContrastSq": "Në shqip themi 'Ai s'duhet të jetë në shtëpi' (në kuptimin 's'ka mundësi'), prandaj shqipfolësit thonë gabimisht 'He mustn't be at home'. Gabim i madh! 'Mustn't' do të thotë vetëm NDALOHET! Për supozim mohues përdoret VETËM 'can't be' ('He can't be at home').",
+    "titleSq": "Supozimi logjik në të tashmen: 'must', 'might/could' dhe 'can't' (kurrë 'mustn't'!)",
+    "explanationSq": "Kur bën deduksion logjik nga provat e së tashmes: 1) 'must + folje bazë' (ose 'must be + -ing') kur je ~95% i sigurt që PO ('The dial is spinning—there must be a leak'); 2) 'might / may / could + folje bazë' kur je ~50% ('The router could be overheating'); 3) 'can't + folje bazë' kur je ~95% i sigurt që JO ('Floor two is online—it can't be the main server').",
+    "albanianContrastSq": "Në shqip themi 'Nuk duhet të jetë ai' me kuptimin 's'ka mundësi të jetë ai', prandaj shqipfolësit e përkthejnë gabimisht 'He mustn't be...'. Kujdes! 'Mustn't' përdoret vetëm për ndalim/rregull ('You mustn't unplug that cable'). Për supozim mohues logjik përdoret VETËM 'can't' ('It can't be true'). Po ashtu, pas modaleve vjen gjithmonë folja bazë pa 'to'.",
     "commonErrors": [
       {
         "wrong": "That mustn't be Besa—she is in Berlin today!",
         "right": "That can't be Besa—she is in Berlin today!",
-        "noteSq": "E kundërta e 'must be' për supozim është 'can't be', kurrë 'mustn't be'.",
-        "errorTag": "ALB_FALSE_FRIEND"
+        "noteSq": "E kundërta e 'must be' për deduksion është 'can't be', kurrë 'mustn't be'.",
+        "errorTag": "ALB_DOUBLE_NEGATION"
       },
       {
-        "wrong": "He must to be at the office.",
-        "right": "He must be at the office.",
-        "noteSq": "Pas 'must' vjen direkt 'be', pa 'to'.",
+        "wrong": "He must to be at the office right now.",
+        "right": "He must be at the office right now.",
+        "noteSq": "Pas modalit 'must' vjen direkt folja bazë 'be', pa 'to'.",
         "errorTag": "ALB_WORD_ORDER"
       }
     ],
@@ -117,134 +213,198 @@
     {
       "id": "b1-u05-l2-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Mikja jote është në Itali sot, por dikush ngjan me të në rrugë. Çfarë thua?",
+      "promptSq": "Mikja jote Besa ndodhet sot në Berlin, por dikush në rrugë në Tiranë ngjan fiks me të. Cila fjali shpreh pamundësi logjike?",
       "options": [
-        "That mustn't be Anna!",
-        "That can't be Anna!",
-        "That doesn't must be Anna!",
-        "I'm didn't use to like green tea."
+        "That mustn't be Besa!",
+        "That isn't must be Besa at all right now!",
+        "That can't be Besa—she's in Berlin!",
+        "That shouldn't be Besa in Tirana."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [],
-      "explanationSq": "Supozimi i pamundur shprehet me 'can't be'."
+      "explanationSq": "Kur diçka është logjikisht e pamundur, përdorim 'can't be' (kurrë 'mustn't be', që shpreh ndalim)."
     },
     {
       "id": "b1-u05-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso supozimin me siguri pozitive (dritat janë ndezur, makina aty):",
-      "sentenceWithBlank": "They ___ be home because all the lights are on.",
+      "promptSq": "Plotëso modalin e sigurisë pozitive (~95%) duke u bazuar në provën (një fjalë):",
+      "sentenceWithBlank": "All the office lights are on and laptops are running—the engineers ___ be inside.",
       "accepted": [
         "must"
       ],
-      "options": [
-        "must",
-        "can't",
-        "shouldn't",
-        "didn't"
-      ],
       "errorTags": [],
-      "explanationSq": "Kur provat tregojnë siguri pozitive -> 'must be'."
+      "explanationSq": "Provat e qarta (dritat ndezur, laptopët aktivë) çojnë në deduksion të fortë pozitiv: 'must be inside'."
     },
     {
       "id": "b1-u05-l2-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Mund të bjerë shi më vonë ('might').",
+      "promptSq": "Ndërto supozimin (~50%): \"Lidhja mund të bjerë sërish gjatë prezantimit.\"",
       "tokens": [
-        "It",
+        "during",
+        "The",
+        "drop",
+        "connection",
         "might",
-        "rain",
-        "later",
-        "this",
-        "evening",
+        "again",
+        "the",
+        "presentation",
         "to",
-        "is",
-        "are"
+        "drops",
+        "mustn't"
       ],
       "acceptedEn": [
-        "It might rain later this evening."
+        "The connection might drop again during the presentation."
       ],
       "errorTags": [
-        "ALB_SUBJECT_DROP",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Might' tregon mundësi 50%."
+      "explanationSq": "'Might + folje bazë' ('might drop', pa 'to' dhe pa '-s') shpreh mundësi rreth 50%."
     },
     {
       "id": "b1-u05-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Rendit fjalët për të shprehur një deduksion për një veprim që mund të jetë duke ndodhur tani:",
       "tokens": [
-        "She",
-        "could",
         "be",
+        "She",
         "stuck",
-        "in",
-        "traffic"
+        "could",
+        "airport",
+        "at",
+        "security"
       ],
       "acceptedEn": [
-        "She could be stuck in traffic."
+        "She could be stuck at airport security."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Could be stuck in traffic' = mund të ketë ngecur në trafik."
+      "explanationSq": "'Could be stuck at airport security' = mund të ketë ngecur te kontrolli i sigurisë në aeroport."
     },
     {
       "id": "b1-u05-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Nuk mund të jetë e vërtetë!",
+      "promptSq": "Përkthe duke shmangur kurthin 'mustn't': Nuk mund të jetë faji i serverit kryesor!",
       "acceptedEn": [
-        "It can't be true!",
-        "That can't be true!",
-        "It cannot be true!"
+        "It can't be the main server's fault!",
+        "It cannot be the main server's fault!",
+        "That can't be the main server's fault!",
+        "It can't be the fault of the main server!",
+        "That can't be the fault of the main server!"
       ],
-      "hintSq": "Përdor 'can't be true'.",
+      "hintSq": "Përdor 'It can't be the main server's fault!' (kurrë 'mustn't be').",
       "errorTags": [],
-      "explanationSq": "Kurrë mos përdor 'mustn't be' në këtë rast."
+      "explanationSq": "Pamundësia logjike kërkon gjithmonë 'can't be' (ose 'cannot be'), kurrë 'mustn't be'."
     },
     {
       "id": "b1-u05-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali zbaton 100% saktë strukturën e modaleve të supozimit (pa 'to' dhe pa '-s')?",
       "options": [
-        "He must to be at the office.",
-        "He musts be at the office.",
-        "He must be at the office.",
-        "He must being at the office."
+        "He musts be in a meeting.",
+        "He must to be waiting for the IT engineer right now.",
+        "He might being stuck on the highway.",
+        "He must be working late at the office."
       ],
-      "correctIndex": 2,
-      "explanationSq": "Pas 'must' vjen direkt 'be', pa 'to'. Forma e saktë: \"He must be at the office.\".",
+      "correctIndex": 3,
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Pas 'must' vjen direkt 'be + -ing' ('must be working'), pa 'to' dhe pa '-s'."
     },
     {
       "id": "b1-u05-l02-grammar-ex07",
       "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Dritat janë ndezur brenda — dikush duhet të jetë duke punuar vonë.\"",
+      "promptSq": "Ndërto deduksionin: \"Dritat janë ndezur brenda, kështu që dikush duhet të jetë duke punuar vonë.\"",
       "tokens": [
-        "The",
-        "lights",
         "are",
+        "The",
         "on",
+        "lights",
         "inside",
-        "someone",
+        "so",
         "must",
-        "be",
+        "someone",
         "working",
+        "be",
         "late",
         "to",
         "is",
-        "a"
+        "works"
       ],
       "acceptedEn": [
-        "The lights are on inside someone must be working late",
-        "The lights are on inside someone must be working late."
+        "The lights are on inside, so someone must be working late.",
+        "The lights are on inside so someone must be working late."
       ],
-      "explanationSq": "Fjalia e saktë është: \"The lights are on inside—someone must be working late.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Për një veprim në zhvillim e sipër tani përdoret 'must be + verb-ing' ('someone must be working late')."
+    },
+    {
+      "id": "b1-u05-l02-grammar-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh sa i sigurt është folësi:",
+      "audioTextEn": "The corridor router isn't responding, so it might not be receiving power.",
+      "options": [
+        "Është 100% i sigurt që ruteri po merr rrymë normalisht.",
+        "Po e ndalon dikë të prekë ruterin e korridorit.",
+        "Është rreth 50% i pasigurt — ndoshta ruteri nuk po merr rrymë.",
+        "Është plotësisht i bindur që ruteri u vodh dje në mbrëmje."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Might not be receiving power' shpreh një mundësi negative ~50% ('ndoshta nuk po merr rrymë')."
+    },
+    {
+      "id": "b1-u05-l02-grammar-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me modalin mohues të pamundësisë logjike (një fjalë, formë e shkurtuar ose e plotë):",
+      "sentenceWithBlank": "This invoice is €480 for an empty flat—those numbers ___ be accurate!",
+      "accepted": [
+        "can't",
+        "cannot"
+      ],
+      "errorTags": [],
+      "explanationSq": "Kur fakti bie ndesh plotësisht me logjikën, përdoret 'can't / cannot be accurate'."
+    },
+    {
+      "id": "b1-u05-l02-grammar-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën Continuous pas modalit 'must' (dy fjalë, folja 'wait'):",
+      "sentenceWithBlank": "Her taxi is already outside the lobby, so she ___ for us downstairs.",
+      "accepted": [
+        "must be waiting"
+      ],
+      "errorTags": [],
+      "explanationSq": "Për një veprim në vazhdim në çastin e tanishëm përdoret 'must be waiting' (jo 'must waiting')."
+    },
+    {
+      "id": "b1-u05-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj fjalinë duke përdorur një modal deduksioni ('must'): \"I'm sure the modem is faulty.\"",
+      "acceptedEn": [
+        "The modem must be faulty.",
+        "That modem must be faulty."
+      ],
+      "hintSq": "Zëvendëso 'I'm sure ... is' me 'must be'.",
+      "errorTags": [],
+      "explanationSq": "'I'm sure X is Y' rishkruhet në nivelin B1 me deduksion të drejtpërdrejtë: 'The modem must be faulty.'"
+    },
+    {
+      "id": "b1-u05-l02-grammar-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Korrigjo dy gabimet në këtë fjali: \"That mustn't be the main server, and the gateway must to be faulty.\"",
+      "acceptedEn": [
+        "That can't be the main server, and the gateway must be faulty.",
+        "That cannot be the main server, and the gateway must be faulty.",
+        "That can't be the main server and the gateway must be faulty."
+      ],
+      "hintSq": "Ndrysho 'mustn't be' -> 'can't be' dhe hiq 'to' pas 'must'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pamundësia logjike kërkon 'can't be' (jo 'mustn't be'), dhe pas 'must' vjen direkt 'be' (pa 'to')."
     }
   ]
 }

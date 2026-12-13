@@ -1,0 +1,233 @@
+{
+  "id": "b1-u06-phrasal-verbs-daily-l03d-speaking",
+  "unitId": "b1-u06-phrasal-verbs-daily",
+  "order": 8,
+  "type": "speaking",
+  "titleSq": "Të folur: Riorganizimi i sprintit me drejtuesin teknik",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-speak-07-reorganizing-sprint",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për skenarin: Riorganizimi i sprintit me Lukasin",
+      "en": "We fell behind on...  •  Let's put them off until...  •  I looked into it  •  figure it out  •  came up with a fix  •  wrap it up & hand it in",
+      "noteSq": "Ke mbetur pas me biletat e pagesës sepse serveri i testimit u prish dje ('broke down'). Përdor foljet frazore saktë me përemrat në mes ('put them off', 'figure it out', 'take them over', 'wrap it up', 'hand it in') për të rënë dakord me drejtuesin teknik Lukas."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model i bisedës me Lukasin (Tech Team Lead)",
+      "items": [
+        {
+          "en": "Lukas: \"It looks like we fell behind on the checkout tickets. What happened yesterday?\"  →  Ti: \"We fell behind because the test server broke down, so I spent three hours dealing with it.\"",
+          "sq": "Çfarë ndodhi dje me biletat e pagesës? (Objektivi: 'fell behind', 'broke down', 'dealing with it')"
+        },
+        {
+          "en": "Lukas: \"Looking at the two low-priority animation tickets, should we keep them in this sprint?\"  →  Ti: \"If you agree, let's put them off until next week so we can focus on the main payment bug.\"",
+          "sq": "T'i mbajmë biletat me prioritet të ulët? (Objektivi: 'put them off' me përemrin në mes)"
+        },
+        {
+          "en": "Lukas: \"Have you had a chance to look into that coupon discount glitch yet?\"  →  Ti: \"Yes, I looked into it this morning and I'm close to figuring it out—I already came up with a clean fix.\"",
+          "sq": "A e hetove gabimin e kuponit? (Objektivi: 'looked into it', 'figuring it out', 'came up with')"
+        },
+        {
+          "en": "Lukas: \"When can we wrap up this release and hand in the final build to QA?\"  →  Ti: \"With Sara's help, we'll wrap it up by Thursday afternoon and hand it in to QA before four.\"",
+          "sq": "Kur mund ta mbyllim versionin e ri? (Objektivi: 'wrap it up' + 'hand it in')"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në skenarin «Riorganizimi i sprintit me drejtuesin teknik», Lukasi pyet për dy biletat me prioritet të ulët. Cila përgjigje përdor saktë foljen frazore dhe përemrin?",
+      "options": [
+        "Let's put off them until next week so we focus on the payment bug.",
+        "Let's put them off until next week and focus on the main bug.",
+        "Let's put them out until next week.",
+        "Let's call them off until next week so we can fix it later."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Put off' = shtyj për më vonë, dhe përemri 'them' shkon në mes: \"Let's put them off until next week...\"."
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Lukasi pyet nëse Sara mund t'i marrë përsipër testet e automatizuara. Cila replikë është plotësisht e saktë?",
+      "options": [
+        "Yes, Sara can take over them while I catch up on the remaining checks.",
+        "Yes, Sara can take them out right now.",
+        "Yes, if Sara takes them up, I will fall behind before the code freeze.",
+        "If Sara can take them over for two hours, I can easily catch up."
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Take over' është e ndashme ('take them over') dhe 'catch up' = arrij ritmin."
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Lukasit nga skenari i sprintit dhe zgjidh përgjigjen më të përshtatshme:",
+      "audioTextEn": "Have you had a chance to look into that coupon discount glitch yet?",
+      "options": [
+        "No, I packed up the kitchen boxes and dropped off the spare keys.",
+        "Yes, I looked into it this morning and already came up with a clean fix.",
+        "We decided to call off the entire checkout page permanently.",
+        "I signed out of the test server because it was too quiet yesterday."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja model për 'look into that coupon discount glitch' është: \"Yes, I looked into it first thing this morning... I already came up with a clean fix\"."
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pjesëzën që shpjegon pse mbete prapa me biletat e pagesës ('serveri u prish'):",
+      "sentenceWithBlank": "We fell behind on the checkout tickets because the test server broke ___.",
+      "accepted": [
+        "down"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Në turnin 1: \"the test server broke down, so I spent three hours dealing with it\"."
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me përemrin 'it' dhe pjesëzën pas 'figuring' në përgjigjen për Lukasin:",
+      "sentenceWithBlank": "I looked into the coupon glitch this morning and I'm very close to figuring ___.",
+      "accepted": [
+        "it out"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Figure out' është e ndashme: \"I'm very close to figuring it out.\""
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pjesëzën pas 'hand it' në premtimin final për Lukasin (dorëzojmë versionin te QA):",
+      "sentenceWithBlank": "With Sara's help, we'll wrap it up by Thursday afternoon and hand it ___ to QA before four.",
+      "accepted": [
+        "in"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Hand it in to QA' = t'ia dorëzojmë ekipit të QA-së."
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex07",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe replikën e parë për Lukasin: \"Kemi mbetur pas me biletat e pagesës.\" (përdor 'fell behind on')",
+      "acceptedEn": [
+        "We fell behind on the checkout tickets.",
+        "We have fallen behind on the checkout tickets.",
+        "We've fallen behind on the checkout tickets."
+      ],
+      "hintSq": "Përdor 'We fell behind on the checkout tickets.'",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Fraza kyçe e skenarit: \"We fell behind on the checkout tickets.\""
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Zëvendëso 'this release' me 'it' në përgjigjen për Lukasin: We'll wrap up this release by Friday.",
+      "acceptedEn": [
+        "We'll wrap it up by Friday.",
+        "We will wrap it up by Friday.",
+        "We'll wrap it up by Friday"
+      ],
+      "hintSq": "Fute 'it' mes 'wrap' dhe 'up'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Fraza kyçe e skenarit: \"We'll wrap it up by Friday.\""
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: \"Tashmë kam gjetur një rregullim të shpejtë.\" (përdor 'came up with')",
+      "acceptedEn": [
+        "I already came up with a quick fix.",
+        "I have already come up with a quick fix.",
+        "I've already come up with a quick fix."
+      ],
+      "hintSq": "Përdor 'came up with a quick fix'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Nga frazat kyçe të skenarit: \"I came up with a quick fix...\"."
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Zëvendëso 'the coupon glitch' me 'it': Yes, I looked into the coupon glitch this morning.",
+      "acceptedEn": [
+        "Yes, I looked into it this morning.",
+        "Yes, I looked into it this morning"
+      ],
+      "hintSq": "'Look into' është e pandashme — mos e ndaj!",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Look into' është e pandashme: \"Yes, I looked into it this morning.\""
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen për Lukasin: \"A mund t'i shtyjmë ato deri javën tjetër?\"",
+      "tokens": [
+        "Can",
+        "we",
+        "put",
+        "them",
+        "off",
+        "until",
+        "next",
+        "week",
+        "out",
+        "down",
+        "over"
+      ],
+      "acceptedEn": [
+        "Can we put them off until next week?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përemri 'them' qëndron në mes: \"Can we put them off until next week?\"."
+    },
+    {
+      "id": "b1-u06-phrasal-verbs-daily-l03d-speaking-ex12",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë nga biseda me Lukasin (\"Kalova tri orë duke u marrë me të.\"):",
+      "tokens": [
+        "hours",
+        "I",
+        "with",
+        "spent",
+        "dealing",
+        "three",
+        "it"
+      ],
+      "acceptedEn": [
+        "I spent three hours dealing with it."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Dealing with it' (e pandashme!): \"I spent three hours dealing with it.\""
+    }
+  ]
+}

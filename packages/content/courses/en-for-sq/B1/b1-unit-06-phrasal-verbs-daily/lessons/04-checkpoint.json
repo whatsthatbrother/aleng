@@ -1,51 +1,45 @@
 {
   "id": "b1-u06-l04-checkpoint",
   "unitId": "b1-u06-phrasal-verbs-daily",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Foljet frazore të përditshme (Phrasal Verbs)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 7,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u06-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë ku përemri 'it' është vendosur në pozicionin e duhur:",
       "options": [
+        "The TV is too loud—please turn down it and switch off it soon.",
         "The TV is loud, turn down it.",
-        "The TV is loud, turn off it.",
-        "The TV is loud, turn it down.",
-        "The TV are loud, turn it down."
+        "The TV is loud, turn off it before you wind down.",
+        "The TV is loud, so please turn it down."
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Përemri 'it' futet gjithmonë në mes: 'turn it down'."
+      "explanationSq": "Te foljet e ndashme përemri 'it' futet gjithmonë në mes: 'turn it down'."
     },
     {
       "id": "b1-u06-l4-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalinë:",
+      "promptSq": "Shkruaj parafjalën e tretë pas 'ran out' (mbetëm pa letër printeri):",
       "sentenceWithBlank": "We ran out ___ printer paper this morning.",
       "accepted": [
         "of"
       ],
-      "options": [
-        "of",
-        "from",
-        "in",
-        "by"
-      ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Run out of' + sendi."
+      "explanationSq": "Folja treshë është 'run out of + noun' (mbetem pa diçka)."
     },
     {
       "id": "b1-u06-l4-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Ajo kujdeset për motrën e vogël.",
+      "promptSq": "Ndërto fjalinë: \"Ajo kujdeset për motrën e saj të vogël.\"",
       "tokens": [
         "She",
         "looks",
@@ -53,9 +47,9 @@
         "her",
         "little",
         "sister",
-        "to",
-        "is",
-        "are"
+        "for",
+        "up",
+        "into"
       ],
       "acceptedEn": [
         "She looks after her little sister."
@@ -63,31 +57,31 @@
       "errorTags": [
         "ALB_3RD_PERSON_S"
       ],
-      "explanationSq": "Veta e tretë njëjës: 'looks after'."
+      "explanationSq": "Veta e tretë njëjës + folja e pandashme: 'She looks after her little sister.'."
     },
     {
       "id": "b1-u06-l4-ex4",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Do t'ia gjejmë zgjidhjen (përdor 'figure').",
+      "promptSq": "Përkthe: Do t'ia gjejmë zgjidhjen. (përdor 'figure it out')",
       "acceptedEn": [
         "We will figure it out.",
         "We'll figure it out."
       ],
-      "hintSq": "Përdor 'figure it out'.",
+      "hintSq": "Vendos 'it' mes 'figure' dhe 'out'.",
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'It' shkon në mes të 'figure' dhe 'out'."
+      "explanationSq": "'It' shkon në mes të 'figure' dhe 'out': \"We'll figure it out.\""
     },
     {
       "id": "b1-u06-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
       "audioTextEn": "He turned down the offer because he wanted to work from home.",
       "options": [
-        "Ai e pranoi ofertën menjëherë.",
-        "Ai mbeti pa bateri gjatë telefonatës.",
-        "negocioj / bisedoj për kushte",
+        "Ai e pranoi ofertën menjëherë dhe u vendos pranë zyrës.",
+        "Ai mbeti pa kohë para se të firmoste kontratën e punës.",
+        "Ai e shtyu intervistën e punës deri javën tjetër.",
         "Ai e refuzoi ofertën sepse donte të punonte nga shtëpia."
       ],
       "correctIndex": 3,
@@ -97,14 +91,14 @@
     {
       "id": "b1-u06-l4-ex6",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë (\"Kurrë mos hiq dorë nga ëndrrat e tua.\"):",
       "tokens": [
-        "Never",
+        "dreams",
         "give",
-        "up",
-        "on",
+        "Never",
         "your",
-        "dreams"
+        "up",
+        "on"
       ],
       "acceptedEn": [
         "Never give up on your dreams."
@@ -112,21 +106,95 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Mbyllje e shkëlqyer e njësisë së parë gjysmë të B1!"
+      "explanationSq": "'Give up on something' = heq dorë nga diçka."
     },
     {
       "id": "b1-u06-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"turn down\"?",
+      "promptSq": "Cila fjali përdor saktë një folje treshë ('put up with' / 'come up with' / 'cut down on') me përemrin 'it'?",
       "options": [
-        "çdo ditë",
-        "në kohë",
-        "në mëngjes",
-        "ul zërin / refuzoj (një ofertë)"
+        "We had to put up with it all week.",
+        "We had to put it up with all week long.",
+        "She came up it with during our morning sprint meeting.",
+        "They couldn't cut it down on easily."
       ],
-      "correctIndex": 3,
-      "explanationSq": "\"turn down\" do të thotë \"ul zërin / refuzoj (një ofertë)\". Shembull: \"He turned down the job offer because the commute was too long.\"",
-      "errorTags": []
+      "correctIndex": 0,
+      "explanationSq": "Foljet treshë nuk ndahen kurrë: përemri 'it' vjen në fund ('put up with it').",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "b1-u06-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila dyshe shprehjesh është plotësisht e saktë në anglishten B1?",
+      "options": [
+        "look the kids after  •  deal it with",
+        "look after them  •  straighten it out",
+        "count her on  •  drop off the keys",
+        "pick up them  •  look into the issue"
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Look after' është e pandashme ('look after them'), kurse 'straighten out' është e ndashme ('straighten it out')."
+    },
+    {
+      "id": "b1-u06-l04-checkpoint-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo përditësimin e punës dhe zgjidh çfarë vendosi të bënte folësi:",
+      "audioTextEn": "I decided to cut back on overtime and switch off my laptop at six so I wouldn't burn out.",
+      "options": [
+        "Të pakësonte orët shtesë dhe ta fikte laptopin në orën gjashtë që të mos rraskapitej.",
+        "Të punonte edhe në fundjavë për t'i kapur të gjitha biletat e sprintit.",
+        "Të dilte nga projekti i dizajnit sepse kolegët nuk e ndihmonin me testet.",
+        "Ta shtynte dorëzimin e versionit final derisa të kthehej qiradhënësi."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Cut back on overtime' = pakësoj orët shtesë; 'switch off' = fik; 'burn out' = rraskapitem."
+    },
+    {
+      "id": "b1-u06-l04-checkpoint-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me përemrin 'them' dhe pjesëzën e duhur pas 'drop' (t'i dorëzoj çelësat):",
+      "sentenceWithBlank": "Don't forget the old flat keys—you need to drop ___ at the agency before five.",
+      "accepted": [
+        "them off"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Drop off' është e ndashme: me përemër bëhet 'drop them off' (kurrë 'drop off them')."
+    },
+    {
+      "id": "b1-u06-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Zëvendëso emrin me përemrin 'it': The technician came early to hook up the washing machine.",
+      "acceptedEn": [
+        "The technician came early to hook it up.",
+        "The technician came early to hook it up"
+      ],
+      "hintSq": "Vendos 'it' mes 'hook' dhe 'up'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Hook up' është e ndashme: \"The technician came early to hook it up.\""
+    },
+    {
+      "id": "b1-u06-l04-checkpoint-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: A mund të gjejmë një zgjidhje më të mirë para së premtes? (përdor 'come up with')",
+      "acceptedEn": [
+        "Can we come up with a better solution before Friday?",
+        "Could we come up with a better solution before Friday?"
+      ],
+      "hintSq": "Përdor 'Can we come up with a better solution before Friday?'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Come up with + noun' = gjej / shpik një ide apo zgjidhje."
     }
   ]
 }

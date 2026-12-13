@@ -1,0 +1,310 @@
+{
+  "id": "b1-u07-passive-voice-l03b-dialog",
+  "unitId": "b1-u07-passive-voice",
+  "order": 6,
+  "type": "listening",
+  "titleSq": "Dialog në kontekst: Telefonatë te logjistika për pakon e dëmtuar",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-dial-08-damaged-shipment-call",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Forma pësore në një telefonatë reale logjistike (Arben & Elena)",
+      "en": "was delivered / was crushed / wasn't labeled (e shkuar)  |  has been approved (rezultat)  |  is being inspected (tani)  |  will be shipped / collected (e ardhme)",
+      "noteSq": "Në dialogun «Telefonatë te shërbimi i logjistikës për një pako të dëmtuar», Arbeni dhe Elena përdorin pesë kohë të formës pësore për të ndjekur rrugëtimin e dërgesës #7420 nga magazina e Durrësit deri te zëvendësimi falas."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replika kyçe nga dialogu për t'i dëgjuar e zotëruar",
+      "items": [
+        {
+          "en": "The outer box was crushed in transit, and the ceramic coffee grinder inside was cracked.",
+          "sq": "Kutia e jashtme u shtyp gjatë transportit dhe mulliri qeramik i kafesë brenda u ça.",
+          "tokens": [
+            "The",
+            "outer",
+            "box",
+            "was",
+            "crushed",
+            "in",
+            "transit",
+            "and",
+            "the",
+            "ceramic",
+            "coffee",
+            "grinder",
+            "inside",
+            "was",
+            "cracked"
+          ]
+        },
+        {
+          "en": "Your order was packaged at our Durrës warehouse on Monday and sent by overnight freight on Tuesday morning.",
+          "sq": "Porosia juaj u paketua në magazinën tonë në Durrës të hënën dhe u nis me transport mallrash gjatë natës të martën në mëngjes.",
+          "tokens": [
+            "Your",
+            "order",
+            "was",
+            "packaged",
+            "at",
+            "our",
+            "Durrës",
+            "warehouse",
+            "on",
+            "Monday",
+            "and",
+            "sent",
+            "by",
+            "overnight",
+            "freight",
+            "on",
+            "Tuesday",
+            "morning"
+          ]
+        },
+        {
+          "en": "Since our packaging guidelines weren't followed by the warehouse team, your replacement claim has already been approved.",
+          "sq": "Meqenëse rregullat tona të paketimit nuk u zbatuan nga ekipi i magazinës, kërkesa juaj për zëvendësim është miratuar tashmë.",
+          "tokens": [
+            "Since",
+            "our",
+            "packaging",
+            "guidelines",
+            "weren't",
+            "followed",
+            "by",
+            "the",
+            "warehouse",
+            "team",
+            "your",
+            "replacement",
+            "claim",
+            "has",
+            "already",
+            "been",
+            "approved"
+          ]
+        },
+        {
+          "en": "A fresh unit is being inspected right now, and it will be double-boxed and shipped tomorrow morning free of charge.",
+          "sq": "Një njësi e re po inspektohet pikërisht tani dhe do të paketohet në kuti të dyfishtë e do të niset nesër në mëngjes pa pagesë.",
+          "tokens": [
+            "A",
+            "fresh",
+            "unit",
+            "is",
+            "being",
+            "inspected",
+            "right",
+            "now",
+            "and",
+            "it",
+            "will",
+            "be",
+            "double-boxed",
+            "and",
+            "shipped",
+            "tomorrow",
+            "morning",
+            "free",
+            "of",
+            "charge"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u07-l03b-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e Arbenit nga dialogu «Telefonatë te shërbimi i logjistikës për një pako të dëmtuar» dhe zgjidh faktin e saktë:",
+      "audioTextEn": "I'm calling about shipment number 7420, which was delivered to my office in Tirana an hour ago.",
+      "options": [
+        "Dërgesa 7420 u dorëzua në zyrën e Arbenit në Tiranë para një ore.",
+        "Dërgesa 7420 do të mbërrijë në Durrës nesër pasdite pas zhdoganimit.",
+        "Arbeni e anuloi dërgesën 7420 një orë para se korrieri të nisej.",
+        "Zyra në Tiranë nuk ka marrë asnjë pako nga kompania Adriatik këtë javë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Arbeni prezanton çështjen me Past Simple Passive: 'shipment number 7420, which was delivered to my office in Tirana an hour ago.'"
+    },
+    {
+      "id": "b1-u07-l03b-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Kur Elena pyet a ishte i vulosur shiriti mbrojtës, çfarë gjendjeje përshkruan Arbeni?",
+      "options": [
+        "Kutia u dërgua në adresë të gabuar.",
+        "Kutia kishte shkumë mbrojtëse të dyfishtë dhe etiketë 'fragile' të vendosur dy herë.",
+        "Shiriti ishte shqyer dhe pjesa e brishtë ishte mbështjellë vetëm me letër.",
+        "Mulliri i kafesë nuk ishte futur fare brenda kutisë në magazinë."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Arbeni thotë: 'the tape was torn on one corner, and the fragile component wasn't wrapped in foam—only thin paper was used.'"
+    },
+    {
+      "id": "b1-u07-l03b-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Elenës nga regjistri i magazinës së Durrësit (V3 e 'package'):",
+      "sentenceWithBlank": "Your order was ___ at our Durrës warehouse on Monday and sent by overnight freight on Tuesday morning.",
+      "accepted": [
+        "packaged"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në dialog Elena shpjegon: 'Your order was packaged at our Durrës warehouse on Monday...'"
+    },
+    {
+      "id": "b1-u07-l03b-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë konfirmon Elena pasi kontrollon shënimet e nisjes ('dispatch notes')?",
+      "options": [
+        "Nuk ishte regjistruar asnjë etiketë 'fragile' në shënimet e nisjes.",
+        "Kutia ishte nisur me vonesë.",
+        "Arbeni kishte refuzuar ta nënshkruante dokumentin e korrierit te recepsioni i zyrës.",
+        "Pakoja ishte mbajtur pesë ditë në zhdoganim."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Elena konfirmon: 'You're right—no fragile sticker is recorded in the dispatch notes.'"
+    },
+    {
+      "id": "b1-u07-l03b-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pyetjen e Elenës nga dialogu: \"A janë bërë tashmë foto të dëmtimit?\"",
+      "acceptedEn": [
+        "Have photos of the damage been taken already?",
+        "Have photos of the damage already been taken?",
+        "Have pictures of the damage been taken already?",
+        "Have pictures of the damage already been taken?"
+      ],
+      "hintSq": "Pyetje në Present Perfect Passive: 'Have photos of the damage been taken already?'",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Në dialog Elena pyet me Present Perfect Passive: 'Have photos of the damage been taken already?'"
+    },
+    {
+      "id": "b1-u07-l03b-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e Elenës nga dialogu: \"Kërkesa juaj për zëvendësim është miratuar tashmë.\"",
+      "tokens": [
+        "Your",
+        "replacement",
+        "claim",
+        "has",
+        "already",
+        "been",
+        "approved",
+        "was",
+        "approve",
+        "being"
+      ],
+      "acceptedEn": [
+        "Your replacement claim has already been approved."
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Present Perfect Passive me 'already': 'has already been approved'."
+    },
+    {
+      "id": "b1-u07-l03b-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo premtimin e Elenës për njësinë e re dhe zgjidh planin e saktë:",
+      "audioTextEn": "A fresh unit is being inspected right now, and it will be double-boxed and shipped tomorrow morning free of charge.",
+      "options": [
+        "Njësia e re do të inspektohet javën e ardhshme dhe Arbeni duhet të paguajë transportin.",
+        "Arbeni duhet ta blejë sërish mullirin e kafesë në dyqanin e Durrësit.",
+        "Kutia e dëmtuar do të riparohet me shirit dhe do të dërgohet pas pesë ditësh.",
+        "Njësia e re po inspektohet tani dhe do të niset e paketuar dyfish nesër në mëngjes falas."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Elena bashkon Present Continuous Passive ('is being inspected right now') me Future Passive ('will be double-boxed and shipped tomorrow morning free of charge')."
+    },
+    {
+      "id": "b1-u07-l03b-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me Present Continuous Passive të foljes 'inspect' në replikën e Elenës (tri fjalë: po inspektohet):",
+      "sentenceWithBlank": "A fresh unit ___ right now, and it will be double-boxed and shipped tomorrow morning.",
+      "accepted": [
+        "is being inspected"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Right now' tregon procesin në zhvillim tani: 'is being inspected'."
+    },
+    {
+      "id": "b1-u07-l03b-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të bëhet me kutinë e dëmtuar sipas përgjigjes së Elenës në fund të telefonatës?",
+      "options": [
+        "Arbeni duhet ta sjellë vetë.",
+        "Do të merret nga i njëjti korrier në recepsionin e tij.",
+        "Duhet dërguar me postë tjetër në Durrës me shpenzimet personale të klientit.",
+        "Mund ta hedhë menjëherë pasi t'i dërgohet kodi i gjurmimit."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Elena sqaron: 'The damaged box will be collected by the same courier at your reception desk.'"
+    },
+    {
+      "id": "b1-u07-l03b-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për të formuar rregullin e shkelur që përmend Elena në dialog:",
+      "tokens": [
+        "followed",
+        "packaging",
+        "weren't",
+        "the",
+        "our",
+        "warehouse",
+        "guidelines",
+        "team",
+        "by"
+      ],
+      "acceptedEn": [
+        "Our packaging guidelines weren't followed by the warehouse team."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Past Simple Passive mohore + 'by + vepruesi': 'Our packaging guidelines weren't followed by the warehouse team.'"
+    },
+    {
+      "id": "b1-u07-l03b-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në formën pësore (Passive) si në dialog: \"The same courier will collect the damaged box at your reception desk.\"",
+      "acceptedEn": [
+        "The damaged box will be collected by the same courier at your reception desk.",
+        "The damaged box will be collected at your reception desk by the same courier."
+      ],
+      "hintSq": "Fillo me 'The damaged box will be collected by...'",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Replika reale e Elenës në dialog: 'The damaged box will be collected by the same courier at your reception desk.'"
+    },
+    {
+      "id": "b1-u07-l03b-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pyetjen e Arbenit nga dialogu: \"Sa shpejt do të përpunohet zëvendësimi dhe a duhet kthyer mbrapsht pakoja e dëmtuar?\"",
+      "acceptedEn": [
+        "How soon will the replacement be processed, and should the damaged parcel be sent back?",
+        "How soon will the replacement be processed and should the damaged parcel be sent back?",
+        "How soon will the replacement be processed, and should the damaged parcel be returned?",
+        "How soon will the replacement be processed and should the damaged parcel be returned?"
+      ],
+      "hintSq": "Përdor 'will the replacement be processed' dhe 'should the damaged parcel be sent back?'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetje në Future Passive ('will ... be processed') + pyetje në Modal Passive ('should ... be sent back')."
+    }
+  ]
+}

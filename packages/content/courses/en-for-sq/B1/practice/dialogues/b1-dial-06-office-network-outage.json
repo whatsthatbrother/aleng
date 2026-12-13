@@ -1,0 +1,157 @@
+{
+  "id": "b1-dial-06-office-network-outage",
+  "cefr": "B1",
+  "titleEn": "Troubleshooting the Office Network Outage",
+  "titleSq": "Zgjidhja e ndërprerjes së rrjetit në zyrë",
+  "settingSq": "Dy kolegë në një zyrë softueri në Tiranë, Ardiani dhe Nora, përballen me një ndërprerje të papritur të internetit pak para prezantimit me klientin dhe përdorin modale supozimi (must be, can't be, might have) për të gjetur shkakun.",
+  "estMinutes": 5,
+  "xp": 25,
+  "speakers": [
+    {
+      "id": "ardian",
+      "name": "Ardian",
+      "roleSq": "Menaxher Produkti"
+    },
+    {
+      "id": "nora",
+      "name": "Nora",
+      "roleSq": "Analiste Sistemesh"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "t1",
+      "speakerId": "ardian",
+      "textEn": "Nora, did your connection just drop too? My browser froze right in the middle of uploading our demo slides.",
+      "translationSq": "Nora, a të ra edhe ty lidhja tani? Shfletuesi im u bllokua pikërisht në mes të ngarkimit të sllajdeve të prezantimit."
+    },
+    {
+      "id": "t2",
+      "speakerId": "nora",
+      "textEn": "Yes, the whole fourth floor just lost connectivity. Wait—let's not jump to conclusions before checking the status board.",
+      "translationSq": "Po, i gjithë kati i katërt sapo humbi lidhjen. Prit — të mos nxitohemi në përfundime para se të kontrollojmë tabelën e statusit."
+    },
+    {
+      "id": "t3",
+      "speakerId": "ardian",
+      "textEn": "It must be the main server again! Remember when bandwidth collapsed last month before the release?",
+      "translationSq": "Duhet të jetë përsëri serveri kryesor! E mban mend kur ra gjerësia e bandës muajin e kaluar para lansimit?"
+    },
+    {
+      "id": "t4",
+      "speakerId": "nora",
+      "textEn": "Actually, it can't be the server, because my phone is on mobile data and the cloud dashboard shows all servers are green.",
+      "translationSq": "Në fakt, nuk ka mundësi të jetë serveri, sepse telefoni im është me internet celular dhe paneli në re tregon që të gjithë serverët janë jeshilë."
+    },
+    {
+      "id": "t5",
+      "speakerId": "ardian",
+      "textEn": "That makes sense. Then what could be causing such a sudden outage on our floor alone?",
+      "translationSq": "Kjo ka kuptim. Atëherë çfarë mund të jetë duke shkaktuar një ndërprerje kaq të papritur vetëm në katin tonë?"
+    },
+    {
+      "id": "t6",
+      "speakerId": "nora",
+      "textEn": "Look at the corridor cabinet—the red warning light is blinking nonstop. It must be the modem or the local gateway.",
+      "translationSq": "Shiko dollapin e korridorit — drita e kuqe e paralajmërimit po pulson pa pushim. Duhet të jetë modemi ose porta lokale e rrjetit."
+    },
+    {
+      "id": "t7",
+      "speakerId": "ardian",
+      "textEn": "Should I reboot the modem right now, or might that disconnect the conference room downstairs too?",
+      "translationSq": "A ta rindez modemin tani, apo mund ta shkëpusë kjo edhe sallën e konferencave poshtë?"
+    },
+    {
+      "id": "t8",
+      "speakerId": "nora",
+      "textEn": "It can't affect the conference room, since the third floor runs on a separate router. Go ahead and wait thirty seconds before switching it back on.",
+      "translationSq": "Nuk mund ta prekë sallën e konferencave, meqë kati i tretë punon me një ruter të veçantë. Vazhdo dhe prit tridhjetë sekonda para se ta ndezësh sërish."
+    },
+    {
+      "id": "t9",
+      "speakerId": "ardian",
+      "textEn": "Done, but the signal light is still completely dead. Could there be a hardware malfunction inside the box?",
+      "translationSq": "U krye, por drita e sinjalit është ende krejt e fikur. A mund të ketë ndonjë defekt harduerik brenda pajisjes?"
+    },
+    {
+      "id": "t10",
+      "speakerId": "nora",
+      "textEn": "It's hard to tell from the front panel alone, though we can't rule out damaged wiring behind the shelf.",
+      "translationSq": "Është e vështirë ta thuash vetëm nga paneli i përparmë, ndonëse nuk mund të përjashtojmë kabllim të dëmtuar pas raftit."
+    },
+    {
+      "id": "t11",
+      "speakerId": "ardian",
+      "textEn": "Wait a second! The cleaning crew moved the printer cart past that cabinet ten minutes ago. Someone might have unplugged the main fiber cable by accident!",
+      "translationSq": "Prit një sekondë! Ekipi i pastrimit kaloi karrocën e printerit pranë atij dollapi dhjetë minuta më parë. Dikush mund ta ketë hequr gabimisht nga priza kabllon kryesore me fibër!"
+    },
+    {
+      "id": "t12",
+      "speakerId": "nora",
+      "textEn": "Let me look behind the rack with my flashlight. Yes! The blue plug is hanging loose—your hunch was spot on!",
+      "translationSq": "Më lër të shoh pas stendës me elektrik dore. Po! Spina blu varet e liruar — parandjenja jote ishte fiks e saktë!"
+    },
+    {
+      "id": "t13",
+      "speakerId": "ardian",
+      "textEn": "What a relief! Once you click it back in, the gateway must take about a minute to reconnect.",
+      "translationSq": "Çfarë lehtësimi! Sapo ta futësh sërish në vend, portës së rrjetit sigurisht do t'i duhet rreth një minutë për t'u rilidhur."
+    },
+    {
+      "id": "t14",
+      "speakerId": "nora",
+      "textEn": "All green lights are back! Let's still log a brief report for IT so they can secure the loose wiring before our next deadline.",
+      "translationSq": "Të gjitha dritat jeshile u kthyen! Prapëseprapë le të regjistrojmë një raport të shkurtër për IT-në që ta fiksojnë kabllimin e liruar para afatit tonë të radhës."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dq1",
+      "promptSq": "Pse e përjashton Nora mundësinë që shkaku i ndërprerjes të jetë serveri kryesor?",
+      "options": [
+        "Sepse paneli në re në telefonin e saj tregon që të gjithë serverët janë jeshilë.",
+        "Sepse ekipi i IT-së e kishte zëvendësuar serverin kryesor po atë mëngjes.",
+        "Sepse Ardiani arriti t'i ngarkonte sllajdet e prezantimit pa asnjë vonesë.",
+        "Sepse kati i tretë dhe salla e konferencave kishin humbur energjinë elektrike."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Nora thotë: \"it can't be the server, because my phone is on mobile data and the cloud dashboard shows all servers are green.\""
+    },
+    {
+      "id": "dq2",
+      "promptSq": "Pse nuk rrezikon rindezja e modemit të shkëpusë sallën e konferencave në katin poshtë?",
+      "options": [
+        "Sepse salla e konferencave përdor vetëm lidhje celulare gjatë mbledhjeve.",
+        "Sepse kati i tretë funksionon me një ruter të veçantë e të pavarur.",
+        "Sepse takimi në sallën e konferencave ishte shtyrë për të nesërmen.",
+        "Sepse modemi në dollapin e korridorit nuk ishte lidhur ende me rrymë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Nora sqaron: \"It can't affect the conference room, since the third floor runs on a separate router.\""
+    },
+    {
+      "id": "dq3",
+      "promptSq": "Çfarë rezultoi të ishte shkaku i vërtetë i ndërprerjes së rrjetit pas kontrollit?",
+      "options": [
+        "Një defekt i rëndë i harduerit brenda kutisë së modemit.",
+        "Një mbingarkesë e gjerësisë së bandës nga sllajdet e prezantimit.",
+        "Spina blu e kabllos me fibër ishte liruar pas stendës, me gjasa nga karroca e printerit.",
+        "Një përditësim i papritur i sistemit nga ofruesi i internetit."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Ardiani supozoi se ekipi i pastrimit mund ta kishte hequr gabimisht kabllon, dhe Nora konfirmoi: \"The blue plug is hanging loose\"."
+    },
+    {
+      "id": "dq4",
+      "promptSq": "Çfarë vendosin të bëjnë kolegët në fund, pasi lidhja kthehet në normalitet?",
+      "options": [
+        "Ta zhvendosin dollapin e rrjetit në katin e tretë pranë sallës së konferencave.",
+        "Ta shtyjnë prezantimin me klientin derisa të blihet një modem i ri.",
+        "Të mos i raportojnë ekipit të IT-së meqë dritat jeshile u ndezën vetë.",
+        "Të regjistrojnë një raport të shkurtër për IT-në që ta fiksojnë kabllimin e liruar."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Nora mbyll dialogun me: \"Let's still log a brief report for IT so they can secure the loose wiring before our next deadline.\""
+    }
+  ]
+}

@@ -1,116 +1,211 @@
 {
   "id": "b1-u08-l02-grammar",
   "unitId": "b1-u08-relative-clauses",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
-  "titleSq": "Përemrat lidhorë (who, which, that, where, whose)",
-  "estMinutes": 5,
-  "xp": 15,
+  "titleSq": "Përemrat lidhorë (who, which, that, where, whose) pa përsëritje",
+  "estMinutes": 7,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
-      "titleSq": "Përemrat Lidhorë (who/which/where/whose) — Pa 'it/him' në fund!",
-      "en": "who (njerëz) • which/that (sende) • where (vende) • whose + emër (pronësi)",
-      "noteSq": "Kurrë mos përsërit 'it / him / them' në fund të fjalisë lidhore ('the movie that I watched', JO 'the movie that I watched it')."
+      "titleSq": "Përemrat Lidhorë Përcaktues (Defining Relative Clauses)",
+      "en": "who / that (njerëz)  •  which / that (sende & vende si kryefjalë)  •  where (vende ku ndodh veprimi)  •  whose + emër (pronësi)",
+      "noteSq": "Rregulli #1 për shqipfolësit: kurrë mos përsërit 'him / her / it / them / there' brenda fjalisë lidhore! 'The advisor who I met yesterday' (JO 'who I met him yesterday') dhe 'The plaza where we met' (JO 'where we met there')."
     },
     {
       "kind": "table",
-      "titleSq": "Zgjedhja e përemrit lidhor",
+      "titleSq": "Zgjedhja e saktë e përemrit lidhor",
       "headers": [
         "Përemri",
-        "Për kë / çfarë",
-        "Shembull",
-        "Gabim tipik"
+        "Përdorimi",
+        "Shembull i saktë",
+        "Gabimi tipik i shqipes"
       ],
       "rows": [
         [
           "who / that",
-          "njerëz",
-          "The colleague who trained me left.",
-          "The colleague which trained me"
+          "njerëz (kryefjalë ose kundrinor)",
+          "The advisor who I met yesterday works here.",
+          "The advisor who I met him yesterday"
         ],
         [
           "which / that",
-          "gjëra, libra, ide",
-          "The report that I wrote was short.",
-          "that I wrote it"
+          "sende, ide, organizata",
+          "The firm that we visited hired three interns.",
+          "The firm that we visited it hired..."
         ],
         [
           "where",
-          "vende ku ndodh diçka",
-          "The café where we meet is nearby.",
-          "The café which we meet"
+          "vende KU ndodh një veprim",
+          "The plaza where we met is behind the citadel.",
+          "The plaza where we met there / which we met"
         ],
         [
-          "whose",
-          "pronësia ('i të cilit')",
-          "The student whose phone rang apologized.",
-          "who his phone rang"
+          "whose + emër",
+          "pronësi ('i të cilit / së cilës')",
+          "The therapist whose clinic opened is devoted.",
+          "The therapist who his clinic opened"
+        ],
+        [
+          "(pa përemër)",
+          "kur përemri është kundrinor",
+          "The specialist (who/that) you recommended called.",
+          "The specialist helped me (nuk hiqet kryefjala!)"
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Fjali lidhore reale pa përemra të tepërt",
       "items": [
         {
-          "en": "That is the documentary that I watched last weekend.",
-          "sq": "Ai është dokumentari që e pashë fundjavën e kaluar.",
+          "en": "Here is the advisor who I met at the Zurich hub yesterday.",
+          "sq": "Ja këshilltari që e takova dje në qendrën e Cyrihut.",
+          "tokens": [
+            "Here",
+            "is",
+            "the",
+            "advisor",
+            "who",
+            "I",
+            "met",
+            "at",
+            "the",
+            "Zurich",
+            "hub",
+            "yesterday"
+          ]
+        },
+        {
+          "en": "That is the stone plaza where the weekly farmers' market takes place.",
+          "sq": "Ai është sheshi prej guri ku zhvillohet tregu javor i fermerëve.",
           "tokens": [
             "That",
             "is",
             "the",
-            "documentary",
-            "that",
-            "I",
-            "watched",
-            "last",
-            "weekend"
+            "stone",
+            "plaza",
+            "where",
+            "the",
+            "weekly",
+            "farmers'",
+            "market",
+            "takes",
+            "place"
           ]
         },
         {
-          "en": "Tirana is the city where I spent my university years.",
-          "sq": "Tirana është qyteti ku kalova vitet e universitetit.",
+          "en": "We consulted a pediatrician whose clinic sits behind the old citadel.",
+          "sq": "U konsultuam me një pediatre, klinika e së cilës ndodhet prapa kalasë së vjetër.",
           "tokens": [
-            "Tirana",
-            "is",
+            "We",
+            "consulted",
+            "a",
+            "pediatrician",
+            "whose",
+            "clinic",
+            "sits",
+            "behind",
             "the",
-            "city",
-            "where",
-            "I",
-            "spent",
-            "my",
-            "university",
-            "years"
+            "old",
+            "citadel"
+          ]
+        },
+        {
+          "en": "The studio that our founder opened in Tirana gained a strong reputation.",
+          "sq": "Studioja që hapi themeluesja jonë në Tiranë fitoi një reputacion të fortë.",
+          "tokens": [
+            "The",
+            "studio",
+            "that",
+            "our",
+            "founder",
+            "opened",
+            "in",
+            "Tirana",
+            "gained",
+            "a",
+            "strong",
+            "reputation"
+          ]
+        },
+        {
+          "en": "The chemist you recommended on the boulevard stays open until ten.",
+          "sq": "Farmacisti që më rekomandove në bulevard rri hapur deri në dhjetë.",
+          "tokens": [
+            "The",
+            "chemist",
+            "you",
+            "recommended",
+            "on",
+            "the",
+            "boulevard",
+            "stays",
+            "open",
+            "until",
+            "ten"
           ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "The book that I bought it is great. / The city which I live.",
-      "right": "The book that I bought is great. / The city where I live.",
-      "whySq": "Hiqe përemrin e tepërt ('it/him') sepse 'that/which/who' e mban vetë rolin e kundrinorit."
+      "titleSq": "Kurthi #1 i shqipfolësve: përemrat e përsëritur ('him / her / it / there')",
+      "wrong": "The advisor who I met him yesterday was helpful. / The plaza where we met there is quiet.",
+      "right": "The advisor who I met yesterday was helpful. / The plaza where we met is quiet.",
+      "whySq": "Në shqip themi 'këshilltari që E takova' (me trajtën e shkurtër 'e') ose 'sheshi ku u takuam atje'. Në anglisht 'who', 'which', 'that' dhe 'where' e mbajnë VETË atë rol — prandaj fshije gjithmonë 'him / her / it / them / there'!"
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjali është 100% e saktë pa përemër të përsëritur?",
+      "options": [
+        "The consultant who we hired him starts on Monday.",
+        "The consultant who we hired starts on Monday.",
+        "The consultant which we hired starts on Monday.",
+        "The consultant whose we hired starts on Monday."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Who we hired' (pa 'him') është e saktë; për njerëz nuk përdoret 'which' dhe pa emër pas nuk përdoret 'whose'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cili përemër lidhor plotëson saktë: 'She is the surgeon ___ referrals come from the main hospital'?",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas hapësirës vjen emri 'referrals' (rekomandimet e saj) -> 'whose referrals'."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-relative-clauses",
     "slug": "b1-relative-clauses",
-    "titleSq": "Who, which, that, where, whose pa përsëritur përemrin",
-    "explanationSq": "Përdor: 'who' (ose 'that') për njerëz ('the friend who lives in Gjirokastra'); 'which' ose 'that' për sende/ide ('the laptop that broke'); 'where' për vende ku ndodh diçka ('the café where we studied'); 'whose' për pronësi ('the student whose phone rang'). Mos e përsërit përemrin kundrinor ('the film that we watched', JO 'the film that we watched it').",
-    "albanianContrastSq": "Shqipja e ka lidhëzen 'që' me trajtë të shkurtër: 'Libri që e bleva' ose 'Shoku që e takova'. Prandaj shqipfolësit thonë gabimisht 'The book that I bought IT' ose 'The friend who I met HIM'. Në anglisht 'that/which/who' e ka rolin e kundrinorit — hiqe gjithmonë 'it / him / her' në fund!",
+    "titleSq": "Who, which, that, where, whose — pa përemra të përsëritur",
+    "explanationSq": "Fjalitë lidhore përcaktuese (defining relative clauses) na tregojnë saktësisht për cilin njeri, vend ose send po flasim: 'who/that' për njerëz, 'which/that' për sende/organizata, 'where' për vende ku zhvillohet një veprim, dhe 'whose + emër' për pronësi. Kur përemri lidhor luan rolin e kundrinorit ('the advisor who I met'), ai mund edhe të hiqet në bisedë ('the advisor I met'), por KURRË nuk shtohet 'him/her/it/there' në fund.",
+    "albanianContrastSq": "Shqipja e përdor rregullisht trajtën e shkurtër të përemrit pas lidhëzës 'që' ('këshilltari që E takova', 'firma që E vizituam', 'sheshi ku u takuam ATJE'). Prandaj nxënësit shqiptarë thonë shpesh gabimisht 'The advisor who I met HIM' ose 'The plaza where we met THERE'. Në anglisht përemri lidhor e zëvendëson plotësisht kundrinorin — mos e përsërit kurrë!",
     "commonErrors": [
       {
-        "wrong": "That is the movie that I watched it yesterday.",
-        "right": "That is the movie that I watched yesterday.",
-        "noteSq": "Mos shto 'it' në fund kur ke përdorur 'that/which'.",
+        "wrong": "The advisor who I met him yesterday works in Zurich.",
+        "right": "The advisor who I met yesterday works in Zurich.",
+        "noteSq": "Hiqe 'him' pas 'met', sepse 'who' e kryen vetë rolin e kundrinorit.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "That is the plaza where we met there last Friday.",
+        "right": "That is the plaza where we met last Friday.",
+        "noteSq": "'Where' përmban kuptimin 'atje / në atë vend' — kurrë mos shto 'there' në fund.",
         "errorTag": "ALB_WORD_ORDER"
       },
       {
         "wrong": "Tirana is the city which I live.",
         "right": "Tirana is the city where I live.",
-        "noteSq": "Për një vend ku bën diçka (pa parafjalë tjetër) përdoret 'where' (ose 'in which').",
+        "noteSq": "Për një vend ku ndodh një veprim (pa parafjalë tjetër në fund), përdoret 'where' (ose 'in which').",
         "errorTag": "ALB_PREPOSITION"
       }
     ],
@@ -120,138 +215,196 @@
     {
       "id": "b1-u08-l2-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë (kujdes mos përsërit 'it'):",
+      "promptSq": "Zgjidh fjalinë 100% të saktë (kujdes mos përsërit përemrin 'him'):",
       "options": [
-        "Here is the email that I sent it this morning.",
-        "Here is the email who I sent this morning.",
-        "Here are the email that I sent this morning.",
-        "Here is the email that I sent this morning."
+        "He is the advisor who I met him at the hub.",
+        "He is the advisor which I met there.",
+        "He is the advisor who I met at the hub.",
+        "He is the advisor whose I met at the hub."
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'That I sent' — nuk vihet 'it' pas 'sent'."
+      "explanationSq": "'Who I met at the hub' — nuk vihet kurrë 'him' pas 'met'!"
     },
     {
       "id": "b1-u08-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me përemrin lidhor për pronësi ('laptopi i të cilit'):",
-      "sentenceWithBlank": "That's the developer ___ code passed every test.",
+      "promptSq": "Plotëso përemrin lidhor për pronësi ('rekomandimet e të cilit'):",
+      "sentenceWithBlank": "He works with a surgeon ___ referrals come directly from the main hospital.",
       "accepted": [
         "whose"
       ],
-      "options": [
-        "whose",
-        "who",
-        "which",
-        "where"
-      ],
       "errorTags": [],
-      "explanationSq": "'Whose + emër' tregon pronësi ('kodi i të cilit')."
+      "explanationSq": "'Whose + emër' ('whose referrals') tregon pronësi ose lidhje ('e të cilit')."
     },
     {
       "id": "b1-u08-l2-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Ky është qyteti ku u rrita.",
+      "promptSq": "Ndërto fjalinë (shmang fjalët kurth!): \"Ky është sheshi ku u takuam dje.\"",
       "tokens": [
-        "This",
-        "is",
-        "the",
-        "city",
         "where",
-        "I",
-        "grew",
-        "up",
-        "to",
-        "are",
-        "a"
+        "met",
+        "plaza",
+        "This",
+        "we",
+        "yesterday",
+        "the",
+        "is",
+        "there",
+        "which",
+        "it"
       ],
       "acceptedEn": [
-        "This is the city where I grew up."
+        "This is the plaza where we met yesterday.",
+        "This is the plaza where we met yesterday"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Where I grew up' për vendin."
+      "explanationSq": "'Where we met yesterday' — fjalët 'there', 'which' dhe 'it' nuk duhen shtuar!"
     },
     {
       "id": "b1-u08-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë: \"Ajo është banorja që na ndihmoi kur u shpërngulëm.\"",
       "tokens": [
-        "She",
-        "is",
-        "the",
-        "neighbor",
-        "who",
+        "resident",
         "helped",
+        "She",
+        "when",
+        "who",
+        "is",
+        "we",
+        "the",
+        "moved",
         "us"
       ],
       "acceptedEn": [
-        "She is the neighbor who helped us."
+        "She is the resident who helped us when we moved.",
+        "She is the resident who helped us when we moved"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Who' lidh njerëz."
+      "explanationSq": "'Who' lidh njerëz: \"She is the resident who helped us when we moved.\""
     },
     {
       "id": "b1-u08-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Kjo është kafeneja ku u takuam.",
+      "promptSq": "Bashko dy fjalitë me 'where' (hiqe 'there'!): That is the courtyard. Local bands play there on Sundays.",
       "acceptedEn": [
-        "This is the café where we met.",
-        "This is the cafe where we met."
+        "That is the courtyard where local bands play on Sundays.",
+        "That's the courtyard where local bands play on Sundays."
       ],
-      "hintSq": "Përdor 'where we met'.",
+      "hintSq": "Vendos 'where' pas 'courtyard' dhe hiqe 'there'.",
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Where we met' = ku u takuam."
+      "explanationSq": "'Where' e zëvendëson 'there': \"That is the courtyard where local bands play on Sundays.\""
     },
     {
       "id": "b1-u08-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali zbaton saktë rregullin e 'where' pa gabime dhe pa fjalë të tepërta?",
       "options": [
-        "Tirana is the city where I live.",
         "Tirana is the city which I live.",
-        "Tirana are the city where I live.",
-        "If I were in your shoes..."
+        "Tirana is the city where I live there now.",
+        "Tirana is the city whose I live in.",
+        "Tirana is the city where I live now."
       ],
-      "correctIndex": 0,
-      "explanationSq": "Për një vend ku bën diçka (pa parafjalë tjetër) përdoret 'where' (ose 'in which'). Forma e saktë: \"Tirana is the city where I live.\".",
+      "correctIndex": 3,
       "errorTags": [
         "ALB_PREPOSITION"
-      ]
+      ],
+      "explanationSq": "Kur tregojmë vendin ku jetojmë (pa parafjalë në fund dhe pa 'there'), përdoret 'where': \"Tirana is the city where I live now.\""
     },
     {
       "id": "b1-u08-l02-grammar-ex07",
-      "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Tirana është qyteti ku kalova vitet e universitetit.\"",
-      "tokens": [
-        "Tirana",
-        "is",
-        "the",
-        "city",
-        "where",
-        "I",
-        "spent",
-        "my",
-        "university",
-        "years",
-        "to",
-        "are",
-        "a"
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin lidhor për vendin ku punon vajza (pa përsëritur 'there'):",
+      "sentenceWithBlank": "This is the bright studio ___ our architecture interns design prototypes.",
+      "accepted": [
+        "where"
       ],
-      "acceptedEn": [
-        "Tirana is the city where I spent my university years."
+      "errorTags": [
+        "ALB_PREPOSITION"
       ],
-      "explanationSq": "Fjalia e saktë është: \"Tirana is the city where I spent my university years.\".",
+      "explanationSq": "Veprimi ('design prototypes') ndodh BRENDA studios -> përdoret 'where'."
+    },
+    {
+      "id": "b1-u08-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e shpreh saktë pronësinë me 'whose'?",
+      "options": [
+        "We hired a planner whose portfolio impressed us.",
+        "We hired a planner who his portfolio impressed everyone.",
+        "We hired a planner which portfolio won.",
+        "We hired a planner who's portfolio impressed the firm."
+      ],
+      "correctIndex": 0,
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'Whose' (pronësi, JO 'who's' = who is/has!) ndiqet direkt nga emri pa 'his/her': 'whose portfolio'."
+    },
+    {
+      "id": "b1-u08-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë (vër re që përemri lidhor kundrinor mund të hiqet):",
+      "audioTextEn": "The pediatrician our neighbors recommended treats children from the entire district.",
+      "options": [
+        "Fqinjët tanë u shpërngulën në një lagje tjetër afër pediatres.",
+        "Pediatrja ka rekomanduar një klinikë të re për fqinjët e lagjes.",
+        "Pediatrja që rekomanduan fqinjët tanë trajton fëmijë nga gjithë lagjja.",
+        "Fëmijët e lagjes u vizituan te një farmacist që na rekomanduan fqinjët."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'The pediatrician (who/that) our neighbors recommended' = Pediatrja që rekomanduan fqinjët tanë."
+    },
+    {
+      "id": "b1-u08-l02-grammar-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin lidhor për personin që luan rolin e kryefjalës:",
+      "sentenceWithBlank": "A consultant ___ listens carefully builds trust much faster than one who talks nonstop.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "errorTags": [],
+      "explanationSq": "Kur përemri lidhor është kryefjalë për një person ('listens'), përdoret 'who' (ose 'that') dhe NUK mund të hiqet."
+    },
+    {
+      "id": "b1-u08-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy fjalitë me 'that' ose 'which' (pa 'it' në fund!): Here is the medical facility. We visited it yesterday.",
+      "acceptedEn": [
+        "Here is the medical facility that we visited yesterday.",
+        "Here is the medical facility which we visited yesterday.",
+        "Here is the medical facility we visited yesterday.",
+        "Here's the medical facility that we visited yesterday.",
+        "Here's the medical facility which we visited yesterday."
+      ],
+      "hintSq": "Kujdes: fshije 'it' pas 'visited'!",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Visited' merr kundrinor të drejtpërdrejtë ('which/that we visited'), pa 'it' në fund."
+    },
+    {
+      "id": "b1-u08-l02-grammar-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy fjalitë me 'whose': I met a founder. Her software firm operates in Zurich.",
+      "acceptedEn": [
+        "I met a founder whose software firm operates in Zurich."
+      ],
+      "hintSq": "Zëvendëso 'Her' me 'whose'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Her software firm' bëhet 'whose software firm': \"I met a founder whose software firm operates in Zurich.\""
     }
   ]
 }

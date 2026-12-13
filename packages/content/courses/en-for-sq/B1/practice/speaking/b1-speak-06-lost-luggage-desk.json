@@ -1,0 +1,114 @@
+{
+  "id": "b1-speak-06-lost-luggage-desk",
+  "cefr": "B1",
+  "titleSq": "Te zyra e bagazheve të humbura: Ku duhet të jetë valixhja?",
+  "settingSq": "Sapo ke zbritur në aeroportin e Frankfurtit pas një fluturimi nga Tirana me transit të shkurtër në Vjenë, por valixhja jote nuk doli në shirit. Bisedon me Hannën në zyrën e bagazheve të humbura dhe përdor supozimet logjike (must be, can't be, might have) bazuar në etiketën e bagazhit dhe kohën e transferimit.",
+  "aiPersonaName": "Hannah",
+  "aiPersonaRoleSq": "Agjente e zyrës së bagazheve të humbura",
+  "xp": 30,
+  "goalsSq": [
+    "Përjashton mundësinë e gabuar me 'It can't be...' bazuar në etiketën e bagazhit",
+    "Supozon me bindje të fortë me 'It must have...' për transferimin e shkurtër në Vjenë",
+    "Shpreh një mundësi tjetër të arsyeshme me 'Someone might have...' ose 'It could be...'",
+    "Konfirmon adresën e dorëzimit dhe falënderon agjenten me shprehje natyrale B1"
+  ],
+  "targetPhrases": [
+    "It can't be...",
+    "It must have been left in...",
+    "Someone might have...",
+    "That makes sense.",
+    "It's hard to tell."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Good afternoon, welcome to the Lost Baggage Desk. I see your flight just arrived from Vienna—could you show me your baggage tag and tell me what you think happened?",
+      "aiTranslationSq": "Mirëdita, mirë se vini te Zyra e Bagazheve të Humbura. Shoh që fluturimi juaj sapo mbërriti nga Vjena — a mund të më tregoni etiketën e bagazhit dhe të më thoni çfarë mendoni se ka ndodhur?",
+      "goalSq": "Jep etiketën dhe përjashto që valixhja të jetë ende në Tiranë duke përdorur 'It can't be...'.",
+      "hintEn": "Here is my tag. It can't still be in Tirana, because the staff confirmed it was loaded onto the first flight.",
+      "acceptedKeywords": [
+        "can't",
+        "cannot",
+        "tirana",
+        "tag",
+        "must",
+        "loaded",
+        "flight",
+        "vienna"
+      ],
+      "sampleReplyEn": "Here is my baggage tag. It can't still be in Tirana, because the check-in agent scanned it straight through to Frankfurt."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "Let me check the barcode scan. Interesting—it was scanned on arrival in Vienna, yet there is no departure scan for the Frankfurt plane. Your connection was only thirty minutes, right?",
+      "aiTranslationSq": "Më lejoni të kontrolloj skanimin e barkodit. Interesante — është skanuar në mbërritje në Vjenë, por nuk ka skanim nisjeje për avionin e Frankfurtit. Lidhja juaj ishte vetëm tridhjetë minuta, apo jo?",
+      "goalSq": "Nxirr përfundimin logjik me 'It must have...' ose 'It must be...' për transferimin e ngushtë në Vjenë.",
+      "hintEn": "Yes, the transfer was very tight, so my suitcase must have missed the connecting flight and must still be in Vienna.",
+      "acceptedKeywords": [
+        "must",
+        "have",
+        "vienna",
+        "missed",
+        "left",
+        "transfer",
+        "connection",
+        "still"
+      ],
+      "sampleReplyEn": "That makes sense. Since the transfer was only thirty minutes, my suitcase must have missed the connection and must still be in Vienna."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "That is definitely the most probable explanation. Just in case, could another passenger have picked up a similar dark suitcase from carousel four by mistake?",
+      "aiTranslationSq": "Ky është padyshim shpjegimi më i mundshëm. Për çdo rast, a mund të ketë marrë gabimisht ndonjë pasagjer tjetër një valixhe të ngjashme të errët nga shiriti katër?",
+      "goalSq": "Vlerëso këtë mundësi me 'It's hard to tell' ose 'Someone might have...' ose përjashtoje me 'can't have' duke përmendur një detaj dallues.",
+      "hintEn": "Someone can't have taken it by mistake, because it has a bright yellow strap and my name tag on the handle.",
+      "acceptedKeywords": [
+        "can't",
+        "might",
+        "could",
+        "hard",
+        "tell",
+        "mistake",
+        "strap",
+        "tag"
+      ],
+      "sampleReplyEn": "Honestly, no one could have taken it by mistake—it has a bright yellow strap around it, so it's unmistakable."
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "Great detail—that makes tracing it much easier. There is another Vienna flight landing here at 7:30 p.m. Do you think your bag could be on that evening flight?",
+      "aiTranslationSq": "Detaj i shkëlqyer — kjo e bën gjurmimin shumë më të lehtë. Ka një fluturim tjetër nga Vjena që ulet këtu në orën 19:30. A mendoni se çanta juaj mund të jetë në atë fluturim të mbrëmjes?",
+      "goalSq": "Shpreh mundësi rreth 50% me 'It might / could be...' ose 'Chances are...' dhe pyet nëse mund ta sjellin në hotel.",
+      "hintEn": "It might be on the 7:30 flight, though it's hard to tell until Vienna confirms. Could you deliver it to my hotel tonight?",
+      "acceptedKeywords": [
+        "might",
+        "could",
+        "chances",
+        "flight",
+        "hotel",
+        "deliver",
+        "evening",
+        "confirm"
+      ],
+      "sampleReplyEn": "Chances are it could be on the 7:30 flight, though it's hard to tell before Vienna confirms. Could you deliver it to my hotel once it arrives?"
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "Absolutely—once the courier scans it here, we will send you an SMS tracking link and bring it straight to your hotel reception. Here is your reference number. Is there anything else I can help with?",
+      "aiTranslationSq": "Patjetër — sapo korrieri ta skanojë këtu, do t'ju dërgojmë një lidhje gjurmimi me SMS dhe do ta sjellim direkt në recepsionin e hotelit tuaj. Ja numri juaj i referencës. A ka diçka tjetër me të cilën mund t'ju ndihmoj?",
+      "goalSq": "Falëndero agjenten, konfirmo që kjo ka kuptim ('That makes sense') dhe mbyll bisedën me edukatë.",
+      "hintEn": "That makes complete sense, thank you so much for your help. I'll keep my phone handy for the tracking message.",
+      "acceptedKeywords": [
+        "makes",
+        "sense",
+        "thank",
+        "thanks",
+        "help",
+        "reference",
+        "phone",
+        "tracking"
+      ],
+      "sampleReplyEn": "That makes complete sense, and I really appreciate your help. I will keep my phone on for the tracking update—have a good evening!"
+    }
+  ]
+}

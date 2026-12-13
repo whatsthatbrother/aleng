@@ -1,0 +1,114 @@
+{
+  "id": "b1-speak-07-reorganizing-sprint",
+  "cefr": "B1",
+  "titleSq": "Riorganizimi i sprintit me drejtuesin teknik",
+  "settingSq": "Je pjesë e një ekipi zhvillimi dhe këtë javë ke mbetur pas me disa bileta sepse serveri i testimit u prish dje. Tani po bisedon me drejtuesin teknik (Lukas) për të shpjeguar vonesën, për të shtyrë detyrat me prioritet të ulët, për të gjetur një zgjidhje dhe për ta mbyllur versionin e ri deri të premten.",
+  "aiPersonaName": "Lukas",
+  "aiPersonaRoleSq": "Drejtues teknik (Tech Team Lead)",
+  "xp": 30,
+  "goalsSq": [
+    "Shpjegon pse ke mbetur pas këtë javë me 'fell behind on...' dhe 'broke down'",
+    "Propozon të shtyhen biletat me prioritet të ulët duke vendosur përemrin në mes ('put them off')",
+    "Tregon se po gjen zgjidhjen për gabimin e pagesave me 'look into it' dhe 'figure it out'",
+    "Premton se do ta mbyllësh dhe dorëzosh versionin me 'wrap it up' dhe 'hand it in'"
+  ],
+  "targetPhrases": [
+    "We fell behind on...",
+    "Can we put them off until...",
+    "We're trying to figure it out.",
+    "I came up with a quick fix...",
+    "We'll wrap it up by Friday."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Hey! Thanks for hopping on a quick call before stand-up. Looking at the sprint board, it looks like we fell behind on the checkout tickets. What happened yesterday?",
+      "aiTranslationSq": "Hej! Faleminderit që u lidhe për një telefonatë të shkurtër para takimit të mëngjesit. Duke parë tabelën e sprintit, duket se kemi mbetur pas me biletat e pagesës. Çfarë ndodhi dje?",
+      "goalSq": "Shpjego shkurt vonesën duke përdorur 'fell behind' dhe 'broke down' (ose 'dealt with').",
+      "hintEn": "Sorry about that—we fell behind because the test server broke down, and I spent three hours dealing with it.",
+      "acceptedKeywords": [
+        "fell",
+        "behind",
+        "broke",
+        "down",
+        "server",
+        "dealing",
+        "dealt",
+        "hours"
+      ],
+      "sampleReplyEn": "Sorry about that, Lukas. We fell behind on the checkout tickets because the test server broke down, so I spent three hours dealing with it."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "That makes total sense—infrastructure hiccups happen. Looking at the two low-priority animation tickets, should we keep them in this sprint or push them to next week?",
+      "aiTranslationSq": "Kjo ka plotësisht kuptim — problemet e infrastrukturës ndodhin. Duke parë dy biletat e animacionit me prioritet të ulët, t'i mbajmë në këtë sprint apo t'i shtyjmë për javën tjetër?",
+      "goalSq": "Propozo t'i shtyni ato për javën tjetër me përemrin në mes ('put them off until next week').",
+      "hintEn": "Let's put them off until next week so the team can focus on the main payment bug.",
+      "acceptedKeywords": [
+        "put",
+        "them",
+        "off",
+        "next",
+        "week",
+        "focus",
+        "payment",
+        "priority"
+      ],
+      "sampleReplyEn": "If you agree, let's put them off until next week so we can focus completely on the main payment bug."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Agreed, I'll move those two tickets out of the current board. Have you had a chance to look into that coupon discount glitch yet?",
+      "aiTranslationSq": "Dakord, po i heq ato dy bileta nga tabela aktuale. A ke pasur mundësi ta hetosh atë gabimin e kuponit të zbritjes?",
+      "goalSq": "Thuaj se e hetove ('looked into it') dhe po përpiqesh t'ia gjesh zgjidhjen ('figure it out') ose ke gjetur një rregullim ('came up with').",
+      "hintEn": "Yes, I looked into it this morning and I'm close to figuring it out—I already came up with a temporary fix.",
+      "acceptedKeywords": [
+        "looked",
+        "into",
+        "figure",
+        "figuring",
+        "out",
+        "came",
+        "up",
+        "fix"
+      ],
+      "sampleReplyEn": "Yes, I looked into it first thing this morning and I'm very close to figuring it out. I already came up with a clean fix for the currency rounding."
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "Nice work! Do you need Sara to take over the automated tests while you finish the patch, or can you keep up on your own?",
+      "aiTranslationSq": "Punë e shkëlqyer! A të duhet që Sara t'i marrë përsipër testet e automatizuara sa të mbarosh rregullimin, apo ia del vetë ta mbash ritmin?",
+      "goalSq": "Thuaj nëse Sara mund t'i marrë përsipër testet ('take them over' / 'take over the tests') që të arrini afatin ('catch up').",
+      "hintEn": "If Sara can take them over for two hours, that will help me catch up before the code freeze.",
+      "acceptedKeywords": [
+        "take",
+        "over",
+        "them",
+        "tests",
+        "catch",
+        "up",
+        "sara",
+        "help"
+      ],
+      "sampleReplyEn": "If Sara can take them over for a couple of hours, I can easily catch up on the remaining checks before the code freeze."
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "I'll message Sara right away—you can count on her. When do you think we can wrap up this release and hand in the final build to QA?",
+      "aiTranslationSq": "Do t'i shkruaj Sarës menjëherë — mund të mbështetesh tek ajo. Kur mendon se mund ta mbyllim këtë version dhe t'ia dorëzojmë versionin final ekipit të QA-së?",
+      "goalSq": "Konfirmo kur do ta mbyllësh ('wrap it up') dhe do ta dorëzosh ('hand it in') versionin final.",
+      "hintEn": "We'll wrap it up by Thursday afternoon and hand it in to QA before four o'clock.",
+      "acceptedKeywords": [
+        "wrap",
+        "it",
+        "up",
+        "hand",
+        "in",
+        "thursday",
+        "friday",
+        "qa"
+      ],
+      "sampleReplyEn": "Thanks, Lukas! With Sara's help, we'll wrap it up by Thursday afternoon and hand it in to QA well before four o'clock."
+    }
+  ]
+}

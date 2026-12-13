@@ -1,0 +1,303 @@
+{
+  "id": "b1-u05-modals-deduction-l03d-speaking",
+  "unitId": "b1-u05-modals-deduction",
+  "order": 8,
+  "type": "speaking",
+  "titleSq": "Të folur në praktikë: Te zyra e bagazheve të humbura",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-speak-06-lost-luggage-desk",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si të arsyetosh me qetësi te Zyra e Bagazheve të Humbura (me Hannah)",
+      "en": "1. Përjashto me provë: It can't still be in Tirana...  |  2. Deduksion i fortë: It must have missed the connection...  |  3. Mundësi: Chances are it could be on the 7:30 flight.",
+      "noteSq": "Në skenarin e aeroportit të Frankfurtit me agjenten Hannah, kombinon deduksionet e së tashmes ('can't still be', 'could be') me ato të së shkuarës ('must have missed', 'no one could have taken') dhe detajet e etiketës së bagazhit."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Përgjigje model nga skenari i të folurit me Hannah",
+      "items": [
+        {
+          "en": "It can't still be in Tirana, because the check-in agent scanned it straight through to Frankfurt.",
+          "sq": "Nuk mund të jetë ende në Tiranë, sepse agjenti i check-in e skanoi direkt deri në Frankfurt.",
+          "tokens": [
+            "It",
+            "can't",
+            "still",
+            "be",
+            "in",
+            "Tirana",
+            "because",
+            "the",
+            "check-in",
+            "agent",
+            "scanned",
+            "it",
+            "straight",
+            "through",
+            "to",
+            "Frankfurt"
+          ]
+        },
+        {
+          "en": "Since the transfer was only thirty minutes, my suitcase must have missed the connection.",
+          "sq": "Meqë transferimi ishte vetëm tridhjetë minuta, valixhja ime sigurisht ka humbur lidhjen.",
+          "tokens": [
+            "Since",
+            "the",
+            "transfer",
+            "was",
+            "only",
+            "thirty",
+            "minutes",
+            "my",
+            "suitcase",
+            "must",
+            "have",
+            "missed",
+            "the",
+            "connection"
+          ]
+        },
+        {
+          "en": "No one could have taken it by mistake—it has a bright yellow strap, so it's unmistakable.",
+          "sq": "Askush nuk mund ta ketë marrë gabimisht — ka një rrip të verdhë të ndezur, kështu që është e pagabueshme.",
+          "tokens": [
+            "No",
+            "one",
+            "could",
+            "have",
+            "taken",
+            "it",
+            "by",
+            "mistake",
+            "it",
+            "has",
+            "a",
+            "bright",
+            "yellow",
+            "strap",
+            "so",
+            "it's",
+            "unmistakable"
+          ]
+        },
+        {
+          "en": "Chances are it could be on the 7:30 flight, though it's hard to tell before Vienna confirms.",
+          "sq": "Ka shumë gjasa të jetë në fluturimin e orës 19:30, megjithëse është e vështirë ta thuash para se Vjena të konfirmojë.",
+          "tokens": [
+            "Chances",
+            "are",
+            "it",
+            "could",
+            "be",
+            "on",
+            "the",
+            "7:30",
+            "flight",
+            "though",
+            "it's",
+            "hard",
+            "to",
+            "tell",
+            "before",
+            "Vienna",
+            "confirms"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u05-l03d-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Te zyra e bagazheve të humbura, Hannah të pyet çfarë mendon se ndodhi. Si e përjashton mundësinë që valixhja të jetë ende në Tiranë?",
+      "options": [
+        "It mustn't be in Tirana right now because the staff checked my luggage tag.",
+        "It didn't must stay in Tirana since my flight departed smoothly.",
+        "It can't still be in Tirana—it was scanned in Vienna.",
+        "It might not being in Tirana after the check-in scan."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Pamundësia logjike në të tashmen shprehet me 'It can't still be in Tirana' (kurrë 'mustn't be')."
+    },
+    {
+      "id": "b1-u05-l03d-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo raportin e skanimit të barkodit nga Hannah dhe zgjidh faktin e saktë:",
+      "audioTextEn": "It was scanned on arrival in Vienna, yet there is no departure scan for the Frankfurt plane.",
+      "options": [
+        "Valixhja u skanua në nisje nga Vjena, por nuk mbërriti kurrë në aeroportin e Vjenës.",
+        "Valixhja u skanua në mbërritje në Vjenë, por nuk ka skanim nisjeje për avionin e Frankfurtit.",
+        "Barkodi i valixhes është dëmtuar plotësisht dhe sistemi nuk shfaq asnjë qytet.",
+        "Valixhja ka dalë tashmë në shiritin katër të aeroportit të Frankfurtit."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Hannah shpjegon: 'scanned on arrival in Vienna, yet there is no departure scan for the Frankfurt plane.'"
+    },
+    {
+      "id": "b1-u05-l03d-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso deduksionin model në hapin 2 me Hannah (dy fjalë: 'must' + 'have'):",
+      "sentenceWithBlank": "Since the transfer was only thirty minutes, my suitcase ___ missed the connection.",
+      "accepted": [
+        "must have",
+        "must've"
+      ],
+      "errorTags": [],
+      "explanationSq": "Lidhja e shkurtër 30-minutëshe + mungesa e skanimit të nisjes -> 'my suitcase must have missed the connection'."
+    },
+    {
+      "id": "b1-u05-l03d-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përgjigju pyetjes së Hannës në hapin 1: \"Ja etiketa e bagazhit tim. Nuk mund të jetë ende në Tiranë.\"",
+      "acceptedEn": [
+        "Here is my baggage tag. It can't still be in Tirana.",
+        "Here's my baggage tag. It can't still be in Tirana.",
+        "Here is my luggage tag. It can't still be in Tirana.",
+        "Here's my luggage tag. It can't still be in Tirana.",
+        "Here is my baggage tag. It cannot still be in Tirana."
+      ],
+      "hintSq": "Përdor 'Here is my baggage tag. It can't still be in Tirana.'",
+      "errorTags": [],
+      "explanationSq": "Përgjigjja model në hapin 1 me Hannah: 'Here is my baggage tag. It can't still be in Tirana...'"
+    },
+    {
+      "id": "b1-u05-l03d-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso mbiemrin B1 që përdor në hapin 3 për rripin e verdhë të valixhes ('e pagabueshme', një fjalë):",
+      "sentenceWithBlank": "It has a bright yellow strap around it, so it's ___.",
+      "accepted": [
+        "unmistakable"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në hapin 3 me Hannah: 'it has a bright yellow strap around it, so it's unmistakable.'"
+    },
+    {
+      "id": "b1-u05-l03d-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Hannah pyet nëse një pasagjer tjetër mund ta ketë marrë gabimisht valixhen tënde nga shiriti 4. Cila përgjigje e përjashton natyrshëm këtë mundësi?",
+      "options": [
+        "No one mustn't have taken it from carousel four.",
+        "Someone can't took it by mistake from carousel four.",
+        "Nobody didn't take my suitcase from carousel four.",
+        "No one could have taken it by mistake—it has a bright yellow strap."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'No one could have taken it by mistake' shpreh pamundësi logjike në të shkuarën pa përdorur mohim të dyfishtë."
+    },
+    {
+      "id": "b1-u05-l03d-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto përgjigjen e hapit 4: \"A mund ta sillni në hotelin tim sapo të mbërrijë?\"",
+      "tokens": [
+        "deliver",
+        "Could",
+        "it",
+        "you",
+        "my",
+        "to",
+        "once",
+        "hotel",
+        "arrives",
+        "it",
+        "will",
+        "arrive",
+        "delivering"
+      ],
+      "acceptedEn": [
+        "Could you deliver it to my hotel once it arrives?"
+      ],
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pas lidhëzës kohore 'once' (sapo) përdoret Present Simple ('once it arrives'), kurrë 'will arrive'."
+    },
+    {
+      "id": "b1-u05-l03d-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të shprehjes 'Ka kuptim të plotë' në hapin 5 me Hannah (një fjalë):",
+      "sentenceWithBlank": "That makes complete ___, and I really appreciate your help.",
+      "accepted": [
+        "sense"
+      ],
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "Përgjigjja mbyllëse në hapin 5: 'That makes complete sense, and I really appreciate your help.'"
+    },
+    {
+      "id": "b1-u05-l03d-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për të formuar përgjigjen e hapit 2 mbi vendndodhjen e valixhes:",
+      "tokens": [
+        "still",
+        "My",
+        "must",
+        "suitcase",
+        "in",
+        "be",
+        "Vienna"
+      ],
+      "acceptedEn": [
+        "My suitcase must still be in Vienna."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Ndajfolja 'still' vendoset mes modalit dhe foljes 'be': 'My suitcase must still be in Vienna.'"
+    },
+    {
+      "id": "b1-u05-l03d-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përgjigju Hannës: \"Ky është padyshim shpjegimi më i mundshëm.\"",
+      "acceptedEn": [
+        "That is definitely the most probable explanation.",
+        "That's definitely the most probable explanation.",
+        "This is definitely the most probable explanation.",
+        "That is definitely the most likely explanation.",
+        "That's definitely the most likely explanation."
+      ],
+      "hintSq": "Përdor 'That is definitely the most probable explanation.'",
+      "errorTags": [],
+      "explanationSq": "Në hapin 3, Hannah konfirmon: 'That is definitely the most probable explanation.'"
+    },
+    {
+      "id": "b1-u05-l03d-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe përgjigjen e hapit 4: \"Mund të jetë në fluturimin e orës 19:30, por është e vështirë ta thuash para se Vjena të konfirmojë.\"",
+      "acceptedEn": [
+        "It might be on the 7:30 flight, though it's hard to tell before Vienna confirms.",
+        "It could be on the 7:30 flight, though it's hard to tell before Vienna confirms.",
+        "It might be on the 7:30 flight, but it's hard to tell before Vienna confirms.",
+        "It could be on the 7:30 flight, but it is hard to tell before Vienna confirms.",
+        "It might be on the 7:30 flight, but it is hard to tell before Vienna confirms."
+      ],
+      "hintSq": "Përdor 'It might/could be on the 7:30 flight, but/though it's hard to tell before Vienna confirms.'",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Pas 'before' me referencë nga e ardhmja përdoret Present Simple në vetën III ('before Vienna confirms')."
+    },
+    {
+      "id": "b1-u05-l03d-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe mbylljen e hapit 5: \"Do ta mbaj telefonin hapur për përditësimin e gjurmimit.\"",
+      "acceptedEn": [
+        "I will keep my phone on for the tracking update.",
+        "I'll keep my phone on for the tracking update.",
+        "I will keep my phone on for the tracking message.",
+        "I'll keep my phone on for the tracking message."
+      ],
+      "hintSq": "Përdor 'I will / I'll keep my phone on for the tracking update.'",
+      "errorTags": [],
+      "explanationSq": "Përgjigjja mbyllëse në skenarin me Hannah: 'I will keep my phone on for the tracking update—have a good evening!'"
+    }
+  ]
+}

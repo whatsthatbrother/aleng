@@ -1,0 +1,289 @@
+{
+  "id": "b1-u05-modals-deduction-l03b-dialog",
+  "unitId": "b1-u05-modals-deduction",
+  "order": 6,
+  "type": "listening",
+  "titleSq": "Dialog në kontekst: Zgjidhja e ndërprerjes së rrjetit në zyrë",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-dial-06-office-network-outage",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Gjuha e deduksionit teknik në dialog (Ardian & Nora)",
+      "en": "It can't be the server because...  |  It must be the modem or the local gateway.  |  Someone might have unplugged the main fiber cable!",
+      "noteSq": "Në dialogun «Zgjidhja e ndërprerjes së rrjetit në zyrë», Ardiani dhe Nora zbatojnë arsyetimin logjik hap pas hapi: fillimisht përjashtojnë serverin kryesor me 'can't be', lokalizojnë modemin me 'must be' dhe gjejnë shkakun e vërtetë në të shkuarën me 'might have unplugged'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replika kyçe nga dialogu për t'i dëgjuar e zotëruar",
+      "items": [
+        {
+          "en": "Wait—let's not jump to conclusions before checking the status board.",
+          "sq": "Prit — të mos nxitohemi në përfundime para se të kontrollojmë tabelën e statusit.",
+          "tokens": [
+            "Wait",
+            "let's",
+            "not",
+            "jump",
+            "to",
+            "conclusions",
+            "before",
+            "checking",
+            "the",
+            "status",
+            "board"
+          ]
+        },
+        {
+          "en": "Actually, it can't be the server, because the cloud dashboard shows all servers are green.",
+          "sq": "Në fakt, nuk ka mundësi të jetë serveri, sepse paneli në re tregon që të gjithë serverët janë jeshilë.",
+          "tokens": [
+            "Actually",
+            "it",
+            "can't",
+            "be",
+            "the",
+            "server",
+            "because",
+            "the",
+            "cloud",
+            "dashboard",
+            "shows",
+            "all",
+            "servers",
+            "are",
+            "green"
+          ]
+        },
+        {
+          "en": "Look at the corridor cabinet—it must be the modem or the local gateway.",
+          "sq": "Shiko dollapin e korridorit — duhet të jetë modemi ose porta lokale e rrjetit.",
+          "tokens": [
+            "Look",
+            "at",
+            "the",
+            "corridor",
+            "cabinet",
+            "it",
+            "must",
+            "be",
+            "the",
+            "modem",
+            "or",
+            "the",
+            "local",
+            "gateway"
+          ]
+        },
+        {
+          "en": "Someone might have unplugged the main fiber cable by accident!",
+          "sq": "Dikush mund ta ketë hequr gabimisht nga priza kabllon kryesore me fibër!",
+          "tokens": [
+            "Someone",
+            "might",
+            "have",
+            "unplugged",
+            "the",
+            "main",
+            "fiber",
+            "cable",
+            "by",
+            "accident"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u05-l03b-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e Norës nga dialogu «Zgjidhja e ndërprerjes së rrjetit në zyrë» dhe zgjidh përfundimin e saktë:",
+      "audioTextEn": "Actually, it can't be the server, because my phone is on mobile data and the cloud dashboard shows all servers are green.",
+      "options": [
+        "Serveri kryesor ka rënë plotësisht dhe telefoni i Norës nuk ka sinjal.",
+        "Nora mendon se duhet ta fikin serverin kryesor para prezantimit me klientin.",
+        "Serveri kryesor nuk mund të jetë shkaku, sepse paneli në re tregon që të gjithë serverët janë aktivë.",
+        "Të gjithë serverët janë me dritë të kuqe dhe sllajdet e prezantimit janë fshirë."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Nora përjashton serverin me 'it can't be the server' sepse paneli në re i tregon të gjithë serverët jeshilë."
+    },
+    {
+      "id": "b1-u05-l03b-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialog, pse nuk rrezikon rindezja e modemit të shkëpusë sallën e konferencave në katin poshtë?",
+      "options": [
+        "Sepse salla e konferencave punon pa internet sot.",
+        "Sepse kati i tretë punon me ruter të veçantë.",
+        "Sepse ekipi i pastrimit e kishte fikur tashmë sallën e konferencave.",
+        "Sepse Ardiani i kishte shkëputur më parë laptopët e sallës poshtë."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Nora shpjegon në dialog: \"It can't affect the conference room, since the third floor runs on a separate router.\""
+    },
+    {
+      "id": "b1-u05-l03b-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe që mungon në replikën e Ardianit nga dialogu (emër, një fjalë):",
+      "sentenceWithBlank": "Then what could be causing such a sudden ___ on our floor alone?",
+      "accepted": [
+        "outage"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në dialog Ardiani pyet: 'Then what could be causing such a sudden outage on our floor alone?'"
+    },
+    {
+      "id": "b1-u05-l03b-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialog Nora thotë: \"Actually, it can't be the server.\" Kujdes mikun e rremë: çfarë do të thotë 'Actually' këtu?",
+      "options": [
+        "aktualisht / pikërisht tani",
+        "me shpejtësi shumë të madhe",
+        "në fakt / për të qenë e saktë",
+        "zakonisht / pothuajse çdo ditë"
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Actually' është mik i rremë: do të thotë 'në fakt' (për të korrigjuar butësisht një supozim), kurse 'aktualisht' është 'currently'."
+    },
+    {
+      "id": "b1-u05-l03b-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe replikën e Norës nga dialogu: \"Duhet të jetë modemi ose porta lokale e rrjetit.\"",
+      "acceptedEn": [
+        "It must be the modem or the local gateway.",
+        "That must be the modem or the local gateway."
+      ],
+      "hintSq": "Përdor 'It must be the modem or the local gateway.'",
+      "errorTags": [],
+      "explanationSq": "Nora sheh dritën e kuqe që pulson dhe arrin në deduksionin: 'It must be the modem or the local gateway.'"
+    },
+    {
+      "id": "b1-u05-l03b-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto replikën e Norës nga dialogu: \"Nuk mund të përjashtojmë kabllim të dëmtuar pas raftit.\"",
+      "tokens": [
+        "can't",
+        "We",
+        "out",
+        "rule",
+        "wiring",
+        "damaged",
+        "the",
+        "behind",
+        "shelf",
+        "wirings",
+        "mustn't",
+        "to"
+      ],
+      "acceptedEn": [
+        "We can't rule out damaged wiring behind the shelf."
+      ],
+      "errorTags": [
+        "ALB_UNCOUNTABLE",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Nora thotë në dialog: 'we can't rule out damaged wiring behind the shelf' ('wiring' është i panumërueshëm)."
+    },
+    {
+      "id": "b1-u05-l03b-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo reagimin e Norës kur shikon pas stendës me elektrik dore dhe zgjidh çfarë zbulon:",
+      "audioTextEn": "Yes! The blue plug is hanging loose—your hunch was spot on!",
+      "options": [
+        "Kablloja me fibër është prerë plotësisht me gërshërë nga ekipi i pastrimit.",
+        "Modemi është nxehur tepër dhe duhet zëvendësuar me një model të ri.",
+        "Parandjenja e Ardianit ishte plotësisht e gabuar sepse priza ishte fiksuar mirë.",
+        "Spina blu është e liruar pas stendës, duke vërtetuar saktësisht parandjenjën e Ardianit."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'The blue plug is hanging loose' (spina blu varet e liruar) dhe 'your hunch was spot on' (parandjenja jote ishte fiks e saktë)."
+    },
+    {
+      "id": "b1-u05-l03b-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me deduksionin e Ardianit për të shkuarën në dialog (dy fjalë: 'might/could + have'):",
+      "sentenceWithBlank": "Someone ___ unplugged the main fiber cable by accident!",
+      "accepted": [
+        "might have",
+        "could have",
+        "may have"
+      ],
+      "errorTags": [],
+      "explanationSq": "Ardiani lidh lëvizjen e karrocës së printerit me ndërprerjen: 'Someone might have unplugged the main fiber cable by accident!'"
+    },
+    {
+      "id": "b1-u05-l03b-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për të formuar pyetjen e Ardianit nga dialogu:",
+      "tokens": [
+        "hardware",
+        "Could",
+        "be",
+        "there",
+        "a",
+        "inside",
+        "malfunction",
+        "the",
+        "box"
+      ],
+      "acceptedEn": [
+        "Could there be a hardware malfunction inside the box?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetja me modal mundësie formohet me përmbysje 'Could there be...?' ('Could there be a hardware malfunction inside the box?')."
+    },
+    {
+      "id": "b1-u05-l03b-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga replika e Ardianit për gjerësinë e bandës (një fjalë):",
+      "sentenceWithBlank": "Remember when ___ collapsed last month before the release?",
+      "accepted": [
+        "bandwidth"
+      ],
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "Në dialog Ardiani pyet: 'Remember when bandwidth collapsed last month before the release?'"
+    },
+    {
+      "id": "b1-u05-l03b-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe replikën e Ardianit: \"A ta rindez modemin tani, apo mund ta shkëpusë kjo edhe sallën e konferencave?\"",
+      "acceptedEn": [
+        "Should I reboot the modem right now, or might that disconnect the conference room too?",
+        "Should I reboot the modem now, or might that disconnect the conference room too?",
+        "Should I reboot the modem right now, or could that disconnect the conference room too?",
+        "Should I reboot the modem now, or might that disconnect the conference room?"
+      ],
+      "hintSq": "Përdor 'Should I reboot the modem ... or might/could that disconnect the conference room?'",
+      "errorTags": [],
+      "explanationSq": "Në dialog Ardiani përdor 'reboot the modem' dhe 'might that disconnect the conference room' për të pyetur rreth pasojës së mundshme."
+    },
+    {
+      "id": "b1-u05-l03b-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë mbyllëse të Norës: \"Le të regjistrojmë një raport të shkurtër për IT-në që ta fiksojnë kabllimin e liruar.\"",
+      "acceptedEn": [
+        "Let's log a brief report for IT so they can secure the loose wiring.",
+        "Let's file a brief report for IT so they can secure the loose wiring.",
+        "Let's log a short report for IT so they can secure the loose wiring.",
+        "Let's log a brief report for IT so they can fix the loose wiring."
+      ],
+      "hintSq": "Përdor 'Let's log a brief report for IT so they can secure the loose wiring.'",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "Nora e mbyll dialogun me: 'Let's still log a brief report for IT so they can secure the loose wiring before our next deadline.'"
+    }
+  ]
+}

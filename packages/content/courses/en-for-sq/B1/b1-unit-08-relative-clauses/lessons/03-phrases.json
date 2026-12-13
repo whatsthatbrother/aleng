@@ -1,20 +1,126 @@
 {
   "id": "b1-u08-l03-phrases",
   "unitId": "b1-u08-relative-clauses",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
-  "titleSq": "Fraza lidhëse për biseda të gjalla",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Fraza lidhëse B1 për rekomandime dhe biseda të rrjedhshme",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si të kalosh natyrshëm nga një temë te tjetra në bisedë",
+      "en": "As far as I know...  •  Speaking of which...  •  ...which reminds me...  •  The thing is...  •  Come to think of it...",
+      "noteSq": "Shumë fraza lidhëse të gjuhës së përditshme B1 përdorin vetë fjalitë lidhore ('Speaking of which', '...which reminds me', 'The person I mentioned earlier', 'The main reason why...'). Ato e bëjnë anglishten të tingëllojë menjëherë e natyrshme."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shprehjet lidhëse në biseda reale",
+      "items": [
+        {
+          "en": "As far as I know, the best physical therapist in the vicinity works along the promenade.",
+          "sq": "Me sa di unë, fizioterapisti më i mirë në rrethinë punon përgjatë shëtitores.",
+          "tokens": [
+            "As",
+            "far",
+            "as",
+            "I",
+            "know",
+            "the",
+            "best",
+            "physical",
+            "therapist",
+            "in",
+            "the",
+            "vicinity",
+            "works",
+            "along",
+            "the",
+            "promenade"
+          ]
+        },
+        {
+          "en": "We need a venue for Thursday's talk. Speaking of which, did Elira confirm the courtyard hub?",
+          "sq": "Na duhet një sallë për bisedën e së enjtes. Meqë ra fjala, a e konfirmoi Elira qendrën me oborr?",
+          "tokens": [
+            "We",
+            "need",
+            "a",
+            "venue",
+            "for",
+            "Thursday's",
+            "talk",
+            "Speaking",
+            "of",
+            "which",
+            "did",
+            "Elira",
+            "confirm",
+            "the",
+            "courtyard",
+            "hub"
+          ]
+        },
+        {
+          "en": "She is someone you can count on whenever a tricky client deadline comes up.",
+          "sq": "Ajo është dikush ku mund të mbështetesh sa herë del një afat i vështirë me klientin.",
+          "tokens": [
+            "She",
+            "is",
+            "someone",
+            "you",
+            "can",
+            "count",
+            "on",
+            "whenever",
+            "a",
+            "tricky",
+            "client",
+            "deadline",
+            "comes",
+            "up"
+          ]
+        },
+        {
+          "en": "Come to think of it, the advisor I mentioned earlier lives right behind that citadel.",
+          "sq": "Tani që po e mendoj, këshilltari që përmenda më parë jeton pikërisht pas asaj kalaje.",
+          "tokens": [
+            "Come",
+            "to",
+            "think",
+            "of",
+            "it",
+            "the",
+            "advisor",
+            "I",
+            "mentioned",
+            "earlier",
+            "lives",
+            "right",
+            "behind",
+            "that",
+            "citadel"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes gabimet me parafjalët dhe përsëritjet te frazat fikse",
+      "wrong": "As far as I know it... / Speaking of that... (në vend të 'which') / The person I mentioned him earlier...",
+      "right": "As far as I know... / Speaking of which... / The person I mentioned earlier...",
+      "whySq": "1) 'As far as I know' nuk merr kurrë 'it' në fund. 2) 'Speaking of which' lidhet direkt me temën e sapopërmendur. 3) Te 'The person I mentioned earlier' përemri kundrinor 'who' është hequr, prandaj KURRË mos shto 'him/her' pas 'mentioned'!"
+    }
+  ],
   "phrases": [
     {
       "id": "ph-b1-as-far-as-i-know",
       "textEn": "As far as I know...",
       "meaningSq": "Me sa di unë...",
       "register": "neutral",
-      "contextSq": "Kur jep një informacion duke treguar me modesti kufirin e sigurisë sate.",
-      "exampleEn": "As far as I know, the office stays open until six.",
-      "exampleSq": "Me sa di unë, zyra rri hapur deri në gjashtë.",
+      "contextSq": "Kur jep një informacion apo rekomandim duke treguar me modesti se bazohesh te dija jote aktuale.",
+      "exampleEn": "As far as I know, the chemist on the main boulevard stays open until ten.",
+      "exampleSq": "Me sa di unë, farmacisti në bulevardin kryesor rri hapur deri në dhjetë.",
       "cefr": "B1"
     },
     {
@@ -22,9 +128,9 @@
       "textEn": "Speaking of which...",
       "meaningSq": "Meqë ra fjala (për këtë)...",
       "register": "informal",
-      "contextSq": "Kalim shumë elegant te një temë që sapo u përmend në bisedë.",
-      "exampleEn": "We need a venue. Speaking of which, did Ana call the hotel?",
-      "exampleSq": "Na duhet një sallë. Meqë ra fjala, a e mori Ana hotelin?",
+      "contextSq": "Kalim shumë elegant te një pyetje ose temë e lidhur me atë që sapo u përmend në bisedë.",
+      "exampleEn": "Dr. Kola is wonderful. Speaking of which, my husband also needs a physical therapist.",
+      "exampleSq": "Dr. Kola është e mrekullueshme. Meqë ra fjala, edhe bashkëshortit tim i duhet një fizioterapist.",
       "cefr": "B1"
     },
     {
@@ -32,19 +138,59 @@
       "textEn": "The person I mentioned earlier...",
       "meaningSq": "Personi që përmenda më parë...",
       "register": "neutral",
-      "contextSq": "Përdorim natyral i fjalisë lidhore pa përemrin 'who/whom' (relative clause pa lidhëze).",
-      "exampleEn": "Here is the report I mentioned earlier.",
-      "exampleSq": "Ja raporti që përmenda më parë.",
+      "contextSq": "Përdorim natyral i fjalisë lidhore pa 'who' (dhe pa 'him/her' në fund!) për t'iu rikthyer dikujt nga biseda.",
+      "exampleEn": "The person I mentioned earlier just opened an architecture studio near the plaza.",
+      "exampleSq": "Personi që përmenda më parë sapo hapi një studio arkitekture pranë sheshit.",
       "cefr": "B1"
     },
     {
       "id": "ph-b1-the-thing-is",
       "textEn": "The thing is...",
-      "meaningSq": "Puna është se... / Çështja është se...",
+      "meaningSq": "Çështja është se... / Puna është se...",
       "register": "informal",
-      "contextSq": "Hapje shumë e natyrshme para se të shpjegosh arsyen kryesore.",
-      "exampleEn": "I'd love to join, but the thing is, I already promised my brother.",
-      "exampleSq": "Do të doja shumë të vija, por çështja është se i premtova vëllait.",
+      "contextSq": "Hapje e natyrshme para se të shpjegosh arsyen kryesore ose një kufizim praktik.",
+      "exampleEn": "The thing is, she has such a strong reputation that her schedule fills up fast.",
+      "exampleSq": "Çështja është se ajo ka një reputacion kaq të fortë saqë axhenda e saj mbushet shpejt.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u08-come-to-think-of-it",
+      "textEn": "Come to think of it...",
+      "meaningSq": "Tani që po e mendoj...",
+      "register": "informal",
+      "contextSq": "Kur të kujtohet papritur një detaj i dobishëm gjatë bisedës.",
+      "exampleEn": "Come to think of it, our Zurich branch hired two interns from Pristina last month.",
+      "exampleSq": "Tani që po e mendoj, dega jonë e Cyrihut punësoi dy praktikantë nga Prishtina muajin e kaluar.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u08-the-reason-why",
+      "textEn": "The main reason why...",
+      "meaningSq": "Arsyeja kryesore pse...",
+      "register": "neutral",
+      "contextSq": "Për të theksuar shkakun kryesor në rekomandime, intervista apo diskutime profesionale.",
+      "exampleEn": "The main reason why newcomers join the association is its supportive mentorship circle.",
+      "exampleSq": "Arsyeja kryesore pse të ardhurit e rinj i bashkohen shoqatës është rrethi i saj mbështetës i mentorimit.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u08-which-reminds-me",
+      "textEn": "...which reminds me...",
+      "meaningSq": "...gjë që më kujton...",
+      "register": "neutral",
+      "contextSq": "Klauzolë lidhore bisedore me ', which' kur diçka që sapo u tha të kujton një detyrë apo informacion tjetër.",
+      "exampleEn": "The pharmacy stays open late, which reminds me—I should text you Dr. Kola's number.",
+      "exampleSq": "Farmacia rri hapur deri vonë, gjë që më kujton — duhet të të dërgoj numrin e Dr. Kolës.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u08-someone-you-can-count-on",
+      "textEn": "Someone you can count on",
+      "meaningSq": "Dikush ku mund të mbështetesh",
+      "register": "neutral",
+      "contextSq": "Shprehje e ngrohtë dhe e natyrshme (fjali lidhore pa 'who') për të rekomanduar një person të besueshëm.",
+      "exampleEn": "Besnik is someone you can count on when a client project gets urgent.",
+      "exampleSq": "Besniku është dikush ku mund të mbështetesh kur një projekt me klientin bëhet urgjent.",
       "cefr": "B1"
     }
   ],
@@ -52,132 +198,195 @@
     {
       "id": "b1-u08-l3-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Shoku po flet për dizajnerët, dhe ti kujtohesh të pyesësh për intervistën. Si e hap fjalinë?",
+      "promptSq": "Po flisni për mjekët e lagjes dhe ti kujtohesh të pyesësh se si shkoi vizita në klinikë. Cila hapje është më e natyrshmja?",
       "options": [
-        "Under construction, how did the interview go?",
-        "Speaking of which, how did the interview go?",
-        "As far as I know, how did it go?",
-        "Run out of time."
+        "As far as I know, how did the clinic visit go?",
+        "The main reason why, how did it go?",
+        "The thing is, how did your clinic visit go this week?",
+        "Speaking of which, how did the clinic visit go?"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'Speaking of which' = meqë ra fjala për këtë."
+      "explanationSq": "'Speaking of which' = meqë ra fjala për këtë — lidh drejtpërdrejt pyetjen me temën e sapopërmendur."
     },
     {
       "id": "b1-u08-l3-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh frazat lidhëse me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "As far as I know",
-          "sq": "Me sa di unë"
-        },
-        {
-          "id": "p2",
-          "en": "Speaking of which",
-          "sq": "Meqë ra fjala"
-        },
-        {
-          "id": "p3",
-          "en": "The thing is...",
-          "sq": "Çështja është se..."
-        },
-        {
-          "id": "p4",
-          "en": "the person I mentioned",
-          "sq": "personi që përmenda"
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në klauzolën lidhore bisedore ('gjë që më kujton'):",
+      "sentenceWithBlank": "Her office is behind the citadel, ___ reminds me—I should send you her phone number.",
+      "accepted": [
+        "which"
       ],
       "errorTags": [],
-      "explanationSq": "Shprehje B1 që e bëjnë bisedën të rrjedhshme."
+      "explanationSq": "Pas presjes përdoret gjithmonë 'which' ('...which reminds me...'), kurrë 'that' ose 'what'."
     },
     {
       "id": "b1-u08-l3-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "As far as I know, the founder still lives in Prishtina.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "As far as I know, the founder still lives in a quiet suburb near Pristina.",
       "options": [
-        "Meqë ra fjala, nuk kam qenë kurrë atje.",
-        "Me sa di unë, themeluesi jeton ende në Prishtinë.",
-        "Çështja është se selia u mbyll.",
-        "ul zërin / refuzoj (një ofertë)"
+        "Me sa di unë, themeluesi jeton ende në një periferi të qetë pranë Prishtinës.",
+        "Meqë ra fjala, themeluesi e mbylli degën kryesore në Prishtinë muajin e kaluar.",
+        "Çështja është se periferi e qetë pranë Prishtinës nuk ka ende seli qendrore.",
+        "Tani që po e mendoj, themeluesi u shpërngul në Cyrih pesë vjet më parë."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'As far as I know' = me sa di unë."
+      "explanationSq": "'As far as I know' = me sa di unë; 'quiet suburb' = periferi e qetë."
     },
     {
       "id": "b1-u08-l3-ex4",
       "kind": "translate_en_sq",
-      "promptEn": "The thing is, we need a reliable partner.",
+      "promptEn": "The thing is, we need a reliable advisor you can count on.",
       "acceptedSq": [
-        "Çështja është se na duhet një partner i besueshëm.",
-        "Puna është se na duhet një partner i besueshëm."
+        "Çështja është se na duhet një këshilltar i besueshëm ku mund të mbështetesh.",
+        "Puna është se na duhet një këshilltar i besueshëm ku mund të mbështetesh.",
+        "Çështja është se na duhet një këshilltar i besueshëm te i cili mund të mbështetesh.",
+        "Puna është se na duhet një këshilltar i besueshëm te i cili mund të mbështetesh."
       ],
-      "hintSq": "'The thing is' = puna / çështja është se...",
+      "hintSq": "'The thing is' = çështja/puna është se; 'you can count on' = ku mund të mbështetesh.",
       "errorTags": [],
-      "explanationSq": "Hapje natyrale kur sqaron një nevojë."
+      "explanationSq": "Kombinim tipik B1 i dy shprehjeve të këtij mësimi: 'The thing is' dhe 'someone/an advisor you can count on'."
     },
     {
       "id": "b1-u08-l3-ex5",
       "kind": "word_bank",
-      "promptSq": "Formo frazën: Me sa di unë, ajo është shumë e talentuar.",
+      "promptSq": "Formo fjalinë (mos shto 'it'!): \"Me sa di unë, ajo është një planifikuese shumë e talentuar.\"",
       "tokens": [
+        "talented",
         "As",
+        "is",
         "far",
-        "as",
+        "a",
         "I",
+        "very",
+        "planner",
+        "as",
         "know",
         "she",
-        "is",
-        "talented",
-        "to",
-        "are",
-        "the"
+        "it",
+        "that"
       ],
       "acceptedEn": [
-        "As far as I know, she is talented."
+        "As far as I know, she is a very talented planner.",
+        "As far as I know she is a very talented planner."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Struktura fikse: 'As far as I know,'."
+      "explanationSq": "Struktura fikse është 'As far as I know,' — pa 'it' ose 'that' në fund."
     },
     {
       "id": "b1-u08-l03-phrases-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
-      "audioTextEn": "As far as I know...",
+      "promptSq": "Dëgjo shprehjen në kontekst dhe zgjidh çfarë nënkupton folësi:",
+      "audioTextEn": "The main reason why residents love this district is the sunny courtyard where kids play safely.",
       "options": [
-        "pikë kthese / arritje e rëndësishme",
-        "Ah, sikur të kisha dëgjuar më herët!",
-        "Me sa di unë...",
-        "Duke marrë parasysh gjithçka, përfundimi i 12 njësive B1 është një arritje për t'u krenuar."
+        "Banorët po ankohen se oborri me diell është shumë i zhurmshëm për fëmijët.",
+        "Arsyeja kryesore pse banorët e duan këtë lagje është oborri me diell ku fëmijët luajnë të sigurt.",
+        "Tani që po e mendon, folësi dëshiron të shpërngulet në një periferi tjetër.",
+        "Meqë ra fjala, oborri i lagjes do të mbyllet javën tjetër për rikonstruksion."
       ],
-      "correctIndex": 2,
-      "explanationSq": "\"As far as I know...\" do të thotë \"Me sa di unë...\". Kur jep një informacion duke treguar me modesti kufirin e sigurisë sate.",
-      "errorTags": []
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'The main reason why...' = Arsyeja kryesore pse..."
     },
     {
       "id": "b1-u08-l03-phrases-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto frazën reale në anglisht: \"Meqë ra fjala (për këtë)...\"",
+      "promptSq": "Ndërto frazën (pa 'him' pas 'mentioned'!): \"Personi që përmenda më parë drejton një studio dizajni.\"",
       "tokens": [
-        "Speaking",
-        "of",
+        "runs",
+        "I",
+        "design",
+        "earlier",
+        "studio",
+        "The",
+        "a",
+        "person",
+        "mentioned",
+        "him",
         "which",
-        "to",
-        "is",
-        "are"
+        "that's"
       ],
       "acceptedEn": [
-        "Speaking of which..."
+        "The person I mentioned earlier runs a design studio.",
+        "The person I mentioned earlier runs a design studio"
       ],
-      "explanationSq": "Shprehja natyrale është: \"Speaking of which...\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'The person I mentioned earlier' nuk merr kurrë 'him' pas 'mentioned'."
+    },
+    {
+      "id": "b1-u08-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Gjatë bisedës të kujtohet papritur se Ardi punon pikërisht pranë atij sheshi. Cila fjali e shpreh më natyrshëm këtë?",
+      "options": [
+        "Come to think of it, Ardi works near that plaza.",
+        "The person I mentioned earlier, Ardi works near the plaza.",
+        "Someone you can count on, Ardi works nearby.",
+        "The main reason why, Ardi lives near the quiet plaza."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Come to think of it...' = tani që po e mendoj (kur të vjen papritur ndërmend një fakt i dobishëm)."
+    },
+    {
+      "id": "b1-u08-l03-phrases-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën që mbyll shprehjen 'dikush ku mund të mbështetesh':",
+      "sentenceWithBlank": "Dr. Nora Kola is definitely someone you can count ___ in an emergency.",
+      "accepted": [
+        "on"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Folja frazore është 'count on someone' -> 'someone you can count on'."
+    },
+    {
+      "id": "b1-u08-l03-phrases-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me frazën B1: \"Çështja është se axhenda e saj mbushet shumë shpejt.\"",
+      "acceptedEn": [
+        "The thing is, her schedule fills up very fast.",
+        "The thing is her schedule fills up very fast.",
+        "The thing is, her schedule fills up really fast.",
+        "The thing is, her schedule fills up quickly."
+      ],
+      "hintSq": "Fillo me 'The thing is,'.",
+      "errorTags": [],
+      "explanationSq": "'The thing is, her schedule fills up very fast.'"
+    },
+    {
+      "id": "b1-u08-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me frazën B1: \"Arsyeja kryesore pse u bashkova me shoqatën është rrethi mbështetës i mentorëve.\"",
+      "acceptedEn": [
+        "The main reason why I joined the association is the supportive circle of mentors.",
+        "The main reason I joined the association is the supportive circle of mentors.",
+        "The main reason why I joined the association is its supportive circle of mentors."
+      ],
+      "hintSq": "Fillo me 'The main reason why I joined the association is...'.",
+      "errorTags": [],
+      "explanationSq": "'The main reason why...' lidh qartë shkakun kryesor me rezultatin."
+    },
+    {
+      "id": "b1-u08-l03-phrases-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe me frazën B1: \"Meqë ra fjala, a e takove praktikantin që përmenda më parë?\"",
+      "acceptedEn": [
+        "Speaking of which, did you meet the intern I mentioned earlier?",
+        "Speaking of which, did you meet the intern who I mentioned earlier?",
+        "Speaking of which, did you meet the intern that I mentioned earlier?"
+      ],
+      "hintSq": "Përdor 'Speaking of which,' dhe 'the intern I mentioned earlier' (pa 'him'!).",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "'Speaking of which, did you meet the intern I mentioned earlier?' — pa 'him' pas 'mentioned'!"
     }
   ]
 }

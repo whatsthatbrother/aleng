@@ -1,129 +1,205 @@
 {
   "id": "b1-u05-l04-checkpoint",
   "unitId": "b1-u05-modals-deduction",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Supozimet dhe siguria (Modals of Deduction)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 7,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u05-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh supozimin e saktë:",
+      "promptSq": "Shoku yt fjeti njëmbëdhjetë orë rresht dhe sapo piu kafe. Cili supozim logjik është 100% i saktë?",
       "options": [
-        "He can't be tired—he slept 11 hours!",
-        "He mustn't be tired—he slept 11 hours!",
-        "He must to be rested.",
-        "He has been studying medicine since 2022."
+        "He mustn't be tired after sleeping eleven hours!",
+        "He must to be rested after sleeping eleven hours!",
+        "He can't be tired—he slept eleven hours!",
+        "He doesn't must be tired after eleven hours of sleep!"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [],
-      "explanationSq": "'Can't be' shpreh pamundësi logjike."
+      "explanationSq": "'Can't be' shpreh pamundësi logjike (~95% siguri mohuese), kurse 'mustn't' përdoret vetëm për ndalim."
     },
     {
       "id": "b1-u05-l4-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalën kyçe:",
-      "sentenceWithBlank": "I have no ___ where I put my sunglasses.",
+      "promptSq": "Plotëso fjalën kyçe që do të thotë 'shenjë e lehtë / sugjerim' (fillon me 'h', një fjalë):",
+      "sentenceWithBlank": "The fresh pencil marks near apartment 4B gave Besnik a subtle ___.",
       "accepted": [
-        "clue",
-        "idea"
-      ],
-      "options": [
-        "clue",
-        "doubt",
-        "likely",
-        "obvious"
+        "hint",
+        "clue"
       ],
       "errorTags": [],
-      "explanationSq": "'I have no clue' = S'kam asnjë ide."
+      "explanationSq": "'Give someone a subtle hint' = i jap dikujt një shenjë/gjurmë të lehtë."
     },
     {
       "id": "b1-u05-l4-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Ajo sigurisht është në një takim tani.",
+      "promptSq": "Ndërto fjalinë: \"Ajo sigurisht është në një takim me klientin tani.\"",
       "tokens": [
-        "She",
         "must",
-        "be",
+        "She",
         "in",
+        "be",
+        "client",
         "a",
-        "meeting",
         "now",
+        "meeting",
         "to",
         "is",
-        "are"
+        "musts"
       ],
       "acceptedEn": [
-        "She must be in a meeting now."
+        "She must be in a client meeting now."
       ],
       "errorTags": [
-        "ALB_ARTICLE_OMISSION"
+        "ALB_ARTICLE_OMISSION",
+        "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Must be in a meeting' = jam i sigurt që është në takim."
+      "explanationSq": "'Must be in a client meeting' (pa 'to' pas 'must' dhe me nyjën 'a' para 'client meeting')."
     },
     {
       "id": "b1-u05-l4-ex4",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ka kuptim.",
+      "promptSq": "Përkthe: Kjo ka plotësisht kuptim — nuk mund të jetë serveri kryesor.",
       "acceptedEn": [
-        "That makes sense.",
-        "It makes sense."
+        "That makes complete sense—it can't be the main server.",
+        "That makes total sense—it can't be the main server.",
+        "That makes complete sense, it can't be the main server.",
+        "That makes total sense, it can't be the main server.",
+        "That makes complete sense—it cannot be the main server.",
+        "It makes complete sense—it can't be the main server."
       ],
-      "hintSq": "Përdor 'makes sense'.",
+      "hintSq": "Përdor 'makes complete/total sense' (jo 'does sense') dhe 'can't be' (jo 'mustn't be').",
       "errorTags": [
         "ALB_MAKE_DO"
       ],
-      "explanationSq": "Gjithmonë 'make sense' (jo 'do sense')."
+      "explanationSq": "Dy rregulla kyçe të njësisë: 'make sense' (kurrë 'do sense') dhe 'can't be' (kurrë 'mustn't be')."
     },
     {
       "id": "b1-u05-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
-      "audioTextEn": "There is no doubt that practice improves confidence.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "There is no doubt that someone must have disconnected the corridor gateway by mistake.",
       "options": [
-        "Është e vështirë ta thuash nëse ndihmon.",
-        "Ajo dyshon se do të ketë shi.",
-        "Ata nuk munden ta përballojnë qiranë.",
-        "Nuk ka dyshim se praktika e rrit vetëbesimin."
+        "Është e vështirë ta thuash nëse porta e korridorit ka qenë ndonjëherë e lidhur.",
+        "Nuk lejohet që askush ta prekë portën e korridorit pa leje nga IT-ja.",
+        "Është e pamundur që dikush ta ketë shkëputur gabimisht portën e korridorit.",
+        "Nuk ka asnjë dyshim se dikush sigurisht e ka shkëputur gabimisht portën e korridorit."
       ],
       "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'There is no doubt' = nuk ka dyshim."
+      "explanationSq": "'There is no doubt' = nuk ka asnjë dyshim; 'must have disconnected' = sigurisht e ka shkëputur."
     },
     {
       "id": "b1-u05-l4-ex6",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Rendit fjalët për të formuar një frazë këshilluese B1 kundër gjykimit të nxituar:",
       "tokens": [
-        "He",
-        "might",
-        "know",
-        "the",
-        "explanation"
+        "jump",
+        "Let's",
+        "conclusions",
+        "not",
+        "before",
+        "to",
+        "checking",
+        "proof",
+        "the"
       ],
       "acceptedEn": [
-        "He might know the explanation."
+        "Let's not jump to conclusions before checking the proof."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Might + know' (mundësi)."
+      "explanationSq": "'Let's not jump to conclusions before checking the proof.' kombinon shprehjen kyçe me 'before + -ing'."
     },
     {
       "id": "b1-u05-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"likely\"?",
+      "promptSq": "Cila fjali përdor saktë deduksionin e së shkuarës ('must have + V3') dhe fjalorin e njësisë?",
       "options": [
-        "çdo ditë",
-        "me gjasa / e mundshme",
-        "në kohë",
-        "në mëngjes"
+        "The plumber must swapped the meter tags.",
+        "The plumber must has swapped the meter tags.",
+        "The plumber mustn't have swapped the meter tags.",
+        "The plumber must have swapped the meter tags during the kitchen renovation."
       ],
-      "correctIndex": 1,
-      "explanationSq": "\"likely\" do të thotë \"me gjasa / e mundshme\". Shembull: \"It is likely to snow in the mountains tonight.\"",
-      "errorTags": []
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Pas modalit vjen gjithmonë 'have + V3' ('must have swapped'), kurrë 'has' dhe kurrë direkt 'swapped'."
+    },
+    {
+      "id": "b1-u05-l04-checkpoint-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me deduksionin e pamundësisë në të shkuarën (dy fjalë: 'can't/couldn't + have'):",
+      "sentenceWithBlank": "She was in Rome all week, so she ___ left those fingerprints in our Tirana office.",
+      "accepted": [
+        "can't have",
+        "couldn't have",
+        "cannot have"
+      ],
+      "errorTags": [],
+      "explanationSq": "Një alibi e qartë e bën të pamundur veprimin e shkuar -> 'can't have / couldn't have left'."
+    },
+    {
+      "id": "b1-u05-l04-checkpoint-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj fjalinë duke përdorur 'must have + V3': \"I'm sure she forgot her boarding pass at home.\"",
+      "acceptedEn": [
+        "She must have forgotten her boarding pass at home.",
+        "She must've forgotten her boarding pass at home."
+      ],
+      "hintSq": "Përdor 'She must have forgotten her boarding pass at home.'",
+      "errorTags": [],
+      "explanationSq": "'I'm sure she forgot' kthehet në deduksion për të shkuarën: 'She must have forgotten' (jo 'must has' dhe jo 'must forgot')."
+    },
+    {
+      "id": "b1-u05-l04-checkpoint-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Nuk mund të përjashtojmë një anomali në leximin e matësit.",
+      "acceptedEn": [
+        "We can't rule out an anomaly in the meter reading.",
+        "We cannot rule out an anomaly in the meter reading."
+      ],
+      "hintSq": "Përdor 'We can't rule out an anomaly in the meter reading.'",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'Rule out' (përjashtoj) + 'an anomaly' (me nyjën 'an' para zanores) + 'meter reading'."
+    },
+    {
+      "id": "b1-u05-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Dikush mund ta ketë shkëputur modemin, ose mund të jetë një defekt kabllimi.",
+      "acceptedEn": [
+        "Someone might have disconnected the modem, or it could be a wiring fault.",
+        "Someone could have disconnected the modem, or it might be a wiring fault.",
+        "Someone might have disconnected the modem, or it might be a wiring fault.",
+        "Someone may have disconnected the modem, or it could be a wiring fault.",
+        "Someone might have unplugged the modem, or it could be a wiring fault."
+      ],
+      "hintSq": "Kombino deduksionin e së shkuarës ('might have disconnected') me të tashmen ('could/might be a wiring fault').",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "Tregon zotërim të plotë B1: kalon natyrshëm nga deduksioni i së shkuarës ('might have disconnected') te e tashmja ('could be a wiring fault')."
+    },
+    {
+      "id": "b1-u05-l04-checkpoint-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Korrigjo dy gabimet në këtë fjali: \"She must has missed the flight, and that mustn't be her suitcase.\"",
+      "acceptedEn": [
+        "She must have missed the flight, and that can't be her suitcase.",
+        "She must have missed the flight, and that cannot be her suitcase.",
+        "She must've missed the flight, and that can't be her suitcase.",
+        "She must have missed the flight and that can't be her suitcase."
+      ],
+      "hintSq": "Korrigjo 'must has' -> 'must have' dhe 'mustn't be' -> 'can't be'.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Dy kurthet kryesore të njësisë të zgjidhura: pas modalit përdoret gjithmonë 'have' ('must have missed') dhe pamundësia logjike është 'can't be'."
     }
   ]
 }

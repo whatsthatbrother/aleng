@@ -3,9 +3,174 @@
   "unitId": "b1-u07-passive-voice",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Prodhimi, lajmet dhe proceset",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Prodhimi, eksporti dhe mirëmbajtja: Foljet kyçe të pësoreve",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Foljet e procesit nga fusha te konsumatori (be + V3)",
+      "en": "harvest -> extract -> process -> inspect -> certify -> seal & label -> package -> export & distribute",
+      "noteSq": "Këto folje veprimi përdoren kryesisht në formën pësore ('are harvested', 'is extracted', 'was certified', 'will be distributed') sepse në proceset industriale dhe bujqësore rëndësi ka vetë produkti, jo emri i punëtorit."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Katër familje foljesh për proceset dhe shërbimet teknike",
+      "headers": [
+        "Faza / Fusha",
+        "Folje kyçe (V1 -> V3)",
+        "Kuptimi në shqip"
+      ],
+      "rows": [
+        [
+          "Prodhim & përpunim",
+          "manufacture / assemble / produce / process -> -ed/-d",
+          "prodhoj në fabrikë / montoj / prodhoj / përpunoj"
+        ],
+        [
+          "Bujqësi & paketim",
+          "harvest / extract / seal / label / package -> -ed/-d",
+          "vjel / nxjerr / vulos / etiketoj / paketoj"
+        ],
+        [
+          "Cilësi & tregti",
+          "inspect / certify / approve / export / import / distribute",
+          "inspektoj / certifikoj / miratoj / eksportoj / importoj / shpërndaj"
+        ],
+        [
+          "Ndërtim & mirëmbajtje",
+          "construct / mount / repair / service / restore / swap / recycle",
+          "ndërtoj / montoj / riparoj / bëj servis / restauroj / ndërroj / ricikloj"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Foljet e procesit në fjali reale të formës pësore",
+      "items": [
+        {
+          "en": "These glass olive oil bottles are manufactured and sealed locally in Berat.",
+          "sq": "Këto shishe qelqi vaji ulliri prodhohen dhe vulosen në vend në Berat.",
+          "tokens": [
+            "These",
+            "glass",
+            "olive",
+            "oil",
+            "bottles",
+            "are",
+            "manufactured",
+            "and",
+            "sealed",
+            "locally",
+            "in",
+            "Berat"
+          ]
+        },
+        {
+          "en": "Every export sample must be inspected and certified by an independent laboratory.",
+          "sq": "Çdo mostër eksporti duhet të inspektohet dhe certifikohet nga një laborator i pavarur.",
+          "tokens": [
+            "Every",
+            "export",
+            "sample",
+            "must",
+            "be",
+            "inspected",
+            "and",
+            "certified",
+            "by",
+            "an",
+            "independent",
+            "laboratory"
+          ]
+        },
+        {
+          "en": "The historic stone bridge is being restored carefully this autumn.",
+          "sq": "Ura historike prej guri po restaurohet me kujdes këtë vjeshtë.",
+          "tokens": [
+            "The",
+            "historic",
+            "stone",
+            "bridge",
+            "is",
+            "being",
+            "restored",
+            "carefully",
+            "this",
+            "autumn"
+          ]
+        },
+        {
+          "en": "The updated firmware will be released and distributed to all customers tomorrow.",
+          "sq": "Versioni i përditësuar i softuerit do të publikohet dhe shpërndahet te të gjithë klientët nesër.",
+          "tokens": [
+            "The",
+            "updated",
+            "firmware",
+            "will",
+            "be",
+            "released",
+            "and",
+            "distributed",
+            "to",
+            "all",
+            "customers",
+            "tomorrow"
+          ]
+        },
+        {
+          "en": "Defective batteries are swapped at the service desk and recycled safely.",
+          "sq": "Bateritë me defekt ndërrohen te sporteli i servisit dhe riciklohen në mënyrë të sigurt.",
+          "tokens": [
+            "Defective",
+            "batteries",
+            "are",
+            "swapped",
+            "at",
+            "the",
+            "service",
+            "desk",
+            "and",
+            "recycled",
+            "safely"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes gabimin e foljes së zhveshur pas 'is/was/will be'",
+      "wrong": "The olive oil is export to Vienna and the bottles are seal by machines.",
+      "right": "The olive oil is exported to Vienna and the bottles are sealed by machines.",
+      "whySq": "Në shqip 'eksportohet / vulosen' është një fjalë e vetme, por në anglisht pas 'is/are/was/will be' folja kryesore duhet GJITHMONË në pjesoren V3 ('exported', 'sealed', 'approved')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila folje do të thotë 'nxjerr vajin ose lëngun nga fruti me anë të shtypjes'?",
+      "options": [
+        "announce",
+        "extract",
+        "swap",
+        "construct"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Extract' përdoret për nxjerrjen e vajit, lëngut ose të dhënave nga burimi fillestar ('cold-extracted olive oil')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Kur një pajisje ka një pjesë të prishur dhe tekniku e heq atë duke vënë një të re në vend të saj, cila folje e përshkruan më saktë veprimin?",
+      "options": [
+        "harvest",
+        "import",
+        "swap",
+        "certify"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Swap' (shpesh 'swap out') do të thotë 'ndërroj / këmbej një pjesë me një tjetër'."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-manufacture",
@@ -16,50 +181,50 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "prodhoj (në fabrikë / në masë)",
+          "meaningSq": "prodhoj në shkallë industriale / në fabrikë",
           "exampleEn": "These olive oil bottles are manufactured locally.",
           "exampleSq": "Këto shishe vaji ulliri prodhohen në vend.",
           "collocations": [
-            "manufactured in",
-            "local manufacturer"
+            "manufactured locally",
+            "manufacture components"
           ]
         }
       ]
     },
     {
       "id": "v-b1-deliver",
-      "lemma": "deliver",
+      "lemma": "distribute",
       "pos": "verb",
-      "ipaUs": "/dɪˈlɪvər/",
-      "ipaUk": "/dɪˈlɪvə/",
+      "ipaUs": "/dɪˈstrɪbjuːt/",
+      "ipaUk": "/dɪˈstrɪbjuːt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "dorëzoj / shpërndaj (porosi, pako)",
-          "exampleEn": "Your package will be delivered tomorrow afternoon.",
-          "exampleSq": "Pakoja juaj do të dorëzohet nesër pasdite.",
+          "meaningSq": "shpërndaj mallra ose produkte në pika shitjeje",
+          "exampleEn": "Sealed cartons are distributed to specialty shops across Europe.",
+          "exampleSq": "Kutitë e vulosura shpërndahen në dyqane të specializuara anembanë Europës.",
           "collocations": [
-            "delivered on time",
-            "deliver a speech"
+            "widely distributed",
+            "distribute goods"
           ]
         }
       ]
     },
     {
       "id": "v-b1-publish",
-      "lemma": "publish",
+      "lemma": "release",
       "pos": "verb",
-      "ipaUs": "/ˈpʌblɪʃ/",
-      "ipaUk": "/ˈpʌblɪʃ/",
+      "ipaUs": "/rɪˈliːs/",
+      "ipaUk": "/rɪˈliːs/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "publikoj / botoj",
-          "exampleEn": "The new textbook was published last autumn.",
-          "exampleSq": "Libri i ri shkollor u botua vjeshtën e kaluar.",
+          "meaningSq": "hedh në treg / publikoj zyrtarisht (produkt, version, raport)",
+          "exampleEn": "The new app version will be released tomorrow afternoon.",
+          "exampleSq": "Versioni i ri i aplikacionit do të hidhet në treg nesër pasdite.",
           "collocations": [
-            "publish an article",
-            "newly published"
+            "newly released",
+            "release an update"
           ]
         }
       ]
@@ -73,12 +238,12 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "shpik (për herë të parë)",
-          "exampleEn": "The World Wide Web was invented in 1989.",
-          "exampleSq": "Rrjeti botëror (Web) u shpik në vitin 1989.",
+          "meaningSq": "shpik për herë të parë (pajisje, teknologji)",
+          "exampleEn": "The World Wide Web was invented by Tim Berners-Lee in 1989.",
+          "exampleSq": "Rrjeti botëror (Web) u shpik nga Tim Berners-Lee në vitin 1989.",
           "collocations": [
             "invented by",
-            "modern invention"
+            "invent a device"
           ]
         }
       ]
@@ -92,12 +257,12 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "njoftoj zyrtarisht / shpall",
-          "exampleEn": "The winners will be announced on Friday.",
-          "exampleSq": "Fituesit do të shpallen të premten.",
+          "meaningSq": "njoftoj zyrtarisht / shpall publikisht",
+          "exampleEn": "The export award winners will be announced on Friday.",
+          "exampleSq": "Fituesit e çmimit të eksportit do të shpallen të premten.",
           "collocations": [
             "officially announced",
-            "announce a plan"
+            "announce a recall"
           ]
         }
       ]
@@ -111,12 +276,12 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "miratoj / aprovoj",
-          "exampleEn": "Our travel budget was finally approved this morning.",
-          "exampleSq": "Buxheti ynë i udhëtimit u miratua më në fund këtë mëngjes.",
+          "meaningSq": "miratoj / aprovoj zyrtarisht (kërkesë, buxhet, cilësi)",
+          "exampleEn": "Your replacement claim has already been approved by our supervisor.",
+          "exampleSq": "Kërkesa juaj për zëvendësim është miratuar tashmë nga mbikëqyrësi ynë.",
           "collocations": [
             "approved by",
-            "approve a request"
+            "approve a claim"
           ]
         }
       ]
@@ -130,12 +295,373 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "riparoj / rregulloj",
+          "meaningSq": "riparoj / rregulloj (pajisje, infrastrukturë)",
           "exampleEn": "The old stone bridge is being repaired this month.",
           "exampleSq": "Ura e vjetër prej guri po riparohet këtë muaj.",
           "collocations": [
             "being repaired",
-            "under repair"
+            "repaired free of charge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-08",
+      "lemma": "assemble",
+      "pos": "verb",
+      "ipaUs": "/əˈsɛmbəl/",
+      "ipaUk": "/əˈsɛmbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "montoj / bashkoj pjesët e një pajisjeje",
+          "exampleEn": "Each electric bicycle is assembled by hand before testing.",
+          "exampleSq": "Çdo biçikletë elektrike montohet me dorë para testimit.",
+          "collocations": [
+            "assembled by hand",
+            "assemble parts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-09",
+      "lemma": "produce",
+      "pos": "verb",
+      "ipaUs": "/prəˈduːs/",
+      "ipaUk": "/prəˈdjuːs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "prodhoj (ushqime, mallra, energji)",
+          "exampleEn": "High-grade olive oil is produced in the hills around Berat.",
+          "exampleSq": "Vaji i ullirit i cilësisë së lartë prodhohet në kodrat rreth Beratit.",
+          "collocations": [
+            "locally produced",
+            "produce energy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-10",
+      "lemma": "process",
+      "pos": "verb",
+      "ipaUs": "/ˈprɑːsɛs/",
+      "ipaUk": "/ˈprəʊsɛs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "përpunoj (lëndë të parë, porosi, kërkesë)",
+          "exampleEn": "All warranty requests are processed within forty-eight hours.",
+          "exampleSq": "Të gjitha kërkesat e garancisë përpunohen brenda dyzet e tetë orësh.",
+          "collocations": [
+            "process an order",
+            "processed quickly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-11",
+      "lemma": "extract",
+      "pos": "verb",
+      "ipaUs": "/ɪkˈstrækt/",
+      "ipaUk": "/ɪkˈstrækt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "nxjerr / përftoj (vaj, lëng, mineral)",
+          "exampleEn": "The oil is extracted below twenty-seven degrees Celsius.",
+          "exampleSq": "Vaji nxirret nën njëzet e shtatë gradë Celsius.",
+          "collocations": [
+            "cold-extracted oil",
+            "extract raw materials"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-12",
+      "lemma": "harvest",
+      "pos": "verb",
+      "ipaUs": "/ˈhɑːrvɪst/",
+      "ipaUk": "/ˈhɑːvɪst/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "vjel / korr prodhimin bujqësor",
+          "exampleEn": "The olives are harvested by hand every November.",
+          "exampleSq": "Ullinjtë vilen me dorë çdo nëntor.",
+          "collocations": [
+            "harvested by hand",
+            "harvest crops"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-13",
+      "lemma": "seal",
+      "pos": "verb",
+      "ipaUs": "/siːl/",
+      "ipaUk": "/siːl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "vulos / mbyll hermetikisht",
+          "exampleEn": "Every bottle is sealed tightly to keep oxygen out.",
+          "exampleSq": "Çdo shishe vuloset fort për të mbajtur oksigjenin jashtë.",
+          "collocations": [
+            "sealed tightly",
+            "seal a parcel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-14",
+      "lemma": "label",
+      "pos": "verb",
+      "ipaUs": "/ˈleɪbəl/",
+      "ipaUk": "/ˈleɪbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "etiketoj / vendos etiketë informuese",
+          "exampleEn": "The fragile box wasn't labeled properly before dispatch.",
+          "exampleSq": "Kutia e brishtë nuk ishte etiketuar siç duhet para nisjes.",
+          "collocations": [
+            "clearly labeled",
+            "labeled as fragile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-15",
+      "lemma": "package",
+      "pos": "verb",
+      "ipaUs": "/ˈpækɪdʒ/",
+      "ipaUk": "/ˈpækɪdʒ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "paketoj / ambalazhoj për transport ose shitje",
+          "exampleEn": "Glassware must be packaged in protective foam before shipping.",
+          "exampleSq": "Pajisjet prej qelqi duhet të paketohen me shkumë mbrojtëse para dërgesës.",
+          "collocations": [
+            "carefully packaged",
+            "package for export"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-16",
+      "lemma": "inspect",
+      "pos": "verb",
+      "ipaUs": "/ɪnˈspɛkt/",
+      "ipaUk": "/ɪnˈspɛkt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "inspektoj / kontrolloj imtësisht cilësinë",
+          "exampleEn": "Every batch is inspected by a specialist before it leaves the mill.",
+          "exampleSq": "Çdo seri prodhimi inspektohet nga një specialist para se të largohet nga mulliri.",
+          "collocations": [
+            "thoroughly inspected",
+            "inspect a shipment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-17",
+      "lemma": "certify",
+      "pos": "verb",
+      "ipaUs": "/ˈsɜːrtɪfaɪ/",
+      "ipaUk": "/ˈsɜːtɪfaɪ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "certifikoj / vërtetoj zyrtarisht standardin",
+          "exampleEn": "Organic products must be certified by an accredited laboratory.",
+          "exampleSq": "Produktet organike duhet të certifikohen nga një laborator i akredituar.",
+          "collocations": [
+            "officially certified",
+            "certify quality"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-18",
+      "lemma": "export",
+      "pos": "verb",
+      "ipaUs": "/ɪkˈspɔːrt/",
+      "ipaUk": "/ɪkˈspɔːt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "eksportoj (shes dhe dërgoj mallra jashtë vendit)",
+          "exampleEn": "Thousands of liters of Berat olive oil are exported to Austria each year.",
+          "exampleSq": "Mijëra litra vaj ulliri nga Berati eksportohen në Austri çdo vit.",
+          "collocations": [
+            "exported abroad",
+            "export agricultural goods"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-19",
+      "lemma": "import",
+      "pos": "verb",
+      "ipaUs": "/ɪmˈpɔːrt/",
+      "ipaUk": "/ɪmˈpɔːt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "importoj (sjell mallra nga jashtë vendit)",
+          "exampleEn": "Specialized milling machinery is imported from northern Italy.",
+          "exampleSq": "Makineritë e specializuara të mullirit importohen nga Italia veriore.",
+          "collocations": [
+            "imported from",
+            "import spare parts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-20",
+      "lemma": "transport",
+      "pos": "verb",
+      "ipaUs": "/trænˈspɔːrt/",
+      "ipaUk": "/trænˈspɔːt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "transportoj (mallra ose materiale nga një pikë në tjetrën)",
+          "exampleEn": "Freshly picked crates are transported in ventilated baskets.",
+          "exampleSq": "Arkat e sapovjela transportohen në shporta me ajrosje.",
+          "collocations": [
+            "transported by truck",
+            "transport goods safely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-21",
+      "lemma": "construct",
+      "pos": "verb",
+      "ipaUs": "/kənˈstrʌkt/",
+      "ipaUk": "/kənˈstrʌkt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "ndërtoj (urë, magazinë, strukturë inxhinierike)",
+          "exampleEn": "A new logistics warehouse was constructed near the port of Durrës.",
+          "exampleSq": "Një magazinë e re logjistike u ndërtua pranë portit të Durrësit.",
+          "collocations": [
+            "newly constructed",
+            "construct a facility"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-22",
+      "lemma": "mount",
+      "pos": "verb",
+      "ipaUs": "/maʊnt/",
+      "ipaUk": "/maʊnt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "montoj / fiksoj fort mbi një sipërfaqe ose kornizë",
+          "exampleEn": "Solar panels were mounted on the factory roof last spring.",
+          "exampleSq": "Panelet diellore u montuan në çatinë e fabrikës pranverën e kaluar.",
+          "collocations": [
+            "wall-mounted screen",
+            "mount equipment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-23",
+      "lemma": "service",
+      "pos": "verb",
+      "ipaUs": "/ˈsɜːrvɪs/",
+      "ipaUk": "/ˈsɜːvɪs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kontrolloj dhe mirëmbaj periodikisht (makinë, pajisje, sistem)",
+          "exampleEn": "Our delivery vans are serviced every ten thousand kilometers.",
+          "exampleSq": "Furgonët tanë të shpërndarjes futen në servis çdo dhjetë mijë kilometra.",
+          "collocations": [
+            "regularly serviced",
+            "service a machine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-24",
+      "lemma": "restore",
+      "pos": "verb",
+      "ipaUs": "/rɪˈstɔːr/",
+      "ipaUk": "/rɪˈstɔː/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "restauroj / rikthej në gjendjen e mëparshme (ndërtesë, sistem)",
+          "exampleEn": "Several historic houses in Berat have been restored by local craftsmen.",
+          "exampleSq": "Disa shtëpi historike në Berat janë restauruar nga mjeshtrit vendas.",
+          "collocations": [
+            "carefully restored",
+            "restore power"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-25",
+      "lemma": "swap",
+      "pos": "verb",
+      "ipaUs": "/swɑːp/",
+      "ipaUk": "/swɒp/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "ndërroj / zëvendësoj shpejt një pjesë me një tjetër",
+          "exampleEn": "The defective display panel will be swapped within three working days.",
+          "exampleSq": "Paneli me defekt i ekranit do të ndërrohet brenda tri ditësh pune.",
+          "collocations": [
+            "swap out a part",
+            "swapped free of charge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u07-26",
+      "lemma": "recycle",
+      "pos": "verb",
+      "ipaUs": "/ˌriːˈsaɪkəl/",
+      "ipaUk": "/ˌriːˈsaɪkəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "ricikloj (qelq, karton, metale, pajisje të vjetra)",
+          "exampleEn": "Broken glass bottles and cardboard boxes are recycled at the plant.",
+          "exampleSq": "Shishet e thyera të qelqit dhe kutitë e kartonit riciklohen në uzinë.",
+          "collocations": [
+            "recycled materials",
+            "recycle packaging"
           ]
         }
       ]
@@ -145,92 +671,85 @@
     {
       "id": "b1-u07-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjalë do të thotë 'miratoj zyrtarisht një kërkesë ose buxhet'?",
+      "promptSq": "Cila folje do të thotë 'miratoj zyrtarisht një kërkesë zëvendësimi ose një buxhet'?",
       "options": [
         "approve",
-        "invent",
-        "repair",
-        "rumor"
+        "seal",
+        "manufacture",
+        "export"
       ],
       "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'Approve' = miratoj / aprovoj; 'invent' = shpik; 'repair' = riparoj."
+      "explanationSq": "'Approve' = miratoj zyrtarisht; 'seal' = vulos; 'manufacture' = prodhoj në fabrikë; 'export' = eksportoj."
     },
     {
       "id": "b1-u07-l1-ex2",
       "kind": "match_pairs",
-      "promptSq": "Lidh foljet e formës pësore me kuptimin në shqip:",
+      "promptSq": "Lidh katër foljet kyçe të zinxhirit të prodhimit me kuptimin në shqip:",
       "pairs": [
         {
           "id": "p1",
-          "en": "deliver",
-          "sq": "dorëzoj"
+          "en": "distribute",
+          "sq": "shpërndaj në treg"
         },
         {
           "id": "p2",
-          "en": "publish",
-          "sq": "publikoj / botoj"
+          "en": "release",
+          "sq": "hedh në treg / publikoj"
         },
         {
           "id": "p3",
-          "en": "announce",
-          "sq": "njoftoj zyrtarisht"
+          "en": "extract",
+          "sq": "nxjerr (vaj, lëng)"
         },
         {
           "id": "p4",
-          "en": "manufacture",
-          "sq": "prodhoj në fabrikë"
+          "en": "harvest",
+          "sq": "vjel / korr prodhimin"
         }
       ],
       "errorTags": [],
-      "explanationSq": "Folje kyçe që përdoren shumë shpesh në formën pësore."
+      "explanationSq": "Këto katër folje përdoren vazhdimisht në përshkrimet e proceseve ('are harvested', 'is extracted', 'is released', 'are distributed')."
     },
     {
       "id": "b1-u07-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "Your online order will be delivered tomorrow afternoon.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Every freshly harvested batch is inspected and certified before it is exported to Vienna.",
       "options": [
-        "Porosia jote online do të dorëzohet nesër pasdite.",
-        "Porosia u anulua para dy orësh.",
-        "Fabrika nuk prodhon më këtë model.",
-        "Të jem i sinqertë me ty..."
+        "Vjelja e ullinjve në Vjenë u shty sepse laboratori u mbyll për renovim.",
+        "Çdo seri e sapovjelë inspektohet dhe certifikohet para se të eksportohet në Vjenë.",
+        "Të gjitha shishet e eksportuara në Vjenë u kthyen mbrapsht pa u hapur.",
+        "Fabrika në Vjenë do të blejë makineri të reja bujqësore javën tjetër."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "'Will be delivered' = do të dorëzohet."
+      "explanationSq": "'Is inspected and certified before it is exported' = inspektohet dhe certifikohet para se të eksportohet."
     },
     {
       "id": "b1-u07-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me foljen e duhur për një shpikje historike:",
-      "sentenceWithBlank": "Electricity wasn't ___ in a single day.",
+      "promptSq": "Plotëso me formën V3 të foljes 'construct' (u ndërtua):",
+      "sentenceWithBlank": "A modern logistics warehouse was ___ near the port of Durrës two years ago.",
       "accepted": [
-        "invented",
-        "discovered"
-      ],
-      "options": [
-        "invented",
-        "delivered",
-        "repaired",
-        "announced"
+        "constructed"
       ],
       "errorTags": [],
-      "explanationSq": "Pas 'wasn't' në pësore përdoret V3 ('invented')."
+      "explanationSq": "Pas 'was' në Past Simple Passive përdoret pjesorja e tretë V3: 'was constructed'."
     },
     {
       "id": "b1-u07-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ura po riparohet.",
+      "promptSq": "Përkthe: Ura e vjetër po riparohet këtë muaj.",
       "acceptedEn": [
-        "The bridge is being repaired.",
-        "The bridge is getting repaired."
+        "The old bridge is being repaired this month.",
+        "The old bridge is getting repaired this month."
       ],
-      "hintSq": "Përdor 'The bridge is being repaired.'",
+      "hintSq": "Veprimi në zhvillim e sipër në pësore: 'is being repaired'.",
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Po riparohet tani' = 'is being repaired'."
+      "explanationSq": "Present Continuous Passive ('po riparohet tani/këtë muaj') formohet me 'is being + V3' ('is being repaired')."
     },
     {
       "id": "b1-u07-l01-vocab-ex07",
@@ -244,41 +763,107 @@
         "are",
         "manufactured",
         "locally",
-        "to",
         "is",
-        "the"
+        "manufacture",
+        "from"
       ],
       "acceptedEn": [
         "These olive oil bottles are manufactured locally."
       ],
-      "explanationSq": "Përkthimi i saktë: \"These olive oil bottles are manufactured locally.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Kryefjala në shumës ('These olive oil bottles') merr 'are' + V3 ('manufactured')."
     },
     {
       "id": "b1-u07-l01-vocab-ex08",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Pakoja juaj do të dorëzohet nesër pasdite.\"",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Versioni i ri i aplikacionit do të hidhet në treg nesër.\"",
       "tokens": [
-        "Your",
-        "package",
+        "The",
+        "new",
+        "app",
+        "version",
         "will",
         "be",
-        "delivered",
+        "released",
         "tomorrow",
-        "afternoon",
-        "to",
+        "release",
         "is",
-        "are"
+        "was"
       ],
       "acceptedEn": [
-        "Your package will be delivered tomorrow afternoon."
+        "The new app version will be released tomorrow."
       ],
-      "explanationSq": "Përkthimi i saktë: \"Your package will be delivered tomorrow afternoon.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "E ardhmja në pësore formohet gjithmonë me 'will be + V3' ('will be released')."
+    },
+    {
+      "id": "b1-u07-l01-vocab-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Cila folje do të thotë 'vërtetoj zyrtarisht se një produkt plotëson standardet e cilësisë'?",
+      "options": [
+        "mount",
+        "construct",
+        "certify",
+        "distribute"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Certify' = certifikoj / vërtetoj zyrtarisht standardin ('certified by an accredited laboratory')."
+    },
+    {
+      "id": "b1-u07-l01-vocab-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën V3 të foljes 'seal' (vuloset fort):",
+      "sentenceWithBlank": "Once the oil is poured into dark glass bottles, each cap is tightly ___.",
+      "accepted": [
+        "sealed"
+      ],
+      "errorTags": [],
+      "explanationSq": "Folja 'seal' (vulos) bën V3 'sealed': 'is tightly sealed'."
+    },
+    {
+      "id": "b1-u07-l01-vocab-ex11",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën V3 të foljes 'recycle' (riciklohen):",
+      "sentenceWithBlank": "All damaged cardboard boxes from our warehouse are ___ instead of thrown away.",
+      "accepted": [
+        "recycled"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Are recycled' (riciklohen) — Present Simple Passive me 'are + V3'."
+    },
+    {
+      "id": "b1-u07-l01-vocab-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në formën pësore (Passive) duke hequr vepruesin e përgjithshëm: \"Technicians service the heating system every autumn.\"",
+      "acceptedEn": [
+        "The heating system is serviced every autumn.",
+        "The heating system is serviced every autumn by technicians.",
+        "The heating system is serviced by technicians every autumn."
+      ],
+      "hintSq": "Fillo me 'The heating system is serviced...'",
+      "errorTags": [],
+      "explanationSq": "Kundrinori i fjalisë aktive ('the heating system') bëhet kryefjalë, dhe folja 'service' kalon në 'is serviced'."
+    },
+    {
+      "id": "b1-u07-l01-vocab-ex13",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Pajisjet mjekësore montohen dhe paketohen me kujdes në fabrikë.",
+      "acceptedEn": [
+        "Medical devices are assembled and packaged carefully in the factory.",
+        "The medical devices are assembled and packaged carefully in the factory.",
+        "Medical devices are carefully assembled and packaged in the factory.",
+        "The medical devices are carefully assembled and packaged in the factory."
+      ],
+      "hintSq": "Përdor 'are assembled and packaged carefully in the factory'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Dy folje pësore të lidhura me 'and' ndajnë të njëjtën 'are': 'are assembled and packaged'."
     }
   ]
 }

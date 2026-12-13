@@ -1,0 +1,296 @@
+{
+  "id": "b1-u05-modals-deduction-l03e-writing",
+  "unitId": "b1-u05-modals-deduction",
+  "order": 9,
+  "type": "writing",
+  "titleSq": "Shkrim profesional: Email te IT-ja për një incident teknik me deduksione",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-write-08-tech-incident-email",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura me 4 blloqe e emailit të incidentit teknik (B1)",
+      "en": "1. Subject + Greeting  ->  2. Incident facts (when, where, impact)  ->  3. Deductions (can't be / must be / might have + V3)  ->  4. Polite request + Closing",
+      "noteSq": "Një email i qartë drejtuar mbështetjes IT ndan faktet e vërejtura (kur nisi ndërprerja, sa kompjuterë u prekën) nga deduksionet logjike ('can't be the main server', 'must be a local malfunction', 'someone might have disconnected a cable') dhe mbyllet me një kërkesë konkrete kohe."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali model nga emaili i Elirës për ekipin IT",
+      "items": [
+        {
+          "en": "I am writing to report a sudden network outage on the third floor that began around 10:15 a.m. today.",
+          "sq": "Po ju shkruaj për të raportuar një ndërprerje të papritur të rrjetit në katin e tretë që nisi rreth orës 10:15 sot.",
+          "tokens": [
+            "I",
+            "am",
+            "writing",
+            "to",
+            "report",
+            "a",
+            "sudden",
+            "network",
+            "outage",
+            "on",
+            "the",
+            "third",
+            "floor",
+            "that",
+            "began",
+            "around",
+            "10:15",
+            "a.m.",
+            "today"
+          ]
+        },
+        {
+          "en": "Based on what we have checked so far, it can't be the main server.",
+          "sq": "Bazuar në atë që kemi kontrolluar deri tani, nuk mund të jetë serveri kryesor.",
+          "tokens": [
+            "Based",
+            "on",
+            "what",
+            "we",
+            "have",
+            "checked",
+            "so",
+            "far",
+            "it",
+            "can't",
+            "be",
+            "the",
+            "main",
+            "server"
+          ]
+        },
+        {
+          "en": "Instead, it must be a local hardware malfunction or a fault in our floor's gateway.",
+          "sq": "Në vend të kësaj, duhet të jetë një defekt lokal harduerik ose një avari në portën e rrjetit të katit tonë.",
+          "tokens": [
+            "Instead",
+            "it",
+            "must",
+            "be",
+            "a",
+            "local",
+            "hardware",
+            "malfunction",
+            "or",
+            "a",
+            "fault",
+            "in",
+            "our",
+            "floor's",
+            "gateway"
+          ]
+        },
+        {
+          "en": "Someone might have accidentally disconnected a primary cable earlier this morning.",
+          "sq": "Dikush mund ta ketë shkëputur aksidentalisht një kabllo kryesore më herët këtë mëngjes.",
+          "tokens": [
+            "Someone",
+            "might",
+            "have",
+            "accidentally",
+            "disconnected",
+            "a",
+            "primary",
+            "cable",
+            "earlier",
+            "this",
+            "morning"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u05-l03e-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për emailin drejtuar mbështetjes IT («Raportimi i ndërprerjes së rrjetit»), cila fjali hapëse është më e qartë dhe më profesionale?",
+      "options": [
+        "I am writing to report a sudden network outage on the third floor.",
+        "Hi IT, our office internet stopped working again.",
+        "Dear IT Support Team, please fix everything on the third floor.",
+        "Hello, our twelve workstations lost all cables at ten fifteen."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'I am writing to report a sudden network outage on the third floor.' jep menjëherë qëllimin, problemin dhe vendndodhjen me ton profesional."
+    },
+    {
+      "id": "b1-u05-l03e-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të detyrueshme në emailin model që do të thotë 'keqfunksionim / defekt pajisjeje' (një fjalë):",
+      "sentenceWithBlank": "Instead, it must be a local hardware ___ or a fault in our floor's gateway.",
+      "accepted": [
+        "malfunction"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në emailin model: 'Instead, it must be a local hardware malfunction or a fault in our floor's gateway.'"
+    },
+    {
+      "id": "b1-u05-l03e-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë e ndikimit nga emaili model: \"Të dymbëdhjetë stacionet e punës në zonën e produktit kanë humbur lidhjen.\"",
+      "acceptedEn": [
+        "All twelve workstations in the product zone have lost connectivity.",
+        "All 12 workstations in the product zone have lost connectivity.",
+        "All twelve workstations in the product area have lost connectivity."
+      ],
+      "hintSq": "Përdor 'All twelve workstations in the product zone have lost connectivity.'",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "Present Perfect ('have lost connectivity') lidh ngjarjen e orës 10:15 me pasojën e menjëhershme tani."
+    },
+    {
+      "id": "b1-u05-l03e-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me deduksionin mohues të emailit model (dy fjalë: 'can't' + 'be'):",
+      "sentenceWithBlank": "Based on what we have checked so far, it ___ the main server, because the second floor is still online.",
+      "accepted": [
+        "can't be",
+        "cannot be"
+      ],
+      "errorTags": [],
+      "explanationSq": "Një nga fjalët e detyrueshme të detyrës së shkrimit është pikërisht 'can't be' për të përjashtuar serverin kryesor."
+    },
+    {
+      "id": "b1-u05-l03e-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Në paragrafin e dytë të emailit, si e shpreh me saktësi gramatikore se elektricistët mund ta kenë shkëputur gabimisht kabllon?",
+      "options": [
+        "Someone mustn't have accidentally disconnected the primary fiber cable near the third-floor closet.",
+        "Someone might have accidentally disconnected a primary cable.",
+        "Someone might has accidentally disconnected a primary cable near the third-floor storage closet.",
+        "Someone could accidentally disconnected a primary cable while adjusting the ceiling wiring."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Forma e saktë për hipotezë në të shkuarën është 'might have + ndajfolje + V3' ('might have accidentally disconnected')."
+    },
+    {
+      "id": "b1-u05-l03e-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto kërkesën e sjellshme mbyllëse nga emaili i Elirës: \"A mundet një teknik ta inspektojë dollapin e korridorit para mesditës?\"",
+      "tokens": [
+        "technician",
+        "Could",
+        "inspect",
+        "a",
+        "corridor",
+        "the",
+        "before",
+        "cabinet",
+        "noon",
+        "to",
+        "inspects",
+        "can't"
+      ],
+      "acceptedEn": [
+        "Could a technician inspect the corridor cabinet before noon?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Could a technician inspect...?' (pa 'to' dhe pa '-s') është kërkesë e sjellshme dhe profesionale për email biznesi."
+    },
+    {
+      "id": "b1-u05-l03e-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga emaili i Elirës dhe zgjidh çfarë tregon ajo për modemin e korridorit:",
+      "audioTextEn": "The orange warning light on the corridor modem has been flashing nonstop even after we rebooted it twice.",
+      "options": [
+        "Modemi i korridorit u ndez me dritë jeshile sapo e rindezën për herë të parë.",
+        "Ekipi nuk e ka prekur fare modemin sepse pret udhëzime nga mbështetja IT.",
+        "Drita portokalli e paralajmërimit në modem pulson pa pushim edhe pas dy rindezjeve.",
+        "Modemi i korridorit është fikur plotësisht dhe nuk ka fare rrymë elektrike."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Has been flashing nonstop even after we rebooted it twice' = po pulson pa pushim edhe pasi e rindezëm dy herë."
+    },
+    {
+      "id": "b1-u05-l03e-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga emaili model për 'kabllimin e tavanit' (një fjalë e panumërueshme):",
+      "sentenceWithBlank": "Furthermore, electricians were adjusting ceiling ___ near the storage closet earlier this morning.",
+      "accepted": [
+        "wiring"
+      ],
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "Emaili model: 'electricians were adjusting ceiling wiring near the storage closet earlier this morning.'"
+    },
+    {
+      "id": "b1-u05-l03e-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për të formuar fjalinë falënderuese para 'Best regards,' në emailin e Elirës:",
+      "tokens": [
+        "your",
+        "Thank",
+        "for",
+        "you",
+        "assistance",
+        "prompt"
+      ],
+      "acceptedEn": [
+        "Thank you for your prompt assistance."
+      ],
+      "errorTags": [
+        "ALB_ADJ_POSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Thank you for your prompt assistance.' (mbiemri 'prompt' para emrit 'assistance') është mbyllje standarde për emaile urgjente IT."
+    },
+    {
+      "id": "b1-u05-l03e-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe për emailin e incidentit: \"Kolegët tanë në katin e dytë po i qasen ende skedarëve të përbashkët pa asnjë ngadalësim.\"",
+      "acceptedEn": [
+        "Our colleagues on the second floor are still accessing shared files without any slowdown.",
+        "Our colleagues on the second floor are still accessing the shared files without any slowdown.",
+        "Our colleagues on the second floor are still accessing shared files without slowdown."
+      ],
+      "hintSq": "Përdor 'Our colleagues on the second floor are still accessing shared files without any slowdown.'",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Kati në anglisht merr parafjalën 'on' ('on the second floor', kurrë 'in the second floor')."
+    },
+    {
+      "id": "b1-u05-l03e-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Për më tepër, dikush mund ta ketë shkëputur aksidentalisht kabllon e portës së rrjetit.",
+      "acceptedEn": [
+        "Furthermore, someone might have accidentally disconnected the gateway cable.",
+        "Furthermore, someone could have accidentally disconnected the gateway cable.",
+        "In addition, someone might have accidentally disconnected the gateway cable.",
+        "Moreover, someone might have accidentally disconnected the gateway cable."
+      ],
+      "hintSq": "Përdor 'Furthermore, someone might have accidentally disconnected the gateway cable.'",
+      "errorTags": [],
+      "explanationSq": "'Furthermore,' lidh argumentin e dytë në email formal, ndërsa 'might have accidentally disconnected' jep hipotezën e së shkuarës."
+    },
+    {
+      "id": "b1-u05-l03e-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Korrigjo gabimet në këtë fjali emaili: \"I am writing for reporting an outage—it mustn't be the server, so it must to be the modem.\"",
+      "acceptedEn": [
+        "I am writing to report an outage—it can't be the server, so it must be the modem.",
+        "I am writing to report an outage; it can't be the server, so it must be the modem.",
+        "I am writing to report an outage, it can't be the server, so it must be the modem.",
+        "I'm writing to report an outage—it can't be the server, so it must be the modem."
+      ],
+      "hintSq": "Përdor 'writing to report', 'can't be' (jo 'mustn't be') dhe 'must be' (pa 'to').",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Tri korrigjime thelbësore B1: 'writing to report' (qëllim), 'can't be' (pamundësi logjike) dhe 'must be' (folje bazë pa 'to')."
+    }
+  ]
+}

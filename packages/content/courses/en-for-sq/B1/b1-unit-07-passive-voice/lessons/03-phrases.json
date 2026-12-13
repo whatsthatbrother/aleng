@@ -1,18 +1,131 @@
 {
   "id": "b1-u07-l03-phrases",
   "unitId": "b1-u07-passive-voice",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
-  "titleSq": "Shprehje pësore të përditshme",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Shprehje pësore të përditshme, garancisë dhe dërgesave",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "7 shprehje kyçe pësore dhe funksionale të nivelit B1",
+      "en": "under construction • be taken care of • be supposed to + V1 • made from scratch • free of charge • in transit • out of stock",
+      "noteSq": "Këto shprehje përdoren çdo ditë në zyrë, njoftime rrugore, dyqane online, servise teknike dhe restorante — shpesh duke zëvendësuar një fjali të tërë pësore me pak fjalë shumë natyrale."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Si tingëllojnë shprehjet në biseda reale",
+      "items": [
+        {
+          "en": "Don't worry about the customs form—it's already been taken care of.",
+          "sq": "Mos u shqetëso për formularin doganor — është zgjidhur tashmë.",
+          "tokens": [
+            "Don't",
+            "worry",
+            "about",
+            "the",
+            "customs",
+            "form",
+            "it's",
+            "already",
+            "been",
+            "taken",
+            "care",
+            "of"
+          ]
+        },
+        {
+          "en": "The parcel was supposed to arrive on Monday, yet it is still in transit.",
+          "sq": "Pakoja supozohej të mbërrinte të hënën, megjithatë është ende në rrugë e sipër.",
+          "tokens": [
+            "The",
+            "parcel",
+            "was",
+            "supposed",
+            "to",
+            "arrive",
+            "on",
+            "Monday",
+            "yet",
+            "it",
+            "is",
+            "still",
+            "in",
+            "transit"
+          ]
+        },
+        {
+          "en": "Because the screen flaw is covered by warranty, it will be repaired free of charge.",
+          "sq": "Meqenëse e meta e ekranit mbulohet nga garancia, do të riparohet pa pagesë.",
+          "tokens": [
+            "Because",
+            "the",
+            "screen",
+            "flaw",
+            "is",
+            "covered",
+            "by",
+            "warranty",
+            "it",
+            "will",
+            "be",
+            "repaired",
+            "free",
+            "of",
+            "charge"
+          ]
+        },
+        {
+          "en": "That ceramic grinder is temporarily out of stock while the factory is under construction.",
+          "sq": "Ai mulli qeramik është përkohësisht jashtë gjendjes ndërsa fabrika është në punime.",
+          "tokens": [
+            "That",
+            "ceramic",
+            "grinder",
+            "is",
+            "temporarily",
+            "out",
+            "of",
+            "stock",
+            "while",
+            "the",
+            "factory",
+            "is",
+            "under",
+            "construction"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes shkrimin e 'supposed to' dhe miku i rremë 'currently'",
+      "wrong": "You are suppose to send the receipt, and the parcel is actually in transit.",
+      "right": "You are supposed to send the receipt, and the parcel is currently in transit.",
+      "whySq": "Shprehja është gjithmonë 'be supposed to' (me '-d' në fund, sepse është pjesore pësore). Për 'aktualisht' përdoret 'currently', jo 'actually' ('në fakt')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë",
+      "promptSq": "Kur një kompani të premton zëvendësim pa asnjë kosto shtesë, cila shprehje përdoret?",
+      "options": [
+        "under construction",
+        "out of stock",
+        "free of charge",
+        "made from scratch"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Free of charge' = pa pagesë / falas (shprehje formale dhe profesionale në garanci e shërbim klienti)."
+    }
+  ],
   "phrases": [
     {
       "id": "ph-b1-under-construction",
       "textEn": "The road is under construction.",
       "meaningSq": "Rruga është në ndërtim e sipër / po punohet.",
       "register": "neutral",
-      "contextSq": "Tabelë dhe shprehje standarde kur po ndërtohet ose rregullohet diçka.",
+      "contextSq": "Tabelë dhe shprehje standarde kur po ndërtohet ose rregullohet një rrugë, ndërtesë apo faqe interneti.",
       "exampleEn": "Take the side street because the main avenue is under construction.",
       "exampleSq": "Merr rrugën anësore sepse bulevardi kryesor është në punime.",
       "cefr": "B1"
@@ -22,7 +135,7 @@
       "textEn": "It's already been taken care of.",
       "meaningSq": "Është zgjidhur / Është marrë masa tashmë.",
       "register": "neutral",
-      "contextSq": "Shprehje profesionale kur dikush pyet për një detyrë që ti e ke kryer.",
+      "contextSq": "Shprehje profesionale kur dikush pyet për një problem apo detyrë që tashmë e ke zgjidhur.",
       "exampleEn": "Don't worry about the hotel booking—it's already been taken care of.",
       "exampleSq": "Mos u shqetëso për rezervimin e hotelit — është zgjidhur tashmë.",
       "cefr": "B1"
@@ -32,19 +145,49 @@
       "textEn": "You're supposed to check in online.",
       "meaningSq": "Supozohet / Duhet të bësh check-in online.",
       "register": "neutral",
-      "contextSq": "Shprehje shumë e përdorur për rregullat ose pritshmëritë e buta.",
-      "exampleEn": "Aren't we supposed to submit the slides today?",
-      "exampleSq": "A nuk supozohet t'i dorëzojmë slajdet sot?",
+      "contextSq": "Shprehje shumë e përdorur për rregulla, orare të planifikuara ose pritshmëri të buta.",
+      "exampleEn": "The shipment was supposed to arrive on Monday morning.",
+      "exampleSq": "Dërgesa supozohej të mbërrinte të hënën në mëngjes.",
       "cefr": "B1"
     },
     {
       "id": "ph-b1-made-from-scratch",
       "textEn": "Everything is made from scratch.",
-      "meaningSq": "Gjithçka përgatitet nga e para (me dorë / jo e gatshme).",
+      "meaningSq": "Gjithçka përgatitet nga e para (nga zero, jo gjysmë e gatshme).",
       "register": "informal",
-      "contextSq": "Përdoret për ushqim shtëpie, kod ose projekte të nisura nga zero.",
+      "contextSq": "Përdoret për ushqim shtëpie, kod softueri ose produkte artizanale të nisura nga zero.",
       "exampleEn": "At my grandmother's table, every pie is made from scratch.",
       "exampleSq": "Në tryezën e gjyshes sime, çdo byrek gatuhet nga e para.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-free-of-charge",
+      "textEn": "The defective part will be replaced free of charge.",
+      "meaningSq": "Pjesa me defekt do të zëvendësohet pa pagesë (falas).",
+      "register": "formal",
+      "contextSq": "Shprehje kyçe te sporteli i garancisë, hotelet dhe shërbimi i klientit për shërbime pa kosto.",
+      "exampleEn": "Because your laptop is under warranty, the display will be repaired free of charge.",
+      "exampleSq": "Meqenëse laptopi yt është nën garanci, ekrani do të riparohet pa pagesë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-in-transit",
+      "textEn": "Your parcel is currently in transit.",
+      "meaningSq": "Pakoja juaj është aktualisht në transport / në rrugë e sipër.",
+      "register": "formal",
+      "contextSq": "Statusi standard i gjurmimit të dërgesave ndërkombëtare derisa pakoja mbërrin në destinacion.",
+      "exampleEn": "The box was crushed in transit because fragile tape wasn't used.",
+      "exampleSq": "Kutia u shtyp gjatë transportit sepse nuk u përdor shirit për mall të brishtë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-out-of-stock",
+      "textEn": "That model is temporarily out of stock.",
+      "meaningSq": "Ai model është përkohësisht jashtë gjendjes (ka mbaruar në magazinë).",
+      "register": "neutral",
+      "contextSq": "Shprehje e përditshme në dyqane dhe inventar magazinash kur një artikull nuk gjendet momentalisht.",
+      "exampleEn": "Olive oil from last November's harvest is already out of stock.",
+      "exampleSq": "Vaji i ullirit nga vjelja e nëntorit të kaluar ka mbaruar tashmë në gjendje.",
       "cefr": "B1"
     }
   ],
@@ -52,134 +195,199 @@
     {
       "id": "b1-u07-l3-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Kolegu të pyet a u dërgua emaili i rëndësishëm, dhe ti e ke kryer. Çfarë i thua?",
+      "promptSq": "Kolegu të pyet a u dërgua formulari i doganës, dhe ti e ke kryer tashmë. Cila përgjigje është më natyrale?",
       "options": [
         "It's under construction.",
-        "It's made from scratch.",
-        "As far as I know...",
+        "That model is temporarily out of stock right now.",
+        "Everything here is made from scratch.",
         "It's already been taken care of."
       ],
       "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'It's already been taken care of' = është rregulluar/kryer tashmë."
+      "explanationSq": "'It's already been taken care of' = është zgjidhur / është marrë masa tashmë."
     },
     {
       "id": "b1-u07-l3-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh frazat pësore me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "under construction",
-          "sq": "në punime / në ndërtim"
-        },
-        {
-          "id": "p2",
-          "en": "taken care of",
-          "sq": "u rregullua / u mor masa"
-        },
-        {
-          "id": "p3",
-          "en": "supposed to",
-          "sq": "supozohet të / duhet të"
-        },
-        {
-          "id": "p4",
-          "en": "made from scratch",
-          "sq": "bërë nga zero / nga e para"
-        }
+      "kind": "multiple_choice",
+      "promptSq": "Në gjurmimin e porosisë lexon: \"Your parcel is currently in transit.\" Kujdes mikun e rremë 'currently': çfarë do të thotë kjo fjali?",
+      "options": [
+        "Ka mbërritur në zyrë.",
+        "Aktualisht ndodhet në rrugë e sipër.",
+        "Është anuluar nga magazina qendrore në Durrës për shkak të mungesës.",
+        "Është dërguar shpejt e me ngut dje në mbrëmje."
       ],
-      "errorTags": [],
-      "explanationSq": "Shprehje shumë praktike për nivelin B1."
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Currently' është mik i rremë: do të thotë 'aktualisht / në këtë çast', kurse 'in transit' = në transport / në rrugë e sipër."
     },
     {
       "id": "b1-u07-l3-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
-      "audioTextEn": "We are supposed to arrive at the office by nine.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "We are supposed to inspect every carton before the freight truck leaves the warehouse.",
       "options": [
-        "Zyra është ende në ndërtim.",
-        "Supozohet të mbërrijmë në zyrë deri në orën nëntë.",
-        "Ushqimi u gatua nga e para.",
-        "ta shtysh takimin për më vonë"
+        "Kamioni i mallrave është tashmë jashtë gjendjes në magazinë.",
+        "Supozohet të inspektojmë çdo kuti para se kamioni i mallrave të largohet nga magazina.",
+        "Kutia u paketua nga e para pa ndihmën e pajisjeve të magazinës.",
+        "Magazina qendrore do të mbyllet për punime ndërtimi javën e ardhshme."
       ],
       "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "'Be supposed to' tregon detyrim ose pritshmëri të rregullt."
+      "explanationSq": "'Be supposed to + V1' tregon një rregull ose procedurë të pritur në punë."
     },
     {
       "id": "b1-u07-l3-ex4",
       "kind": "translate_en_sq",
-      "promptEn": "The bread here is made from scratch.",
+      "promptEn": "The bread at this family bakery is made from scratch every morning.",
       "acceptedSq": [
-        "Buka këtu bëhet nga e para.",
-        "Buka këtu përgatitet nga e para.",
-        "Buka këtu gatuhet nga zeroja."
+        "Buka në këtë furrë familjare bëhet nga e para çdo mëngjes.",
+        "Buka në këtë furrë familjare gatuhet nga e para çdo mëngjes.",
+        "Buka te kjo furrë familjare përgatitet nga e para çdo mëngjes.",
+        "Buka në këtë furrë familjare bëhet nga zeroja çdo mëngjes."
       ],
-      "hintSq": "'Made from scratch' = e përgatitur nga e para.",
+      "hintSq": "'Made from scratch' = e përgatitur/gatuar nga e para (nga zeroja).",
       "errorTags": [],
-      "explanationSq": "Shprehje klasike në restorante dhe punë kreative."
+      "explanationSq": "'Made from scratch' është shprehje klasike pësore kur diçka përgatitet plotësisht nga fillimi."
     },
     {
       "id": "b1-u07-l3-ex5",
       "kind": "word_bank",
-      "promptSq": "Formo frazën: Kjo zgjidhje është marrë parasysh / është rregulluar.",
+      "promptSq": "Ndërto fjalinë: \"Mos u shqetëso, kjo çështje është zgjidhur tashmë.\"",
       "tokens": [
-        "It",
+        "Don't",
+        "worry",
+        "this",
+        "issue",
         "has",
-        "been",
-        "taken",
-        "care",
-        "of",
-        "to",
-        "is",
-        "are"
-      ],
-      "acceptedEn": [
-        "It has been taken care of."
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Present Perfect Passive: 'has been taken care of'."
-    },
-    {
-      "id": "b1-u07-l03-phrases-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
-      "audioTextEn": "The road is under construction.",
-      "options": [
-        "Do t'ua marrësh shpejt dorën foljeve frazore në anglisht.",
-        "disavantazh / anë e dobët",
-        "Rruga është në ndërtim e sipër / po punohet.",
-        "Nga pikëpamja ime, arritja e një kompromisi u sjell dobi të gjithëve."
-      ],
-      "correctIndex": 2,
-      "explanationSq": "\"The road is under construction.\" do të thotë \"Rruga është në ndërtim e sipër / po punohet.\". Tabelë dhe shprehje standarde kur po ndërtohet ose rregullohet diçka.",
-      "errorTags": []
-    },
-    {
-      "id": "b1-u07-l03-phrases-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto frazën reale në anglisht: \"Është zgjidhur / Është marrë masa tashmë.\"",
-      "tokens": [
-        "It's",
         "already",
         "been",
         "taken",
         "care",
         "of",
-        "to",
+        "took",
         "is",
-        "are"
+        "by"
       ],
       "acceptedEn": [
-        "It's already been taken care of."
+        "Don't worry, this issue has already been taken care of.",
+        "Don't worry this issue has already been taken care of."
       ],
-      "explanationSq": "Shprehja natyrale është: \"It's already been taken care of.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Present Perfect Passive e shprehjes 'take care of': 'has already been taken care of'."
+    },
+    {
+      "id": "b1-u07-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo njoftimin dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Please use the side entrance because the main lobby is currently under construction.",
+      "options": [
+        "Hyrja anësore është mbyllur përgjithmonë për shkak të mungesës së stafit.",
+        "Recepsioni kryesor e ka zgjidhur tashmë problemin me dërgesën e vonuar.",
+        "Ju lutem përdorni hyrjen anësore sepse holli kryesor është aktualisht në punime.",
+        "Të gjitha produktet në dyqanin kryesor kanë mbaruar përkohësisht në gjendje."
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Currently under construction' = aktualisht në ndërtim e sipër / në punime."
+    },
+    {
+      "id": "b1-u07-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ekrani me defekt do të zëvendësohet pa pagesë.\"",
+      "tokens": [
+        "The",
+        "defective",
+        "screen",
+        "will",
+        "be",
+        "replaced",
+        "free",
+        "of",
+        "charge",
+        "replace",
+        "with",
+        "for"
+      ],
+      "acceptedEn": [
+        "The defective screen will be replaced free of charge."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Future Passive ('will be replaced') + shprehja fikse 'free of charge' (pa pagesë)."
+    },
+    {
+      "id": "b1-u07-l03-phrases-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në shprehjen 'be ___ to' (supozohej të mbërrinte):",
+      "sentenceWithBlank": "My online order was ___ to arrive on Tuesday, not Friday afternoon.",
+      "accepted": [
+        "supposed"
+      ],
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Mos harro kurrë '-d' në fund: 'was supposed to arrive' (kurrë 'was suppose to')."
+    },
+    {
+      "id": "b1-u07-l03-phrases-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen prej tri fjalësh që do të thotë 'jashtë gjendjes / ka mbaruar në magazinë':",
+      "sentenceWithBlank": "Unfortunately, the ceramic coffee grinder is temporarily ___ until next Tuesday.",
+      "accepted": [
+        "out of stock"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Temporarily out of stock' = përkohësisht jashtë gjendjes në magazinë."
+    },
+    {
+      "id": "b1-u07-l03-phrases-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Pakoja ime supozohej të dorëzohej të hënën në mëngjes.",
+      "acceptedEn": [
+        "My parcel was supposed to be delivered on Monday morning.",
+        "My package was supposed to be delivered on Monday morning.",
+        "My parcel was supposed to be delivered Monday morning.",
+        "My package was supposed to be delivered Monday morning."
+      ],
+      "hintSq": "Përdor 'was supposed to be delivered on Monday morning'.",
+      "errorTags": [],
+      "explanationSq": "Dy pësore bukur bashkë: 'was supposed to' + 'be delivered' ('supozohej të dorëzohej')."
+    },
+    {
+      "id": "b1-u07-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Pjesa e dëmtuar do të riparohet pa pagesë sepse është nën garanci.",
+      "acceptedEn": [
+        "The damaged part will be repaired free of charge because it is under warranty.",
+        "The damaged part will be repaired free of charge because it's under warranty.",
+        "The damaged component will be repaired free of charge because it is under warranty.",
+        "The damaged component will be repaired free of charge because it's under warranty."
+      ],
+      "hintSq": "Përdor 'will be repaired free of charge because it is under warranty'.",
+      "errorTags": [],
+      "explanationSq": "Kombinon Future Passive ('will be repaired') me dy shprehje praktike: 'free of charge' dhe 'under warranty'."
+    },
+    {
+      "id": "b1-u07-l03-phrases-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Dërgesa juaj është aktualisht në transport dhe do të mbërrijë nesër.",
+      "acceptedEn": [
+        "Your shipment is currently in transit and will arrive tomorrow.",
+        "Your shipment is currently in transit, and it will arrive tomorrow.",
+        "Your parcel is currently in transit and will arrive tomorrow."
+      ],
+      "hintSq": "Përdor 'is currently in transit' (kujdes: 'currently', jo 'actually'!).",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Currently in transit' = aktualisht në transport / në rrugë e sipër."
     }
   ]
 }
