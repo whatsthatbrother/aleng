@@ -3,9 +3,173 @@
   "unitId": "b1-u11-work-debate",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Puna, argumentet dhe kompromiset",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Puna, argumentet, kontrastet dhe konsensusi",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Fjalori kyç i debatit profesional dhe lidhëzat e kontrastit",
+      "en": "advantage / merit / benefit  ↔  drawback / limitation / shortfall  •  although / despite / however / nevertheless",
+      "noteSq": "Në një diskutim të pjekur B1 nuk mjafton vetëm 'good' ose 'bad'. Pesho anët e forta ('advantage', 'merit', 'benefit') kundrejt mangësive ('drawback', 'limitation', 'shortfall'), shpreh qëndrimin ('stance', 'perspective', 'outlook') dhe arri drejt zgjidhjes së përbashkët ('mediate', 'compromise', 'consensus')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Katër grupet e fjalorit të argumentimit B1",
+      "headers": [
+        "Kategoria",
+        "Fjalët kyçe B1",
+        "Shembull në kontekst"
+      ],
+      "rows": [
+        [
+          "Anët pozitive & mangësitë",
+          "advantage, benefit, merit, drawback, limitation, shortfall",
+          "One clear drawback is the temporary budget shortfall."
+        ],
+        [
+          "Debati & pikëpamja",
+          "discussion, argument, counterargument, objection, disagreement, stance, outlook, perspective",
+          "She listened calmly to every objection before sharing her stance."
+        ],
+        [
+          "Zgjidhja & puna e shkathët",
+          "mediate, compromise, consensus, adaptable, productivity",
+          "An adaptable manager can mediate disagreements and build consensus."
+        ],
+        [
+          "Lidhëzat e kontrastit",
+          "although, even though, despite, however, nevertheless, nonetheless, conversely",
+          "Although the plan had one limitation, it still passed."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjalët e debatit në fjali reale pune",
+      "items": [
+        {
+          "en": "Although the new workflow has one clear drawback, its overall benefit is undeniable.",
+          "sq": "Edhe pse rrjedha e re e punës ka një disavantazh të qartë, përfitimi i saj i përgjithshëm është i pamohueshëm.",
+          "tokens": [
+            "Although",
+            "the",
+            "new",
+            "workflow",
+            "has",
+            "one",
+            "clear",
+            "drawback",
+            "its",
+            "overall",
+            "benefit",
+            "is",
+            "undeniable"
+          ]
+        },
+        {
+          "en": "Despite their initial disagreement, both departments reached a fair compromise.",
+          "sq": "Pavarësisht mosmarrëveshjes fillestare, të dyja departamentet arritën një kompromis të drejtë.",
+          "tokens": [
+            "Despite",
+            "their",
+            "initial",
+            "disagreement",
+            "both",
+            "departments",
+            "reached",
+            "a",
+            "fair",
+            "compromise"
+          ]
+        },
+        {
+          "en": "From my perspective, an adaptable team keeps high productivity under pressure.",
+          "sq": "Nga këndvështrimi im, një ekip i përshtatshëm ruan produktivitet të lartë nën presion.",
+          "tokens": [
+            "From",
+            "my",
+            "perspective",
+            "an",
+            "adaptable",
+            "team",
+            "keeps",
+            "high",
+            "productivity",
+            "under",
+            "pressure"
+          ]
+        },
+        {
+          "en": "She raised a sharp counterargument; nevertheless, the committee reached consensus.",
+          "sq": "Ajo ngriti një kundërargument të mprehtë; megjithatë, komiteti arriti konsensus.",
+          "tokens": [
+            "She",
+            "raised",
+            "a",
+            "sharp",
+            "counterargument",
+            "nevertheless",
+            "the",
+            "committee",
+            "reached",
+            "consensus"
+          ]
+        },
+        {
+          "en": "Drita offered to mediate the discussion so every objection was heard fairly.",
+          "sq": "Drita u ofrua ta ndërmjetësonte diskutimin në mënyrë që çdo kundërshtim të dëgjohej me drejtësi.",
+          "tokens": [
+            "Drita",
+            "offered",
+            "to",
+            "mediate",
+            "the",
+            "discussion",
+            "so",
+            "every",
+            "objection",
+            "was",
+            "heard",
+            "fairly"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Mik i rremë: 'compromise' NUK është 'kompromentoj'!",
+      "wrong": "Reaching a compromise damaged our team's reputation.",
+      "right": "Reaching a fair compromise solved the disagreement smoothly.",
+      "whySq": "Në shqip 'kompromentoj' ka kuptim negativ (dëmtoj imazhin), kurse në anglisht emri 'compromise' ('reach a compromise') është pothuajse gjithmonë pozitiv dhe diplomatik: një zgjidhje e mesme ku të dyja palët fitojnë."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjalë përshkruan një përgjigje logjike që hedh poshtë ose sfidon një argument tjetër?",
+      "options": [
+        "shortfall",
+        "counterargument",
+        "productivity",
+        "consensus"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Counterargument' = kundërargument, pra një argument që i përgjigjet një qëndrimi të kundërt."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Çfarë bën një drejtues ekipi kur 'mediates a disagreement'?",
+      "options": [
+        "Ndërmjetëson me paanshmëri për t'i ndihmuar palët të gjejnë gjuhën e përbashkët.",
+        "Ndërpret menjëherë mbledhjen pa dëgjuar asnjë kundërshtim.",
+        "Shkruan një raport për mungesën financiare të muajit të kaluar.",
+        "Refuzon çdo kompromis dhe vendos një rregull të ngurtë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Mediate' do të thotë 'ndërmjetësoj' mes dy palëve në mosmarrëveshje për të arritur një zgjidhje të drejtë."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-advantage",
@@ -17,8 +181,8 @@
       "senses": [
         {
           "meaningSq": "avantazh / përparësi",
-          "exampleEn": "One clear advantage of hybrid work is saving commute time.",
-          "exampleSq": "Një avantazh i qartë i punës hibride është kursimi i kohës së rrugës.",
+          "exampleEn": "One clear advantage of hybrid work is saving daily commute time.",
+          "exampleSq": "Një avantazh i qartë i punës hibride është kursimi i kohës së udhëtimit ditor.",
           "collocations": [
             "main advantage",
             "take advantage of"
@@ -35,9 +199,9 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "disavantazh / anë negative",
-          "exampleEn": "The only drawback is feeling isolated from teammates.",
-          "exampleSq": "I vetmi disavantazh është ndjesia e izolimit nga kolegët.",
+          "meaningSq": "disavantazh / anë e dobët",
+          "exampleEn": "The only drawback is feeling isolated from teammates on quiet days.",
+          "exampleSq": "I vetmi disavantazh është ndjesia e izolimit nga kolegët në ditë të qeta.",
           "collocations": [
             "major drawback",
             "only drawback"
@@ -47,19 +211,19 @@
     },
     {
       "id": "v-b1-flexible",
-      "lemma": "flexible",
+      "lemma": "adaptable",
       "pos": "adjective",
-      "ipaUs": "/ˈflɛksəbəl/",
-      "ipaUk": "/ˈflɛksəbəl/",
+      "ipaUs": "/əˈdæptəbəl/",
+      "ipaUk": "/əˈdæptəbəl/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "fleksibël / i përshtatshëm",
-          "exampleEn": "Flexible hours help parents balance family and work.",
-          "exampleSq": "Oraret fleksibël i ndihmojnë prindërit të balancojnë familjen dhe punën.",
+          "meaningSq": "i përshtatshëm / që përshtatet lehtë me ndryshimet",
+          "exampleEn": "Even though priorities shift fast, our engineers remain highly adaptable.",
+          "exampleSq": "Edhe pse prioritetet ndryshojnë shpejt, inxhinierët tanë mbeten shumë të përshtatshëm.",
           "collocations": [
-            "flexible schedule",
-            "stay flexible"
+            "highly adaptable",
+            "adaptable workflow"
           ]
         }
       ]
@@ -73,9 +237,9 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "produktivitet / rendiment",
-          "exampleEn": "Productivity increased despite the shorter workweek.",
-          "exampleSq": "Produktiviteti u rrit pavarësisht javës më të shkurtër të punës.",
+          "meaningSq": "produktivitet / rendiment pune",
+          "exampleEn": "Team productivity increased despite the shorter weekly meeting schedule.",
+          "exampleSq": "Produktiviteti i ekipit u rrit pavarësisht orarit më të shkurtër të takimeve javore.",
           "collocations": [
             "boost productivity",
             "high productivity"
@@ -85,19 +249,19 @@
     },
     {
       "id": "v-b1-negotiate",
-      "lemma": "negotiate",
+      "lemma": "mediate",
       "pos": "verb",
-      "ipaUs": "/nɪˈɡoʊʃieɪt/",
-      "ipaUk": "/nɪˈɡəʊʃieɪt/",
+      "ipaUs": "/ˈmiːdieɪt/",
+      "ipaUk": "/ˈmiːdieɪt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "negocioj / bisedoj për kushte",
-          "exampleEn": "She politely negotiated a better starting salary.",
-          "exampleSq": "Ajo negocioi me mirësjellje një pagë fillestare më të mirë.",
+          "meaningSq": "ndërmjetësoj (mes dy palëve në mosmarrëveshje)",
+          "exampleEn": "A neutral team lead offered to mediate the disagreement between sales and design.",
+          "exampleSq": "Një drejtues neutral ekipi u ofrua të ndërmjetësonte mosmarrëveshjen mes shitjeve dhe dizajnit.",
           "collocations": [
-            "negotiate a contract",
-            "open to negotiate"
+            "mediate a dispute",
+            "mediate between teams"
           ]
         }
       ]
@@ -111,9 +275,9 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "kompromis / zgjidhje e mesme (kujdes: jo veç 'turpërim'!)",
-          "exampleEn": "Both departments reached a fair compromise yesterday.",
-          "exampleSq": "Të dyja departamentet arritën një kompromis të drejtë dje.",
+          "meaningSq": "kompromis / zgjidhje e mesme diplomatike",
+          "exampleEn": "Both departments reached a fair compromise on the quarterly rollout.",
+          "exampleSq": "Të dyja departamentet arritën një kompromis të drejtë për zbatimin tremujor.",
           "collocations": [
             "reach a compromise",
             "fair compromise"
@@ -130,12 +294,373 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "këndeveshtrim / perspektivë",
-          "exampleEn": "From my perspective, teamwork matters more than speed.",
-          "exampleSq": "Nga këndvështrimi im, puna në grup vlen më shumë se shpejtësia.",
+          "meaningSq": "këndvështrim / perspektivë",
+          "exampleEn": "From my perspective, steady teamwork matters more than rushed speed.",
+          "exampleSq": "Nga këndvështrimi im, puna e qëndrueshme në grup vlen më shumë se shpejtësia e nxituar.",
           "collocations": [
             "from my perspective",
-            "new perspective"
+            "fresh perspective"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-08",
+      "lemma": "although",
+      "pos": "conjunction",
+      "ipaUs": "/ɔːlˈðoʊ/",
+      "ipaUk": "/ɔːlˈðəʊ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "megjithëse / edhe pse (+ fjali e plotë, kurrë me 'but')",
+          "exampleEn": "Although the budget was tight, the team delivered every feature on time.",
+          "exampleSq": "Megjithëse buxheti ishte i kufizuar, ekipi dorëzoi çdo veçori në kohë.",
+          "collocations": [
+            "although it seems",
+            "although many argue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-09",
+      "lemma": "even though",
+      "pos": "conjunction",
+      "ipaUs": "/ˈiːvən ðoʊ/",
+      "ipaUk": "/ˈiːvən ðəʊ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "edhe pse / ndonëse (kontrast më i fortë se 'although')",
+          "exampleEn": "Even though she disagreed with the first draft, she supported the final vote.",
+          "exampleSq": "Edhe pse nuk ishte dakord me draftin e parë, ajo e mbështeti votimin përfundimtar.",
+          "collocations": [
+            "even though we tried",
+            "even though it costs more"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-10",
+      "lemma": "despite",
+      "pos": "preposition",
+      "ipaUs": "/dɪˈspaɪt/",
+      "ipaUk": "/dɪˈspaɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "pavarësisht (+ emër ose folje me -ing; kurrë 'despite of')",
+          "exampleEn": "Despite the initial delay, our product launch went smoothly.",
+          "exampleSq": "Pavarësisht vonesës fillestare, lançimi i produktit tonë shkoi pa pengesa.",
+          "collocations": [
+            "despite the cost",
+            "despite the fact that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-11",
+      "lemma": "nevertheless",
+      "pos": "adverb",
+      "ipaUs": "/ˌnɛvərðəˈlɛs/",
+      "ipaUk": "/ˌnɛvəðəˈlɛs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "megjithatë / prapëseprapë (lidh dy fjali të veçanta)",
+          "exampleEn": "The proposal looked ambitious; nevertheless, every lead voted to test it.",
+          "exampleSq": "Propozimi dukej ambicioz; megjithatë, çdo drejtues votoi për ta testuar.",
+          "collocations": [
+            "nevertheless, it works",
+            "remained calm nevertheless"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-12",
+      "lemma": "however",
+      "pos": "adverb",
+      "ipaUs": "/haʊˈɛvər/",
+      "ipaUk": "/haʊˈɛvə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "megjithatë / mirëpo (zakonisht në fillim të fjalisë së dytë me presje)",
+          "exampleEn": "Remote work saves travel time. However, new hires still need regular mentoring.",
+          "exampleSq": "Puna në distancë kursen kohë udhëtimi. Megjithatë, të punësuarit e rinj kanë ende nevojë për mentorim të rregullt.",
+          "collocations": [
+            "however, we noticed",
+            "it is clear, however"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-13",
+      "lemma": "nonetheless",
+      "pos": "adverb",
+      "ipaUs": "/ˌnʌnðəˈlɛs/",
+      "ipaUk": "/ˌnʌnðəˈlɛs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "megjithatë / sidoqoftë (stil i formalizuar dhe i pjekur)",
+          "exampleEn": "The survey sample was small; nonetheless, the pattern was crystal clear.",
+          "exampleSq": "Mostra e anketës ishte e vogël; sidoqoftë, prirja ishte krejtësisht e qartë.",
+          "collocations": [
+            "nonetheless, the results",
+            "useful nonetheless"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-14",
+      "lemma": "conversely",
+      "pos": "adverb",
+      "ipaUs": "/kənˈvɜːrsli/",
+      "ipaUk": "/kənˈvɜːsli/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "përkundrazi / nga ana e kundërt",
+          "exampleEn": "Strict rules speed up quick orders; conversely, autonomy encourages creative solutions.",
+          "exampleSq": "Rregullat e rrepta shpejtojnë porositë e thjeshta; përkundrazi, autonomia nxit zgjidhje krijuese.",
+          "collocations": [
+            "conversely, some teams",
+            "or conversely"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-15",
+      "lemma": "discussion",
+      "pos": "noun",
+      "ipaUs": "/dɪˈskʌʃən/",
+      "ipaUk": "/dɪˈskʌʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "diskutim / shqyrtim i përbashkët",
+          "exampleEn": "We held an open discussion before updating the weekly office schedule.",
+          "exampleSq": "Mbajtëm një diskutim të hapur para se të përditësonim orarin javor të zyrës.",
+          "collocations": [
+            "open discussion",
+            "productive discussion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-16",
+      "lemma": "argument",
+      "pos": "noun",
+      "ipaUs": "/ˈɑːrɡjumənt/",
+      "ipaUk": "/ˈɑːɡjumənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "argument / arsyetim i bazuar në fakte (ose debat)",
+          "exampleEn": "Ilir presented a convincing argument supported by quarterly survey data.",
+          "exampleSq": "Iliri paraqiti një argument bindës të mbështetur nga të dhënat e anketës tremujore.",
+          "collocations": [
+            "valid argument",
+            "convincing argument"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-17",
+      "lemma": "outlook",
+      "pos": "noun",
+      "ipaUs": "/ˈaʊtlʊk/",
+      "ipaUk": "/ˈaʊtlʊk/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "botëkuptim / qasje e përgjithshme / perspektivë e ardhshme",
+          "exampleEn": "Keeping a pragmatic outlook helped the founders weather a slow quarter.",
+          "exampleSq": "Mbajtja e një qasjeje pragmatike i ndihmoi themeluesit të kalonin një tremujor të ngadaltë.",
+          "collocations": [
+            "positive outlook",
+            "long-term outlook"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-18",
+      "lemma": "stance",
+      "pos": "noun",
+      "ipaUs": "/stæns/",
+      "ipaUk": "/stɑːns/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "qëndrim (pozicion i deklaruar mbi një çështje)",
+          "exampleEn": "Management softened its initial stance after reading the staff feedback.",
+          "exampleSq": "Drejtimi zbuti qëndrimin e tij fillestar pasi lexoi reagimet e stafit.",
+          "collocations": [
+            "take a stance",
+            "clear stance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-19",
+      "lemma": "consensus",
+      "pos": "noun",
+      "ipaUs": "/kənˈsɛnsəs/",
+      "ipaUk": "/kənˈsɛnsəs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "konsensus / pajtim i përgjithshëm i grupit",
+          "exampleEn": "After two hours of debate, the working group finally reached consensus.",
+          "exampleSq": "Pas dy orësh debati, grupi i punës arriti më në fund konsensus.",
+          "collocations": [
+            "reach consensus",
+            "broad consensus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-20",
+      "lemma": "disagreement",
+      "pos": "noun",
+      "ipaUs": "/ˌdɪsəˈɡriːmənt/",
+      "ipaUk": "/ˌdɪsəˈɡriːmənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mosmarrëveshje / mospajtim",
+          "exampleEn": "Polite disagreement often leads to sharper decisions than silent agreement.",
+          "exampleSq": "Mosmarrëveshja e sjellshme shpesh çon në vendime më të mprehta sesa pajtimi i heshtur.",
+          "collocations": [
+            "resolve a disagreement",
+            "sharp disagreement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-21",
+      "lemma": "objection",
+      "pos": "noun",
+      "ipaUs": "/əbˈdʒɛkʃən/",
+      "ipaUk": "/əbˈdʒɛkʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kundërshtim / vërejtje kritike",
+          "exampleEn": "Nobody raised an objection once the trial period was shortened to six weeks.",
+          "exampleSq": "Askush nuk ngriti kundërshtim sapo periudha e provës u shkurtua në gjashtë javë.",
+          "collocations": [
+            "raise an objection",
+            "strong objection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-22",
+      "lemma": "counterargument",
+      "pos": "noun",
+      "ipaUs": "/ˈkaʊntərˌɑːrɡjumənt/",
+      "ipaUk": "/ˈkaʊntərˌɑːɡjumənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kundërargument",
+          "exampleEn": "A balanced essay always addresses the strongest counterargument directly.",
+          "exampleSq": "Një ese e balancuar i përgjigjet gjithmonë drejtpërdrejt kundërargumentit më të fortë.",
+          "collocations": [
+            "address a counterargument",
+            "strong counterargument"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-23",
+      "lemma": "merit",
+      "pos": "noun",
+      "ipaUs": "/ˈmɛrɪt/",
+      "ipaUk": "/ˈmɛrɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "vlerë / meritë e një ideje ose propozimi",
+          "exampleEn": "Even skeptics admitted that her two-day anchor plan had real merit.",
+          "exampleSq": "Edhe skeptikët pranuan se plani i saj me dy ditë të përbashkëta kishte vlerë të vërtetë.",
+          "collocations": [
+            "have real merit",
+            "judge on its merits"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-24",
+      "lemma": "shortfall",
+      "pos": "noun",
+      "ipaUs": "/ˈʃɔːrtfɔːl/",
+      "ipaUk": "/ˈʃɔːtfɔːl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mangësi / deficit (kur sasia nuk arrin nivelin e pritur)",
+          "exampleEn": "Despite a minor shortfall in spring sales, the startup hired two designers.",
+          "exampleSq": "Pavarësisht një mangësie të vogël në shitjet e pranverës, startup-i punësoi dy dizajnerë.",
+          "collocations": [
+            "budget shortfall",
+            "cover a shortfall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-25",
+      "lemma": "limitation",
+      "pos": "noun",
+      "ipaUs": "/ˌlɪmɪˈteɪʃən/",
+      "ipaUk": "/ˌlɪmɪˈteɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kufizim / cak praktik",
+          "exampleEn": "Every software tool has a technical limitation that teams must understand.",
+          "exampleSq": "Çdo mjet softueri ka një kufizim teknik që ekipet duhet ta kuptojnë.",
+          "collocations": [
+            "key limitation",
+            "overcome a limitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-26",
+      "lemma": "benefit",
+      "pos": "noun",
+      "ipaUs": "/ˈbɛnɪfɪt/",
+      "ipaUk": "/ˈbɛnɪfɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "përfitim / dobi",
+          "exampleEn": "Clear documentation brings a lasting benefit to every remote squad.",
+          "exampleSq": "Dokumentimi i qartë sjell një përfitim të qëndrueshëm për çdo grup në distancë.",
+          "collocations": [
+            "mutual benefit",
+            "long-term benefit"
           ]
         }
       ]
@@ -145,131 +670,190 @@
     {
       "id": "b1-u11-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë 'drawback' në një argument ose analizë?",
+      "promptSq": "Kujdes me mikun e rremë! Çfarë do të thotë 'reach a fair compromise' në një mbledhje pune?",
       "options": [
-        "disavantazh / anë e dobët",
-        "përparësi e madhe",
-        "marrëveshje rroge",
-        "Kam një parandjenjë se..."
+        "Të arrihet një zgjidhje e mesme e drejtë ku palët gjejnë ekuilibër.",
+        "Të dëmtohet reputacioni i ekipit përpara drejtorëve.",
+        "Të shtyhet votimi i projektit pa caktuar një datë të re zyrtare në kalendar.",
+        "Të anulohet kontrata."
       ],
       "correctIndex": 0,
-      "errorTags": [],
-      "explanationSq": "'Drawback' = disavantazh (sinonim i 'disadvantage')."
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "Në anglisht 'compromise' NUK do të thotë 'kompromentoj' (dëmtoj imazhin); 'reach a compromise' është zgjidhje e mesme pozitive dhe diplomatike."
     },
     {
       "id": "b1-u11-l1-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh fjalët e argumentimit me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "advantage",
-          "sq": "avantazh"
-        },
-        {
-          "id": "p2",
-          "en": "flexible",
-          "sq": "fleksibël"
-        },
-        {
-          "id": "p3",
-          "en": "negotiate",
-          "sq": "negocioj"
-        },
-        {
-          "id": "p4",
-          "en": "perspective",
-          "sq": "këndvështrim"
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen B1 që do të thotë 'ndërmjetësoj' mes dy ekipeve në mosmarrëveshje:",
+      "sentenceWithBlank": "A neutral lead offered to ___ the disagreement between sales and design.",
+      "accepted": [
+        "mediate"
       ],
       "errorTags": [],
-      "explanationSq": "Fjalor thelbësor për ese, intervista dhe debate B1."
+      "explanationSq": "'Mediate a disagreement' = ndërmjetësoj një mosmarrëveshje për të ndihmuar palët të gjejnë zgjidhje."
     },
     {
       "id": "b1-u11-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "Both teams reached a fair compromise on the deadline.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Both departments reached broad consensus despite their initial disagreement.",
       "options": [
-        "Të dyja ekipet arritën një kompromis të drejtë për afatin.",
-        "Orari nuk është më fleksibël.",
-        "Produktiviteti ra këtë muaj.",
-        "Kam një shpjegim të qartë"
+        "Të dyja departamentet e ndërprenë mbledhjen për shkak të kundërshtimeve të forta.",
+        "Të dyja departamentet arritën konsensus të gjerë pavarësisht mosmarrëveshjes fillestare.",
+        "Departamenti i produktit refuzoi të dëgjonte kundërargumentet e inxhinierëve.",
+        "Kompania raportoi një mangësi të madhe buxhetore gjatë tremujorit të parë."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "'Reach a fair compromise' = arrij një kompromis të drejtë."
+      "explanationSq": "'Broad consensus' = konsensus i gjerë; 'despite their initial disagreement' = pavarësisht mosmarrëveshjes fillestare."
     },
     {
       "id": "b1-u11-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso shprehjen 'Nga këndvështrimi im':",
-      "sentenceWithBlank": "___ my perspective, clear communication saves time.",
+      "promptSq": "Plotëso fjalën që mungon në shprehjen 'Nga këndvështrimi im':",
+      "sentenceWithBlank": "From my ___, steady teamwork matters more than rushed speed.",
       "accepted": [
-        "From"
-      ],
-      "options": [
-        "From",
-        "In",
-        "At",
-        "With"
+        "perspective"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Gjithmonë thuhet 'From my perspective' / 'In my opinion'."
+      "explanationSq": "Kolokacioni fiks është 'From my perspective' (nga këndvështrimi im)."
     },
     {
       "id": "b1-u11-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Oraret fleksibël ndihmojnë.",
+      "promptSq": "Përkthe në anglisht duke përdorur 'adaptable' dhe 'productivity': Një ekip i përshtatshëm ruan produktivitet të lartë.",
       "acceptedEn": [
-        "Flexible hours help.",
-        "Flexible schedules help."
+        "An adaptable team keeps high productivity.",
+        "An adaptable team maintains high productivity."
       ],
-      "hintSq": "'Flexible' + 'hours'.",
+      "hintSq": "Përdor 'An adaptable team' + 'keeps / maintains high productivity'.",
       "errorTags": [
-        "ALB_ADJ_POSITION"
+        "ALB_ADJ_POSITION",
+        "ALB_ARTICLE_OMISSION"
       ],
-      "explanationSq": "Mbiemri 'flexible' vjen para emrit."
+      "explanationSq": "Mbiemri 'adaptable' vjen para emrit 'team' dhe merr nyjën 'An' para zanores."
     },
     {
       "id": "b1-u11-l01-vocab-ex06",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalën që mungon (\"Një avantazh i qartë i punës hibride është kursimi i kohës së rrugës.\"):",
-      "sentenceWithBlank": "One clear ____ of hybrid work is saving commute time.",
+      "promptSq": "Plotëso emrin B1 ('avantazh / përparësi') në këtë fjali:",
+      "sentenceWithBlank": "One clear ___ of hybrid work is saving daily commute time.",
       "accepted": [
         "advantage"
       ],
-      "explanationSq": "\"advantage\" do të thotë \"avantazh / përparësi\". Shembull: \"One clear advantage of hybrid work is saving commute time.\"",
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+      "errorTags": [],
+      "explanationSq": "'One clear advantage' = një avantazh i qartë."
     },
     {
       "id": "b1-u11-l01-vocab-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"I vetmi disavantazh është ndjesia e izolimit nga kolegët.\"",
+      "promptSq": "Ndërto fjalinë në anglisht: \"I vetmi disavantazh është një kufizim teknik.\"",
       "tokens": [
-        "The",
-        "only",
         "drawback",
+        "only",
+        "The",
+        "technical",
         "is",
-        "feeling",
-        "isolated",
-        "from",
-        "teammates",
-        "to",
-        "are",
-        "a"
+        "a",
+        "limitation",
+        "but",
+        "of",
+        "merit"
       ],
       "acceptedEn": [
-        "The only drawback is feeling isolated from teammates."
+        "The only drawback is a technical limitation."
       ],
-      "explanationSq": "Përkthimi i saktë: \"The only drawback is feeling isolated from teammates.\".",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'The only drawback' (i vetmi disavantazh) + 'a technical limitation' (një kufizim teknik)."
+    },
+    {
+      "id": "b1-u11-l01-vocab-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë plotëson kuptimin e saktë: 'Despite a minor budget ___, the team kept all staff.' (mangësi/deficit)?",
+      "options": [
+        "consensus",
+        "perspective",
+        "shortfall",
+        "counterargument"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Budget shortfall' do të thotë 'mangësi / deficit buxhetor'."
+    },
+    {
+      "id": "b1-u11-l01-vocab-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: Askush nuk ngriti kundërshtim pas diskutimit.",
+      "acceptedEn": [
+        "Nobody raised an objection after the discussion.",
+        "No one raised an objection after the discussion.",
+        "Nobody raised any objection after the discussion."
+      ],
+      "hintSq": "Përdor kolokacionin 'raise an objection' (pa mohim të dyfishtë!).",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "Kujdes: në anglisht 'Nobody raised...' (JO 'Nobody didn't raise...'). 'Raise an objection' = ngre një kundërshtim."
+    },
+    {
+      "id": "b1-u11-l01-vocab-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cili ndajfolje tregon qartë 'përkundrazi / nga ana e kundërt' kur krahason dy qasje pune?",
+      "options": [
+        "productivity",
+        "shortfall",
+        "disagreement",
+        "conversely"
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'Conversely' = përkundrazi / nga ana e kundërt (p.sh., 'Strict rules speed up routine orders; conversely, autonomy sparks creativity.')."
+    },
+    {
+      "id": "b1-u11-l01-vocab-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: Drejtimi zbuti qëndrimin e tij pas anketës.",
+      "acceptedEn": [
+        "Management softened its stance after the survey.",
+        "The management softened its stance after the survey."
+      ],
+      "hintSq": "Përdor emrin 'stance' (qëndrim) dhe 'its'.",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'Soften its stance' = zbut qëndrimin e vet."
+    },
+    {
+      "id": "b1-u11-l01-vocab-ex12",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Propozimi i saj kishte vlerë të vërtetë pavarësisht kundërargumentit.\"",
+      "tokens": [
+        "real",
+        "Her",
+        "despite",
+        "had",
+        "plan",
+        "merit",
+        "the",
+        "counterargument",
+        "of",
+        "but"
+      ],
+      "acceptedEn": [
+        "Her plan had real merit despite the counterargument."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Have real merit' (ka vlerë të vërtetë) + 'despite the counterargument' (kurrë 'despite of'!)."
     }
   ]
 }

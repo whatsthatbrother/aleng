@@ -1,18 +1,104 @@
 {
   "id": "b1-u12-l03-phrases",
   "unitId": "b1-u12-third-conditional-mastery",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
-  "titleSq": "Fraza përmbyllëse dhe reflektimi B1",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Fraza përmbyllëse dhe reflektimi i pjekur B1",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Shprehjet kyçe për të reflektuar me pjekuri në anglisht",
+      "en": "If only I had...  •  In hindsight,...  •  Lesson learned!  •  All things considered,...  •  I'm proud of how far we've come.",
+      "noteSq": "Folësit e natyrshëm B1–B2 nuk thonë thjesht 'It was good' ose 'I am sorry'. Ata hapin reflektimin me 'In hindsight' ose 'Looking back', mbyllin një gabim me 'Lesson learned!' dhe japin një vlerësim të balancuar me 'All things considered'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Si funksionojnë këto shprehje në bisedë reale",
+      "items": [
+        {
+          "en": "If only we had booked the ferry tickets a day earlier!",
+          "sq": "Ah, sikur t'i kishim rezervuar biletat e tragetit një ditë më herët!",
+          "tokens": [
+            "If",
+            "only",
+            "we",
+            "had",
+            "booked",
+            "the",
+            "ferry",
+            "tickets",
+            "a",
+            "day",
+            "earlier"
+          ]
+        },
+        {
+          "en": "In hindsight, turning down that rushed contract was the right call.",
+          "sq": "Duke parë prapa në kohë, refuzimi i asaj kontrate të nxituar ishte vendimi i duhur.",
+          "tokens": [
+            "In",
+            "hindsight",
+            "turning",
+            "down",
+            "that",
+            "rushed",
+            "contract",
+            "was",
+            "the",
+            "right",
+            "call"
+          ]
+        },
+        {
+          "en": "There is no point dwelling on past blunders once we have fixed the checklist.",
+          "sq": "Nuk ka kuptim të ngecim te gafat e së kaluarës pasi ta kemi rregulluar listën e kontrollit.",
+          "tokens": [
+            "There",
+            "is",
+            "no",
+            "point",
+            "dwelling",
+            "on",
+            "past",
+            "blunders",
+            "once",
+            "we",
+            "have",
+            "fixed",
+            "the",
+            "checklist"
+          ]
+        },
+        {
+          "en": "All things considered, I'm proud of how far we've come this year.",
+          "sq": "Duke marrë parasysh gjithçka, jam krenar sa larg kemi arritur këtë vit.",
+          "tokens": [
+            "All",
+            "things",
+            "considered",
+            "I'm",
+            "proud",
+            "of",
+            "how",
+            "far",
+            "we've",
+            "come",
+            "this",
+            "year"
+          ]
+        }
+      ]
+    }
+  ],
   "phrases": [
     {
       "id": "ph-b1-if-only",
       "textEn": "If only I had listened earlier!",
       "meaningSq": "Ah, sikur të kisha dëgjuar më herët!",
       "register": "informal",
-      "contextSq": "Më emocionale se 'I wish I had...' kur shpreh pendim të fortë.",
+      "contextSq": "Më emocionale se 'I wish I had...' kur shpreh pendim të fortë për diçka të kaluar.",
       "exampleEn": "If only we had booked the ferry tickets a day earlier!",
       "exampleSq": "Ah, sikur t'i kishim rezervuar biletat e tragetit një ditë më herët!",
       "cefr": "B1"
@@ -20,11 +106,11 @@
     {
       "id": "ph-b1-hindsight",
       "textEn": "In hindsight, it was the right call.",
-      "meaningSq": "Duke parë pas, ishte vendimi i duhur.",
+      "meaningSq": "Duke parë prapa në kohë, ishte vendimi i duhur.",
       "register": "neutral",
-      "contextSq": "Shprehje e zgjuar B1 kur vlerëson një vendim pasi ka kaluar koha.",
-      "exampleEn": "In hindsight, turning down that job led to a better opportunity.",
-      "exampleSq": "Duke e parë me syrin e kohës, refuzimi i asaj pune solli një mundësi më të mirë.",
+      "contextSq": "Shprehje e zgjuar B1 kur vlerëson një vendim pasi ke parë rezultatin e plotë.",
+      "exampleEn": "In hindsight, turning down that job led to a much better opportunity.",
+      "exampleSq": "Duke e parë me syrin e kohës, refuzimi i asaj pune solli një mundësi shumë më të mirë.",
       "cefr": "B1"
     },
     {
@@ -32,9 +118,9 @@
       "textEn": "Lesson learned!",
       "meaningSq": "Mësim i nxënë! (Nuk e përsëris më)",
       "register": "informal",
-      "contextSq": "Reagim pozitiv pas një gabimi të vogël që të mëson diçka.",
-      "exampleEn": "I forgot my charger on the train—lesson learned, always double-check!",
-      "exampleSq": "Harrova karikuesin në tren — mësim i nxënë, kontrollo dy herë gjithmonë!",
+      "contextSq": "Reagim konstruktiv dhe i shkurtër pas një gabimi që të mëson diçka praktike.",
+      "exampleEn": "I forgot my adapter on the train—lesson learned, always double-check my bag!",
+      "exampleSq": "Harrova përshtatësin në tren — mësim i nxënë, kontrollo gjithmonë çantën dy herë!",
       "cefr": "B1"
     },
     {
@@ -42,9 +128,49 @@
       "textEn": "All things considered, we did great.",
       "meaningSq": "Duke marrë parasysh gjithçka, ia dolëm shkëlqyeshëm.",
       "register": "neutral",
-      "contextSq": "Mbyllje e balancuar dhe e pjekur e një bisede ose projekti.",
-      "exampleEn": "All things considered, our first year abroad was a huge success.",
-      "exampleSq": "Duke marrë parasysh gjithçka, viti ynë i parë jashtë ishte sukses i madh.",
+      "contextSq": "Mbyllje e balancuar dhe e pjekur kur vlerëson anët pozitive e sfidat e një viti a projekti.",
+      "exampleEn": "All things considered, our first year working internationally was a huge triumph.",
+      "exampleSq": "Duke marrë parasysh gjithçka, viti ynë i parë në punë ndërkombëtare ishte një triumf i madh.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u12-looking-back",
+      "textEn": "Looking back, it was a blessing in disguise.",
+      "meaningSq": "Duke parë prapa, doli të ishte një e mirë e fshehur pas një pengese.",
+      "register": "neutral",
+      "contextSq": "Kur një vështirësi ose refuzim i kaluar më vonë solli një rezultat më të mirë.",
+      "exampleEn": "Looking back, losing that first client was a blessing in disguise.",
+      "exampleSq": "Duke parë prapa, humbja e atij klienti të parë doli një e mirë e fshehur.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u12-no-use-crying",
+      "textEn": "There is no point dwelling on the past.",
+      "meaningSq": "Nuk ka kuptim të ngecim te e shkuara.",
+      "register": "neutral",
+      "contextSq": "Shprehje e pjekur për të mbyllur pendimin e tepërt dhe për t'u fokusuar te hapat e ardhshëm.",
+      "exampleEn": "We acknowledged the blunder—now there is no point dwelling on the past.",
+      "exampleSq": "E pranuam gafën — tani nuk ka kuptim të ngecim te e shkuara.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u12-turned-out-well",
+      "textEn": "It all turned out for the best.",
+      "meaningSq": "Gjithçka doli për më mirë në fund.",
+      "register": "neutral",
+      "contextSq": "Përdoret kur ngjarjet që fillimisht dukeshin të vështira përfunduan mirë.",
+      "exampleEn": "We were nervous about changing studios, but it all turned out for the best.",
+      "exampleSq": "Ishim të shqetësuar për ndërrimin e studios, por gjithçka doli për më mirë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u12-proud-how-far",
+      "textEn": "I'm proud of how far we've come.",
+      "meaningSq": "Jam krenar sa larg kemi arritur.",
+      "register": "neutral",
+      "contextSq": "Shprehje e ngrohtë përmbyllëse për të festuar progresin afatgjatë me një ekip ose personalisht.",
+      "exampleEn": "Comparing my English today to last winter, I'm proud of how far I've come.",
+      "exampleSq": "Duke krahasuar anglishten time sot me dimrin e kaluar, jam krenar sa larg kam arritur.",
       "cefr": "B1"
     }
   ],
@@ -52,115 +178,103 @@
     {
       "id": "b1-u12-l3-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Cila shprehje do të thotë 'Duke marrë parasysh gjithçka'?",
+      "promptSq": "Cila shprehje përdoret për të dhënë një vlerësim të balancuar ('Duke marrë parasysh gjithçka')?",
       "options": [
         "Lesson learned!",
+        "There is no point dwelling,",
         "All things considered,",
-        "If only!",
-        "more and less"
+        "Looking back at the past,"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [],
-      "explanationSq": "'All things considered' = duke i marrë parasysh të gjitha."
+      "explanationSq": "'All things considered,' = duke marrë parasysh të gjitha anët e situatës."
     },
     {
       "id": "b1-u12-l3-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh frazat reflektuese me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "If only I had...",
-          "sq": "Ah sikur të kisha..."
-        },
-        {
-          "id": "p2",
-          "en": "In hindsight",
-          "sq": "Duke parë prapa në kohë"
-        },
-        {
-          "id": "p3",
-          "en": "Lesson learned!",
-          "sq": "Mësim i nxënë!"
-        },
-        {
-          "id": "p4",
-          "en": "All things considered",
-          "sq": "Duke marrë parasysh gjithçka"
-        }
+      "kind": "multiple_choice",
+      "promptSq": "Një koleg ngec duke u ankuar për një gabim të javës së kaluar që tashmë u rregullua. Cila frazë e mbyll diskutimin me pjekuri?",
+      "options": [
+        "In hindsight, it was totally irreversible forever.",
+        "If only we hadn't launched anything this quarter!",
+        "I am deeply sorry that you never listened to me.",
+        "There is no point dwelling on the past now."
       ],
+      "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "Fraza që e mbyllin nivelin B1 me nivel të lartë shprehjeje."
+      "explanationSq": "'There is no point dwelling on the past' = nuk ka kuptim të ngecim te e shkuara ('no point + -ing')."
     },
     {
       "id": "b1-u12-l3-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "In hindsight, moving to Tirana for that course was the best decision.",
+      "promptSq": "Dëgjo frazën dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "In hindsight, moving to Tirana for that engineering fellowship was the right call.",
       "options": [
-        "Nuk jam mirënjohës për asgjë.",
-        "Duke parë pas, shpërngulja në Tiranë për atë kurs ishte vendimi më i mirë.",
-        "Pendohem që nuk mësova më shpejt.",
-        "Ai pranoi se kishte gabuar."
+        "Duke parë prapa në kohë, shpërngulja në Tiranë për atë bursë inxhinierie ishte vendimi i duhur.",
+        "Nuk ka kuptim të mendojmë më për bursën e inxhinierisë që refuzuam në Tiranë.",
+        "Ah sikur ta kishim anuluar shpërnguljen në Tiranë para se të niste projekti.",
+        "Duke marrë parasysh gjithçka, bursa e Tiranës solli më shumë pengesa sesa rritje."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'In hindsight' = tani që e shoh prapa në kohë."
+      "explanationSq": "'In hindsight' = duke parë prapa në kohë; 'the right call' = vendimi i duhur."
     },
     {
       "id": "b1-u12-l3-ex4",
-      "kind": "translate_en_sq",
-      "promptEn": "All things considered, you made huge progress.",
-      "acceptedSq": [
-        "Duke marrë parasysh gjithçka, ke bërë progres të madh.",
-        "Duke pasur parasysh gjithçka, bëre përparim të madh."
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me parafjalën e duhur pas 'proud' ('krenar sa larg kemi arritur'):",
+      "sentenceWithBlank": "After completing twelve B1 units, I'm truly proud ___ how far I've come.",
+      "accepted": [
+        "of"
       ],
-      "hintSq": "'Made huge progress' = bëre progres të madh.",
-      "errorTags": [],
-      "explanationSq": "Urime për progresin deri këtu!"
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Gjithmonë 'proud OF something / how far...' (kurrë 'proud for' ose 'proud with')."
     },
     {
       "id": "b1-u12-l3-ex5",
       "kind": "word_bank",
-      "promptSq": "Formo frazën: Ah sikur t'i kishim kontrolluar emailet më herët!",
+      "promptSq": "Ndërto frazën e pendimit: \"Ah sikur t'i kishim kontrolluar shënimet më herët!\"",
       "tokens": [
         "If",
         "only",
         "we",
         "had",
         "checked",
+        "the",
+        "notes",
         "earlier",
-        "to",
-        "is",
-        "are"
+        "would",
+        "check",
+        "did"
       ],
       "acceptedEn": [
-        "If only we had checked earlier!"
+        "If only we had checked the notes earlier!"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'If only + had + V3'."
+      "explanationSq": "'If only + kryefjalë + had + V3' shpreh pendim të fortë emocional."
     },
     {
       "id": "b1-u12-l03-phrases-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
-      "audioTextEn": "If only I had listened earlier!",
+      "promptSq": "Dëgjo shprehjen dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Looking back, failing that first mock interview was a blessing in disguise.",
       "options": [
-        "Pres me padurim lajme / përgjigje nga ju.",
-        "Nuk ka kuptim të vazhdojmë më tej.",
-        "Ah, sikur të kisha dëgjuar më herët!",
-        "Ajo u përshtat gradualisht me ritmin e shpejtë të jetës në Londër."
+        "Intervista e parë provë ishte një gafë që nuk do të riparohet kurrë.",
+        "Duke parë prapa, dështimi në atë intervistë të parë provë doli një e mirë e fshehur.",
+        "Nuk duhej të kisha shkuar fare në atë intervistë provë vitin e kaluar.",
+        "Gjithçka shkoi sipas udhërrëfyesit tonë që në takimin e parë."
       ],
-      "correctIndex": 2,
-      "explanationSq": "\"If only I had listened earlier!\" do të thotë \"Ah, sikur të kisha dëgjuar më herët!\". Më emocionale se 'I wish I had...' kur shpreh pendim të fortë.",
-      "errorTags": []
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'A blessing in disguise' = një e mirë e fshehur pas diçkaje që në fillim dukej e keqe."
     },
     {
       "id": "b1-u12-l03-phrases-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto frazën reale në anglisht: \"Duke parë pas, ishte vendimi i duhur.\"",
+      "promptSq": "Ndërto frazën reale në anglisht: \"Duke parë prapa në kohë, ishte vendimi i duhur.\"",
       "tokens": [
         "In",
         "hindsight",
@@ -169,17 +283,85 @@
         "the",
         "right",
         "call",
-        "to",
-        "is",
-        "are"
+        "on",
+        "a",
+        "decision"
       ],
       "acceptedEn": [
         "In hindsight, it was the right call."
       ],
-      "explanationSq": "Shprehja natyrale është: \"In hindsight, it was the right call.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'In hindsight, it was the right call' është kolokacion tejet natyral në anglishten e punës."
+    },
+    {
+      "id": "b1-u12-l03-phrases-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen me '-ing' pas 'There is no point' ('nuk ka kuptim të ngecim te e shkuara'):",
+      "sentenceWithBlank": "We fixed the issue already, so there is no point ___ on the past.",
+      "accepted": [
+        "dwelling"
+      ],
+      "errorTags": [],
+      "explanationSq": "'There is no point + V-ing' ('dwelling on the past' = të ngecësh te e kaluara)."
+    },
+    {
+      "id": "b1-u12-l03-phrases-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në shprehjen 'Gjithçka doli për më mirë' ('turned ___ for the best'):",
+      "sentenceWithBlank": "Leaving that stressful contract seemed scary at first, yet it all turned ___ for the best.",
+      "accepted": [
+        "out"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Turn out for the best' = dal për më mirë në fund."
+    },
+    {
+      "id": "b1-u12-l03-phrases-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Mësim i nxënë — gjithmonë ruaj një kopje rezervë para përditësimit.",
+      "acceptedEn": [
+        "Lesson learned—always save a backup before updating.",
+        "Lesson learned, always save a backup before updating.",
+        "Lesson learned - always save a backup before updating.",
+        "Lesson learned: always save a backup before the update."
+      ],
+      "hintSq": "Fillo me 'Lesson learned'.",
+      "errorTags": [],
+      "explanationSq": "'Lesson learned!' është shprehja më e shkurtër dhe më natyrale për 'Mësim i nxënë!'."
+    },
+    {
+      "id": "b1-u12-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Duke marrë parasysh gjithçka, ne bëmë progres të madh këtë vit.",
+      "acceptedEn": [
+        "All things considered, we made huge progress this year.",
+        "All things considered, we made great progress this year.",
+        "All things considered, we made big progress this year."
+      ],
+      "hintSq": "Fillo me 'All things considered,' dhe përdor 'made ... progress'.",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "'Make progress' (kurrë 'do progress') + 'All things considered,'."
+    },
+    {
+      "id": "b1-u12-l03-phrases-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Jam krenar sa larg kemi arritur si ekip.",
+      "acceptedEn": [
+        "I'm proud of how far we've come as a team.",
+        "I am proud of how far we have come as a team.",
+        "I'm proud of how far we have come as a team."
+      ],
+      "hintSq": "Përdor 'proud of how far we've come'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Proud of how far we've come' përdor Present Perfect sepse progresi vazhdon deri sot."
     }
   ]
 }

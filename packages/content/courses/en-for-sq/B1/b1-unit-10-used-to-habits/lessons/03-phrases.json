@@ -1,18 +1,18 @@
 {
   "id": "b1-u10-l03-phrases",
   "unitId": "b1-u10-used-to-habits",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
-  "titleSq": "Fraza për zakonet dhe ndryshimet",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Fraza idiomatike për zakonet, nostalgjinë dhe përshtatjen",
+  "estMinutes": 6,
+  "xp": 20,
   "phrases": [
     {
       "id": "ph-b1-back-in-the-day",
       "textEn": "Back in the day, we used to...",
       "meaningSq": "Dikur / Në atë kohë, ne zakonisht...",
       "register": "informal",
-      "contextSq": "Hapje nostalgjike kur kujton vitet e shkollës ose fillimet.",
+      "contextSq": "Hapje nostalgjike kur kujton vitet e shkollës, rininë ose kohët e vjetra.",
       "exampleEn": "Back in the day, we used to send postcards instead of photos.",
       "exampleSq": "Dikur, ne dërgonim kartolina në vend të fotove.",
       "cefr": "B1"
@@ -22,9 +22,9 @@
       "textEn": "You'll soon get the hang of it.",
       "meaningSq": "Do ta marrësh shpejt dorën / Do ta kuptosh si funksionon.",
       "register": "informal",
-      "contextSq": "Idiomë B1 kur dikush po mëson një aftësi a program të ri.",
-      "exampleEn": "Driving on the left feels weird now, but you'll get the hang of it.",
-      "exampleSq": "Ngarja në të majtë duket e çuditshme tani, por do ta marrësh dorën.",
+      "contextSq": "Idiomë inkurajuese B1 kur dikush po mëson një sistem, aftësi ose kulturë të re.",
+      "exampleEn": "Driving on the left feels weird now, but you'll soon get the hang of it.",
+      "exampleSq": "Ngarja në të majtë duket e çuditshme tani, por do ta marrësh shpejt dorën.",
       "cefr": "B1"
     },
     {
@@ -32,9 +32,9 @@
       "textEn": "Sooner or later, you get used to it.",
       "meaningSq": "Herët a vonë, mësohesh me të.",
       "register": "neutral",
-      "contextSq": "Shprehje qetësuese për këdo që po kalon një periudhë përshtatjeje.",
-      "exampleEn": "Sooner or later, the new routine starts feeling natural.",
-      "exampleSq": "Herët a vonë, rutina e re fillon të duket e natyrshme.",
+      "contextSq": "Shprehje qetësuese për këdo që po kalon një periudhë tranzicioni apo përshtatjeje.",
+      "exampleEn": "Sooner or later, the new routine starts feeling completely natural.",
+      "exampleSq": "Herët a vonë, rutina e re fillon të duket krejt e natyrshme.",
       "cefr": "B1"
     },
     {
@@ -42,9 +42,39 @@
       "textEn": "It takes a bit of getting used to.",
       "meaningSq": "Do pak kohë sa të mësohesh me të.",
       "register": "neutral",
-      "contextSq": "Shprehje shumë elegante britanike dhe amerikane për ndryshimet.",
-      "exampleEn": "Working night shifts takes some getting used to.",
+      "contextSq": "Shprehje shumë natyrale për ndryshime në ritëm, klimë ose orare.",
+      "exampleEn": "Working night shifts takes a bit of getting used to.",
       "exampleSq": "Puna me turnin e natës do pak kohë sa të mësohesh.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-second-nature",
+      "textEn": "Before long, it becomes second nature.",
+      "meaningSq": "Shumë shpejt bëhet natyrë e dytë (e bën automatikisht pa u menduar).",
+      "register": "neutral",
+      "contextSq": "Kur një zakon i ri kthehet në diçka krejt të lehtë e instinktive.",
+      "exampleEn": "Checking tram timetables felt stressful at first, but now it's second nature.",
+      "exampleSq": "Kontrollimi i orareve të tramvajit më stresonte në fillim, por tani është bërë natyrë e dytë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-old-habits-die-hard",
+      "textEn": "Old habits die hard.",
+      "meaningSq": "Zakonet e vjetra hiqen me vështirësi / vdesin me zor.",
+      "register": "neutral",
+      "contextSq": "Fjalë e urtë angleze kur dikush vazhdon të bëjë diçka nga zakoni i hershëm.",
+      "exampleEn": "I still check my work email on Sundays—old habits die hard!",
+      "exampleSq": "Ende e kontrolloj emailin e punës të dielave — zakonet e vjetra hiqen me vështirësi!",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-out-of-comfort-zone",
+      "textEn": "Step out of your comfort zone.",
+      "meaningSq": "Dil nga zona jote e rehatisë.",
+      "register": "neutral",
+      "contextSq": "Për të përshkruar vendime të guximshme si shpërngulja jashtë vendit ose një rol i ri.",
+      "exampleEn": "Moving overseas forced me to step out of my comfort zone and grow.",
+      "exampleSq": "Shpërngulja jashtë vendit më detyroi të dilja nga zona e rehatisë dhe të rritesha.",
       "cefr": "B1"
     }
   ],
@@ -52,77 +82,60 @@
     {
       "id": "b1-u10-l3-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Kolegu i ri duket pak i hutuar me programin e zyrës. Si e inkurajon?",
+      "promptSq": "Kolegu i ri duket pak i hutuar me sistemin e zyrës. Cila shprehje e inkurajon më natyrshëm?",
       "options": [
-        "Back in the day, you used to know.",
+        "Back in the day, we knew.",
+        "Old habits die hard in this office every winter.",
         "You'll soon get the hang of it.",
-        "It's under construction.",
-        "I'm used to waking up early."
+        "I didn't use to work here before."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [],
-      "explanationSq": "'Get the hang of it' = do ta marrësh dorën / do ta mësosh shpejt."
+      "explanationSq": "'You'll soon get the hang of it' = do ta marrësh shpejt dorën / do ta mësosh shpejt."
     },
     {
       "id": "b1-u10-l3-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh frazat me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "Back in the day",
-          "sq": "Dikur / në kohët e vjetra"
-        },
-        {
-          "id": "p2",
-          "en": "Get the hang of it",
-          "sq": "Ia marr dorën"
-        },
-        {
-          "id": "p3",
-          "en": "Sooner or later",
-          "sq": "Herët a vonë"
-        },
-        {
-          "id": "p4",
-          "en": "Takes getting used to",
-          "sq": "Do kohë të mësohesh"
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të idiomës 'ia marr dorën' (1 fjalë):",
+      "sentenceWithBlank": "Riding the city tram felt confusing at first, but I quickly got the ___ of it.",
+      "accepted": [
+        "hang"
       ],
       "errorTags": [],
-      "explanationSq": "Shprehje shumë natyrale për ndryshimet."
+      "explanationSq": "Idioma e plotë është 'get the hang of something' (ia marr dorën diçkaje)."
     },
     {
       "id": "b1-u10-l3-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "Living in a busy city takes some getting used to at first.",
+      "promptSq": "Dëgjo shprehjen në kontekst dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Living in a quiet northern town takes a bit of getting used to at first.",
       "options": [
-        "Dikur udhëtoja çdo ditë me tren.",
-        "Jetesa në një qytet të zhurmshëm do pak kohë sa të mësohesh në fillim.",
-        "S'kam më asnjë dyshim.",
-        "Nuk kam kohë të udhëtoj."
+        "Jetesa në një qytet të qetë verior do pak kohë sa të mësohesh në fillim.",
+        "Dikur udhëtoja çdo ditë me tren drejt qytetit verior.",
+        "Nuk kam më nevojë të përshtatem me asnjë zakon të ri.",
+        "Qyteti verior nuk ka transport publik gjatë fundjavës."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'Takes some getting used to' = kërkon kohë për t'u mësuar."
+      "explanationSq": "'Takes a bit of getting used to' = kërkon pak kohë për t'u mësuar."
     },
     {
       "id": "b1-u10-l3-ex4",
       "kind": "translate_en_sq",
-      "promptEn": "Sooner or later, everyone adapts.",
+      "promptEn": "Sooner or later, everyone adjusts to a new routine.",
       "acceptedSq": [
-        "Herët a vonë, të gjithë përshtaten.",
-        "Herët a vonë, secili përshtatet."
+        "Herët a vonë, të gjithë përshtaten me një rutinë të re.",
+        "Herët a vonë, secili përshtatet me një rutinë të re.",
+        "Herët a vonë të gjithë përshtaten me një rutinë të re."
       ],
-      "hintSq": "'Sooner or later' = herët a vonë.",
+      "hintSq": "'Sooner or later' = herët a vonë; 'adjusts to' = përshtatet me.",
       "errorTags": [],
-      "explanationSq": "'Adapt' = përshtatem."
+      "explanationSq": "'Sooner or later' është shprehje qetësuese: herët a vonë, çdokush përshtatet."
     },
     {
       "id": "b1-u10-l3-ex5",
       "kind": "word_bank",
-      "promptSq": "Formo frazën: Dikur nuk kishim telefona inteligjentë.",
+      "promptSq": "Ndërto fjalinë nostalgjike: \"Dikur, ne dërgonim kartolina në vend të fotove.\"",
       "tokens": [
         "Back",
         "in",
@@ -131,38 +144,42 @@
         "we",
         "used",
         "to",
-        "wait",
-        "is",
-        "are",
-        "a"
+        "send",
+        "postcards",
+        "instead",
+        "of",
+        "photos",
+        "sending",
+        "were",
+        "getting"
       ],
       "acceptedEn": [
-        "Back in the day, we used to wait."
+        "Back in the day, we used to send postcards instead of photos."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Back in the day, ... used to'."
+      "explanationSq": "'Back in the day, we used to + folje bazë' hap kujtime nga e shkuara."
     },
     {
       "id": "b1-u10-l03-phrases-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
-      "audioTextEn": "Back in the day, we used to...",
+      "promptSq": "Dëgjo bisedën e shkurtër dhe zgjidh kuptimin e idiomës:",
+      "audioTextEn": "Even after retiring, my father still wakes up at six—old habits die hard!",
       "options": [
-        "Ajo ka lexuar njëzet faqe deri tani sot.",
-        "Sikur të isha në vendin tënd...",
-        "Dikur / Në atë kohë, ne zakonisht...",
-        "Nuk kam kohë të udhëtoj."
+        "Babai im nuk zgjohej kurrë herët para se të dilte në pension.",
+        "Edhe pas daljes në pension, babai zgjohet në gjashtë — zakonet e vjetra hiqen me vështirësi.",
+        "Babai im u mësua menjëherë të flinte deri në mesditë pas pensionit.",
+        "Babai im po kërkon një punë të re me orar të hershëm."
       ],
-      "correctIndex": 2,
-      "explanationSq": "\"Back in the day, we used to...\" do të thotë \"Dikur / Në atë kohë, ne zakonisht...\". Hapje nostalgjike kur kujton vitet e shkollës ose fillimet.",
-      "errorTags": []
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Old habits die hard' = zakonet e rrënjosura prej vitesh braktisen me vështirësi."
     },
     {
       "id": "b1-u10-l03-phrases-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto frazën reale në anglisht: \"Do ta marrësh shpejt dorën / Do ta kuptosh si funksionon.\"",
+      "promptSq": "Ndërto frazën inkurajuese: \"Do t'ia marrësh shpejt dorën lëvizjes në rrjetin e transportit.\"",
       "tokens": [
         "You'll",
         "soon",
@@ -170,18 +187,88 @@
         "the",
         "hang",
         "of",
-        "it",
-        "to",
-        "is",
-        "are"
+        "navigating",
+        "the",
+        "transit",
+        "network",
+        "navigate",
+        "are",
+        "got"
       ],
       "acceptedEn": [
-        "You'll soon get the hang of it."
+        "You'll soon get the hang of navigating the transit network."
       ],
-      "explanationSq": "Shprehja natyrale është: \"You'll soon get the hang of it.\".",
       "errorTags": [
+        "ALB_PREPOSITION",
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Pas parafjalës 'of' te 'get the hang of' folja merr '-ing': 'navigating'."
+    },
+    {
+      "id": "b1-u10-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë kur dikush thotë: \"Speaking English in meetings has become second nature to me\"?",
+      "options": [
+        "Të folurit anglisht në takime më duket ende shumë i vështirë.",
+        "Kam vendosur të mos flas më anglisht me kolegët e mi.",
+        "Flas anglisht vetëm kur jam jashtë në natyrë me miqtë.",
+        "Të folurit anglisht në takime më vjen tashmë krejt automatikisht."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'Become second nature to someone' = kthehet në zakon të dytë, e bën automatikisht pa sforcim."
+    },
+    {
+      "id": "b1-u10-l03-phrases-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën në '-ing' që mungon te shprehja 'do pak kohë sa të mësohesh':",
+      "sentenceWithBlank": "Switching to a much quieter city takes a bit of ___ used to.",
+      "accepted": [
+        "getting"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas parafjalës 'of' vjen forma '-ing': 'takes a bit of getting used to'."
+    },
+    {
+      "id": "b1-u10-l03-phrases-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe shprehjen idiomatike në anglisht: Zakonet e vjetra hiqen me vështirësi.",
+      "acceptedEn": [
+        "Old habits die hard.",
+        "Old habits die hard!"
+      ],
+      "hintSq": "Fjala e urtë me 4 fjalë: 'Old habits...'",
+      "errorTags": [],
+      "explanationSq": "'Old habits die hard' është ekuivalenti i saktë idiomatik në anglisht."
+    },
+    {
+      "id": "b1-u10-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: Dalja nga zona ime e rehatisë më ndihmoi të rritesha.",
+      "acceptedEn": [
+        "Stepping out of my comfort zone helped me grow.",
+        "Stepping out of my comfort zone helped me to grow.",
+        "Stepping outside my comfort zone helped me grow."
+      ],
+      "hintSq": "Përdor 'Stepping out of my comfort zone'.",
+      "errorTags": [],
+      "explanationSq": "'Stepping out of my comfort zone' (emërzim me -ing) + 'helped me grow'."
+    },
+    {
+      "id": "b1-u10-l03-phrases-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: Shumë shpejt, rutina e re do të bëhet natyrë e dytë për ty.",
+      "acceptedEn": [
+        "Before long, the new routine will become second nature to you.",
+        "Soon, the new routine will become second nature to you.",
+        "Before long, the new routine will become second nature for you.",
+        "Soon the new routine will become second nature to you."
+      ],
+      "hintSq": "Përdor 'Before long' ose 'Soon' + 'become second nature to you'.",
+      "errorTags": [],
+      "explanationSq": "'Become second nature to you' = kthehet në diçka krejt automatike për ty."
     }
   ]
 }

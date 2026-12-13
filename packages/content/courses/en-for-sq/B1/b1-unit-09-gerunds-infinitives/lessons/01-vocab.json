@@ -3,9 +3,170 @@
   "unitId": "b1-u09-gerunds-infinitives",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Vendimet, shmangiet dhe propozimet",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Foljet e zgjedhjeve, zakoneve dhe vendimeve",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dy familjet e foljeve B1: Folje + -ing vs. Folje + to + V1",
+      "en": "avoid / admit / consider / dread / resist / quit / resent / mind + V-ing  •  afford / aim / hesitate / pretend / tend / fail / vow / consent + to + V1",
+      "noteSq": "Në anglisht, forma e foljes së dytë varet nga folja e parë. Mëso çdo folje të re bashkë me modelin e saj ('dread doing', 'hesitate to ask'), jo si fjalë të veçuar."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Harta e foljeve bërthamë të këtij mësimi",
+      "headers": [
+        "Modeli",
+        "Foljet kyçe",
+        "Kolokacion natyral"
+      ],
+      "rows": [
+        [
+          "Folje + -ing (shmangie & ndjenja)",
+          "avoid, dread, detest, resent, mind, tolerate",
+          "dread commuting in heavy rain"
+        ],
+        [
+          "Folje + -ing (mendim & zakone)",
+          "consider, admit, advocate, involve, resist, quit, fancy",
+          "resist checking your phone at night"
+        ],
+        [
+          "Folje + to + V1 (synim & përpjekje)",
+          "aim, attempt, tend, fail, afford, hesitate",
+          "aim to reduce monthly spending"
+        ],
+        [
+          "Folje + to + V1 (zotim & qëndrim)",
+          "pretend, deserve, vow, consent",
+          "vow to quit smoking this year"
+        ],
+        [
+          "Folje me kundrinor emëror",
+          "accomplish, reject, rehearse",
+          "rehearse a presentation / reject an offer"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Foljet e reja në fjali të vërteta B1",
+      "items": [
+        {
+          "en": "She admitted skipping breakfast whenever work got busy.",
+          "sq": "Ajo pranoi se e anashkalonte mëngjesin sa herë puna ngarkohej.",
+          "tokens": [
+            "She",
+            "admitted",
+            "skipping",
+            "breakfast",
+            "whenever",
+            "work",
+            "got",
+            "busy"
+          ]
+        },
+        {
+          "en": "Most doctors advocate walking for thirty minutes after dinner.",
+          "sq": "Shumica e mjekëve mbështesin ecjen për tridhjetë minuta pas darkës.",
+          "tokens": [
+            "Most",
+            "doctors",
+            "advocate",
+            "walking",
+            "for",
+            "thirty",
+            "minutes",
+            "after",
+            "dinner"
+          ]
+        },
+        {
+          "en": "We cannot afford to ignore rising utility bills this winter.",
+          "sq": "Nuk mund ta përballojmë t'i shpërfillim faturat në rritje të energjisë këtë dimër.",
+          "tokens": [
+            "We",
+            "cannot",
+            "afford",
+            "to",
+            "ignore",
+            "rising",
+            "utility",
+            "bills",
+            "this",
+            "winter"
+          ]
+        },
+        {
+          "en": "He hesitated to sign the lease before checking every clause.",
+          "sq": "Ai hezitoi ta nënshkruante kontratën e qirasë para se të kontrollonte çdo nen.",
+          "tokens": [
+            "He",
+            "hesitated",
+            "to",
+            "sign",
+            "the",
+            "lease",
+            "before",
+            "checking",
+            "every",
+            "clause"
+          ]
+        },
+        {
+          "en": "Do you fancy trying the new Mediterranean café near the park?",
+          "sq": "A ke qejf ta provojmë kafenenë e re mesdhetare pranë parkut?",
+          "tokens": [
+            "Do",
+            "you",
+            "fancy",
+            "trying",
+            "the",
+            "new",
+            "Mediterranean",
+            "café",
+            "near",
+            "the",
+            "park"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kurthi i shqipes: lidhorja 'të' nuk përkthehet gjithmonë me 'to'",
+      "wrong": "I avoid to eat late and I consider to quit coffee.",
+      "right": "I avoid eating late and I consider quitting coffee.",
+      "whySq": "Në shqip themi 'shmang të ha' dhe 'mendoj ta lë', ndaj truri tundon të vërë 'to'. Por 'avoid', 'consider', 'admit', 'resist' dhe 'quit' marrin gjithmonë '-ing'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila formë është e saktë pas foljes 'resist'?",
+      "options": [
+        "He couldn't resist to buy the extra shoes.",
+        "He couldn't resist buying the extra shoes.",
+        "He couldn't resist buy the extra shoes.",
+        "He couldn't resist bought the extra shoes."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Resist' ndiqet nga forma '-ing' ('resist buying'), kurrë nga 'to buy'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila folje do të thotë 'prirem të bëj diçka zakonisht' dhe ndiqet nga 'to + folje'?",
+      "options": [
+        "dread",
+        "resent",
+        "tend",
+        "detest"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Tend to + V1' = prirem të bëj diçka ('I tend to drink more tea in winter')."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-avoid",
@@ -16,50 +177,50 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "shmang (dikë ose të bësh diçka)",
-          "exampleEn": "Try to avoid translating word for word from Albanian.",
-          "exampleSq": "Përpiqu të shmangësh përkthimin fjalë për fjalë nga shqipja.",
+          "meaningSq": "shmang (dikë ose kryerjen e një veprimi, + -ing)",
+          "exampleEn": "She avoids checking work emails after nine in the evening.",
+          "exampleSq": "Ajo shmang kontrollimin e emaileve të punës pas orës nëntë të mbrëmjes.",
           "collocations": [
             "avoid doing",
-            "avoid traffic"
+            "avoid conflict"
           ]
         }
       ]
     },
     {
       "id": "v-b1-suggest",
-      "lemma": "suggest",
+      "lemma": "advocate",
       "pos": "verb",
-      "ipaUs": "/səɡˈdʒɛst/",
-      "ipaUk": "/səˈdʒɛst/",
+      "ipaUs": "/ˈædvəkeɪt/",
+      "ipaUk": "/ˈædvəkeɪt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "sugjeroj / propozoj",
-          "exampleEn": "I suggest taking a short break before the next unit.",
-          "exampleSq": "Sugjeroj të bëjmë një pushim të shkurtër para njësisë tjetër.",
+          "meaningSq": "mbështes fort / rekomandoj publikisht (+ -ing)",
+          "exampleEn": "Nutritionists advocate eating regular meals instead of crash diets.",
+          "exampleSq": "Specialistët e të ushqyerit mbështesin ngrënien e vakteve të rregullta në vend të dietave ekstreme.",
           "collocations": [
-            "suggest doing",
-            "suggest that"
+            "strongly advocate",
+            "advocate doing"
           ]
         }
       ]
     },
     {
       "id": "v-b1-manage",
-      "lemma": "manage",
+      "lemma": "accomplish",
       "pos": "verb",
-      "ipaUs": "/ˈmænɪdʒ/",
-      "ipaUk": "/ˈmænɪdʒ/",
+      "ipaUs": "/əˈkɑːmplɪʃ/",
+      "ipaUk": "/əˈkʌmplɪʃ/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "ia dal mbanë (të bëj diçka të vështirë)",
-          "exampleEn": "How did you manage to finish the report before lunch?",
-          "exampleSq": "Si ia dole ta përfundoje raportin para drekës?",
+          "meaningSq": "arrij / realizoj me sukses një synim",
+          "exampleEn": "With a clear weekly list, you can accomplish far more without stress.",
+          "exampleSq": "Me një listë të qartë javore, mund të arrish shumë më tepër pa stres.",
           "collocations": [
-            "manage to do",
-            "manage time"
+            "accomplish a goal",
+            "accomplish a task"
           ]
         }
       ]
@@ -73,31 +234,31 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "kam mundësi financiare / kohore (të blej a bëj diçka)",
-          "exampleEn": "We can't afford to waste another week waiting.",
-          "exampleSq": "Nuk mund ta përballojmë të humbasim edhe një javë tjetër duke pritur.",
+          "meaningSq": "kam mundësi financiare ose kohore (të blej/bëj diçka, + to)",
+          "exampleEn": "We can't afford to waste another month paying for unused services.",
+          "exampleSq": "Nuk mund ta përballojmë të humbasim edhe një muaj duke paguar për shërbime të papërdorura.",
           "collocations": [
-            "can afford to",
-            "can't afford"
+            "can't afford to",
+            "afford the rent"
           ]
         }
       ]
     },
     {
       "id": "v-b1-refuse",
-      "lemma": "refuse",
+      "lemma": "reject",
       "pos": "verb",
-      "ipaUs": "/rɪˈfjuːz/",
-      "ipaUk": "/rɪˈfjuːz/",
+      "ipaUs": "/rɪˈdʒɛkt/",
+      "ipaUk": "/rɪˈdʒɛkt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "refuzoj / nuk pranoj",
-          "exampleEn": "He refused to sign the contract without reading the notes.",
-          "exampleSq": "Ai refuzoi ta nënshkruante kontratën pa lexuar shënimet.",
+          "meaningSq": "refuzoj / hedh poshtë (një ofertë, propozim, ide)",
+          "exampleEn": "The committee decided to reject the unrealistic budget proposal.",
+          "exampleSq": "Komiteti vendosi ta hedhë poshtë propozimin jorealist të buxhetit.",
           "collocations": [
-            "refuse to do",
-            "politely refuse"
+            "reject an offer",
+            "reject a proposal"
           ]
         }
       ]
@@ -111,12 +272,12 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "pranoj (një gabim ose të vërtetë)",
-          "exampleEn": "She admitted feeling nervous before her presentation.",
-          "exampleSq": "Ajo pranoi se ndihej e emocionuar para prezantimit.",
+          "meaningSq": "pranoj (një gabim ose të vërtetë, + -ing)",
+          "exampleEn": "He admitted spending far too much on takeaway lunches this month.",
+          "exampleSq": "Ai pranoi se kishte shpenzuar tepër për dreka të porositura këtë muaj.",
           "collocations": [
             "admit making",
-            "admit a mistake"
+            "admit spending"
           ]
         }
       ]
@@ -130,12 +291,373 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "marr në konsideratë / shqyrtoj",
-          "exampleEn": "Have you considered moving closer to your workplace?",
-          "exampleSq": "A ke menduar të shpërngulesh më afër vendit të punës?",
+          "meaningSq": "marr në konsideratë / shqyrtoj (+ -ing)",
+          "exampleEn": "Have you considered cycling to the office instead of driving?",
+          "exampleSq": "A e ke marrë në konsideratë të shkosh me biçikletë në zyrë në vend të makinës?",
           "collocations": [
             "consider doing",
-            "worth considering"
+            "seriously consider"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-08",
+      "lemma": "dread",
+      "pos": "verb",
+      "ipaUs": "/drɛd/",
+      "ipaUk": "/drɛd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i druhem fort / kam ankth nga mendimi i (+ -ing)",
+          "exampleEn": "Many commuters dread standing in crowded buses every winter morning.",
+          "exampleSq": "Shumë udhëtarë të përditshëm i druhen qëndrimit në këmbë në autobusë të mbipopulluar çdo mëngjes dimri.",
+          "collocations": [
+            "dread going",
+            "dread facing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-09",
+      "lemma": "fancy",
+      "pos": "verb",
+      "ipaUs": "/ˈfænsi/",
+      "ipaUk": "/ˈfænsi/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kam qejf / më pëlqen ideja e (+ -ing)",
+          "exampleEn": "Do you fancy joining us for a brisk walk around the lake?",
+          "exampleSq": "A ke qejf të na bashkohesh për një ecje të shpejtë rreth liqenit?",
+          "collocations": [
+            "fancy doing",
+            "fancy a break"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-10",
+      "lemma": "resent",
+      "pos": "verb",
+      "ipaUs": "/rɪˈzɛnt/",
+      "ipaUk": "/rɪˈzɛnt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "më vjen inat / nuk e duroj dot si padrejtësi (+ -ing)",
+          "exampleEn": "She deeply resented being interrupted during her client presentation.",
+          "exampleSq": "Asaj i erdhi shumë inat që e ndërprenë gjatë prezantimit me klientin.",
+          "collocations": [
+            "resent being",
+            "deeply resent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-11",
+      "lemma": "mind",
+      "pos": "verb",
+      "ipaUs": "/maɪnd/",
+      "ipaUk": "/maɪnd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "e kam problem / më shqetëson (+ -ing)",
+          "exampleEn": "Would you mind opening the window slightly for some fresh air?",
+          "exampleSq": "A do ta kishe problem ta hapje pak dritaren për ajër të pastër?",
+          "collocations": [
+            "don't mind doing",
+            "would you mind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-12",
+      "lemma": "tolerate",
+      "pos": "verb",
+      "ipaUs": "/ˈtɑːləreɪt/",
+      "ipaUk": "/ˈtɒləreɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "toleroj / duroj (+ -ing ose emër)",
+          "exampleEn": "The coach will not tolerate arriving late to morning practice.",
+          "exampleSq": "Trajneri nuk do të tolerojë ardhjen me vonesë në stërvitjen e mëngjesit.",
+          "collocations": [
+            "tolerate behavior",
+            "cannot tolerate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-13",
+      "lemma": "involve",
+      "pos": "verb",
+      "ipaUs": "/ɪnˈvɑːlv/",
+      "ipaUk": "/ɪnˈvɒlv/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "përfshin / kërkon si pjesë të vetën (+ -ing)",
+          "exampleEn": "The new role involves traveling to regional clinics twice a month.",
+          "exampleSq": "Roli i ri përfshin udhëtimin nëpër klinikat rajonale dy herë në muaj.",
+          "collocations": [
+            "involve working",
+            "involve risk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-14",
+      "lemma": "resist",
+      "pos": "verb",
+      "ipaUs": "/rɪˈzɪst/",
+      "ipaUk": "/rɪˈzɪst/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i rezistoj / përmbahem nga (+ -ing)",
+          "exampleEn": "It is hard to resist ordering dessert when everyone else at the table does.",
+          "exampleSq": "Është e vështirë t'i rezistosh porositjes së ëmbëlsirës kur të gjithë të tjerët në tavolinë porosisin.",
+          "collocations": [
+            "resist temptation",
+            "can't resist doing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-15",
+      "lemma": "quit",
+      "pos": "verb",
+      "ipaUs": "/kwɪt/",
+      "ipaUk": "/kwɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "lë / heq dorë nga një zakon ose punë (+ -ing)",
+          "exampleEn": "After ten years of late nights, he finally quit drinking energy drinks.",
+          "exampleSq": "Pas dhjetë vitesh netësh të vona, ai më në fund e la pirjen e pijeve energjike.",
+          "collocations": [
+            "quit smoking",
+            "quit a habit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-16",
+      "lemma": "rehearse",
+      "pos": "verb",
+      "ipaUs": "/rɪˈhɜːrs/",
+      "ipaUk": "/rɪˈhɜːs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "bëj prova / ushtroj paraprakisht (fjalim, rol)",
+          "exampleEn": "She spent an hour rehearsing her opening remarks before the interview.",
+          "exampleSq": "Ajo kaloi një orë duke bërë prova për fjalët hyrëse para intervistës.",
+          "collocations": [
+            "rehearse a speech",
+            "rehearse lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-17",
+      "lemma": "detest",
+      "pos": "verb",
+      "ipaUs": "/dɪˈtɛst/",
+      "ipaUk": "/dɪˈtɛst/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "urrej thellësisht / nuk e duroj dot (+ -ing)",
+          "exampleEn": "I absolutely detest waiting in long queues at the bank on Fridays.",
+          "exampleSq": "E urrej krejtësisht pritjen në radhë të gjata në bankë të premteve.",
+          "collocations": [
+            "detest waiting",
+            "absolutely detest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-18",
+      "lemma": "pretend",
+      "pos": "verb",
+      "ipaUs": "/prɪˈtɛnd/",
+      "ipaUk": "/prɪˈtɛnd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "shtirem / bëj sikur (+ to + folje)",
+          "exampleEn": "Don't pretend to understand the contract if a clause feels unclear.",
+          "exampleSq": "Mos u shtir sikur e kupton kontratën nëse ndonjë nen të duket i paqartë.",
+          "collocations": [
+            "pretend to know",
+            "pretend to be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-19",
+      "lemma": "hesitate",
+      "pos": "verb",
+      "ipaUs": "/ˈhɛzɪteɪt/",
+      "ipaUk": "/ˈhɛzɪteɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "hezitoj / ngurroj (+ to + folje)",
+          "exampleEn": "Never hesitate to ask your trainer for a simpler exercise option.",
+          "exampleSq": "Mos hezito kurrë t'i kërkosh trajnerit një opsion më të thjeshtë ushtrimi.",
+          "collocations": [
+            "hesitate to ask",
+            "without hesitating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-20",
+      "lemma": "aim",
+      "pos": "verb",
+      "ipaUs": "/eɪm/",
+      "ipaUk": "/eɪm/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "synoj / vë si objektiv (+ to + folje)",
+          "exampleEn": "We aim to save fifteen percent of our monthly income this year.",
+          "exampleSq": "Synojmë të kursejmë pesëmbëdhjetë për qind të të ardhurave mujore këtë vit.",
+          "collocations": [
+            "aim to achieve",
+            "aim to improve"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-21",
+      "lemma": "attempt",
+      "pos": "verb",
+      "ipaUs": "/əˈtɛmpt/",
+      "ipaUk": "/əˈtɛmpt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "tentoj / përpiqem (+ to + folje)",
+          "exampleEn": "He attempted to repair the leaky sink himself before calling a plumber.",
+          "exampleSq": "Ai tentoi ta rregullonte vetë lavamanin që pikonte para se të thërriste hidraulikun.",
+          "collocations": [
+            "attempt to fix",
+            "attempt to explain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-22",
+      "lemma": "tend",
+      "pos": "verb",
+      "ipaUs": "/tɛnd/",
+      "ipaUk": "/tɛnd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "prirem / kam prirje të bëj diçka zakonisht (+ to + folje)",
+          "exampleEn": "People tend to spend more when they shop while tired or hungry.",
+          "exampleSq": "Njerëzit priren të shpenzojnë më shumë kur bëjnë pazar të lodhur ose të uritur.",
+          "collocations": [
+            "tend to agree",
+            "tend to forget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-23",
+      "lemma": "fail",
+      "pos": "verb",
+      "ipaUs": "/feɪl/",
+      "ipaUk": "/feɪl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "dështoj / nuk arrij (+ to + folje)",
+          "exampleEn": "Strict diets often fail to last longer than a few weeks.",
+          "exampleSq": "Dietat e rrepta shpesh dështojnë të zgjasin më shumë se disa javë.",
+          "collocations": [
+            "fail to notice",
+            "fail to deliver"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-24",
+      "lemma": "deserve",
+      "pos": "verb",
+      "ipaUs": "/dɪˈzɜːrv/",
+      "ipaUk": "/dɪˈzɜːv/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "meritoj (+ to + folje ose emër)",
+          "exampleEn": "After finishing such a tough project, you definitely deserve to rest.",
+          "exampleSq": "Pas përfundimit të një projekti kaq të vështirë, patjetër meriton të pushosh.",
+          "collocations": [
+            "deserve to rest",
+            "deserve credit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-25",
+      "lemma": "vow",
+      "pos": "verb",
+      "ipaUs": "/vaʊ/",
+      "ipaUk": "/vaʊ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "betohem / zotohem seriozisht (+ to + folje)",
+          "exampleEn": "After checking her credit card bill, she vowed to cut unnecessary spending.",
+          "exampleSq": "Pasi kontrolloi faturën e kartës së kreditit, ajo u zotua të shkurtojë shpenzimet e panevojshme.",
+          "collocations": [
+            "vow to change",
+            "vow never to"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u09-26",
+      "lemma": "consent",
+      "pos": "verb",
+      "ipaUs": "/kənˈsɛnt/",
+      "ipaUk": "/kənˈsɛnt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "jap pëlqimin / pranoj zyrtarisht (+ to + folje)",
+          "exampleEn": "Both landlords consented to extend the rental agreement for six months.",
+          "exampleSq": "Të dy pronarët dhanë pëlqimin për ta zgjatur marrëveshjen e qirasë për gjashtë muaj.",
+          "collocations": [
+            "consent to share",
+            "formally consent"
           ]
         }
       ]
@@ -145,134 +667,199 @@
     {
       "id": "b1-u09-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Cila folje do të thotë 'ia dal mbanë me sukses pavarësisht vështirësisë'?",
+      "promptSq": "Cila fjali përdor saktë foljen 'dread' (i druhem fort diçkaje)?",
       "options": [
-        "manage",
-        "avoid",
-        "admit",
-        "founder"
+        "She dreads speaking in front of senior managers.",
+        "She dreads to speak.",
+        "She dreads speak to the senior managers every Monday morning.",
+        "She is dread speaking to senior managers."
       ],
       "correctIndex": 0,
-      "errorTags": [],
-      "explanationSq": "'Manage to do' = ia dal të bëj diçka."
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Folja 'dread' ndiqet nga forma '-ing' ('dreads speaking'), kurrë nga 'to speak' ose forma bazë."
     },
     {
       "id": "b1-u09-l1-ex2",
       "kind": "match_pairs",
-      "promptSq": "Lidh foljet me kuptimin në shqip:",
+      "promptSq": "Lidh foljet e nivelit B1 me kuptimin e tyre të saktë në shqip:",
       "pairs": [
         {
           "id": "p1",
-          "en": "avoid",
-          "sq": "shmang"
+          "en": "dread (+ -ing)",
+          "sq": "i druhem fort / kam ankth nga"
         },
         {
           "id": "p2",
-          "en": "suggest",
-          "sq": "sugjeroj"
+          "en": "resent (+ -ing)",
+          "sq": "më vjen inat / nuk e duroj si padrejtësi"
         },
         {
           "id": "p3",
-          "en": "afford",
-          "sq": "përballoj (financiarisht/kohë)"
+          "en": "vow (+ to)",
+          "sq": "zotohem seriozisht"
         },
         {
           "id": "p4",
-          "en": "admit",
-          "sq": "pranoj (një gabim/fakt)"
+          "en": "consent (+ to)",
+          "sq": "jap pëlqimin zyrtar"
         }
       ],
       "errorTags": [],
-      "explanationSq": "Foljet bazë të kësaj njësie."
+      "explanationSq": "'Dread' dhe 'resent' marrin '-ing', kurse 'vow' dhe 'consent' ndiqen nga 'to + folje'."
     },
     {
       "id": "b1-u09-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "They are considering opening a small branch in Vlora.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "They are seriously considering opening a small wellness studio in Vlora.",
       "options": [
-        "Ata po shqyrtojnë hapjen e një dege të vogël në Vlorë.",
-        "Ata refuzuan të udhëtojnë këtë muaj.",
-        "Ata nuk munden ta përballojnë qiranë.",
-        "Ndërrimi i karrierës tingëllon emocionues, por është më i lehtë me fjalë se me vepra."
+        "Ata po e shqyrtojnë seriozisht hapjen e një studioje të vogël mirëqenieje në Vlorë.",
+        "Ata vendosën ta hedhin poshtë propozimin për studion e re në Vlorë.",
+        "Ata nuk kanë mundësi financiare të paguajnë qiranë e studios në Vlorë.",
+        "Ata u shtirën sikur e kuptuan planin e biznesit për studion në Vlorë."
       ],
       "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'Consider + -ing' = shqyrtoj / mendoj për..."
+      "explanationSq": "'Consider + -ing' ('considering opening') do të thotë 'marr në konsideratë / shqyrtoj'."
     },
     {
       "id": "b1-u09-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me formën e duhur pas 'refused' (gjithmonë me 'to'):",
-      "sentenceWithBlank": "The driver refused ___ park near the crosswalk.",
+      "promptSq": "Plotëso fjalinë me formën e duhur të foljes 'check' pas 'involve':",
+      "sentenceWithBlank": "My new coordinator role involves ___ monthly invoices for ten clients.",
       "accepted": [
-        "to"
+        "checking"
       ],
-      "options": [
-        "to",
-        "for",
-        "at",
-        "in"
-      ],
-      "errorTags": [
-        "ALB_PREPOSITION"
-      ],
-      "explanationSq": "'Refuse to do something'."
+      "errorTags": [],
+      "explanationSq": "Folja 'involve' ndiqet gjithmonë nga gerundi '-ing' ('involves checking')."
     },
     {
       "id": "b1-u09-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ajo sugjeroi të prisnim.",
+      "promptSq": "Përkthe në anglisht duke përdorur foljen 'advocate': Mjekët mbështesin ecjen pas darkës.",
       "acceptedEn": [
-        "She suggested waiting.",
-        "She suggested that we wait.",
-        "She suggested we wait."
+        "Doctors advocate walking after dinner.",
+        "The doctors advocate walking after dinner."
       ],
-      "hintSq": "Përdor 'suggested waiting' (pa 'to'!).",
+      "hintSq": "Pas 'advocate' vendoset folja me '-ing' ('walking').",
       "errorTags": [
-        "ALB_WORD_ORDER"
+        "ALB_ARTICLE_MISUSE"
       ],
-      "explanationSq": "Pas 'suggest' vjen '-ing' ('suggested waiting'), kurrë 'to wait'!"
+      "explanationSq": "'Advocate + -ing' ('advocate walking') shpreh rekomandim ose mbështetje të fortë."
     },
     {
       "id": "b1-u09-l01-vocab-ex06",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalën që mungon (\"Përpiqu të shmangësh përkthimin fjalë për fjalë nga shqipja.\"):",
-      "sentenceWithBlank": "Try to ____ translating word for word from Albanian.",
+      "promptSq": "Plotëso me foljen e njësisë që do të thotë 'shtirem / bëj sikur' në kohën e shkuar:",
+      "sentenceWithBlank": "He ___ to recognize my name, even though we had never met before.",
       "accepted": [
-        "avoid"
+        "pretended"
       ],
-      "explanationSq": "\"avoid\" do të thotë \"shmang (dikë ose të bësh diçka)\". Shembull: \"Try to avoid translating word for word from Albanian.\"",
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+      "errorTags": [],
+      "explanationSq": "'Pretend to + V1' = shtirem sikur ('pretended to recognize')."
     },
     {
       "id": "b1-u09-l01-vocab-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Sugjeroj të bëjmë një pushim të shkurtër para njësisë tjetër.\"",
+      "promptSq": "Ndërto fjalinë në anglisht: \"A ke qejf të na bashkohesh për një ecje të shpejtë?\"",
       "tokens": [
-        "I",
-        "suggest",
-        "taking",
+        "Do",
+        "you",
+        "fancy",
+        "joining",
+        "us",
+        "for",
         "a",
-        "short",
-        "break",
-        "before",
-        "the",
-        "next",
-        "unit",
+        "brisk",
+        "walk",
         "to",
-        "is",
-        "are"
+        "join",
+        "joined"
       ],
       "acceptedEn": [
-        "I suggest taking a short break before the next unit."
+        "Do you fancy joining us for a brisk walk?"
       ],
-      "explanationSq": "Përkthimi i saktë: \"I suggest taking a short break before the next unit.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'Fancy' ndiqet nga '-ing' ('fancy joining'), prandaj 'to' dhe 'join' janë distraktorë."
+    },
+    {
+      "id": "b1-u09-l01-vocab-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila folje plotëson kuptimin: \"Never ___ to ask for clearer terms before signing\"?",
+      "options": [
+        "pretend",
+        "hesitate",
+        "accomplish",
+        "consent"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Never hesitate to ask' = Mos hezito kurrë të pyesësh."
+    },
+    {
+      "id": "b1-u09-l01-vocab-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e saktë të foljes 'buy' pas 'resist':",
+      "sentenceWithBlank": "She couldn't resist ___ fresh pastries on her way to the station.",
+      "accepted": [
+        "buying"
+      ],
+      "errorTags": [],
+      "explanationSq": "Pas 'resist' vjen gjithmonë '-ing' ('resist buying')."
+    },
+    {
+      "id": "b1-u09-l01-vocab-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht duke përdorur 'tend': Njerëzit priren të shpenzojnë më shumë kur janë të lodhur.",
+      "acceptedEn": [
+        "People tend to spend more when they are tired.",
+        "People tend to spend more when they're tired."
+      ],
+      "hintSq": "Përdor 'tend to + folje bazë'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "'Tend to spend' shpreh prirje të zakonshme, kurse te pjesa e dytë anglishtja kërkon kryefjalën 'they'."
+    },
+    {
+      "id": "b1-u09-l01-vocab-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë për të formuar një fjali natyrale me 'detest':",
+      "tokens": [
+        "I",
+        "detest",
+        "waiting",
+        "in",
+        "long",
+        "bank",
+        "queues",
+        "on",
+        "Fridays"
+      ],
+      "acceptedEn": [
+        "I detest waiting in long bank queues on Fridays."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Detest + -ing' ('detest waiting') + vendi ('in long bank queues') + koha ('on Fridays')."
+    },
+    {
+      "id": "b1-u09-l01-vocab-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj idenë në anglisht me foljen 'fail': Plani nuk arriti t'i ulte shpenzimet mujore.",
+      "acceptedEn": [
+        "The plan failed to reduce monthly expenses.",
+        "The plan failed to lower monthly expenses.",
+        "The plan failed to cut monthly expenses."
+      ],
+      "hintSq": "Përdor 'failed to + folje bazë'.",
+      "errorTags": [],
+      "explanationSq": "'Fail to + V1' ('failed to reduce') është mënyrë shumë e natyrshme B1 për 'nuk arriti të...'."
     }
   ]
 }

@@ -2,73 +2,114 @@
   "id": "b1-speak-03-pitching-project-idea",
   "cefr": "B1",
   "titleSq": "Prezantimi i një ideje në ekip (Pros & Cons)",
-  "settingSq": "Po i propozon bashkëpunëtores një kurs trajnimi ose projekt të ri në grup.",
+  "settingSq": "Po i prezanton drejtueses së ekipit (Elona) një propozim për një trajnim të shkurtër javor dhe një praktikë të re pune në grup, duke balancuar avantazhet, disavantazhet dhe kriteret e suksesit me 'although', 'despite', 'whereas' dhe 'on the other hand'.",
   "aiPersonaName": "Elona",
   "aiPersonaRoleSq": "Drejtuese Ekipi",
-  "xp": 30,
+  "xp": 35,
   "goalsSq": [
-    "Sugjeron një ide duke përdorur 'suggest + -ing' ose 'worth trying'",
-    "Përmend anët pozitive dhe sfidat duke përdorur 'although / despite'",
-    "Mbështet planin me një fjali hipotetike ose përfundim bindës"
+    "Prezanton propozimin e ri me një avantazh të qartë duke përdorur 'From my point of view'",
+    "Përdor 'although / even though' (pa 'but') për t'iu përgjigjur shqetësimeve të kolegëve",
+    "Krahason dy alternativa me 'whereas' dhe 'on the one hand..., on the other hand...'",
+    "Përdor 'despite / in spite of' (pa 'of' pas 'despite') dhe mbyll me një kompromis dhe kritere të matshme"
   ],
   "targetPhrases": [
-    "I suggest starting...",
-    "It's definitely worth trying.",
+    "From my point of view...",
+    "On the one hand..., on the other hand...",
     "Although it takes effort...",
-    "All things considered..."
+    "Despite the tight schedule...",
+    "Let's weigh the pros and cons."
   ],
   "turns": [
     {
       "id": "st1",
-      "aiTextEn": "Hey! We want our team to communicate faster in English with clients. What would you suggest doing first?",
-      "aiTranslationSq": "Përshëndetje! Duam që ekipi ynë të komunikojë më shpejt në anglisht me klientët. Çfarë do të sugjeroje të bënim së pari?",
-      "goalSq": "Bëj një sugjerim duke përdorur 'suggest + -ing' ose 'worth trying'.",
-      "hintEn": "I suggest organizing short weekly speaking practice; it's worth trying!",
+      "aiTextEn": "Hey! We want our team to communicate more clearly with international clients this quarter. What workflow or training proposition would you like to pitch?",
+      "aiTranslationSq": "Përshëndetje! Duam që ekipi ynë të komunikojë më qartë me klientët ndërkombëtarë këtë tremujor. Çfarë propozimi për rrjedhën e punës ose trajnimin do të doje të prezantoje?",
+      "goalSq": "Prezanto idenë me 'From my point of view' dhe përmend një 'advantage' të qartë.",
+      "hintEn": "From my point of view, a twenty-minute weekly English peer-review session has one clear advantage: everyone practices real client topics.",
       "acceptedKeywords": [
+        "point of view",
+        "perspective",
+        "advantage",
         "suggest",
-        "trying",
-        "practice",
         "weekly",
-        "speaking",
-        "course",
-        "think"
+        "session",
+        "proposition",
+        "practice"
       ],
-      "sampleReplyEn": "I suggest organizing a short twenty-minute English coffee chat every Wednesday—it is definitely worth trying."
+      "sampleReplyEn": "From my point of view, running a twenty-minute weekly peer-review session in English has one huge advantage: everyone practices real client updates together."
     },
     {
       "id": "st2",
-      "aiTextEn": "That sounds promising! Some teammates feel shy about making mistakes, though. What's your perspective?",
-      "aiTranslationSq": "Tingëllon premtuese! Mirëpo disa kolegë kanë turp mos bëjnë gabime. Cili është këndvështrimi yt?",
-      "goalSq": "Përdor 'although / despite / gradually' për t'i qetësuar.",
-      "hintEn": "Although people feel nervous at first, they will get used to speaking gradually.",
+      "aiTextEn": "That sounds practical! However, a few teammates feel nervous about making mistakes in front of senior developers. How would you address that objection?",
+      "aiTranslationSq": "Tingëllon praktike! Megjithatë, disa kolegë ndihen në siklet mos bëjnë gabime para zhvilluesve me përvojë. Si do t'i përgjigjeshe këtij kundërshtimi?",
+      "goalSq": "Përdor 'Although' ose 'Even though' (KURRË 'but' pas presjes!) për të zbutur shqetësimin.",
+      "hintEn": "Although some teammates feel shy at first, small supportive groups help everyone build confidence quickly.",
       "acceptedKeywords": [
         "although",
-        "despite",
-        "gradually",
-        "used",
+        "even though",
         "confident",
-        "mistakes",
-        "nervous"
+        "confidence",
+        "shy",
+        "nervous",
+        "supportive",
+        "mistakes"
       ],
-      "sampleReplyEn": "Although everyone feels shy at first, they will gradually get used to speaking and become more confident."
+      "sampleReplyEn": "Although a few teammates feel nervous at first, keeping the groups small and supportive helps everyone gain confidence after just two sessions."
     },
     {
       "id": "st3",
-      "aiTextEn": "True—if we create a friendly atmosphere, everyone will participate. Should we send an invite today?",
-      "aiTranslationSq": "E vërtetë — po të krijojmë një atmosferë miqësore, do të marrin pjesë të gjithë. A ta dërgojmë ftesën sot?",
-      "goalSq": "Mbylle me vendosmëri duke përdorur 'All things considered / Don't put it off'.",
-      "hintEn": "Yes, let's not put it off! All things considered, the whole team will benefit.",
+      "aiTextEn": "Good point. Another director suggested booking a single four-hour seminar once a month instead. Let's weigh the pros and cons—how do the two formats compare?",
+      "aiTranslationSq": "Pikë e mirë. Një drejtor tjetër sugjeroi të rezervonim një seminar të vetëm katërorësh një herë në muaj. Le të peshojmë anët e mira dhe të këqija — si krahasohen dy formatet?",
+      "goalSq": "Krahason dy formatet duke përdorur 'whereas' dhe/ose 'on the one hand..., on the other hand...'.",
+      "hintEn": "On the one hand, a monthly seminar covers more theory; on the other hand, people forget it fast, whereas short weekly practice builds steady habits.",
       "acceptedKeywords": [
-        "yes",
-        "sure",
-        "considered",
-        "put",
-        "send",
-        "benefit",
-        "great",
-        "now"
+        "whereas",
+        "on the one hand",
+        "on the other hand",
+        "weekly",
+        "monthly",
+        "seminar",
+        "habits",
+        "practice"
       ],
-      "sampleReplyEn": "Yes, let's not put it off! All things considered, it's a small effort that will really pay off."
+      "sampleReplyEn": "On the one hand, a monthly seminar covers broad theory; on the other hand, it disrupts delivery, whereas short weekly sessions build consistent speaking habits."
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "I see your point, yet our sprint schedule is very tight right now and some leads worry about losing coding hours. Could we offer a fair compromise?",
+      "aiTranslationSq": "E kuptoj pikëpamjen tënde, por orari ynë i sprintit është shumë i ngushtë tani dhe disa drejtues shqetësohen mos humbasin orë kodimi. A mund të ofrojmë një kompromis të drejtë?",
+      "goalSq": "Përdor 'Despite' ose 'In spite of' (+ emër/-ing, pa 'of' pas 'despite') dhe propozo një 'compromise' ose periudhë prove.",
+      "hintEn": "Despite the tight schedule, we could run a six-week optional trial on Wednesday mornings as a fair compromise.",
+      "acceptedKeywords": [
+        "despite",
+        "in spite of",
+        "compromise",
+        "trial",
+        "pilot",
+        "optional",
+        "schedule",
+        "flexible"
+      ],
+      "sampleReplyEn": "Despite the tight schedule, we can start with an optional six-week pilot during Wednesday coffee breaks as a balanced compromise."
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "A six-week pilot sounds balanced and low-risk! Before I share this proposition with leadership, what clear criterion should we use to judge if it succeeded?",
+      "aiTranslationSq": "Një projekt pilot gjashtëjavor tingëllon i balancuar dhe me rrezik të ulët! Para se ta ndaj këtë propozim me drejtimin, çfarë kriteri të qartë duhet të përdorim për të gjykuar nëse pati sukses?",
+      "goalSq": "Mbylle bindshëm duke dhënë një kriter të matshëm ('criterion', 'feedback', 'benefit', 'morale') dhe një përmbledhje.",
+      "hintEn": "Our main criterion should be faster client replies and higher team confidence in a short feedback survey.",
+      "acceptedKeywords": [
+        "criterion",
+        "criteria",
+        "feedback",
+        "survey",
+        "client",
+        "morale",
+        "benefit",
+        "considered",
+        "measure"
+      ],
+      "sampleReplyEn": "All things considered, our main criterion should be fewer client misunderstandings alongside an anonymous morale and confidence survey at week six."
     }
   ]
 }

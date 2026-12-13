@@ -1,100 +1,97 @@
 {
   "id": "b1-u10-l04-checkpoint",
   "unitId": "b1-u10-used-to-habits",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Zakonet e dikurshme dhe përshtatja (used to / be used to)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 7,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u10-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë gramatikisht për mohimin e një zakoni të dikurshëm:",
       "options": [
-        "I didn't used to like green tea.",
-        "I'm didn't use to like green tea.",
+        "I didn't used to like green tea before moving abroad.",
         "I didn't use to like green tea.",
-        "Although the rent was high, but they took the flat."
+        "I'm didn't use to like green tea at all.",
+        "I wasn't use to like tea."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_DO_SUPPORT"
       ],
-      "explanationSq": "Me 'didn't' përdoret 'use to' (pa -d)."
+      "explanationSq": "Me ndihmësen 'didn't' hiqet '-d' te folja: 'I didn't use to like green tea.'"
     },
     {
       "id": "b1-u10-l4-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me formën e duhur pas 'be used to':",
-      "sentenceWithBlank": "Doctors are used to ___ long hours.",
+      "promptSq": "Plotëso me formën e duhur të foljes 'work' pas 'are used to':",
+      "sentenceWithBlank": "Doctors are used to ___ long shifts during the winter season.",
       "accepted": [
         "working"
-      ],
-      "options": [
-        "working",
-        "work",
-        "worked",
-        "to work"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Be used to + -ing'."
+      "explanationSq": "'Be used to' ndiqet gjithmonë nga '-ing' ose emër: 'are used to working'."
     },
     {
       "id": "b1-u10-l4-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Po mësohem me klimën e ftohtë.",
+      "promptSq": "Ndërto fjalinë: Po mësohem me klimën më të ftohtë dhe mbrëmjet më të shkurtra.",
       "tokens": [
         "I'm",
         "getting",
         "used",
         "to",
         "the",
-        "cold",
-        "weather",
-        "is",
-        "are",
-        "a"
+        "colder",
+        "climate",
+        "and",
+        "shorter",
+        "evenings",
+        "got",
+        "use",
+        "was"
       ],
       "acceptedEn": [
-        "I'm getting used to the cold weather."
+        "I'm getting used to the colder climate and shorter evenings."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Getting used to + emër'."
+      "explanationSq": "'I'm getting used to + grup emëror' shpreh procesin e përshtatjes aktuale."
     },
     {
       "id": "b1-u10-l4-ex4",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ai dikur udhëtonte me autobus.",
+      "promptSq": "Përkthe në anglisht: Ai dikur përdorte transportin publik çdo mëngjes, por tani punon nga shtëpia.",
       "acceptedEn": [
-        "He used to commute by bus.",
-        "He used to travel by bus.",
-        "He used to go by bus."
+        "He used to take public transit every morning, but now he works from home.",
+        "He used to use public transit every morning, but now he works from home.",
+        "He used to ride public transit every morning, but now he works from home."
       ],
-      "hintSq": "Përdor 'He used to...'",
+      "hintSq": "Përdor 'He used to take/use public transit...'",
       "errorTags": [
-        "ALB_GENDER_PRONOUN"
+        "ALB_3RD_PERSON_S"
       ],
-      "explanationSq": "'Used to' për zakone të kaluara."
+      "explanationSq": "'He used to take public transit' (zakon i shkuar) + 'now he works from home' (e tashmja me -s)."
     },
     {
       "id": "b1-u10-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
-      "audioTextEn": "You'll get the hang of English phrasal verbs soon enough.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "You'll get the hang of making polite small talk sooner than you think.",
       "options": [
-        "Qyteti më dukej i panjohur në fillim.",
-        "Nuk jam mësuar me zhurmën.",
-        "i rrjedhshëm (në një gjuhë)",
-        "Do t'ua marrësh shpejt dorën foljeve frazore në anglisht."
+        "Qyteti më dukej krejt i panjohur gjatë muajit të parë.",
+        "Nuk jam mësuar ende me zhurmën e transportit publik.",
+        "Zakonet e vjetra të lagjes hiqen shumë me vështirësi.",
+        "Do t'ia marrësh dorën bisedave të lehta të sjellshme më shpejt se sa mendon."
       ],
       "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'Get the hang of' = ia marr dorën."
+      "explanationSq": "'Get the hang of making polite small talk' = ia marr dorën bisedave të lehta të sjellshme."
     },
     {
       "id": "b1-u10-l4-ex6",
@@ -104,32 +101,102 @@
         "We",
         "used",
         "to",
-        "commute",
+        "walk",
         "together",
+        "through",
+        "the",
+        "old",
+        "neighborhood",
         "every",
-        "day"
+        "evening"
       ],
       "acceptedEn": [
-        "We used to commute together every day."
+        "We used to walk together through the old neighborhood every evening."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Used to + folje bazë'."
+      "explanationSq": "'Used to + folje bazë' ('used to walk') me rendin natyral të fjalëve: mënyra -> vendi -> koha."
     },
     {
       "id": "b1-u10-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"pace\"?",
+      "promptSq": "Çfarë nënkupton fjala \"pace\" në fjalinë: \"Moving from a village to Vienna meant adjusting to a much faster pace of life\"?",
       "options": [
-        "çdo ditë",
-        "në kohë",
-        "në mëngjes",
-        "ritëm (i jetës, punës ose ecjes)"
+        "Çmimi mujor i qirasë dhe shpenzimeve të banimit.",
+        "Pushimet verore në kryeqytet.",
+        "Ritmi dhe shpejtësia me të cilën zhvillohet jeta e përditshme.",
+        "Mënyra tradicionale e gatimit të kafesë."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Pace of life' = ritmi i jetës."
+    },
+    {
+      "id": "b1-u10-l04-checkpoint-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me fjalën e vetme të saktë për një gjendje pronësie në të kaluarën (kujdes: 'would' NUK lejohet me 'own'!):",
+      "sentenceWithBlank": "When my grandparents lived in Berat, they ___ to own a small olive grove.",
+      "accepted": [
+        "used"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Own' është folje gjendjeje, prandaj kërkon detyrimisht 'used to own' (kurrë 'would own')."
+    },
+    {
+      "id": "b1-u10-l04-checkpoint-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: Edhe pse ritmi i qetë do pak kohë sa të mësohesh, herët a vonë ndihesh si në shtëpi.",
+      "acceptedEn": [
+        "Although the relaxed pace takes a bit of getting used to, sooner or later you feel at home.",
+        "Although the slow pace takes a bit of getting used to, sooner or later you feel at home.",
+        "Even though the relaxed pace takes a bit of getting used to, sooner or later you feel at home."
+      ],
+      "hintSq": "Përdor 'takes a bit of getting used to', 'sooner or later' dhe 'feel at home'.",
+      "errorTags": [],
+      "explanationSq": "Një fjali e plotë B1 që bashkon tri shprehjet kyçe të njësisë."
+    },
+    {
+      "id": "b1-u10-l04-checkpoint-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Në cilën prej këtyre fjalive është përdorur GABIM forma 'would'?",
+      "options": [
+        "Every summer we would swim until sunset.",
+        "On Sunday afternoons, my uncle would tell us folklore legends.",
+        "During high school, our class would gather at the corner bakery.",
+        "When she was young, she would know everyone in town."
       ],
       "correctIndex": 3,
-      "explanationSq": "\"pace\" do të thotë \"ritëm (i jetës, punës ose ecjes)\". Shembull: \"The pace of life in a capital city can be fast.\"",
-      "errorTags": []
+      "errorTags": [],
+      "explanationSq": "'Know' është folje gjendjeje (state verb), prandaj NUK përdoret me 'would' për të shkuarën — duhet 'she used to know everyone'."
+    },
+    {
+      "id": "b1-u10-l04-checkpoint-ex11",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen për zakonet e gjyshërve (kujdes pa '-d'!):",
+      "sentenceWithBlank": "Did your grandparents ___ to tell stories from local folklore on winter nights?",
+      "accepted": [
+        "use"
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Me 'Did' në pyetje përdoret gjithmonë forma bazë 'use to' (pa '-d')."
+    },
+    {
+      "id": "b1-u10-l04-checkpoint-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke dalluar 'usually' nga 'used to': Ajo zakonisht pi çaj jeshil tani, por në rininë e saj dikur pinte tri kafe në ditë.",
+      "acceptedEn": [
+        "She usually drinks green tea now, but in her youth she used to drink three coffees a day.",
+        "She usually drinks green tea now, though in her youth she used to drink three coffees a day.",
+        "Now she usually drinks green tea, but in her youth she used to drink three coffees a day."
+      ],
+      "hintSq": "Përdor 'usually drinks' për të tashmen dhe 'in her youth she used to drink' për të shkuarën.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Mos përdor kurrë 'uses to' për të tashmen — zakoni aktual shprehet me 'usually drinks', kurse i kaluari me 'used to drink'."
     }
   ]
 }

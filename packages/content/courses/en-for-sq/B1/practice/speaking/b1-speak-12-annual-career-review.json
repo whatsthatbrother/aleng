@@ -1,0 +1,114 @@
+{
+  "id": "b1-speak-12-annual-career-review",
+  "cefr": "B1",
+  "titleSq": "Vlerësimi vjetor i karrierës: Reflektimi dhe hapat e ardhshëm",
+  "settingSq": "Je në takimin vjetor të vlerësimit të karrierës me menaxheren tënde, Claire. Së bashku rishikoni arritjet e vitit, analizoni një gabim të kaluar me Kushtoren e Tretë ('If we had...'), shprehni pendime konstruktive ('I wish I had...', 'should have + V3') dhe përcaktoni udhërrëfyesin për vitin e ardhshëm.",
+  "aiPersonaName": "Claire",
+  "aiPersonaRoleSq": "Menaxhere ekipi (Team Manager)",
+  "xp": 30,
+  "goalsSq": [
+    "Përmbledh një arritje kryesore të vitit duke përdorur fjalor B1 ('accomplishment', 'turning point', 'gratifying')",
+    "Analizon një gabim të së kaluarës me Kushtoren e Tretë ('If we had..., we would have...')",
+    "Shpreh një reflektim konstruktiv me 'I wish I had...' ose 'should have + V3'",
+    "Mbyll bisedën me 'In hindsight' / 'All things considered' dhe përcakton udhërrëfyesin ('roadmap') për vitin e ardhshëm"
+  ],
+  "targetPhrases": [
+    "All things considered, my proudest accomplishment was...",
+    "If we had tested earlier, we would have averted...",
+    "In hindsight, I wish I had spoken up sooner.",
+    "I should have asked a seasoned colleague for feedback.",
+    "My main takeaway for next year's roadmap is..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Welcome to your annual review! Before we talk about next year's roadmap, let's look back. What accomplishment from the past twelve months feels most gratifying to you?",
+      "aiTranslationSq": "Mirë se erdhe në vlerësimin tënd vjetor! Para se të flasim për udhërrëfyesin e vitit të ardhshëm, le të shohim prapa. Cila arritje nga dymbëdhjetë muajt e fundit të duket më shpërblyese?",
+      "goalSq": "Përmend një arritje kryesore të vitit dhe shpjego pse u ndjeve krenar/e ose mirënjohës/e.",
+      "hintEn": "All things considered, my proudest accomplishment was leading the autumn client rollout and seeing our results surpass every target.",
+      "acceptedKeywords": [
+        "accomplishment",
+        "gratifying",
+        "all things considered",
+        "surpass",
+        "thankful",
+        "turning point",
+        "outcome",
+        "triumph"
+      ],
+      "sampleReplyEn": "Thanks, Claire. All things considered, my proudest accomplishment was leading our autumn client rollout. Seeing our results surpass the annual target felt deeply gratifying, and I am thankful for the team's support."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "That rollout really showed your growth and competence. Now let's look at the spring delay—in hindsight, what would have changed the outcome?",
+      "aiTranslationSq": "Ai lançim tregoi vërtet rritjen dhe kompetencën tënde. Tani le të shohim vonesën e pranverës — duke parë prapa, çfarë do ta kishte ndryshuar rezultatin?",
+      "goalSq": "Përdor Kushtoren e Tretë ('If we had + V3, we would/could have + V3') — kurrë 'If we would have'!",
+      "hintEn": "If we had run our testing two weeks earlier, we would have caught the miscalculation and averted the delay.",
+      "acceptedKeywords": [
+        "if",
+        "had",
+        "would have",
+        "could have",
+        "avert",
+        "averted",
+        "outcome",
+        "miscalculation"
+      ],
+      "sampleReplyEn": "In hindsight, that delay was completely avoidable. If we had run our final checks a week earlier, we would have caught the miscalculation and managed to avert two weeks of extra stress."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "That is a very mature analysis. Thinking about your own role back in spring, is there anything you personally wish you had done differently?",
+      "aiTranslationSq": "Kjo është një analizë shumë e pjekur. Duke menduar për rolin tënd në pranverë, a ka diçka që personalisht do të kishe dashur ta kishe bërë ndryshe?",
+      "goalSq": "Shpreh një pendim konstruktiv me 'I wish I had + V3' dhe/ose 'I should have + V3'.",
+      "hintEn": "Yes, I wish I had asked a seasoned colleague to review my draft, and I should have raised the risk earlier.",
+      "acceptedKeywords": [
+        "wish",
+        "had",
+        "should have",
+        "if only",
+        "seasoned",
+        "acknowledge",
+        "shortcoming",
+        "feedback"
+      ],
+      "sampleReplyEn": "Yes, I acknowledge my own shortcoming there. I wish I had spoken up the moment I noticed the tight schedule, and I should have asked a seasoned colleague to verify my estimates."
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "I appreciate how humble and self-assured you are when discussing tough lessons. How has that experience changed the way you work today?",
+      "aiTranslationSq": "E vlerësoj sa i përulur dhe me vetëbesim je kur diskuton mësime të vështira. Si e ka ndryshuar ajo përvojë mënyrën se si punon sot?",
+      "goalSq": "Shpjego mësimin e nxënë ('takeaway' / 'lesson learned') dhe si të rriti qëndrueshmërinë apo qartësinë.",
+      "hintEn": "It became a real turning point—my main takeaway is to prepare checklists early, and I now feel far more articulate and prepared in meetings.",
+      "acceptedKeywords": [
+        "takeaway",
+        "lesson",
+        "turning point",
+        "resilience",
+        "prepared",
+        "articulate",
+        "self-assured",
+        "insight"
+      ],
+      "sampleReplyEn": "It honestly became a turning point for my resilience. My biggest takeaway is to share early drafts before deadlines tighten, so now I walk into client meetings feeling far more prepared and articulate."
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "It definitely shows—your English proficiency and leadership have both leaped forward. What do you envision for your roadmap next year?",
+      "aiTranslationSq": "Duket patjetër — si zotërimi yt i anglishtes ashtu edhe udhëheqja kanë bërë një kapërcim të madh. Çfarë përfytyron për udhërrëfyesin tënd vitin e ardhshëm?",
+      "goalSq": "Përdor 'aspire' ose 'envision' dhe 'roadmap' për të përshkruar objektivat e vitit të ardhshëm.",
+      "hintEn": "Next year, I aspire to mentor new engineers and follow a clear roadmap toward leading our international projects.",
+      "acceptedKeywords": [
+        "roadmap",
+        "aspire",
+        "envision",
+        "proficiency",
+        "frontier",
+        "competence",
+        "growth",
+        "worthwhile"
+      ],
+      "sampleReplyEn": "For next year's roadmap, I aspire to mentor junior teammates and take on a decisive role in our European client launches. I envision pushing into new technical frontiers while building on my English proficiency."
+    }
+  ]
+}

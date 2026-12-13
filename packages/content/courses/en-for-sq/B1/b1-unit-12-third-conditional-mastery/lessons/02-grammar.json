@@ -1,51 +1,56 @@
 {
   "id": "b1-u12-l02-grammar",
   "unitId": "b1-u12-third-conditional-mastery",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Kushtorja e Tretë (If + had V3, would have V3) & Wish",
-  "estMinutes": 5,
-  "xp": 15,
+  "estMinutes": 7,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
       "titleSq": "Kushtorja e Tretë & Pendimet e së shkuarës",
-      "en": "If + Subject + had + V3, ... Subject + would have + V3 • I wish + S + had + V3",
-      "noteSq": "Kurrë mos vendos 'would have' brenda pjesës me 'if'. Për pendime të së shkuarës pas 'I wish', përdor 'had + V3'."
+      "en": "If + Subject + had(n't) + V3, ... Subject + would / could / might (not) have + V3  •  I wish / If only + Subject + had(n't) + V3",
+      "noteSq": "Kushtorja e Tretë përshkruan një skenar imagjinar të kundërt me atë që NDODHI TASHMË në të shkuarën. Rregulli i artë: KURRË mos vendos 'would have' brenda pjesës me 'if'! Brenda 'if' shkon gjithmonë Past Perfect ('had + V3')."
     },
     {
       "kind": "table",
-      "titleSq": "Si shprehet pendimi ose alternativa e së shkuarës",
+      "titleSq": "Katër format kryesore për të imagjinuar të shkuarën ndryshe",
       "headers": [
         "Struktura",
-        "Kur përdoret",
-        "Shembull"
+        "Funksioni",
+        "Shembull B1"
       ],
       "rows": [
         [
           "If + had + V3, would have + V3",
-          "për gjëra që s'ndryshohen dot më",
-          "If I had left earlier, I would have caught the ferry."
+          "rezultat i sigurt imagjinar",
+          "If we had tested earlier, we would have caught the bug."
         ],
         [
           "If + hadn't + V3, wouldn't have + V3",
-          "mohim në të shkuarën",
-          "If she hadn't warned me, I would have signed."
+          "mohim i ngjarjes së kaluar",
+          "If she hadn't warned me, I would have missed the blunder."
         ],
         [
-          "I wish + S + had(n't) + V3",
-          "pendim i shkurtër për dje/dikur",
-          "I wish I had brought my umbrella this morning."
+          "If + had + V3, could / might have + V3",
+          "mundësi ose aftësi e humbur",
+          "If he had asked for help, we could have averted the delay."
+        ],
+        [
+          "I wish / If only + S + had(n't) + V3",
+          "pendim i drejtpërdrejtë për të shkuarën",
+          "I wish I had backed up my slides before the update."
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Kliko fjalët për shqiptimin dhe strukturën e saktë",
       "items": [
         {
-          "en": "If you had told me earlier, I would have helped you move.",
-          "sq": "Po të më kishe thënë më herët, do të të kisha ndihmuar me shpërnguljen.",
+          "en": "If you had told me earlier, I would have helped you verify the tables.",
+          "sq": "Po të më kishe thënë më herët, do të të kisha ndihmuar t'i verifikoje tabelat.",
           "tokens": [
             "If",
             "you",
@@ -58,12 +63,32 @@
             "have",
             "helped",
             "you",
-            "move"
+            "verify",
+            "the",
+            "tables"
           ]
         },
         {
-          "en": "I wish I had checked the weather forecast before leaving home.",
-          "sq": "Ah sikur ta kisha kontrolluar parashikimin e motit para se të dilja nga shtëpia.",
+          "en": "If support hadn't flagged the card error, the launch could have failed.",
+          "sq": "Po të mos e kishte sinjalizuar mbështetja gabimin e kartës, lançimi mund të kishte dështuar.",
+          "tokens": [
+            "If",
+            "support",
+            "hadn't",
+            "flagged",
+            "the",
+            "card",
+            "error",
+            "the",
+            "launch",
+            "could",
+            "have",
+            "failed"
+          ]
+        },
+        {
+          "en": "I wish I had checked the weather forecast before leaving Tirana.",
+          "sq": "Ah sikur ta kisha kontrolluar parashikimin e motit para se të nisesha nga Tirana.",
           "tokens": [
             "I",
             "wish",
@@ -75,25 +100,87 @@
             "forecast",
             "before",
             "leaving",
-            "home"
+            "Tirana"
+          ]
+        },
+        {
+          "en": "If only we had booked the ferry tickets a day sooner!",
+          "sq": "Ah sikur t'i kishim rezervuar biletat e tragetit një ditë më herët!",
+          "tokens": [
+            "If",
+            "only",
+            "we",
+            "had",
+            "booked",
+            "the",
+            "ferry",
+            "tickets",
+            "a",
+            "day",
+            "sooner"
+          ]
+        },
+        {
+          "en": "She wouldn't have felt such remorse if she had spoken up in time.",
+          "sq": "Ajo nuk do të kishte ndier kaq brejtje ndërgjegjeje po të kishte folur në kohë.",
+          "tokens": [
+            "She",
+            "wouldn't",
+            "have",
+            "felt",
+            "such",
+            "remorse",
+            "if",
+            "she",
+            "had",
+            "spoken",
+            "up",
+            "in",
+            "time"
           ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "If I would have known, I would come. / I wish I didn't forget yesterday.",
-      "right": "If I had known, I would have come. / I wish I hadn't forgotten yesterday.",
-      "whySq": "Pjesa me 'if' merr 'had + V3' (jo 'would have'), dhe pendimi i së shkuarës pas 'I wish' merr gjithashtu 'had + V3'."
+      "titleSq": "Dy kurthet kryesore të shqipfolësve në Kushtoren e Tretë",
+      "wrong": "If I would have known, I would come. / I wish I studied harder yesterday.",
+      "right": "If I had known, I would have come. / I wish I had studied harder yesterday.",
+      "whySq": "1) Në shqip shpesh mendojmë 'do të kisha' në të dyja pjesët, por anglishtja NUK e lejon 'would have' pas 'if' — aty vjen vetëm 'had + V3'. 2) Për një pendim të së shkuarës ('yesterday', 'last week') pas 'I wish', Past Simple ('studied') është gabim; duhet Past Perfect ('had studied')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila pjesë me 'if' është e saktë në Kushtoren e Tretë?",
+      "options": [
+        "If we would have tested the server...",
+        "If we had tested the server...",
+        "If we tested the server yesterday...",
+        "If we have tested the server..."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'if' në Kushtoren e Tretë përdoret gjithmonë Past Perfect: 'had + V3' ('If we had tested...')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si shprehet saktë pendimi: 'Ah sikur të mos e kisha harruar fjalëkalimin dje'?",
+      "options": [
+        "I wish I didn't forget the password yesterday.",
+        "I wish I wouldn't forget the password yesterday.",
+        "I wish I hadn't forgotten the password yesterday.",
+        "I wish I haven't forgotten the password yesterday."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pendimi për një gabim të së shkuarës kërkon 'I wish + had(n't) + V3' ('hadn't forgotten')."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-third-conditional-wish",
     "slug": "b1-third-conditional-wish",
     "titleSq": "Third Conditional dhe 'I wish I had...' për të shkuarën",
-    "explanationSq": "Përdor Kushtoren e Tretë për të imagjinuar të kundërtën e diçkaje që NDODHI TASHMË në të shkuarën: 'If + Past Perfect (had + V3), ... would have + V3': 'If I had checked the weather, I would have brought a jacket'. Për të shprehur pendim të shkurtër: 'I wish I had studied earlier' (Ah sikur të kisha studiuar më herët!).",
-    "albanianContrastSq": "Dy gabime të shpeshta të shqipfolësve: 1) Vënia e 'would have' brenda pjesës me 'if' ('If I would have known' -> GABIM! Duhet 'If I HAD known'); 2) Përdorimi i formës së thjeshtë pas 'I wish' për të shkuarën ('I wish I knew yesterday' -> duhet 'I wish I HAD known').",
+    "explanationSq": "Kushtorja e Tretë imagjinon një rezultat tjetër për një ngjarje që ka ndodhur tashmë në të shkuarën: 'If + Past Perfect (had + V3), ... would / could / might have + V3'. Kur pjesa me 'if' vjen e dyta, nuk vendoset presje: 'We would have averted the delay if we had tested earlier'. Për pendime të shkurtra për të shkuarën përdoret 'I wish / If only + kryefjalë + had(n't) + V3'.",
+    "albanianContrastSq": "Dy gabimet më të shpeshta të shqipfolësve: 1) Futja e 'would have' brenda klauzolës me 'if' ('If I would have known' -> GABIM! Duhet 'If I HAD known'); 2) Përdorimi i Past Simple pas 'I wish' për diçka që ndodhi dje ('I wish I studied yesterday' -> GABIM! Duhet 'I wish I HAD studied yesterday').",
     "commonErrors": [
       {
         "wrong": "If you would have told me earlier, I would have helped.",
@@ -102,9 +189,15 @@
         "errorTag": "ALB_WORD_ORDER"
       },
       {
-        "wrong": "I wish I bring my umbrella this morning.",
-        "right": "I wish I had brought my umbrella this morning.",
-        "noteSq": "Pendimi për të shkuarën formohet me 'I wish + kryefjalë + had + V3'.",
+        "wrong": "I wish I studied harder before last Friday's exam.",
+        "right": "I wish I had studied harder before last Friday's exam.",
+        "noteSq": "Pendimi për të shkuarën formohet me 'I wish + kryefjalë + had + V3', jo me Past Simple.",
+        "errorTag": "ALB_PRESENT_PERFECT"
+      },
+      {
+        "wrong": "If they had left earlier, they would catch the ferry.",
+        "right": "If they had left earlier, they would have caught the ferry.",
+        "noteSq": "Mos harro 'have + V3' në pjesën kryesore kur flet për rezultatin në të shkuarën!",
         "errorTag": "ALB_PRESENT_PERFECT"
       }
     ],
@@ -114,35 +207,31 @@
     {
       "id": "b1-u12-l2-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë në Third Conditional:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë në Kushtoren e Tretë (Third Conditional):",
       "options": [
-        "If I would have seen your message, I would reply.",
-        "If I saw your message, I would have replied.",
-        "If I had seen your message, I will have replied.",
-        "If I had seen your message, I would have replied."
+        "If I would have seen your message, I would have replied right away.",
+        "If I saw your message earlier, I would have replied right away.",
+        "If I had seen your message, I would have replied sooner.",
+        "If I had seen your message, I will have replied sooner."
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'If + had seen, ... would have replied'."
+      "explanationSq": "Formula e saktë: 'If + had + V3 (had seen), ... would have + V3 (would have replied)' — kurrë 'If I would have'."
     },
     {
       "id": "b1-u12-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso pendimin për të shkuarën ('Ah sikur ta kisha ruajtur'):",
-      "sentenceWithBlank": "I wish I ___ saved a backup of the document.",
+      "promptSq": "Plotëso foljen ndihmëse për pendimin e së shkuarës ('Ah sikur ta kisha ruajtur'):",
+      "sentenceWithBlank": "I wish I ___ saved a backup of the blueprint before updating my laptop.",
       "accepted": [
         "had"
       ],
-      "options": [
-        "had",
-        "have",
-        "would",
-        "was"
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
       ],
-      "errorTags": [],
-      "explanationSq": "'I wish I had saved...' = ah sikur ta kisha ruajtur."
+      "explanationSq": "Pendimi për të shkuarën formohet me 'I wish + S + had + V3' ('I wish I had saved')."
     },
     {
       "id": "b1-u12-l2-ex3",
@@ -157,9 +246,9 @@
         "wouldn't",
         "have",
         "come",
-        "to",
-        "is",
-        "are"
+        "would",
+        "knew",
+        "came"
       ],
       "acceptedEn": [
         "If I had known, I wouldn't have come."
@@ -167,84 +256,139 @@
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Shembulli klasik i Third Conditional."
+      "explanationSq": "Shembulli klasik i Kushtores së Tretë: 'If I had known, I wouldn't have come.'"
     },
     {
       "id": "b1-u12-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë për pendimin e saj:",
       "tokens": [
         "She",
         "wishes",
         "she",
         "had",
-        "started",
+        "spoken",
+        "up",
         "sooner"
       ],
       "acceptedEn": [
-        "She wishes she had started sooner."
+        "She wishes she had spoken up sooner."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Wishes + had + V3'."
+      "explanationSq": "'She wishes + she + had + V3 (spoken up)'."
     },
     {
       "id": "b1-u12-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ah sikur të kisha pasur më shumë kohë.",
+      "promptSq": "Përkthe: Ah sikur të kisha pasur më shumë kohë para prezantimit.",
       "acceptedEn": [
-        "I wish I had had more time.",
-        "I wish I'd had more time.",
-        "If only I had had more time."
+        "I wish I had had more time before the presentation.",
+        "I wish I'd had more time before the presentation.",
+        "If only I had had more time before the presentation."
       ],
-      "hintSq": "Përdor 'I wish I had had...' (e para 'had' ndihmëse, e dyta V3!).",
+      "hintSq": "Përdor 'I wish I had had...' (e para 'had' ndihmëse, e dyta V3 e 'have').",
       "errorTags": [],
-      "explanationSq": "'I wish I'd had more time' është krejt natyrale."
+      "explanationSq": "'Had had' (ose 'I'd had') është plotësisht e saktë: 'had' ndihmëse + 'had' (pjesorja e 'have')."
     },
     {
       "id": "b1-u12-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali zbaton saktë rregullin e pendimit të së shkuarës pas 'I wish'?",
       "options": [
-        "I wish I had brought my umbrella this morning.",
-        "I wish I bring my umbrella this morning.",
-        "I wish I would brought my umbrella this morning.",
-        "I wish I have brought my umbrella this morning."
+        "I wish I studied harder for last Friday's proficiency test.",
+        "I wish I would have brought my jacket on Tuesday morning.",
+        "I wish I checked my bag before leaving home.",
+        "I wish I had brought my umbrella before leaving home."
       ],
-      "correctIndex": 0,
-      "explanationSq": "Pendimi për të shkuarën formohet me 'I wish + kryefjalë + had + V3'. Forma e saktë: \"I wish I had brought my umbrella this morning.\".",
+      "correctIndex": 3,
       "errorTags": [
         "ALB_PRESENT_PERFECT"
-      ]
+      ],
+      "explanationSq": "Pendimi për të shkuarën merr 'I wish + kryefjalë + had + V3', jo Past Simple ('studied') apo 'would have'."
     },
     {
       "id": "b1-u12-l02-grammar-ex07",
-      "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Ah sikur ta kisha kontrolluar parashikimin e motit para se të dilja nga shtëpia.\"",
-      "tokens": [
-        "I",
-        "wish",
-        "I",
-        "had",
-        "checked",
-        "the",
-        "weather",
-        "forecast",
-        "before",
-        "leaving",
-        "home",
-        "to",
-        "is",
-        "are"
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë në Kushtoren e Tretë dhe zgjidh kuptimin e saktë real (çfarë ndodhi në të vërtetë):",
+      "audioTextEn": "If Klea had asked a seasoned colleague to verify her figures, the studio wouldn't have lost two weeks.",
+      "options": [
+        "Klea e pyeti kolegun me përvojë dhe studioja i kurseu dy javë pune.",
+        "Klea do ta pyesë kolegun javën e ardhshme për të shmangur vonesën.",
+        "Klea nuk e pyeti kolegun në kohë, kështu që studioja humbi dy javë.",
+        "Kolegu me përvojë refuzoi t'i verifikonte tabelat e Klesë."
       ],
-      "acceptedEn": [
-        "I wish I had checked the weather forecast before leaving home."
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Kushtorja e Tretë tregon të kundërtën e realitetit të kaluar: ajo NUK e pyeti dhe studioja HUMBI dy javë."
+    },
+    {
+      "id": "b1-u12-l02-grammar-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pjesën me 'if' (folja 'leave' në Past Perfect) në Kushtoren e Tretë:",
+      "sentenceWithBlank": "If we ___ left fifteen minutes earlier, we would have caught the ferry.",
+      "accepted": [
+        "had"
       ],
-      "explanationSq": "Fjalia e saktë është: \"I wish I had checked the weather forecast before leaving home.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'If we had left...' — kurrë 'If we would have left'."
+    },
+    {
+      "id": "b1-u12-l02-grammar-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pjesoren e shkuar (V3) të foljes 'catch' në rezultatin imagjinar:",
+      "sentenceWithBlank": "If they had tested the server on Monday, they would have ___ the memory leak.",
+      "accepted": [
+        "caught"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Would have + V3' -> 'catch / caught / caught' -> 'would have caught'."
+    },
+    {
+      "id": "b1-u12-l02-grammar-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj gabimin e së shkuarës në Kushtoren e Tretë: «Nuk e kontrolluam orarin, ndaj humbëm trenin.» → «Po ta kishim kontrolluar orarin, nuk do ta kishim humbur trenin.»",
+      "acceptedEn": [
+        "If we had checked the schedule, we wouldn't have missed the train.",
+        "If we had checked the timetable, we wouldn't have missed the train.",
+        "If we'd checked the schedule, we wouldn't have missed the train.",
+        "If we had checked the schedule, we would not have missed the train."
+      ],
+      "hintSq": "If we had checked..., we wouldn't have missed...",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Gabimi i kaluar kthehet në të kundërtën me 'If + had checked, ... wouldn't have missed'."
+    },
+    {
+      "id": "b1-u12-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj pendimin me 'I wish + Past Perfect': «Dje harrova të ruaja dosjen.» → «Ah sikur të mos kisha harruar ta ruaja dosjen dje.»",
+      "acceptedEn": [
+        "I wish I hadn't forgotten to save the file yesterday.",
+        "I wish I had not forgotten to save the file yesterday."
+      ],
+      "hintSq": "Përdor 'I wish I hadn't forgotten...'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Kur fjalinë e kaluar e kthen në pendim, 'forgot' bëhet 'hadn't forgotten' pas 'I wish'."
+    },
+    {
+      "id": "b1-u12-l02-grammar-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur 'could have': Po të na kishe telefonuar, mund të kishim parandaluar vonesën.",
+      "acceptedEn": [
+        "If you had called us, we could have averted the delay.",
+        "If you had called us, we could have prevented the delay.",
+        "If you'd called us, we could have averted the delay."
+      ],
+      "hintSq": "If you had called us, we could have averted...",
+      "errorTags": [],
+      "explanationSq": "'Could have + V3' shpreh se kishim mundësinë ose aftësinë ta parandalonim diçka në të shkuarën."
     }
   ]
 }

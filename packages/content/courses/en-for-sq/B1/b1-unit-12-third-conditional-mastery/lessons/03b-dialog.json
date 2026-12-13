@@ -1,0 +1,215 @@
+{
+  "id": "b1-u12-third-conditional-mastery-l03b-dialog",
+  "unitId": "b1-u12-third-conditional-mastery",
+  "order": 6,
+  "type": "listening",
+  "titleSq": "Dialog në kontekst: Retrospektivë pas lançimit të aplikacionit",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-dial-12-post-launch-retro",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Post-Launch Retrospective: Lessons for the Next Roadmap",
+      "en": "If we had run load tests..., we would have caught...  •  I wish I had pushed back  •  I should have prepared...  •  If only I had documented...",
+      "noteSq": "Jonida (Product Lead) dhe Erioni (Lead Engineer) zhvillojnë takimin retrospektiv pas lançimit të aplikacionit të pagesave. Dëgjo me vëmendje si analizojnë gabimet e së martës pa fajësime, duke përdorur Kushtoren e Tretë, 'I wish I had', 'should have' dhe 'Lesson learned!'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replika kyçe nga dialogu mes Jonidës dhe Erionit",
+      "items": [
+        {
+          "en": "Erion: \"If we had run load tests on the checkout server a week earlier, we would have caught that memory leak before a single customer noticed.\"",
+          "sq": "Erioni: \"Po të kishim kryer teste ngarkese në serverin e pagesave një javë më herët, do ta kishim kapur atë rrjedhje memorieje para se ta vinte re qoftë edhe një klient.\""
+        },
+        {
+          "en": "Jonida: \"That checkout slowdown was totally avoidable. I wish I had pushed back when marketing asked us to add the promo banner at the last minute.\"",
+          "sq": "Jonida: \"Ai ngadalësim në pagesë ishte plotësisht i shmangshëm. Ah sikur të kisha kundërshtuar kur marketingu na kërkoi të shtonim banerin promocional në minutën e fundit.\""
+        },
+        {
+          "en": "Erion: \"If support hadn't flagged the Albanian card error right away, the delay could have turned into a major blunder.\"",
+          "sq": "Erioni: \"Po të mos e kishte sinjalizuar mbështetja menjëherë gabimin e kartave shqiptare, vonesa mund të ishte kthyer në një gafë të madhe.\""
+        },
+        {
+          "en": "Jonida: \"Lesson learned! I'll add a mandatory rollback rehearsal to every sprint checklist too, so our team feels completely prepared next time.\"",
+          "sq": "Jonida: \"Mësim i nxënë! Do të shtoj gjithashtu një provë të detyrueshme rikthimi në çdo listë kontrolli sprinti, që ekipi ynë të ndihet plotësisht i përgatitur herën tjetër.\""
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Retrospektivë pas lançimit», çfarë e cilëson Jonida si keqllogaritje të qartë ('clear miscalculation')?",
+      "options": [
+        "Ngrirjen e kodit të pagesave vetëm 12 orë para lançimit.",
+        "Mbajtjen e takimeve të përditshme 15-minutëshe me mbështetjen e klientit.",
+        "Njoftimin e qartë të klientëve korporativë nga Sara gjatë mbrëmjes.",
+        "Mbajtjen e retrospektivës pas lançimit."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Jonida thotë: \"In hindsight, freezing the payment code only twelve hours before launch was a clear miscalculation.\""
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e Erionit nga retrospektiva dhe zgjidh çfarë do të kishin kapur më herët:",
+      "audioTextEn": "If we had run load tests on the checkout server a week earlier, we would have caught that memory leak before a single customer noticed.",
+      "options": [
+        "Gabimin e kartave shqiptare gjatë procesit të regjistrimit të përdoruesve të rinj.",
+        "Mungesën e dokumentimit për banerin promocional të departamentit të marketingut.",
+        "Rrjedhjen e memories në serverin e pagesave para se ta vinte re qoftë edhe një klient.",
+        "Rënien e shifrave të mbajtjes së përdoruesve në krahasim me muajin e kaluar."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'We would have caught that memory leak before a single customer noticed' = do ta kishim kapur atë rrjedhje memorieje para se ta vinte re ndonjë klient."
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso mbiemrin B1 nga replika e Jonidës që do të thotë 'i shmangshëm':",
+      "sentenceWithBlank": "That checkout slowdown was totally ___.",
+      "accepted": [
+        "avoidable"
+      ],
+      "errorTags": [],
+      "explanationSq": "Jonida thotë: \"That checkout slowdown was totally avoidable.\""
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Pse e zgjuan Erionin në orën dy të natës sipas replikës së tij në dialog?",
+      "options": [
+        "Sepse departamenti i marketingut fshiu aksidentalisht serverin kryesor.",
+        "Sepse ai nuk i kishte dokumentuar siç duhet hapat e cache-it për inxhinierët e rinj.",
+        "Sepse ekipi i mbështetjes së klientit nuk punonte të martën në mbrëmje.",
+        "Sepse Sara kërkoi ndihmë urgjente për të shkruar emailin e klientëve."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Erioni pranon: \"If only I had documented the cache steps properly, the junior engineers could have handled the hotfix without waking me up at two a.m.\""
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen B1 nga dialogu që do të thotë 'parandaloj' ('helped us ___ dozens of failed transfers'):",
+      "sentenceWithBlank": "That quick alert helped us ___ dozens of failed transfers.",
+      "accepted": [
+        "avert"
+      ],
+      "errorTags": [],
+      "explanationSq": "Jonida thotë: \"That quick alert helped us avert dozens of failed transfers.\""
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e Erionit për pikën e kthesës dhe zgjidh çfarë parandaloi mbështetja e klientit:",
+      "audioTextEn": "Our daily fifteen-minute check-ins with customer support were a real turning point. If support hadn't flagged the Albanian card error right away, the delay could have turned into a major blunder.",
+      "options": [
+        "Mbështetja e klientit e anuloi lançimin të hënën në mëngjes.",
+        "Vonesa e banerit promocional u rregullua nga ekipi i marketingut.",
+        "Takimet e përditshme u shkurtuan sepse nuk kishte asnjë problem me kartat.",
+        "Sinjalizimi i menjëhershëm i gabimit të kartave shqiptare shmangu një gafë të madhe."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'If support hadn't flagged the Albanian card error right away, the delay could have turned into a major blunder.'"
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cilin ndryshim konkret propozon Erioni për udhërrëfyesin ('roadmap') e versionit të ardhshëm?",
+      "options": [
+        "Të heqin takimet me mbështetjen e klientit.",
+        "Të publikojnë funksione të reja surprizë çdo të enjte në mbrëmje.",
+        "Ta bllokojnë versionin kandidat pesë ditë të plota para lançimit.",
+        "Ta transferojnë serverin e pagesave në një qytet tjetër pas verës."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Erioni thotë: \"Number one: lock every release candidate five full days before launch so QA can finish stress testing.\""
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me dy fjalët që mungojnë nga pendimi i Erionit ('duhej të kisha përgatitur'):",
+      "sentenceWithBlank": "And I should ___ ___ a faster rollback script on Monday.",
+      "accepted": [
+        "have prepared"
+      ],
+      "errorTags": [],
+      "explanationSq": "Erioni thotë: \"And I should have prepared a faster rollback script on Monday.\""
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto replikën e Jonidës: \"Ah sikur të kisha kundërshtuar për banerin në minutën e fundit.\"",
+      "tokens": [
+        "I",
+        "wish",
+        "I",
+        "had",
+        "pushed",
+        "back",
+        "on",
+        "the",
+        "last-minute",
+        "banner",
+        "would",
+        "push",
+        "did"
+      ],
+      "acceptedEn": [
+        "I wish I had pushed back on the last-minute banner."
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'I wish I had pushed back' = ah sikur të kisha kundërshtuar (Past Perfect pas 'I wish')."
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe replikën e Erionit: Duke marrë parasysh gjithçka, lançimi ishte një triumf i vërtetë.",
+      "acceptedEn": [
+        "All things considered, the launch was a genuine triumph.",
+        "All things considered, the launch was a real triumph.",
+        "All things considered, the launch was a true triumph."
+      ],
+      "hintSq": "Përdor 'All things considered' dhe 'genuine triumph'.",
+      "errorTags": [],
+      "explanationSq": "Në dialog Erioni thotë: \"All things considered, the launch was a genuine triumph for our users.\""
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe nga retrospektiva: Po të kishim kryer teste ngarkese një javë më herët, do ta kishim kapur rrjedhjen e memories.",
+      "acceptedEn": [
+        "If we had run load tests a week earlier, we would have caught the memory leak.",
+        "If we had run load tests a week earlier, we would have caught that memory leak.",
+        "If we'd run load tests a week earlier, we would have caught the memory leak."
+      ],
+      "hintSq": "If we had run load tests..., we would have caught...",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Vër re V3 e parregullt të foljes 'run': 'run / ran / run' -> 'had run'!"
+    },
+    {
+      "id": "b1-u12-third-conditional-mastery-l03b-dialog-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Cili është mësimi ynë kryesor teksa skicojmë udhërrëfyesin e ardhshëm?",
+      "acceptedEn": [
+        "What is our top takeaway as we sketch the next roadmap?",
+        "What is our main takeaway as we sketch the next roadmap?",
+        "What's our top takeaway as we sketch the next roadmap?"
+      ],
+      "hintSq": "Përdor 'takeaway' dhe 'roadmap'.",
+      "errorTags": [],
+      "explanationSq": "Në dialog Jonida pyet: \"So what is our top takeaway as we sketch the next roadmap?\""
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "b1-u10-used-to-habits-l03d-speaking",
+  "unitId": "b1-u10-used-to-habits",
+  "order": 8,
+  "type": "speaking",
+  "titleSq": "Të folur në praktikë: Bisedë me një koleg ndërkombëtar për jetën në qytetin e ri",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-speak-11-adapting-to-new-city",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si të flasësh natyrshëm me Jonasin për zakonet e dikurshme dhe përshtatjen",
+      "en": "1. E shkuara: Back home, I used to... / we would...  |  2. Mohimi: I didn't use to...  |  3. Procesi: I'm still getting used to + -ing  |  4. Tani: Now I'm used to + -ing & I've got the hang of...",
+      "noteSq": "Në skenarin e të folurit me Jonasin në Mynih, bisedon lirisht si një i rritur B1: krahason ritmin e lagjes në vendlindje me përpikmërinë dhe transportin publik gjerman, pa ngatërruar 'used to + V1' me 'be/get used to + -ing'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Përgjigje model nga biseda me Jonasin në Mynih",
+      "items": [
+        {
+          "en": "Back home, I used to walk everywhere in my neighborhood at a relaxed pace.",
+          "sq": "Në vendlindje, dikur ecja kudo në lagjen time me një ritëm të qetë.",
+          "tokens": [
+            "Back",
+            "home",
+            "I",
+            "used",
+            "to",
+            "walk",
+            "everywhere",
+            "in",
+            "my",
+            "neighborhood",
+            "at",
+            "a",
+            "relaxed",
+            "pace"
+          ]
+        },
+        {
+          "en": "I didn't use to check public transit timetables, so strict punctuality gave me mild culture shock at first.",
+          "sq": "Dikur nuk kontrolloja oraret e transportit publik, ndaj përpikmëria e rreptë më shkaktoi një shok të lehtë kulturor në fillim.",
+          "tokens": [
+            "I",
+            "didn't",
+            "use",
+            "to",
+            "check",
+            "public",
+            "transit",
+            "timetables",
+            "so",
+            "strict",
+            "punctuality",
+            "gave",
+            "me",
+            "mild",
+            "culture",
+            "shock",
+            "at",
+            "first"
+          ]
+        },
+        {
+          "en": "I'm still getting used to eating dinner at six and seeing shops close on Sundays.",
+          "sq": "Po mësohem ende të ha darkë në orën gjashtë dhe të shoh dyqanet të mbyllura të dielave.",
+          "tokens": [
+            "I'm",
+            "still",
+            "getting",
+            "used",
+            "to",
+            "eating",
+            "dinner",
+            "at",
+            "six",
+            "and",
+            "seeing",
+            "shops",
+            "close",
+            "on",
+            "Sundays"
+          ]
+        },
+        {
+          "en": "Now I'm used to riding the subway every morning, and I've finally got the hang of local manners.",
+          "sq": "Tani jam mësuar të marr metronë çdo mëngjes dhe më në fund ia kam marrë dorën mirësjelljes vendase.",
+          "tokens": [
+            "Now",
+            "I'm",
+            "used",
+            "to",
+            "riding",
+            "the",
+            "subway",
+            "every",
+            "morning",
+            "and",
+            "I've",
+            "finally",
+            "got",
+            "the",
+            "hang",
+            "of",
+            "local",
+            "manners"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u10-l03d-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Jonasi të pyet: \"What did your daily routine use to look like back home?\". Cila përgjigje është plotësisht e saktë gramatikisht?",
+      "options": [
+        "Back home, I am used to walk to work at a relaxed pace every morning.",
+        "Back home, I used to walk to work at a relaxed pace.",
+        "Back home, I would live ten minutes from my office and my cousins.",
+        "Back home, I use to walk to work before moving."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'I used to walk everywhere' (pa 'am') tregon zakonin e dikurshëm. 'Would live' është gabim sepse 'live' është gjendje."
+    },
+    {
+      "id": "b1-u10-l03d-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga përgjigjja model që do të thotë 'ritëm':",
+      "sentenceWithBlank": "Back home, I used to walk everywhere in my neighborhood at a relaxed ___.",
+      "accepted": [
+        "pace"
+      ],
+      "errorTags": [],
+      "explanationSq": "'At a relaxed pace' = me një ritëm të qetë e pa nxitim."
+    },
+    {
+      "id": "b1-u10-l03d-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe përgjigjen për Jonasin: Dikur nuk kontrolloja oraret e transportit publik, ndaj përpikmëria e rreptë më shkaktoi shok kulturor.",
+      "acceptedEn": [
+        "I didn't use to check public transit timetables, so strict punctuality gave me culture shock.",
+        "I didn't use to check public transit schedules, so strict punctuality gave me culture shock.",
+        "I didn't use to check public transit timetables, so the strict punctuality gave me culture shock."
+      ],
+      "hintSq": "Përdor 'I didn't use to check public transit timetables' + 'strict punctuality'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Kujdes 'didn't use to' (pa '-d') dhe 'culture shock'."
+    },
+    {
+      "id": "b1-u10-l03d-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Jonasit gjatë drekës në Mynih dhe zgjidh çfarë po të pyet:",
+      "audioTextEn": "Haha, German timetables definitely take a bit of getting used to! Is there anything you are still getting used to after three months?",
+      "options": [
+        "Ai të pyet se në cilën orë mbërrin treni i fundit për në aeroport.",
+        "Ai të pyet nëse ka ende diçka me të cilën po mësohesh pas tre muajsh.",
+        "Ai të pyet pse nuk të pëlqen të udhëtosh me biçikletë në Mynih.",
+        "Ai të pyet nëse ke vendosur të kthehesh në vendlindje muajin tjetër."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Is there anything you are still getting used to after three months?' = A ka ende diçka me të cilën po mësohesh pas tre muajsh?"
+    },
+    {
+      "id": "b1-u10-l03d-ex05",
+      "kind": "word_bank",
+      "promptSq": "Ndërto përgjigjen tënde për Jonasin: \"Po mësohem ende të ha darkë në orën gjashtë.\"",
+      "tokens": [
+        "I'm",
+        "still",
+        "getting",
+        "used",
+        "to",
+        "eating",
+        "dinner",
+        "at",
+        "six",
+        "eat",
+        "ate",
+        "am"
+      ],
+      "acceptedEn": [
+        "I'm still getting used to eating dinner at six."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'I'm still getting used to eating dinner at six' përdor saktë formën '-ing' pas 'to'."
+    },
+    {
+      "id": "b1-u10-l03d-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur të foljes 'ride' (ose 'take') pas 'I'm used to':",
+      "sentenceWithBlank": "Now I'm used to ___ the subway every morning and working in a quieter office.",
+      "accepted": [
+        "riding",
+        "taking"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas 'I'm used to' vjen patjetër '-ing': 'riding/taking the subway'."
+    },
+    {
+      "id": "b1-u10-l03d-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Jonasi të pyet me cilat pjesë të jetesës së re je mësuar tashmë. Cila përgjigje tingëllon më natyrale në B1?",
+      "options": [
+        "I used to ride the subway every morning now in Munich.",
+        "I am used to ride the subway every day and I have got the hang of local manners.",
+        "Now I'm used to riding the subway and I've got the hang of local manners.",
+        "I didn't use to riding the subway before I settled in Munich."
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'I'm used to riding' (+ -ing) dhe 'I've got the hang of local manners' janë plotësisht natyrale dhe të sakta."
+    },
+    {
+      "id": "b1-u10-l03d-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe për Jonasin: Më në fund ia kam marrë dorën mirësjelljes vendase dhe transportit të përditshëm.",
+      "acceptedEn": [
+        "I've finally got the hang of local manners and daily transit.",
+        "I have finally got the hang of local manners and daily transit.",
+        "I've finally gotten the hang of local manners and daily transit.",
+        "Finally, I've got the hang of local manners and daily transit."
+      ],
+      "hintSq": "Përdor 'I've finally got the hang of local manners and daily transit.'",
+      "errorTags": [],
+      "explanationSq": "'Get the hang of' + 'local manners' (në shumës!) + 'daily transit'."
+    },
+    {
+      "id": "b1-u10-l03d-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë përmbyllëse nga skenari i të folurit: \"Herët a vonë, fillon vërtet të ndihesh si në shtëpi.\"",
+      "tokens": [
+        "Sooner",
+        "or",
+        "later",
+        "you",
+        "really",
+        "start",
+        "to",
+        "feel",
+        "at",
+        "home",
+        "felt",
+        "getting",
+        "overseas"
+      ],
+      "acceptedEn": [
+        "Sooner or later, you really start to feel at home."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Sooner or later, you really start to feel at home' mbyll bukur bisedën me Jonasin."
+    },
+    {
+      "id": "b1-u10-l03d-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen nga turni i pestë që do të thotë 'ruaj (një traditë ose ritual)':",
+      "sentenceWithBlank": "I ___ my morning coffee ritual while embracing new weekend pastimes here.",
+      "accepted": [
+        "preserve"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Preserve my morning coffee ritual' = ruaj ritualin tim të kafesë së mëngjesit."
+    },
+    {
+      "id": "b1-u10-l03d-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe kujtimin nga biseda me Jonasin: Miqtë e mi dhe unë takoheshim për kafe çdo pasdite.",
+      "acceptedEn": [
+        "My friends and I would meet for coffee every afternoon.",
+        "My friends and I used to meet for coffee every afternoon."
+      ],
+      "hintSq": "Përdor 'My friends and I would meet...' ose 'used to meet...'",
+      "errorTags": [],
+      "explanationSq": "Meqenëse 'meet' është veprim i përsëritur, pranohen saktë si 'would meet' ashtu edhe 'used to meet'."
+    },
+    {
+      "id": "b1-u10-l03d-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pyetjen e Jonasit në turnin e fundit: Si e shmang mallin për shtëpinë ndërsa ndërton një jetë jashtë vendit?",
+      "acceptedEn": [
+        "How do you avoid feeling homesick while building a life overseas?",
+        "How do you avoid feeling homesick while you build a life overseas?"
+      ],
+      "hintSq": "Kujdes: pas 'avoid' vjen '-ing' ('avoid feeling homesick').",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "'Avoid + -ing' ('avoid feeling homesick') + 'while building a life overseas'."
+    }
+  ]
+}

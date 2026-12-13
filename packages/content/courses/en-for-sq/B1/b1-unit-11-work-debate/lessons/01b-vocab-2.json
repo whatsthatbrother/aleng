@@ -1,0 +1,846 @@
+{
+  "id": "b1-u11-work-debate-l01b-vocab-2",
+  "unitId": "b1-u11-work-debate",
+  "order": 2,
+  "type": "vocab",
+  "titleSq": "Politikat e punës hibride, etika e IA-së dhe kompromisi",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Fjalori i zyrës moderne dhe mjeteve të inteligjencës artificiale",
+      "en": "policy / guideline / mandate  •  hybrid / onsite / offsite  •  automation / prompt / hallucination / privacy / ethics",
+      "noteSq": "Debatet e sotme të punës në Evropë dhe Ballkan rrotullohen rreth dy temave të mëdha: 1) si të balancohet autonomia ('autonomy') me mbikëqyrjen ('oversight') dhe bashkëpunimin ('collaboration') në punën hibride; 2) si të rritet kapaciteti ('throughput', 'output') me mjete IA duke kontrolluar halucinacionet ('hallucination') dhe privatësinë ('privacy')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Tri fushat e fjalorit B1 të pjesës së dytë",
+      "headers": [
+        "Fusha",
+        "Fjalët kyçe B1",
+        "Shembull real në punë"
+      ],
+      "rows": [
+        [
+          "Politika & puna hibride",
+          "policy, guideline, mandate, hybrid, onsite, offsite, autonomy, oversight, collaboration, isolation, morale, turnover",
+          "A rigid onsite mandate can lower morale and raise staff turnover."
+        ],
+        [
+          "IA & produktiviteti",
+          "automation, algorithm, prompt, reliability, hallucination, privacy, ethics, throughput, output",
+          "Smart automation boosts throughput, yet human oversight catches every hallucination."
+        ],
+        [
+          "Vendimmarrja e balancuar",
+          "criterion, proposition, concession, mutual, balanced",
+          "Both teams made a mutual concession to approve a balanced proposition."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjalët e politikës së punës dhe IA-së në kontekst",
+      "items": [
+        {
+          "en": "Although offsite autonomy boosts individual output, prolonged isolation can hurt team morale.",
+          "sq": "Edhe pse autonomia jashtë zyre rrit rendimentin individual, izolimi i zgjatur mund të dëmtojë moralin e ekipit.",
+          "tokens": [
+            "Although",
+            "offsite",
+            "autonomy",
+            "boosts",
+            "individual",
+            "output",
+            "prolonged",
+            "isolation",
+            "can",
+            "hurt",
+            "team",
+            "morale"
+          ]
+        },
+        {
+          "en": "Instead of a strict onsite mandate, leadership published a flexible hybrid guideline.",
+          "sq": "Në vend të një detyrimi të rreptë në zyrë, drejtimi publikoi një udhëzues fleksibël hibrid.",
+          "tokens": [
+            "Instead",
+            "of",
+            "a",
+            "strict",
+            "onsite",
+            "mandate",
+            "leadership",
+            "published",
+            "a",
+            "flexible",
+            "hybrid",
+            "guideline"
+          ]
+        },
+        {
+          "en": "Despite a clear prompt, every language algorithm can still produce a convincing hallucination.",
+          "sq": "Pavarësisht një udhëzimi të qartë, çdo algoritëm gjuhësor mund të prodhojë ende një halucinacion bindës.",
+          "tokens": [
+            "Despite",
+            "a",
+            "clear",
+            "prompt",
+            "every",
+            "language",
+            "algorithm",
+            "can",
+            "still",
+            "produce",
+            "a",
+            "convincing",
+            "hallucination"
+          ]
+        },
+        {
+          "en": "Small agencies follow strict privacy ethics while using automation to raise weekly throughput.",
+          "sq": "Agjencitë e vogla ndjekin etikë të rreptë privatësie ndërsa përdorin automatizimin për të rritur kapacitetin javor.",
+          "tokens": [
+            "Small",
+            "agencies",
+            "follow",
+            "strict",
+            "privacy",
+            "ethics",
+            "while",
+            "using",
+            "automation",
+            "to",
+            "raise",
+            "weekly",
+            "throughput"
+          ]
+        },
+        {
+          "en": "We judged the proposition against one clear criterion: reliability under heavy workload.",
+          "sq": "E gjykuam propozimin kundrejt një kriteri të qartë: besueshmërisë nën ngarkesë të rëndë pune.",
+          "tokens": [
+            "We",
+            "judged",
+            "the",
+            "proposition",
+            "against",
+            "one",
+            "clear",
+            "criterion",
+            "reliability",
+            "under",
+            "heavy",
+            "workload"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Dallimi praktik: 'guideline' vs 'mandate' dhe 'criterion' vs 'criteria'",
+      "wrong": "Our team uses one clear criteria to check AI reliability.",
+      "right": "Our team uses one clear criterion to check AI reliability.",
+      "whySq": "'Criterion' është numri njëjës ('one criterion'), kurse 'criteria' është shumësi ('two criteria'). Gjithashtu, 'guideline' është udhëzues orientues, kurse 'mandate' është urdhër i detyrueshëm."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjalë përshkruan ritmin me të cilin punonjësit largohen dhe zëvendësohen në një kompani?",
+      "options": [
+        "oversight",
+        "morale",
+        "turnover",
+        "autonomy"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Staff turnover' = qarkullimi/largimi i punonjësve nga një kompani."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Çfarë është një 'hallucination' në kontekstin e mjeteve të inteligjencës artificiale?",
+      "options": [
+        "Një plan hibrid me dy ditë në zyrë dhe tri ditë në distancë.",
+        "Një fakt, statistikë ose citim i shpikur nga algoritmi sikur të ishte i vërtetë.",
+        "Një udhëzim njëfaqësh për mbrojtjen e privatësisë së klientëve.",
+        "Një lëshim i ndërsjellë mes drejtuesit dhe ekipit të produktit."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në IA, 'hallucination' ndodh kur algoritmi gjeneron me bindje të dhëna ose referenca që nuk ekzistojnë."
+    }
+  ],
+  "vocabItems": [
+    {
+      "id": "v-b1-u11-27",
+      "lemma": "policy",
+      "pos": "noun",
+      "ipaUs": "/ˈpɑːləsi/",
+      "ipaUk": "/ˈpɒləsi/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "politikë / rregullore zyrtare e një organizate",
+          "exampleEn": "The company updated its hybrid work policy after consulting every squad.",
+          "exampleSq": "Kompania përditësoi politikën e saj të punës hibride pasi u konsultua me çdo grup.",
+          "collocations": [
+            "company policy",
+            "workplace policy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-28",
+      "lemma": "guideline",
+      "pos": "noun",
+      "ipaUs": "/ˈɡaɪdlaɪn/",
+      "ipaUk": "/ˈɡaɪdlaɪn/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "udhëzues / parim orientues",
+          "exampleEn": "Our one-page guideline explains which documents may enter AI tools.",
+          "exampleSq": "Udhëzuesi ynë njëfaqësh shpjegon cilat dokumente lejohen në mjetet e IA-së.",
+          "collocations": [
+            "clear guideline",
+            "follow a guideline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-29",
+      "lemma": "mandate",
+      "pos": "noun",
+      "ipaUs": "/ˈmændeɪt/",
+      "ipaUk": "/ˈmændeɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "detyrim zyrtar / urdhër i detyrueshëm",
+          "exampleEn": "Many engineers objected to the sudden four-day onsite mandate.",
+          "exampleSq": "Shumë inxhinierë kundërshtuan detyrimin e papritur prej katër ditësh në zyrë.",
+          "collocations": [
+            "strict mandate",
+            "return-to-office mandate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-30",
+      "lemma": "hybrid",
+      "pos": "adjective",
+      "ipaUs": "/ˈhaɪbrɪd/",
+      "ipaUk": "/ˈhaɪbrɪd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "hibrid (që kombinon punën në zyrë dhe në distancë)",
+          "exampleEn": "A hybrid schedule combines live collaboration with quiet home focus.",
+          "exampleSq": "Një orar hibrid kombinon bashkëpunimin e drejtpërdrejtë me fokusin e qetë në shtëpi.",
+          "collocations": [
+            "hybrid work",
+            "hybrid schedule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-31",
+      "lemma": "onsite",
+      "pos": "adjective",
+      "ipaUs": "/ˈɑːnsaɪt/",
+      "ipaUk": "/ˈɒnsaɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "në zyrë / në vendin fizik të punës",
+          "exampleEn": "Two shared onsite days make mentoring new colleagues much smoother.",
+          "exampleSq": "Dy ditë të përbashkëta në zyrë e bëjnë mentorimin e kolegëve të rinj shumë më të lehtë.",
+          "collocations": [
+            "onsite collaboration",
+            "onsite attendance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-32",
+      "lemma": "offsite",
+      "pos": "adjective",
+      "ipaUs": "/ˈɔːfsaɪt/",
+      "ipaUk": "/ˈɒfsaɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "jashtë zyre / në distancë",
+          "exampleEn": "Offsite work saves two hours of daily traffic for commuters.",
+          "exampleSq": "Puna jashtë zyre kursen dy orë trafik ditor për ata që udhëtojnë.",
+          "collocations": [
+            "offsite work",
+            "offsite days"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-33",
+      "lemma": "autonomy",
+      "pos": "noun",
+      "ipaUs": "/ɔːˈtɑːnəmi/",
+      "ipaUk": "/ɔːˈtɒnəmi/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "autonomi / pavarësi në organizimin e punës",
+          "exampleEn": "Senior developers value autonomy when solving complex technical bugs.",
+          "exampleSq": "Zhvilluesit me përvojë vlerësojnë autonominë kur zgjidhin probleme teknike të ndërlikuara.",
+          "collocations": [
+            "greater autonomy",
+            "professional autonomy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-34",
+      "lemma": "oversight",
+      "pos": "noun",
+      "ipaUs": "/ˈoʊvərsaɪt/",
+      "ipaUk": "/ˈəʊvəsaɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mbikëqyrje / kontroll përgjegjës",
+          "exampleEn": "Human oversight remains essential before any automated report reaches clients.",
+          "exampleSq": "Mbikëqyrja njerëzore mbetet thelbësore para se çdo raport i automatizuar të shkojë te klientët.",
+          "collocations": [
+            "human oversight",
+            "close oversight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-35",
+      "lemma": "collaboration",
+      "pos": "noun",
+      "ipaUs": "/kəˌlæbəˈreɪʃən/",
+      "ipaUk": "/kəˌlæbəˈreɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "bashkëpunim i ngushtë ekipor",
+          "exampleEn": "Live collaboration on Tuesdays keeps designers and engineers aligned.",
+          "exampleSq": "Bashkëpunimi i drejtpërdrejtë të martave i mban dizajnerët dhe inxhinierët në një linjë.",
+          "collocations": [
+            "close collaboration",
+            "cross-team collaboration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-36",
+      "lemma": "isolation",
+      "pos": "noun",
+      "ipaUs": "/ˌaɪsəˈleɪʃən/",
+      "ipaUk": "/ˌaɪsəˈleɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "izolim / ndjesi vetmie profesionale",
+          "exampleEn": "Prolonged isolation is a common drawback of working alone every day.",
+          "exampleSq": "Izolimi i zgjatur është një disavantazh i zakonshëm i të punuarit vetëm çdo ditë.",
+          "collocations": [
+            "social isolation",
+            "avoid isolation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-37",
+      "lemma": "morale",
+      "pos": "noun",
+      "ipaUs": "/məˈræl/",
+      "ipaUk": "/məˈrɑːl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "moral / shpirt dhe motivim i ekipit",
+          "exampleEn": "Listening to staff feedback lifted team morale across all three squads.",
+          "exampleSq": "Dëgjimi i reagimeve të stafit ngriti moralin e ekipit në të tria grupet.",
+          "collocations": [
+            "team morale",
+            "boost morale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-38",
+      "lemma": "turnover",
+      "pos": "noun",
+      "ipaUs": "/ˈtɜːrnoʊvər/",
+      "ipaUk": "/ˈtɜːnəʊvə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "qarkullim i stafit (ritmi i largimeve dhe zëvendësimeve)",
+          "exampleEn": "High staff turnover is expensive because replacing trained engineers takes months.",
+          "exampleSq": "Qarkullimi i lartë i stafit kushton shumë sepse zëvendësimi i inxhinierëve të trajnuar kërkon muaj.",
+          "collocations": [
+            "staff turnover",
+            "reduce turnover"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-39",
+      "lemma": "automation",
+      "pos": "noun",
+      "ipaUs": "/ˌɔːtəˈmeɪʃən/",
+      "ipaUk": "/ˌɔːtəˈmeɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "automatizim",
+          "exampleEn": "Smart automation handles repetitive tests while developers focus on architecture.",
+          "exampleSq": "Automatizimi i zgjuar kryen testet e përsëritura ndërsa zhvilluesit fokusohen tek arkitektura.",
+          "collocations": [
+            "workflow automation",
+            "smart automation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-40",
+      "lemma": "algorithm",
+      "pos": "noun",
+      "ipaUs": "/ˈælɡərɪðəm/",
+      "ipaUk": "/ˈælɡərɪðəm/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "algoritëm",
+          "exampleEn": "Although the search algorithm is fast, it still misses nuanced context.",
+          "exampleSq": "Edhe pse algoritmi i kërkimit është i shpejtë, atij ende i shpëton konteksti i hollësishëm.",
+          "collocations": [
+            "language algorithm",
+            "ranking algorithm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-41",
+      "lemma": "prompt",
+      "pos": "noun",
+      "ipaUs": "/prɑːmpt/",
+      "ipaUk": "/prɒmpt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "udhëzim / kërkesë tekstuale për një sistem IA",
+          "exampleEn": "Writing a specific prompt produces far more accurate summaries.",
+          "exampleSq": "Shkrimi i një udhëzimi specifik prodhon përmbledhje shumë më të sakta.",
+          "collocations": [
+            "clear prompt",
+            "write a prompt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-42",
+      "lemma": "reliability",
+      "pos": "noun",
+      "ipaUs": "/rɪˌlaɪəˈbɪləti/",
+      "ipaUk": "/rɪˌlaɪəˈbɪləti/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "besueshmëri / qëndrueshmëri teknike",
+          "exampleEn": "Clients judge our software mainly on reliability during peak hours.",
+          "exampleSq": "Klientët e gjykojnë softuerin tonë kryesisht nga besueshmëria gjatë orëve të pikut.",
+          "collocations": [
+            "check reliability",
+            "high reliability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-43",
+      "lemma": "hallucination",
+      "pos": "noun",
+      "ipaUs": "/həˌluːsɪˈneɪʃən/",
+      "ipaUk": "/həˌluːsɪˈneɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "halucinacion i IA-së (të dhëna të shpikura me vetëbesim)",
+          "exampleEn": "Our editor spotted an AI hallucination before the legal brief went out.",
+          "exampleSq": "Redaktori ynë pikas një halucinacion të IA-së para se përmbledhja ligjore të dërgohej.",
+          "collocations": [
+            "AI hallucination",
+            "risk of hallucination"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-44",
+      "lemma": "privacy",
+      "pos": "noun",
+      "ipaUs": "/ˈpraɪvəsi/",
+      "ipaUk": "/ˈprɪvəsi/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "privatësi",
+          "exampleEn": "Protecting customer privacy is mandatory under European data regulations.",
+          "exampleSq": "Mbrojtja e privatësisë së klientëve është e detyrueshme sipas rregulloreve evropiane të të dhënave.",
+          "collocations": [
+            "data privacy",
+            "protect privacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-45",
+      "lemma": "ethics",
+      "pos": "noun",
+      "ipaUs": "/ˈɛθɪks/",
+      "ipaUk": "/ˈɛθɪks/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "etikë / parime morale profesionale",
+          "exampleEn": "Strong workplace ethics prevent teams from sharing private client files.",
+          "exampleSq": "Etika e fortë në punë i pengon ekipet të ndajnë skedarë privatë të klientëve.",
+          "collocations": [
+            "AI ethics",
+            "professional ethics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-46",
+      "lemma": "throughput",
+      "pos": "noun",
+      "ipaUs": "/ˈθruːpʊt/",
+      "ipaUk": "/ˈθruːpʊt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kapacitet realizimi / volum pune i kryer në njësi kohe",
+          "exampleEn": "Sprint throughput climbed twenty percent once repetitive checks were automated.",
+          "exampleSq": "Kapaciteti i realizimit në sprint u rrit njëzet për qind sapo kontrollet e përsëritura u automatizuan.",
+          "collocations": [
+            "weekly throughput",
+            "sprint throughput"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-47",
+      "lemma": "output",
+      "pos": "noun",
+      "ipaUs": "/ˈaʊtpʊt/",
+      "ipaUk": "/ˈaʊtpʊt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "prodhim / rezultat i gjeneruar",
+          "exampleEn": "Unverified AI output should never be emailed directly to a partner.",
+          "exampleSq": "Rezultati i paverifikuar i IA-së nuk duhet dërguar kurrë drejtpërdrejt me email te një partner.",
+          "collocations": [
+            "unverified output",
+            "daily output"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-48",
+      "lemma": "criterion",
+      "pos": "noun",
+      "ipaUs": "/kraɪˈtɪriən/",
+      "ipaUk": "/kraɪˈtɪəriən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kriter (njëjës; shumësi: criteria)",
+          "exampleEn": "Reliability is the main criterion we use before adopting new software.",
+          "exampleSq": "Besueshmëria është kriteri kryesor që përdorim para se të marrim softuer të ri.",
+          "collocations": [
+            "clear criterion",
+            "main criterion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-49",
+      "lemma": "proposition",
+      "pos": "noun",
+      "ipaUs": "/ˌprɑːpəˈzɪʃən/",
+      "ipaUk": "/ˌprɒpəˈzɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "propozim i strukturuar / ofertë ideje",
+          "exampleEn": "Drita reviewed Ilir's hybrid proposition before sending it to the board.",
+          "exampleSq": "Drita shqyrtoi propozimin hibrid të Ilirit para se ta dërgonte te bordi.",
+          "collocations": [
+            "practical proposition",
+            "review a proposition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-50",
+      "lemma": "concession",
+      "pos": "noun",
+      "ipaUs": "/kənˈsɛʃən/",
+      "ipaUk": "/kənˈsɛʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "lëshim (hap drejt palës tjetër në një negociatë)",
+          "exampleEn": "Offering three onsite days for newcomers was a fair concession.",
+          "exampleSq": "Ofrimi i tri ditëve në zyrë për të ardhurit e rinj ishte një lëshim i drejtë.",
+          "collocations": [
+            "make a concession",
+            "mutual concession"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-51",
+      "lemma": "mutual",
+      "pos": "adjective",
+      "ipaUs": "/ˈmjuːtʃuəl/",
+      "ipaUk": "/ˈmjuːtʃuəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i ndërsjellë / i përbashkët mes dy palëve",
+          "exampleEn": "Transparent policies build lasting mutual trust between leads and staff.",
+          "exampleSq": "Politikat transparente ndërtojnë besim të qëndrueshëm të ndërsjellë mes drejtuesve dhe stafit.",
+          "collocations": [
+            "mutual trust",
+            "mutual benefit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u11-52",
+      "lemma": "balanced",
+      "pos": "adjective",
+      "ipaUs": "/ˈbælənst/",
+      "ipaUk": "/ˈbælənst/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i balancuar / i drejtpeshuar",
+          "exampleEn": "A balanced report examines both automation benefits and privacy risks.",
+          "exampleSq": "Një raport i balancuar shqyrton si përfitimet e automatizimit ashtu edhe rreziqet e privatësisë.",
+          "collocations": [
+            "balanced approach",
+            "balanced guideline"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë përshkruan një rregull të detyrueshëm të vendosur nga drejtimi (më i ngurtë se një 'guideline')?",
+      "options": [
+        "guideline",
+        "mandate",
+        "proposition",
+        "ethics"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Mandate' është detyrim/urdhër i ngurtë, ndërsa 'guideline' është udhëzues orientues."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso emrin B1 që do të thotë 'pavarësi në organizimin e punës':",
+      "sentenceWithBlank": "Backend engineers value quiet ___ when solving complex technical issues.",
+      "accepted": [
+        "autonomy"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Autonomy' = autonomi, pavarësi profesionale për punë të thelluar."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh shpjegimin e saktë në shqip:",
+      "audioTextEn": "Every language algorithm carries a risk of hallucination, so teams verify reliability first.",
+      "options": [
+        "Çdo algoritëm gjuhësor mbart rrezik halucinacioni, prandaj ekipet verifikojnë besueshmërinë më parë.",
+        "Algoritmet gjuhësore zëvendësojnë plotësisht rishikimin njerëzor në ekipet e vogla.",
+        "Ekipet ndalojnë çdo automatizim sepse udhëzimet tekstuale zgjasin shumë.",
+        "Besueshmëria e softuerit matet vetëm nga numri i ditëve të punës në zyrë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Risk of hallucination' = rrezik halucinacioni; 'verify reliability' = verifikojnë besueshmërinë."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën B1 ('qarkullimi/largimi i stafit') në këtë fjali:",
+      "sentenceWithBlank": "High staff ___ is costly because training new engineers takes several months.",
+      "accepted": [
+        "turnover"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Staff turnover' = qarkullimi/largimi i punonjësve."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht duke përdorur 'hybrid', 'onsite' dhe 'offsite': Një orar hibrid kombinon ditët në zyrë me punën jashtë zyre.",
+      "acceptedEn": [
+        "A hybrid schedule combines onsite days with offsite work.",
+        "A hybrid schedule combines onsite days and offsite work."
+      ],
+      "hintSq": "Përdor 'A hybrid schedule combines...' + 'onsite days' + 'offsite work'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Kujdes '-s' e vetës së tretë njëjës te 'combines' dhe nyja 'A' para 'hybrid schedule'."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë plotëson saktë: 'Thoughtful human ___ prevents unverified AI errors from reaching clients.' (mbikëqyrje)?",
+      "options": [
+        "oversight",
+        "isolation",
+        "morale",
+        "collaboration"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Human oversight' = mbikëqyrje njerëzore mbi cilësinë."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Automatizimi i zgjuar rriti kapacitetin tonë javor të realizimit.\"",
+      "tokens": [
+        "weekly",
+        "Smart",
+        "boosted",
+        "automation",
+        "our",
+        "throughput",
+        "despite",
+        "of",
+        "isolation"
+      ],
+      "acceptedEn": [
+        "Smart automation boosted our weekly throughput."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Smart automation' (automatizimi i zgjuar) + 'boosted our weekly throughput' (rriti kapacitetin tonë javor)."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën B1 ('privatësi') në këtë fjali për kontratat e klientëve:",
+      "sentenceWithBlank": "Pasting confidential files into public chat tools threatens client ___.",
+      "accepted": [
+        "privacy"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Client privacy' / 'data privacy' = privatësia e klientit / e të dhënave."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht duke përdorur 'prompt' dhe 'output': Një udhëzim i qartë përmirëson rezultatin e algoritmit.",
+      "acceptedEn": [
+        "A clear prompt improves the algorithm's output.",
+        "A clear prompt improves the output of the algorithm.",
+        "A clear prompt improves algorithm output."
+      ],
+      "hintSq": "Përdor 'A clear prompt improves...' dhe 'output'.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'A clear prompt' (udhëzim i qartë) + 'improves' + 'output' (rezultat i gjeneruar)."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë do të thotë 'lëshim i bërë ndaj palës tjetër për të arritur marrëveshje'?",
+      "options": [
+        "prompt",
+        "throughput",
+        "concession",
+        "hallucination"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Make a concession' = bëj një lëshim diplomatik në një negociatë."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht duke përdorur 'isolation' dhe 'morale': Izolimi i zgjatur mund të ulë moralin e ekipit.",
+      "acceptedEn": [
+        "Prolonged isolation can lower team morale.",
+        "Long isolation can lower team morale.",
+        "Prolonged isolation can hurt team morale."
+      ],
+      "hintSq": "Përdor 'Prolonged isolation can lower / hurt team morale.'",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ],
+      "explanationSq": "'Isolation' dhe 'morale' janë emra të panumërueshëm në përgjithësi, prandaj përdoren pa 'the' në fillim të fjalisë."
+    },
+    {
+      "id": "b1-u11-work-debate-l01b-vocab-2-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht duke përdorur 'balanced', 'policy' dhe 'mutual': Një politikë e balancuar ndërton besim të ndërsjellë.",
+      "acceptedEn": [
+        "A balanced policy builds mutual trust.",
+        "A balanced work policy builds mutual trust."
+      ],
+      "hintSq": "Përdor 'A balanced policy builds mutual trust.'",
+      "errorTags": [
+        "ALB_ADJ_POSITION",
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Mbiemrat 'balanced' dhe 'mutual' vendosen para emrave; folja 'builds' merr '-s'."
+    }
+  ]
+}

@@ -1,117 +1,201 @@
 {
   "id": "b1-u11-l02-grammar",
   "unitId": "b1-u11-work-debate",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
-  "titleSq": "Although / Whereas vs Despite / In spite of",
-  "estMinutes": 5,
-  "xp": 15,
+  "titleSq": "Although / Even though / Whereas vs Despite / In spite of",
+  "estMinutes": 7,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
-      "titleSq": "Although + fjali (pa 'but'!) vs. Despite + emër/-ing (pa 'of'!)",
-      "en": "Although / Whereas + S + V • Despite / In spite of + emër / verb-ing",
-      "noteSq": "Dy gabime të ndaluara në anglisht: 'Although... BUT' (hiqe 'but'!) dhe 'Despite OF' ('despite' nuk merr 'of')."
+      "titleSq": "Although + fjali e plotë (KURRË 'but'!) vs Despite + emër/-ing (KURRË 'of'!)",
+      "en": "Although / Even though + S + V, S + V  •  Despite / In spite of + emër / verb-ing, S + V  •  Clause A, whereas Clause B",
+      "noteSq": "Dy kurthet më të shpeshta të shqipfolësve në nivelin B1: 1) 'Although it rained, BUT we went' (hiqe 'but' — një lidhëz mjafton!); 2) 'Despite OF the rain' ('despite' nuk merr kurrë 'of'; vetëm 'in spite OF' merr 'of')."
     },
     {
       "kind": "table",
-      "titleSq": "Lidhëzat dhe parafjalët e kontrastit",
+      "titleSq": "Lidhëzat dhe parafjalët kryesore të kontrastit",
       "headers": [
-        "Fjala",
+        "Struktura",
         "Çfarë vjen pas saj?",
-        "Shembull",
-        "Gabim tipik"
+        "Shembull i saktë B1",
+        "Gabim që duhet shmangur"
       ],
       "rows": [
         [
           "Although / Even though",
-          "fjali e plotë (pa 'but'!)",
-          "Although he was tired, he stayed.",
-          "Although he was tired, but..."
-        ],
-        [
-          "Whereas",
-          "krahason dy fjali",
-          "Summer is dry, whereas autumn is rainy.",
-          "Përzierja me 'despite'"
+          "fjali e plotë (kryefjalë + folje)",
+          "Although the deadline was tight, we delivered on time.",
+          "Although the deadline was tight, BUT we delivered."
         ],
         [
           "Despite",
-          "emër / -ing (kurrë 'of'!)",
-          "Despite the traffic, we arrived on time.",
-          "Despite of the traffic"
+          "emër ose folje me -ing (KURRË 'of'!)",
+          "Despite the tight deadline, we delivered on time.",
+          "Despite OF the tight deadline..."
         ],
         [
           "In spite of",
-          "emër / -ing / the fact that",
-          "In spite of feeling ill, she presented.",
-          "In spite the fact"
+          "emër ose folje me -ing (me 'of'!)",
+          "In spite of feeling tired, she finished the report.",
+          "In spite feeling tired..."
+        ],
+        [
+          "Whereas",
+          "krahason dy fakte të kundërta (S + V)",
+          "Engineers prefer quiet autonomy, whereas designers need live chats.",
+          "Whereas the quiet autonomy..."
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Kontrastet B1 në fjali të vërteta pune",
       "items": [
         {
-          "en": "Although the deadline was tight, the team delivered clean work.",
-          "sq": "Megjithëse afati ishte i ngushtë, ekipi dorëzoi punë të pastër.",
+          "en": "Although the mandate looked strict, both squads reached a fair compromise.",
+          "sq": "Megjithëse detyrimi dukej i rreptë, të dyja grupet arritën një kompromis të drejtë.",
           "tokens": [
             "Although",
             "the",
-            "deadline",
-            "was",
-            "tight",
-            "the",
-            "team",
-            "delivered",
-            "clean",
-            "work"
+            "mandate",
+            "looked",
+            "strict",
+            "both",
+            "squads",
+            "reached",
+            "a",
+            "fair",
+            "compromise"
           ]
         },
         {
-          "en": "Despite the heavy rain, they arrived ten minutes early.",
-          "sq": "Pavarësisht shiut të dendur, ata mbërritën dhjetë minuta më herët.",
+          "en": "Even though she disagreed with the first draft, she stayed constructive.",
+          "sq": "Edhe pse nuk ishte dakord me draftin e parë, ajo mbeti konstruktive.",
+          "tokens": [
+            "Even",
+            "though",
+            "she",
+            "disagreed",
+            "with",
+            "the",
+            "first",
+            "draft",
+            "she",
+            "stayed",
+            "constructive"
+          ]
+        },
+        {
+          "en": "Despite the budget shortfall, our team protected weekly productivity.",
+          "sq": "Pavarësisht mangësisë buxhetore, ekipi ynë ruajti produktivitetin javor.",
           "tokens": [
             "Despite",
             "the",
-            "heavy",
-            "rain",
-            "they",
-            "arrived",
-            "ten",
-            "minutes",
-            "early"
+            "budget",
+            "shortfall",
+            "our",
+            "team",
+            "protected",
+            "weekly",
+            "productivity"
+          ]
+        },
+        {
+          "en": "In spite of working offsite, Ilir keeps close collaboration with everyone.",
+          "sq": "Pavarësisht se punon jashtë zyre, Iliri ruan bashkëpunim të ngushtë me të gjithë.",
+          "tokens": [
+            "In",
+            "spite",
+            "of",
+            "working",
+            "offsite",
+            "Ilir",
+            "keeps",
+            "close",
+            "collaboration",
+            "with",
+            "everyone"
+          ]
+        },
+        {
+          "en": "Remote days save commute hours, whereas office days speed up mentoring.",
+          "sq": "Ditët në distancë kursejnë orët e udhëtimit, ndërsa ditët në zyrë shpejtojnë mentorimin.",
+          "tokens": [
+            "Remote",
+            "days",
+            "save",
+            "commute",
+            "hours",
+            "whereas",
+            "office",
+            "days",
+            "speed",
+            "up",
+            "mentoring"
           ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "Although he worked hard, but he failed. / Despite of the rain...",
-      "right": "Although he worked hard, he failed. / Despite the rain...",
-      "whySq": "Mos përdor kurrë 'but' në fjali me 'although', dhe mos shto kurrë 'of' pas 'despite'."
+      "titleSq": "Dy gabime të kuqe për shqipfolësit",
+      "wrong": "Although he worked late, but he missed the train. / Despite of the traffic, we arrived early.",
+      "right": "Although he worked late, he missed the train. / Despite the traffic, we arrived early.",
+      "whySq": "Shqipja thotë 'Megjithëse punoi vonë, POR...' dhe 'Pavarësisht NGA trafiku'. Në anglisht mos përdor kurrë 'but' pas 'although / even though', dhe mos vendos kurrë 'of' pas 'despite'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjali përdor saktë 'although' pa kurthin e shqipes?",
+      "options": [
+        "Although the team was small, but they launched two tools.",
+        "Although the small team, they launched two tools.",
+        "Although the team was small, they launched two tools.",
+        "Despite the team was small, they launched two tools."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Although' ndiqet nga fjali e plotë ('the team was small') dhe nuk merr kurrë 'but' pas presjes."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si shndërrohet saktë 'Although she felt exhausted, she led the debate' me 'Despite'?",
+      "options": [
+        "Despite of feeling exhausted, she led the debate.",
+        "Despite feeling exhausted, she led the debate.",
+        "Despite she felt exhausted, she led the debate.",
+        "Despite feeling exhausted, but she led the debate."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Kur kryefjala është e njëjtë, 'Although + S + V' shndërrohet elegantisht në 'Despite + verb-ing' ('Despite feeling exhausted')."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-contrast-linkers",
     "slug": "b1-contrast-linkers",
-    "titleSq": "Lidhëzat e kontrastit: Although (+ fjali) vs Despite (+ emër/-ing)",
-    "explanationSq": "1) Pas 'although / even though / though' vjen FJALI E PLOTË (kryefjalë + folje): 'Although it rained, we walked' (KURRË 'although... but'!). 2) Pas 'despite / in spite of' vjen EMËR ose FOLJE ME -ING: 'Despite the rain, we walked' ose 'Despite feeling tired, he finished'. (Kurrë 'despite OF'!). 3) 'Whereas' krahason dy gjëra: 'Summer is hot, whereas winter is mild'.",
-    "albanianContrastSq": "Shqipja thotë 'Megjithëse ra shi, POR ne dolëm' (me 'por' në mes!) dhe 'pavarësisht NGA shiu'. Prandaj shqipfolësit bëjnë dy gabime tipike: 1) 'Although it rained, BUT we went out' (hiqe 'but' — një lidhëz mjafton!); 2) 'Despite OF the rain' (hiqe 'of' pas 'despite': vetëm 'despite' ose 'in spite of').",
+    "titleSq": "Lidhëzat e kontrastit: Although / Even though / Whereas vs Despite / In spite of",
+    "explanationSq": "1) Pas 'although / even though / though' vjen gjithmonë FJALI E PLOTË (kryefjalë + folje): 'Although it rained, we walked' (KURRË 'although... but'!). 'Even though' shpreh kontrast më të fortë. 2) Pas 'despite / in spite of' vjen EMËR, FRAZË EMËRORE ose FOLJE ME -ING: 'Despite the delay, we finished' ose 'In spite of feeling tired, she presented' (KURRË 'despite OF'!). 3) 'Whereas' krahason dy fakte të kundërta brenda së njëjtës fjali: 'Remote work saves time, whereas office work supports mentoring'.",
+    "albanianContrastSq": "Shqipja thotë 'Megjithëse ra shi, POR ne dolëm' (me 'por' në mes!) dhe 'pavarësisht NGA vonesa' (me parafjalën 'nga'). Prandaj shqipfolësit bëjnë dy gabime klasike: 1) shtojnë 'but' pas 'although' ('Although it rained, BUT...' — GABIM, hiqe 'but'!); 2) shtojnë 'of' pas 'despite' ('Despite OF the delay' — GABIM, thuaj vetëm 'despite' ose 'in spite of').",
     "commonErrors": [
       {
-        "wrong": "Although he was tired, but he stayed to help.",
-        "right": "Although he was tired, he stayed to help.",
-        "noteSq": "Kur përdor 'although', mos shto kurrë 'but' në pjesën e dytë!",
+        "wrong": "Although he was tired, but he stayed to mediate the discussion.",
+        "right": "Although he was tired, he stayed to mediate the discussion.",
+        "noteSq": "Kur fjalia nis me 'although' ose 'even though', mos shto kurrë 'but' në klauzolën e dytë!",
         "errorTag": "ALB_WORD_ORDER"
       },
       {
-        "wrong": "Despite of the traffic, we arrived on time.",
-        "right": "Despite the traffic, we arrived on time.",
+        "wrong": "Despite of the tight schedule, both teams met the deadline.",
+        "right": "Despite the tight schedule, both teams met the deadline.",
         "noteSq": "'Despite' nuk merr kurrë 'of' ('in spite of' po, 'despite' jo).",
         "errorTag": "ALB_PREPOSITION"
+      },
+      {
+        "wrong": "Despite the policy was strict, everyone adapted quickly.",
+        "right": "Although the policy was strict, everyone adapted quickly.",
+        "noteSq": "Pas 'despite' nuk vjen drejtpërdrejt kryefjalë + folje — përdor 'although' ose 'despite the fact that'.",
+        "errorTag": "ALB_WORD_ORDER"
       }
     ],
     "cefr": "B1"
@@ -120,139 +204,212 @@
     {
       "id": "b1-u11-l2-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë gramatikisht:",
       "options": [
-        "Although the rent was high, but they took the flat.",
-        "Despite the high rent, they took the flat.",
-        "Despite of the high rent, they took the flat.",
-        "If only I had listened earlier!"
+        "Although the office rent was steep, but they signed the new lease anyway.",
+        "Despite the high office rent, they signed the new lease.",
+        "Despite of the high office rent, they signed the lease.",
+        "Although the high rent, they signed it."
       ],
       "correctIndex": 1,
       "errorTags": [
         "ALB_PREPOSITION",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Despite + emër' (pa 'of' dhe pa 'but')."
+      "explanationSq": "'Despite + frazë emërore' ('the high office rent') nuk merr 'of' dhe nuk merr 'but'."
     },
     {
       "id": "b1-u11-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso lidhëzën para një fjalie të plotë (kryefjalë + folje):",
+      "promptSq": "Plotëso lidhëzën e duhur para kësaj fjalie të plotë (kryefjalë + folje):",
       "sentenceWithBlank": "___ the task was challenging, everyone finished on time.",
       "accepted": [
         "Although",
         "Even though",
         "Though"
       ],
-      "options": [
-        "Although",
-        "Despite",
-        "In spite of",
-        "Whereas"
-      ],
       "errorTags": [],
-      "explanationSq": "Para kryefjalës + foljes në fillim përdoret 'Although / Even though'."
+      "explanationSq": "Para kryefjalës + foljes ('the task was challenging') përdoret 'Although', 'Even though' ose 'Though' — jo 'Despite'."
     },
     {
       "id": "b1-u11-l2-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Pavarësisht lodhjes, ajo vazhdoi.",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Pavarësisht lodhjes, ajo vazhdoi të drejtonte diskutimin.\"",
       "tokens": [
+        "leading",
         "Despite",
-        "feeling",
         "tired",
-        "she",
         "kept",
-        "going",
-        "to",
-        "is",
-        "are"
+        "feeling",
+        "she",
+        "the",
+        "discussion",
+        "of",
+        "but",
+        "although"
       ],
       "acceptedEn": [
-        "Despite feeling tired, she kept going."
+        "Despite feeling tired, she kept leading the discussion."
       ],
       "errorTags": [
+        "ALB_PREPOSITION",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Despite + -ing' ('feeling tired')."
+      "explanationSq": "'Despite + verb-ing' ('Despite feeling tired') pa 'of' dhe pa 'but'."
     },
     {
       "id": "b1-u11-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë për të krahasuar dy preferenca me 'whereas':",
       "tokens": [
-        "I",
-        "prefer",
-        "tea",
-        "whereas",
+        "office",
+        "quiet",
+        "prefers",
         "she",
-        "drinks",
-        "coffee"
+        "autonomy",
+        "whereas",
+        "he",
+        "enjoys",
+        "debates"
       ],
       "acceptedEn": [
-        "I prefer tea, whereas she drinks coffee."
+        "She prefers quiet autonomy, whereas he enjoys office debates."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Whereas' krahason dy preferenca të kundërta."
+      "explanationSq": "'Whereas' lidh dy fjali të plota që krahasojnë preferenca të kundërta."
     },
     {
       "id": "b1-u11-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Edhe pse ishte ftohtë, dolëm jashtë.",
+      "promptSq": "Përkthe (kujdes: pa 'but'!): Edhe pse afati ishte i ngushtë, ekipi dorëzoi punë të pastër.",
       "acceptedEn": [
-        "Although it was cold, we went out.",
-        "Even though it was cold, we went out.",
-        "Although it was cold, we went outside."
+        "Although the deadline was tight, the team delivered clean work.",
+        "Even though the deadline was tight, the team delivered clean work.",
+        "Though the deadline was tight, the team delivered clean work."
       ],
-      "hintSq": "Kujdes: pa 'but' pas presjes!",
+      "hintSq": "Nis me 'Although' ose 'Even though' — mos shto kurrë 'but' pas presjes!",
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Mos përdor 'but' kur fillon me 'although'."
+      "explanationSq": "Edhe pse shqipja shpesh shton 'por', anglishtja përdor vetëm presje: 'Although the deadline was tight, the team delivered clean work.'"
     },
     {
       "id": "b1-u11-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali zbaton pa asnjë gabim rregullin e 'despite' dhe 'in spite of'?",
       "options": [
-        "Despite of the traffic, we arrived on time.",
-        "Despite the traffic was heavy, we arrived on time.",
-        "Despite the traffic, we arrived on time.",
-        "In spite the traffic, we arrived on time."
+        "Despite of the Tirana traffic, everyone arrived on time for the review.",
+        "Despite the traffic was heavy, we arrived early.",
+        "Despite the heavy traffic, everyone arrived on time.",
+        "In spite the heavy traffic, we arrived on time."
       ],
       "correctIndex": 2,
-      "explanationSq": "'Despite' nuk merr kurrë 'of' ('in spite of' po, 'despite' jo). Forma e saktë: \"Despite the traffic, we arrived on time.\".",
       "errorTags": [
         "ALB_PREPOSITION"
-      ]
+      ],
+      "explanationSq": "'Despite' nuk merr 'of' dhe nuk ndiqet direkt nga S+V; 'in spite of' kërkon gjithmonë 'of'."
     },
     {
       "id": "b1-u11-l02-grammar-ex07",
       "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Pavarësisht shiut të dendur, ata mbërritën dhjetë minuta më herët.\"",
+      "promptSq": "Ndërto fjalinë në anglisht me 'In spite of': \"Pavarësisht kundërshtimit fillestar, plani kaloi.\"",
       "tokens": [
-        "Despite",
+        "spite",
+        "passed",
         "the",
-        "heavy",
-        "rain",
-        "they",
-        "arrived",
-        "ten",
-        "minutes",
-        "early",
-        "to",
-        "is",
-        "are"
+        "In",
+        "initial",
+        "of",
+        "objection",
+        "the",
+        "plan",
+        "despite",
+        "but",
+        "whereas"
       ],
       "acceptedEn": [
-        "Despite the heavy rain, they arrived ten minutes early."
+        "In spite of the initial objection, the plan passed."
       ],
-      "explanationSq": "Fjalia e saktë është: \"Despite the heavy rain, they arrived ten minutes early.\".",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'In spite of + frazë emërore' ('In spite of the initial objection') — gjithmonë tri fjalë me 'of'."
+    },
+    {
+      "id": "b1-u11-l02-grammar-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me NJË fjalë para emrit 'the minor shortfall' (pa 'of'!):",
+      "sentenceWithBlank": "___ the minor shortfall, both squads met their quarterly targets.",
+      "accepted": [
+        "Despite"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Kur hapësira kërkon një fjalë të vetme para emrit, forma e saktë është 'Despite'."
+    },
+    {
+      "id": "b1-u11-l02-grammar-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'Despite' (+ emër ose -ing): Although the commute was long, she accepted the offer.",
+      "acceptedEn": [
+        "Despite the long commute, she accepted the offer.",
+        "Despite having a long commute, she accepted the offer.",
+        "Despite the commute being long, she accepted the offer."
+      ],
+      "hintSq": "Ktheje klauzolën 'the commute was long' në frazë emërore: 'Despite the long commute, ...'",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Shndërrimi B1: 'Although the commute was long' → 'Despite the long commute' (emër, pa 'of')."
+    },
+    {
+      "id": "b1-u11-l02-grammar-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso lidhëzën që krahason drejtpërdrejt dy fakte të kundërta ('ndërsa / kurse'):",
+      "sentenceWithBlank": "Remote days boost quiet focus, ___ office days make quick mentoring easier.",
+      "accepted": [
+        "whereas",
+        "while"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Whereas' krahason drejtpërdrejt dy realitete ose preferenca të kundërta brenda një fjalie."
+    },
+    {
+      "id": "b1-u11-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'Although' ose 'Even though' (+ fjali e plotë): Despite the high cost, they tested the new tool.",
+      "acceptedEn": [
+        "Although the cost was high, they tested the new tool.",
+        "Even though the cost was high, they tested the new tool.",
+        "Although it cost a lot, they tested the new tool.",
+        "Even though it was expensive, they tested the new tool.",
+        "Although it was expensive, they tested the new tool."
+      ],
+      "hintSq": "Ktheje 'the high cost' në fjali të plotë: 'Although the cost was high, ...'",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Pas 'Although / Even though' duhet kryefjalë + folje ('the cost was high'), pa 'but' pas presjes."
+    },
+    {
+      "id": "b1-u11-l02-grammar-ex12",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh shpjegimin e saktë në shqip:",
+      "audioTextEn": "Even though the two leads disagreed at first, they reached a balanced consensus before noon.",
+      "options": [
+        "Të dy drejtuesit ranë dakord menjëherë pa pasur asnjë debat.",
+        "Mbledhja u shty pas mesditës sepse askush nuk pranoi kompromis.",
+        "Edhe pse të dy drejtuesit patën mospajtim në fillim, arritën konsensus të balancuar para mesditës.",
+        "Pavarësisht konsensusit fillestar, të dy drejtuesit u grindën para mesditës."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Even though' thekson kontrastin e fortë mes mosmarrëveshjes fillestare dhe konsensusit të arritur para mesditës."
     }
   ]
 }

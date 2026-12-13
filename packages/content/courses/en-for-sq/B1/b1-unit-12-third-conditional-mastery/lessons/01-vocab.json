@@ -3,25 +3,193 @@
   "unitId": "b1-u12-third-conditional-mastery",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Reflektimi, arritjet dhe vetëbesimi B1",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Reflektimi, arritjet dhe mësimet e së shkuarës",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Fjalori B1 i reflektimit, pjekurisë dhe arritjeve",
+      "en": "in hindsight  •  a major turning point  •  feel remorse  •  key takeaway  •  self-assured & articulate",
+      "noteSq": "Në fund të nivelit B1 nuk mjafton të thuash vetëm 'good result' ose 'big mistake'. Përdor emra e mbiemra të saktë: 'outcome' (rezultat), 'accomplishment' / 'triumph' (arritje/triumf), 'blunder' / 'miscalculation' / 'shortcoming' (gafë/keqllogaritje/dobësi), 'resilience' (qëndrueshmëri) dhe 'articulate' (i qartë në të shprehur)."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Katër fushat kryesore të fjalorit reflektues (Pjesa 1)",
+      "headers": [
+        "Kategoria",
+        "Fjalët kyçe B1",
+        "Shembull në kontekst"
+      ],
+      "rows": [
+        [
+          "Reflektim & gjykim",
+          "hindsight, retrospective, contemplation, insight, wisdom, remorse",
+          "In hindsight, that project retrospective gave us priceless insight."
+        ],
+        [
+          "Rritje & karakter",
+          "maturity, resilience, growth, turning point, self-assured, articulate",
+          "Moving abroad became a turning point for her maturity and resilience."
+        ],
+        [
+          "Arritje & sukses",
+          "outcome, accomplishment, attainment, triumph, fulfilled, thankful",
+          "Finishing the B1 course felt like a genuine accomplishment."
+        ],
+        [
+          "Gabime & gatishmëri",
+          "blunder, miscalculation, shortcoming, lesson, takeaway, motivated, prepared, seasoned",
+          "A seasoned mentor helped us turn a costly blunder into a lasting lesson."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin dhe kontekstin B1",
+      "items": [
+        {
+          "en": "In hindsight, skipping the final rehearsal was an avoidable blunder.",
+          "sq": "Duke parë prapa në kohë, anashkalimi i provës së fundit ishte një gafë e shmangshme.",
+          "tokens": [
+            "In",
+            "hindsight",
+            "skipping",
+            "the",
+            "final",
+            "rehearsal",
+            "was",
+            "an",
+            "avoidable",
+            "blunder"
+          ]
+        },
+        {
+          "en": "Her calm resilience during the crisis impressed even the most seasoned directors.",
+          "sq": "Qëndrueshmëria e saj e qetë gjatë krizës u bëri përshtypje edhe drejtorëve më me përvojë.",
+          "tokens": [
+            "Her",
+            "calm",
+            "resilience",
+            "during",
+            "the",
+            "crisis",
+            "impressed",
+            "even",
+            "the",
+            "most",
+            "seasoned",
+            "directors"
+          ]
+        },
+        {
+          "en": "Passing the international interview marked a decisive turning point in his career.",
+          "sq": "Kalimi i intervistës ndërkombëtare shënoi një pikë kthese vendimtare në karrierën e tij.",
+          "tokens": [
+            "Passing",
+            "the",
+            "international",
+            "interview",
+            "marked",
+            "a",
+            "decisive",
+            "turning",
+            "point",
+            "in",
+            "his",
+            "career"
+          ]
+        },
+        {
+          "en": "After months of daily practice, she sounds articulate and self-assured in English meetings.",
+          "sq": "Pas muajsh praktike të përditshme, ajo tingëllon e qartë në shprehje dhe e sigurt në vetvete në takimet në anglisht.",
+          "tokens": [
+            "After",
+            "months",
+            "of",
+            "daily",
+            "practice",
+            "she",
+            "sounds",
+            "articulate",
+            "and",
+            "self-assured",
+            "in",
+            "English",
+            "meetings"
+          ]
+        },
+        {
+          "en": "Our main takeaway from the retrospective is to check every budget miscalculation early.",
+          "sq": "Mësimi ynë kryesor nga retrospektiva është të kontrollojmë herët çdo keqllogaritje buxheti.",
+          "tokens": [
+            "Our",
+            "main",
+            "takeaway",
+            "from",
+            "the",
+            "retrospective",
+            "is",
+            "to",
+            "check",
+            "every",
+            "budget",
+            "miscalculation",
+            "early"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes në kuptim dhe përdorim parafjalësh",
+      "wrong": "I am thankful to the great outcome. / That mistake was a big takeaway of regret.",
+      "right": "I am thankful for the great outcome. / That blunder left him with deep remorse.",
+      "whySq": "Përdoret 'thankful FOR something' (mirënjohës për diçka) dhe 'thankful TO someone' (ndaj dikujt). Gjithashtu 'takeaway' = mësim kryesor që nxjerr nga një përvojë (jo vetëm ushqim me vete!), ndërsa 'remorse' = brejtje e thellë ndërgjegjeje."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjalë përshkruan aftësinë për t'u ngritur sërish dhe për t'u rimëkëmbur pas pengesave?",
+      "options": [
+        "miscalculation",
+        "resilience",
+        "shortcoming",
+        "remorse"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Resilience' = qëndrueshmëri dhe aftësi për t'u rimëkëmbur pas vështirësive."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Kur një koleg flet qartë, saktë dhe me rrjedhshmëri në prezantime, ai është:",
+      "options": [
+        "blunder",
+        "retrospective",
+        "articulate",
+        "contemplation"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Articulate' (mbiemër) do të thotë i qartë, i rrjedhshëm dhe bindës në të shprehur."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-regret",
-      "lemma": "regret",
-      "pos": "verb",
-      "ipaUs": "/rɪˈɡrɛt/",
-      "ipaUk": "/rɪˈɡrɛt/",
+      "lemma": "remorse",
+      "pos": "noun",
+      "ipaUs": "/rɪˈmɔːrs/",
+      "ipaUk": "/rɪˈmɔːs/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "pendohem / më vjen keq (për diçka të bërë)",
-          "exampleEn": "You will never regret investing time in learning languages.",
-          "exampleSq": "Kurrë nuk do të pendohesh që investove kohë në mësimin e gjuhëve.",
+          "meaningSq": "brejtje e thellë ndërgjegjeje / pendim i fortë",
+          "exampleEn": "He felt genuine remorse after speaking harshly to his teammate.",
+          "exampleSq": "Ai ndjeu brejtje të sinqertë ndërgjegjeje pasi i foli ashpër kolegut të tij.",
           "collocations": [
-            "regret doing",
-            "deeply regret"
+            "feel deep remorse",
+            "without remorse"
           ]
         }
       ]
@@ -35,9 +203,9 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "rezultat / përfundim i një ngjarjeje",
-          "exampleEn": "If we had prepared sooner, the outcome would have been better.",
-          "exampleSq": "Po të ishim përgatitur më herët, rezultati do të kishte qenë më i mirë.",
+          "meaningSq": "rezultat / përfundim i një procesi ose ngjarjeje",
+          "exampleEn": "If we had tested the prototype sooner, the outcome would have been far better.",
+          "exampleSq": "Po ta kishim testuar prototipin më herët, rezultati do të kishte qenë shumë më i mirë.",
           "collocations": [
             "positive outcome",
             "final outcome"
@@ -47,76 +215,456 @@
     },
     {
       "id": "v-b1-grateful",
-      "lemma": "grateful",
+      "lemma": "thankful",
       "pos": "adjective",
-      "ipaUs": "/ˈɡreɪtfəl/",
-      "ipaUk": "/ˈɡreɪtfəl/",
+      "ipaUs": "/ˈθæŋkfəl/",
+      "ipaUk": "/ˈθæŋkfəl/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "mirënjohës",
-          "exampleEn": "I'm truly grateful for everyone who supported me this year.",
-          "exampleSq": "Jam vërtet mirënjohës për këdo që më mbështeti këtë vit.",
+          "meaningSq": "mirënjohës / falënderues",
+          "exampleEn": "She is deeply thankful for the honest feedback her mentor gave her.",
+          "exampleSq": "Ajo është thellësisht mirënjohëse për reagimin e sinqertë që i dha mentori i saj.",
           "collocations": [
-            "grateful for",
-            "deeply grateful"
+            "thankful for",
+            "deeply thankful"
           ]
         }
       ]
     },
     {
       "id": "v-b1-milestone",
-      "lemma": "milestone",
-      "pos": "noun",
-      "ipaUs": "/ˈmaɪlstoʊn/",
-      "ipaUk": "/ˈmaɪlstəʊn/",
+      "lemma": "turning point",
+      "pos": "phrase",
+      "ipaUs": "/ˈtɜːrnɪŋ pɔɪnt/",
+      "ipaUk": "/ˈtɜːnɪŋ pɔɪnt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "pikë kthese / arritje e rëndësishme",
-          "exampleEn": "Completing B1 level is a major milestone in your English journey.",
-          "exampleSq": "Përfundimi i nivelit B1 është një arritje e madhe në rrugëtimin tënd të anglishtes.",
+          "meaningSq": "pikë kthese / moment vendimtar ndryshimi",
+          "exampleEn": "Accepting the assignment in Vienna proved to be a turning point in her career.",
+          "exampleSq": "Pranimi i detyrës në Vjenë doli të ishte një pikë kthese në karrierën e saj.",
           "collocations": [
-            "major milestone",
-            "reach a milestone"
+            "major turning point",
+            "reach a turning point"
           ]
         }
       ]
     },
     {
       "id": "v-b1-confident",
-      "lemma": "confident",
+      "lemma": "self-assured",
       "pos": "adjective",
-      "ipaUs": "/ˈkɑːnfɪdənt/",
-      "ipaUk": "/ˈkɒnfɪdənt/",
+      "ipaUs": "/ˌsɛlf əˈʃʊrd/",
+      "ipaUk": "/ˌsɛlf əˈʃʊəd/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "me vetëbesim (kujdes: jo 'konfidencial'!)",
-          "exampleEn": "Practicing daily made her much more confident during interviews.",
-          "exampleSq": "Praktika e përditshme e bëri atë shumë më me vetëbesim gjatë intervistave.",
+          "meaningSq": "i sigurt në vetvete / i qetë e me vetëbesim të pjekur",
+          "exampleEn": "By the end of the year, Ardi sounded calm and self-assured during client calls.",
+          "exampleSq": "Në fund të vitit, Ardi tingëllonte i qetë dhe i sigurt në vetvete gjatë telefonatave me klientët.",
           "collocations": [
-            "feel confident",
-            "confident speaker"
+            "self-assured manner",
+            "sound self-assured"
           ]
         }
       ]
     },
     {
       "id": "v-b1-fluent",
-      "lemma": "fluent",
+      "lemma": "articulate",
       "pos": "adjective",
-      "ipaUs": "/ˈfluːənt/",
-      "ipaUk": "/ˈfluːənt/",
+      "ipaUs": "/ɑːrˈtɪkjələt/",
+      "ipaUk": "/ɑːˈtɪkjʊlət/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "i rrjedhshëm (në një gjuhë)",
-          "exampleEn": "At B1 level, you already sound natural and much more fluent.",
-          "exampleSq": "Në nivelin B1, tashmë tingëllon natyrshëm dhe shumë më i rrjedhshëm.",
+          "meaningSq": "i qartë, i rrjedhshëm dhe bindës në të shprehur",
+          "exampleEn": "Even under heavy pressure, Sara remained remarkably articulate in English.",
+          "exampleSq": "Edhe nën presion të madh, Sara mbeti jashtëzakonisht e qartë në të shprehur në anglisht.",
           "collocations": [
-            "fluent in English",
-            "become fluent"
+            "articulate speaker",
+            "remain articulate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-07",
+      "lemma": "hindsight",
+      "pos": "noun",
+      "ipaUs": "/ˈhaɪndsaɪt/",
+      "ipaUk": "/ˈhaɪndsaɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kuptimi i një ngjarjeje duke parë prapa në kohë",
+          "exampleEn": "With the benefit of hindsight, we can see why the first launch stalled.",
+          "exampleSq": "Duke e parë me syrin e kohës, mund ta kuptojmë pse lançimi i parë ngeci.",
+          "collocations": [
+            "in hindsight",
+            "benefit of hindsight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-08",
+      "lemma": "retrospective",
+      "pos": "noun",
+      "ipaUs": "/ˌrɛtrəˈspɛktɪv/",
+      "ipaUk": "/ˌrɛtrəˈspɛktɪv/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "retrospektivë / rishikim analizues i një projekti të përfunduar",
+          "exampleEn": "Every Friday after a release, our engineering team holds a brief retrospective.",
+          "exampleSq": "Çdo të premte pas një publikimi, ekipi ynë inxhinierik mban një retrospektivë të shkurtër.",
+          "collocations": [
+            "hold a retrospective",
+            "post-launch retrospective"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-09",
+      "lemma": "contemplation",
+      "pos": "noun",
+      "ipaUs": "/ˌkɑːntəmˈpleɪʃən/",
+      "ipaUk": "/ˌkɒntəmˈpleɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "përsiatje e qetë / reflektim i thellë",
+          "exampleEn": "After an hour of quiet contemplation, she decided to apply for the fellowship.",
+          "exampleSq": "Pas një ore përsiatjeje të qetë, ajo vendosi të aplikonte për bursën.",
+          "collocations": [
+            "quiet contemplation",
+            "deep contemplation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-10",
+      "lemma": "insight",
+      "pos": "noun",
+      "ipaUs": "/ˈɪnsaɪt/",
+      "ipaUk": "/ˈɪnsaɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "njohuri e thellë / kuptim i mprehtë i thelbit",
+          "exampleEn": "Talking with customers gave our designers valuable insight into real user habits.",
+          "exampleSq": "Biseda me klientët u dha dizajnerëve tanë njohuri të çmuara mbi zakonet reale të përdoruesve.",
+          "collocations": [
+            "valuable insight",
+            "gain insight into"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-11",
+      "lemma": "wisdom",
+      "pos": "noun",
+      "ipaUs": "/ˈwɪzdəm/",
+      "ipaUk": "/ˈwɪzdəm/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "urtësi / gjykim i mençur i fituar nga përvoja",
+          "exampleEn": "Real wisdom often grows out of acknowledging our own past mistakes.",
+          "exampleSq": "Urtësia e vërtetë shpesh lind duke pranuar gabimet tona të së shkuarës.",
+          "collocations": [
+            "practical wisdom",
+            "words of wisdom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-12",
+      "lemma": "maturity",
+      "pos": "noun",
+      "ipaUs": "/məˈtʃʊrəti/",
+      "ipaUk": "/məˈtʃʊərəti/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "pjekuri (emocionale ose profesionale)",
+          "exampleEn": "Handling harsh criticism calmly is a clear sign of professional maturity.",
+          "exampleSq": "Trajtimi i qetë i kritikave të ashpra është një shenjë e qartë e pjekurisë profesionale.",
+          "collocations": [
+            "emotional maturity",
+            "show maturity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-13",
+      "lemma": "resilience",
+      "pos": "noun",
+      "ipaUs": "/rɪˈzɪliəns/",
+      "ipaUk": "/rɪˈzɪliəns/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "qëndrueshmëri / aftësi për t'u rimëkëmbur pas pengesave",
+          "exampleEn": "Building resilience takes time, especially when you are adjusting to life abroad.",
+          "exampleSq": "Ndërtimi i qëndrueshmërisë kërkon kohë, sidomos kur po përshtatesh me jetën jashtë vendit.",
+          "collocations": [
+            "build resilience",
+            "remarkable resilience"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-14",
+      "lemma": "growth",
+      "pos": "noun",
+      "ipaUs": "/ɡroʊθ/",
+      "ipaUk": "/ɡrəʊθ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "rritje / zhvillim personal ose profesional",
+          "exampleEn": "Looking back at January, I can clearly measure my personal growth this year.",
+          "exampleSq": "Duke parë prapa te janari, mund ta mas qartë rritjen time personale këtë vit.",
+          "collocations": [
+            "personal growth",
+            "steady growth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-15",
+      "lemma": "accomplishment",
+      "pos": "noun",
+      "ipaUs": "/əˈkɑːmplɪʃmənt/",
+      "ipaUk": "/əˈkʌmplɪʃmənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "arritje e rëndësishme / sukses i fituar me punë",
+          "exampleEn": "Completing all twelve B1 units is a proud accomplishment.",
+          "exampleSq": "Përfundimi i të dymbëdhjetë njësive B1 është një arritje për t'u krenuar.",
+          "collocations": [
+            "proud accomplishment",
+            "sense of accomplishment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-16",
+      "lemma": "attainment",
+      "pos": "noun",
+      "ipaUs": "/əˈteɪnmənt/",
+      "ipaUk": "/əˈteɪnmənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "arritje / përmbushje e një niveli apo objektivi të lartë",
+          "exampleEn": "Consistent daily study is the surest path to language attainment.",
+          "exampleSq": "Studimi i qëndrueshëm i përditshëm është rruga më e sigurt drejt arritjes gjuhësore.",
+          "collocations": [
+            "academic attainment",
+            "goal attainment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-17",
+      "lemma": "triumph",
+      "pos": "noun",
+      "ipaUs": "/ˈtraɪəmf/",
+      "ipaUk": "/ˈtraɪəmf/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "triumf / fitore e madhe pas përpjekjesh",
+          "exampleEn": "Delivering the bridge design ahead of schedule was a triumph for the entire studio.",
+          "exampleSq": "Dorëzimi i projektit të urës para afatit ishte një triumf për të gjithë studion.",
+          "collocations": [
+            "genuine triumph",
+            "personal triumph"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-18",
+      "lemma": "blunder",
+      "pos": "noun",
+      "ipaUs": "/ˈblʌndər/",
+      "ipaUk": "/ˈblʌndə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "gafë e rëndë / gabim i pakujdesshëm",
+          "exampleEn": "Sending the draft pricing sheet to the wrong client was a costly blunder.",
+          "exampleSq": "Dërgimi i listës paraprake të çmimeve te klienti i gabuar ishte një gafë e kushtueshme.",
+          "collocations": [
+            "costly blunder",
+            "make a blunder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-19",
+      "lemma": "miscalculation",
+      "pos": "noun",
+      "ipaUs": "/ˌmɪskælkjəˈleɪʃən/",
+      "ipaUk": "/ˌmɪskælkjʊˈleɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "keqllogaritje / vlerësim i gabuar numerik ose strategjik",
+          "exampleEn": "Underestimating the delivery window turned out to be a serious miscalculation.",
+          "exampleSq": "Nënvlerësimi i afatit të dorëzimit rezultoi një keqllogaritje serioze.",
+          "collocations": [
+            "serious miscalculation",
+            "budget miscalculation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-20",
+      "lemma": "shortcoming",
+      "pos": "noun",
+      "ipaUs": "/ˈʃɔːrtˌkʌmɪŋ/",
+      "ipaUk": "/ˈʃɔːtˌkʌmɪŋ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mangësi / dobësi në një sistem ose aftësi",
+          "exampleEn": "The annual audit highlighted one major shortcoming in our backup procedure.",
+          "exampleSq": "Auditimi vjetor nxori në pah një mangësi kryesore në procedurën tonë të kopjeve rezervë.",
+          "collocations": [
+            "major shortcoming",
+            "overcome a shortcoming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-21",
+      "lemma": "lesson",
+      "pos": "noun",
+      "ipaUs": "/ˈlɛsən/",
+      "ipaUk": "/ˈlɛsən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mësim (që nxirret nga një përvojë jetësore ose pune)",
+          "exampleEn": "Missing that train taught us an unforgettable lesson about buffer time.",
+          "exampleSq": "Humbja e atij treni na dha një mësim të paharrueshëm mbi kohën rezervë.",
+          "collocations": [
+            "valuable lesson",
+            "learn a lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-22",
+      "lemma": "takeaway",
+      "pos": "noun",
+      "ipaUs": "/ˈteɪkəweɪ/",
+      "ipaUk": "/ˈteɪkəweɪ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mësimi/përfundimi kryesor që merr me vete nga një takim a përvojë",
+          "exampleEn": "What was your biggest takeaway from yesterday's client workshop?",
+          "exampleSq": "Cili ishte përfundimi yt kryesor nga punëtoria e djeshme me klientët?",
+          "collocations": [
+            "key takeaway",
+            "main takeaway"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-23",
+      "lemma": "fulfilled",
+      "pos": "adjective",
+      "ipaUs": "/fʊlˈfɪld/",
+      "ipaUk": "/fʊlˈfɪld/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i përmbushur / i kënaqur thellë me jetën ose punën",
+          "exampleEn": "Mentoring younger architects made her feel genuinely fulfilled.",
+          "exampleSq": "Mentorimi i arkitektëve më të rinj e bëri atë të ndihej vërtet e përmbushur.",
+          "collocations": [
+            "feel fulfilled",
+            "deeply fulfilled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-24",
+      "lemma": "motivated",
+      "pos": "adjective",
+      "ipaUs": "/ˈmoʊtɪveɪtɪd/",
+      "ipaUk": "/ˈməʊtɪveɪtɪd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i motivuar / me shtysë të brendshme për të vepruar",
+          "exampleEn": "Seeing steady progress each week keeps learners motivated.",
+          "exampleSq": "Të shohësh progres të qëndrueshëm çdo javë i mban nxënësit të motivuar.",
+          "collocations": [
+            "stay motivated",
+            "highly motivated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-25",
+      "lemma": "prepared",
+      "pos": "adjective",
+      "ipaUs": "/prɪˈpɛrd/",
+      "ipaUk": "/prɪˈpeəd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i përgatitur / gati për t'u përballur me një detyrë",
+          "exampleEn": "Because he rehearsed every slide twice, he walked in feeling completely prepared.",
+          "exampleSq": "Meqë i përsëriti dy herë të gjitha faqet e prezantimit, ai hyri duke u ndier plotësisht i përgatitur.",
+          "collocations": [
+            "well prepared",
+            "feel prepared"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u12-26",
+      "lemma": "seasoned",
+      "pos": "adjective",
+      "ipaUs": "/ˈsiːzənd/",
+      "ipaUk": "/ˈsiːzənd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "me përvojë të gjatë / i regjur në profesion",
+          "exampleEn": "Even a seasoned engineer benefits from a fresh pair of eyes on a blueprint.",
+          "exampleSq": "Edhe një inxhinier me përvojë të gjatë përfiton nga një sy i ri mbi një plan teknik.",
+          "collocations": [
+            "seasoned professional",
+            "seasoned colleague"
           ]
         }
       ]
@@ -126,108 +674,81 @@
     {
       "id": "b1-u12-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë mbiemri 'confident' (kujdes mikun e rremë 'konfidencial')?",
+      "promptSq": "Cila fjalë B1 do të thotë 'kuptim i qartë i situatës vetëm pasi ngjarja ka kaluar'?",
       "options": [
-        "sekret / konfidencial",
-        "i penduar",
-        "i sigurt në vetvete / me vetëbesim",
-        "Kam pasur ndërmend të të telefonoj (por s'më doli koha)."
+        "hindsight",
+        "remorse",
+        "contemplation",
+        "miscalculation"
       ],
-      "correctIndex": 2,
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "'Confident' = me vetëbesim; sekret thuhet 'confidential'!"
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Hindsight' (shpesh në frazën 'in hindsight') = kuptimi i gjërave duke parë prapa në kohë."
     },
     {
       "id": "b1-u12-l1-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh fjalët me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "regret",
-          "sq": "pendohem"
-        },
-        {
-          "id": "p2",
-          "en": "outcome",
-          "sq": "rezultat / përfundim"
-        },
-        {
-          "id": "p3",
-          "en": "grateful",
-          "sq": "mirënjohës"
-        },
-        {
-          "id": "p4",
-          "en": "milestone",
-          "sq": "arritje e madhe"
-        }
+      "kind": "multiple_choice",
+      "promptSq": "Kur një projekt dështon sepse u nënvlerësua kostoja dhe koha, ai gabim vlerësimi quhet:",
+      "options": [
+        "an unexpected attainment",
+        "a budget miscalculation",
+        "quiet contemplation",
+        "steady resilience"
       ],
+      "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "Fjalor reflektues i nivelit B1."
+      "explanationSq": "'Miscalculation' = keqllogaritje në numra, buxhet ose gjykim strategjik."
     },
     {
       "id": "b1-u12-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "Reaching the B1 milestone gives you real confidence at work.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Joining the international studio proved to be a real turning point for her maturity.",
       "options": [
-        "Arritja e nivelit B1 të jep vetëbesim të vërtetë në punë.",
-        "Duhet të pendohesh për zgjedhjen.",
-        "Rezultati nuk është shpallur ende.",
-        "Puna është se... / Çështja është se..."
+        "Bashkimi me studion ndërkombëtare u dëshmua një pikë kthese e vërtetë për pjekurinë e saj.",
+        "Studioja ndërkombëtare e anulloi projektin për shkak të një gafe të kushtueshme.",
+        "Ajo ndihej plot brejtje ndërgjegjeje sepse refuzoi ftesën nga studioja e huaj.",
+        "Përfundimi kryesor i takimit ishte se ekipi nuk ishte ende i përgatitur."
       ],
       "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'Reaching the B1 milestone' = arritja e këtij hapi të madh B1."
+      "explanationSq": "'Turning point' = pikë kthese; 'maturity' = pjekuri."
     },
     {
       "id": "b1-u12-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me parafjalën e duhur pas 'grateful':",
-      "sentenceWithBlank": "We are grateful ___ your patience and support.",
+      "promptSq": "Plotëso me parafjalën e duhur pas mbiemrit 'thankful' ('mirënjohës PËR diçka'):",
+      "sentenceWithBlank": "We are genuinely thankful ___ the insight you shared during our review.",
       "accepted": [
         "for"
-      ],
-      "options": [
-        "for",
-        "to",
-        "in",
-        "of"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Grateful FOR something' (dhe 'grateful TO someone')."
+      "explanationSq": "Përdoret 'thankful FOR something' (për ndihmën/njohurinë) dhe 'thankful TO someone' (ndaj një personi)."
     },
     {
       "id": "b1-u12-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ndihem më me vetëbesim tani.",
+      "promptSq": "Përkthe: Ajo tingëllon më e sigurt në vetvete dhe më e qartë në të shprehur tani.",
       "acceptedEn": [
-        "I feel more confident now.",
-        "I'm feeling more confident now."
+        "She sounds more self-assured and articulate now.",
+        "She sounds more self-assured and more articulate now."
       ],
-      "hintSq": "Përdor 'more confident'.",
-      "errorTags": [
-        "ALB_FALSE_FRIEND"
-      ],
-      "explanationSq": "'More confident' (kurrë 'confidenter')."
+      "hintSq": "Përdor 'self-assured' dhe 'articulate'.",
+      "errorTags": [],
+      "explanationSq": "'Self-assured' = e sigurt në vetvete; 'articulate' = e qartë dhe e rrjedhshme në të shprehur."
     },
     {
       "id": "b1-u12-l01-vocab-ex06",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalën që mungon (\"Kurrë nuk do të pendohesh që investove kohë në mësimin e gjuhëve.\"):",
-      "sentenceWithBlank": "You will never ____ investing time in learning languages.",
+      "promptSq": "Plotëso emrin B1 që do të thotë 'brejtje ndërgjegjeje / pendim i thellë':",
+      "sentenceWithBlank": "He felt deep ___ after realizing his harsh remark had hurt his colleague.",
       "accepted": [
-        "regret"
+        "remorse"
       ],
-      "explanationSq": "\"regret\" do të thotë \"pendohem / më vjen keq (për diçka të bërë)\". Shembull: \"You will never regret investing time in learning languages.\"",
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+      "errorTags": [],
+      "explanationSq": "'Feel deep remorse' = ndiej brejtje të thellë ndërgjegjeje."
     },
     {
       "id": "b1-u12-l01-vocab-ex07",
@@ -245,17 +766,91 @@
         "have",
         "been",
         "better",
-        "to",
-        "is",
-        "are"
+        "would",
+        "did"
       ],
       "acceptedEn": [
         "If we had prepared sooner, the outcome would have been better."
       ],
-      "explanationSq": "Përkthimi i saktë: \"If we had prepared sooner, the outcome would have been better.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Kushtorja e Tretë: 'If we had prepared sooner, the outcome would have been better.'"
+    },
+    {
+      "id": "b1-u12-l01-vocab-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cili mbiemër përshkruan një inxhinier me vite të gjata përvoje praktike në fushën e tij?",
+      "options": [
+        "fulfilled and calm",
+        "deeply thankful",
+        "a seasoned engineer",
+        "remarkably articulate"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Seasoned' = me përvojë të gjatë, i regjur në profesion (p.sh. 'a seasoned engineer / professional')."
+    },
+    {
+      "id": "b1-u12-l01-vocab-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso emrin B1 për 'mangësi / dobësi' në procedurën e një ekipi:",
+      "sentenceWithBlank": "The security review uncovered one serious ___ in our backup plan.",
+      "accepted": [
+        "shortcoming"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Shortcoming' = mangësi ose pikë e dobët e një sistemi a personi."
+    },
+    {
+      "id": "b1-u12-l01-vocab-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë për fjalinë mbi mësimin kryesor nga takimi:",
+      "tokens": [
+        "Our",
+        "biggest",
+        "takeaway",
+        "from",
+        "the",
+        "retrospective",
+        "was",
+        "testing",
+        "earlier"
+      ],
+      "acceptedEn": [
+        "Our biggest takeaway from the retrospective was testing earlier."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Takeaway from the retrospective' = mësimi kryesor i nxjerrë nga retrospektiva."
+    },
+    {
+      "id": "b1-u12-l01-vocab-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Dërgimi i dosjes së gabuar ishte një gafë e kushtueshme.",
+      "acceptedEn": [
+        "Sending the wrong file was a costly blunder.",
+        "Sending the incorrect file was a costly blunder."
+      ],
+      "hintSq": "Përdor 'Sending ... was a costly blunder'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'A costly blunder' = një gafë e kushtueshme (mos harro nyjën 'a' para emrit të numërueshëm njëjës!)."
+    },
+    {
+      "id": "b1-u12-l01-vocab-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Përfundimi i nivelit B1 më bën të ndihem i përmbushur dhe i motivuar.",
+      "acceptedEn": [
+        "Finishing B1 level makes me feel fulfilled and motivated.",
+        "Completing the B1 level makes me feel fulfilled and motivated.",
+        "Finishing the B1 level makes me feel fulfilled and motivated."
+      ],
+      "hintSq": "Përdor 'fulfilled and motivated'.",
+      "errorTags": [],
+      "explanationSq": "'Feel fulfilled and motivated' = ndihem i përmbushur dhe i motivuar."
     }
   ]
 }

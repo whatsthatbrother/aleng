@@ -1,0 +1,157 @@
+{
+  "id": "b1-dial-12-post-launch-retro",
+  "cefr": "B1",
+  "titleEn": "Post-Launch Retrospective: Lessons for the Next Roadmap",
+  "titleSq": "Retrospektivë pas lançimit: Mësime për udhërrëfyesin e ardhshëm",
+  "settingSq": "Një javë pas lançimit të versionit të ri të aplikacionit të pagesave në Tiranë, Jonida (udhëheqëse produkti) dhe Erioni (inxhinier kryesor) analizojnë çfarë do të kishte shkuar më lehtë me testim më të hershëm dhe cilat mësime do të zbatojnë në udhërrëfyesin e radhës.",
+  "estMinutes": 5,
+  "xp": 25,
+  "speakers": [
+    {
+      "id": "jonida",
+      "name": "Jonida",
+      "roleSq": "Udhëheqëse produkti (Product Lead)"
+    },
+    {
+      "id": "erion",
+      "name": "Erion",
+      "roleSq": "Inxhinier kryesor softueri (Lead Engineer)"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "t1",
+      "speakerId": "jonida",
+      "textEn": "Thanks for making time for this post-launch retrospective, Erion. Now that the release has stabilized, I want an honest look at the outcome.",
+      "translationSq": "Faleminderit që gjete kohë për këtë retrospektivë pas lançimit, Erion. Tani që versioni i ri u stabilizua, dua një vështrim të sinqertë mbi rezultatin."
+    },
+    {
+      "id": "t2",
+      "speakerId": "erion",
+      "textEn": "All things considered, the launch was a genuine triumph for our users, even though Tuesday night tested everyone's resilience.",
+      "translationSq": "Duke marrë parasysh gjithçka, lançimi ishte një triumf i vërtetë për përdoruesit tanë, edhe pse e marta mbrëma e vuri në provë qëndrueshmërinë e të gjithëve."
+    },
+    {
+      "id": "t3",
+      "speakerId": "jonida",
+      "textEn": "Agreed. Still, let's acknowledge what slipped through. In hindsight, freezing the payment code only twelve hours before launch was a clear miscalculation.",
+      "translationSq": "Dakord. Megjithatë, le ta pranojmë çfarë na shpëtoi. Duke parë prapa, ngrirja e kodit të pagesave vetëm dymbëdhjetë orë para lançimit ishte një keqllogaritje e qartë."
+    },
+    {
+      "id": "t4",
+      "speakerId": "erion",
+      "textEn": "Definitely. If we had run load tests on the checkout server a week earlier, we would have caught that memory leak before a single customer noticed.",
+      "translationSq": "Patjetër. Po të kishim kryer teste ngarkese në serverin e pagesave një javë më herët, do ta kishim kapur atë rrjedhje memorieje para se ta vinte re qoftë edhe një klient."
+    },
+    {
+      "id": "t5",
+      "speakerId": "jonida",
+      "textEn": "That checkout slowdown was totally avoidable. I wish I had pushed back when marketing asked us to add the promo banner at the last minute.",
+      "translationSq": "Ai ngadalësim në pagesë ishte plotësisht i shmangshëm. Ah sikur të kisha kundërshtuar kur marketingu na kërkoi të shtonim banerin promocional në minutën e fundit."
+    },
+    {
+      "id": "t6",
+      "speakerId": "erion",
+      "textEn": "And I should have prepared a faster rollback script on Monday. If only I had documented the cache steps properly, the junior engineers could have handled the hotfix without waking me up at two a.m.",
+      "translationSq": "Dhe unë duhej të kisha përgatitur një skript rikthimi më të shpejtë të hënën. Ah sikur t'i kisha dokumentuar siç duhet hapat e cache-it, inxhinierët e rinj do të kishin mundur ta menaxhonin rregullimin urgjent pa më zgjuar në dy të natës."
+    },
+    {
+      "id": "t7",
+      "speakerId": "jonida",
+      "textEn": "True, though we shouldn't dwell on remorse. What went surprisingly well that we ought to cherish and repeat next quarter?",
+      "translationSq": "E vërtetë, megjithëse nuk duhet të ngecim te pendimi. Çfarë shkoi çuditërisht mirë që duhet ta vlerësojmë e ta përsërisim tremujorin e ardhshëm?"
+    },
+    {
+      "id": "t8",
+      "speakerId": "erion",
+      "textEn": "Our daily fifteen-minute check-ins with customer support were a real turning point. If support hadn't flagged the Albanian card error right away, the delay could have turned into a major blunder.",
+      "translationSq": "Takimet tona të përditshme pesëmbëdhjetëminutëshe me mbështetjen e klientit ishin një pikë kthese e vërtetë. Po të mos e kishte sinjalizuar mbështetja menjëherë gabimin e kartave shqiptare, vonesa mund të ishte kthyer në një gafë të madhe."
+    },
+    {
+      "id": "t9",
+      "speakerId": "jonida",
+      "textEn": "That quick alert helped us avert dozens of failed transfers. I'm also thankful for how calm and articulate Sara stayed when updating our enterprise clients.",
+      "translationSq": "Ai sinjalizim i shpejtë na ndihmoi të parandalonim dhjetëra transferta të dështuara. Jam gjithashtu mirënjohëse për sa e qetë dhe e qartë në shprehje mbeti Sara kur informonte klientët korporativë."
+    },
+    {
+      "id": "t10",
+      "speakerId": "erion",
+      "textEn": "She was brilliant—seasoned judgment really shows under pressure. Seeing our retention numbers surpass last month's target feels deeply gratifying.",
+      "translationSq": "Ajo ishte e shkëlqyer — gjykimi me përvojë duket vërtet nën presion. Të shohësh shifrat tona të mbajtjes së përdoruesve të tejkalojnë objektivin e muajit të kaluar është thellësisht shpërblyese."
+    },
+    {
+      "id": "t11",
+      "speakerId": "jonida",
+      "textEn": "It really makes the late nights feel worthwhile. So what is our top takeaway as we sketch the next roadmap?",
+      "translationSq": "Vërtet i bën netët e vona të duken se ia vlejtën. Pra, cili është mësimi ynë kryesor teksa skicojmë udhërrëfyesin e ardhshëm?"
+    },
+    {
+      "id": "t12",
+      "speakerId": "erion",
+      "textEn": "Number one: lock every release candidate five full days before launch so QA can finish stress testing. No surprise features after Wednesday.",
+      "translationSq": "Numër një: bllokojmë çdo version kandidatë pesë ditë të plota para lançimit që testimi i cilësisë të përfundojë provat e ngarkesës. Asnjë funksion surprizë pas së mërkurës."
+    },
+    {
+      "id": "t13",
+      "speakerId": "jonida",
+      "textEn": "Lesson learned! I'll add a mandatory rollback rehearsal to every sprint checklist too, so our team feels completely prepared next time.",
+      "translationSq": "Mësim i nxënë! Do të shtoj gjithashtu një provë të detyrueshme rikthimi në çdo listë kontrolli sprinti, që ekipi ynë të ndihet plotësisht i përgatitur herën tjetër."
+    },
+    {
+      "id": "t14",
+      "speakerId": "erion",
+      "textEn": "Sounds like a solid plan. With that insight written down, our next release is going to be smoother from start to finish.",
+      "translationSq": "Tingëllon si një plan i fortë. Me atë njohuri të dokumentuar, versioni ynë i ardhshëm do të shkojë pa pengesa nga fillimi në fund."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dq1",
+      "promptSq": "Çfarë do të kishte ndodhur sipas Erionit po t'i kishin bërë testet e ngarkesës një javë më herët?",
+      "options": [
+        "Do ta kishin kapur rrjedhjen e memories para se ta vinte re ndonjë klient.",
+        "Departamenti i marketingut do ta kishte hequr plotësisht banerin promocional.",
+        "Inxhinierët e rinj nuk do të kishin nevojë për dokumentim të hapave të cache-it.",
+        "Mbështetja e klientit do t'i kishte anuluar takimet e përditshme pesëmbëdhjetëminutëshe."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Erioni thotë qartë: \"If we had run load tests on the checkout server a week earlier, we would have caught that memory leak before a single customer noticed.\""
+    },
+    {
+      "id": "dq2",
+      "promptSq": "Për çfarë shpreh pendim Jonida duke përdorur strukturën 'I wish I had...'?",
+      "options": [
+        "Që nuk e ftoi Sarën të fliste me klientët korporativë të martën.",
+        "Që nuk kundërshtoi kur marketingu kërkoi të shtohej baneri në minutën e fundit.",
+        "Që nuk shkroi vetë një skript rikthimi më të shpejtë të hënën në mëngjes.",
+        "Që e shtyu lançimin e versionit të ri të pagesave me pesë ditë të plota."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Jonida thotë: \"I wish I had pushed back when marketing asked us to add the promo banner at the last minute.\""
+    },
+    {
+      "id": "dq3",
+      "promptSq": "Çfarë e cilëson Erioni si pikë kthese ('turning point') që parandaloi një gafë të madhe?",
+      "options": [
+        "Ngrirjen e kodit të pagesave dymbëdhjetë orë para lançimit zyrtar.",
+        "Rregullimin urgjent që u bë në orën dy të natës të martën.",
+        "Takimet e përditshme 15-minutëshe me ekipin e mbështetjes së klientit.",
+        "Rritjen e shifrave të mbajtjes së përdoruesve mbi objektivin mujor."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Erioni shpjegon: \"Our daily fifteen-minute check-ins with customer support were a real turning point. If support hadn't flagged the Albanian card error right away, the delay could have turned into a major blunder.\""
+    },
+    {
+      "id": "dq4",
+      "promptSq": "Çfarë vendimi konkret marrin për udhërrëfyesin ('roadmap') e versionit të ardhshëm?",
+      "options": [
+        "Të mos publikojnë më banera promocionalë në aplikacionin e pagesave.",
+        "Të zgjerojnë ekipin e mbështetjes së klientit me dhjetë specialistë të rinj.",
+        "T'ia lënë testimin e ngarkesës inxhinierëve të rinj pa mbikëqyrje.",
+        "Ta bllokojnë kodin pesë ditë para lançimit dhe të shtojnë prova të detyrueshme rikthimi."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Erioni propozon bllokimin 5 ditë para lançimit (\"lock every release candidate five full days before launch\") dhe Jonida shton një provë të detyrueshme rikthimi (\"a mandatory rollback rehearsal\")."
+    }
+  ]
+}

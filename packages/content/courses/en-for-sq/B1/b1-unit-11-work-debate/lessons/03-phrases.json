@@ -1,20 +1,109 @@
 {
   "id": "b1-u11-l03-phrases",
   "unitId": "b1-u11-work-debate",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
-  "titleSq": "Fraza për diskutime dhe opinione të balancuara",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Fraza diplomatike për debate, opinione dhe kompromise",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura diplomatike e një argumenti B1 në punë",
+      "en": "From my point of view...  •  On the one hand..., on the other hand...  •  I see your point, however...  •  Let's meet halfway.",
+      "noteSq": "Në debatet e punës në anglisht rrallë thuhet drejtpërdrejt 'You are wrong'. Folësit B1/B2 fillimisht pranojnë anën e tjetrit ('I see your point', 'That's a valid argument'), peshojnë të mirat e të këqijat ('weigh the pros and cons', 'on the one hand..., on the other hand...') dhe propozojnë kompromis ('meet halfway')."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Frazat kyçe të diskutimit në kontekst real",
+      "items": [
+        {
+          "en": "On the one hand, onsite days boost collaboration; on the other hand, commuting drains energy.",
+          "sq": "Nga njëra anë, ditët në zyrë rrisin bashkëpunimin; nga ana tjetër, udhëtimi shteron energjinë.",
+          "tokens": [
+            "On",
+            "the",
+            "one",
+            "hand",
+            "onsite",
+            "days",
+            "boost",
+            "collaboration",
+            "on",
+            "the",
+            "other",
+            "hand",
+            "commuting",
+            "drains",
+            "energy"
+          ]
+        },
+        {
+          "en": "I see your point; however, a strict mandate could raise staff turnover.",
+          "sq": "E kuptoj pikëpamjen tënde; megjithatë, një detyrim i rreptë mund të rrisë largimet e stafit.",
+          "tokens": [
+            "I",
+            "see",
+            "your",
+            "point",
+            "however",
+            "a",
+            "strict",
+            "mandate",
+            "could",
+            "raise",
+            "staff",
+            "turnover"
+          ]
+        },
+        {
+          "en": "That's a valid argument, yet we still need clear privacy guidelines.",
+          "sq": "Ky është një argument i vlefshëm, prapëseprapë na duhen udhëzues të qartë privatësie.",
+          "tokens": [
+            "That's",
+            "a",
+            "valid",
+            "argument",
+            "yet",
+            "we",
+            "still",
+            "need",
+            "clear",
+            "privacy",
+            "guidelines"
+          ]
+        },
+        {
+          "en": "Looking at the bigger picture, let's meet halfway on a two-day anchor schedule.",
+          "sq": "Duke parë tablonë më të gjerë, le të takohemi në mes me një orar dyditor të përbashkët.",
+          "tokens": [
+            "Looking",
+            "at",
+            "the",
+            "bigger",
+            "picture",
+            "let's",
+            "meet",
+            "halfway",
+            "on",
+            "a",
+            "two-day",
+            "anchor",
+            "schedule"
+          ]
+        }
+      ]
+    }
+  ],
   "phrases": [
     {
       "id": "ph-b1-on-the-other-hand",
       "textEn": "On the one hand..., on the other hand...",
       "meaningSq": "Nga njëra anë..., nga ana tjetër...",
       "register": "neutral",
-      "contextSq": "Struktura klasike B1 për të krahasuar dy anë të një argumenti.",
-      "exampleEn": "On the one hand it pays well; on the other hand, the commute is long.",
-      "exampleSq": "Nga njëra anë paguan mirë; nga ana tjetër, rruga është e gjatë.",
+      "contextSq": "Struktura klasike B1 për të krahasuar dy anë të një vendimi ose debati.",
+      "exampleEn": "On the one hand, the role pays well; on the other hand, the commute is long.",
+      "exampleSq": "Nga njëra anë, roli paguan mirë; nga ana tjetër, rruga është e gjatë.",
       "cefr": "B1"
     },
     {
@@ -22,9 +111,9 @@
       "textEn": "To be honest with you...",
       "meaningSq": "Të jem i sinqertë me ty...",
       "register": "neutral",
-      "contextSq": "Zbut mendimin e kundërt ose kritik para se ta thuash drejtpërdrejt.",
-      "exampleEn": "To be honest with you, I'd rather work in a smaller team.",
-      "exampleSq": "Të jem i sinqertë me ty, preferoj të punoj në një ekip më të vogël.",
+      "contextSq": "Zbut mendimin kritik ose kundërshtimin para se ta shprehësh hapur.",
+      "exampleEn": "To be honest with you, a rigid four-day mandate sounds risky.",
+      "exampleSq": "Të jem i sinqertë me ty, një detyrim i ngurtë katërditor tingëllon i rrezikshëm.",
       "cefr": "B1"
     },
     {
@@ -32,9 +121,9 @@
       "textEn": "From my point of view...",
       "meaningSq": "Nga pikëpamja ime...",
       "register": "neutral",
-      "contextSq": "Më e pjekur dhe më e larmishme se 'I think'.",
-      "exampleEn": "From my point of view, flexible hours increase trust.",
-      "exampleSq": "Nga pikëpamja ime, oraret fleksibël rrisin besimin.",
+      "contextSq": "Alternativë më e pjekur dhe më profesionale se 'I think' në takime dhe ese.",
+      "exampleEn": "From my point of view, transparent expectations build mutual trust.",
+      "exampleSq": "Nga pikëpamja ime, pritshmëritë transparente ndërtojnë besim të ndërsjellë.",
       "cefr": "B1"
     },
     {
@@ -42,9 +131,49 @@
       "textEn": "Let's weigh the pros and cons.",
       "meaningSq": "Le të peshojmë anët e mira dhe të këqija.",
       "register": "neutral",
-      "contextSq": "Shprehje e shkëlqyer kur merr një vendim të rëndësishëm.",
-      "exampleEn": "Before accepting the offer, weigh the pros and cons carefully.",
-      "exampleSq": "Para se ta pranosh ofertën, pesho me kujdes të mirat dhe të këqijat.",
+      "contextSq": "Frazë kryesore kur vlerëson dy alternativa para se të votosh ose të vendosësh.",
+      "exampleEn": "Before changing the policy, let's weigh the pros and cons carefully.",
+      "exampleSq": "Para se të ndryshojmë politikën, le të peshojmë me kujdes anët e mira dhe të këqija.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u11-see-your-point",
+      "textEn": "I see your point, however...",
+      "meaningSq": "E kuptoj pikëpamjen tënde, megjithatë...",
+      "register": "neutral",
+      "contextSq": "Mënyrë e sjellshme profesionale për të kundërshtuar pa krijuar tension.",
+      "exampleEn": "I see your point; however, we cannot ignore our recent data.",
+      "exampleSq": "E kuptoj pikëpamjen tënde; megjithatë, nuk mund t'i shpërfillim të dhënat e fundit.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u11-meet-halfway",
+      "textEn": "Let's meet halfway.",
+      "meaningSq": "Le të takohemi në mes / të gjejmë një kompromis.",
+      "register": "neutral",
+      "contextSq": "Përdoret në negociata kur secila palë bën një lëshim të vogël për marrëveshje.",
+      "exampleEn": "You want four days and we want one, so let's meet halfway at two anchor days.",
+      "exampleSq": "Ti do katër ditë dhe ne duam një, prandaj le të takohemi në mes me dy ditë të përbashkëta.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u11-valid-argument",
+      "textEn": "That's a valid argument, yet...",
+      "meaningSq": "Ky është një argument i vlefshëm, prapëseprapë...",
+      "register": "formal",
+      "contextSq": "Vlerëson arsyetimin e bashkëbiseduesit para se të shtosh kundërargumentin tënd.",
+      "exampleEn": "That's a valid argument, yet human oversight remains mandatory for legal files.",
+      "exampleSq": "Ky është një argument i vlefshëm, prapëseprapë mbikëqyrja njerëzore mbetet e detyrueshme për dosjet ligjore.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u11-bigger-picture",
+      "textEn": "Looking at the bigger picture...",
+      "meaningSq": "Duke parë tablonë më të gjerë...",
+      "register": "neutral",
+      "contextSq": "Të ndihmon të kalosh nga detajet e vogla te ndikimi afatgjatë i një vendimi.",
+      "exampleEn": "Looking at the bigger picture, retaining skilled staff saves far more money.",
+      "exampleSq": "Duke parë tablonë më të gjerë, mbajtja e stafit të aftë kursen shumë më tepër para.",
       "cefr": "B1"
     }
   ],
@@ -52,133 +181,192 @@
     {
       "id": "b1-u11-l3-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Si thua në anglisht të natyrshme 'të mirat dhe të këqijat' e një vendimi?",
+      "promptSq": "Si thua në anglisht të natyrshme 'të peshojmë me kujdes të mirat dhe të këqijat' para një vendimi?",
       "options": [
-        "more and less",
-        "say and tell",
-        "make progress",
-        "pros and cons"
+        "weigh the highs and lows of every quarterly team budget",
+        "weigh the give and take",
+        "weigh the yes and no of the plan",
+        "weigh the pros and cons carefully"
       ],
       "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'Pros and cons' = avantazhet dhe disavantazhet."
+      "explanationSq": "'Weigh the pros and cons' është shprehja idiomatike standarde për të peshuar avantazhet dhe disavantazhet."
     },
     {
       "id": "b1-u11-l3-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh shprehjet me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "On the other hand",
-          "sq": "Nga ana tjetër"
-        },
-        {
-          "id": "p2",
-          "en": "To be honest",
-          "sq": "Të jem i sinqertë"
-        },
-        {
-          "id": "p3",
-          "en": "From my point of view",
-          "sq": "Nga pikëpamja ime"
-        },
-        {
-          "id": "p4",
-          "en": "Pros and cons",
-          "sq": "Anët e mira dhe të këqija"
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në strukturën klasike të balancimit ('nga ana tjetër'):",
+      "sentenceWithBlank": "On the one hand, AI speeds up drafting; on the ___ hand, it needs human review.",
+      "accepted": [
+        "other"
       ],
       "errorTags": [],
-      "explanationSq": "Shprehje të arta për debate, punë dhe provime."
+      "explanationSq": "Çifti fiks është 'On the one hand..., on the other hand...'."
     },
     {
       "id": "b1-u11-l3-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "From my point of view, reaching a compromise benefits everyone.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "From my point of view, reaching a fair compromise benefits every department.",
       "options": [
-        "Oraret fleksibël janë një disavantazh.",
-        "Nga pikëpamja ime, arritja e një kompromisi u sjell dobi të gjithëve.",
-        "Të jem i sinqertë, nuk më pëlqen kafeja.",
-        "lehtësim (pas një shqetësimi)"
+        "Oraret hibride krijojnë vetëm vonesa dhe mosmarrëveshje mes ekipeve.",
+        "Nga pikëpamja ime, arritja e një kompromisi të drejtë u sjell dobi të gjitha departamenteve.",
+        "Të jem i sinqertë, nuk kam asnjë pikëpamje mbi politikën e re.",
+        "Kompromisi dëmtoi reputacionin e departamentit gjatë tremujorit të fundit."
       ],
       "correctIndex": 1,
-      "errorTags": [],
-      "explanationSq": "'From my point of view' = nga pikëpamja ime."
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'From my point of view' = nga pikëpamja ime; 'reach a fair compromise' = arritja e një kompromisi të drejtë."
     },
     {
       "id": "b1-u11-l3-ex4",
       "kind": "translate_en_sq",
-      "promptEn": "We listed all the pros and cons.",
+      "promptEn": "We weighed all the pros and cons before voting on the policy.",
       "acceptedSq": [
-        "Listuam të gjitha anët e mira dhe të këqija.",
-        "Ne listuam të mirat dhe të këqijat."
+        "Peshuam të gjitha anët e mira dhe të këqija para se të votonim për politikën.",
+        "Ne peshuam të mirat dhe të këqijat para se të votonim për politikën.",
+        "Peshuam avantazhet dhe disavantazhet para votimit për politikën."
       ],
-      "hintSq": "'Pros and cons' = anët e mira dhe të këqija.",
+      "hintSq": "'Weighed the pros and cons' = peshuam anët e mira dhe të këqija / avantazhet dhe disavantazhet.",
       "errorTags": [],
-      "explanationSq": "Përdoret shumë në vendimmarrje."
+      "explanationSq": "'Weigh the pros and cons' përdoret shumë në vendimmarrje profesionale."
     },
     {
       "id": "b1-u11-l3-ex5",
       "kind": "word_bank",
-      "promptSq": "Formo frazën: Të jem i sinqertë, preferoj takimet e shkurtra.",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Të jem i sinqertë me ty, preferoj takime të shkurtra.\"",
       "tokens": [
-        "To",
-        "be",
         "honest",
-        "I",
+        "be",
+        "To",
+        "you",
+        "with",
         "prefer",
+        "I",
         "short",
         "meetings",
-        "is",
-        "are",
+        "for",
+        "but",
         "the"
       ],
       "acceptedEn": [
-        "To be honest, I prefer short meetings."
+        "To be honest with you, I prefer short meetings."
       ],
       "errorTags": [
+        "ALB_PREPOSITION",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Hapje shumë e natyrshme."
+      "explanationSq": "Shprehja e plotë është 'To be honest with you,' (me parafjalën 'with', jo 'for')."
     },
     {
       "id": "b1-u11-l03-phrases-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
-      "audioTextEn": "On the one hand..., on the other hand...",
+      "promptSq": "Dëgjo replikën diplomatike dhe zgjidh çfarë po bën folësi:",
+      "audioTextEn": "I see your point; however, cutting offsite days completely would lower team morale.",
       "options": [
-        "Çështja është se selia u mbyll.",
-        "refuzoj / nuk pranoj",
-        "Nga njëra anë..., nga ana tjetër...",
-        "Nuk mund të mos buzëqesh kur e dëgjoj atë këngë."
+        "Po pranon pa asnjë rezervë heqjen e ditëve të punës jashtë zyre.",
+        "Po mbyll diskutimin pa dëgjuar pikëpamjen e kolegut.",
+        "Po pranon me mirësjellje pikëpamjen e tjetrit para se të sjellë një kundërargument për moralin.",
+        "Po ankohet se ekipi punon shumë pak orë gjatë javës."
       ],
       "correctIndex": 2,
-      "explanationSq": "\"On the one hand..., on the other hand...\" do të thotë \"Nga njëra anë..., nga ana tjetër...\". Struktura klasike B1 për të krahasuar dy anë të një argumenti.",
-      "errorTags": []
+      "errorTags": [],
+      "explanationSq": "'I see your point; however, ...' zbut kundërshtimin duke treguar se e ke dëgjuar me respekt bashkëbiseduesin."
     },
     {
       "id": "b1-u11-l03-phrases-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto frazën reale në anglisht: \"Të jem i sinqertë me ty...\"",
+      "promptSq": "Ndërto propozimin e kompromisit në anglisht: \"Le të takohemi në mes për këtë politikë.\"",
       "tokens": [
-        "To",
-        "be",
-        "honest",
-        "with",
-        "you",
-        "is",
-        "are",
-        "the"
+        "meet",
+        "Let's",
+        "on",
+        "halfway",
+        "policy",
+        "this",
+        "of",
+        "between",
+        "but"
       ],
       "acceptedEn": [
-        "To be honest with you..."
+        "Let's meet halfway on this policy."
       ],
-      "explanationSq": "Shprehja natyrale është: \"To be honest with you...\".",
       "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Meet halfway on something' = takohemi në mes / gjejmë një kompromis për diçka."
+    },
+    {
+      "id": "b1-u11-l03-phrases-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në shprehjen formale 'Nga pikëpamja ime':",
+      "sentenceWithBlank": "From my ___ of view, clear guidelines prevent most misunderstandings.",
+      "accepted": [
+        "point"
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehja fikse është 'From my point of view' (ose 'From my perspective')."
+    },
+    {
+      "id": "b1-u11-l03-phrases-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur frazën e mësimit: Le të peshojmë anët e mira dhe të këqija para se të votojmë.",
+      "acceptedEn": [
+        "Let's weigh the pros and cons before we vote.",
+        "Let's weigh the pros and cons before voting.",
+        "Let us weigh the pros and cons before voting."
+      ],
+      "hintSq": "Përdor 'Let's weigh the pros and cons before voting / before we vote.'",
+      "errorTags": [],
+      "explanationSq": "'Let's weigh the pros and cons' + 'before voting' (ose 'before we vote')."
+    },
+    {
+      "id": "b1-u11-l03-phrases-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cila replikë shpreh mosmarrëveshje në mënyrën më profesionale dhe diplomatike B1?",
+      "options": [
+        "Your stance is completely wrong and makes no logical sense in this meeting.",
+        "I see your point; however, we also need to protect team morale.",
+        "No, I disagree with you.",
+        "To be honest, stop talking about morale right now."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'I see your point; however, ...' është standardi profesional për të kundërshtuar me mirësjellje dhe forcë argumenti."
+    },
+    {
+      "id": "b1-u11-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur 'Looking at the bigger picture': Duke parë tablonë më të gjerë, na duhet një kompromis.",
+      "acceptedEn": [
+        "Looking at the bigger picture, we need a compromise.",
+        "Looking at the bigger picture, we need a fair compromise."
+      ],
+      "hintSq": "'Looking at the bigger picture, we need a compromise.'",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Looking at the bigger picture' = duke parë tablonë më të gjerë; 'a compromise' = një kompromis."
+    },
+    {
+      "id": "b1-u11-l03-phrases-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur 'On the one hand..., on the other hand...': Nga njëra anë kursen kohë; nga ana tjetër ul bashkëpunimin.",
+      "acceptedEn": [
+        "On the one hand, it saves time; on the other hand, it reduces collaboration.",
+        "On the one hand it saves time; on the other hand, it reduces collaboration.",
+        "On the one hand, it saves time; on the other hand, it lowers collaboration.",
+        "On the one hand, it saves time. On the other hand, it reduces collaboration."
+      ],
+      "hintSq": "Kujdes kryefjalën 'it' në të dyja pjesët e fjalisë!",
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Mos e harro kryefjalën 'it' në anglisht: 'it saves time' dhe 'it reduces collaboration'."
     }
   ]
 }

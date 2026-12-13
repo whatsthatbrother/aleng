@@ -1,57 +1,63 @@
 {
   "id": "b1-u10-l02-grammar",
   "unitId": "b1-u10-used-to-habits",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Used to do vs Be/Get used to doing",
-  "estMinutes": 5,
-  "xp": 15,
+  "estMinutes": 7,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
-      "titleSq": "Used to do (dikur) vs. Be/Get used to doing (jam mësuar)",
-      "en": "used to + V1 (pa am/was!) • am/is/are + used to + verb-ing / emër (jam mësuar me)",
-      "noteSq": "Te 'be used to' dhe 'get used to', 'to' është parafjalë — prandaj folja pas saj merr patjetër '-ing' ('used to waking up')."
+      "titleSq": "Used to do (dikur) vs. Be/Get used to doing (jam / po mësohem)",
+      "en": "used to + V1 (pa am/was!)  |  didn't use to + V1  |  Did you use to + V1?  ||  be / get used to + verb-ing / emër",
+      "noteSq": "Këto dy struktura duken të ngjashme, por kanë kuptim krejt të ndryshëm: 'used to + V1' tregon zakon të VJETËR që ka mbaruar; kurse te 'be/get used to', 'to' është parafjalë — ndaj pas saj vjen patjetër '-ing' ose emër ('used to waking up', 'used to the pace')."
     },
     {
       "kind": "table",
-      "titleSq": "Dallimi i tri formave me 'used to'",
+      "titleSq": "Dallimi i qartë i katër formave me 'used to'",
       "headers": [
         "Struktura",
         "Kuptimi",
-        "Shembull",
-        "Gabim tipik"
+        "Shembull i saktë",
+        "Gabimi tipik i shqipfolësve"
       ],
       "rows": [
         [
           "used to + V1",
-          "zakon i dikurshëm (tani jo)",
-          "I used to play football every day.",
-          "I am used to play (kur thua dikur)"
+          "zakon / gjendje e dikurshme (tani jo)",
+          "I used to live in Korça.",
+          "I am used to live in Korça."
         ],
         [
           "didn't use to + V1",
-          "mohimi i zakonit të vjetër",
-          "She didn't use to drink coffee.",
-          "didn't used to"
+          "mohimi i zakonit të vjetër (pa -d!)",
+          "She didn't use to drink espresso.",
+          "She didn't used to drink espresso."
         ],
         [
-          "be used to + -ing",
-          "jam mësuar tashmë me diçka",
+          "Did you use to + V1?",
+          "pyetje për zakonin e vjetër (pa -d!)",
+          "Did you use to walk to school?",
+          "Did you used to walk to school?"
+        ],
+        [
+          "be used to + -ing / emër",
+          "jam mësuar tashmë (s'më duket e vështirë)",
           "I'm used to waking up early.",
-          "I'm used to wake up"
+          "I'm used to wake up early."
         ],
         [
-          "get used to + -ing",
-          "po mësohem gradualisht",
-          "You'll soon get used to driving here.",
-          "get used to drive"
+          "get used to + -ing / emër",
+          "po mësohem gradualisht (proces)",
+          "She's getting used to riding the tram.",
+          "She's getting used to ride the tram."
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Shembuj me shqiptim: e shkuara vs. përshtatja tani",
       "items": [
         {
           "en": "When I lived by the coast, I used to swim every morning.",
@@ -72,6 +78,39 @@
           ]
         },
         {
+          "en": "He didn't use to check public transit timetables back home.",
+          "sq": "Ai dikur nuk kontrollonte oraret e transportit publik në vendlindje.",
+          "tokens": [
+            "He",
+            "didn't",
+            "use",
+            "to",
+            "check",
+            "public",
+            "transit",
+            "timetables",
+            "back",
+            "home"
+          ]
+        },
+        {
+          "en": "Did you use to meet your friends at the neighborhood bakery?",
+          "sq": "A takoheshe dikur me miqtë te furra e bukës e lagjes?",
+          "tokens": [
+            "Did",
+            "you",
+            "use",
+            "to",
+            "meet",
+            "your",
+            "friends",
+            "at",
+            "the",
+            "neighborhood",
+            "bakery"
+          ]
+        },
+        {
           "en": "It felt hard at first, but now I am used to working remotely.",
           "sq": "Në fillim u duk e vështirë, por tani jam mësuar të punoj nga distanca.",
           "tokens": [
@@ -89,23 +128,66 @@
             "working",
             "remotely"
           ]
+        },
+        {
+          "en": "We are steadily getting used to eating dinner before seven o'clock.",
+          "sq": "Po mësohemi pak nga pak të hamë darkë para orës shtatë.",
+          "tokens": [
+            "We",
+            "are",
+            "steadily",
+            "getting",
+            "used",
+            "to",
+            "eating",
+            "dinner",
+            "before",
+            "seven",
+            "o'clock"
+          ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "I am used to play as a kid. / I'm used to drive in traffic.",
-      "right": "I used to play as a kid. / I'm used to driving in traffic.",
-      "whySq": "Për 'dikur' nuk vihet 'am/was' ('used to play'); për 'jam mësuar me' përdoret 'am/is/are used to + -ing'."
+      "titleSq": "3 kurthet më të mëdha për nxënësit shqiptarë",
+      "wrong": "1) I am used to live there.  2) I didn't used to like tea.  3) I'm used to drive in traffic.",
+      "right": "1) I used to live there.  2) I didn't use to like tea.  3) I'm used to driving in traffic.",
+      "whySq": "1) Për 'dikur' s'vihet kurrë 'am/was'. 2) Pas 'did / didn't' bie '-d' dhe shkruhet 'use to'. 3) Pas 'am/is/are/get used to' folja merr detyrimisht '-ing' sepse 'to' është parafjalë."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila pyetje është gramatikisht e saktë për një zakon të së kaluarës?",
+      "options": [
+        "Did you used to play chess with your uncle?",
+        "Were you use to play chess with your uncle?",
+        "Did you use to play chess with your uncle?",
+        "Do you used to play chess with your uncle?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Me ndihmësen 'Did', folja kthehet në formën bazë pa '-d': 'Did you use to play...?'"
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si plotësohet saktë fjalia: \"Doctors are used to ___ long hospital shifts.\"?",
+      "options": [
+        "working",
+        "work",
+        "worked",
+        "to work"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Be used to' ndiqet nga forma '-ing' ('working') ose nga një emër ('long shifts')."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-used-to-vs-be-used-to",
     "slug": "b1-used-to-vs-be-used-to",
-    "titleSq": "Dallimi mes used to + folje dhe be used to + -ing",
-    "explanationSq": "1) 'used to + folje bazë' tregon zakon të VJETËR që nuk ekziston më: 'I used to drink three coffees a day' (dikur po, tani jo). Pyetja dhe mohimi: 'Did you USE to...? / didn't USE to...' (pa -d). 2) 'be used to + -ing / emër' do të thotë 'jam mësuar me': 'I am used to waking up early' (nuk më duket më e vështirë). 'Get used to + -ing' = po mësohem gradualisht.",
-    "albanianContrastSq": "Këtu ka dy kurthe të mëdha: 1) Shqipfolësit thonë gabimisht 'I am used to go' kur duan të thonë 'dikur shkoja' (duhet 'I used to go', pa 'am'!); 2) Kur thua 'jam mësuar të zgjohem herët', 'to' te 'be used to' është parafjalë, ndaj duhet '-ing' ('I'm used to waking up', JO 'wake up')!",
+    "titleSq": "Dallimi mes used to + folje dhe be/get used to + -ing",
+    "explanationSq": "1) 'used to + folje bazë' tregon zakon ose gjendje të VJETËR që nuk ekziston më: 'I used to live in Korça' (dikur po, tani jo). Pyetja dhe mohimi humbin '-d': 'Did you USE to...? / didn't USE to...'. 2) 'be used to + -ing / emër' do të thotë 'jam mësuar me': 'I am used to waking up early' (tashmë është normale për mua). 'Get used to + -ing / emër' = po mësohem gradualisht me diçka të re.",
+    "albanianContrastSq": "Këtu ka tri kurthe tipike për shqipfolësit: 1) Shtohet gabimisht 'am/was' kur thua 'dikur' ('I am used to live' -> duhet 'I used to live'); 2) Lihet '-d' te mohimi dhe pyetja ('didn't used to / Did you used to' -> duhet 'didn't use to / Did you use to'); 3) Harrohet '-ing' pas parafjalës 'to' te 'be/get used to' ('I'm used to drive' -> duhet 'I'm used to driving').",
     "commonErrors": [
       {
         "wrong": "When I was a child, I am used to play football outside.",
@@ -118,6 +200,12 @@
         "right": "Don't worry, I'm used to driving in heavy traffic.",
         "noteSq": "Pas 'be used to / get used to' vjen gjithmonë '-ing' ose emër ('driving').",
         "errorTag": "ALB_PREPOSITION"
+      },
+      {
+        "wrong": "I didn't used to check tram schedules back home.",
+        "right": "I didn't use to check tram schedules back home.",
+        "noteSq": "Pasi 'didn't' merr kohën e shkuar, shkruhet 'use to' pa '-d'.",
+        "errorTag": "ALB_DO_SUPPORT"
       }
     ],
     "cefr": "B1"
@@ -129,112 +217,114 @@
       "promptSq": "Cila fjali do të thotë 'Jam mësuar me zgjimin herët tani'?",
       "options": [
         "I used to wake up early.",
-        "I'm used to wake up early.",
-        "Despite he studied late, he felt energized.",
-        "I'm used to waking up early."
+        "I'm used to wake up early every day.",
+        "I'm used to waking up early.",
+        "I didn't use to wake up early at all."
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Be used to + -ing' tregon që je mësuar tashmë."
+      "explanationSq": "'Be used to + -ing' ('I'm used to waking up early') tregon gjendjen aktuale se je mësuar tashmë."
     },
     {
       "id": "b1-u10-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me foljen e saktë pas 'getting used to':",
-      "sentenceWithBlank": "She is slowly getting used to ___ from home.",
+      "promptSq": "Plotëso me formën e saktë të foljes 'work' pas 'getting used to':",
+      "sentenceWithBlank": "She is steadily getting used to ___ from home.",
       "accepted": [
         "working"
-      ],
-      "options": [
-        "working",
-        "work",
-        "worked",
-        "to work"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Get used to + -ing' ('getting used to working')."
+      "explanationSq": "'To' te 'get used to' është parafjalë, ndaj folja merr '-ing': 'getting used to working'."
     },
     {
       "id": "b1-u10-l2-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Unë dikur luaja basketboll pas shkolle.",
+      "promptSq": "Ndërto fjalinë: Unë dikur luaja basketboll në lagjen time pas shkolle.",
       "tokens": [
         "I",
         "used",
         "to",
         "play",
         "basketball",
+        "in",
+        "my",
+        "neighborhood",
         "after",
         "school",
-        "is",
-        "are",
-        "the"
+        "am",
+        "playing",
+        "getting"
       ],
       "acceptedEn": [
-        "I used to play basketball after school."
+        "I used to play basketball in my neighborhood after school."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Used to + play' për zakonin e së shkuarës."
+      "explanationSq": "'I used to play' (pa 'am' dhe me foljen bazë 'play') tregon zakon të dikurshëm."
     },
     {
       "id": "b1-u10-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë (kujdes 'did ... use to'):",
+      "promptSq": "Vendos fjalët në rendin e saktë (kujdes 'Did ... use to'):",
       "tokens": [
         "Did",
         "you",
         "use",
         "to",
         "live",
-        "nearby"
+        "near",
+        "the",
+        "old",
+        "transit",
+        "station"
       ],
       "acceptedEn": [
-        "Did you use to live nearby?"
+        "Did you use to live near the old transit station?"
       ],
       "errorTags": [
         "ALB_DO_SUPPORT"
       ],
-      "explanationSq": "Me 'Did' në pyetje hiqet '-d' te 'use to'."
+      "explanationSq": "Me 'Did' në pyetje hiqet '-d' te 'use to': 'Did you use to live...?'"
     },
     {
       "id": "b1-u10-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Dikur pija shumë sheqer, por tani jo.",
+      "promptSq": "Përkthe në anglisht: Dikur pija shumë sheqer në kafe, por tani jo më.",
       "acceptedEn": [
-        "I used to take a lot of sugar, not anymore.",
-        "I used to eat a lot of sugar, but not anymore.",
-        "I used to have a lot of sugar."
+        "I used to take a lot of sugar in my coffee, but not anymore.",
+        "I used to put a lot of sugar in my coffee, but not anymore.",
+        "I used to have a lot of sugar in coffee, but not anymore.",
+        "I used to take a lot of sugar in coffee, not anymore."
       ],
-      "hintSq": "Përdor 'I used to ...'",
+      "hintSq": "Përdor 'I used to take/put ... but not anymore.'",
       "errorTags": [],
-      "explanationSq": "'Used to' tregon diçka që ka ndryshuar."
+      "explanationSq": "'I used to...' tregon një zakon të vjetër që tashmë e ke lënë."
     },
     {
       "id": "b1-u10-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali zbaton 100% saktë rregullin e 'be used to'?",
       "options": [
-        "Don't worry, I'm used to driving in heavy traffic.",
-        "Don't worry, I'm used to drive in heavy traffic.",
+        "Don't worry, I'm used to drive in heavy city traffic.",
         "Don't worry, I used to driving in heavy traffic.",
-        "Don't worry, I'm use to drive in heavy traffic."
+        "Don't worry, I'm use to drive in heavy traffic.",
+        "Don't worry, I'm used to driving in heavy traffic."
       ],
-      "correctIndex": 0,
-      "explanationSq": "Pas 'be used to / get used to' vjen gjithmonë '-ing' ose emër ('driving'). Forma e saktë: \"Don't worry, I'm used to driving in heavy traffic.\".",
+      "correctIndex": 3,
       "errorTags": [
         "ALB_PREPOSITION"
-      ]
+      ],
+      "explanationSq": "Pas 'am/is/are used to' duhet patjetër '-ing': 'I'm used to driving in heavy traffic.'"
     },
     {
       "id": "b1-u10-l02-grammar-ex07",
       "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Në fillim u duk e vështirë, por tani jam mësuar të punoj nga distanca.\"",
+      "promptSq": "Ndërto fjalinë: \"Në fillim u duk e vështirë, por tani jam mësuar të punoj nga distanca.\"",
       "tokens": [
         "It",
         "felt",
@@ -249,17 +339,93 @@
         "to",
         "working",
         "remotely",
-        "is",
-        "are",
-        "the"
+        "work",
+        "was",
+        "get"
       ],
       "acceptedEn": [
         "It felt hard at first, but now I am used to working remotely."
       ],
-      "explanationSq": "Fjalia e saktë është: \"It felt hard at first, but now I am used to working remotely.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'Now I am used to working remotely' tregon përshtatjen e plotë aktuale."
+    },
+    {
+      "id": "b1-u10-l02-grammar-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso mohimin e 'used to' (kujdes pa '-d'!):",
+      "sentenceWithBlank": "My brother didn't ___ to enjoy quiet evenings when he was in college.",
+      "accepted": [
+        "use"
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Pasi 'didn't' e mbart kohën e shkuar, shkruhet 'didn't use to' (pa '-d')."
+    },
+    {
+      "id": "b1-u10-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me vëmendje dallimin dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "She used to live in a tiny mountain village, so she wasn't used to loud city traffic.",
+      "options": [
+        "Ajo jeton ende në një fshat malor dhe i pëlqen trafiku i qytetit.",
+        "Ajo u mësua menjëherë me zhurmën sepse dikur jetonte në qendër.",
+        "Ajo dikur jetonte në një fshat të vogël malor, ndaj nuk ishte mësuar me trafikun e zhurmshëm.",
+        "Ajo nuk jetonte dikur në fshat, por tani po mësohet me jetën malore."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Used to live' = dikur jetonte; 'wasn't used to loud city traffic' = nuk ishte mësuar me trafikun e zhurmshëm."
+    },
+    {
+      "id": "b1-u10-l02-grammar-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'be used to': Tani jam mësuar të zgjohem në orën gjashtë.",
+      "acceptedEn": [
+        "Now I am used to waking up at six.",
+        "Now I'm used to waking up at six.",
+        "I am used to waking up at six now.",
+        "I'm used to waking up at six now.",
+        "Now I am used to waking up at six o'clock.",
+        "Now I'm used to waking up at six o'clock."
+      ],
+      "hintSq": "Përdor 'am used to + waking up'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas 'am used to' përdoret forma '-ing': 'waking up at six'."
+    },
+    {
+      "id": "b1-u10-l02-grammar-ex11",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur të foljes 'ride' ose 'take' pas 'used to':",
+      "sentenceWithBlank": "After six months in Vienna, Valbona is completely used to ___ the tram every morning.",
+      "accepted": [
+        "riding",
+        "taking"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Is completely used to riding/taking' — parafjalën 'to' e ndjek patjetër forma '-ing'."
+    },
+    {
+      "id": "b1-u10-l02-grammar-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pyetjen në anglisht: A shkoje dikur me biçikletë në shkollë kur ishe i ri?",
+      "acceptedEn": [
+        "Did you use to cycle to school when you were young?",
+        "Did you use to ride a bike to school when you were young?",
+        "Did you use to go to school by bike when you were young?",
+        "Did you use to ride a bicycle to school when you were young?"
+      ],
+      "hintSq": "Fillo me 'Did you use to ...' (pa '-d'!).",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Pyetja për zakonet e së shkuarës ndërtohet me 'Did you use to + folje bazë?'."
     }
   ]
 }

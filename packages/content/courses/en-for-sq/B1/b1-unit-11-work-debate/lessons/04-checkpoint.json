@@ -1,138 +1,221 @@
 {
   "id": "b1-u11-l04-checkpoint",
   "unitId": "b1-u11-work-debate",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Argumentimi dhe kontrastet (Although, Despite, Whereas)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 7,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u11-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë që shmang të gjitha kurthet e shqipes me 'even though / although / despite':",
       "options": [
-        "Even though he studied late, he felt energized.",
-        "Although he studied late, but he felt energized.",
-        "Despite he studied late, he felt energized.",
-        "Na mbaroi koha para se ta mbaronim slajdin e fundit."
+        "Even though the deadline moved forward, the team delivered clean output.",
+        "Although the deadline moved forward unexpectedly this morning, but the team delivered clean output.",
+        "Despite the deadline moved forward, they delivered.",
+        "Even though of the tight deadline, they delivered clean output."
       ],
       "correctIndex": 0,
       "errorTags": [
+        "ALB_PREPOSITION",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Even though + fjali e plotë' pa 'but'."
+      "explanationSq": "'Even though + kryefjalë + folje' nuk merr kurrë 'but' pas presjes dhe nuk merr 'of'."
     },
     {
       "id": "b1-u11-l4-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso pa 'of' pas 'despite':",
-      "sentenceWithBlank": "We enjoyed the hike despite the ___ weather.",
+      "promptSq": "Plotëso me NJË fjalë para frazës emërore 'the sudden mandate' (pa 'of'!):",
+      "sentenceWithBlank": "___ the sudden mandate, both departments kept the discussion polite and constructive.",
       "accepted": [
-        "cold",
-        "rainy",
-        "windy",
-        "bad"
-      ],
-      "options": [
-        "cold",
-        "of cold",
-        "because",
-        "although"
+        "Despite"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Despite' ndiqet direkt nga emri ('the cold weather')."
+      "explanationSq": "'Despite' ndiqet drejtpërdrejt nga emri ('the sudden mandate') pa parafjalën 'of'."
     },
     {
       "id": "b1-u11-l4-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Nga njëra anë, është fleksibël.",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Nga njëra anë, ajo rrit autonominë; nga ana tjetër, rrit izolimin.\"",
       "tokens": [
-        "On",
-        "the",
         "one",
+        "On",
+        "hand",
+        "the",
+        "boosts",
+        "it",
+        "autonomy",
+        "on",
+        "other",
+        "the",
         "hand",
         "it",
-        "is",
-        "flexible",
-        "to",
-        "are",
-        "a"
+        "increases",
+        "isolation",
+        "but",
+        "of",
+        "however"
       ],
       "acceptedEn": [
-        "On the one hand, it is flexible."
+        "On the one hand, it boosts autonomy; on the other hand, it increases isolation."
       ],
       "errorTags": [
         "ALB_SUBJECT_DROP",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'On the one hand' + kryefjala 'it'."
+      "explanationSq": "'On the one hand..., on the other hand...' + kryefjala e domosdoshme 'it' në të dyja pjesët."
     },
     {
       "id": "b1-u11-l4-ex4",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Pavarësisht vonesës, takimi shkoi shkëlqyeshëm.",
+      "promptSq": "Përkthe duke përdorur 'Despite' ose 'In spite of': Pavarësisht vonesës, takimi shkoi shkëlqyeshëm.",
       "acceptedEn": [
         "Despite the delay, the meeting went great.",
         "Despite the delay, the meeting went very well.",
-        "In spite of the delay, the meeting went great."
+        "In spite of the delay, the meeting went great.",
+        "In spite of the delay, the meeting went very well."
       ],
-      "hintSq": "Përdor 'Despite the delay...'",
+      "hintSq": "Përdor 'Despite the delay,...' (kurrë 'Despite of') ose 'In spite of the delay,...'.",
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Despite' pa 'of'!"
+      "explanationSq": "'Despite' pa 'of' dhe 'in spite of' me 'of' — të dyja pasohen nga emri 'the delay'."
     },
     {
       "id": "b1-u11-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "Remote work saves time, whereas office work makes quick chats easier.",
+      "promptSq": "Dëgjo fjalinë krahasuese dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Offsite work saves commute time, whereas onsite collaboration makes quick mentoring easier.",
       "options": [
-        "Asnjë nga opsionet nuk ka avantazhe.",
-        "Negocimi i pagës është i pamundur.",
-        "Me sa di unë...",
-        "Puna në distancë kursen kohë, ndërsa puna në zyrë i lehtëson bisedat e shpejta."
+        "Puna në zyrë kursen kohë udhëtimi, ndërsa puna në distancë ndihmon mentorimin e shpejtë.",
+        "As puna në zyrë dhe as puna në distancë nuk kanë ndonjë avantazh të qartë.",
+        "Puna jashtë zyre kursen kohën e udhëtimit, ndërsa bashkëpunimi në zyrë e lehtëson mentorimin e shpejtë.",
+        "Drejtimi e ndaloi mentorimin në zyrë sepse udhëtimi zgjat shumë."
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "errorTags": [],
-      "explanationSq": "'Whereas' = ndërsa / kurse."
+      "explanationSq": "'Whereas' = ndërsa / kurse — krahason drejtpërdrejt 'offsite work' me 'onsite collaboration'."
     },
     {
       "id": "b1-u11-l4-ex6",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë për rezultatin e debatit:",
       "tokens": [
-        "Both",
         "sides",
-        "reached",
+        "Both",
         "a",
+        "reached",
+        "compromise",
         "fair",
-        "compromise"
+        "their",
+        "despite",
+        "objections",
+        "initial"
       ],
       "acceptedEn": [
-        "Both sides reached a fair compromise."
+        "Both sides reached a fair compromise despite their initial objections."
       ],
       "errorTags": [
+        "ALB_FALSE_FRIEND",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Reach a compromise' = arrij një kompromis."
+      "explanationSq": "'Reach a fair compromise' (arrij një kompromis të drejtë) + 'despite their initial objections'."
     },
     {
       "id": "b1-u11-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"perspective\"?",
+      "promptSq": "Përsëritje fjalori B1 — çfarë nënkupton 'hallucination' kur flitet për mjetet e inteligjencës artificiale?",
       "options": [
-        "çdo ditë",
-        "këndeveshtrim / perspektivë",
-        "në kohë",
-        "në mëngjes"
+        "Një udhëzim i rreptë që i ndalon të gjitha ekipet të punojnë nga shtëpia gjatë gjithë vitit.",
+        "Një fakt, statistikë ose referencë e shpikur me bindje nga një algoritëm IA.",
+        "Një anketë anonime për moralin e ekipit.",
+        "Një lëshim i ndërsjellë gjatë një debati në zyrë."
       ],
       "correctIndex": 1,
-      "explanationSq": "\"perspective\" do të thotë \"këndeveshtrim / perspektivë\". Shembull: \"From my perspective, teamwork matters more than speed.\"",
-      "errorTags": []
+      "errorTags": [],
+      "explanationSq": "Në kontekstin e IA-së, 'hallucination' është kur algoritmi shpik të dhëna ose citime sikur të jenë të sakta."
+    },
+    {
+      "id": "b1-u11-l04-checkpoint-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso ndajfoljen lidhëse të kontrastit ('megjithatë') pas pikës dhe para presjes:",
+      "sentenceWithBlank": "The new workflow had one clear limitation. ___, every squad voted to keep using it.",
+      "accepted": [
+        "Nevertheless",
+        "However",
+        "Nonetheless"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në fillim të fjalisë së dytë para presjes përdoret 'Nevertheless,', 'However,' ose 'Nonetheless,'."
+    },
+    {
+      "id": "b1-u11-l04-checkpoint-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'Despite' (+ emër ose -ing): Although the algorithm is fast, it still needs human oversight.",
+      "acceptedEn": [
+        "Despite its speed, the algorithm still needs human oversight.",
+        "Despite being fast, the algorithm still needs human oversight.",
+        "Despite the fast algorithm, it still needs human oversight.",
+        "Despite the algorithm being fast, it still needs human oversight."
+      ],
+      "hintSq": "Përdor 'Despite being fast, the algorithm still needs human oversight.' ose 'Despite its speed, ...'",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Shndërrim klasik B1: 'Although the algorithm is fast' → 'Despite being fast' ose 'Despite its speed' (kurrë 'Despite of'!)"
+    },
+    {
+      "id": "b1-u11-l04-checkpoint-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor 100% saktë strukturën 'despite the fact that'?",
+      "options": [
+        "Despite that the algorithm works quickly, our team still checks every single citation before emailing clients.",
+        "Despite of the fact that it works quickly, we check citations.",
+        "In spite the fact that it works quickly, we check it.",
+        "Despite the fact that the algorithm works quickly, we verify every citation."
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Para një fjalie të plotë pas 'despite' duhen saktësisht katër fjalët 'Despite the fact that'."
+    },
+    {
+      "id": "b1-u11-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'Although' ose 'Even though': Despite having strong merits, the mandate faced several objections.",
+      "acceptedEn": [
+        "Although the mandate had strong merits, it faced several objections.",
+        "Even though the mandate had strong merits, it faced several objections.",
+        "Although it had strong merits, the mandate faced several objections.",
+        "Even though it had strong merits, the mandate faced several objections."
+      ],
+      "hintSq": "Ktheje 'having strong merits' në fjali të plotë me Past Simple ('had strong merits'), pa 'but'!",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Gerundi 'having' pas 'Despite' kthehet në 'had' pas 'Although / Even though' (në të njëjtën kohë me 'faced')."
+    },
+    {
+      "id": "b1-u11-l04-checkpoint-ex12",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo deklaratën përmbyllëse dhe zgjidh përfundimin e saktë:",
+      "audioTextEn": "Looking at the bigger picture, a balanced guideline protects data privacy while lifting team morale and weekly throughput.",
+      "options": [
+        "Një udhëzues i balancuar mbron privatësinë e të dhënave ndërsa rrit moralin e ekipit dhe kapacitetin javor.",
+        "Mbrojtja e privatësisë së të dhënave ul gjithmonë moralin e ekipit dhe realizimin javor.",
+        "Ekipet duhet të zgjedhin ose privatësinë ose moralin, sepse nuk mund t'i kenë të dyja.",
+        "Një detyrim i rreptë është më efektiv sesa një udhëzues i balancuar."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Fjala kyçe 'balanced guideline' lidh mbrojtjen e privatësisë ('data privacy') me rritjen e moralit dhe realizimit ('morale and weekly throughput')."
     }
   ]
 }

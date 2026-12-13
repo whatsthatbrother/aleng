@@ -256,8 +256,8 @@ function matchesFalseFriendWord(text: string): boolean {
   return false;
 }
 
-// Track A1-A2 combined lemmas so no lemma is introduced as new in two units across A1-A2
-const a1a2Lemmas = new Map<string, string>();
+// Track A1-A2-B1 combined lemmas so no lemma is introduced as new in two units across A1-B1
+const a1a2b1Lemmas = new Map<string, string>();
 
 for (const levelDir of levelDirs) {
   const levelPath = path.join(courseRoot, levelDir.name);
@@ -696,6 +696,8 @@ for (const levelDir of levelDirs) {
   const levelExerciseSigs = new Map<string, string>();
   const mcqIndexCounts = [0, 0, 0, 0];
   let mcqTotal = 0;
+  let mcqLongestStrict = 0;
+  let mcqShortestStrict = 0;
   const lsIndexCounts = [0, 0, 0, 0];
   let lsTotal = 0;
 
@@ -885,11 +887,15 @@ for (const levelDir of levelDirs) {
               (unitDistractorGroups.get(distKey) ?? 0) + 1
             );
           }
-          // Track correctIndex distribution per level
+          // Track correctIndex distribution (and MCQ option-length balance) per level
           if (ex.options.length === 4 && ex.correctIndex >= 0 && ex.correctIndex < 4) {
             if (ex.kind === "multiple_choice") {
               mcqTotal += 1;
               mcqIndexCounts[ex.correctIndex] = (mcqIndexCounts[ex.correctIndex] ?? 0) + 1;
+              const optLens = ex.options.map((o) => o.trim().length);
+              const cLen = optLens[ex.correctIndex] ?? 0;
+              if (cLen === Math.max(...optLens)) mcqLongestStrict += 1;
+              if (cLen === Math.min(...optLens)) mcqShortestStrict += 1;
             } else {
               lsTotal += 1;
               lsIndexCounts[ex.correctIndex] = (lsIndexCounts[ex.correctIndex] ?? 0) + 1;
@@ -952,7 +958,7 @@ for (const levelDir of levelDirs) {
       }
     }
 
-    // Rule: no new lemma repeated across units of the same level (and across A1-A2 combined)
+    // Rule: no new lemma repeated across units of the same level (and across A1-B1 combined)
     for (const lm of unitLemmas) {
       if (levelLemmas.has(lm)) {
         errors.push(
@@ -961,14 +967,23 @@ for (const levelDir of levelDirs) {
       } else {
         levelLemmas.set(lm, unit.id);
       }
-      if (level.code === "A1" || level.code === "A2") {
-        if (a1a2Lemmas.has(lm)) {
+      if (level.code === "A1" || level.code === "A2" || level.code === "B1") {
+        if (a1a2b1Lemmas.has(lm)) {
           errors.push(
-            `Lemma "${lm}" repeated across A1-A2 units: "${a1a2Lemmas.get(lm)}" and "${unit.id}"`
+            `Lemma "${lm}" repeated across A1-B1 units: "${a1a2b1Lemmas.get(lm)}" and "${unit.id}"`
           );
         } else {
-          a1a2Lemmas.set(lm, unit.id);
+          a1a2b1Lemmas.set(lm, unit.id);
         }
+      }
+    }
+
+    if (level.code === "B1") {
+      if (unit.lessonIds.length < 10) {
+        errors.push(`B1 unit "${unit.id}" has only ${unit.lessonIds.length} lessons (minimum 10)`);
+      }
+      if (unitLemmas.size < 50) {
+        errors.push(`B1 unit "${unit.id}" has only ${unitLemmas.size} unique lemmas (minimum 50)`);
       }
     }
 
@@ -988,6 +1003,20 @@ for (const levelDir of levelDirs) {
       if (pct > 0.35) {
         errors.push(
           `Level ${level.code} multiple_choice has ${(pct * 100).toFixed(1)}% answers at correctIndex=${idx} (max 35%)`
+        );
+      }
+    }
+    if (level.code === "B1") {
+      const longPct = mcqLongestStrict / mcqTotal;
+      const shortPct = mcqShortestStrict / mcqTotal;
+      if (longPct >= 0.4) {
+        errors.push(
+          `Level B1 lesson multiple_choice has ${(longPct * 100).toFixed(1)}% longest-correct options (must be < 40%)`
+        );
+      }
+      if (shortPct >= 0.4) {
+        errors.push(
+          `Level B1 lesson multiple_choice has ${(shortPct * 100).toFixed(1)}% shortest-correct options (must be < 40%)`
         );
       }
     }

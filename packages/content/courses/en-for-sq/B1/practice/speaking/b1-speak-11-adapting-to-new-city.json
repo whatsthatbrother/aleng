@@ -1,0 +1,119 @@
+{
+  "id": "b1-speak-11-adapting-to-new-city",
+  "cefr": "B1",
+  "titleSq": "Përshtatja në një qytet të ri: Zakonet e dikurshme dhe jeta tani",
+  "settingSq": "Je duke ngrënë drekë me Jonasin, një koleg ndërkombëtar në Mynih, tre muaj pasi u shpërngule për punë. Bisedoni për atë që bëje dikur në vendlindje dhe me çfarë po mësohesh në qytetin e ri.",
+  "aiPersonaName": "Jonas",
+  "aiPersonaRoleSq": "Koleg ndërkombëtar në Mynih",
+  "xp": 30,
+  "goalsSq": [
+    "Përshkruan zakonet e dikurshme në vendlindje me 'used to + folje' ose 'would + folje' (pa 'am/was')",
+    "Tregon çfarë NUK bëje dikur me mohimin e saktë 'didn't use to + folje'",
+    "Shpjegon me çfarë po mësohesh ende me 'getting used to + -ing / emër'",
+    "Tregon me çfarë je mësuar tashmë me 'I'm used to + -ing / emër' dhe shprehjen 'get the hang of'",
+    "Reflekton si i ruan traditat e tua ('preserve') ndërsa përqafon jetesën e re ('embrace')"
+  ],
+  "targetPhrases": [
+    "Back in the day, I used to...",
+    "I didn't use to worry about...",
+    "I'm still getting used to + -ing...",
+    "Now I'm used to + -ing and I've got the hang of...",
+    "Sooner or later, you start to feel at home."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "You've been in Munich for three months now! What did your daily routine use to look like back home before you moved?",
+      "aiTranslationSq": "Ke bërë tre muaj në Mynih tani! Si dukej dikur rutina jote e përditshme në vendlindje para se të shpërnguleshe?",
+      "goalSq": "Përshkruaj dy zakone të dikurshme me 'I used to + folje' (pa 'am/was') duke përmendur lagjen ose ritmin e jetës.",
+      "hintEn": "Back home, I used to walk to work at a relaxed pace and meet friends in my neighborhood every afternoon.",
+      "acceptedKeywords": [
+        "used to",
+        "back home",
+        "pace",
+        "neighborhood",
+        "walk",
+        "coffee",
+        "friends",
+        "would"
+      ],
+      "sampleReplyEn": "Back home, I used to walk everywhere in my neighborhood at a relaxed pace, and my friends and I would meet for coffee every afternoon."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "That sounds so warm and social! Was there anything about living here that gave you mild culture shock because you didn't use to do it before?",
+      "aiTranslationSq": "Tingëllon kaq e ngrohtë dhe shoqërore! A kishte diçka te jetesa këtu që të shkaktoi një shok të lehtë kulturor sepse dikur nuk e bëje?",
+      "goalSq": "Përdor mohimin 'I didn't use to + folje' (pa -d) dhe përmend 'punctuality', 'transit' ose 'culture shock'.",
+      "hintEn": "Yes! I didn't use to check transit schedules or worry about strict punctuality, so that felt unfamiliar at first.",
+      "acceptedKeywords": [
+        "didn't use to",
+        "did not use to",
+        "punctuality",
+        "transit",
+        "unfamiliar",
+        "culture shock",
+        "schedules",
+        "quiet"
+      ],
+      "sampleReplyEn": "Yes, definitely! I didn't use to check public transit timetables or plan meetups weeks ahead, so the strict punctuality gave me mild culture shock at first."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Haha, German timetables definitely take a bit of getting used to! Is there anything you are still getting used to after three months?",
+      "aiTranslationSq": "Haha, oraret gjermane me siguri duan pak kohë sa të mësohesh! A ka ende diçka me të cilën po mësohesh pas tre muajsh?",
+      "goalSq": "Përdor 'I'm still getting used to + folje-ing / emër' dhe shpjego pse kërkon kohë.",
+      "hintEn": "I'm still getting used to eating dinner early and making small talk in German, though it gets easier steadily.",
+      "acceptedKeywords": [
+        "getting used to",
+        "eating",
+        "waking",
+        "speaking",
+        "living",
+        "small talk",
+        "quiet",
+        "takes",
+        "steadily"
+      ],
+      "sampleReplyEn": "I'm still getting used to eating dinner at six and seeing shops close on Sundays, though it takes a bit of getting used to and feels easier every week."
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "You're making awesome progress, honestly. What parts of your new lifestyle are you already completely used to now?",
+      "aiTranslationSq": "Po bën përparim të shkëlqyer, sinqerisht. Me cilat pjesë të stilit tënd të ri të jetesës je mësuar plotësisht tani?",
+      "goalSq": "Përdor 'I'm used to + folje-ing / emër' dhe shprehjen 'get the hang of' ose 'settle in'.",
+      "hintEn": "Now I'm used to cycling to the office and riding the subway, and I've finally got the hang of local manners.",
+      "acceptedKeywords": [
+        "am used to",
+        "i'm used to",
+        "used to",
+        "hang of",
+        "cycling",
+        "riding",
+        "working",
+        "transit",
+        "manners",
+        "settled"
+      ],
+      "sampleReplyEn": "Now I'm used to riding the subway every morning and working in a quieter office, and I've finally got the hang of local manners and daily transit."
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "I'm really glad you're settling in well! How do you avoid feeling homesick while building a life overseas?",
+      "aiTranslationSq": "Më vjen vërtet mirë që po rehatohesh! Si e shmang mallin për shtëpinë ndërsa ndërton një jetë jashtë vendit?",
+      "goalSq": "Trego si e ruan një zakon/ritual nga shtëpia ('preserve') ndërsa përqafon jetën e re ('embrace' / 'feel at home').",
+      "hintEn": "I preserve my morning coffee ritual and call my family, while embracing new pastimes so I start to feel at home.",
+      "acceptedKeywords": [
+        "preserve",
+        "embrace",
+        "ritual",
+        "coffee",
+        "homesick",
+        "feel at home",
+        "sooner or later",
+        "thrive",
+        "family"
+      ],
+      "sampleReplyEn": "I preserve my morning coffee ritual and video-call my family on Sundays, while embracing new weekend pastimes here—sooner or later, you really start to feel at home."
+    }
+  ]
+}

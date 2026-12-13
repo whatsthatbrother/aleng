@@ -1,0 +1,311 @@
+{
+  "id": "b1-u11-work-debate-l03d-speaking",
+  "unitId": "b1-u11-work-debate",
+  "order": 8,
+  "type": "speaking",
+  "titleSq": "Të folur: Prezantimi i një propozimi ekipor (Pros & Cons)",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-speak-03-pitching-project-idea",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për bisedën me Elonën (Drejtuese Ekipi)",
+      "en": "From my point of view...  •  Although teammates feel shy...  •  On the one hand..., on the other hand..., whereas...  •  Despite the tight schedule...",
+      "noteSq": "Elona kërkon një propozim praktik për të përmirësuar komunikimin e ekipit në anglisht me klientët ndërkombëtarë. Përgatitu t'i përgjigjesh me 5 hapa të strukturuar: 1) prezanto avantazhin, 2) zbut hezitimin me 'although', 3) krahaso formatet me 'whereas', 4) ofro një pilot me 'despite', 5) mbyll me një kriter të matshëm."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model i shkëmbimeve kyçe me Elonën",
+      "items": [
+        {
+          "en": "Elona: \"What workflow or training proposition would you like to pitch?\" → Ti: \"From my point of view, running a twenty-minute weekly peer-review session has one huge advantage.\"",
+          "sq": "Hapi 1: Prezantimi i propozimit me 'From my point of view' dhe 'advantage'",
+          "tokens": [
+            "From",
+            "my",
+            "point",
+            "of",
+            "view",
+            "running",
+            "a",
+            "weekly",
+            "session",
+            "has",
+            "one",
+            "huge",
+            "advantage"
+          ]
+        },
+        {
+          "en": "Elona: \"A few teammates feel nervous about making mistakes.\" → Ti: \"Although a few teammates feel nervous at first, small supportive groups help everyone gain confidence.\"",
+          "sq": "Hapi 2: Përgjigje ndaj kundërshtimit me 'Although' (pa 'but'!)",
+          "tokens": [
+            "Although",
+            "a",
+            "few",
+            "teammates",
+            "feel",
+            "nervous",
+            "at",
+            "first",
+            "small",
+            "groups",
+            "help",
+            "everyone",
+            "gain",
+            "confidence"
+          ]
+        },
+        {
+          "en": "Elona: \"How does a four-hour monthly seminar compare?\" → Ti: \"On the one hand, a monthly seminar covers broad theory; on the other hand, it disrupts delivery, whereas short weekly sessions build consistent habits.\"",
+          "sq": "Hapi 3: Krahasimi i dy formateve me 'on the other hand' dhe 'whereas'",
+          "tokens": [
+            "On",
+            "the",
+            "one",
+            "hand",
+            "a",
+            "monthly",
+            "seminar",
+            "covers",
+            "broad",
+            "theory",
+            "whereas",
+            "weekly",
+            "sessions",
+            "build",
+            "habits"
+          ]
+        },
+        {
+          "en": "Elona: \"Our sprint schedule is very tight. Could we offer a fair compromise?\" → Ti: \"Despite the tight schedule, we can start with an optional six-week pilot as a balanced compromise.\"",
+          "sq": "Hapi 4: Kompromisi me 'Despite' (pa 'of'!)",
+          "tokens": [
+            "Despite",
+            "the",
+            "tight",
+            "schedule",
+            "we",
+            "can",
+            "start",
+            "with",
+            "an",
+            "optional",
+            "six-week",
+            "pilot",
+            "as",
+            "a",
+            "balanced",
+            "compromise"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin 1 të skenarit «Prezantimi i një ideje në ekip», Elona pyet çfarë propozimi do të prezantosh. Cila përgjigje është më bindëse dhe gramatikisht e saktë?",
+      "options": [
+        "To be honest, international clients already speak English too fast and no weekly workshop will ever fix that issue.",
+        "From my point of view, a short weekly peer-review session has one clear advantage: real client practice.",
+        "We should cancel all weekly meetings.",
+        "Although we need better English, but I have no suggestion to pitch today."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përgjigjja model hapet me 'From my point of view', propozon seancën javore dhe përmend menjëherë një 'advantage' të qartë."
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso lidhëzën në përgjigjen ndaj shqetësimit të Elonës (hapi 2, pa 'but' pas presjes!):",
+      "sentenceWithBlank": "___ a few teammates feel nervous at first, small supportive groups help everyone gain confidence.",
+      "accepted": [
+        "Although",
+        "Even though"
+      ],
+      "errorTags": [],
+      "explanationSq": "Përgjigjja e hapit 2 përdor 'Although / Even though' para fjalisë së plotë ('a few teammates feel nervous')."
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Elonës në hapin 3 të skenarit dhe zgjidh përgjigjen më të balancuar me 'whereas':",
+      "audioTextEn": "Another director suggested booking a single four-hour seminar once a month instead. Let's weigh the pros and cons—how do the two formats compare?",
+      "options": [
+        "A four-hour seminar is perfect because nobody likes speaking English during short weekly updates.",
+        "We should ignore both options and stop holding client calls until next year.",
+        "A monthly seminar disrupts delivery, whereas short weekly sessions build consistent speaking habits.",
+        "Despite of the monthly seminar, everyone already speaks fluently without any practice."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja model peshon të mirat dhe të këqijat duke krahasuar dy formatet me 'whereas'."
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin 4, Elona shqetësohet për orarin e ngushtë të sprintit. Cila përgjigje me 'despite' është 100% e saktë?",
+      "options": [
+        "Despite of the tight sprint schedule right now, we must force every single developer to attend a four-hour lecture.",
+        "Despite the tight schedule, but we will run a pilot.",
+        "In spite the tight schedule, we can start a pilot tomorrow.",
+        "Despite the tight schedule, we can launch an optional six-week pilot as a fair compromise."
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Despite the tight schedule' (pa 'of', pa 'but') + propozim diplomatik me 'fair compromise'."
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe B1 në përgjigjen e hapit 4 ('zgjidhje e mesme e drejtë'):",
+      "sentenceWithBlank": "We can start with an optional six-week pilot during Wednesday coffee breaks as a balanced ___.",
+      "accepted": [
+        "compromise"
+      ],
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "Në hapin 4 ofrojmë një 'balanced compromise' (kompromis të balancuar) — kujdes: kuptim pozitiv në anglisht!"
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso lidhëzën e krahasimit në përgjigjen e hapit 3 ('ndërsa'):",
+      "sentenceWithBlank": "A monthly seminar covers broad theory, ___ short weekly sessions build consistent speaking habits.",
+      "accepted": [
+        "whereas",
+        "while"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Whereas' vë përballë dy formatet e trajnimit brenda një fjalie të qartë."
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë hapëse për Elonën: \"Nga pikëpamja ime, seancat javore kanë një avantazh të madh.\"",
+      "tokens": [
+        "my",
+        "From",
+        "of",
+        "point",
+        "weekly",
+        "view",
+        "sessions",
+        "one",
+        "have",
+        "huge",
+        "advantage",
+        "in",
+        "but",
+        "despite"
+      ],
+      "acceptedEn": [
+        "From my point of view, weekly sessions have one huge advantage."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'From my point of view' (jo 'In my point of view') + 'weekly sessions have one huge advantage'."
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe përgjigjen e hapit 2 me 'Although' (pa 'but'!): Edhe pse disa kolegë ndihen në siklet në fillim, ata fitojnë vetëbesim shpejt.",
+      "acceptedEn": [
+        "Although a few teammates feel nervous at first, they gain confidence quickly.",
+        "Although some teammates feel nervous at first, they gain confidence quickly.",
+        "Although some colleagues feel shy at first, they gain confidence quickly.",
+        "Even though some teammates feel nervous at first, they gain confidence quickly.",
+        "Although a few teammates feel shy at first, they build confidence quickly."
+      ],
+      "hintSq": "Nis me 'Although a few teammates feel nervous at first,' dhe mos shto 'but'!",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kur përdor 'Although', kalon direkt me presje te klauzola kryesore ('they gain confidence quickly')."
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen përmbyllëse të Elonës në hapin 5 dhe zgjidh përgjigjen më të fortë e të matshme:",
+      "audioTextEn": "A six-week pilot sounds balanced and low-risk! Before I share this proposition with leadership, what clear criterion should we use to judge if it succeeded?",
+      "options": [
+        "Our main criterion should be fewer client misunderstandings alongside an anonymous morale survey at week six.",
+        "We should not measure anything because numbers always slow down creative teams.",
+        "Every developer should attend a four-hour lecture every Monday without any survey.",
+        "Let's cancel the pilot after one week even if team morale improves sharply."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Përgjigjja model jep kritere konkrete: më pak keqkuptime me klientët dhe një anketë anonime morali në javën e gjashtë."
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe krahasimin e hapit 3 me 'whereas': Një seminar mujor ndërpret dorëzimet, ndërsa praktika e shkurtër javore ndërton zakone të qëndrueshme.",
+      "acceptedEn": [
+        "A monthly seminar disrupts delivery, whereas short weekly practice builds steady habits.",
+        "A monthly seminar disrupts delivery, whereas short weekly practice builds consistent habits.",
+        "A monthly seminar disrupts deliveries, whereas short weekly practice builds consistent habits."
+      ],
+      "hintSq": "Përdor 'A monthly seminar disrupts delivery, whereas short weekly practice builds steady/consistent habits.'",
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "Dy folje në vetën e tretë njëjës ('disrupts', 'builds') të kundërvëna qartë me 'whereas'."
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe përgjigjen e hapit 4 me 'Despite' (pa 'of'!): Pavarësisht orarit të ngushtë, mund të nisim me një projekt pilot gjashtëjavor.",
+      "acceptedEn": [
+        "Despite the tight schedule, we can start with a six-week pilot.",
+        "Despite the tight schedule, we can start with an optional six-week pilot.",
+        "Despite the tight schedule, we could start with a six-week pilot."
+      ],
+      "hintSq": "'Despite the tight schedule, we can start with a six-week pilot.' (pa 'of' pas 'Despite'!)",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Kujdes: 'Despite the tight schedule' (kurrë 'Despite of') dhe kryefjala e domosdoshme 'we'."
+    },
+    {
+      "id": "b1-u11-work-debate-l03d-speaking-ex12",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë për mbylljen e bisedës me Elonën (hapi 5):",
+      "tokens": [
+        "things",
+        "All",
+        "our",
+        "considered",
+        "criterion",
+        "main",
+        "be",
+        "should",
+        "client",
+        "fewer",
+        "misunderstandings"
+      ],
+      "acceptedEn": [
+        "All things considered, our main criterion should be fewer client misunderstandings."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'All things considered,' është mbyllje klasike B1 para kriterit kryesor ('our main criterion')."
+    }
+  ]
+}

@@ -1,130 +1,198 @@
 {
   "id": "b1-u09-l04-checkpoint",
   "unitId": "b1-u09-gerunds-infinitives",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Pjesorja -ing dhe paskajorja (Gerunds & Infinitives)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 7,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u09-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë me foljen 'suggest':",
       "options": [
-        "They suggested meeting at the new coffee shop.",
-        "They suggested to meet at the new coffee shop.",
-        "They avoided to meet at the new coffee shop.",
-        "They suggested me to meeting at the new coffee shop."
+        "They suggested to meet early.",
+        "They suggested meeting at the wellness clinic.",
+        "They suggested us to meet together at the new wellness clinic on Monday.",
+        "They avoided to meet at the wellness clinic."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Suggest' dhe 'avoid' marrin '-ing'."
+      "explanationSq": "'Suggest' dhe 'avoid' marrin '-ing' ('suggested meeting'), kurrë 'to meet' dhe as 'suggested us to meet'."
     },
     {
       "id": "b1-u09-l4-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalinë pas 'worth':",
-      "sentenceWithBlank": "Berat is worth ___ if you enjoy historic architecture.",
+      "promptSq": "Plotëso fjalinë me formën e duhur të foljes 'visit' pas 'worth':",
+      "sentenceWithBlank": "Berat is definitely worth ___ if you enjoy historic stone architecture.",
       "accepted": [
-        "visiting",
-        "seeing"
-      ],
-      "options": [
-        "visiting",
-        "to visit",
-        "visit",
-        "visited"
+        "visiting"
       ],
       "errorTags": [],
-      "explanationSq": "'Worth + -ing'."
+      "explanationSq": "Pas mbiemrit 'worth' vjen gjithmonë '-ing' ('worth visiting'), kurrë 'to visit'."
     },
     {
       "id": "b1-u09-l4-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Ajo pranoi se kishte bërë një gabim.",
+      "promptSq": "Ndërto fjalinë: \"Ajo pranoi se kishte bërë një gabim të kushtueshëm me buxhetin.\"",
       "tokens": [
         "She",
         "admitted",
         "making",
         "a",
+        "costly",
+        "budget",
         "mistake",
         "to",
-        "is",
-        "are"
+        "make",
+        "doing"
       ],
       "acceptedEn": [
-        "She admitted making a mistake."
+        "She admitted making a costly budget mistake."
       ],
       "errorTags": [
         "ALB_MAKE_DO",
         "ALB_ARTICLE_OMISSION"
       ],
-      "explanationSq": "'Admit + making a mistake'."
+      "explanationSq": "'Admit + -ing' ('admitted making') dhe kolokacioni i saktë është 'make a mistake' (jo 'do')."
     },
     {
       "id": "b1-u09-l4-ex4",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Nuk mund ta përballojmë ta humbasim këtë mundësi.",
+      "promptSq": "Përkthe në anglisht: Nuk mund ta përballojmë ta humbasim këtë mundësi.",
       "acceptedEn": [
         "We can't afford to miss this opportunity.",
         "We cannot afford to miss this opportunity.",
         "We can't afford to lose this opportunity."
       ],
-      "hintSq": "'Afford' merr 'to + folje'.",
+      "hintSq": "'Afford' merr 'to + folje bazë'.",
       "errorTags": [],
-      "explanationSq": "'Can't afford to miss...'"
+      "explanationSq": "'Can't afford to miss' zbaton saktë rregullin 'afford + to + V1'."
     },
     {
       "id": "b1-u09-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "She managed to convince the whole committee in five minutes.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "He quit drinking sugary sodas last autumn and stopped to buy fresh fruit every afternoon instead.",
       "options": [
-        "Ajo refuzoi të fliste në takim.",
-        "Nuk ka kuptim të vazhdojmë më tej.",
-        "shmang (dikë ose të bësh diçka)",
-        "Ajo ia doli ta bindte gjithë komitetin brenda pesë minutash."
+        "Ai ndaloi rrugës për të blerë pije me sheqer dhe e la përgjithmonë frutin e freskët.",
+        "Ai nuk ia doli ta linte sheqerin, prandaj filloi të blinte pije çdo pasdite.",
+        "Ai i druhej blerjes së frutave të freskëta dhe zgjodhi pije me gaz në vend të tyre.",
+        "Ai e la pirjen e pijeve me gaz me sheqer vjeshtën e kaluar dhe ndalonte për të blerë fruta të freskëta."
       ],
       "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'Managed to convince' = ia doli të bindte."
+      "explanationSq": "'Quit drinking' = la një zakon; 'stopped to buy' = ndaloi rrugës QË të blinte fruta."
     },
     {
       "id": "b1-u09-l4-ex6",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë për falënderimin me parafjalë + '-ing':",
       "tokens": [
         "Thank",
         "you",
         "for",
         "helping",
         "us",
-        "today"
+        "review",
+        "the",
+        "monthly",
+        "expenses"
       ],
       "acceptedEn": [
-        "Thank you for helping us today."
+        "Thank you for helping us review the monthly expenses."
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Pas parafjalës 'for' vjen 'helping' (-ing)."
+      "explanationSq": "Pas parafjalës 'for' vjen gjithmonë '-ing' ('for helping us')."
     },
     {
       "id": "b1-u09-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"consider\"?",
+      "promptSq": "Cila fjali tregon se Arta e ka të gjallë në kujtesë pagesën e qirasë që kreu javën e kaluar?",
       "options": [
-        "çdo ditë",
-        "marr në konsideratë / shqyrtoj",
-        "në kohë",
-        "në mëngjes"
+        "She remembers to pay the rent.",
+        "She forgot paying the monthly rent.",
+        "She clearly remembers paying the monthly rent last Friday.",
+        "She stopped to pay her rent forever."
       ],
-      "correctIndex": 1,
-      "explanationSq": "\"consider\" do të thotë \"marr në konsideratë / shqyrtoj\". Shembull: \"Have you considered moving closer to your workplace?\"",
-      "errorTags": []
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Remember + -ing' ('remembers paying') shpreh kujtimin e një veprimi të kryer tashmë në të shkuarën."
+    },
+    {
+      "id": "b1-u09-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë me formën e saktë mohore të paskajores pas 'decided':",
+      "options": [
+        "Without deciding to track every small monthly expense carefully.",
+        "He decided to not splurge on impulse purchases anymore.",
+        "He decided not splurging on impulse purchases.",
+        "He decided not to splurge on impulse."
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Mohimi i paskajores vendos 'not' PËRPARA 'to' ('decided not to splurge')."
+    },
+    {
+      "id": "b1-u09-l04-checkpoint-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur të foljes 'hear' në mbylljen formale të emailit:",
+      "sentenceWithBlank": "Thank you for the gym offer. I look forward to ___ from you on Monday.",
+      "accepted": [
+        "hearing"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Te 'look forward to', fjala 'to' është parafjalë, prandaj kërkon '-ing' ('hearing')."
+    },
+    {
+      "id": "b1-u09-l04-checkpoint-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: Kujtohu ta anulosh abonimin e papërdorur para së dielës.",
+      "acceptedEn": [
+        "Remember to cancel the unused subscription before Sunday.",
+        "Remember to cancel your unused subscription before Sunday."
+      ],
+      "hintSq": "Për një detyrë që s'duhet harruar përdor 'Remember to + folje'.",
+      "errorTags": [],
+      "explanationSq": "'Remember to cancel' i kujton dikujt një veprim që duhet ta kryejë."
+    },
+    {
+      "id": "b1-u09-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht duke përdorur 'resist': Është e vështirë t'u rezistosh ëmbëlsirave kur anashkalon drekën.",
+      "acceptedEn": [
+        "It is hard to resist sweets when you skip lunch.",
+        "It's hard to resist sweets when you skip lunch.",
+        "It is hard to resist sugar cravings when you skip lunch."
+      ],
+      "hintSq": "Përdor 'It is hard to resist...' (mbiemër + to + folje bazë).",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ],
+      "explanationSq": "Pas mbiemrit 'hard' përdoret 'to + V1' ('hard to resist'), dhe fjalia fillon me kryefjalën formale 'It'."
+    },
+    {
+      "id": "b1-u09-l04-checkpoint-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht me 'mind': A do ta kishe problem të bëje pesë minuta shtrirje pas kardios?",
+      "acceptedEn": [
+        "Would you mind doing five minutes of stretching after cardio?",
+        "Do you mind doing five minutes of stretching after cardio?"
+      ],
+      "hintSq": "Pas 'Would you mind' / 'Do you mind' vjen '-ing' ('doing').",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ],
+      "explanationSq": "'Would you mind doing...' përdor gerundin pas 'mind' dhe foljen 'do' për ushtrime fizike."
     }
   ]
 }

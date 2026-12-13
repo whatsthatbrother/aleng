@@ -1,0 +1,381 @@
+{
+  "id": "b1-u11-work-debate-l02b-grammar-practice",
+  "unitId": "b1-u11-work-debate",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë e thelluar: Despite the fact that, However, Nevertheless & Rishkrimi",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Lidhja e dy fjalive të plota: 'despite the fact that' dhe 'However / Nevertheless'",
+      "en": "Despite the fact that + S + V, S + V  •  Sentence 1. However / Nevertheless / Nonetheless / Conversely, Sentence 2.",
+      "noteSq": "Dy rregulla të arta për ese dhe email-e B1: 1) Nëse do të vendosësh fjali të plotë pas 'despite / in spite of', shto 'the fact that' (KURRË 'despite that'!). 2) 'However', 'Nevertheless', 'Nonetheless' dhe 'Conversely' janë ndajfolje lidhëse — ato ndahen me pikë (.) ose pikëpresje (;) dhe pasohen nga presje (,)."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Si të shndërrosh të njëjtën ide në 4 stile B1",
+      "headers": [
+        "Lidhëza",
+        "Pikësimi dhe struktura",
+        "Shembull i saktë"
+      ],
+      "rows": [
+        [
+          "Although / Even though",
+          "Brenda një fjalie (+ S + V, pa 'but')",
+          "Although the budget fell, morale stayed high."
+        ],
+        [
+          "Despite / In spite of",
+          "Brenda një fjalie (+ emër / -ing)",
+          "Despite the falling budget, morale stayed high."
+        ],
+        [
+          "Despite the fact that",
+          "Brenda një fjalie (+ S + V)",
+          "Despite the fact that the budget fell, morale stayed high."
+        ],
+        [
+          "However / Nevertheless / Nonetheless",
+          "Pikë (.) ose pikëpresje (;) + presje (,)",
+          "The budget fell; nevertheless, morale stayed high."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Transformime reale B1 për ese dhe takime pune",
+      "items": [
+        {
+          "en": "Despite the fact that the algorithm works fast, every output needs human oversight.",
+          "sq": "Pavarësisht faktit se algoritmi punon shpejt, çdo rezultat kërkon mbikëqyrje njerëzore.",
+          "tokens": [
+            "Despite",
+            "the",
+            "fact",
+            "that",
+            "the",
+            "algorithm",
+            "works",
+            "fast",
+            "every",
+            "output",
+            "needs",
+            "human",
+            "oversight"
+          ]
+        },
+        {
+          "en": "In spite of facing strong objections, the manager kept the discussion calm.",
+          "sq": "Pavarësisht se u përball me kundërshtime të forta, menaxherja e mbajti diskutimin të qetë.",
+          "tokens": [
+            "In",
+            "spite",
+            "of",
+            "facing",
+            "strong",
+            "objections",
+            "the",
+            "manager",
+            "kept",
+            "the",
+            "discussion",
+            "calm"
+          ]
+        },
+        {
+          "en": "Strict mandates simplify attendance; however, they often increase staff turnover.",
+          "sq": "Detyrimet e rrepta thjeshtojnë praninë; megjithatë, ato shpesh rrisin qarkullimin e stafit.",
+          "tokens": [
+            "Strict",
+            "mandates",
+            "simplify",
+            "attendance",
+            "however",
+            "they",
+            "often",
+            "increase",
+            "staff",
+            "turnover"
+          ]
+        },
+        {
+          "en": "The trial had minor drawbacks. Nevertheless, eighty percent of teammates voted yes.",
+          "sq": "Prova kishte disavantazhe të vogla. Megjithatë, tetëdhjetë për qind e kolegëve votuan pro.",
+          "tokens": [
+            "The",
+            "trial",
+            "had",
+            "minor",
+            "drawbacks",
+            "Nevertheless",
+            "eighty",
+            "percent",
+            "of",
+            "teammates",
+            "voted",
+            "yes"
+          ]
+        },
+        {
+          "en": "Onsite days strengthen spontaneous chats; conversely, offsite days protect deep coding.",
+          "sq": "Ditët në zyrë forcojnë bisedat spontane; përkundrazi, ditët jashtë zyre mbrojnë kodimin e thelluar.",
+          "tokens": [
+            "Onsite",
+            "days",
+            "strengthen",
+            "spontaneous",
+            "chats",
+            "conversely",
+            "offsite",
+            "days",
+            "protect",
+            "deep",
+            "coding"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kurthi i 'despite that' dhe përzierja e 'although' me 'however'",
+      "wrong": "Despite that the schedule was tight, however we finished the trial.",
+      "right": "Despite the fact that the schedule was tight, we finished the trial.",
+      "whySq": "Mos thuaj 'despite that + S + V' (duhet 'despite THE FACT THAT') dhe mos i bashko kurrë 'although / despite' me 'however / but' në të njëjtën fjali."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila formë është 100% e saktë para një fjalie të plotë ('the team had little time')?",
+      "options": [
+        "Despite the fact that the team had little time, they checked every source.",
+        "Despite that the team had little time, they checked every source.",
+        "In spite of the team had little time, they checked every source.",
+        "Despite of the fact that the team had little time, they checked every source."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Vetëm 'Despite the fact that' (ose 'In spite of the fact that') mund të ndiqet nga fjali e plotë (kryefjalë + folje)."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si vendoset saktë 'nevertheless' mes dy fjalive të plota?",
+      "options": [
+        "Although the cost rose, nevertheless we kept the contract.",
+        "The cost rose nevertheless we kept the contract.",
+        "The cost rose; nevertheless, we kept the contract.",
+        "Nevertheless the cost rose, we kept the contract."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Nevertheless' është ndajfolje lidhëse: kërkon pikë (.) ose pikëpresje (;) para saj dhe presje (,) pas saj."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë që lidh 'despite' me një fjali të plotë:",
+      "options": [
+        "Despite that the policy looked strict, the engineers stayed quite adaptable.",
+        "Despite of the fact that the policy was strict, they adapted.",
+        "In spite the fact that it was strict, they adapted.",
+        "Despite the fact that the policy was strict, they adapted."
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kur pas 'despite' vjen kryefjalë + folje, forma e saktë është 'Despite the fact that...' (kurrë 'despite that' ose 'despite of')."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me NJË fjalë para formës '-ing' ('facing several objections'):",
+      "sentenceWithBlank": "___ facing several objections, Drita guided the meeting toward consensus.",
+      "accepted": [
+        "Despite"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Para foljes me '-ing' ('facing') përdoret parafjala 'Despite' (pa 'of')."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'Despite' (+ emër ose -ing): Although the budget was limited, they shipped the update.",
+      "acceptedEn": [
+        "Despite the limited budget, they shipped the update.",
+        "Despite having a limited budget, they shipped the update.",
+        "Despite the fact that the budget was limited, they shipped the update."
+      ],
+      "hintSq": "Shndërroje 'the budget was limited' në 'the limited budget' ose 'having a limited budget'.",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Despite the limited budget' (frazë emërore) ose 'Despite having a limited budget' (gerund) zëvendëson saktë 'Although the budget was limited'."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso ndajfoljen lidhëse të kontrastit ('megjithatë') pas pikëpresjes:",
+      "sentenceWithBlank": "Automation increases weekly throughput; ___, unverified output still poses privacy risks.",
+      "accepted": [
+        "however",
+        "nevertheless",
+        "nonetheless"
+      ],
+      "errorTags": [],
+      "explanationSq": "Pas pikëpresjes dhe para presjes përdoret një ndajfolje kontrasti si 'however', 'nevertheless' ose 'nonetheless'."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex05",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Pavarësisht faktit se takimi u vonua, të gjithë qëndruan të qetë.\"",
+      "tokens": [
+        "fact",
+        "Despite",
+        "meeting",
+        "the",
+        "that",
+        "was",
+        "the",
+        "delayed",
+        "everyone",
+        "stayed",
+        "calm",
+        "of",
+        "but",
+        "however"
+      ],
+      "acceptedEn": [
+        "Despite the fact that the meeting was delayed, everyone stayed calm."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Despite the fact that + S + V' lejon përdorimin e fjalisë së plotë pas 'despite', pa 'of' dhe pa 'but'."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex06",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'Although' ose 'Even though': Despite working long hours, the team kept high morale.",
+      "acceptedEn": [
+        "Although the team worked long hours, they kept high morale.",
+        "Even though the team worked long hours, they kept high morale.",
+        "Although they worked long hours, the team kept high morale.",
+        "Even though they worked long hours, the team kept high morale.",
+        "Although the team worked long hours, it kept high morale."
+      ],
+      "hintSq": "Ktheje 'working long hours' në fjali të plotë me kryefjalë + folje në Past Simple.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Gerundi 'working' pas 'Despite' kthehet në folje të zgjedhuar 'worked' pas 'Although / Even though'."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka pikësimin dhe sintaksën 100% të saktë me 'however'?",
+      "options": [
+        "The plan looked risky; however, the team voted for a short trial.",
+        "The plan looked risky, however the team voted immediately for a ninety-day trial.",
+        "However the plan looked risky, they voted yes.",
+        "Although the plan looked risky, however they tested it."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'However' kërkon pikë (.) ose pikëpresje (;) para vetes dhe presje (,) pas vetes — nuk zëvendëson 'although' dhe nuk bashkohet me të."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso ndajfoljen B1 që do të thotë 'përkundrazi' pas pikëpresjes:",
+      "sentenceWithBlank": "Rigid rules speed up routine checks; ___, autonomy encourages creative problem-solving.",
+      "accepted": [
+        "conversely"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Conversely,' përdoret pas pikëpresjes ose pikës për të kundërvënë efektin e anës tjetër."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur 'Nevertheless' ose 'Nonetheless': Anketa ishte e shkurtër. Megjithatë, rezultatet ishin të qarta.",
+      "acceptedEn": [
+        "The survey was short. Nevertheless, the results were clear.",
+        "The survey was short; nevertheless, the results were clear.",
+        "The survey was short. Nonetheless, the results were clear.",
+        "The survey was short; nonetheless, the results were clear."
+      ],
+      "hintSq": "Ndaji dy fjalitë me pikë ose pikëpresje, pastaj 'Nevertheless,' ose 'Nonetheless,'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Nevertheless,' dhe 'Nonetheless,' janë sinonime të pjekura B1 për 'Megjithatë,'."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Vendos fjalët në rendin e saktë (fjalia me 'even though' në mes):",
+      "tokens": [
+        "She",
+        "the",
+        "compromise",
+        "supported",
+        "though",
+        "even",
+        "it",
+        "required",
+        "concession",
+        "a"
+      ],
+      "acceptedEn": [
+        "She supported the compromise even though it required a concession."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kur 'even though' vjen në mes të fjalisë, zakonisht nuk ka nevojë as për presje para saj."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'Even though' ose 'Although': In spite of the revenue shortfall, no one lost their job.",
+      "acceptedEn": [
+        "Even though there was a revenue shortfall, no one lost their job.",
+        "Although there was a revenue shortfall, no one lost their job.",
+        "Even though revenue fell short, no one lost their job.",
+        "Although revenue fell short, no one lost their job."
+      ],
+      "hintSq": "Ktheje 'the revenue shortfall' në fjali të plotë me 'there was a revenue shortfall'!",
+      "errorTags": [
+        "ALB_WORD_ORDER",
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "Shndërrim klasik B1: 'In spite of the revenue shortfall' → 'Even though there was a revenue shortfall' (pa 'but'!)."
+    },
+    {
+      "id": "b1-u11-work-debate-l02b-grammar-practice-ex12",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga një takim produkti dhe zgjidh çfarë kundërvë folësi:",
+      "audioTextEn": "In spite of doubling weekly throughput with AI, the startup kept strict human oversight on every client contract.",
+      "options": [
+        "Startup-i hoqi mbikëqyrjen njerëzore sepse IA-ja dyfishoi punën javore.",
+        "IA-ja uli kapacitetin javor të realizimit te kontratat e klientëve.",
+        "Kontratat e klientëve nuk u kontrolluan fare gjatë muajit të fundit.",
+        "Pavarësisht dyfishimit të realizimit javor me IA, startup-i ruajti mbikëqyrje të rreptë njerëzore."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'In spite of doubling weekly throughput' (+ gerund) kundërvë shpejtësinë e IA-së me ruajtjen e mbikëqyrjes njerëzore."
+    }
+  ]
+}

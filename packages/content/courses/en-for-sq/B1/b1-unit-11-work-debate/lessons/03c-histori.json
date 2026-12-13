@@ -1,0 +1,279 @@
+{
+  "id": "b1-u11-work-debate-l03c-histori",
+  "unitId": "b1-u11-work-debate",
+  "order": 7,
+  "type": "reading",
+  "titleSq": "Lexim & Analizë: Mjetet e IA-së në ekipet e vogla",
+  "estMinutes": 7,
+  "xp": 20,
+  "refId": "b1-read-11-ai-tools-small-teams",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Artikulli: AI Tools in Small Teams: Faster Output, Smarter Boundaries",
+      "en": "Although most teams employ...  •  Even though a clear prompt...  •  Despite sounding authoritative...  •  In spite of strict promises...  •  Nevertheless...",
+      "noteSq": "Lexo artikullin mbi startup-et në Tiranë, Prishtinë, Zagreb dhe Shkup. Vër re si lidhëzat e kontrastit ('although', 'even though', 'whereas', 'despite', 'in spite of', 'however', 'nevertheless') ndërtojnë një analizë të balancuar të rreziqeve dhe përfitimeve të IA-së."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjalitë kyçe nga artikulli para ushtrimeve",
+      "items": [
+        {
+          "en": "Although most teams employ fewer than twenty people, smart automation now helps them draft reports, test code, and answer routine client messages in minutes.",
+          "sq": "Edhe pse shumica e ekipeve punësojnë më pak se njëzet vetë, automatizimi i zgjuar tani i ndihmon të hartojnë raporte, të testojnë kod dhe t'u përgjigjen mesazheve rutinë të klientëve brenda minutash.",
+          "tokens": [
+            "Although",
+            "most",
+            "teams",
+            "employ",
+            "fewer",
+            "than",
+            "twenty",
+            "people",
+            "smart",
+            "automation",
+            "helps",
+            "them",
+            "draft",
+            "reports"
+          ]
+        },
+        {
+          "en": "Despite sounding authoritative, unverified output can damage client trust far faster than a slow human reply ever would.",
+          "sq": "Pavarësisht se tingëllon bindës, materiali i paverifikuar mund ta dëmtojë besimin e klientit shumë më shpejt sesa një përgjigje e ngadaltë njerëzore.",
+          "tokens": [
+            "Despite",
+            "sounding",
+            "authoritative",
+            "unverified",
+            "output",
+            "can",
+            "damage",
+            "client",
+            "trust"
+          ]
+        },
+        {
+          "en": "In spite of strict promises from software vendors, pasting confidential contracts or customer salaries into public chat tools can break European ethics rules.",
+          "sq": "Pavarësisht premtimeve të rrepta nga furnizuesit e softuerit, ngjitja e kontratave konfidenciale ose e pagave të klientëve në mjete publike bisede mund të shkelë rregullat evropiane të etikës.",
+          "tokens": [
+            "In",
+            "spite",
+            "of",
+            "strict",
+            "promises",
+            "from",
+            "software",
+            "vendors",
+            "pasting",
+            "confidential",
+            "contracts",
+            "can",
+            "break",
+            "European",
+            "ethics",
+            "rules"
+          ]
+        },
+        {
+          "en": "When teams check reliability against a clear criterion before shipping any feature, they gain genuine speed without sacrificing judgment.",
+          "sq": "Kur ekipet kontrollojnë besueshmërinë kundrejt një kriteri të qartë para se të publikojnë çdo veçori, ato fitojnë shpejtësi të vërtetë pa sakrifikuar gjykimin.",
+          "tokens": [
+            "When",
+            "teams",
+            "check",
+            "reliability",
+            "against",
+            "a",
+            "clear",
+            "criterion",
+            "they",
+            "gain",
+            "genuine",
+            "speed"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas paragrafit 1 të artikullit «Mjetet e IA-së në ekipet e vogla», çfarë sjell automatizimi i zgjuar për startup-et në Tiranë e Prishtinë?",
+      "options": [
+        "Automatizimi i zgjuar rrit kapacitetin javor për raporte, testime kodi dhe mesazhe rutinë.",
+        "Startup-et në Tiranë dhe Prishtinë kanë mbyllur të gjitha rrjedhat e punës për shkak të kostove të larta të licencave.",
+        "Ekipet e vogla nuk përdorin më programues.",
+        "Mesazhet e klientëve vonohen më shumë kur përdoren mjete të reja."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Paragrafi 1: \"smart automation now helps them draft reports, test code, and answer routine client messages in minutes. As a result, weekly throughput has climbed noticeably.\""
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë kufizimi kryesor vënë re themeluesit me përvojë në paragrafin 2 edhe kur shkruajnë një udhëzim ('prompt') të qartë?",
+      "options": [
+        "Algoritmet kërkojnë orë të tëra për të hartuar një përmbledhje të thjeshtë për klientin dhe vonojnë çdo raport javor.",
+        "Udhëzimet e qarta nuk funksionojnë në anglisht.",
+        "Përgjigjet njerëzore janë gjithmonë më të gabuara sesa ato automatike.",
+        "Algoritmi mund të shpikë statistika, rregulla ligjore ose citime të rreme me vetëbesim."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Paragrafi 2: \"every language algorithm carries the risk of hallucination, confidently inventing statistics, legal rules, or fake citations.\""
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga fjalori i artikullit (par. 2) që përshkruan shpikjen e fakteve nga algoritmi:",
+      "sentenceWithBlank": "Every language algorithm carries the risk of ___, confidently inventing statistics or fake citations.",
+      "accepted": [
+        "hallucination"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fjalori i artikullit: 'hallucination' = informacion i shpikur nga IA-ja me bindje të rreme."
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga fjalori i artikullit (par. 1) për 'kapacitetin javor të realizimit':",
+      "sentenceWithBlank": "As a result, weekly ___ has climbed noticeably, whereas older manual workflows used to stall.",
+      "accepted": [
+        "throughput"
+      ],
+      "errorTags": [],
+      "explanationSq": "Paragrafi 1: \"weekly throughput has climbed noticeably\"."
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga paragrafi 3 i artikullit dhe zgjidh çfarë rreziku ligjor dhe etik përmend ajo:",
+      "audioTextEn": "In spite of strict promises from software vendors, pasting confidential contracts or customer salaries into public chat tools can break European ethics rules and company agreements.",
+      "options": [
+        "Furnizuesit e softuerit ndalojnë shkrimin e udhëzuesve njëfaqësh në Zagreb dhe Shkup.",
+        "Ngjitja e kontratave konfidenciale ose pagave të klientëve në mjete publike mund të shkelë rregullat evropiane të etikës.",
+        "Mjetet publike të bisedës nuk pranojnë dokumente më të shkurtra se një faqe.",
+        "Agjencitë e vogla nuk lejohen t'u shërbejnë klientëve ndërkombëtarë në Evropë."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Paragrafi 3 thekson rrezikun për privatësinë e të dhënave ('data privacy') dhe rregullat evropiane të etikës."
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas paragrafit 4, si e kthejnë inxhinierët inteligjencën artificiale në një partner të besueshëm pa humbur cilësinë?",
+      "options": [
+        "Inxhinierët duhet t'i ndalojnë plotësisht mjetet e IA-së në çdo agjenci të vogël që punon me klientë ndërkombëtarë.",
+        "Zhvilluesit e rinj nuk kanë nevojë për kontroll.",
+        "Mbikëqyrja njerëzore dhe verifikimi sipas një kriteri të qartë e bëjnë IA-në partner të sigurt.",
+        "Shpejtësia ka më shumë vlerë sesa etika dhe besueshmëria e produktit."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Paragrafi 4: \"thoughtful human oversight turns AI into a dependable partner. When teams check reliability against a clear criterion before shipping any feature, they gain genuine speed without sacrificing judgment.\""
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga fjalori i artikullit (par. 4) që do të thotë 'mbikëqyrje njerëzore':",
+      "sentenceWithBlank": "On the other hand, thoughtful human ___ turns AI into a dependable partner.",
+      "accepted": [
+        "oversight"
+      ],
+      "errorTags": [],
+      "explanationSq": "Paragrafi 4: 'human oversight' = mbikëqyrje / kontroll njerëzor mbi cilësinë."
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe idenë e paragrafit 1 me 'Although' (pa 'but'!): Edhe pse shumica e ekipeve punësojnë më pak se njëzet vetë, automatizimi i zgjuar i ndihmon të hartojnë raporte.",
+      "acceptedEn": [
+        "Although most teams employ fewer than twenty people, smart automation helps them draft reports.",
+        "Even though most teams employ fewer than twenty people, smart automation helps them draft reports.",
+        "Although most teams employ fewer than 20 people, smart automation helps them draft reports."
+      ],
+      "hintSq": "Nis me 'Although most teams employ fewer than twenty people,' (pa 'but'!).",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Paragrafi 1: 'Although most teams employ fewer than twenty people, smart automation now helps them draft reports...'"
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e paragrafit 2 me 'Despite + -ing': \"Pavarësisht se tingëllon bindës, materiali i paverifikuar mund të dëmtojë besimin e klientit.\"",
+      "tokens": [
+        "sounding",
+        "Despite",
+        "output",
+        "authoritative",
+        "unverified",
+        "damage",
+        "can",
+        "client",
+        "trust",
+        "of",
+        "but",
+        "although"
+      ],
+      "acceptedEn": [
+        "Despite sounding authoritative, unverified output can damage client trust."
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Paragrafi 2: 'Despite + verb-ing' ('Despite sounding authoritative'), pa 'of' dhe pa 'but'."
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj fjalinë e paragrafit 2 duke përdorur 'Although' ose 'Even though': Despite sounding authoritative, unverified output can damage client trust.",
+      "acceptedEn": [
+        "Although unverified output sounds authoritative, it can damage client trust.",
+        "Even though unverified output sounds authoritative, it can damage client trust.",
+        "Although it sounds authoritative, unverified output can damage client trust.",
+        "Even though it sounds authoritative, unverified output can damage client trust."
+      ],
+      "hintSq": "Ktheje 'sounding authoritative' në fjali të plotë me foljen 'sounds'!",
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Gerundi 'sounding' pas 'Despite' kthehet në 'sounds' (Present Simple, veta III) pas 'Although / Even though'."
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë e paragrafit 4 me 'reliability' dhe 'criterion': Ekipet kontrollojnë besueshmërinë kundrejt një kriteri të qartë para se të publikojnë çdo veçori.",
+      "acceptedEn": [
+        "Teams check reliability against a clear criterion before shipping any feature.",
+        "Teams check reliability against a clear criterion before releasing any feature.",
+        "The teams check reliability against a clear criterion before shipping any feature."
+      ],
+      "hintSq": "Përdor 'Teams check reliability against a clear criterion before shipping any feature.'",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Vër re 'a clear criterion' (njëjës) dhe 'before shipping' (-ing pas parafjalës 'before')."
+    },
+    {
+      "id": "b1-u11-work-debate-l03c-histori-ex12",
+      "kind": "translate_en_sq",
+      "promptEn": "Teams in Zagreb and Skopje increasingly write a plain one-page guideline for data privacy.",
+      "acceptedSq": [
+        "Ekipet në Zagreb dhe Shkup shkruajnë gjithnjë e më shpesh një udhëzues të thjeshtë njëfaqësh për privatësinë e të dhënave.",
+        "Ekipet në Zagreb dhe Shkup po shkruajnë gjithnjë e më shumë një udhëzues të thjeshtë njëfaqësh për privatësinë e të dhënave.",
+        "Ekipet në Zagreb e Shkup hartojnë gjithnjë e më shpesh një udhëzues të thjeshtë njëfaqësh për privatësinë e të dhënave."
+      ],
+      "hintSq": "'plain one-page guideline' = udhëzues i thjeshtë njëfaqësh; 'data privacy' = privatësia e të dhënave.",
+      "errorTags": [],
+      "explanationSq": "Paragrafi 3 tregon hapin konkret që marrin ekipet rajonale për të mbrojtur privatësinë e të dhënave."
+    }
+  ]
+}

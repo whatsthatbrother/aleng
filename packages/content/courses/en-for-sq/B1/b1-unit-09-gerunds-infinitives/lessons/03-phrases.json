@@ -1,20 +1,97 @@
 {
   "id": "b1-u09-l03-phrases",
   "unitId": "b1-u09-gerunds-infinitives",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
-  "titleSq": "Shprehje të fiksuara me -ing",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Shprehje të fiksuara me -ing dhe to",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Shprehje kyçe të nivelit B1 që kontrollojnë '-ing' dhe 'to'",
+      "en": "worth + -ing • can't help + -ing • no point in + -ing • feel like + -ing • have trouble + -ing • can't stand + -ing • look forward to + -ing • be willing to + V1",
+      "noteSq": "Këto shprehje përdoren vazhdimisht në biseda të përditshme dhe emaile profesionale. Ruaji si blloqe të gatshme mendore bashkë me formën '-ing' ose 'to'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shprehjet në biseda natyrale për zakonet dhe financat",
+      "items": [
+        {
+          "en": "Five minutes of morning stretching is definitely worth trying.",
+          "sq": "Pesë minuta shtrirje në mëngjes ia vlen patjetër t'i provosh.",
+          "tokens": [
+            "Five",
+            "minutes",
+            "of",
+            "morning",
+            "stretching",
+            "is",
+            "definitely",
+            "worth",
+            "trying"
+          ]
+        },
+        {
+          "en": "I don't feel like working out after a ten-hour shift.",
+          "sq": "Nuk kam qejf të stërvitem pas një turni dhjetorësh.",
+          "tokens": [
+            "I",
+            "don't",
+            "feel",
+            "like",
+            "working",
+            "out",
+            "after",
+            "a",
+            "ten-hour",
+            "shift"
+          ]
+        },
+        {
+          "en": "I'm having trouble sticking to my weekly grocery allowance.",
+          "sq": "Po has vështirësi t'i përmbahem buxhetit tim javor të ushqimeve.",
+          "tokens": [
+            "I'm",
+            "having",
+            "trouble",
+            "sticking",
+            "to",
+            "my",
+            "weekly",
+            "grocery",
+            "allowance"
+          ]
+        },
+        {
+          "en": "Are you willing to cut down on impulse purchases this month?",
+          "sq": "A je i/e gatshëm të ulësh blerjet impulsive këtë muaj?",
+          "tokens": [
+            "Are",
+            "you",
+            "willing",
+            "to",
+            "cut",
+            "down",
+            "on",
+            "impulse",
+            "purchases",
+            "this",
+            "month"
+          ]
+        }
+      ]
+    }
+  ],
   "phrases": [
     {
       "id": "ph-b1-worth-trying",
       "textEn": "It's definitely worth trying.",
       "meaningSq": "Ia vlen patjetër ta provosh.",
       "register": "neutral",
-      "contextSq": "Pas 'worth' vjen gjithmonë folja me '-ing' ('worth seeing', 'worth reading').",
-      "exampleEn": "Even if the recipe looks hard, it's definitely worth trying.",
-      "exampleSq": "Edhe nëse receta duket e vështirë, ia vlen patjetër ta provosh.",
+      "contextSq": "Pas 'worth' vjen gjithmonë folja me '-ing' ('worth trying', 'worth reviewing', 'worth visiting').",
+      "exampleEn": "Preparing Sunday lunches saves money and time, so it's definitely worth trying.",
+      "exampleSq": "Përgatitja e drekave të dielën kursen para dhe kohë, ndaj ia vlen patjetër ta provosh.",
       "cefr": "B1"
     },
     {
@@ -22,9 +99,9 @@
       "textEn": "I can't help smiling when I hear that song.",
       "meaningSq": "Nuk mund të mos buzëqesh kur e dëgjoj atë këngë.",
       "register": "informal",
-      "contextSq": "'Can't help + -ing' tregon diçka që e bën instinktivisht.",
-      "exampleEn": "Whenever he tells that story, I can't help laughing.",
-      "exampleSq": "Sa herë e tregon atë histori, s'mund të mos qesh.",
+      "contextSq": "'Can't help + -ing' tregon një reagim ose zakon që e bën pothuajse instinktivisht.",
+      "exampleEn": "When I get home hungry at nine, I can't help snacking before dinner.",
+      "exampleSq": "Kur kthehem i uritur në shtëpi në orën nëntë, s'mund të mos ha diçka të shpejtë para darkës.",
       "cefr": "B1"
     },
     {
@@ -32,9 +109,9 @@
       "textEn": "I'm looking forward to hearing from you.",
       "meaningSq": "Pres me padurim lajme / përgjigje nga ju.",
       "register": "formal",
-      "contextSq": "Mbyllja më klasike e një emaili profesional në nivelin B1.",
-      "exampleEn": "Thank you for your time. I look forward to hearing from you soon.",
-      "exampleSq": "Faleminderit për kohën tuaj. Pres me padurim përgjigjen tuaj.",
+      "contextSq": "Mbyllja klasike e emaileve profesionale; 'to' është parafjalë, ndaj kërkon '-ing'.",
+      "exampleEn": "Thank you for sending the gym schedule. I'm looking forward to hearing from you soon.",
+      "exampleSq": "Faleminderit që dërguat orarin e palestrës. Pres me padurim përgjigjen tuaj së shpejti.",
       "cefr": "B1"
     },
     {
@@ -42,9 +119,49 @@
       "textEn": "There's no point in worrying now.",
       "meaningSq": "Nuk ka kuptim / s'ka dobi të shqetësohesh tani.",
       "register": "neutral",
-      "contextSq": "Pas 'no point in' vjen gjithmonë '-ing'.",
-      "exampleEn": "The train already left, so there's no point in rushing.",
-      "exampleSq": "Treni iku tashmë, kështu që s'ka kuptim të nxitojmë.",
+      "contextSq": "Pas 'no point in' vjen gjithmonë '-ing' ('no point in adopting extreme bans').",
+      "exampleEn": "There's no point in regretting an old splurge; just plan next month better.",
+      "exampleSq": "Nuk ka kuptim të pendohesh për një shpenzim të vjetër; thjesht planifiko muajin tjetër më mirë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-feel-like-ing",
+      "textEn": "I don't feel like working out after a ten-hour shift.",
+      "meaningSq": "Nuk kam qejf / nuk jam në humor të stërvitem pas një turni dhjetorësh.",
+      "register": "informal",
+      "contextSq": "'Feel like + -ing' shpreh dëshirën ose humorin e çastit për të bërë diçka.",
+      "exampleEn": "Do you feel like cooking lentil soup tonight instead of ordering takeaway?",
+      "exampleSq": "A ke qejf të gatuajmë supë me thjerrëza sonte në vend që të porosisim ushqim?",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-have-trouble-ing",
+      "textEn": "I'm having trouble sticking to a strict budget.",
+      "meaningSq": "Po has vështirësi t'i përmbahem një buxheti të rreptë.",
+      "register": "neutral",
+      "contextSq": "Pas 'have trouble / difficulty' vjen gerundi '-ing' (pa 'to'!).",
+      "exampleEn": "Many newcomers have trouble resisting impulse purchases during their first month abroad.",
+      "exampleSq": "Shumë të sapoardhur hasin vështirësi t'u rezistojnë blerjeve impulsive gjatë muajit të parë jashtë vendit.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-cant-stand-ing",
+      "textEn": "I can't stand wasting money on unused subscriptions.",
+      "meaningSq": "Nuk e duroj dot të çoj dëm para për abonime të papërdorura.",
+      "register": "informal",
+      "contextSq": "'Can't stand + -ing' shpreh mospëlqim të fortë për një zakon apo situatë.",
+      "exampleEn": "He can't stand paying bank overdraft fees just because of a forgotten reminder.",
+      "exampleSq": "Ai nuk e duron dot të paguajë tarifa overdraft-i vetëm për shkak të një kujtese të harruar.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-be-willing-to",
+      "textEn": "Are you willing to cut down on impulse purchases?",
+      "meaningSq": "A je i/e gatshëm t'i ulësh blerjet impulsive?",
+      "register": "neutral",
+      "contextSq": "'Be willing to + folje bazë' shpreh gatishmëri vullnetare për të vepruar (kërkon 'to + V1').",
+      "exampleEn": "She is willing to wake up twenty minutes earlier to fit in morning stretching.",
+      "exampleSq": "Ajo është e gatshme të zgjohet njëzet minuta më herët për të përfshirë shtrirjet e mëngjesit.",
       "cefr": "B1"
     }
   ],
@@ -52,139 +169,190 @@
     {
       "id": "b1-u09-l3-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Si mbyllet në mënyrë perfekte një email pune?",
+      "promptSq": "Si mbyllet saktë një email profesional për një klinikë ose punëdhënës?",
       "options": [
-        "I look forward to hear from you.",
-        "I suggest to hear from you.",
-        "When I got home, my parents had gone out.",
-        "I look forward to hearing from you."
+        "I look forward to hear from you soon.",
+        "I am looking forward hear from you about the membership details.",
+        "I look forward hearing from you next week.",
+        "I look forward to hearing from you this Friday."
       ],
       "correctIndex": 3,
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Look forward to + hearing' (-ing pas parafjalës 'to')."
+      "explanationSq": "'Look forward to + -ing' ('hearing') është forma e vetme e saktë."
     },
     {
       "id": "b1-u09-l3-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh shprehjet me '-ing' dhe kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "It's worth trying.",
-          "sq": "Ia vlen ta provosh."
-        },
-        {
-          "id": "p2",
-          "en": "I can't help smiling.",
-          "sq": "S'mund të mos buzëqesh."
-        },
-        {
-          "id": "p3",
-          "en": "There's no point in waiting.",
-          "sq": "S'ka kuptim të presësh."
-        },
-        {
-          "id": "p4",
-          "en": "Look forward to seeing",
-          "sq": "Pres me padurim të shoh"
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon pas 'feel like' me foljen 'cook':",
+      "sentenceWithBlank": "After working late, I rarely feel like ___ a complicated dinner.",
+      "accepted": [
+        "cooking"
       ],
       "errorTags": [],
-      "explanationSq": "Shprehje shumë të shpeshta në nivelin B1."
+      "explanationSq": "Shprehja 'feel like' ndiqet nga '-ing' ('feel like cooking')."
     },
     {
       "id": "b1-u09-l3-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
-      "audioTextEn": "There is no point in arguing about a small delay.",
+      "promptSq": "Dëgjo shprehjen dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "There is no point in arguing about a small delay when the plan still works.",
       "options": [
-        "Ia vlen të presim dy orë të tjera.",
-        "Nuk ka kuptim të debatojmë për një vonesë të vogël.",
-        "Ai pranoi se kishte gabuar.",
-        "Nuk ka asnjë dyshim për shifrat."
+        "Ia vlen patjetër të debatojmë për çdo vonesë të vogël në plan.",
+        "Nuk ka kuptim të debatojmë për një vonesë të vogël kur plani funksionon ende.",
+        "Po hasim vështirësi ta zbatojmë planin për shkak të vonesës.",
+        "Nuk e duroj dot kur dikush e shtyn planin pa na paralajmëruar."
       ],
       "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "'No point in arguing' = s'ka kuptim të debatojmë."
+      "explanationSq": "'There is no point in arguing' = Nuk ka kuptim / dobi të debatojmë."
     },
     {
       "id": "b1-u09-l3-ex4",
       "kind": "translate_en_sq",
-      "promptEn": "That museum is definitely worth visiting.",
+      "promptEn": "Reviewing your bank statement every Sunday is definitely worth trying.",
       "acceptedSq": [
-        "Ai muze ia vlen patjetër të vizitohet.",
-        "Vlen patjetër të vizitohet ai muze.",
-        "Ai muze vlen të vizitohet."
+        "Rishikimi i pasqyrës bankare çdo të diel ia vlen patjetër ta provosh.",
+        "Kontrollimi i pasqyrës bankare çdo të diel ia vlen patjetër ta provosh.",
+        "Ia vlen patjetër ta provosh rishikimin e pasqyrës bankare çdo të diel."
       ],
-      "hintSq": "'Worth visiting' = ia vlen të vizitohet.",
+      "hintSq": "'Worth trying' = ia vlen ta provosh.",
       "errorTags": [],
-      "explanationSq": "'Worth + -ing' nuk përdor 'to'."
+      "explanationSq": "'Worth + -ing' nuk përdor 'to' dhe shpreh diçka që sjell përfitim real."
     },
     {
       "id": "b1-u09-l3-ex5",
       "kind": "word_bank",
-      "promptSq": "Formo frazën: S'mund të mos qeshja me shakanë e tij.",
+      "promptSq": "Ndërto frazën: \"Nuk mund të mos qeshja me historinë e tij qesharake.\"",
       "tokens": [
         "I",
         "couldn't",
         "help",
         "laughing",
         "at",
-        "that",
+        "his",
+        "funny",
+        "story",
         "to",
-        "is",
-        "are"
+        "laugh",
+        "for"
       ],
       "acceptedEn": [
-        "I couldn't help laughing at that."
+        "I couldn't help laughing at his funny story."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Couldn't help + -ing'."
+      "explanationSq": "'Couldn't help + -ing' ('couldn't help laughing') shpreh një reagim të papërmbajtshëm."
     },
     {
       "id": "b1-u09-l03-phrases-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
-      "audioTextEn": "It's definitely worth trying.",
+      "promptSq": "Dëgjo shprehjen dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "She can't stand paying extra bank fees for forgotten monthly subscriptions.",
       "options": [
-        "Aty ndodhet selia qendrore e kompanisë.",
-        "Meqë ra fjala, nuk kam qenë kurrë atje.",
-        "Ia vlen patjetër ta provosh.",
-        "kam mundësi financiare / kohore (të blej a bëj diçka)"
+        "Ajo është e gatshme të paguajë tarifa shtesë për abonimet mujore.",
+        "Ajo pret me padurim të hapë një abonim të ri mujor në bankë.",
+        "Ajo nuk e duron dot të paguajë tarifa shtesë bankare për abonime të harruara.",
+        "Ajo nuk ka qejf ta rishikojë pasqyrën mujore të bankës në fundjavë."
       ],
       "correctIndex": 2,
-      "explanationSq": "\"It's definitely worth trying.\" do të thotë \"Ia vlen patjetër ta provosh.\". Pas 'worth' vjen gjithmonë folja me '-ing' ('worth seeing', 'worth reading').",
-      "errorTags": []
+      "errorTags": [],
+      "explanationSq": "'Can't stand + -ing' ('can't stand paying') = nuk e duroj dot të paguaj."
     },
     {
       "id": "b1-u09-l03-phrases-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto frazën reale në anglisht: \"Nuk mund të mos buzëqesh kur e dëgjoj atë këngë.\"",
+      "promptSq": "Ndërto frazën reale në anglisht: \"A je i gatshëm t'i ulësh blerjet impulsive?\"",
       "tokens": [
-        "I",
-        "can't",
-        "help",
-        "smiling",
-        "when",
-        "I",
-        "hear",
-        "that",
-        "song",
+        "Are",
+        "you",
+        "willing",
         "to",
-        "is",
-        "are"
+        "cut",
+        "down",
+        "on",
+        "impulse",
+        "purchases",
+        "cutting",
+        "in",
+        "for"
       ],
       "acceptedEn": [
-        "I can't help smiling when I hear that song."
+        "Are you willing to cut down on impulse purchases?"
       ],
-      "explanationSq": "Shprehja natyrale është: \"I can't help smiling when I hear that song.\".",
       "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Be willing to + V1' ('willing to cut down on') kërkon paskajoren me 'to'."
+    },
+    {
+      "id": "b1-u09-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë shprehjen 'have trouble' (kam vështirësi)?",
+      "options": [
+        "I have trouble to stick to my budget.",
+        "I'm having trouble for sticking to my strict monthly budget.",
+        "I'm having trouble sticking to it.",
+        "I have trouble stick to the monthly budget."
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas 'have trouble' vjen drejtpërdrejt '-ing' ('having trouble sticking'), pa 'to' dhe pa 'for'."
+    },
+    {
+      "id": "b1-u09-l03-phrases-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën e foljes 'worry' pas 'no point in':",
+      "sentenceWithBlank": "The flight is already delayed, so there's no point in ___ about it.",
+      "accepted": [
+        "worrying"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas 'no point in' vjen gjithmonë '-ing' ('no point in worrying')."
+    },
+    {
+      "id": "b1-u09-l03-phrases-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht me 'worth': Ky artikull buxhetimi ia vlen patjetër të lexohet.",
+      "acceptedEn": [
+        "This budgeting article is definitely worth reading.",
+        "This budgeting article is worth reading."
+      ],
+      "hintSq": "Përdor 'is definitely worth reading' (pa 'to'!).",
+      "errorTags": [],
+      "explanationSq": "Në anglisht 'worth reading' përkthen 'ia vlen të lexohet' pa formë pësore."
+    },
+    {
+      "id": "b1-u09-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht me 'can't help': Nuk mund të mos kontrolloj telefonin para gjumit.",
+      "acceptedEn": [
+        "I can't help checking my phone before bed.",
+        "I cannot help checking my phone before bed.",
+        "I can't help checking my phone before sleeping."
+      ],
+      "hintSq": "'Can't help' ndiqet nga '-ing' ('checking').",
+      "errorTags": [],
+      "explanationSq": "'I can't help checking...' tregon një refleks që e ke të vështirë ta ndalosh."
+    },
+    {
+      "id": "b1-u09-l03-phrases-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'have trouble' në anglisht: Shumë punonjës e kanë të vështirë të flenë para mesnatës.",
+      "acceptedEn": [
+        "Many workers have trouble sleeping before midnight.",
+        "Many employees have trouble sleeping before midnight.",
+        "Many workers have trouble falling asleep before midnight."
+      ],
+      "hintSq": "Përdor 'have trouble + -ing' ('sleeping' ose 'falling asleep').",
+      "errorTags": [],
+      "explanationSq": "'Have trouble + -ing' zëvendëson bukur dhe natyrshëm 'find it hard to...' në nivelin B1."
     }
   ]
 }

@@ -1,72 +1,79 @@
 {
   "id": "b1-u09-l02-grammar",
   "unitId": "b1-u09-gerunds-infinitives",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
   "titleSq": "Kur vihet -ing dhe kur vihet to + folje?",
-  "estMinutes": 5,
-  "xp": 15,
+  "estMinutes": 7,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
       "titleSq": "-ing (Gerund) vs. to + folje (Infinitive)",
-      "en": "suggest / enjoy / avoid / mind + -ing • decide / manage / promise + to V1 • look forward TO + -ing",
-      "noteSq": "Te 'look forward to' ose çdo parafjalë ('interested in', 'good at'), folja merr '-ing'. 'Suggest' NUK merr kurrë 'to'!"
+      "en": "avoid / suggest / admit / consider / resist / mind + V-ing  •  afford / decide / aim / hesitate / tend / promise + to + V1  •  Preposition + V-ing",
+      "noteSq": "Pas çdo parafjale ('in', 'at', 'for', 'of', 'without', 'instead of', 'look forward to') folja merr GJITHMONË '-ing'. Kurrë mos vendos 'to + folje' pas 'suggest', 'avoid', 'admit' ose 'enjoy'!"
     },
     {
       "kind": "table",
-      "titleSq": "Lista e shpejtë Gerund vs. Infinitive",
+      "titleSq": "Katër rregullat themelore Gerund vs. Infinitive",
       "headers": [
         "Modeli",
-        "Foljet / Shprehjet",
-        "Shembull"
+        "Kur përdoret",
+        "Shembull B1"
       ],
       "rows": [
         [
           "Folje + -ing",
-          "suggest, enjoy, avoid, finish, consider, mind",
-          "I suggest taking the early train."
+          "avoid, suggest, admit, consider, resist, quit, dread, mind, involve, advocate",
+          "I suggest preparing lunches on Sunday."
         ],
         [
           "Folje + to + V1",
-          "want, decide, hope, manage, promise, refuse",
-          "We managed to finish on schedule."
+          "afford, decide, aim, hesitate, pretend, tend, fail, vow, manage, refuse",
+          "We can't afford to ignore that expense."
         ],
         [
           "Parafjalë + -ing",
-          "look forward to, good at, keen on, instead of",
-          "I look forward to seeing you."
+          "interested in, good at, thank you for, instead of, without, look forward to",
+          "She left without canceling her subscription."
         ],
         [
           "Kryefjalë me -ing",
-          "Emërzimi i veprimit",
-          "Listening to podcasts improves fluency."
+          "Kur veprimi është kryefjala e fjalisë",
+          "Tracking daily costs prevents an overdraft."
+        ],
+        [
+          "Mbiemër + to + V1",
+          "hard to, easy to, important to, ready to, willing to",
+          "Late cravings are hard to resist after work."
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Analizo strukturën fjalë për fjalë",
       "items": [
         {
-          "en": "I suggest taking the morning bus to avoid city traffic.",
-          "sq": "Sugjeroj të marrim autobusin e mëngjesit për të shmangur trafikun e qytetit.",
+          "en": "I suggest taking a short stretching break instead of drinking another coffee.",
+          "sq": "Sugjeroj të bësh një pushim të shkurtër shtrirjeje në vend që të pish një kafe tjetër.",
           "tokens": [
             "I",
             "suggest",
             "taking",
-            "the",
-            "morning",
-            "bus",
-            "to",
-            "avoid",
-            "city",
-            "traffic"
+            "a",
+            "short",
+            "stretching",
+            "break",
+            "instead",
+            "of",
+            "drinking",
+            "another",
+            "coffee"
           ]
         },
         {
-          "en": "I look forward to meeting your team in Tirana next week.",
-          "sq": "Pres me padurim ta takoj ekipin tuaj në Tiranë javën tjetër.",
+          "en": "I look forward to meeting your trainer in Tirana next Monday.",
+          "sq": "Pres me padurim ta takoj trajnerin tënd në Tiranë të hënën tjetër.",
           "tokens": [
             "I",
             "look",
@@ -74,40 +81,126 @@
             "to",
             "meeting",
             "your",
-            "team",
+            "trainer",
             "in",
             "Tirana",
             "next",
-            "week"
+            "Monday"
+          ]
+        },
+        {
+          "en": "He admitted spending half his monthly allowance on impulse purchases.",
+          "sq": "Ai pranoi se kishte shpenzuar gjysmën e buxhetit mujor për blerje impulsive.",
+          "tokens": [
+            "He",
+            "admitted",
+            "spending",
+            "half",
+            "his",
+            "monthly",
+            "allowance",
+            "on",
+            "impulse",
+            "purchases"
+          ]
+        },
+        {
+          "en": "We aim to save enough money to pay the next installment without stress.",
+          "sq": "Synojmë të kursejmë mjaftueshëm para për ta paguar këstin e radhës pa stres.",
+          "tokens": [
+            "We",
+            "aim",
+            "to",
+            "save",
+            "enough",
+            "money",
+            "to",
+            "pay",
+            "the",
+            "next",
+            "installment",
+            "without",
+            "stress"
+          ]
+        },
+        {
+          "en": "Cooking balanced meals at home is much cheaper than ordering takeaway every night.",
+          "sq": "Gatimi i vakteve të balancuara në shtëpi është shumë më i lirë sesa porositja e ushqimit çdo natë.",
+          "tokens": [
+            "Cooking",
+            "balanced",
+            "meals",
+            "at",
+            "home",
+            "is",
+            "much",
+            "cheaper",
+            "than",
+            "ordering",
+            "takeaway",
+            "every",
+            "night"
           ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "I suggest to go early. / I look forward to meet you.",
-      "right": "I suggest going early. / I look forward to meeting you.",
-      "whySq": "'Suggest' dhe shprehja me parafjalë 'look forward to' ndiqen gjithmonë nga '-ing'."
+      "titleSq": "Dy gabimet më të shpeshta të folësve shqiptarë",
+      "wrong": "I suggest to cut sugar and I look forward to see the results.",
+      "right": "I suggest cutting sugar and I look forward to seeing the results.",
+      "whySq": "Te 'suggest' nuk hyn kurrë 'to' (në shqip themi 'sugjeroj të...'), kurse te 'look forward to' fjala 'to' është parafjalë, prandaj kërkon detyrimisht '-ing' ('seeing')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Zgjidh plotësimin e saktë: \"Thank you for ___ me review my monthly expenses.\"",
+      "options": [
+        "help",
+        "to help",
+        "helping",
+        "helped"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas parafjalës 'for' vjen gjithmonë forma '-ing' ('for helping')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila fjali përdor saktë paskajoren 'to + V1'?",
+      "options": [
+        "They decided to cancel two unused subscriptions.",
+        "They decided canceling two unused subscriptions.",
+        "They avoided to cancel two unused subscriptions.",
+        "They considered to cancel two unused subscriptions."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Decide' merr 'to + V1' ('decided to cancel'), ndërsa 'avoid' dhe 'consider' marrin '-ing'."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-gerunds-infinitives",
     "slug": "b1-gerunds-infinitives",
-    "titleSq": "Folje + -ing (avoid, suggest) vs Folje + to (manage, afford)",
-    "explanationSq": "1) Përdor '-ing' pas parafjalëve ('interested IN learning', 'good AT speaking', 'look forward TO seeing you'), si kryefjalë ('Reading every day helps'), dhe pas: enjoy, avoid, finish, mind, suggest, consider, admit. 2) Përdor 'to + folje' pas: want, decide, hope, plan, promise, manage, afford, refuse, agree.",
-    "albanianContrastSq": "Në shqip lidhorja 'të' ('sugjeroj të shkojmë', 'shmang të flas') të bën ta përkthesh çdo gjë me 'to' në anglisht! Prandaj dëgjohet shpesh gabimi 'I suggest to go' ose 'I enjoy to read'. Kujto rregullin: 'suggest / avoid / enjoy / consider' marrin VETËM '-ing', kurrë 'to'!",
+    "titleSq": "Folje + -ing (avoid, suggest, admit) vs. Folje + to (afford, aim, decide)",
+    "explanationSq": "1) Përdor gerundin ('-ing') pas parafjalëve ('interested in learning', 'instead of splurging', 'without checking', 'look forward to hearing'), si kryefjalë fjalie ('Walking daily boosts metabolism'), dhe pas foljeve: avoid, suggest, enjoy, finish, mind, consider, admit, resist, quit, dread, involve, advocate, detest, resent. 2) Përdor paskajoren ('to + V1') pas foljeve: afford, aim, decide, hope, plan, promise, manage, refuse, hesitate, pretend, tend, fail, vow, consent, pas mbiemrave ('hard to resist'), dhe për të shprehur qëllim ('She walked to clear her head').",
+    "albanianContrastSq": "Në shqip lidhorja 'të' ('shmang të ha', 'sugjeroj të shkojmë', 'pranoj se shpenzova', 'pres me padurim të dëgjoj') të shtyn të përdorësh 'to' kudo në anglisht. Prandaj krijohen gabime tipike si 'avoid to eat', 'suggest to go' ose 'look forward to hear'. Mbaj mend rregullin e hekurt: pas foljeve të grupit '-ing' dhe pas ÇDO parafjale (përfshirë 'to' te 'look forward to' dhe 'be used to'), folja merr '-ing'!",
     "commonErrors": [
       {
-        "wrong": "I suggest to take the morning bus.",
-        "right": "I suggest taking the morning bus.",
-        "noteSq": "Folja 'suggest' ndiqet nga '-ing' (ose 'suggest that we take'), kurrë 'suggest to do'.",
+        "wrong": "He avoids to eat heavy dinners late at night.",
+        "right": "He avoids eating heavy dinners late at night.",
+        "noteSq": "Folja 'avoid' ndiqet gjithmonë nga '-ing' ('avoids eating'), kurrë nga 'to eat'.",
         "errorTag": "ALB_WORD_ORDER"
       },
       {
-        "wrong": "I look forward to meet you in Tirana.",
-        "right": "I look forward to meeting you in Tirana.",
-        "noteSq": "Këtu 'to' është parafjalë, ndaj folja pas saj merr '-ing' ('meeting').",
+        "wrong": "I suggest to review your bank statement on Sunday.",
+        "right": "I suggest reviewing your bank statement on Sunday.",
+        "noteSq": "'Suggest' merr '-ing' (ose 'suggest that you review'), kurrë 'suggest to do'.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "I look forward to hear from the nutrition clinic soon.",
+        "right": "I look forward to hearing from the nutrition clinic soon.",
+        "noteSq": "Këtu 'to' është parafjalë, ndaj folja pas saj merr '-ing' ('hearing').",
         "errorTag": "ALB_PREPOSITION"
       }
     ],
@@ -117,141 +210,197 @@
     {
       "id": "b1-u09-l2-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë me foljen 'avoid':",
       "options": [
-        "He always avoids to speak in public.",
-        "He always avoids speaking in public.",
-        "He always avoids speak in public.",
-        "Despite the high rent, they took the flat."
+        "He avoids to snack late.",
+        "He always avoids snacking late at night.",
+        "He always avoids to eat heavy snacks right before going to bed.",
+        "He is avoiding eat snacks late."
       ],
       "correctIndex": 1,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Avoid + -ing' ('avoids speaking')."
+      "explanationSq": "'Avoid' ndiqet drejtpërdrejt nga gerundi '-ing' ('avoids snacking'), kurrë nga 'to' ose forma bazë."
     },
     {
       "id": "b1-u09-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me formën e duhur pas 'interested in':",
-      "sentenceWithBlank": "Are you interested in ___ a new language next year?",
+      "promptSq": "Plotëso me formën e saktë të foljes 'learn' pas parafjalës 'in':",
+      "sentenceWithBlank": "Are you interested in ___ how to budget your monthly allowance?",
       "accepted": [
         "learning"
-      ],
-      "options": [
-        "learning",
-        "to learn",
-        "learn",
-        "learned"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Pas parafjalës 'in' vjen gjithmonë '-ing'."
+      "explanationSq": "Pas çdo parafjale ('in', 'at', 'of', 'for') folja merr '-ing' ('interested in learning')."
     },
     {
       "id": "b1-u09-l2-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Ai ia doli të gjente punë shpejt.",
+      "promptSq": "Ndërto fjalinë: \"Ai ia doli të shlyente borxhin brenda gjashtë muajsh.\"",
       "tokens": [
         "He",
         "managed",
         "to",
-        "find",
-        "a",
-        "job",
-        "quickly",
-        "is",
-        "are",
-        "the"
+        "pay",
+        "off",
+        "the",
+        "debt",
+        "within",
+        "six",
+        "months",
+        "paying",
+        "paid",
+        "for"
       ],
       "acceptedEn": [
-        "He managed to find a job quickly."
+        "He managed to pay off the debt within six months."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Manage + to + folje bazë'."
+      "explanationSq": "'Manage' ndiqet gjithmonë nga 'to + folje bazë' ('managed to pay off')."
     },
     {
       "id": "b1-u09-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë për të shprehur pamundësinë me 'afford':",
       "tokens": [
         "We",
         "can't",
         "afford",
         "to",
-        "miss",
-        "this",
-        "flight"
+        "waste",
+        "money",
+        "on",
+        "unused",
+        "subscriptions"
       ],
       "acceptedEn": [
-        "We can't afford to miss this flight."
+        "We can't afford to waste money on unused subscriptions."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Afford + to + folje bazë'."
+      "explanationSq": "'Can't afford to + V1' ('afford to waste') + 'on unused subscriptions'."
     },
     {
       "id": "b1-u09-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Mezi pres të të takoj. (përdor 'look forward to')",
+      "promptSq": "Përkthe në anglisht duke përdorur 'look forward to': Pres me padurim të takoj ekipin tuaj.",
       "acceptedEn": [
-        "I look forward to meeting you.",
-        "I'm looking forward to meeting you.",
-        "I look forward to seeing you."
+        "I look forward to meeting your team.",
+        "I'm looking forward to meeting your team.",
+        "I am looking forward to meeting your team."
       ],
-      "hintSq": "Kujdes: 'to' këtu kërkon '-ing' ('meeting/seeing')!",
+      "hintSq": "Kujdes: pas 'look forward to' vjen '-ing' ('meeting')!",
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Look forward to + -ing' është formë e artë në emaila dhe biseda."
+      "explanationSq": "'To' te shprehja 'look forward to' është parafjalë, ndaj folja merr '-ing' ('meeting')."
     },
     {
       "id": "b1-u09-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali zbaton saktë rregullin e shprehjes 'look forward to'?",
       "options": [
-        "I look forward to meet you in Tirana.",
-        "I look forward meeting you in Tirana.",
-        "I look forward to meeting you in Tirana.",
-        "I am look forward to meeting you in Tirana."
+        "I look forward to meet you in Tirana tomorrow morning.",
+        "I look forward meeting you.",
+        "I look forward to meeting your team in Tirana.",
+        "I am look forward to meeting your team."
       ],
       "correctIndex": 2,
-      "explanationSq": "Këtu 'to' është parafjalë, ndaj folja pas saj merr '-ing' ('meeting'). Forma e saktë: \"I look forward to meeting you in Tirana.\".",
       "errorTags": [
         "ALB_PREPOSITION"
-      ]
+      ],
+      "explanationSq": "Forma e plotë e saktë është 'look forward to + -ing' ('look forward to meeting')."
     },
     {
       "id": "b1-u09-l02-grammar-ex07",
-      "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Pres me padurim ta takoj ekipin tuaj në Tiranë javën tjetër.\"",
-      "tokens": [
-        "I",
-        "look",
-        "forward",
-        "to",
-        "meeting",
-        "your",
-        "team",
-        "in",
-        "Tirana",
-        "next",
-        "week",
-        "is",
-        "are",
-        "the"
-      ],
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: Në vend që të porosisësh ushqim, provo të gatuash drekën të dielën.",
       "acceptedEn": [
-        "I look forward to meeting your team in Tirana next week."
+        "Instead of ordering food, try cooking lunch on Sunday.",
+        "Instead of ordering takeaway, try cooking lunch on Sunday.",
+        "Instead of ordering food, try to cook lunch on Sunday."
       ],
-      "explanationSq": "Fjalia e saktë është: \"I look forward to meeting your team in Tirana next week.\".",
+      "hintSq": "Pas 'instead of' vjen '-ing' ('instead of ordering').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Instead of' mbaron me parafjalën 'of', prandaj kërkon '-ing' ('instead of ordering')."
+    },
+    {
+      "id": "b1-u09-l02-grammar-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë gramatikisht të saktë me foljen 'suggest':",
+      "options": [
+        "She suggested preparing lunches on Sunday.",
+        "She suggested to prepare.",
+        "She suggested us to prepare healthy lunches every Sunday night.",
+        "She suggested prepare lunches on Sunday."
+      ],
+      "correctIndex": 0,
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'Suggest' nuk merr kurrë 'to' dhe as 'suggest someone to do'; përdor 'suggest + -ing' ('suggested preparing')."
+    },
+    {
+      "id": "b1-u09-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh mesazhin e saktë në shqip:",
+      "audioTextEn": "He left the gym without stretching, so his shoulders felt stiff the next morning.",
+      "options": [
+        "Ai qëndroi në palestër për një orë shtrirje para se të nisej për punë.",
+        "Ai refuzoi të paguante abonimin e palestrës pa folur me trajnerin.",
+        "Ai u zotua të stërvitet çdo mëngjes për të përmirësuar qëndrimin e shpatullave.",
+        "Ai u largua nga palestra pa bërë shtrirje, kështu që shpatullat iu ngurtësuan të nesërmen."
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Without stretching' = pa bërë shtrirje (-ing pas parafjalës 'without')."
+    },
+    {
+      "id": "b1-u09-l02-grammar-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur të foljes 'check' si kryefjalë fjalie:",
+      "sentenceWithBlank": "___ your bank statement every week prevents accidental overdraft fees.",
+      "accepted": [
+        "Checking"
+      ],
+      "errorTags": [],
+      "explanationSq": "Kur një veprim shërben si kryefjalë e fjalisë, përdoret gerundi me '-ing' ('Checking')."
+    },
+    {
+      "id": "b1-u09-l02-grammar-ex11",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur të foljes 'resist' pas mbiemrit 'hard':",
+      "sentenceWithBlank": "Late-night sugar cravings are hard ___ when you skip lunch.",
+      "accepted": [
+        "to resist"
+      ],
+      "errorTags": [],
+      "explanationSq": "Pas mbiemrave ('hard', 'easy', 'important') përdoret paskajorja 'to + V1' ('hard to resist')."
+    },
+    {
+      "id": "b1-u09-l02-grammar-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'admit' në anglisht: Ai pranoi se kishte harruar ta anulonte abonimin.",
+      "acceptedEn": [
+        "He admitted forgetting to cancel the subscription.",
+        "He admitted forgetting to cancel his subscription.",
+        "He admitted that he forgot to cancel the subscription."
+      ],
+      "hintSq": "Kombino 'admitted + -ing' ('forgetting') me 'forget + to' ('to cancel').",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Një fjali klasike B1 me dy modele radhazi: 'admitted forgetting' (-ing) + 'to cancel' (to + V1)!"
     }
   ]
 }
