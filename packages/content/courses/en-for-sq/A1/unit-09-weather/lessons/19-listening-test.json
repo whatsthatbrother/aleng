@@ -1,0 +1,292 @@
+{
+  "id": "a1-u09-l19-listening-test",
+  "unitId": "a1-u09-weather",
+  "order": 23,
+  "day": 8,
+  "section": 5,
+  "type": "listening",
+  "titleSq": "Test dëgjimi: Bora e parë në Korçë",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-dial-u09-winter-snow",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Testi i dëgjimit: First Snow in Korça",
+      "en": "Big white snowflakes are falling softly • It is minus two degrees outside",
+      "noteSq": "Dëgjo me kujdes bisedën e Eneas dhe Inës në Korçë për borën e parë të dhjetorit, plakun e borës, veshjet e ngrohta dhe çokollatën e nxehtë në shesh."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe të dialogut të testit",
+      "items": [
+        {
+          "en": "Enea, come look! Big white snowflakes are falling softly over the rooftops!",
+          "sq": "Enea, eja shiko! Flokë të mëdhenj bore të bardha po bien butësisht mbi çatitë!",
+          "tokens": [
+            "Enea",
+            "come",
+            "look",
+            "Big",
+            "white",
+            "snowflakes",
+            "are",
+            "falling",
+            "softly",
+            "over",
+            "the",
+            "rooftops"
+          ]
+        },
+        {
+          "en": "Look at the garden! The neighborhood kids are already building a tall snowman.",
+          "sq": "Shiko kopshtin! Fëmijët e lagjes tashmë po ndërtojnë një plak bore të lartë.",
+          "tokens": [
+            "Look",
+            "at",
+            "the",
+            "garden",
+            "The",
+            "neighborhood",
+            "kids",
+            "are",
+            "already",
+            "building",
+            "a",
+            "tall",
+            "snowman"
+          ]
+        },
+        {
+          "en": "Put on your warm coat and scarf because it is minus two degrees outside.",
+          "sq": "Vish pallton e ngrohtë dhe shallin sepse jashtë është minus dy gradë.",
+          "tokens": [
+            "Put",
+            "on",
+            "your",
+            "warm",
+            "coat",
+            "and",
+            "scarf",
+            "because",
+            "it",
+            "is",
+            "minus",
+            "two",
+            "degrees",
+            "outside"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l19-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Nga dialogu «Bora e parë në Korçë»: Ku po bien flokët e mëdhenj të borës sipas Inës?",
+      "options": [
+        "Mbi plazhin e qetë",
+        "Mbi çatitë e qytetit",
+        "Mbi liqenin e madh",
+        "Mbi trotuarin e lagur"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Ina thotë: \"Big white snowflakes are falling softly over the rooftops!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l19-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Eneas për zakonin e borës dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Amazing! Does it usually snow this early in December?",
+      "options": [
+        "Amazing! Does it usually rain this early in November?",
+        "Amazing! Does it usually freeze this early in October?",
+        "Amazing! Does it usually snow this early in December?",
+        "Amazing! Does it usually blow this hard in January?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Enea pyet: \"Amazing! Does it usually snow this early in December?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l19-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Kur bie ndonjëherë borë kaq herët në Korçë sipas Inës?",
+      "options": [
+        "Kur një erë e ftohtë veriore fryn nëpër luginë",
+        "Kur një stuhi vere vjen nga bregdeti",
+        "Kur dielli shkëlqen fort në mesditë",
+        "Kur ajri bëhet i rëndë dhe me lagështirë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Ina thotë: \"especially when a chilly north wind blows through the valley.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l19-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso çfarë po ndërtojnë fëmijët e lagjes në kopsht:",
+      "sentenceWithBlank": "The neighborhood kids are already building a tall ___.",
+      "accepted": [
+        "snowman"
+      ],
+      "options": [
+        "rainbow",
+        "raincoat",
+        "puddle",
+        "snowman"
+      ],
+      "explanationSq": "Enea thotë: \"The neighborhood kids are already building a tall snowman.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l19-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Pse dëshiron Ina të dalë jashtë para se të errësohet?",
+      "options": [
+        "Për të blerë një çadër të re",
+        "Për të bërë fotografi",
+        "Për të pritur autobusin numër pesë",
+        "Për të ecur buzë detit"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Ina thotë: \"I want to take pictures before it gets dark.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l19-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo këshillën e Eneas për temperaturën dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Yes! Put on your warm coat and scarf because it is minus two degrees outside.",
+      "options": [
+        "Po! Vish mushamanë dhe çizmet sepse jashtë po bie shi i dendur.",
+        "Po! Vendos syze dielli dhe kapele sepse jashtë është tridhjetë gradë.",
+        "Po! Vish pallton e ngrohtë dhe shallin sepse jashtë është minus dy gradë.",
+        "Po! Merr çadrën dhe dorezat sepse jashtë është pesë gradë mbi zero."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Warm coat and scarf' = pallto e ngrohtë dhe shall; 'minus two degrees' = minus dy gradë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l19-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën nga replika e Inës për veshjen shtesë që po vesh:",
+      "sentenceWithBlank": "I am wearing two pairs of ___ too!",
+      "accepted": [
+        "socks"
+      ],
+      "options": [
+        "socks",
+        "hats",
+        "coats",
+        "bags"
+      ],
+      "explanationSq": "Ina thotë: \"I am wearing two pairs of socks too!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l19-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Ku propozon Ina të pinë çokollatë të nxehtë pas shëtitjes në borë?",
+      "options": [
+        "Në verandën e shtëpisë",
+        "Në parkun e madh",
+        "Pranë stacionit të autobusit",
+        "Në shesh ('at the square')"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Ina thotë: \"Afterward, let us drink hot chocolate at the square.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l19-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse të Eneas: \"Dimri në Korçë është gjithmonë magjik.\"",
+      "tokens": [
+        "Winter",
+        "in",
+        "Korça",
+        "is",
+        "always",
+        "magical",
+        "are",
+        "on",
+        "usually"
+      ],
+      "acceptedEn": [
+        "Winter in Korça is always magical.",
+        "Winter in Korça is always magical"
+      ],
+      "explanationSq": "Enea mbyll dialogun me: \"Winter in Korça is always magical.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l19-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga pyetja e Inës: \"A po dalim edhe ne jashtë?\"",
+      "tokens": [
+        "too",
+        "we",
+        "outside",
+        "Are",
+        "going"
+      ],
+      "acceptedEn": [
+        "Are we going outside too?",
+        "Are we going outside too"
+      ],
+      "explanationSq": "Ina pyet: \"Are we going outside too?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l19-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe nga dialogu: \"Jashtë është minus dy gradë.\"",
+      "acceptedEn": [
+        "It is minus two degrees outside.",
+        "It is minus two degrees outside",
+        "It's minus two degrees outside.",
+        "It's minus two degrees outside"
+      ],
+      "hintSq": "Përdor 'It is minus two degrees outside'.",
+      "explanationSq": "Në dialog Enea thotë: \"it is minus two degrees outside.\"",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l19-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet nga «Bora e parë në Korçë» me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u09-l19-p1",
+          "en": "over the rooftops",
+          "sq": "mbi çatitë"
+        },
+        {
+          "id": "a1-u09-l19-p2",
+          "en": "chilly north wind",
+          "sq": "erë e ftohtë veriore"
+        },
+        {
+          "id": "a1-u09-l19-p3",
+          "en": "two pairs of socks",
+          "sq": "dy palë çorape"
+        },
+        {
+          "id": "a1-u09-l19-p4",
+          "en": "hot chocolate at the square",
+          "sq": "çokollatë e nxehtë në shesh"
+        }
+      ],
+      "explanationSq": "Të katër shprehjet vijnë drejtpërdrejt nga dialogu i dimrit në Korçë.",
+      "errorTags": []
+    }
+  ]
+}

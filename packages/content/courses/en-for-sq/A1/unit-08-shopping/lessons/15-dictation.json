@@ -1,0 +1,179 @@
+{
+  "id": "a1-u08-l15-dictation",
+  "unitId": "a1-u08-shopping",
+  "order": 18,
+  "day": 5,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktat & Dëgjim: Çmimet, masat dhe krahasimet",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Fokusi i diktatit: Dëgjo çmimet, tingujt /ʃ/–/tʃ/ dhe krahasoret",
+      "en": "thirty-nine euros • fifty-five euros • cheaper than • white sneakers • price tag • checkout",
+      "noteSq": "Në këtë mësim dëgjon fjali të shkurtra nga dyqani dhe dallon numrat e çmimeve, nyjet, krahasoret dhe drejtshkrimin e fjalëve të njësisë."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes çmimin dhe zgjidh fjalinë e saktë:",
+      "audioTextEn": "These white sneakers are fifty-five euros at the new store.",
+      "options": [
+        "These white sneakers are forty-five euros at the new store.",
+        "These white sneakers are fifty-five euros at the new store.",
+        "These grey sneakers are fifty-five euros at the old store.",
+        "These white sandals are fifty-nine euros at the new store."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Dëgjohet qartë: \"white sneakers\" dhe \"fifty-five euros\"."
+    },
+    {
+      "id": "a1-u08-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e arkëtarit dhe zgjidh transkriptimin e saktë:",
+      "audioTextEn": "Just tap your card here and keep your receipt.",
+      "options": [
+        "Just tap your card here and keep your receipt.",
+        "Just check your price tag here and grab a bag.",
+        "Just pay in cash here and return your hanger.",
+        "Just open your purse here and show your belt."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"Just tap your card here and keep your receipt.\""
+    },
+    {
+      "id": "a1-u08-l15-ex03",
+      "kind": "word_bank",
+      "promptSq": "Diktat i udhëzuar: ndërto fjalinë \"Ky rrip lëkure është më i lirë se ai i ziu.\"",
+      "tokens": ["This", "leather", "belt", "is", "cheaper", "than", "the", "black", "one", "more", "ones", "are"],
+      "acceptedEn": [
+        "This leather belt is cheaper than the black one.",
+        "This leather belt is cheaper than the black one"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "\"This leather belt is cheaper than the black one.\""
+    },
+    {
+      "id": "a1-u08-l15-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen në dyqan dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "How much is this green hoodie with the front pocket?",
+      "options": [
+        "How many is this green hoodie with the front pocket?",
+        "How much are this green hoodie with the metal zipper?",
+        "How much is this green hoodie with the front pocket?",
+        "How much is that grey hoodie with the silver button?"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Pyetja e saktë e dëgjuar është: \"How much is this green hoodie with the front pocket?\""
+    },
+    {
+      "id": "a1-u08-l15-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me drejtshkrimin e saktë ('kupon / faturë'):",
+      "sentenceWithBlank": "She put the ___ inside her brown purse.",
+      "accepted": ["receipt"],
+      "options": ["reciept", "receit", "resipt", "receipt"],
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "Kujdes: shkronja 'p' te \"receipt\" (/rɪˈsiːt/) shkruhet por nuk shqiptohet!"
+    },
+    {
+      "id": "a1-u08-l15-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo krahasimin dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "The red winter coat is more expensive than the blue one.",
+      "options": [
+        "Palltoja blu e dimrit është më e trashë se e kuqja në dyqan.",
+        "Palltoja e kuqe e dimrit është më e lehtë se e blua.",
+        "Palltoja e kuqe e dimrit ka njëzet për qind zbritje.",
+        "Palltoja e kuqe e dimrit është më e shtrenjtë se e blua."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'more expensive than the blue one' = më e shtrenjtë se e blua."
+    },
+    {
+      "id": "a1-u08-l15-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e diktuar: \"A keni atlete të bardha në numrin dyzet e dy?\"",
+      "tokens": ["Do", "you", "have", "white", "sneakers", "in", "size", "forty-two", "is", "are", "a"],
+      "acceptedEn": [
+        "Do you have white sneakers in size forty-two?",
+        "Do you have white sneakers in size forty-two"
+      ],
+      "errorTags": ["ALB_DO_SUPPORT"],
+      "explanationSq": "\"Do you have white sneakers in size forty-two?\""
+    },
+    {
+      "id": "a1-u08-l15-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me drejtshkrimin e saktë ('zinxhir'):",
+      "sentenceWithBlank": "Check the metal ___ before you buy the winter jacket.",
+      "accepted": ["zipper"],
+      "options": ["ziper", "zipper", "sipper", "chipper"],
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "\"zipper\" shkruhet me dy 'p'."
+    },
+    {
+      "id": "a1-u08-l15-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë me tingujt /ʃ/ dhe /tʃ/ dhe zgjidh transkriptimin e saktë:",
+      "audioTextEn": "She paid the cashier in cash at the checkout.",
+      "options": [
+        "She paid the cashier in cash at the checkout.",
+        "He paid the customer by card at the market.",
+        "She asked the cashier for a cheap cotton shirt.",
+        "She left the shopping cart near the checkout."
+      ],
+      "correctIndex": 0,
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "Fjalia ushtron dallimin mes /ʃ/ (she, cashier, cash) dhe /tʃ/ (checkout)."
+    },
+    {
+      "id": "a1-u08-l15-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e fjalisë: \"Shtyva një karrocë të vogël blerjesh nëpër dyqan.\"",
+      "tokens": ["pushed", "cart", "small", "I", "shopping", "through", "a", "store", "the"],
+      "acceptedEn": [
+        "I pushed a small shopping cart through the store.",
+        "I pushed a small shopping cart through the store"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "\"I pushed a small shopping cart through the store.\""
+    },
+    {
+      "id": "a1-u08-l15-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe dhe shkruaj saktë: \"Ku është etiketa e çmimit?\"",
+      "acceptedEn": [
+        "Where is the price tag?",
+        "Where is the price tag"
+      ],
+      "hintSq": "Përdor 'price tag'.",
+      "errorTags": [],
+      "explanationSq": "\"Where is the price tag?\""
+    },
+    {
+      "id": "a1-u08-l15-ex12",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e fundit dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Please leave the plastic hangers at the fitting room.",
+      "options": [
+        "Ju lutem merrni qeset e letrës te arka e dyqanit.",
+        "Ju lutem lini varëset plastike te kabina e provës.",
+        "Ju lutem kontrolloni kopsat para se ta provoni pallton.",
+        "Ju lutem provoni sandalet kafe para pasqyrës."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "\"plastic hangers\" = varëse plastike; \"fitting room\" = kabina e provës."
+    }
+  ]
+}

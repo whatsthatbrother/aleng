@@ -1,0 +1,182 @@
+{
+  "id": "a1-u08-l20-writing-test",
+  "unitId": "a1-u08-shopping",
+  "order": 24,
+  "day": 7,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Mesazh për blerjet e fundjavës",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-u08-shopping-list",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Detyra e shkrimit: Mesazh për blerjet e fundjavës",
+      "en": "Fjalët kyçe: buy • cheaper • store (min. 30 fjalë) • Adj + Noun • Comparative + than",
+      "noteSq": "Shkruaj një mesazh për një mik ku tregon çfarë rrobash ose këpucësh dëshiron të blesh këtë fundjavë, duke përdorur të paktën një krahasore (cheaper, warmer, bigger, nicer)."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Mesazhi model për referencë",
+      "items": [
+        {
+          "en": "Hi Erion! This Saturday I want to buy white sneakers and a warm hoodie at the new store downtown. Their prices are cheaper than the big mall, and the cotton jackets look much nicer!",
+          "sq": "Përshëndetje Erion! Këtë të shtunë dua të blej atlete të bardha dhe një bluzë të ngrohtë me kapuç në dyqanin e ri në qendër. Çmimet e tyre janë më të lira se qendra e madhe tregtare dhe xhaketat e pambukut duken shumë më bukur!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Mesazh për blerjet e fundjavës», cila hyrje është më e natyrshme për t'i shkruar një miku?",
+      "options": [
+        "Dear Sir or Madam, please review my receipt and invoice,",
+        "Hi Erion! This Saturday I want to buy white sneakers.",
+        "Yours faithfully, I am closing this shopping list.",
+        "Good night, thank you for the invoice yesterday."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Mesazhi drejtuar një miku nis miqësisht: \"Hi Erion! This Saturday I want to buy...\"."
+    },
+    {
+      "id": "a1-u08-l20-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e parë të detyrueshme ('buy') në tekstin model të «Mesazh për blerjet e fundjavës»:",
+      "sentenceWithBlank": "This Saturday I want to ___ white sneakers and a warm hoodie at the new store downtown.",
+      "accepted": ["buy"],
+      "options": ["buy", "sell", "return", "wrap"],
+      "errorTags": [],
+      "explanationSq": "Fjala kyçe e detyrës është \"buy\": \"I want to buy white sneakers and a warm hoodie\"."
+    },
+    {
+      "id": "a1-u08-l20-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e dytë të detyrueshme ('cheaper') në krahasimin e mesazhit model:",
+      "sentenceWithBlank": "Their prices are ___ than the big mall, and the cotton jackets look much nicer!",
+      "accepted": ["cheaper"],
+      "options": ["more cheap", "cheap", "cheaper", "cheapest"],
+      "errorTags": [],
+      "explanationSq": "Krahasorja e detyrueshme në model është \"cheaper\": \"Their prices are cheaper than the big mall\"."
+    },
+    {
+      "id": "a1-u08-l20-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e tretë të detyrueshme ('store') për vendin e blerjeve:",
+      "sentenceWithBlank": "This Saturday I want to buy white sneakers and a warm hoodie at the new ___ downtown.",
+      "accepted": ["store"],
+      "options": ["pocket", "hanger", "button", "store"],
+      "errorTags": [],
+      "explanationSq": "\"at the new store downtown\" = në dyqanin e ri në qendër."
+    },
+    {
+      "id": "a1-u08-l20-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zbaton saktë rendin 'mbiemër para emrit' siç kërkohet te lista e kontrollit të detyrës?",
+      "options": [
+        "I want sneakers white and a hoodie warm.",
+        "I want whites sneakers and a warm hoodie.",
+        "I want white sneakers and a warm hoodie.",
+        "I want white sneaker and warm a hoodie."
+      ],
+      "correctIndex": 2,
+      "errorTags": ["ALB_ADJ_POSITION"],
+      "explanationSq": "\"white sneakers\" dhe \"a warm hoodie\" vendosin mbiemrin para emrit pa '-s'."
+    },
+    {
+      "id": "a1-u08-l20-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e mbyll saktë mesazhin model të «Mesazh për blerjet e fundjavës»?",
+      "options": [
+        "and the cotton jackets look much nicer!",
+        "and the jackets cotton looks more nice!",
+        "and cotton jacket look nicer than!",
+        "and the cotton jackets is much nice!"
+      ],
+      "correctIndex": 0,
+      "errorTags": ["ALB_ADJ_POSITION"],
+      "explanationSq": "Mbyllja model është: \"and the cotton jackets look much nicer!\"."
+    },
+    {
+      "id": "a1-u08-l20-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e parë nga mesazhi model: \"Këtë të shtunë dua të blej atlete të bardha.\"",
+      "tokens": ["This", "Saturday", "I", "want", "to", "buy", "white", "sneakers", "is", "are", "the"],
+      "acceptedEn": [
+        "This Saturday I want to buy white sneakers.",
+        "This Saturday I want to buy white sneakers"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "\"This Saturday I want to buy white sneakers.\""
+    },
+    {
+      "id": "a1-u08-l20-ex08",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për krahasimin nga mesazhi model: \"Çmimet e tyre janë më të lira se qendra e madhe tregtare.\"",
+      "tokens": ["prices", "cheaper", "Their", "than", "big", "are", "mall", "the"],
+      "acceptedEn": [
+        "Their prices are cheaper than the big mall.",
+        "Their prices are cheaper than the big mall"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "\"Their prices are cheaper than the big mall.\""
+    },
+    {
+      "id": "a1-u08-l20-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga mesazhi model dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Their prices are cheaper than the big mall, and the cotton jackets look much nicer!",
+      "options": [
+        "Their prices are higher than the big mall, and the wool coats look much warmer!",
+        "Their prices are cheaper than the big mall, and the cotton jackets look much nicer!",
+        "This Saturday I want to buy brown sandals and a black belt at the corner shop.",
+        "The new store downtown closes early on Saturday, so we should go on Sunday."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Kjo është fjalia e dytë e mesazhit model të detyrës."
+    },
+    {
+      "id": "a1-u08-l20-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Përpara se ta dorëzosh «Mesazh për blerjet e fundjavës», cili element i listës së kontrollit është i detyrueshëm?",
+      "options": [
+        "Të përfshish numrin e telefonit dhe adresën e arkëtarit të dyqanit",
+        "Të shkruash të paktën 100 fjalë në stil formal",
+        "Të përdorësh vetëm kohën e shkuar pa krahasore",
+        "Të përdorësh fjalët buy, cheaper, store dhe mbiemrin para emrit"
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Detyra kërkon fjalët kyçe 'buy', 'cheaper', 'store', mbiemrin para emrit dhe të paktën 30 fjalë."
+    },
+    {
+      "id": "a1-u08-l20-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht pjesën nga mesazhi model: \"Xhaketat e pambukut duken shumë më bukur!\"",
+      "acceptedEn": [
+        "The cotton jackets look much nicer!",
+        "The cotton jackets look much nicer.",
+        "The cotton jackets look much nicer"
+      ],
+      "hintSq": "Përdor 'cotton jackets' dhe 'much nicer'.",
+      "errorTags": ["ALB_ADJ_POSITION"],
+      "explanationSq": "\"The cotton jackets look much nicer!\""
+    },
+    {
+      "id": "a1-u08-l20-ex12",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse me krahasore: \"A dëshiron të vish në dyqanin e ri në qendër?\"",
+      "tokens": ["Do", "you", "want", "to", "come", "to", "the", "new", "store", "downtown", "is", "are", "buy"],
+      "acceptedEn": [
+        "Do you want to come to the new store downtown?",
+        "Do you want to come to the new store downtown"
+      ],
+      "errorTags": ["ALB_DO_SUPPORT"],
+      "explanationSq": "Një pyetje e shkëlqyer për ta mbyllur mesazhin drejtuar mikut: \"Do you want to come to the new store downtown?\"."
+    }
+  ]
+}

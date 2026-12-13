@@ -1,0 +1,443 @@
+{
+  "id": "a1-u09-l11-grammar-b",
+  "unitId": "a1-u09-weather",
+  "order": 14,
+  "day": 5,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Gramatika B: Present Simple vs Present Continuous",
+  "estMinutes": 10,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u09-simple-vs-continuous",
+    "slug": "present-simple-vs-present-continuous-weather",
+    "cefr": "A1",
+    "titleSq": "Present Simple (zakon / stinë) kundrejt Present Continuous (pikërisht tani)",
+    "explanationSq": "Përdorim Present Simple (It rains, It snows, I wear) për fakte të përhershme, zakone dhe motin tipik të stinëve (usually, always, every winter, in autumn). Përdorim Present Continuous (It is raining, It is snowing, I am wearing) për atë që po ndodh pikërisht tani ose sot (right now, today, look!, at the moment).",
+    "albanianContrastSq": "Në shqip, dallimi duket qartë nga pjesëza 'po': 'Bie shi në vjeshtë' (Present Simple: 'It rains in autumn') kundrejt 'Po bie shi tani' (Present Continuous: 'It is raining right now'). Mos i ngatërro: 'right now' kërkon gjithmonë 'am/is/are + -ing', ndërsa 'usually / every year' kërkon formën bazë (+ -s te he/she/it).",
+    "commonErrors": [
+      {
+        "wrong": "Look outside! It rains heavily right now.",
+        "right": "Look outside! It is raining heavily right now.",
+        "noteSq": "Me 'Look!' dhe 'right now' duhet Present Continuous ('is raining'), jo Present Simple.",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "It is usually snowing in Korça every January.",
+        "right": "It usually snows in Korça every January.",
+        "noteSq": "Me 'usually' dhe 'every January' (zakon vjetor) përdoret Present Simple ('snows').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "Today I wear my yellow raincoat because is raining.",
+        "right": "Today I am wearing my yellow raincoat because it is raining.",
+        "noteSq": "Për sot tani përdor 'am wearing' dhe mos e harro 'it' te 'it is raining'.",
+        "errorTag": "ALB_SUBJECT_DROP"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Zakon / Stinë (Present Simple) vs Tani / Sot (Present Continuous)",
+      "en": "Usually / In autumn -> It rains • Right now / Today -> It is raining",
+      "noteSq": "Pyet veten: A ndodh rregullisht çdo vit ('bie shi') apo po ndodh pikërisht tani ('po bie shi')? Fjalët sinjalizuese të tregojnë menjëherë kohën e duhur!"
+    },
+    {
+      "kind": "table",
+      "titleSq": "Krahasimi i drejtpërdrejtë: Present Simple vs Present Continuous",
+      "headers": [
+        "Koha",
+        "Fjalë sinjalizuese",
+        "Formula",
+        "Shembull"
+      ],
+      "rows": [
+        [
+          "Present Simple (zakon)",
+          "usually, always, often, every winter, in autumn",
+          "It + verb-s / I + verb",
+          "It rains a lot in autumn."
+        ],
+        [
+          "Present Continuous (tani)",
+          "right now, now, today, look!, at the moment",
+          "It is + verb-ing / I am + verb-ing",
+          "It is raining right now."
+        ],
+        [
+          "Pyetje (zakon)",
+          "Does it usually...? / Do you always...?",
+          "Do / Does + Subject + verb",
+          "Does it snow in December?"
+        ],
+        [
+          "Pyetje (tani)",
+          "Is it ... now? / Are you ... today?",
+          "Am / Is / Are + Subject + verb-ing",
+          "Is it snowing outside now?"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "5 shembuj kontrasti në kontekst real",
+      "items": [
+        {
+          "en": "It rains a lot in autumn, and it is raining right now.",
+          "sq": "Bie shumë shi në vjeshtë, dhe pikërisht tani po bie shi.",
+          "tokens": [
+            "It",
+            "rains",
+            "a",
+            "lot",
+            "in",
+            "autumn",
+            "and",
+            "it",
+            "is",
+            "raining",
+            "right",
+            "now"
+          ]
+        },
+        {
+          "en": "Usually we swim at nine o'clock, but today we are staying inside.",
+          "sq": "Zakonisht notojmë në orën nëntë, por sot po qëndrojmë brenda.",
+          "tokens": [
+            "Usually",
+            "we",
+            "swim",
+            "at",
+            "nine",
+            "o'clock",
+            "but",
+            "today",
+            "we",
+            "are",
+            "staying",
+            "inside"
+          ]
+        },
+        {
+          "en": "She always wears sunglasses in July, and today she is wearing a hat too.",
+          "sq": "Ajo mban gjithmonë syze dielli në korrik, dhe sot ka veshur edhe një kapele.",
+          "tokens": [
+            "She",
+            "always",
+            "wears",
+            "sunglasses",
+            "in",
+            "July",
+            "and",
+            "today",
+            "she",
+            "is",
+            "wearing",
+            "a",
+            "hat",
+            "too"
+          ]
+        },
+        {
+          "en": "Does it usually snow in Korça? Look! It is snowing now!",
+          "sq": "A bie zakonisht borë në Korçë? Shiko! Po bie borë tani!",
+          "tokens": [
+            "Does",
+            "it",
+            "usually",
+            "snow",
+            "in",
+            "Korça",
+            "Look",
+            "It",
+            "is",
+            "snowing",
+            "now"
+          ]
+        },
+        {
+          "en": "My dad often walks to work, but right now he is taking the bus because of the storm.",
+          "sq": "Babai im ecën shpesh në këmbë për në punë, por pikërisht tani po merr autobusin për shkak të stuhisë.",
+          "tokens": [
+            "My",
+            "dad",
+            "often",
+            "walks",
+            "to",
+            "work",
+            "but",
+            "right",
+            "now",
+            "he",
+            "is",
+            "taking",
+            "the",
+            "bus",
+            "because",
+            "of",
+            "the",
+            "storm"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Krahasimi me shqipen: 'bie shi' vs 'po bie shi'",
+      "wrong": "In Albania it is raining every November. / Look! It rains now.",
+      "right": "In Albania it rains every November. / Look! It is raining now.",
+      "whySq": "Ashtu si shqipja dallon 'bie shi' (zakon) nga 'po bie shi' (tani), anglishtja përdor 'it rains' për zakone dhe 'it is raining' për momentin e tanishëm."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Zgjidh kohën e duhur: \"Every winter, it ___ heavily in the mountains.\"",
+      "options": [
+        "is snowing",
+        "snows",
+        "snowing",
+        "are snowing"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Every winter' tregon zakon vjetor, ndaj përdorim Present Simple: 'snows'.",
+      "errorTags": []
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Zgjidh kohën e duhur: \"Take your umbrella! It ___ outside right now.\"",
+      "options": [
+        "rains",
+        "rain",
+        "is raining",
+        "does rain"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Right now' tregon veprim në këtë çast, ndaj përdorim Present Continuous: 'is raining'.",
+      "errorTags": []
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l11-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë kohën për një zakon të përvitshëm?",
+      "options": [
+        "It is raining a lot in November every year.",
+        "It rains a lot in November every year.",
+        "It raining a lot in November every year.",
+        "It does raining a lot in November every year."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Every year' kërkon Present Simple: 'It rains a lot in November every year.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l11-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me kohën e duhur (shiko fjalën sinjalizuese 'right now'):",
+      "sentenceWithBlank": "Close the window! A cold wind ___ blowing right now.",
+      "accepted": [
+        "is"
+      ],
+      "options": [
+        "is",
+        "does",
+        "are",
+        "do"
+      ],
+      "explanationSq": "Me 'right now' dhe 'blowing' përdoret ndihmësja 'is' (Present Continuous).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l11-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Plotëso kontrastin: \"Usually Fiona ___ at nine, but today she is reading at home.\"",
+      "options": [
+        "swims",
+        "is swimming",
+        "swimming",
+        "swim"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Usually' + 'Fiona' (she) kërkon Present Simple me '-s': 'swims'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l11-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen për zakonin e dimrit në qytetin tënd:",
+      "sentenceWithBlank": "___ it usually snow in your town in December?",
+      "accepted": [
+        "Does",
+        "does"
+      ],
+      "options": [
+        "Is",
+        "Are",
+        "Does",
+        "Do"
+      ],
+      "explanationSq": "Për pyetje zakoni në Present Simple me 'it' përdorim 'Does': 'Does it usually snow...?'",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u09-l11-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Si pyet nëse po bie shi pikërisht tani jashtë?",
+      "options": [
+        "Does it raining outside now?",
+        "Does it rain outside right now?",
+        "Are it raining outside now?",
+        "Is it raining outside right now?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Pyetja për momentin e tanishëm është në Present Continuous: 'Is it raining outside right now?'",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u09-l11-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e kontrastit dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "It usually rains in autumn, and it is raining today too.",
+      "options": [
+        "Zakonisht bie borë në dimër, por sot është me diell.",
+        "Zakonisht bie shi në vjeshtë, dhe edhe sot po bie shi.",
+        "Zakonisht fryn erë në pranverë, dhe edhe sot po fryn.",
+        "Zakonisht bën nxehtë në gusht, por sot është freskët."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'It usually rains' (zakonisht bie shi) kundrejt 'it is raining today' (po bie shi sot).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l11-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë për veshjen e sotme (Present Continuous):",
+      "sentenceWithBlank": "I am ___ my yellow raincoat today because the sky is overcast.",
+      "accepted": [
+        "wearing"
+      ],
+      "options": [
+        "wear",
+        "wears",
+        "wearing",
+        "wore"
+      ],
+      "explanationSq": "Pas 'I am' për veshjen e sotme përdorim 'wearing'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l11-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Zakonisht dielli shkëlqen në korrik, por sot po bie shi.\"",
+      "tokens": [
+        "Usually",
+        "the",
+        "sun",
+        "shines",
+        "in",
+        "July",
+        "but",
+        "today",
+        "it",
+        "is",
+        "raining",
+        "rains",
+        "are",
+        "shining"
+      ],
+      "acceptedEn": [
+        "Usually the sun shines in July, but today it is raining.",
+        "Usually the sun shines in July but today it is raining"
+      ],
+      "explanationSq": "Present Simple ('shines') për zakonin në korrik, Present Continuous ('is raining') për sot.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l11-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë sinjalizuese shkon rregullisht me Present Continuous?",
+      "options": [
+        "every autumn",
+        "usually",
+        "right now",
+        "always"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Right now' (pikërisht tani) tregon një veprim që po ndodh në këtë moment.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l11-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe kontrastin: \"Bie shi në vjeshtë, por po bie borë tani.\"",
+      "acceptedEn": [
+        "It rains in autumn, but it is snowing now.",
+        "It rains in autumn, but it is snowing now",
+        "It rains in autumn, but it's snowing now.",
+        "It rains in autumn, but it's snowing now"
+      ],
+      "hintSq": "Përdor 'It rains' për vjeshtën dhe 'it is snowing' për tani.",
+      "explanationSq": "'Bie shi' = 'It rains'; 'po bie borë tani' = 'it is snowing now'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l11-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ajo mban gjithmonë krem dielli në verë.\"",
+      "tokens": [
+        "in",
+        "wears",
+        "sunscreen",
+        "She",
+        "summer",
+        "always"
+      ],
+      "acceptedEn": [
+        "She always wears sunscreen in summer.",
+        "She always wears sunscreen in summer"
+      ],
+      "explanationSq": "Ndajfolja 'always' vendoset para foljes kryesore: \"She always wears sunscreen in summer.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l11-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalitë me kohën dhe kuptimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u09-l11-p1",
+          "en": "It rains in autumn.",
+          "sq": "Bie shi në vjeshtë. (zakon)"
+        },
+        {
+          "id": "a1-u09-l11-p2",
+          "en": "It is raining right now.",
+          "sq": "Po bie shi tani. (në zhvillim)"
+        },
+        {
+          "id": "a1-u09-l11-p3",
+          "en": "He wears boots in winter.",
+          "sq": "Ai vesh çizme në dimër. (zakon)"
+        },
+        {
+          "id": "a1-u09-l11-p4",
+          "en": "He is wearing boots today.",
+          "sq": "Ai ka veshur çizme sot. (tani)"
+        }
+      ],
+      "explanationSq": "Ky kontrast është themeli i saktësisë gramatikore në Njësinë 9.",
+      "errorTags": []
+    }
+  ]
+}

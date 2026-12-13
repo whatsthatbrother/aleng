@@ -1,0 +1,155 @@
+{
+  "id": "a1-u08-l17-mixed-review-1",
+  "unitId": "a1-u08-shopping",
+  "order": 21,
+  "day": 6,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 1: Fjalori dhe gramatika e njësisë",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përsëritje e plotë e Njësisë 8 (Pjesa 1)",
+      "en": "Vocab 1–3 • How much / How many • Adj + Noun • Comparatives + than • one / ones",
+      "noteSq": "Kombino të gjithë fjalorin e rrobave dhe aksesorëve me strukturat gramatikore të kësaj njësie."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l17-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë përdor në supermarket kur ke shumë gjëra të rënda për të blerë?",
+      "options": ["a plastic hanger", "a silver button", "a shopping cart", "a price tag"],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "\"shopping cart\" = karrocë blerjesh."
+    },
+    {
+      "id": "a1-u08-l17-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë për mënyrën e pagesës me kartë:",
+      "sentenceWithBlank": "I do not have enough cash, so I will pay ___ card.",
+      "accepted": ["by"],
+      "options": ["with", "by", "in", "on"],
+      "errorTags": ["ALB_PREPOSITION"],
+      "explanationSq": "Në anglisht themi 'pay by card' (me kartë) dhe 'pay in cash' (me para në dorë)."
+    },
+    {
+      "id": "a1-u08-l17-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen: \"Sa rripa lëkure keni në ngjyrë kafe?\"",
+      "tokens": ["How", "many", "leather", "belts", "do", "you", "have", "in", "brown", "much", "is", "belt"],
+      "acceptedEn": [
+        "How many leather belts do you have in brown?",
+        "How many leather belts do you have in brown"
+      ],
+      "errorTags": ["ALB_DO_SUPPORT"],
+      "explanationSq": "'belts' numërohen → 'How many leather belts do you have in brown?'."
+    },
+    {
+      "id": "a1-u08-l17-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo këshillën e shitëses dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Everything on this rack is thirty percent off until Sunday.",
+      "options": [
+        "Gjithçka në këtë stendë ka tridhjetë për qind zbritje deri të dielën.",
+        "Dyqani i rrobave mbyllet në orën tre të pasdites të dielën dhe të hënën.",
+        "Këto pallto dimri kushtojnë tridhjetë euro më shumë sot.",
+        "Kthimi i rrobave lejohet vetëm brenda tridhjetë ditëve."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'thirty percent off' = 30% zbritje."
+    },
+    {
+      "id": "a1-u08-l17-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cili mbiemër krahasor e plotëson saktë fjalinë: \"This cotton shirt is ___ than the wool sweater.\"?",
+      "options": ["more light", "lighter", "more lighter", "lightest"],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'light' → 'lighter than' (më e lehtë se)."
+    },
+    {
+      "id": "a1-u08-l17-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'one' ose 'ones' për dy palë sandale:",
+      "sentenceWithBlank": "Those brown sandals are nice, but these white ___ are softer.",
+      "accepted": ["ones"],
+      "options": ["one", "it", "them", "ones"],
+      "errorTags": [],
+      "explanationSq": "'sandals' është shumës → 'these white ones'."
+    },
+    {
+      "id": "a1-u08-l17-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë ka tingullin /ʃ/ (si 'sh') dhe JO /tʃ/ (si 'ç')?",
+      "options": ["checkout", "cheap", "choose", "cashier"],
+      "correctIndex": 3,
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "\"cashier\" (/kæˈʃɪr/) ka /ʃ/, ndërsa checkout, cheap dhe choose kanë /tʃ/."
+    },
+    {
+      "id": "a1-u08-l17-ex08",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"A mund ta kthej këtë bluzë me kapuç brenda një jave?\"",
+      "tokens": ["return", "Can", "hoodie", "this", "I", "week", "within", "a"],
+      "acceptedEn": [
+        "Can I return this hoodie within a week?",
+        "Can I return this hoodie within a week"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "\"Can I return this hoodie within a week?\""
+    },
+    {
+      "id": "a1-u08-l17-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën për hapësirën ku provon rrobat në dyqan:",
+      "sentenceWithBlank": "Excuse me, is the ___ free right now?",
+      "accepted": ["fitting room"],
+      "options": ["fitting room", "price tag", "shopping cart", "checkout"],
+      "errorTags": [],
+      "explanationSq": "\"fitting room\" = kabina e provës."
+    },
+    {
+      "id": "a1-u08-l17-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Kjo pallto ka dy xhepa të ngrohtë.\"",
+      "acceptedEn": [
+        "This coat has two warm pockets.",
+        "This coat has two warm pockets"
+      ],
+      "hintSq": "Përdor 'two warm pockets'.",
+      "errorTags": ["ALB_ADJ_POSITION"],
+      "explanationSq": "Mbiemri 'warm' vjen para 'pockets' dhe nuk merr '-s'."
+    },
+    {
+      "id": "a1-u08-l17-ex11",
+      "kind": "translate_en_sq",
+      "promptEn": "Can I exchange these sneakers for a bigger size?",
+      "acceptedSq": [
+        "A mund t'i ndërroj këto atlete për një masë më të madhe?",
+        "A mund t'i ndërroj këto atlete me një masë më të madhe?",
+        "A mund t'i ndërroj këto atlete për një numër më të madh?"
+      ],
+      "hintSq": "'exchange' = ndërroj; 'bigger size' = masë më e madhe.",
+      "errorTags": [],
+      "explanationSq": "\"exchange ... for a bigger size\" = ndërroj ... për një masë më të madhe."
+    },
+    {
+      "id": "a1-u08-l17-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet e dyqanit me kuptimin e tyre në shqip:",
+      "pairs": [
+        {"id": "p1", "en": "on sale", "sq": "me ulje çmimi"},
+        {"id": "p2", "en": "cash only", "sq": "vetëm para në dorë"},
+        {"id": "p3", "en": "free delivery", "sq": "dërgesë falas"},
+        {"id": "p4", "en": "half price", "sq": "gjysmë çmimi"}
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehje shumë të shpeshta në tabela dhe dyqane."
+    }
+  ]
+}

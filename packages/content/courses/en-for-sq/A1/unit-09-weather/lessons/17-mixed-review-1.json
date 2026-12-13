@@ -1,0 +1,277 @@
+{
+  "id": "a1-u09-l17-mixed-review-1",
+  "unitId": "a1-u09-weather",
+  "order": 21,
+  "day": 7,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 1: Fjalori i motit dhe Present Continuous",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për testet finale (Pjesa 1)",
+      "en": "Weather nouns & adjectives + Clothing advice + Present Continuous",
+      "noteSq": "Kjo përsëritje e përzier kombinon të gjithë fjalorin e motit (puddle, thunderstorm, lightning, overcast, muggy, chilly, sunscreen, raincoat) me struktura bisedore."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali model të përziera",
+      "items": [
+        {
+          "en": "Watch out for that deep puddle on the sidewalk!",
+          "sq": "Kujdes nga ai pellg i thellë në trotuar!",
+          "tokens": [
+            "Watch",
+            "out",
+            "for",
+            "that",
+            "deep",
+            "puddle",
+            "on",
+            "the",
+            "sidewalk"
+          ]
+        },
+        {
+          "en": "The sky is overcast now, and a thunderstorm is coming soon.",
+          "sq": "Qielli është me re tani dhe së shpejti po vjen një stuhi me bubullima.",
+          "tokens": [
+            "The",
+            "sky",
+            "is",
+            "overcast",
+            "now",
+            "and",
+            "a",
+            "thunderstorm",
+            "is",
+            "coming",
+            "soon"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l17-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Sapo ra shi i fortë dhe trotuari është plot me ujë. Çfarë duhet të shmangësh me këpucë?",
+      "options": [
+        "bright sunshine",
+        "clear sky",
+        "deep puddles",
+        "warm breezes"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Deep puddles' = pellgje të thella uji në trotuar ose rrugë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l17-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë për një mbrëmje vere me shumë lagështirë:",
+      "sentenceWithBlank": "There is no wind tonight, so the air feels heavy and ___.",
+      "accepted": [
+        "muggy"
+      ],
+      "options": [
+        "chilly",
+        "muggy",
+        "freezing",
+        "dry"
+      ],
+      "explanationSq": "'Heavy and muggy' = i rëndë dhe me lagështirë të nxehtë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l17-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo këshillën për udhëtimin dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Bring a raincoat and an umbrella because evenings are chilly this week.",
+      "options": [
+        "Sill një mushama shiu dhe një çadër sepse mbrëmjet janë të freskëta këtë javë.",
+        "Sill krem dielli dhe syze dielli sepse mëngjeset janë të nxehta këtë javë.",
+        "Sill doreza dhe shall sepse në male po bie borë e dendur këtë javë.",
+        "Sill çizme dhe pulovër sepse rruga ka mjegull të dendur këtë javë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Raincoat' = mushama shiu; 'umbrella' = çadër; 'chilly' = të freskëta.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l17-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje përshkruan një qiell blu pa asnjë re?",
+      "options": [
+        "an overcast sky",
+        "a heavy thunderstorm",
+        "a thick fog",
+        "a clear sky"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'A clear sky' = një qiell i kthjellët (pa re).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l17-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen ndihmëse në Present Continuous:",
+      "sentenceWithBlank": "Look! Bright lightning ___ flashing over the hills right now.",
+      "accepted": [
+        "is"
+      ],
+      "options": [
+        "are",
+        "is",
+        "do",
+        "am"
+      ],
+      "explanationSq": "'Lightning' është emër i panumërueshëm në njëjës, ndaj merr 'is flashing'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l17-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Po bie shi sot, ndaj po vesh mushamanë time.\"",
+      "tokens": [
+        "It",
+        "is",
+        "raining",
+        "today",
+        "so",
+        "I",
+        "am",
+        "wearing",
+        "my",
+        "raincoat",
+        "wear",
+        "rains",
+        "are"
+      ],
+      "acceptedEn": [
+        "It is raining today, so I am wearing my raincoat.",
+        "It is raining today so I am wearing my raincoat"
+      ],
+      "explanationSq": "Të dyja pjesët janë në Present Continuous për motin dhe veshjen e sotme.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l17-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Një mik në Londër të pyet: \"What are you doing today in this sunny weather?\". Cila përgjigje është më natyrale?",
+      "options": [
+        "I am walking in the park and wearing sunglasses.",
+        "I walk in the park yesterday with my umbrella.",
+        "Am walking in the park and wear sunglasses.",
+        "I is walking in the park because is freezing."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Përgjigjja e parë përdor saktë 'I am walking ... and wearing sunglasses'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l17-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën e fjalorit të motit dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "sunshine",
+      "options": [
+        "sunscreen",
+        "sunshine",
+        "snowflake",
+        "snowman"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjala e dëgjuar është 'sunshine' (/ˈsʌnʃaɪn/ = rreze dielli).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l17-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë për mbrojtjen nga dielli i fortë në verë:",
+      "sentenceWithBlank": "In July, you need sunglasses and ___ at the beach.",
+      "accepted": [
+        "sunscreen"
+      ],
+      "options": [
+        "gloves",
+        "scarf",
+        "sunscreen",
+        "frost"
+      ],
+      "explanationSq": "Në plazh në korrik të duhen syze dielli dhe krem dielli ('sunscreen').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l17-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: \"Fëmijët po ndërtojnë një plak bore në kopsht.\"",
+      "acceptedEn": [
+        "The children are building a snowman in the garden.",
+        "The children are building a snowman in the garden",
+        "The kids are building a snowman in the garden.",
+        "The kids are building a snowman in the garden"
+      ],
+      "hintSq": "Përdor 'are building a snowman'.",
+      "explanationSq": "'Build a snowman' në Present Continuous me 'the children': 'are building a snowman'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l17-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"A po qëndroni brenda gjatë stuhisë?\"",
+      "tokens": [
+        "during",
+        "staying",
+        "you",
+        "the",
+        "Are",
+        "storm",
+        "inside"
+      ],
+      "acceptedEn": [
+        "Are you staying inside during the storm?",
+        "Are you staying inside during the storm"
+      ],
+      "explanationSq": "Pyetje në Present Continuous: \"Are you staying inside during the storm?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l17-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh situatën e motit me veshjen ose sendin e duhur:",
+      "pairs": [
+        {
+          "id": "a1-u09-l17-p1",
+          "en": "heavy rain and puddles",
+          "sq": "raincoat and waterproof boots"
+        },
+        {
+          "id": "a1-u09-l17-p2",
+          "en": "thirty-two degrees and bright sunshine",
+          "sq": "sunscreen and sunglasses"
+        },
+        {
+          "id": "a1-u09-l17-p3",
+          "en": "minus two degrees and snowflakes",
+          "sq": "warm coat, scarf, and gloves"
+        },
+        {
+          "id": "a1-u09-l17-p4",
+          "en": "overcast sky and light drizzle",
+          "sq": "umbrella and light jacket"
+        }
+      ],
+      "explanationSq": "Lidhja e motit me veshjet të ndihmon të komunikosh natyrshëm në udhëtime.",
+      "errorTags": []
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "id": "a1-u09-l08-review-1",
+  "unitId": "a1-u09-weather",
+  "order": 10,
+  "day": 4,
+  "section": 2,
+  "type": "review",
+  "titleSq": "Përsëritje 1: Moti, stinët dhe Present Continuous",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përmbledhje e Seksioneve 1–2",
+      "en": "What's the weather like? • It is + adj (sunny, foggy) • Subject + am/is/are + verb-ing",
+      "noteSq": "Kjo përsëritje bashkon fjalorin bazë të motit, veshjet sipas temperaturës, frazat e bisedës së vogël, Present Continuous dhe shqiptimin e mbaresës -ing."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali model për përsëritje",
+      "items": [
+        {
+          "en": "What's the weather like in Shkodra today? It is foggy and cool.",
+          "sq": "Si është moti në Shkodër sot? Është me mjegull dhe freskët.",
+          "tokens": [
+            "What's",
+            "the",
+            "weather",
+            "like",
+            "in",
+            "Shkodra",
+            "today",
+            "It",
+            "is",
+            "foggy",
+            "and",
+            "cool"
+          ]
+        },
+        {
+          "en": "Put on your scarf and gloves because it is freezing outside.",
+          "sq": "Vish shallin dhe dorezat sepse jashtë është acar.",
+          "tokens": [
+            "Put",
+            "on",
+            "your",
+            "scarf",
+            "and",
+            "gloves",
+            "because",
+            "it",
+            "is",
+            "freezing",
+            "outside"
+          ]
+        },
+        {
+          "en": "We are staying inside because a strong wind is blowing.",
+          "sq": "Ne po qëndrojmë brenda sepse po fryn një erë e fortë.",
+          "tokens": [
+            "We",
+            "are",
+            "staying",
+            "inside",
+            "because",
+            "a",
+            "strong",
+            "wind",
+            "is",
+            "blowing"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l08-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Një mik të pyet: \"What's the weather like in Korça today?\". Cila përgjigje është plotësisht e saktë?",
+      "options": [
+        "Is freezing and snows outside.",
+        "It is freezing and it is snowing.",
+        "It freezing and snowing now.",
+        "Freezing is today and snow."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Për motin tani duhen 'It is' + mbiemër ('freezing') dhe 'it is' + folje me '-ing' ('snowing').",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l08-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë me foljen e duhur ndihmëse në Present Continuous:",
+      "sentenceWithBlank": "My brother and I ___ walking around the lake right now.",
+      "accepted": [
+        "are"
+      ],
+      "options": [
+        "is",
+        "am",
+        "are",
+        "do"
+      ],
+      "explanationSq": "'My brother and I' = 'we', ndaj ndihmësja është 'are'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l08-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Është korrik dhe dielli është shumë i ndritshëm. Çfarë të duhet më shumë?",
+      "options": [
+        "sunglasses",
+        "wool scarf",
+        "rain boots",
+        "thick gloves"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Në ditë me diell të fortë të duhen 'sunglasses' (syze dielli).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l08-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo parashikimin e shkurtër dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "The street is wet after the heavy rain, so wear your boots.",
+      "options": [
+        "Rruga është e thatë para stuhisë, ndaj vish syze dielli.",
+        "Rruga është e mbuluar me borë, ndaj merr doreza të ngrohta.",
+        "Rruga është e lagur pas shiut të dendur, ndaj vish çizmet.",
+        "Rruga është me mjegull të dendur, ndaj nga makina ngadalë."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Wet' = i lagur; 'heavy rain' = shi i dendur; 'boots' = çizme.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l08-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen e motit që ka kuptimin 'shkrin' në pranverë:",
+      "sentenceWithBlank": "When the sun gets warm in April, the snow ___ quickly.",
+      "accepted": [
+        "melts"
+      ],
+      "options": [
+        "freezes",
+        "blows",
+        "rains",
+        "melts"
+      ],
+      "explanationSq": "'Melt' = shkrij; në vetën e tretë njëjës: 'the snow melts'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l08-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Çfarë dite e mrekullueshme për një piknik!\"",
+      "tokens": [
+        "What",
+        "a",
+        "gorgeous",
+        "day",
+        "for",
+        "a",
+        "picnic",
+        "the",
+        "is",
+        "to"
+      ],
+      "acceptedEn": [
+        "What a gorgeous day for a picnic!",
+        "What a gorgeous day for a picnic"
+      ],
+      "explanationSq": "Shprehja 'What a gorgeous day!' përdoret shpesh në bisedën e përditshme për motin e bukur.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l08-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje është e saktë kur pyet mikun çfarë po vesh sot?",
+      "options": [
+        "What do you wearing today?",
+        "What you wearing today?",
+        "What is you wearing today?",
+        "What are you wearing today?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Pyetja në Present Continuous me 'you' është: 'What are you wearing today?'",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u09-l08-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ajo po pi çaj të nxehtë sepse jashtë është ftohtë.\"",
+      "acceptedEn": [
+        "She is drinking hot tea because it is cold outside.",
+        "She is drinking hot tea because it is cold outside",
+        "She's drinking hot tea because it's cold outside.",
+        "She's drinking hot tea because it's cold outside"
+      ],
+      "hintSq": "Përdor 'She is drinking' dhe 'it is cold outside'.",
+      "explanationSq": "Mos harro as 'is' para 'drinking', as 'it is' para 'cold'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l08-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën e motit dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "forecast",
+      "options": [
+        "forecast",
+        "freezing",
+        "frost",
+        "foggy"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjala e dëgjuar është 'forecast' (parashikim moti).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l08-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"A e pe parashikimin e motit këtë mëngjes?\"",
+      "tokens": [
+        "this",
+        "check",
+        "weather",
+        "Did",
+        "the",
+        "morning",
+        "you",
+        "forecast"
+      ],
+      "acceptedEn": [
+        "Did you check the weather forecast this morning?",
+        "Did you check the weather forecast this morning"
+      ],
+      "explanationSq": "Rendi i saktë i pyetjes është: \"Did you check the weather forecast this morning?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l08-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Në cilën stinë bien gjethet e verdha dhe mëngjeset janë të freskëta ('cool')?",
+      "options": [
+        "In summer",
+        "In autumn",
+        "In July",
+        "In winter"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në vjeshtë ('in autumn') gjethet zverdhen dhe ajri bëhet i freskët.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l08-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e motit nga Seksioni 1 me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u09-l08-p1",
+          "en": "drizzle",
+          "sq": "shi i imët"
+        },
+        {
+          "id": "a1-u09-l08-p2",
+          "en": "breeze",
+          "sq": "fllad i lehtë"
+        },
+        {
+          "id": "a1-u09-l08-p3",
+          "en": "hail",
+          "sq": "breshër"
+        },
+        {
+          "id": "a1-u09-l08-p4",
+          "en": "humidity",
+          "sq": "lagështi ajri"
+        }
+      ],
+      "explanationSq": "Këto katër fjalë pasurojnë mënyrën si e përshkruan motin në anglisht.",
+      "errorTags": []
+    }
+  ]
+}

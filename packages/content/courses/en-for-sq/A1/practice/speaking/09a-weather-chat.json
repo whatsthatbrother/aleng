@@ -1,0 +1,74 @@
+{
+  "id": "a1-speak-u09-weather-chat",
+  "cefr": "A1",
+  "titleSq": "Bisedë për motin e sotëm",
+  "settingSq": "Flet në telefon me një mik në Londër dhe krahasoni motin e sotëm me motin e zakonshëm.",
+  "aiPersonaName": "Oliver",
+  "aiPersonaRoleSq": "Miku nga Londra",
+  "xp": 25,
+  "goalsSq": [
+    "Përshkruaj motin tani me Present Continuous ('It is raining / The sun is shining')",
+    "Krahaso me zakonin duke përdorur Present Simple",
+    "Thuaj çfarë po vesh sot për këtë mot"
+  ],
+  "targetPhrases": [
+    "It is raining right now, and the sky is overcast.",
+    "Usually it is sunny in spring.",
+    "I am wearing my raincoat today."
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u09-weather-chat-t1",
+      "aiTextEn": "Hey! It is raining here in London right now. What is the weather like where you are?",
+      "aiTranslationSq": "Hej! Po bie shi këtu në Londër tani. Si është moti atje ku je ti?",
+      "goalSq": "Trego si është moti tani",
+      "hintEn": "Here the sun is shining and it is warm.",
+      "acceptedKeywords": [
+        "sunny",
+        "raining",
+        "snowing",
+        "warm",
+        "cold",
+        "chilly",
+        "sunshine",
+        "overcast"
+      ],
+      "sampleReplyEn": "Here there is bright sunshine and a clear sky, so it is very warm."
+    },
+    {
+      "id": "a1-speak-u09-weather-chat-t2",
+      "aiTextEn": "Lucky you! Does it usually rain a lot in your city in winter?",
+      "aiTranslationSq": "Lum si ti! A bie zakonisht shumë shi në qytetin tënd në dimër?",
+      "goalSq": "Përgjigju me Present Simple për dimrin",
+      "hintEn": "Yes, it usually rains in winter and sometimes snows.",
+      "acceptedKeywords": [
+        "usually",
+        "always",
+        "sometimes",
+        "winter",
+        "rain",
+        "rains",
+        "snow",
+        "snows"
+      ],
+      "sampleReplyEn": "Yes, it usually rains in winter, and in the mountains it often snows."
+    },
+    {
+      "id": "a1-speak-u09-weather-chat-t3",
+      "aiTextEn": "What are you doing today in this weather?",
+      "aiTranslationSq": "Çfarë po bën sot me këtë mot?",
+      "goalSq": "Thuaj çfarë po bën tani me Present Continuous",
+      "hintEn": "I am walking in the park and drinking cold lemonade.",
+      "acceptedKeywords": [
+        "am",
+        "walking",
+        "wearing",
+        "staying",
+        "drinking",
+        "going",
+        "working"
+      ],
+      "sampleReplyEn": "I am wearing sunglasses and walking in the park with friends."
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "id": "a1-u07-l17-mixed-review-1",
+  "unitId": "a1-u07-city",
+  "order": 21,
+  "day": 7,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 1: Fjalori, drejtimet dhe do/does",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për testet përfundimtare (Pjesa 1)",
+      "en": "City Places + Imperative Directions + Do/Does Questions + Single Negation",
+      "noteSq": "Kjo përsëritje bashkon të gjithë fjalorin e qytetit (nga 'roundabout' e 'crosswalk' te 'metro', 'overpass' e 'streetlamp') me pyetjet e sakta me 'do/does'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Situata reale në qytet",
+      "items": [
+        {
+          "en": "Does tram number five stop near the parking lot?",
+          "sq": "A ndalon tramvaji numër pesë pranë parkingut?",
+          "tokens": [
+            "Does",
+            "tram",
+            "number",
+            "five",
+            "stop",
+            "near",
+            "the",
+            "parking",
+            "lot"
+          ]
+        },
+        {
+          "en": "Walk along the sidewalk, cross at the traffic light, and go past the statue.",
+          "sq": "Ec përgjatë trotuarit, kalo te semafori dhe shko pranë statujës.",
+          "tokens": [
+            "Walk",
+            "along",
+            "the",
+            "sidewalk",
+            "cross",
+            "at",
+            "the",
+            "traffic",
+            "light",
+            "and",
+            "go",
+            "past",
+            "the",
+            "statue"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l17-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cili vend është më i përshtatshmi për të lënë makinën para se të ecësh në qytetin e vjetër?",
+      "options": [
+        "The wooden bench",
+        "The big parking lot",
+        "The narrow crosswalk",
+        "The tall streetlamp"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'parking lot' është parkingu ku lihet makina.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l17-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen me foljen ndihmëse të duhur:",
+      "sentenceWithBlank": "___ the history museum open on Sunday mornings?",
+      "accepted": [
+        "Does",
+        "does"
+      ],
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "explanationSq": "'The history museum' është veta e tretë njëjës (= it), ndaj përdoret 'Does'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l17-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo udhëzimin dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Take the second exit at the roundabout and stay on the main avenue.",
+      "options": [
+        "Merr daljen e dytë te rrethrrotullimi dhe qëndro në bulevardin kryesor.",
+        "Kthehu majtas te kryqëzimi i parë dhe kalo nën mbikalimin e ri.",
+        "Ndalo te semafori i kuq dhe prit pranë stacionit të zjarrfikësve.",
+        "Ec drejt nëpër park dhe ulu te stoli përballë bibliotekës."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Take the second exit at the roundabout' = Merr daljen e dytë te rrethrrotullimi.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l17-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua në anglisht 'Këtu nuk ka asnjë tramvaj natën'?",
+      "options": [
+        "There isn't no tram here at night.",
+        "There doesn't have any tram here at night.",
+        "There isn't any tram here at night.",
+        "There no is any tram here at night."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Me 'There isn't' përdoret 'any', pa mohim të dyfishtë.",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l17-ex05",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"A mund të më tregosh ku është stacioni i zjarrfikësve?\"",
+      "tokens": [
+        "Can",
+        "you",
+        "show",
+        "me",
+        "where",
+        "the",
+        "fire",
+        "station",
+        "is",
+        "I",
+        "are",
+        "does"
+      ],
+      "acceptedEn": [
+        "Can you show me where the fire station is?",
+        "Can you show me where the fire station is"
+      ],
+      "explanationSq": "Përemri kundrinor 'me' vjen pas 'show': \"Can you show me where the fire station is?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l17-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e drejtimit (\"përgjatë lumit\"):",
+      "sentenceWithBlank": "Many cyclists ride ___ the river every Saturday morning.",
+      "accepted": [
+        "along"
+      ],
+      "options": [
+        "opposite",
+        "between",
+        "along",
+        "behind"
+      ],
+      "explanationSq": "'along the river' = përgjatë lumit.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l17-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë ka mbaresën -s me shqiptim /ɪz/?",
+      "options": [
+        "maps",
+        "parks",
+        "stores",
+        "benches"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'benches' (/ˈbɛntʃɪz/) mbaron me tingullin /tʃ/, ndaj shton rrokjen /ɪz/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l17-ex08",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ky autobus nuk ndalon pranë spitalit.\"",
+      "tokens": [
+        "near",
+        "doesn't",
+        "bus",
+        "the",
+        "This",
+        "stop",
+        "hospital"
+      ],
+      "acceptedEn": [
+        "This bus doesn't stop near the hospital.",
+        "This bus doesn't stop near the hospital"
+      ],
+      "explanationSq": "Rendi i saktë: \"This bus doesn't stop near the hospital.\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l17-ex09",
+      "kind": "match_pairs",
+      "promptSq": "Lidh mbiemrat që përshkruajnë një qytet me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "crowded",
+          "sq": "plot njerëz / i mbipopulluar"
+        },
+        {
+          "id": "p2",
+          "en": "historic",
+          "sq": "historik"
+        },
+        {
+          "id": "p3",
+          "en": "safe",
+          "sq": "i sigurt"
+        },
+        {
+          "id": "p4",
+          "en": "modern",
+          "sq": "bashkëkohor / modern"
+        }
+      ],
+      "explanationSq": "Mbiemra kyç për të përshkruar lagjen ose qytetin tënd.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l17-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Follow the blue signs through the square to reach the metro.",
+      "options": [
+        "Follow the red lights across the bridge to reach the bank.",
+        "Follow the blue signs through the square to reach the metro.",
+        "Watch the green trams along the avenue to reach the hotel.",
+        "Check the city map opposite the statue to reach the cinema."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjalia e dëgjuar: \"Follow the blue signs through the square to reach the metro.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l17-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Po orienton dy turistë drejt muzeut. Cila fjali përdor saktë përemrin kundrinor?",
+      "options": [
+        "I give them a free city map.",
+        "I give they a free city map.",
+        "I them give a free city map.",
+        "I give their a free city map."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pas foljes 'give', përemri kundrinor për 'they' është 'them'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l17-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"A shkon ky tramvaj në sheshin kryesor?\"",
+      "acceptedEn": [
+        "Does this tram go to the main square?",
+        "Does this tram go to the main square"
+      ],
+      "hintSq": "Fillo me 'Does this tram go...'.",
+      "explanationSq": "Pyetja e saktë me 'does': \"Does this tram go to the main square?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    }
+  ]
+}

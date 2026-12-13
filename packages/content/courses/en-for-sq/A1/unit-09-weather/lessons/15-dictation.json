@@ -1,0 +1,291 @@
+{
+  "id": "a1-u09-l15-dictation",
+  "unitId": "a1-u09-weather",
+  "order": 18,
+  "day": 6,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktim: Dëgjo dhe shkruaj saktë për motin",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Strategjia e diktimit për Njësinë 9",
+      "en": "Listen -> Catch 'It's / It is' & '-ing' -> Check silent letters (autumn, lightning, weather)",
+      "noteSq": "Në diktimin e motit, kushto vëmendje të veçantë fjalëve me shkrim të veçantë si 'weather' (ea), 'autumn' (n e heshtur), 'lightning' (gh e heshtur) dhe 'umbrella' (ll e dyfishtë)."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali tipike për diktim",
+      "items": [
+        {
+          "en": "The sky is overcast and it is raining heavily.",
+          "sq": "Qielli është me re dhe po bie shi i dendur.",
+          "tokens": [
+            "The",
+            "sky",
+            "is",
+            "overcast",
+            "and",
+            "it",
+            "is",
+            "raining",
+            "heavily"
+          ]
+        },
+        {
+          "en": "Don't forget your umbrella and yellow raincoat.",
+          "sq": "Mos harro çadrën dhe mushamanë e verdhë.",
+          "tokens": [
+            "Don't",
+            "forget",
+            "your",
+            "umbrella",
+            "and",
+            "yellow",
+            "raincoat"
+          ]
+        },
+        {
+          "en": "Bright lightning flashes during the summer thunderstorm.",
+          "sq": "Vetëtima të ndritshme shkrepëtijnë gjatë stuhisë së verës.",
+          "tokens": [
+            "Bright",
+            "lightning",
+            "flashes",
+            "during",
+            "the",
+            "summer",
+            "thunderstorm"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes shkrimin e fjalëve me shkronja të heshtura",
+      "wrong": "In autum the wether is chily and litning is bright.",
+      "right": "In autumn the weather is chilly and lightning is bright.",
+      "whySq": "Fjalët 'autumn', 'weather', 'chilly' dhe 'lightning' shkruhen ndryshe nga mënyra si dëgjohen — ushtroji me vëmendje!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin dhe zgjidh shkrimin plotësisht të saktë:",
+      "audioTextEn": "What is the weather like in autumn?",
+      "options": [
+        "What is the wether like in autum?",
+        "What is the weather like in autumn?",
+        "What is the weathar like in autmn?",
+        "What is the wheather like in otumn?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Shkrimi i saktë është 'weather' (ea) dhe 'autumn' (me 'n' në fund).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e diktimit dhe zgjidh versionin pa asnjë gabim drejtshkrimi:",
+      "audioTextEn": "Please bring an umbrella because there are big puddles.",
+      "options": [
+        "Please bring an umbrella because there are big puddles.",
+        "Please bring an umberella because there are big pudles.",
+        "Please bring an umbrela because there are big paddles.",
+        "Please bring an umrella because there are big puddels."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Umbrella' shkruhet me 'll' të dyfishtë dhe 'puddles' me 'dd' të dyfishtë.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l15-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin për motin e dimrit dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "White snowflakes are falling over the quiet town.",
+      "options": [
+        "White snowflaiks are faling over the quiet town.",
+        "White snoflakes are falling over the quite town.",
+        "White snowflakes are falling over the quiet town.",
+        "White snowflaks are fallin over the quiet town."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Snowflakes' (snow + flakes) dhe 'falling' (ll e dyfishtë) janë format e sakta.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l15-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e motit me shkrimin e saktë (parashikim moti):",
+      "sentenceWithBlank": "Always check the weather ___ before a mountain hike.",
+      "accepted": [
+        "forecast"
+      ],
+      "options": [
+        "forcast",
+        "fourcast",
+        "forekast",
+        "forecast"
+      ],
+      "explanationSq": "'Forecast' shkruhet 'fore-' + 'cast'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l15-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin për stuhinë dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "A sudden thunderstorm brings bright lightning.",
+      "options": [
+        "A suden tunderstorm brings brite litning.",
+        "A sudden thunderstorm brings bright lightning.",
+        "A sudden thundestorm brings bright lightining.",
+        "A suden thunderstorm brings bright lightnig."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Thunderstorm' (th + under + storm) dhe 'lightning' (pa 'e' para 'ning').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l15-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e shkruar saktë për 'krem dielli':",
+      "sentenceWithBlank": "Pack your hat and ___ for the sunny beach day.",
+      "accepted": [
+        "sunscreen"
+      ],
+      "options": [
+        "sunscren",
+        "sunscreen",
+        "sunskreen",
+        "sunsreen"
+      ],
+      "explanationSq": "'Sunscreen' = 'sun' + 'screen' (me 'ee').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l15-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e diktimit dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "The August afternoon feels heavy and muggy.",
+      "options": [
+        "The Ogust afternoon feels hevy and mugy.",
+        "The August afternon feels heavy and muggie.",
+        "The August afternoon feels hevey and mugy.",
+        "The August afternoon feels heavy and muggy."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'August', 'heavy' dhe 'muggy' (me 'gg' të dyfishtë).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l15-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e diktuar: \"Temperatura është njëzet e pesë gradë sot.\"",
+      "tokens": [
+        "The",
+        "temperature",
+        "is",
+        "twenty-five",
+        "degrees",
+        "today",
+        "are",
+        "degree",
+        "a"
+      ],
+      "acceptedEn": [
+        "The temperature is twenty-five degrees today.",
+        "The temperature is twenty-five degrees today"
+      ],
+      "explanationSq": "Kujdes shkrimin e 'temperature' dhe shumësin 'degrees'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l15-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin për veshjet e dimrit dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "It's freezing outside, so wear your scarf and gloves.",
+      "options": [
+        "It's freezing outside, so wear your scarf and gloves.",
+        "Its freesing outsid, so ware your skarf and glovs.",
+        "It's frezing outside, so wear your scarff and glovves.",
+        "Its freezing out side, so where your scarf and gloves."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'It's' (me apostrof), 'freezing' (ee + z), 'wear' (jo 'where'), 'scarf' dhe 'gloves'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l15-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht me drejtshkrim të saktë: \"Qielli është plotësisht i mbuluar me re.\"",
+      "acceptedEn": [
+        "The sky is completely overcast.",
+        "The sky is completely overcast"
+      ],
+      "hintSq": "Përdor 'completely' dhe 'overcast'.",
+      "explanationSq": "Shkrimi i saktë: \"The sky is completely overcast.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l15-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e diktimit: \"Dielli po shkëlqen mbi detin e qetë.\"",
+      "tokens": [
+        "sea",
+        "sun",
+        "shining",
+        "the",
+        "The",
+        "over",
+        "is",
+        "calm"
+      ],
+      "acceptedEn": [
+        "The sun is shining over the calm sea.",
+        "The sun is shining over the calm sea"
+      ],
+      "explanationSq": "Rendi dhe shkrimi i saktë: \"The sun is shining over the calm sea.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l15-ex12",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me shkrimin e saktë për 'i freskët / pak ftohtë':",
+      "sentenceWithBlank": "Bring a sweater because the mountain air is quite ___.",
+      "accepted": [
+        "chilly"
+      ],
+      "options": [
+        "chily",
+        "shilly",
+        "chilly",
+        "chillly"
+      ],
+      "explanationSq": "'Chilly' shkruhet me 'ch' dhe 'll' të dyfishtë.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "id": "a1-u09-l16-error-review",
+  "unitId": "a1-u09-weather",
+  "order": 20,
+  "day": 7,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Rishikim gabimesh: 'It is', Simple vs Continuous dhe -ing",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "4 kurthet kryesore të Njësisë 9 për shqipfolësit",
+      "en": "1) It is raining (jo Is raining) • 2) It rains vs It is raining • 3) wearing vs wear • 4) shining / sitting / swimming",
+      "noteSq": "Këto katër gabime ndodhin më shpesh kur shqipfolësit flasin për motin dhe veshjet. Pas këtij mësimi do t'i dallosh dhe korrigjosh menjëherë!"
+    },
+    {
+      "kind": "table",
+      "titleSq": "Rregullat e drejtshkrimit të mbaresës -ing",
+      "headers": [
+        "Rregulli",
+        "Folja bazë",
+        "Forma me -ing",
+        "Gabim për t'u shmangur"
+      ],
+      "rows": [
+        [
+          "Shtohet thjesht -ing",
+          "rain, snow, wear, blow",
+          "raining, snowing, wearing, blowing",
+          "rainsing (GABIM)"
+        ],
+        [
+          "Hiqet '-e' e heshtur në fund",
+          "shine, make, freeze",
+          "shining, making, freezing",
+          "shineing, makeing (GABIM)"
+        ],
+        [
+          "Dyfishohet bashkëtingëllorja (CVC)",
+          "sit, run, swim, put",
+          "sitting, running, swimming, putting",
+          "siting, swiming, puting (GABIM)"
+        ]
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Korrigjo gabimet tipike të shqipfolësve",
+      "wrong": "Is raining outside, so I wear my raincoat right now and siting inside.",
+      "right": "It is raining outside, so I am wearing my raincoat right now and sitting inside.",
+      "whySq": "Vendos 'It' para 'is raining', përdor 'am wearing' për sot tani, dhe dyfisho shkronjën 't' te 'sitting'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej dhe zgjidh korrigjimin e saktë për gabimin: \"Today is very windy and rains heavily.\"",
+      "options": [
+        "Today it is very windy and it is raining heavily.",
+        "Today is very windy and is raining heavily.",
+        "Today it very windy and it raining heavily.",
+        "Today very windy is and it rains heavily."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Të dyja pjesët e fjalisë për motin sot kanë nevojë për 'it is' (kryefjalë + ndihmëse).",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila formë me '-ing' e foljes 'shine' është shkruar saktë?",
+      "options": [
+        "shineing",
+        "shining",
+        "shinning",
+        "shynning"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Foljet që mbarojnë me '-e' të heshtur e heqin '-e' para '-ing': shine -> shining.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l16-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo gabimin e drejtshkrimit me '-ing' për foljen 'sit':",
+      "sentenceWithBlank": "Everyone is ___ on the porch drinking cold water.",
+      "accepted": [
+        "sitting"
+      ],
+      "options": [
+        "siting",
+        "siteing",
+        "sitting",
+        "sits"
+      ],
+      "explanationSq": "'Sit' ka modelin bashkëtingëllore-zanore-bashkëtingëllore (CVC), ndaj dyfishon 't': 'sitting'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Një nxënës shkroi: \"Look! I wear my yellow raincoat today.\" Cili është korrigjimi i saktë?",
+      "options": [
+        "Look! I wearing my yellow raincoat today.",
+        "Look! I wears my yellow raincoat today.",
+        "Look! I am wear my yellow raincoat today.",
+        "Look! I am wearing my yellow raincoat today."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Për atë që ke veshur pikërisht sot/tani përdoret Present Continuous: 'I am wearing'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l16-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën e saktë me '-ing' të foljes 'swim':",
+      "sentenceWithBlank": "Look at the blue sea! Many tourists are ___ near the beach.",
+      "accepted": [
+        "swimming"
+      ],
+      "options": [
+        "swiming",
+        "swimming",
+        "swims",
+        "swimeing"
+      ],
+      "explanationSq": "'Swim' dyfishon bashkëtingëlloren 'm' para '-ing': 'swimming'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l16-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka gabim në përdorimin e Present Simple vs Present Continuous?",
+      "options": [
+        "It usually snows in Korça in January.",
+        "It is snowing right now, look outside!",
+        "It is usually snowing in Korça every January.",
+        "We always wear warm coats in winter."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Me 'usually' dhe 'every January' duhet Present Simple ('It usually snows'), jo Continuous.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l16-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo gabimin e drejtshkrimit me '-ing' për foljen 'make':",
+      "sentenceWithBlank": "Klea is ___ hot tea for her father while they wait inside.",
+      "accepted": [
+        "making"
+      ],
+      "options": [
+        "making",
+        "makeing",
+        "makking",
+        "makes"
+      ],
+      "explanationSq": "'Make' heq shkronjën '-e' para '-ing': 'making'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u09-l16-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Korrigjo pyetjen e gabuar: \"Does it raining outside right now?\"",
+      "options": [
+        "Do it raining outside right now?",
+        "Is it raining outside right now?",
+        "Are it raining outside right now?",
+        "Does it rain outside right now?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Për një veprim në zhvillim tani me '-ing', ndihmësja është 'Is' ('Is it raining...?'), jo 'Does'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u09-l16-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto versionin e korrigjuar të \"Is chilly today, so she putting on a scarf.\":",
+      "tokens": [
+        "It",
+        "is",
+        "chilly",
+        "today",
+        "so",
+        "she",
+        "is",
+        "putting",
+        "on",
+        "a",
+        "scarf",
+        "puting",
+        "are",
+        "puts"
+      ],
+      "acceptedEn": [
+        "It is chilly today, so she is putting on a scarf.",
+        "It is chilly today so she is putting on a scarf"
+      ],
+      "explanationSq": "Duhet 'It is chilly' (me 'It'), 'she is' (me 'is') dhe 'putting' (me 'tt').",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l16-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pa harruar kryefjalën 'It': \"Është me mjegull dhe po bie shi i imët.\"",
+      "acceptedEn": [
+        "It is foggy and it is drizzling.",
+        "It is foggy and it is drizzling",
+        "It's foggy and it's drizzling.",
+        "It's foggy and it's drizzling"
+      ],
+      "hintSq": "Përdor 'It is foggy' dhe 'it is drizzling'.",
+      "explanationSq": "Edhe 'foggy' (mbiemër), edhe 'drizzling' (Present Continuous) kërkojnë 'It is'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l16-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e korrigjuara: \"Ata po vrapojnë brenda sepse po fillon stuhia.\"",
+      "tokens": [
+        "inside",
+        "are",
+        "running",
+        "They",
+        "because",
+        "is",
+        "the",
+        "storm",
+        "starting"
+      ],
+      "acceptedEn": [
+        "They are running inside because the storm is starting.",
+        "They are running inside because the storm is starting"
+      ],
+      "explanationSq": "Vër re dyfishimin e 'n' te 'running' dhe ndihmëset 'are' e 'is'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l16-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilin gabim tipik me korrigjimin e saktë:",
+      "pairs": [
+        {
+          "id": "a1-u09-l16-p1",
+          "en": "Is snowing now.",
+          "sq": "It is snowing now."
+        },
+        {
+          "id": "a1-u09-l16-p2",
+          "en": "The sun is shineing.",
+          "sq": "The sun is shining."
+        },
+        {
+          "id": "a1-u09-l16-p3",
+          "en": "We are swiming.",
+          "sq": "We are swimming."
+        },
+        {
+          "id": "a1-u09-l16-p4",
+          "en": "It is raining every autumn.",
+          "sq": "It rains every autumn."
+        }
+      ],
+      "explanationSq": "Këto janë katër rregullat kryesore të saktësisë për Njësinë 9.",
+      "errorTags": []
+    }
+  ]
+}

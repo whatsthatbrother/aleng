@@ -2,9 +2,11 @@
   "id": "a1-u08-l02-grammar",
   "unitId": "a1-u08-shopping",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "How much / How many dhe rendi i mbiemrit",
-  "estMinutes": 5,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
@@ -81,6 +83,50 @@
             "shirts",
             "today"
           ]
+        },
+        {
+          "en": "How many pairs of black jeans do you have in medium?",
+          "sq": "Sa palë xhinse të zeza keni në masën mesatare?",
+          "tokens": [
+            "How",
+            "many",
+            "pairs",
+            "of",
+            "black",
+            "jeans",
+            "do",
+            "you",
+            "have",
+            "in",
+            "medium"
+          ]
+        },
+        {
+          "en": "How much are these comfortable running shoes?",
+          "sq": "Sa kushtojnë këto këpucë të rehatshme vrapimi?",
+          "tokens": [
+            "How",
+            "much",
+            "are",
+            "these",
+            "comfortable",
+            "running",
+            "shoes"
+          ]
+        },
+        {
+          "en": "She chose a warm wool sweater for winter.",
+          "sq": "Ajo zgjodhi një pulovër të ngrohtë leshi për dimër.",
+          "tokens": [
+            "She",
+            "chose",
+            "a",
+            "warm",
+            "wool",
+            "sweater",
+            "for",
+            "winter"
+          ]
         }
       ]
     },
@@ -90,6 +136,32 @@
       "wrong": "I want a shirt blue. / How many costs this bag?",
       "right": "I want a blue shirt. / How much is this bag?",
       "whySq": "Vendose mbiemrin para emrit dhe përdor 'How much' sa herë pyet për çmimin ose paratë."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Si pyesim saktë për çmimin e disa këpucëve në dyqan?",
+      "options": [
+        "How many are these black shoes?",
+        "How much are these black shoes?",
+        "How much is these shoes blacks?",
+        "How many costs these black shoes?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Për çmimet përdoret gjithmonë 'How much', dhe me emrin në shumës ('shoes') folja është 'are'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila shprehje e vendos saktë mbiemrin para emrit në shumës?",
+      "options": [
+        "three jackets warms",
+        "three warms jackets",
+        "three warm jackets",
+        "jackets three warm"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Në anglisht mbiemri ('warm') vendoset para emrit ('jackets') dhe nuk merr kurrë '-s' në shumës."
     }
   ],
   "grammarTopic": {

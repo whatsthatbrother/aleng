@@ -1,0 +1,297 @@
+{
+  "id": "a1-u09-l20-writing-test",
+  "unitId": "a1-u09-weather",
+  "order": 24,
+  "day": 8,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Stina ime e preferuar dhe moti sot",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-u09-favorite-season",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Detyra e shkrimit: Stina ime e preferuar dhe moti sot",
+      "en": "Fjalët e detyrueshme: season • today • wearing (min. 30 fjalë)",
+      "noteSq": "Shkruaj një paragraf ku kombinon Present Simple për stinën tënde të preferuar ('My favorite season is...') dhe Present Continuous për motin dhe veshjen sot ('Right now, it is raining today ... I am wearing...')."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Paragrafi model për referencë",
+      "items": [
+        {
+          "en": "My favorite season is spring because the weather is mild and flowers bloom everywhere.",
+          "sq": "Stina ime e preferuar është pranvera sepse moti është i butë dhe lulet çelin kudo.",
+          "tokens": [
+            "My",
+            "favorite",
+            "season",
+            "is",
+            "spring",
+            "because",
+            "the",
+            "weather",
+            "is",
+            "mild",
+            "and",
+            "flowers",
+            "bloom",
+            "everywhere"
+          ]
+        },
+        {
+          "en": "Right now, it is raining today and the sky is overcast, so I am wearing my warm raincoat and drinking hot tea inside.",
+          "sq": "Pikërisht tani po bie shi sot dhe qielli është me re, ndaj po vesh mushamanë time të ngrohtë dhe po pi çaj të nxehtë brenda.",
+          "tokens": [
+            "Right",
+            "now",
+            "it",
+            "is",
+            "raining",
+            "today",
+            "and",
+            "the",
+            "sky",
+            "is",
+            "overcast",
+            "so",
+            "I",
+            "am",
+            "wearing",
+            "my",
+            "warm",
+            "raincoat",
+            "and",
+            "drinking",
+            "hot",
+            "tea",
+            "inside"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Stina ime e preferuar dhe moti sot», cila fjali hapëse prezanton saktë stinën e preferuar me Present Simple?",
+      "options": [
+        "My favorite season is spring because the weather is mild and flowers bloom everywhere.",
+        "My favorite season are spring because weather mild and flowers blooming everywhere.",
+        "Favorite season is spring because is mild and flowers are bloom everywhere.",
+        "My favorite seasons is spring because the weather are mild and flowers blooms."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia model përdor saktë 'is spring', 'the weather is mild' dhe 'flowers bloom everywhere'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l20-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e parë të detyrueshme në paragrafin model të detyrës:",
+      "sentenceWithBlank": "My favorite ___ is spring because the weather is mild.",
+      "accepted": [
+        "season"
+      ],
+      "options": [
+        "storm",
+        "season",
+        "puddle",
+        "forecast"
+      ],
+      "explanationSq": "Fjala e detyrueshme është 'season' (stinë).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l20-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e dytë të detyrueshme për motin e sotëm:",
+      "sentenceWithBlank": "Right now, it is raining ___ and the sky is overcast.",
+      "accepted": [
+        "today"
+      ],
+      "options": [
+        "yesterday",
+        "every",
+        "today",
+        "always"
+      ],
+      "explanationSq": "Fjala e detyrueshme është 'today' (sot).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l20-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e tretë të detyrueshme për veshjen tënde sot:",
+      "sentenceWithBlank": "So I am ___ my warm raincoat and drinking hot tea inside.",
+      "accepted": [
+        "wearing"
+      ],
+      "options": [
+        "wear",
+        "wears",
+        "wore",
+        "wearing"
+      ],
+      "explanationSq": "Pas 'I am' duhet forma me '-ing': 'wearing'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l20-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila lidhëz i bashkon më mirë arsyen dhe pasojën në: \"It is raining today and the sky is overcast, ___ I am wearing my warm raincoat\"?",
+      "options": [
+        "but",
+        "so",
+        "or",
+        "before"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'So' (ndaj / prandaj) lidh shkakun (po bie shi) me pasojën (po vesh mushamanë).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l20-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Sa fjalë kërkohen minimalisht dhe cilat kohë gramatikore duhen në detyrën «Stina ime e preferuar dhe moti sot»?",
+      "options": [
+        "Të paktën 10 fjalë dhe vetëm kohë e shkuar",
+        "Të paktën 15 fjalë dhe vetëm urdhërore",
+        "Të paktën 30 fjalë, Present Simple për stinën dhe Present Continuous për sot",
+        "Të paktën 50 fjalë dhe vetëm pyetje me 'Do'"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Detyra kërkon min. 30 fjalë, Present Simple për zakonet e stinës dhe Present Continuous për sot.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l20-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e dytë të paragrafit model dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Right now, it is raining today and the sky is overcast, so I am wearing my warm raincoat and drinking hot tea inside.",
+      "options": [
+        "Right now, it is snowing today and the air is freezing, so I am wearing my wool scarf and walking outside.",
+        "Right now, it is sunny today and the sky is clear, so I am wearing my sunglasses and swimming at the beach.",
+        "Right now, it is foggy today and the wind is strong, so I am closing the windows and reading a book inside.",
+        "Right now, it is raining today and the sky is overcast, so I am wearing my warm raincoat and drinking hot tea inside."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Kjo është fjalia e dytë e saktë e paragrafit model për detyrën e shkrimit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l20-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model: \"Pikërisht tani po bie shi sot dhe qielli është me re.\"",
+      "tokens": [
+        "Right",
+        "now",
+        "it",
+        "is",
+        "raining",
+        "today",
+        "and",
+        "the",
+        "sky",
+        "is",
+        "overcast",
+        "are",
+        "rains",
+        "clear"
+      ],
+      "acceptedEn": [
+        "Right now, it is raining today and the sky is overcast.",
+        "Right now it is raining today and the sky is overcast"
+      ],
+      "explanationSq": "Fjalia model kombinon 'it is raining today' dhe 'the sky is overcast'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l20-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e pjesës përmbyllëse: \"Po vesh mushamanë time të ngrohtë dhe po pi çaj të nxehtë brenda.\"",
+      "tokens": [
+        "drinking",
+        "warm",
+        "inside",
+        "I",
+        "wearing",
+        "am",
+        "my",
+        "hot",
+        "and",
+        "raincoat",
+        "tea"
+      ],
+      "acceptedEn": [
+        "I am wearing my warm raincoat and drinking hot tea inside.",
+        "I am wearing my warm raincoat and drinking hot tea inside"
+      ],
+      "explanationSq": "Rendi i saktë: \"I am wearing my warm raincoat and drinking hot tea inside.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l20-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka gabim gramatikor dhe NUK duhet shkruar në tekstin tënd?",
+      "options": [
+        "My favorite season is summer because the days are long.",
+        "Today it is chilly, so I am wearing a warm jacket.",
+        "Right now is raining today, so I wear my raincoat.",
+        "In spring, flowers bloom everywhere and the air feels mild."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Right now is raining' harron kryefjalën 'it', dhe 'I wear' duhet të jetë 'I am wearing' për tani.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l20-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht për detyrën e shkrimit: \"Lulet çelin kudo në pranverë.\"",
+      "acceptedEn": [
+        "Flowers bloom everywhere in spring.",
+        "Flowers bloom everywhere in spring"
+      ],
+      "hintSq": "Përdor 'Flowers bloom everywhere' + 'in spring'.",
+      "explanationSq": "Në paragrafin model përdoret 'flowers bloom everywhere' në Present Simple.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l20-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilin hap të listës së kontrollit me shembullin përkatës nga modeli:",
+      "pairs": [
+        {
+          "id": "a1-u09-l20-p1",
+          "en": "Përmend stinën e preferuar ('season')",
+          "sq": "My favorite season is spring"
+        },
+        {
+          "id": "a1-u09-l20-p2",
+          "en": "Present Simple për zakonin e stinës",
+          "sq": "the weather is mild and flowers bloom"
+        },
+        {
+          "id": "a1-u09-l20-p3",
+          "en": "Përshkruaj motin sot ('today')",
+          "sq": "it is raining today and the sky is overcast"
+        },
+        {
+          "id": "a1-u09-l20-p4",
+          "en": "Thuaj çfarë po vesh sot ('wearing')",
+          "sq": "I am wearing my warm raincoat"
+        }
+      ],
+      "explanationSq": "Këto katër pika sigurojnë një paragraf të plotë, të saktë dhe me mbi 30 fjalë!",
+      "errorTags": []
+    }
+  ]
+}

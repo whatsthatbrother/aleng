@@ -2,9 +2,11 @@
   "id": "a1-u09-l02-grammar",
   "unitId": "a1-u09-weather",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "Present Continuous: çfarë po ndodh tani",
-  "estMinutes": 5,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
@@ -81,6 +83,51 @@
             "is",
             "cold"
           ]
+        },
+        {
+          "en": "Look! The sun is shining over the lake today.",
+          "sq": "Shiko! Dielli po shkëlqen mbi liqen sot.",
+          "tokens": [
+            "Look",
+            "The",
+            "sun",
+            "is",
+            "shining",
+            "over",
+            "the",
+            "lake",
+            "today"
+          ]
+        },
+        {
+          "en": "We are sitting inside and drinking hot tea.",
+          "sq": "Ne jemi ulur brenda dhe po pimë çaj të nxehtë.",
+          "tokens": [
+            "We",
+            "are",
+            "sitting",
+            "inside",
+            "and",
+            "drinking",
+            "hot",
+            "tea"
+          ]
+        },
+        {
+          "en": "Are they walking in the park in this cold wind?",
+          "sq": "A po ecin ata në park në këtë erë të ftohtë?",
+          "tokens": [
+            "Are",
+            "they",
+            "walking",
+            "in",
+            "the",
+            "park",
+            "in",
+            "this",
+            "cold",
+            "wind"
+          ]
         }
       ]
     },
@@ -90,6 +137,32 @@
       "wrong": "Is raining now. / She working from home today.",
       "right": "It is raining now. / She is working from home today.",
       "whySq": "Anglishtja kërkon edhe kryefjalën 'It' për motin, edhe foljen ndihmëse 'am/is/are' para çdo forme '-ing'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Si thua saktë në anglisht 'Po bie borë në Korçë tani'?",
+      "options": [
+        "Is snowing in Korça now.",
+        "It snowing in Korça now.",
+        "It is snowing in Korça now.",
+        "It are snowing in Korça now."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për motin në Present Continuous duhen të tre elementet: kryefjala 'It' + ndihmësja 'is' + folja me '-ing' ('snowing')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila pyetje në Present Continuous është e saktë?",
+      "options": [
+        "What are you wearing today?",
+        "What do you wearing today?",
+        "What you are wearing today?",
+        "What is you wearing today?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Me kryefjalën 'you' dhe foljen me '-ing' ('wearing'), pyetja formohet me 'are': 'What are you wearing today?'."
     }
   ],
   "grammarTopic": {

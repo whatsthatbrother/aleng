@@ -1,0 +1,72 @@
+{
+  "id": "a1-speak-u09-season-clothes",
+  "cefr": "A1",
+  "titleSq": "Zgjedhja e veshjeve sipas stinës",
+  "settingSq": "Ndihmon një mik që po paketon valixhen për një udhëtim në Shqipëri këtë javë.",
+  "aiPersonaName": "Maya",
+  "aiPersonaRoleSq": "Mikja udhëtare",
+  "xp": 25,
+  "goalsSq": [
+    "Këshillo çfarë veshjesh të marrë sipas motit",
+    "Përdor fjalorin e motit (raincoat, sunscreen, chilly, sunshine)",
+    "Trego stinën tënde të preferuar"
+  ],
+  "targetPhrases": [
+    "Bring a raincoat because it is raining this week.",
+    "In summer you need sunscreen and sunglasses.",
+    "My favorite season is spring."
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u09-season-clothes-t1",
+      "aiTextEn": "I am packing my bag for Tirana! Should I bring a raincoat or sunscreen?",
+      "aiTranslationSq": "Po paketoj çantën për në Tiranë! A duhet të marr mushama shiu apo krem dielli?",
+      "goalSq": "Jep një këshillë të qartë sipas motit",
+      "hintEn": "Bring a raincoat because it is overcast and chilly.",
+      "acceptedKeywords": [
+        "raincoat",
+        "sunscreen",
+        "umbrella",
+        "coat",
+        "bring",
+        "warm",
+        "chilly"
+      ],
+      "sampleReplyEn": "Bring a raincoat and an umbrella because evenings are chilly this week."
+    },
+    {
+      "id": "a1-speak-u09-season-clothes-t2",
+      "aiTextEn": "Good tip! Which season do you think is the best time to visit?",
+      "aiTranslationSq": "Këshillë e mirë! Cila stinë mendon se është koha më e mirë për vizitë?",
+      "goalSq": "Thuaj stinën më të mirë dhe arsyen",
+      "hintEn": "Spring is the best because the sunshine is mild.",
+      "acceptedKeywords": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter",
+        "best",
+        "favorite",
+        "nice",
+        "warm"
+      ],
+      "sampleReplyEn": "Spring is my favorite season because the sunshine is warm and the sky is clear."
+    },
+    {
+      "id": "a1-speak-u09-season-clothes-t3",
+      "aiTextEn": "Wonderful, I cannot wait! See you at the airport tomorrow!",
+      "aiTranslationSq": "Mrekullueshëm, mezi po pres! Shihemi në aeroport nesër!",
+      "goalSq": "Mbyll bisedën me mirësjellje",
+      "hintEn": "Have a safe trip! See you tomorrow!",
+      "acceptedKeywords": [
+        "see",
+        "tomorrow",
+        "trip",
+        "flight",
+        "soon",
+        "welcome"
+      ],
+      "sampleReplyEn": "Have a safe trip, Maya! See you tomorrow!"
+    }
+  ]
+}

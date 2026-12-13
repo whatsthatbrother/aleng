@@ -1,0 +1,274 @@
+{
+  "id": "a1-u07-l18-mixed-review-2",
+  "unitId": "a1-u07-city",
+  "order": 22,
+  "day": 8,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 2: Përemrat kundrinorë, dialogët dhe leximi",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për testet përfundimtare (Pjesa 2)",
+      "en": "Object Pronouns (me/him/her/it/us/them) + Direction Prepositions + Real City Conversations",
+      "noteSq": "Në këtë përsëritje ndërthurim frazat nga dialogët e metrosë e tramvajit me përemrat kundrinorë dhe parafjalët e lëvizjes."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali të avancuara A1 për qytetin",
+      "items": [
+        {
+          "en": "Excuse me, is the taxi stand opposite the police station?",
+          "sq": "Më falni, a është stacioni i taksive përballë stacionit të policisë?",
+          "tokens": [
+            "Excuse",
+            "me",
+            "is",
+            "the",
+            "taxi",
+            "stand",
+            "opposite",
+            "the",
+            "police",
+            "station"
+          ]
+        },
+        {
+          "en": "Buy a ticket before boarding and keep it with you.",
+          "sq": "Bli një biletë para se të hipësh dhe mbaje atë me vete.",
+          "tokens": [
+            "Buy",
+            "a",
+            "ticket",
+            "before",
+            "boarding",
+            "and",
+            "keep",
+            "it",
+            "with",
+            "you"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l18-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje përdoret kur dikush të thotë se ndërtesa është aq e dukshme sa s'ke si ta humbësh?",
+      "options": [
+        "I think I'm lost!",
+        "Is it far from here?",
+        "You can't miss it!",
+        "How often does it come?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'You can't miss it!' = S'ke si e humb (është shumë e lehtë ta shohësh)!",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l18-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin kundrinor për 'a ticket' (biletën):",
+      "sentenceWithBlank": "Show your metro ticket to the inspector and then put ___ in your pocket.",
+      "accepted": [
+        "it"
+      ],
+      "options": [
+        "it",
+        "him",
+        "her",
+        "them"
+      ],
+      "explanationSq": "Për sendin në njëjës 'ticket' përdorim 'it'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l18-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo këshillën dhe zgjidh përgjigjen e saktë:",
+      "audioTextEn": "Do not walk under the overpass; use the pedestrian crossing right here.",
+      "options": [
+        "Mos ec nën mbikalim; përdor vendkalimin e këmbësorëve pikërisht këtu.",
+        "Ec drejt nën mbikalim; stacioni i metrosë është prapa parkingut.",
+        "Kthehu djathtas te semafori; farmacia është ngjitur me furrën e bukës.",
+        "Prit pranë stolit prej druri; tramvaji numër pesë vjen çdo dhjetë minuta."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'under the overpass' = nën mbikalim; 'pedestrian crossing' = vendkalim këmbësorësh.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l18-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Nga cila anë lind dielli në anglisht (pikat e horizontit)?",
+      "options": [
+        "In the north",
+        "In the south",
+        "In the west",
+        "In the east"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'east' = lindje ('The sun rises in the east.').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l18-ex05",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ajo na tregon rrugën drejt bibliotekës.\"",
+      "tokens": [
+        "She",
+        "shows",
+        "us",
+        "the",
+        "way",
+        "to",
+        "the",
+        "library",
+        "we",
+        "show",
+        "our"
+      ],
+      "acceptedEn": [
+        "She shows us the way to the library.",
+        "She shows us the way to the library"
+      ],
+      "explanationSq": "Pas 'shows' vjen 'us': \"She shows us the way to the library.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l18-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e duhur për 'kaloj pranë':",
+      "sentenceWithBlank": "Go ___ the old monument and you will see the town hall on your left.",
+      "accepted": [
+        "past"
+      ],
+      "options": [
+        "between",
+        "past",
+        "under",
+        "behind"
+      ],
+      "explanationSq": "'Go past the old monument' = kalo pranë monumentit të vjetër.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l18-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje është plotësisht e saktë për të pyetur shpeshtësinë e autobusit?",
+      "options": [
+        "How often do the bus arrive?",
+        "How often does the bus arrive?",
+        "How often does the bus arrives?",
+        "How often the bus arrives?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me 'the bus' (njëjës) përdoret 'does' + folja bazë 'arrive'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l18-ex08",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Prit për ta (ata) te stacioni i trenit.\"",
+      "tokens": [
+        "station",
+        "Wait",
+        "the",
+        "for",
+        "train",
+        "them",
+        "at"
+      ],
+      "acceptedEn": [
+        "Wait for them at the train station.",
+        "Wait for them at the train station"
+      ],
+      "explanationSq": "Rendi i saktë: \"Wait for them at the train station.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l18-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh fjalinë që dëgjon:",
+      "audioTextEn": "Our neighborhood is very safe, and the metro is five minutes on foot.",
+      "options": [
+        "Our neighborhood is very crowded, and the bus stop is ten minutes by car.",
+        "Our neighborhood is very quiet, and the tram is three stops from the square.",
+        "Our neighborhood is very safe, and the metro is five minutes on foot.",
+        "Our neighborhood is very historic, and the bridge is opposite the hotel."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fjalia e dëgjuar: \"Our neighborhood is very safe, and the metro is five minutes on foot.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l18-ex10",
+      "kind": "match_pairs",
+      "promptSq": "Lidh pikat e horizontit me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "north",
+          "sq": "veri"
+        },
+        {
+          "id": "p2",
+          "en": "south",
+          "sq": "jug"
+        },
+        {
+          "id": "p3",
+          "en": "east",
+          "sq": "lindje"
+        },
+        {
+          "id": "p4",
+          "en": "west",
+          "sq": "perëndim"
+        }
+      ],
+      "explanationSq": "Katër pikat e horizontit për orientimin në hartë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l18-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka përemër kundrinor dhe parafjalë të saktë?",
+      "options": [
+        "Walk across the bridge and meet her opposite the bookstore.",
+        "Walk opposite the bridge and meet she across the bookstore.",
+        "Walk through the bridge and her meet opposite of bookstore.",
+        "Walk along to bridge and meet hers behind the bookstore."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'across the bridge', 'meet her' dhe 'opposite the bookstore' janë plotësisht të sakta.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l18-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Kalo nëpër park dhe do të shohësh stacionin.\"",
+      "acceptedEn": [
+        "Walk through the park and you will see the station.",
+        "Walk through the park and you will see the station",
+        "Go through the park and you will see the station.",
+        "Go through the park and you will see the station"
+      ],
+      "hintSq": "Përdor 'Walk through the park and you will see...'.",
+      "explanationSq": "Përkthimi natyral: \"Walk through the park and you will see the station.\"",
+      "errorTags": []
+    }
+  ]
+}

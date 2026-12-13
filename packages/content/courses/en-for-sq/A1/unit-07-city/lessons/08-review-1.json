@@ -1,0 +1,273 @@
+{
+  "id": "a1-u07-l08-review-1",
+  "unitId": "a1-u07-city",
+  "order": 10,
+  "day": 4,
+  "section": 2,
+  "type": "review",
+  "titleSq": "Përsëritje 1: Drejtimet, do/does dhe shqiptimi -s",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përmbledhje e Seksioneve 1 dhe 2",
+      "en": "Turn left / Go straight  •  Do / Does + S + V?  •  don't + anything  •  -s (/s/, /z/, /ɪz/)",
+      "noteSq": "Në këtë përsëritje bashkojmë fjalorin bazë të qytetit, pyetjet e sakta me 'do/does', shmangien e mohimit të dyfishtë dhe shqiptimin e mbaresës '-s'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Kontrolli i katër aftësive kryesore",
+      "headers": [
+        "Tema",
+        "E saktë",
+        "Kujdes"
+      ],
+      "rows": [
+        [
+          "Udhëzime",
+          "Go straight and turn right at the square.",
+          "Jo 'turn to right' ose 'go straightly'"
+        ],
+        [
+          "Pyetje me does",
+          "Does this bus go to the hospital?",
+          "Folja 'go' rri pa '-es' pas 'does'"
+        ],
+        [
+          "Një mohim",
+          "I don't see any pharmacy on this street.",
+          "Jo 'I don't see no pharmacy'"
+        ],
+        [
+          "Mbaresa -s",
+          "stops (/s/), cars (/z/), buses (/ɪz/)",
+          "Buses dhe bridges kanë dy rrokje"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l08-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Je te stacioni dhe pyet nëse autobusi shkon në qendër. Cila pyetje është e saktë?",
+      "options": [
+        "Does this bus goes to the main square?",
+        "Does this bus go to the main square?",
+        "Do this bus go to the main square?",
+        "This bus goes to the main square?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me 'this bus' (njëjës) përdorim 'Does' + folja bazë 'go'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l08-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur për të shmangur mohimin e dyfishtë:",
+      "sentenceWithBlank": "Sorry, I don't know ___ about the night buses.",
+      "accepted": [
+        "anything"
+      ],
+      "options": [
+        "nothing",
+        "nobody",
+        "anything",
+        "no"
+      ],
+      "explanationSq": "Pas 'don't' përdoret gjithmonë 'anything', kurrë 'nothing'.",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l08-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo udhëzimin e rrugës dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Cross the stone bridge and turn right at the corner.",
+      "options": [
+        "Kalo urën prej guri dhe kthehu djathtas në cep.",
+        "Ndalo para urës prej guri dhe kthehu majtas te banka.",
+        "Ec drejt përgjatë bulevardit deri te stacioni i trenit.",
+        "Qëndro në trotuar dhe prit pranë vijave të bardha."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Cross the stone bridge' = kalo urën prej guri; 'turn right at the corner' = kthehu djathtas në cep.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l08-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Një turist thotë \"I think I'm lost.\" Çfarë do të thotë ai?",
+      "options": [
+        "Më duket se kam arritur herët.",
+        "Më duket se kam humbur rrugën.",
+        "Më duket se autobusi është plot.",
+        "Më duket se muzeu mbyllet."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'I think I'm lost' = Më duket se kam humbur rrugën.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l08-ex05",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mohore: \"Ajo nuk punon pranë bashkisë.\"",
+      "tokens": [
+        "She",
+        "doesn't",
+        "work",
+        "near",
+        "the",
+        "town",
+        "hall",
+        "works",
+        "don't",
+        "a"
+      ],
+      "acceptedEn": [
+        "She doesn't work near the town hall.",
+        "She doesn't work near the town hall"
+      ],
+      "explanationSq": "Pas 'doesn't', folja 'work' nuk merr '-s': \"She doesn't work near the town hall.\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l08-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e vendit (\"përballë\"):",
+      "sentenceWithBlank": "The small bakery is ___ the central park.",
+      "accepted": [
+        "opposite"
+      ],
+      "options": [
+        "straight",
+        "between",
+        "opposite",
+        "left"
+      ],
+      "explanationSq": "'opposite' = përballë ('The small bakery is opposite the central park.').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l08-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë ka shqiptimin /z/ në mbaresën -s?",
+      "options": [
+        "stops",
+        "parks",
+        "buses",
+        "stores"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'stores' (/stɔːrz/) lexohet me /z/; 'stops' e 'parks' me /s/, 'buses' me /ɪz/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l08-ex08",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit pyetjen: \"A është spitali larg prej këtu?\"",
+      "tokens": [
+        "far",
+        "the",
+        "from",
+        "Is",
+        "hospital",
+        "here"
+      ],
+      "acceptedEn": [
+        "Is the hospital far from here?",
+        "Is the hospital far from here"
+      ],
+      "explanationSq": "Rendi i saktë: \"Is the hospital far from here?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l08-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen dhe zgjidh përgjigjen më natyrale:",
+      "audioTextEn": "Excuse me, how do I get to the post office?",
+      "options": [
+        "The library closes at six on Fridays.",
+        "I don't buy postcards at the cinema.",
+        "Go straight for two blocks, then turn left.",
+        "Yes, my office is very modern and safe."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pyetjes 'How do I get to the post office?' i përgjigjemi me udhëzim drejtimi: 'Go straight for two blocks, then turn left.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l08-ex10",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e qytetit me kuptimin e tyre të saktë:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "roundabout",
+          "sq": "rrethrrotullim"
+        },
+        {
+          "id": "p2",
+          "en": "intersection",
+          "sq": "kryqëzim"
+        },
+        {
+          "id": "p3",
+          "en": "sidewalk",
+          "sq": "trotuar"
+        },
+        {
+          "id": "p4",
+          "en": "fountain",
+          "sq": "shatërvan"
+        }
+      ],
+      "explanationSq": "Fjalët kryesore të rrugës dhe qendrës së qytetit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l08-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali NUK ka gabim me drejtimin në anglisht?",
+      "options": [
+        "Turn to left after the second traffic light.",
+        "Go straightly until you reach the museum.",
+        "Walk straight and turn left at the fountain.",
+        "Does you turn right before the stone bridge?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Thuhet 'walk straight' (jo straightly) dhe 'turn left' (jo turn to left).",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l08-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Nuk ka asnjë bankë në këtë rrugë.\"",
+      "acceptedEn": [
+        "There isn't any bank on this street.",
+        "There isn't any bank on this street",
+        "There is no bank on this street.",
+        "There is no bank on this street"
+      ],
+      "hintSq": "Përdor 'There isn't any...' ose 'There is no...' (jo të dyja bashkë).",
+      "explanationSq": "Vetëm një mohim: \"There isn't any bank on this street.\" ose \"There is no bank on this street.\"",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    }
+  ]
+}

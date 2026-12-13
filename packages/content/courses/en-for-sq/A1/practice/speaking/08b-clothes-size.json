@@ -1,0 +1,71 @@
+{
+  "id": "a1-speak-u08-clothes-size",
+  "cefr": "A1",
+  "titleSq": "Kërkimi i masës dhe çmimit në dyqan",
+  "settingSq": "Je në një dyqan veshjesh dhe kërkon një bluzë me kapuç ose atlete në masën tënde.",
+  "aiPersonaName": "Sophie",
+  "aiPersonaRoleSq": "Shitëse dyqani",
+  "xp": 25,
+  "goalsSq": [
+    "Thuaj çfarë rrobe po kërkon me mbiemër para emrit",
+    "Pyet për çmimin me 'How much...?'",
+    "Krahaso dy opsione ose kërko masën tjetër"
+  ],
+  "targetPhrases": [
+    "I am looking for a warm blue hoodie.",
+    "How much is this one?",
+    "Do you have a bigger size?"
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u08-clothes-size-t1",
+      "aiTextEn": "Welcome! What are you looking for today?",
+      "aiTranslationSq": "Mirë se vini! Çfarë po kërkoni sot?",
+      "goalSq": "Thuaj produktin me ngjyrë/mbiemër para emrit",
+      "hintEn": "I am looking for a warm hoodie or white sneakers.",
+      "acceptedKeywords": [
+        "hoodie",
+        "sneakers",
+        "jacket",
+        "shirt",
+        "blue",
+        "white",
+        "warm"
+      ],
+      "sampleReplyEn": "Hello! I am looking for a warm blue hoodie."
+    },
+    {
+      "id": "a1-speak-u08-clothes-size-t2",
+      "aiTextEn": "We have this blue one and a cheaper grey one. Would you like to try one on?",
+      "aiTranslationSq": "Kemi këtë të blunë dhe një gri më të lirë. A dëshironi ta provoni?",
+      "goalSq": "Pyet për çmimin dhe masën",
+      "hintEn": "How much is the blue one? Do you have medium?",
+      "acceptedKeywords": [
+        "how",
+        "much",
+        "price",
+        "size",
+        "medium",
+        "large",
+        "try"
+      ],
+      "sampleReplyEn": "How much is the blue one, and do you have a bigger size?"
+    },
+    {
+      "id": "a1-speak-u08-clothes-size-t3",
+      "aiTextEn": "It is thirty-five euros, and yes, here is a larger size! The checkout is right over there.",
+      "aiTranslationSq": "Kushton tridhjetë e pesë euro dhe po, ja një masë më e madhe! Arka është pikërisht atje.",
+      "goalSq": "Falëndero dhe thuaj se do ta marrësh",
+      "hintEn": "Great, I will take this one! Can I pay by card?",
+      "acceptedKeywords": [
+        "take",
+        "card",
+        "cash",
+        "thank",
+        "great",
+        "perfect"
+      ],
+      "sampleReplyEn": "Perfect, I will take this one! Can I pay by card at the checkout?"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "id": "a1-u07-l14-reading-2",
+  "unitId": "a1-u07-city",
+  "order": 17,
+  "day": 6,
+  "section": 4,
+  "type": "reading",
+  "titleSq": "Lexim 2: Një shëtitje mëngjesi në qytetin e vjetër",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-read-u07-city-walk",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Tregimi: Një shëtitje mëngjesi në qytetin e vjetër",
+      "en": "A Morning Walk Through the Old Town — Deni's Route",
+      "noteSq": "Të shtunën në mëngjes, Deni del nga hoteli në këmbë, kalon pranë stacionit të kuq të zjarrfikësve, blen një hartë në librarinë përballë statujës dhe kthehet me tramvajin e gjelbër."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali kryesore nga tregimi",
+      "items": [
+        {
+          "en": "On Saturday morning, Deni leaves his hotel and walks along the wide stone avenue.",
+          "sq": "Të shtunën në mëngjes, Deni del nga hoteli dhe ecën përgjatë bulevardit të gjerë prej guri.",
+          "tokens": [
+            "On",
+            "Saturday",
+            "morning",
+            "Deni",
+            "leaves",
+            "his",
+            "hotel",
+            "and",
+            "walks",
+            "along",
+            "the",
+            "wide",
+            "stone",
+            "avenue"
+          ]
+        },
+        {
+          "en": "First, he walks past the red fire station and stops near a bronze statue in the main square.",
+          "sq": "Së pari, ai kalon pranë stacionit të kuq të zjarrfikësve dhe ndalon pranë një statuje bronzi në sheshin kryesor.",
+          "tokens": [
+            "First",
+            "he",
+            "walks",
+            "past",
+            "the",
+            "red",
+            "fire",
+            "station",
+            "and",
+            "stops",
+            "near",
+            "a",
+            "bronze",
+            "statue",
+            "in",
+            "the",
+            "main",
+            "square"
+          ]
+        },
+        {
+          "en": "Deni buys a map and sits on a wooden bench to read it.",
+          "sq": "Deni blen një hartë dhe ulet në një stol druri për ta lexuar.",
+          "tokens": [
+            "Deni",
+            "buys",
+            "a",
+            "map",
+            "and",
+            "sits",
+            "on",
+            "a",
+            "wooden",
+            "bench",
+            "to",
+            "read",
+            "it"
+          ]
+        },
+        {
+          "en": "Next, he walks across the river bridge to catch the green tram back to his hotel.",
+          "sq": "Më pas, ai kalon përtej urës së lumit për të kapur tramvajin e gjelbër drejt hotelit të tij.",
+          "tokens": [
+            "Next",
+            "he",
+            "walks",
+            "across",
+            "the",
+            "river",
+            "bridge",
+            "to",
+            "catch",
+            "the",
+            "green",
+            "tram",
+            "back",
+            "to",
+            "his",
+            "hotel"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l14-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Kur del Deni nga hoteli për shëtitjen në qytetin e vjetër?",
+      "options": [
+        "Të premten në mbrëmje",
+        "Të shtunën në mëngjes",
+        "Të dielën pasdite",
+        "Të hënën në mesditë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Tregimi nis me: \"On Saturday morning, Deni leaves his hotel...\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l14-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Pse nuk merr makinë Deni gjatë shëtitjes së tij?",
+      "options": [
+        "Sepse qyteti i vjetër është i lehtë për çdo këmbësor në këmbë",
+        "Sepse bulevardi prej guri është i mbyllur për punime rrugore",
+        "Sepse parkingu pranë hotelit është plot me makina të verdha",
+        "Sepse tramvaji i gjelbër ndalon pikërisht para hotelit të tij"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Paragrafi i parë thotë: \"He does not take a car because the old town is easy for every pedestrian to explore on foot.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l14-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga paragrafi i dytë i tregimit:",
+      "sentenceWithBlank": "First, he walks past the red fire station and stops near a bronze ___ in the main square.",
+      "accepted": [
+        "statue"
+      ],
+      "options": [
+        "bench",
+        "bridge",
+        "statue",
+        "tram"
+      ],
+      "explanationSq": "Deni ndalon pranë një statuje bronzi: \"stops near a bronze statue in the main square.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l14-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë ndodhet përballë statujës në sheshin kryesor?",
+      "options": [
+        "Një stacion policie me drita blu",
+        "Një stacion taksish me shoferë lokalë",
+        "Një librari e qetë me harta udhëtimi në vitrinë",
+        "Një farmaci e hapur pranë urës së lumit"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Teksti thotë: \"Opposite the statue, there is a quiet bookstore with travel maps in the window.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l14-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga paragrafi i dytë dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Deni buys a map and sits on a wooden bench to read it.",
+      "options": [
+        "Deni buys a ticket and waits at a bus stop to catch it.",
+        "Deni finds a bookstore and walks past a statue to see it.",
+        "Deni leaves his hotel and crosses a stone bridge to reach it.",
+        "Deni buys a map and sits on a wooden bench to read it."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjalia e dëgjuar: \"Deni buys a map and sits on a wooden bench to read it.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l14-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e drejtimit në paragrafin e tretë të tregimit:",
+      "sentenceWithBlank": "Next, he walks ___ the river bridge to catch the green tram back to his hotel.",
+      "accepted": [
+        "across"
+      ],
+      "options": [
+        "across",
+        "opposite",
+        "behind",
+        "between"
+      ],
+      "explanationSq": "Deni kalon përtej urës së lumit: \"he walks across the river bridge\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l14-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë e ndihmon Benin/Denin të mbajë mend çdo emër rruge në fund të tregimit?",
+      "options": [
+        "Të pyesë shoferët në stacionin e taksive",
+        "Të ecë nëpër një qytet të ri",
+        "Të shikojë tabelat e semaforëve",
+        "Të udhëtojë me metro nën tokë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjalia e fundit thotë: \"Walking through a new city helps him remember every street name.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l14-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga fjalori i tregimit: \"Deni ulet në një stol druri.\"",
+      "tokens": [
+        "Deni",
+        "sits",
+        "on",
+        "a",
+        "wooden",
+        "bench",
+        "sit",
+        "in",
+        "the"
+      ],
+      "acceptedEn": [
+        "Deni sits on a wooden bench.",
+        "Deni sits on a wooden bench"
+      ],
+      "explanationSq": "Shembulli i saktë nga fjalori i tregimit: \"Deni sits on a wooden bench.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l14-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga tregimi: \"Ai ndalon pranë një statuje bronzi.\"",
+      "tokens": [
+        "bronze",
+        "He",
+        "a",
+        "near",
+        "stops",
+        "statue"
+      ],
+      "acceptedEn": [
+        "He stops near a bronze statue.",
+        "He stops near a bronze statue"
+      ],
+      "explanationSq": "Rendi i saktë: \"He stops near a bronze statue.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l14-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e fundit të tregimit dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Walking through a new city helps him remember every street name.",
+      "options": [
+        "Ecja nëpër një qytet të ri e ndihmon të mbajë mend çdo emër rruge.",
+        "Udhëtimi me tramvaj të gjelbër e çon drejt e te stacioni qendror.",
+        "Blerja e një harte të re e ndihmon të gjejë librarinë përballë sheshit.",
+        "Pushimi në stolin prej druri e ndihmon të shohë statujën e bronzit."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'helps him remember every street name' = e ndihmon të mbajë mend çdo emër rruge.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l14-ex11",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat e tregimit «Një shëtitje mëngjesi» me përkthimin e saktë:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "wide stone avenue",
+          "sq": "bulevard i gjerë prej guri"
+        },
+        {
+          "id": "p2",
+          "en": "red fire station",
+          "sq": "stacion i kuq zjarrfikësish"
+        },
+        {
+          "id": "p3",
+          "en": "travel maps",
+          "sq": "harta udhëtimi"
+        },
+        {
+          "id": "p4",
+          "en": "green tram",
+          "sq": "tramvaj i gjelbër"
+        }
+      ],
+      "explanationSq": "Katër elementet kryesore të rrugës së Denit në qytetin e vjetër.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l14-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë nga tregimi: \"Qyteti i vjetër është i lehtë për çdo këmbësor.\"",
+      "acceptedEn": [
+        "The old town is easy for every pedestrian.",
+        "The old town is easy for every pedestrian"
+      ],
+      "hintSq": "Përdor 'The old town is easy for every...'.",
+      "explanationSq": "Shembulli në fjalorin e tregimit: \"The old town is easy for every pedestrian.\"",
+      "errorTags": []
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "a1-u07-l06-dialog-practice",
+  "unitId": "a1-u07-city",
+  "order": 7,
+  "day": 3,
+  "section": 2,
+  "type": "listening",
+  "titleSq": "Praktikë dialogu: Tramvaji dhe stacioni i taksive",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u07-bookstore-way",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu: Pyetja për tramvajin dhe stacionin e taksive",
+      "en": "Asking for the Tram and Taxi Stand — Arta & Mark",
+      "noteSq": "Arta pyet një shitës gazetash (Mark) pranë një parkingu se ku ndodhet stacioni i taksive, ku ndalon tramvaji numër pesë dhe si të kalojë rrugën sigurt."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shprehjet kryesore nga dialogu",
+      "items": [
+        {
+          "en": "Is there a taxi stand near this parking lot?",
+          "sq": "A ka një stacion taksish pranë këtij parkingu?",
+          "tokens": [
+            "Is",
+            "there",
+            "a",
+            "taxi",
+            "stand",
+            "near",
+            "this",
+            "parking",
+            "lot"
+          ]
+        },
+        {
+          "en": "Walk past the fire station and you will see three yellow taxis waiting.",
+          "sq": "Kaloni pranë stacionit të zjarrfikësve dhe do të shihni tri taksi të verdha duke pritur.",
+          "tokens": [
+            "Walk",
+            "past",
+            "the",
+            "fire",
+            "station",
+            "and",
+            "you",
+            "will",
+            "see",
+            "three",
+            "yellow",
+            "taxis",
+            "waiting"
+          ]
+        },
+        {
+          "en": "Tram number five stops right beside the wooden bench across the street.",
+          "sq": "Tramvaji numër pesë ndalon pikërisht pranë stolit prej druri përballë rrugës.",
+          "tokens": [
+            "Tram",
+            "number",
+            "five",
+            "stops",
+            "right",
+            "beside",
+            "the",
+            "wooden",
+            "bench",
+            "across",
+            "the",
+            "street"
+          ]
+        },
+        {
+          "en": "No, use the pedestrian crossing right here. It takes less than two minutes.",
+          "sq": "Jo, përdorni vendkalimin e këmbësorëve pikërisht këtu. Zgjat më pak se dy minuta.",
+          "tokens": [
+            "No",
+            "use",
+            "the",
+            "pedestrian",
+            "crossing",
+            "right",
+            "here",
+            "It",
+            "takes",
+            "less",
+            "than",
+            "two",
+            "minutes"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Pyetja për shpeshtësinë me 'how often'",
+      "wrong": "How many times comes the tram?",
+      "right": "Can you tell me how often the tram arrives?",
+      "whySq": "Për të pyetur 'sa shpesh' përdorim 'how often' + kryefjala + folja ('how often the tram arrives'), dhe përgjigjemi me 'every ten minutes'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l06-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Pyetja për tramvajin dhe stacionin e taksive», çfarë kërkon Arta në fillim?",
+      "options": [
+        "Një furrë buke pranë muzeut të ri",
+        "Një stacion taksish pranë parkingut",
+        "Një farmaci përballë urës së vogël",
+        "Një hotel të qetë pas stacionit"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Arta hap bisedën duke pyetur: \"Is there a taxi stand near this parking lot?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l06-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo udhëzimin e Markut për taksitë dhe zgjidh çfarë thuhet:",
+      "audioTextEn": "Yes, walk past the fire station and you will see three yellow taxis waiting.",
+      "options": [
+        "Walk past the fire station and you will see three yellow taxis waiting.",
+        "Walk past the police station and you will see two white buses waiting.",
+        "Turn left at the bus stop and you will see four green trams arriving.",
+        "Go straight along the park and you will see five blue bicycles parked."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Marku i thotë: \"Yes, walk past the fire station and you will see three yellow taxis waiting.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l06-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Pse zgjedh Arta të marrë tramvajin në vend të taksisë?",
+      "options": [
+        "Sepse nuk ka taksi te parkingu",
+        "Sepse tramvaji ndalon te hoteli i saj",
+        "Sepse tramvaji është më i lirë për të",
+        "Sepse shoferi i taksisë nuk e di rrugën"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Arta thotë qartë: \"Oh, the tram is cheaper for me!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l06-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Markut për ndalesën e tramvajit:",
+      "sentenceWithBlank": "Yes, tram number five stops right beside the wooden ___ across the street.",
+      "accepted": [
+        "bench"
+      ],
+      "options": [
+        "bench",
+        "bridge",
+        "square",
+        "statue"
+      ],
+      "explanationSq": "Marku tregon pikën e referimit: \"right beside the wooden bench across the street.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l06-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Si i rekomandon Marku Artës ta kalojë rrugën në mënyrë të sigurt?",
+      "options": [
+        "Të ecë nën mbikalimin pranë stacionit",
+        "Të kthehet majtas te sheshi",
+        "Të presë autobusin te stacioni qendror",
+        "Të përdorë vendkalimin e këmbësorëve"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Marku korrigjon Artën: \"No, use the pedestrian crossing right here. It takes less than two minutes.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l06-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Artës për kalimin e rrugës dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Do I walk under the overpass to cross safely?",
+      "options": [
+        "A të kthehem djathtas pas urës së vjetër?",
+        "A të eci nën mbikalim për të kaluar sigurt?",
+        "A ndalon tramvaji pranë parkingut të madh?",
+        "A mund të blej biletën te stacioni i taksive?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Do I walk under the overpass to cross safely?\" = \"A eci nën mbikalim për të kaluar sigurt?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l06-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në pyetjen e Artës për orarin e tramvajit:",
+      "sentenceWithBlank": "Can you tell me how ___ the tram arrives?",
+      "accepted": [
+        "often"
+      ],
+      "options": [
+        "many",
+        "much",
+        "often",
+        "far"
+      ],
+      "explanationSq": "\"How often\" përdoret për të pyetur sa shpesh vjen tramvaji.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l06-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen e Artës nga dialogu: \"A ndalon edhe tramvaji këtu pranë?\"",
+      "tokens": [
+        "Does",
+        "the",
+        "tram",
+        "also",
+        "stop",
+        "near",
+        "here",
+        "stops",
+        "is",
+        "far"
+      ],
+      "acceptedEn": [
+        "Does the tram also stop near here?",
+        "Does the tram also stop near here"
+      ],
+      "explanationSq": "Pas 'Does', folja 'stop' rri në formën bazë: \"Does the tram also stop near here?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l06-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e përgjigjes së Markut: \"Vjen çdo dhjetë minuta.\"",
+      "tokens": [
+        "minutes",
+        "It",
+        "every",
+        "comes",
+        "ten"
+      ],
+      "acceptedEn": [
+        "It comes every ten minutes.",
+        "It comes every ten minutes"
+      ],
+      "explanationSq": "Rendi i saktë në anglisht: \"It comes every ten minutes.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l06-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e fundit të Markut dhe zgjidh variantin e saktë:",
+      "audioTextEn": "It comes every ten minutes. Look, one is coming down the street right now!",
+      "options": [
+        "It stops every five minutes. Look, a yellow taxi is waiting right here!",
+        "It leaves every twenty minutes. Look, the bus is turning at the corner!",
+        "It comes every ten minutes. Look, one is coming down the street right now!",
+        "It arrives every fifteen minutes. Look, the metro is passing the square!"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Marku e mbyll bisedën me: \"It comes every ten minutes. Look, one is coming down the street right now!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l06-ex11",
+      "kind": "match_pairs",
+      "promptSq": "Lidh vendet dhe shprehjet nga dialogu i Artës dhe Markut me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "taxi stand",
+          "sq": "stacion taksish"
+        },
+        {
+          "id": "p2",
+          "en": "fire station",
+          "sq": "stacion zjarrfikësish"
+        },
+        {
+          "id": "p3",
+          "en": "wooden bench",
+          "sq": "stol prej druri"
+        },
+        {
+          "id": "p4",
+          "en": "pedestrian crossing",
+          "sq": "vendkalim këmbësorësh"
+        }
+      ],
+      "explanationSq": "Këto katër pika referimi shfaqen drejtpërdrejt në udhëzimet e Markut.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l06-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe frazën nga dialogu: \"Zgjat më pak se dy minuta.\"",
+      "acceptedEn": [
+        "It takes less than two minutes.",
+        "It takes less than two minutes"
+      ],
+      "hintSq": "Fillo me 'It takes less than...'.",
+      "explanationSq": "Marku thotë: \"It takes less than two minutes.\"",
+      "errorTags": []
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "a1-u08-l12-grammar-b-practice",
+  "unitId": "a1-u08-shopping",
+  "order": 15,
+  "day": 4,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Praktikë e Gramatikës B: Krahasime dhe one / ones",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rikujtesë e shpejtë para praktikës",
+      "en": "smaller / warmer / nicer / bigger / better + than • more comfortable / more expensive + than • this one / these ones",
+      "noteSq": "Zbato rregullat e krahasores dhe 'one / ones' në situata reale kur zgjedh rroba, çanta dhe këpucë."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l12-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso krahasoren e 'warm' për pallton e leshit:",
+      "sentenceWithBlank": "This wool coat is ___ than the light cotton jacket.",
+      "accepted": ["warmer"],
+      "options": ["more warm", "warmer", "warm", "warmest"],
+      "errorTags": [],
+      "explanationSq": "'warm' është mbiemër i shkurtër → 'warmer than'."
+    },
+    {
+      "id": "a1-u08-l12-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje është e saktë kur tregon dy palë atlete në raft?",
+      "options": [
+        "How much are those white one?",
+        "How much is those white ones?",
+        "How much are those white ones?",
+        "How many are those white ones?"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Me 'those' (shumës) përdorim 'are' dhe 'ones': 'How much are those white ones?'."
+    },
+    {
+      "id": "a1-u08-l12-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'one' ose 'ones' për xhepat e xhaketës:",
+      "sentenceWithBlank": "I prefer deep pockets to small ___.",
+      "accepted": ["ones"],
+      "options": ["one", "ones", "it", "them"],
+      "errorTags": [],
+      "explanationSq": "'pockets' është në shumës, ndaj përdorim 'ones' (small ones)."
+    },
+    {
+      "id": "a1-u08-l12-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e përdor saktë mbiemrin e gjatë 'comfortable' në krahasore?",
+      "options": [
+        "Sneakers are more comfortable than leather shoes.",
+        "Sneakers are comfortabler than leather shoes.",
+        "Sneakers are more comfortabler than leather shoes.",
+        "Sneakers are comfortable than leather shoes."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'comfortable' është mbiemër i gjatë → 'more comfortable than'."
+    },
+    {
+      "id": "a1-u08-l12-ex05",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ky zinxhir metalik është më i fortë se ai plastiku.\"",
+      "tokens": ["This", "metal", "zipper", "is", "stronger", "than", "the", "plastic", "one", "more", "ones", "are"],
+      "acceptedEn": [
+        "This metal zipper is stronger than the plastic one.",
+        "This metal zipper is stronger than the plastic one"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "'strong' → 'stronger', dhe për një zinxhir (njëjës) përdorim 'the plastic one'."
+    },
+    {
+      "id": "a1-u08-l12-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e blerësit dhe zgjidh cilin produkt zgjedh ai:",
+      "audioTextEn": "The small purse is nicer, but the bigger one holds my wallet.",
+      "options": [
+        "Çanta e vogël është më e shtrenjtë se e madhja te dyqani i ri në qendër.",
+        "Çanta e madhe ka kopsë argjendi dhe rrip kafe.",
+        "Çanta e vogël nuk ka asnjë xhep përpara.",
+        "Çanta e vogël është më e bukur, por më e madhja mban portofolin."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'nicer' = më e bukur; 'the bigger one' = ajo më e madhja."
+    },
+    {
+      "id": "a1-u08-l12-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso krahasoren e mbiemrit 'light' ('më i lehtë'):",
+      "sentenceWithBlank": "Summer sandals are much ___ than winter boots.",
+      "accepted": ["lighter"],
+      "options": ["more light", "lighter", "lightest", "light"],
+      "errorTags": [],
+      "explanationSq": "'light' është mbiemër i shkurtër → 'lighter than'."
+    },
+    {
+      "id": "a1-u08-l12-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Shitësja të tregon dy rripa dhe pyet 'Which belt do you want?'. Si përgjigjesh saktë?",
+      "options": [
+        "I want the black ones, please.",
+        "I want the black one, please.",
+        "I want black belt ones, please.",
+        "I want a more black, please."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Meqë po zgjedh një rrip ('belt' në njëjës), përgjigjesh 'the black one'."
+    },
+    {
+      "id": "a1-u08-l12-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Dyqani lokal është më i lirë se qendra e madhe tregtare.\"",
+      "tokens": ["local", "cheaper", "The", "than", "shop", "big", "is", "the", "mall"],
+      "acceptedEn": [
+        "The local shop is cheaper than the big mall.",
+        "The local shop is cheaper than the big mall"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "\"The local shop is cheaper than the big mall.\""
+    },
+    {
+      "id": "a1-u08-l12-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Kjo bluzë me kapuç është më e ngrohtë se këmisha.\"",
+      "acceptedEn": [
+        "This hoodie is warmer than the shirt.",
+        "This hoodie is warmer than the shirt"
+      ],
+      "hintSq": "Përdor 'warmer than'.",
+      "errorTags": [],
+      "explanationSq": "\"This hoodie is warmer than the shirt.\""
+    },
+    {
+      "id": "a1-u08-l12-ex11",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'one' për një fustan jeshil:",
+      "sentenceWithBlank": "This green dress is too tight. Can I try a larger ___?",
+      "accepted": ["one"],
+      "options": ["ones", "it", "one", "dress one"],
+      "errorTags": [],
+      "explanationSq": "'a larger one' = një (fustan) më i madh."
+    },
+    {
+      "id": "a1-u08-l12-ex12",
+      "kind": "translate_en_sq",
+      "promptEn": "These new sneakers feel better than my old ones.",
+      "acceptedSq": [
+        "Këto atlete të reja ndihen më mirë se të vjetrat e mia.",
+        "Këto atlete të reja ndihen më mirë se të vjetrat e mia",
+        "Këto atlete të reja janë më të rehatshme se të vjetrat e mia"
+      ],
+      "hintSq": "'better than' = më mirë se; 'my old ones' = të vjetrat e mia.",
+      "errorTags": [],
+      "explanationSq": "\"better than my old ones\" = më mirë sesa të vjetrat e mia."
+    }
+  ]
+}

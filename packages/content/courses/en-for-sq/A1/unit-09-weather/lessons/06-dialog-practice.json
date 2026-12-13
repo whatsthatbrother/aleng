@@ -1,0 +1,313 @@
+{
+  "id": "a1-u09-l06-dialog-practice",
+  "unitId": "a1-u09-weather",
+  "order": 7,
+  "day": 3,
+  "section": 2,
+  "type": "listening",
+  "titleSq": "Praktikë dialogu: Një mëngjes i papritur me shi",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u09-rainy-morning",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu: A Sudden Rainy Morning",
+      "en": "The sky is completely overcast and it is raining heavily.",
+      "noteSq": "Klea dhe babai i saj shikojnë motin nga dritarja para se të dalin. Vër re dallimin mes motit tani ('it is raining heavily') dhe zakonit ('Usually, April mornings are sunny')."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe nga dialogu",
+      "items": [
+        {
+          "en": "Look outside, Dad! The sky is completely overcast and it is raining heavily.",
+          "sq": "Shiko jashtë, babi! Qielli është krejtësisht me re dhe po bie shi i dendur.",
+          "tokens": [
+            "Look",
+            "outside",
+            "Dad",
+            "The",
+            "sky",
+            "is",
+            "completely",
+            "overcast",
+            "and",
+            "it",
+            "is",
+            "raining",
+            "heavily"
+          ]
+        },
+        {
+          "en": "There are big puddles all over the sidewalk. Are you wearing your yellow raincoat?",
+          "sq": "Ka pellgje të mëdha kudo në trotuar. A po vesh mushamanë tënde të verdhë?",
+          "tokens": [
+            "There",
+            "are",
+            "big",
+            "puddles",
+            "all",
+            "over",
+            "the",
+            "sidewalk",
+            "Are",
+            "you",
+            "wearing",
+            "your",
+            "yellow",
+            "raincoat"
+          ]
+        },
+        {
+          "en": "Do not forget your umbrella and waterproof boots!",
+          "sq": "Mos harro çadrën dhe çizmet kundër ujit!",
+          "tokens": [
+            "Do",
+            "not",
+            "forget",
+            "your",
+            "umbrella",
+            "and",
+            "waterproof",
+            "boots"
+          ]
+        },
+        {
+          "en": "Let us wait ten minutes inside. The weather app says the rain stops at nine o'clock.",
+          "sq": "Le të presim dhjetë minuta brenda. Aplikacioni i motit thotë se shiu pushon në orën nëntë.",
+          "tokens": [
+            "Let",
+            "us",
+            "wait",
+            "ten",
+            "minutes",
+            "inside",
+            "The",
+            "weather",
+            "app",
+            "says",
+            "the",
+            "rain",
+            "stops",
+            "at",
+            "nine",
+            "o'clock"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l06-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Nga dialogu «Një mëngjes i papritur me shi»: Si e përshkruan Klea qiellin dhe motin në fillim?",
+      "options": [
+        "Qielli është plotësisht i kthjellët me erë të ngrohtë",
+        "Qielli është krejtësisht me re dhe po bie shi i dendur",
+        "Qielli është me mjegull të lehtë dhe po bie borë",
+        "Qielli është me diell të fortë dhe shumë lagështi"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Klea thotë: \"The sky is completely overcast and it is raining heavily.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l06-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas babait të Kleas në «Një mëngjes i papritur me shi», si janë zakonisht mëngjeset e prillit?",
+      "options": [
+        "Me diell dhe të buta",
+        "Me stuhi dhe breshër",
+        "Acar dhe me mjegull",
+        "Të nxehta me vapë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Babai thotë: \"Usually, April mornings are sunny and mild.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l06-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Kleas për mushamanë dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "There are big puddles all over the sidewalk. Are you wearing your yellow raincoat?",
+      "options": [
+        "There are small flowers all over the park. Are you wearing your warm scarf?",
+        "There are dark clouds all over the mountain. Are you wearing your blue jacket?",
+        "There are big puddles all over the sidewalk. Are you wearing your yellow raincoat?",
+        "There are white leaves all over the street. Are you wearing your rain boots?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Klea pyet: \"There are big puddles all over the sidewalk. Are you wearing your yellow raincoat?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l06-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso këshillën e babait në «Një mëngjes i papritur me shi»:",
+      "sentenceWithBlank": "Do not forget your umbrella and waterproof ___!",
+      "accepted": [
+        "boots"
+      ],
+      "options": [
+        "gloves",
+        "boots",
+        "hats",
+        "socks"
+      ],
+      "explanationSq": "Babai i kujton Kleas: \"Do not forget your umbrella and waterproof boots!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l06-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë sheh Klea larg në qiell ndërsa pyet për stuhinë?",
+      "options": [
+        "Një ylber të ndritshëm mbi kodra",
+        "Flokë të bardha bore mbi çati",
+        "Re të bardha pranë plazhit",
+        "Vetëtima të ndritshme larg"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Klea thotë: \"Is a thunderstorm coming? I can see bright lightning far away.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l06-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo çfarë thotë aplikacioni i motit në dialog dhe zgjidh kuptimin:",
+      "audioTextEn": "Let us wait ten minutes inside. The weather app says the rain stops at nine o'clock.",
+      "options": [
+        "Le të dalim pas dhjetë minutash. Aplikacioni thotë se stuhia nis në orën dhjetë.",
+        "Le të presim dhjetë minuta brenda. Aplikacioni i motit thotë se shiu pushon në orën nëntë.",
+        "Le të ecim pesë minuta jashtë. Parashikimi i motit thotë se dielli del në orën tetë.",
+        "Le të qëndrojmë një orë në shtëpi. Radioja thotë se bora ndalon në mesditë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Babai propozon të presin dhjetë minuta brenda sepse shiu pushon në orën nëntë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l06-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Kleas:",
+      "sentenceWithBlank": "Meanwhile, I am making hot ___ for both of us.",
+      "accepted": [
+        "tea"
+      ],
+      "options": [
+        "soup",
+        "coffee",
+        "tea",
+        "water"
+      ],
+      "explanationSq": "Klea thotë: \"Meanwhile, I am making hot tea for both of us.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l06-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu: \"A po vjen stuhi me bubullima?\"",
+      "tokens": [
+        "Is",
+        "a",
+        "thunderstorm",
+        "coming",
+        "are",
+        "come",
+        "the"
+      ],
+      "acceptedEn": [
+        "Is a thunderstorm coming?",
+        "Is a thunderstorm coming"
+      ],
+      "explanationSq": "Pyetja e Kleas në Present Continuous është: \"Is a thunderstorm coming?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l06-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga përgjigjja e babait: \"Po, po e vesh pikërisht tani.\"",
+      "tokens": [
+        "now",
+        "putting",
+        "Yes",
+        "on",
+        "am",
+        "right",
+        "it",
+        "I"
+      ],
+      "acceptedEn": [
+        "Yes, I am putting it on right now.",
+        "Yes I am putting it on right now"
+      ],
+      "explanationSq": "Babai përgjigjet: \"Yes, I am putting it on right now.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l06-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas babait në mbyllje të dialogut, si do të jetë moti nga pasditja?",
+      "options": [
+        "Me qiell të kthjellët dhe diell të ngrohtë sërish",
+        "Me erë të fortë veriore dhe mjegull të dendur",
+        "Me shi të imët dhe pellgje më të mëdha",
+        "Me temperatura nën zero dhe ngricë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Babai thotë: \"By afternoon, we will have clear sky and warm sunshine again.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l06-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe replikën nga dialogu: \"Po bie shi i dendur.\"",
+      "acceptedEn": [
+        "It is raining heavily.",
+        "It is raining heavily",
+        "It's raining heavily.",
+        "It's raining heavily"
+      ],
+      "hintSq": "Përdor 'It is raining' + 'heavily'.",
+      "explanationSq": "Në dialog Klea përdor frazën: \"It is raining heavily.\"",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l06-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet nga «Një mëngjes i papritur me shi» me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u09-l06-p1",
+          "en": "completely overcast",
+          "sq": "krejtësisht me re"
+        },
+        {
+          "id": "a1-u09-l06-p2",
+          "en": "big puddles",
+          "sq": "pellgje të mëdha"
+        },
+        {
+          "id": "a1-u09-l06-p3",
+          "en": "yellow raincoat",
+          "sq": "mushama e verdhë"
+        },
+        {
+          "id": "a1-u09-l06-p4",
+          "en": "warm sunshine",
+          "sq": "diell i ngrohtë"
+        }
+      ],
+      "explanationSq": "Këto janë katër kolokacionet kryesore të motit në dialogun e mëngjesit me shi.",
+      "errorTags": []
+    }
+  ]
+}

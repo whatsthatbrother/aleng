@@ -1,0 +1,310 @@
+{
+  "id": "a1-u09-l13-dialog-2",
+  "unitId": "a1-u09-weather",
+  "order": 16,
+  "day": 6,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Dialog 2: Planifikimi i një dite me diell në plazh",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u09-beach-forecast",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu: Planning a Sunny Beach Day",
+      "en": "There is bright sunshine and a clear sky. It is thirty-two degrees!",
+      "noteSq": "Orgesi dhe Fiona flasin në telefon për motin e ngrohtë të korrikut në Sarandë, flladin e detit dhe zakonin e notit në mëngjes."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe nga dialogu",
+      "items": [
+        {
+          "en": "Yes, there is bright sunshine and a clear sky. It is thirty-two degrees!",
+          "sq": "Po, ka diell të ndritshëm dhe qiell të kthjellët. Është tridhjetë e dy gradë!",
+          "tokens": [
+            "Yes",
+            "there",
+            "is",
+            "bright",
+            "sunshine",
+            "and",
+            "a",
+            "clear",
+            "sky",
+            "It",
+            "is",
+            "thirty-two",
+            "degrees"
+          ]
+        },
+        {
+          "en": "A nice breeze is blowing from the water, so it feels wonderful.",
+          "sq": "Po fryn një fllad i këndshëm nga uji, ndaj ndihet mrekullueshëm.",
+          "tokens": [
+            "A",
+            "nice",
+            "breeze",
+            "is",
+            "blowing",
+            "from",
+            "the",
+            "water",
+            "so",
+            "it",
+            "feels",
+            "wonderful"
+          ]
+        },
+        {
+          "en": "Remember to put sunscreen and cold water in your bag!",
+          "sq": "Mos harroni të vendosni krem dielli dhe ujë të ftohtë në çantë!",
+          "tokens": [
+            "Remember",
+            "to",
+            "put",
+            "sunscreen",
+            "and",
+            "cold",
+            "water",
+            "in",
+            "your",
+            "bag"
+          ]
+        },
+        {
+          "en": "Yes, we usually swim at nine o'clock before the sun gets too strong.",
+          "sq": "Po, zakonisht notojmë në orën nëntë para se dielli të bëhet shumë i fortë.",
+          "tokens": [
+            "Yes",
+            "we",
+            "usually",
+            "swim",
+            "at",
+            "nine",
+            "o'clock",
+            "before",
+            "the",
+            "sun",
+            "gets",
+            "too",
+            "strong"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u09-l13-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Nga dialogu «Planifikimi i një dite me diell në plazh»: Sa gradë është temperatura në Sarandë?",
+      "options": [
+        "Njëzet e tetë gradë",
+        "Tridhjetë e dy gradë",
+        "Tridhjetë e gjashtë gradë",
+        "Njëzet e katër gradë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fiona thotë: \"It is thirty-two degrees!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l13-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Orgesit për ajrin pranë detit dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Wow, does it feel muggy near the sea, or is a cool wind blowing?",
+      "options": [
+        "Wow, does it feel muggy near the sea, or is a cool wind blowing?",
+        "Wow, does it feel chilly near the lake, or is a warm wind blowing?",
+        "Wow, does it feel foggy near the hills, or is a heavy rain falling?",
+        "Wow, does it feel freezing near the park, or is a light snow falling?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Orgesi pyet: \"Wow, does it feel muggy near the sea, or is a cool wind blowing?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l13-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën nga përgjigjja e Fionës për flladin nga deti:",
+      "sentenceWithBlank": "A nice ___ is blowing from the water, so it feels wonderful.",
+      "accepted": [
+        "breeze"
+      ],
+      "options": [
+        "storm",
+        "frost",
+        "breeze",
+        "cloud"
+      ],
+      "explanationSq": "Fiona thotë: \"A nice breeze is blowing from the water.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l13-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë po bëjnë Fiona dhe miqtë e saj pikërisht tani gjatë telefonatës?",
+      "options": [
+        "Po pinë kafe të nxehtë në qendër",
+        "Po ecin nëpër parkun e qytetit",
+        "Po paketojnë çantat e plazhit",
+        "Po blejnë bileta për autobusin"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fiona thotë: \"We are packing our beach bags now.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l13-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso gjënë e rëndësishme që Orgesi i kujton Fionës të fusë në çantë:",
+      "sentenceWithBlank": "Remember to put ___ and cold water in your bag!",
+      "accepted": [
+        "sunscreen"
+      ],
+      "options": [
+        "raincoat",
+        "scarf",
+        "gloves",
+        "sunscreen"
+      ],
+      "explanationSq": "Orgesi i kujton: \"Remember to put sunscreen and cold water in your bag!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l13-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Pse notojnë zakonisht Fiona dhe miqtë e saj në orën nëntë në mëngjes?",
+      "options": [
+        "Sepse deti mbyll plazhin pasdite",
+        "Para se dielli të bëhet shumë i fortë",
+        "Sepse pasdite bie gjithmonë borë",
+        "Para se të fillojë puna në zyrë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fiona thotë: \"we usually swim at nine o'clock before the sun gets too strong.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l13-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Orgesit për mbrëmjen buzë detit dhe zgjidh kuptimin:",
+      "audioTextEn": "Are you staying until sunset? Summer evenings by the coast are my favorite.",
+      "options": [
+        "A po niseni para drekës? Mëngjeset e pranverës në mal janë të preferuarat e mia.",
+        "A po ktheheni në orën pesë? Ditët e vjeshtës me shi janë të preferuarat e mia.",
+        "A po qëndroni deri në perëndim të diellit? Mbrëmjet e verës buzë detit janë të preferuarat e mia.",
+        "A po notoni deri në mesditë? Netët e dimrit me borë janë të preferuarat e mia."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Until sunset' = deri në perëndim të diellit; 'by the coast' = buzë detit / bregdetit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l13-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu: \"Ne po paketojmë çantat tona të plazhit tani.\"",
+      "tokens": [
+        "We",
+        "are",
+        "packing",
+        "our",
+        "beach",
+        "bags",
+        "now",
+        "is",
+        "pack",
+        "their"
+      ],
+      "acceptedEn": [
+        "We are packing our beach bags now.",
+        "We are packing our beach bags now"
+      ],
+      "explanationSq": "Fiona përdor Present Continuous: \"We are packing our beach bags now.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l13-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga pyetja e Orgesit: \"A notoni gjithmonë në mëngjes?\"",
+      "tokens": [
+        "morning",
+        "swim",
+        "always",
+        "Do",
+        "the",
+        "you",
+        "in"
+      ],
+      "acceptedEn": [
+        "Do you always swim in the morning?",
+        "Do you always swim in the morning"
+      ],
+      "explanationSq": "Pyetje zakoni me Present Simple: \"Do you always swim in the morning?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u09-l13-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Kur e fton Fiona Orgesin të bashkohet me ta në plazh?",
+      "options": [
+        "Pas punës, nëse mundet",
+        "Herët në mëngjes para orës tetë",
+        "Vetëm fundjavën e ardhshme",
+        "Në dimër pas borës së parë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fiona thotë në fund: \"Join us after work if you can. See you later!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u09-l13-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pyetjen e Orgesit: \"A është nxehtë në Sarandë sot?\"",
+      "acceptedEn": [
+        "Is it hot in Saranda today?",
+        "Is it hot in Saranda today",
+        "Is it hot in Sarandë today?",
+        "Is it hot in Sarandë today"
+      ],
+      "hintSq": "Përdor 'Is it hot...?'",
+      "explanationSq": "Orgesi pyet: \"Is it hot in Saranda today?\"",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u09-l13-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet nga dialogu i plazhit me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u09-l13-p1",
+          "en": "bright sunshine",
+          "sq": "diell i ndritshëm"
+        },
+        {
+          "id": "a1-u09-l13-p2",
+          "en": "thirty-two degrees",
+          "sq": "tridhjetë e dy gradë"
+        },
+        {
+          "id": "a1-u09-l13-p3",
+          "en": "beach bags",
+          "sq": "çanta plazhi"
+        },
+        {
+          "id": "a1-u09-l13-p4",
+          "en": "until sunset",
+          "sq": "deri në perëndim të diellit"
+        }
+      ],
+      "explanationSq": "Këto shprehje janë marrë drejtpërdrejt nga dialogu i Orgesit dhe Fionës.",
+      "errorTags": []
+    }
+  ]
+}

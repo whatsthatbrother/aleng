@@ -1,0 +1,209 @@
+{
+  "id": "a1-u08-l06-dialog-practice",
+  "unitId": "a1-u08-shopping",
+  "order": 7,
+  "day": 2,
+  "section": 2,
+  "type": "listening",
+  "titleSq": "Praktikë dialogu: Te arka e dyqanit",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u08-checkout-line",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu: At the Clothing Store Checkout",
+      "en": "Your total is thirty-nine euros. • Can I pay by card? • Just tap your card here.",
+      "noteSq": "Lindita paguan për një bluzë me kapuç dhe një rrip te arka e dyqanit. Dëgjo shprehjet reale për pagesën me kartë dhe qesen."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe nga dialogu te arka",
+      "items": [
+        {
+          "en": "Good afternoon! Did you find everything you needed today?",
+          "sq": "Mirëdita! A gjetët gjithçka që ju duhej sot?",
+          "tokens": ["Good", "afternoon", "Did", "you", "find", "everything", "you", "needed", "today"]
+        },
+        {
+          "en": "I have this warm green hoodie and a brown leather belt.",
+          "sq": "Kam këtë bluzë të ngrohtë jeshile me kapuç dhe një rrip lëkure kafe.",
+          "tokens": ["I", "have", "this", "warm", "green", "hoodie", "and", "a", "brown", "leather", "belt"]
+        },
+        {
+          "en": "Your total is thirty-nine euros.",
+          "sq": "Totali juaj është tridhjetë e nëntë euro.",
+          "tokens": ["Your", "total", "is", "thirty-nine", "euros"]
+        },
+        {
+          "en": "Wait a second, let me open my purse. Can I pay by card?",
+          "sq": "Prisni një sekondë, të hap çantën e dorës. A mund të paguaj me kartë?",
+          "tokens": ["Wait", "a", "second", "let", "me", "open", "my", "purse", "Can", "I", "pay", "by", "card"]
+        },
+        {
+          "en": "Just tap your card here. Would you like a paper bag?",
+          "sq": "Thjesht afroni kartën këtu. A dëshironi një qese letre?",
+          "tokens": ["Just", "tap", "your", "card", "here", "Would", "you", "like", "a", "paper", "bag"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l06-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Te arka e dyqanit të rrobave», cilat dy artikuj po blen Lindita?",
+      "options": [
+        "Një këmishë pambuku të bardhë, një palë doreza dhe një shall dimri",
+        "Një bluzë të ngrohtë jeshile me kapuç dhe një rrip lëkure kafe",
+        "Një pallto të gjatë dimri dhe një palë sandale vere",
+        "Një çantë shpine të zezë me kopsa argjendi"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Lindita i thotë arkëtarit: \"I have this warm green hoodie and a brown leather belt.\""
+    },
+    {
+      "id": "a1-u08-l06-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e arkëtarit te «Te arka e dyqanit të rrobave» dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Good afternoon! Did you find everything you needed today?",
+      "options": [
+        "Mirëdita! A keni kartë anëtarësimi me vete sot?",
+        "Mirëdita! A dëshironi ta provoni këtë rrip lëkure?",
+        "Mirëdita! A gjetët gjithçka që ju duhej sot?",
+        "Mirëdita! A po kërkoni një qese letre falas?"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "\"Did you find everything you needed today?\" është përshëndetja standarde te arka."
+    },
+    {
+      "id": "a1-u08-l06-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e arkëtarit për varësen plastike:",
+      "sentenceWithBlank": "Great choices! Let me remove the plastic ___ for you.",
+      "accepted": ["hanger"],
+      "options": ["hanger", "zipper", "pocket", "purse"],
+      "errorTags": [],
+      "explanationSq": "Arkëtari heq varësen plastike: \"Let me remove the plastic hanger for you.\""
+    },
+    {
+      "id": "a1-u08-l06-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë veçorish ka bluza me kapuç sipas arkëtarit në dialog?",
+      "options": [
+        "Dy xhepa të thellë dhe një zinxhir të fortë",
+        "Katër kopsa plastike dhe një kapuç të hollë",
+        "Një etiketë të kuqe dhe mëngë shumë të gjera",
+        "Vetëm një xhep të vogël anësor pa zinxhir"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Arkëtari shpjegon: \"Yes, it has two deep pockets and a strong zipper.\""
+    },
+    {
+      "id": "a1-u08-l06-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo shumën totale nga dialogu «Te arka e dyqanit të rrobave» dhe zgjidh fjalinë e saktë:",
+      "audioTextEn": "Your total is thirty-nine euros.",
+      "options": [
+        "Your total is twenty-nine euros.",
+        "Your total is forty-nine euros.",
+        "Your total is thirty-five euros.",
+        "Your total is thirty-nine euros."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Totali i blerjes së Linditës është 39 euro: \"Your total is thirty-nine euros.\""
+    },
+    {
+      "id": "a1-u08-l06-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen e Linditës për xhepin dhe zinxhirin e bluzës me kapuç:",
+      "tokens": ["Does", "this", "hoodie", "have", "a", "front", "pocket", "and", "a", "metal", "zipper", "is", "are", "the"],
+      "acceptedEn": [
+        "Does this hoodie have a front pocket and a metal zipper?",
+        "Does this hoodie have a front pocket and a metal zipper"
+      ],
+      "errorTags": ["ALB_DO_SUPPORT"],
+      "explanationSq": "Lindita pyet: \"Does this hoodie have a front pocket and a metal zipper?\""
+    },
+    {
+      "id": "a1-u08-l06-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që përdor Lindita para se të paguajë me kartë:",
+      "sentenceWithBlank": "Wait a second, let me open my ___. Can I pay by card?",
+      "accepted": ["purse"],
+      "options": ["belt", "purse", "hanger", "hoodie"],
+      "errorTags": [],
+      "explanationSq": "Lindita hap çantën e dorës (purse): \"let me open my purse\"."
+    },
+    {
+      "id": "a1-u08-l06-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë i thotë arkëtari Linditës kur ajo pyet nëse mund të paguajë me kartë?",
+      "options": [
+        "Sorry, we accept cash only at this checkout.",
+        "Please sign your name on the price tag first.",
+        "Of course! Just tap your card here.",
+        "Wait outside while I check the fitting room."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Arkëtari përgjigjet: \"Of course! Just tap your card here.\""
+    },
+    {
+      "id": "a1-u08-l06-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për pyetjen e arkëtarit për qesen e letrës:",
+      "tokens": ["a", "Would", "like", "bag", "you", "paper"],
+      "acceptedEn": [
+        "Would you like a paper bag?",
+        "Would you like a paper bag"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "Pyetja e sjellshme në dyqan është: \"Would you like a paper bag?\""
+    },
+    {
+      "id": "a1-u08-l06-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e fundit të Linditës dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Yes, please! Here is my receipt inside my purse. Thanks a lot!",
+      "options": [
+        "Po, ju lutem! Ja kuponi brenda çantës sime. Faleminderit shumë!",
+        "Jo, faleminderit! Do ta mbaj varësen plastike dhe qesen me vete sot.",
+        "Po, ju lutem! Ku është kabina e provës për këtë bluzë?",
+        "Jo, faleminderit! Çmimi i rripit është tepër i lartë."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Lindita falënderon dhe e fut kuponin (receipt) brenda çantës (purse)."
+    },
+    {
+      "id": "a1-u08-l06-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht frazën e Linditës: \"A mund të paguaj me kartë?\"",
+      "acceptedEn": [
+        "Can I pay by card?",
+        "Can I pay by card"
+      ],
+      "hintSq": "Përdor 'Can I pay by...?'",
+      "errorTags": [],
+      "explanationSq": "\"Can I pay by card?\" është pyetja e natyrshme te arka."
+    },
+    {
+      "id": "a1-u08-l06-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët nga dialogu «Te arka e dyqanit të rrobave» me kuptimin e tyre:",
+      "pairs": [
+        {"id": "p1", "en": "warm green hoodie", "sq": "bluzë e ngrohtë jeshile me kapuç"},
+        {"id": "p2", "en": "brown leather belt", "sq": "rrip lëkure kafe"},
+        {"id": "p3", "en": "plastic hanger", "sq": "varëse plastike"},
+        {"id": "p4", "en": "deep pockets", "sq": "xhepa të thellë"}
+      ],
+      "errorTags": [],
+      "explanationSq": "Vër re që në të katërta shprehjet mbiemri vendoset para emrit."
+    }
+  ]
+}

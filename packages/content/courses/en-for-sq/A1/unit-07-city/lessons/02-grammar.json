@@ -2,9 +2,11 @@
   "id": "a1-u07-l02-grammar",
   "unitId": "a1-u07-city",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "Pyetjet me do/does dhe mohimi i dyfishtë",
-  "estMinutes": 5,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
@@ -79,6 +81,47 @@
             "thank",
             "you"
           ]
+        },
+        {
+          "en": "Does this bus stop near the hospital?",
+          "sq": "A ndalon ky autobus pranë spitalit?",
+          "tokens": [
+            "Does",
+            "this",
+            "bus",
+            "stop",
+            "near",
+            "the",
+            "hospital"
+          ]
+        },
+        {
+          "en": "She doesn't live far from the central square.",
+          "sq": "Ajo nuk jeton larg nga sheshi qendror.",
+          "tokens": [
+            "She",
+            "doesn't",
+            "live",
+            "far",
+            "from",
+            "the",
+            "central",
+            "square"
+          ]
+        },
+        {
+          "en": "We don't see any pharmacy on this street.",
+          "sq": "Ne nuk shohim asnjë farmaci në këtë rrugë.",
+          "tokens": [
+            "We",
+            "don't",
+            "see",
+            "any",
+            "pharmacy",
+            "on",
+            "this",
+            "street"
+          ]
         }
       ]
     },
@@ -88,6 +131,32 @@
       "wrong": "You live near the bank? / I don't know nothing.",
       "right": "Do you live near the bank? / I don't know anything.",
       "whySq": "Në pyetjet e Present Simple vendos 'Do/Does' në krye, dhe pas 'don't/doesn't' zëvendëso 'nothing' me 'anything'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila pyetje me 'does' është gramatikisht e saktë?",
+      "options": [
+        "Does the train stops at this station?",
+        "Does the train stop at this station?",
+        "Do the train stop at this station?",
+        "The train stop at this station?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'Does', folja kryesore ('stop') rri gjithmonë në formën bazë pa '-s'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si thuhet saktë 'Nuk di asgjë për këtë lagje' pa mohim të dyfishtë?",
+      "options": [
+        "I don't know nothing about this area.",
+        "I doesn't know anything about this area.",
+        "I don't know anything about this area.",
+        "I no know anything about this area."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Anglishtja lejon vetëm një mohim në fjali: 'don't' + 'anything'."
     }
   ],
   "grammarTopic": {

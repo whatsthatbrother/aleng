@@ -1,0 +1,205 @@
+{
+  "id": "a1-u08-l07-pron",
+  "unitId": "a1-u08-shopping",
+  "order": 8,
+  "day": 2,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Dallimi /ʃ/ (sh) kundrejt /tʃ/ (ch)",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dallimi mes 'sh' (/ʃ/) dhe 'ch' (/tʃ/)",
+      "en": "sh = /ʃ/ (shop, shoe, cash, shirt, cashier)  •  ch = /tʃ/ (chop, chew, catch, cheap, checkout)",
+      "noteSq": "Tingulli /ʃ/ (si 'sh' në shqip) është i vazhdueshëm dhe i butë. Tingulli /tʃ/ (si 'ç' në shqip) nis me një ndalesë të shkurtër e të fortë. Mos i ngatërro te 'shop/chop' ose 'cash/catch'!"
+    },
+    {
+      "kind": "table",
+      "titleSq": "Çifte minimale dhe fjalë kyçe të dyqanit",
+      "headers": ["Tingulli /ʃ/ (sh)", "IPA", "Tingulli /tʃ/ (ch)", "IPA"],
+      "rows": [
+        ["shop (dyqan)", "/ʃɑːp/", "chop (pres imët)", "/tʃɑːp/"],
+        ["shoe (këpucë)", "/ʃuː/", "chew (përtyp)", "/tʃuː/"],
+        ["cash (para në dorë)", "/kæʃ/", "catch (kap)", "/kætʃ/"],
+        ["shirt (këmishë)", "/ʃɜːrt/", "cheap (i lirë)", "/tʃiːp/"],
+        ["cashier (arkëtar)", "/kæˈʃɪr/", "checkout (arkë)", "/ˈtʃɛkaʊt/"]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali për ushtrim me /ʃ/ dhe /tʃ/",
+      "items": [
+        {
+          "en": "She buys cheap shoes at the corner shop.",
+          "sq": "Ajo blen këpucë të lira në dyqanin e qoshes.",
+          "tokens": ["She", "buys", "cheap", "shoes", "at", "the", "corner", "shop"]
+        },
+        {
+          "en": "Pay the cashier in cash at the checkout.",
+          "sq": "Paguaj arkëtarin me para në dorë te arka.",
+          "tokens": ["Pay", "the", "cashier", "in", "cash", "at", "the", "checkout"]
+        },
+        {
+          "en": "This cotton shirt is very cheap today.",
+          "sq": "Kjo këmishë pambuku është shumë e lirë sot.",
+          "tokens": ["This", "cotton", "shirt", "is", "very", "cheap", "today"]
+        },
+        {
+          "en": "Choose a nice shoe and check the price tag.",
+          "sq": "Zgjidh një këpucë të bukur dhe kontrollo etiketën e çmimit.",
+          "tokens": ["Choose", "a", "nice", "shoe", "and", "check", "the", "price", "tag"]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes shkrimin dhe tingullin",
+      "wrong": "cashier me /tʃ/ ose checkout me /ʃ/",
+      "right": "cashier /kæˈʃɪr/ (sh) • checkout /ˈtʃɛkaʊt/ (ç)",
+      "whySq": "Te 'cashier' kemi tingullin /ʃ/ ('keshir'), ndërsa te 'checkout' kemi /tʃ/ ('çekaut')."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l07-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes: a po dëgjon /ʃ/ (shop) apo /tʃ/ (chop)?",
+      "audioTextEn": "shop",
+      "options": ["chop", "shop", "shoe", "cheap"],
+      "correctIndex": 1,
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "Fjala është \"shop\" (/ʃɑːp/ = dyqan), me tingullin e vazhdueshëm /ʃ/."
+    },
+    {
+      "id": "a1-u08-l07-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën nga çifti shoe / chew dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "chew",
+      "options": ["shoe", "shirt", "chew", "cash"],
+      "correctIndex": 2,
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "\"chew\" (/tʃuː/ = përtyp) nis me tingullin e fortë /tʃ/."
+    },
+    {
+      "id": "a1-u08-l07-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë e dyqanit fillon me tingullin /tʃ/ (si 'ç' në shqip)?",
+      "options": ["cheap", "shirt", "shoes", "shop"],
+      "correctIndex": 0,
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "\"cheap\" (/tʃiːp/) fillon me /tʃ/, ndërsa shirt, shoes dhe shop fillojnë me /ʃ/."
+    },
+    {
+      "id": "a1-u08-l07-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo çiftin cash / catch dhe zgjidh fjalën që dëgjon:",
+      "audioTextEn": "cash",
+      "options": ["catch", "cheap", "chop", "cash"],
+      "correctIndex": 3,
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "\"cash\" (/kæʃ/ = para në dorë) mbaron me /ʃ/, jo me /tʃ/ si \"catch\"."
+    },
+    {
+      "id": "a1-u08-l07-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Si shqiptohet saktë çifti 'checkout' dhe 'cashier'?",
+      "options": [
+        "checkout me /ʃ/, cashier me /tʃ/",
+        "checkout me /tʃ/, cashier me /ʃ/",
+        "Të dyja shqiptohen me /ʃ/",
+        "Të dyja shqiptohen me /s/"
+      ],
+      "correctIndex": 1,
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "checkout = /ˈtʃɛkaʊt/ (me /tʃ/), ndërsa cashier = /kæˈʃɪr/ (me /ʃ/)."
+    },
+    {
+      "id": "a1-u08-l07-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me tingullin /tʃ/ ('i lirë'):",
+      "sentenceWithBlank": "This white shirt is very ___ today.",
+      "accepted": ["cheap"],
+      "options": ["cheap", "shop", "shoe", "cash"],
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "\"cheap\" (/tʃiːp/) do të thotë 'i lirë'."
+    },
+    {
+      "id": "a1-u08-l07-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e shkurtër dhe zgjidh atë që dëgjon:",
+      "audioTextEn": "She buys cheap shoes at the corner shop.",
+      "options": [
+        "She buys cheap shoes at the corner shop.",
+        "He chops fresh cheese at the corner shop.",
+        "She pays the cashier at the checkout desk.",
+        "He chooses a blue shirt at the market."
+      ],
+      "correctIndex": 0,
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "Fjalia kombinon /ʃ/ (she, shoes, shop) me /tʃ/ (cheap)."
+    },
+    {
+      "id": "a1-u08-l07-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cili grup përmban VETËM fjalë me tingullin /ʃ/ (sh)?",
+      "options": [
+        "cheap, checkout, choose",
+        "shop, chop, catch",
+        "shirt, shoe, cashier",
+        "cash, catch, chew"
+      ],
+      "correctIndex": 2,
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "Të tria fjalët 'shirt', 'shoe' dhe 'cashier' kanë tingullin /ʃ/."
+    },
+    {
+      "id": "a1-u08-l07-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë me /ʃ/ dhe /tʃ/: \"Paguaj arkëtarin me para në dorë te arka.\"",
+      "tokens": ["Pay", "the", "cashier", "in", "cash", "at", "the", "checkout", "chop", "chew", "is"],
+      "acceptedEn": [
+        "Pay the cashier in cash at the checkout.",
+        "Pay the cashier in cash at the checkout"
+      ],
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "\"Pay the cashier in cash at the checkout.\" ushtron /ʃ/ (cashier, cash) dhe /tʃ/ (checkout)."
+    },
+    {
+      "id": "a1-u08-l07-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me tingullin /ʃ/ ('arkëtar'):",
+      "sentenceWithBlank": "Give your card to the ___ at the counter.",
+      "accepted": ["cashier"],
+      "options": ["checkout", "catch", "cashier", "cheap"],
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "\"cashier\" (/kæˈʃɪr/) është personi që punon te arka."
+    },
+    {
+      "id": "a1-u08-l07-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e shqiptimit: \"Kjo këmishë pambuku është shumë e lirë sot.\"",
+      "tokens": ["cheap", "shirt", "is", "cotton", "today", "This", "very"],
+      "acceptedEn": [
+        "This cotton shirt is very cheap today.",
+        "This cotton shirt is very cheap today"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "Rendi i saktë: \"This cotton shirt is very cheap today.\""
+    },
+    {
+      "id": "a1-u08-l07-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilën fjalë të çiftit minimal me kuptimin e saj në shqip:",
+      "pairs": [
+        {"id": "p1", "en": "shop (/ʃɑːp/)", "sq": "dyqan"},
+        {"id": "p2", "en": "chop (/tʃɑːp/)", "sq": "pres imët"},
+        {"id": "p3", "en": "cash (/kæʃ/)", "sq": "para në dorë"},
+        {"id": "p4", "en": "catch (/kætʃ/)", "sq": "kap"}
+      ],
+      "errorTags": [],
+      "explanationSq": "Një ndryshim i vogël mes /ʃ/ dhe /tʃ/ ndryshon plotësisht kuptimin e fjalës!"
+    }
+  ]
+}

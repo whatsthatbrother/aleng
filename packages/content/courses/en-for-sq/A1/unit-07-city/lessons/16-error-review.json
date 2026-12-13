@@ -1,0 +1,273 @@
+{
+  "id": "a1-u07-l16-error-review",
+  "unitId": "a1-u07-city",
+  "order": 20,
+  "day": 7,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Përsëritje e gabimeve tipike: Qyteti dhe drejtimet",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "4 gabimet më të shpeshta të shqipfolësve në Njësinë 7",
+      "en": "1) No double negation  •  2) Do/Does support  •  3) Direction prepositions  •  4) Object pronouns (him/her/them)",
+      "noteSq": "Shumë gabime vijnë nga përkthimi fjalë për fjalë nga shqipja. Ky mësim të stërvit t'i kapësh dhe t'i korrigjosh menjëherë."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Tabela e korrigjimit të shpejtë",
+      "headers": [
+        "Gabimi tipik",
+        "Forma e saktë",
+        "Arsyeja"
+      ],
+      "rows": [
+        [
+          "I don't see nobody here.",
+          "I don't see anybody here.",
+          "Vetëm NJË mohim në fjali (don't + any-)"
+        ],
+        [
+          "You know where is the metro?",
+          "Do you know where the metro is?",
+          "Pyetja në Present Simple kërkon 'Do / Does'"
+        ],
+        [
+          "Turn to left; opposite of bank.",
+          "Turn left; opposite the bank.",
+          "Pa 'to' pas 'turn' dhe pa 'of' pas 'opposite'"
+        ],
+        [
+          "Can you me help? Ask he!",
+          "Can you help me? Ask him!",
+          "Përemri kundrinor vjen PAS foljes (me/him/her/them)"
+        ]
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes 'Does' + folja bazë",
+      "wrong": "Does the green tram stops near the statue?",
+      "right": "Does the green tram stop near the statue?",
+      "whySq": "Kur 'Does' merr '-es', folja kryesore ('stop') kthehet në formën bazë pa '-s'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej fjalinë e SAKTË pa mohim të dyfishtë:",
+      "options": [
+        "He doesn't have no map in his backpack.",
+        "He doesn't have any map in his backpack.",
+        "He don't have nothing in his backpack.",
+        "He doesn't never use the city map."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'doesn't' përdoret 'any', kurrë 'no', 'nothing' ose 'never'.",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Një mik thotë gabim: \"Does the blue line goes to the square?\" Si e korrigjon?",
+      "options": [
+        "Does the blue line go to the square?",
+        "Do the blue line goes to the square?",
+        "Is the blue line goes to the square?",
+        "The blue line goes to the square?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pas 'Does', folja 'go' rri në formën bazë pa '-es'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l16-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo gabimin e mohimit të dyfishtë (\"Nuk ka askënd në stacion\"):",
+      "sentenceWithBlank": "It is late, and I don't see ___ at the taxi stand.",
+      "accepted": [
+        "anybody",
+        "anyone"
+      ],
+      "options": [
+        "nobody",
+        "nothing",
+        "anybody",
+        "no one"
+      ],
+      "explanationSq": "Pas 'don't' përdoret 'anybody' ose 'anyone' (jo 'nobody').",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka parafjalën e drejtimit plotësisht të saktë?",
+      "options": [
+        "Turn to right at the police station.",
+        "The bookstore is opposite of the statue.",
+        "Walk straightly along the stone bridge.",
+        "Turn right at the police station."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Thuhet 'Turn right' (pa 'to'), 'opposite the statue' (pa 'of') dhe 'walk straight' (jo 'straightly').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l16-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo përemrin kundrinor (\"Pyete atë — shoferin e tramvajit\"):",
+      "sentenceWithBlank": "If you are unsure about the ticket, ask ___ before boarding.",
+      "accepted": [
+        "him"
+      ],
+      "options": [
+        "he",
+        "his",
+        "him",
+        "himself"
+      ],
+      "explanationSq": "Pas foljes 'ask' përdoret përemri kundrinor 'him'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l16-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje zbaton saktë rregullin e 'do-support'?",
+      "options": [
+        "You live near the fire station?",
+        "Do you live near the fire station?",
+        "Are you live near the fire station?",
+        "Does you live near the fire station?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me kryefjalën 'you' dhe foljen 'live' përdoret 'Do you live...?'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l16-ex07",
+      "kind": "word_bank",
+      "promptSq": "Korrigjo fjalinë e gabuar 'She no knows where is the bank' -> \"Ajo nuk di ku është banka.\"",
+      "tokens": [
+        "She",
+        "doesn't",
+        "know",
+        "where",
+        "the",
+        "bank",
+        "is",
+        "knows",
+        "no",
+        "don't"
+      ],
+      "acceptedEn": [
+        "She doesn't know where the bank is.",
+        "She doesn't know where the bank is"
+      ],
+      "explanationSq": "Mohimi me 'she' është 'doesn't know' (pa '-s'), dhe në pyetjen e zhdrejtë 'the bank is'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l16-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh fjalinë që NUK ka gabim me përemrat kundrinorë:",
+      "audioTextEn": "Hannah helps him find the metro and walks with him to the corner.",
+      "options": [
+        "Hannah helps him find the metro and walks with him to the corner.",
+        "Hannah him helps find the metro and walks with he to the corner.",
+        "Hannah helps he find the metro and walks with his to the corner.",
+        "Hannah helps they find the metro and walks with she to the corner."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pas 'helps' dhe pas parafjalës 'with' përdoret 'him'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l16-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo përemrin kundrinor për 'my parents' (ata):",
+      "sentenceWithBlank": "My parents are at the central square, so I am walking to meet ___.",
+      "accepted": [
+        "them"
+      ],
+      "options": [
+        "they",
+        "their",
+        "them",
+        "us"
+      ],
+      "explanationSq": "Pas foljes 'meet' për 'my parents' (shumës) përdoret 'them'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l16-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Si thuhet saktë 'Hyrja është në cep, përballë parkut'?",
+      "options": [
+        "The entrance is in the corner, opposite of the park.",
+        "The entrance is at the corner, opposite to the park.",
+        "The entrance is on the corner, opposite the park.",
+        "The entrance is on corner, across to the park."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Përdorim 'on the corner' dhe 'opposite the park' (pa 'of' ose 'to').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l16-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit saktë fjalinë (kujdes rendin e përemrit 'her'): \"Ne e shohim atë pranë stolit.\"",
+      "tokens": [
+        "bench",
+        "see",
+        "near",
+        "We",
+        "the",
+        "her"
+      ],
+      "acceptedEn": [
+        "We see her near the bench.",
+        "We see her near the bench"
+      ],
+      "explanationSq": "Përemri kundrinor 'her' shkon pas foljes 'see': \"We see her near the bench.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l16-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pa mohim të dyfishtë: \"Ai nuk blen asgjë në librari.\"",
+      "acceptedEn": [
+        "He doesn't buy anything at the bookstore.",
+        "He doesn't buy anything at the bookstore",
+        "He does not buy anything at the bookstore.",
+        "He does not buy anything at the bookstore",
+        "He doesn't buy anything at the bookshop.",
+        "He doesn't buy anything at the bookshop"
+      ],
+      "hintSq": "Përdor 'doesn't buy anything'.",
+      "explanationSq": "Forma e saktë: \"He doesn't buy anything at the bookstore.\"",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_DO_SUPPORT"
+      ]
+    }
+  ]
+}

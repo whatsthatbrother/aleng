@@ -1,0 +1,171 @@
+{
+  "id": "a1-u08-l08-review-1",
+  "unitId": "a1-u08-shopping",
+  "order": 10,
+  "day": 3,
+  "section": 2,
+  "type": "review",
+  "titleSq": "Përsëritje 1: Rrobat, çmimet dhe dialogu në dyqan",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përmbledhje e Seksioneve 1–2",
+      "en": "How much is/are...? • How many + plural? • Adj + Noun • Can I try this on? • /ʃ/ vs /tʃ/",
+      "noteSq": "Para se të kalojmë te fjalori i ri dhe krahasorja, rifresko pyetjet për çmimin, rendin e mbiemrave, frazat e dyqanit dhe tingujt /ʃ/ kundrejt /tʃ/."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l08-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Je në një dyqan rrobash dhe do të pyesësh për çmimin e dy xhaketave. Cila pyetje është e saktë?",
+      "options": [
+        "How many are these winter coats?",
+        "How much is these winter coats?",
+        "How much are these winter coats?",
+        "How many cost these winter coats?"
+      ],
+      "correctIndex": 2,
+      "errorTags": ["ALB_UNCOUNTABLE"],
+      "explanationSq": "Për çmimet përdorim 'How much', dhe për shumës ('coats') përdorim 'are'."
+    },
+    {
+      "id": "a1-u08-l08-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen për sasinë e bluzave të numërueshme:",
+      "sentenceWithBlank": "___ cotton t-shirts are in your shopping basket?",
+      "accepted": ["How many", "how many"],
+      "options": ["How many", "How much", "What size", "Where are"],
+      "errorTags": [],
+      "explanationSq": "'T-shirts' numërohen në shumës, prandaj pyesim me 'How many'."
+    },
+    {
+      "id": "a1-u08-l08-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"A mund t'i provoj këto xhinse të errëta?\"",
+      "tokens": ["Can", "I", "try", "on", "these", "dark", "jeans", "is", "this", "to"],
+      "acceptedEn": [
+        "Can I try on these dark jeans?",
+        "Can I try on these dark jeans"
+      ],
+      "errorTags": ["ALB_ADJ_POSITION"],
+      "explanationSq": "'dark' vjen para 'jeans', dhe 'try on' do të thotë 'provoj veshje'."
+    },
+    {
+      "id": "a1-u08-l08-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e klientit në dyqan dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "I would like to exchange this sweater for a medium size.",
+      "options": [
+        "Do të doja ta ndërroja këtë pulovër me masën M.",
+        "Do të doja ta ktheja këtë kupon te kabina e provës.",
+        "Ky dyqan rrobash ka njëzet për qind zbritje sot.",
+        "Këto këpucë të reja janë tepër të shtrenjta për mua."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'exchange' = ndërroj (p.sh. një masë me një tjetër)."
+    },
+    {
+      "id": "a1-u08-l08-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje ka rendin e saktë të mbiemrit në anglisht?",
+      "options": [
+        "a wool warm sweater",
+        "a sweater wool warm",
+        "two sweaters warms",
+        "a warm wool sweater"
+      ],
+      "correctIndex": 3,
+      "errorTags": ["ALB_ADJ_POSITION"],
+      "explanationSq": "Mbiemri i cilësisë ('warm') dhe materiali ('wool') vijnë para emrit ('sweater')."
+    },
+    {
+      "id": "a1-u08-l08-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën për kuponin që duhet mbajtur për kthime:",
+      "sentenceWithBlank": "Please keep your ___ if you want to return the dress.",
+      "accepted": ["receipt"],
+      "options": ["receipt", "barcode", "wallet", "market"],
+      "errorTags": [],
+      "explanationSq": "\"receipt\" = kupon / faturë pagese."
+    },
+    {
+      "id": "a1-u08-l08-ex07",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ku është kabina e provës, ju lutem?\"",
+      "acceptedEn": [
+        "Where is the fitting room, please?",
+        "Where is the fitting room please",
+        "Where is the fitting room?"
+      ],
+      "hintSq": "Përdor 'fitting room'.",
+      "errorTags": [],
+      "explanationSq": "Në dyqan pyesim: \"Where is the fitting room, please?\""
+    },
+    {
+      "id": "a1-u08-l08-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh fjalën me tingullin e saktë (/ʃ/ ose /tʃ/):",
+      "audioTextEn": "checkout",
+      "options": ["cashier", "checkout", "shirt", "shoes"],
+      "correctIndex": 1,
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "Fjala e dëgjuar është \"checkout\" (/ˈtʃɛkaʊt/), e cila nis me /tʃ/."
+    },
+    {
+      "id": "a1-u08-l08-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë i thua arkëtarit kur vendos ta blesh xhaketën që sapo provove?",
+      "options": [
+        "I'm just looking, thank you.",
+        "I'll take it! Can I pay by card?",
+        "The pharmacy is open until nine.",
+        "How many costs this black jacket?"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "\"I'll take it!\" përdoret kur vendos ta blesh artikullin."
+    },
+    {
+      "id": "a1-u08-l08-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ka njëzet për qind zbritje për palltot e dimrit.\"",
+      "tokens": ["coats", "twenty", "is", "percent", "discount", "winter", "There", "on", "a"],
+      "acceptedEn": [
+        "There is a twenty percent discount on winter coats.",
+        "There is a twenty percent discount on winter coats"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "\"There is a twenty percent discount on winter coats.\""
+    },
+    {
+      "id": "a1-u08-l08-ex11",
+      "kind": "translate_en_sq",
+      "promptEn": "This winter scarf was a real bargain!",
+      "acceptedSq": [
+        "Ky shall dimri ishte blerje me leverdi!",
+        "Ky shall dimri ishte blerje me leverdi",
+        "Ky shall dimri ishte një blerje me leverdi"
+      ],
+      "hintSq": "'bargain' = blerje me leverdi.",
+      "errorTags": [],
+      "explanationSq": "\"a real bargain\" = një blerje vërtet me leverdi."
+    },
+    {
+      "id": "a1-u08-l08-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh foljet e blerjeve me kuptimin e tyre në shqip:",
+      "pairs": [
+        {"id": "p1", "en": "spend", "sq": "shpenzoj"},
+        {"id": "p2", "en": "save", "sq": "kursej"},
+        {"id": "p3", "en": "return", "sq": "kthej mbrapsht"},
+        {"id": "p4", "en": "exchange", "sq": "ndërroj"}
+      ],
+      "errorTags": [],
+      "explanationSq": "Katër folje thelbësore për menaxhimin e blerjeve në anglisht."
+    }
+  ]
+}

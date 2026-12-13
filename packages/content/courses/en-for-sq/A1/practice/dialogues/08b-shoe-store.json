@@ -1,0 +1,109 @@
+{
+  "id": "a1-dial-u08-shoe-store",
+  "cefr": "A1",
+  "titleEn": "Trying On Sneakers",
+  "titleSq": "Provimi i atleteve në dyqan",
+  "settingSq": "Ermali kërkon një palë atlete të reja dhe krahason çmimet me shitësen.",
+  "estMinutes": 4,
+  "xp": 20,
+  "speakers": [
+    {
+      "id": "a",
+      "name": "Ermal",
+      "roleSq": "Klient"
+    },
+    {
+      "id": "b",
+      "name": "Clerk",
+      "roleSq": "Shitëse"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "a1-dial-u08-shoe-store-t1",
+      "speakerId": "b",
+      "textEn": "Hello! Welcome to City Shoes. Are you looking for sneakers or sandals today?",
+      "translationSq": "Përshëndetje! Mirë se vini te City Shoes. A po kërkoni atlete apo sandale sot?"
+    },
+    {
+      "id": "a1-dial-u08-shoe-store-t2",
+      "speakerId": "a",
+      "textEn": "Hi! I need comfortable white sneakers for walking to work.",
+      "translationSq": "Përshëndetje! Më duhen atlete të bardha të rehatshme për të ecur në punë."
+    },
+    {
+      "id": "a1-dial-u08-shoe-store-t3",
+      "speakerId": "b",
+      "textEn": "These white ones are very light, and the grey ones are slightly cheaper.",
+      "translationSq": "Këto të bardhat janë shumë të lehta, ndërsa ato gritë janë pak më të lira."
+    },
+    {
+      "id": "a1-dial-u08-shoe-store-t4",
+      "speakerId": "a",
+      "textEn": "How much are the white ones? I cannot see the price tag.",
+      "translationSq": "Sa kushtojnë të bardhat? Nuk po e shoh etiketën e çmimit."
+    },
+    {
+      "id": "a1-dial-u08-shoe-store-t5",
+      "speakerId": "b",
+      "textEn": "The white sneakers are fifty-five euros, and the grey ones are forty-eight euros.",
+      "translationSq": "Atletet e bardha janë pesëdhjetë e pesë euro, kurse ato gritë janë dyzet e tetë euro."
+    },
+    {
+      "id": "a1-dial-u08-shoe-store-t6",
+      "speakerId": "a",
+      "textEn": "Can I try on the white ones in size forty-two, please?",
+      "translationSq": "A mund t'i provoj të bardhat në numrin dyzet e dy, ju lutem?"
+    },
+    {
+      "id": "a1-dial-u08-shoe-store-t7",
+      "speakerId": "b",
+      "textEn": "Of course! Here you go. Do they feel better than your old shoes?",
+      "translationSq": "Patjetër! Urdhëroni. A ndihen më mirë sesa këpucët tuaja të vjetra?"
+    },
+    {
+      "id": "a1-dial-u08-shoe-store-t8",
+      "speakerId": "a",
+      "textEn": "Much better! They are softer and wider. I will take them to the checkout!",
+      "translationSq": "Shumë më mirë! Janë më të buta dhe më të gjera. Do t'i çoj te arka!"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "a1-dial-u08-shoe-store-q1",
+      "promptSq": "Sa kushtojnë atletet e bardha?",
+      "options": [
+        "Dyzet e tetë euro",
+        "Pesëdhjetë e pesë euro",
+        "Gjashtëdhjetë euro",
+        "Dyzet e dy euro"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Shitësja thotë: \"The white sneakers are fifty-five euros.\""
+    },
+    {
+      "id": "a1-dial-u08-shoe-store-q2",
+      "promptSq": "Cilin numër provon Ermali?",
+      "options": [
+        "Numrin dyzet",
+        "Numrin dyzet e një",
+        "Numrin dyzet e dy",
+        "Numrin dyzet e tre"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Ermali kërkon \"size forty-two\"."
+    },
+    {
+      "id": "a1-dial-u08-shoe-store-q3",
+      "promptSq": "Cilat atlete janë më të lira?",
+      "options": [
+        "Atletet gri",
+        "Atletet e bardha",
+        "Sandalet e zeza",
+        "Atletet blu"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Atletet gri kushtojnë 48 euro, më pak se 55 euro."
+    }
+  ]
+}

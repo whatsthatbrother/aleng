@@ -1,0 +1,205 @@
+{
+  "id": "a1-u08-l13-dialog-2",
+  "unitId": "a1-u08-shopping",
+  "order": 16,
+  "day": 4,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Dialog 2: Provimi i atleteve në dyqan",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u08-shoe-store",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu te City Shoes: Trying On Sneakers",
+      "en": "These white ones are very light • the grey ones are slightly cheaper • Do they feel better than your old shoes?",
+      "noteSq": "Ermali kërkon atlete të bardha të rehatshme te City Shoes dhe krahason çmimet me shitësen duke përdorur krahasoren dhe 'ones'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe nga dialogu në dyqanin e këpucëve",
+      "items": [
+        {
+          "en": "Hello! Welcome to City Shoes. Are you looking for sneakers or sandals today?",
+          "sq": "Përshëndetje! Mirë se vini te City Shoes. A po kërkoni atlete apo sandale sot?"
+        },
+        {
+          "en": "Hi! I need comfortable white sneakers for walking to work.",
+          "sq": "Përshëndetje! Më duhen atlete të bardha të rehatshme për të ecur në punë."
+        },
+        {
+          "en": "These white ones are very light, and the grey ones are slightly cheaper.",
+          "sq": "Këto të bardhat janë shumë të lehta, ndërsa ato gritë janë pak më të lira."
+        },
+        {
+          "en": "The white sneakers are fifty-five euros, and the grey ones are forty-eight euros.",
+          "sq": "Atletet e bardha janë pesëdhjetë e pesë euro, kurse ato gritë janë dyzet e tetë euro."
+        },
+        {
+          "en": "Much better! They are softer and wider. I will take them to the checkout!",
+          "sq": "Shumë më mirë! Janë më të buta dhe më të gjera. Do t'i çoj te arka!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l13-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Provimi i atleteve në dyqan», për çfarë i duhen Ermalit atletet e bardha?",
+      "options": [
+        "Për të luajtur futboll në fundjavë",
+        "Për të ecur në punë çdo ditë",
+        "Për një udhëtim në plazh në gusht",
+        "Për t'ia bërë dhuratë motrës së tij"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Ermali thotë: \"I need comfortable white sneakers for walking to work.\""
+    },
+    {
+      "id": "a1-u08-l13-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo shitësen te City Shoes dhe zgjidh çfarë e pyet ajo Ermalin:",
+      "audioTextEn": "Hello! Welcome to City Shoes. Are you looking for sneakers or sandals today?",
+      "options": [
+        "A po kërkoni këpucë lëkure apo çizme dimri sot?",
+        "A po kërkoni rrip lëkure apo çantë dore sot?",
+        "A po kërkoni atlete apo sandale sot?",
+        "A po kërkoni këmishë blu apo xhaketë sot?"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Shitësja pyet: \"Are you looking for sneakers or sandals today?\""
+    },
+    {
+      "id": "a1-u08-l13-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që përdor Ermali kur nuk e sheh etiketën e çmimit:",
+      "sentenceWithBlank": "How much are the white ones? I cannot see the ___.",
+      "accepted": ["price tag"],
+      "options": ["price tag", "shopping cart", "fitting room", "paper bag"],
+      "errorTags": [],
+      "explanationSq": "Ermali thotë: \"I cannot see the price tag.\""
+    },
+    {
+      "id": "a1-u08-l13-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Sa kushtojnë atletet e bardha dhe ato gritë te City Shoes?",
+      "options": [
+        "Të bardhat 55 euro, gritë 48 euro",
+        "Të bardhat 48 euro, gritë 55 euro",
+        "Të bardhat 42 euro, gritë 50 euro",
+        "Të dyja kushtojnë 55 euro"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"The white sneakers are fifty-five euros, and the grey ones are forty-eight euros.\""
+    },
+    {
+      "id": "a1-u08-l13-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo krahasimin e shitëses dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "These white ones are very light, and the grey ones are slightly cheaper.",
+      "options": [
+        "These grey ones are very heavy, and the white ones are slightly cheaper.",
+        "These black ones are very warm, and the blue ones are more expensive.",
+        "These white ones are very wide, and the brown ones are on sale today.",
+        "These white ones are very light, and the grey ones are slightly cheaper."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Shitësja krahason peshën dhe çmimin me 'very light' dhe 'slightly cheaper'."
+    },
+    {
+      "id": "a1-u08-l13-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen e Ermalit kur kërkon të provojë numrin 42:",
+      "tokens": ["Can", "I", "try", "on", "the", "white", "ones", "in", "size", "forty-two", "one", "is", "are"],
+      "acceptedEn": [
+        "Can I try on the white ones in size forty-two?",
+        "Can I try on the white ones in size forty-two"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "Ermali pyet: \"Can I try on the white ones in size forty-two, please?\""
+    },
+    {
+      "id": "a1-u08-l13-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso krahasoren në pyetjen e shitëses pasi Ermali provon atletet:",
+      "sentenceWithBlank": "Of course! Here you go. Do they feel ___ than your old shoes?",
+      "accepted": ["better"],
+      "options": ["gooder", "better", "cheaper", "bigger"],
+      "errorTags": [],
+      "explanationSq": "Shitësja pyet: \"Do they feel better than your old shoes?\""
+    },
+    {
+      "id": "a1-u08-l13-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Si i përshkruan Ermali atletet e bardha pasi i provon?",
+      "options": [
+        "Të ngushta dhe të rënda për ecje të gjatë",
+        "Më të buta dhe më të gjera (softer and wider)",
+        "Më të lira por tepër të vogla",
+        "Të bukura por me zinxhir të prishur dhe pa etiketë"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Ermali përgjigjet: \"Much better! They are softer and wider.\""
+    },
+    {
+      "id": "a1-u08-l13-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë mbyllëse të Ermalit: \"Do t'i çoj te arka!\"",
+      "tokens": ["take", "to", "will", "checkout", "I", "the", "them"],
+      "acceptedEn": [
+        "I will take them to the checkout!",
+        "I will take them to the checkout.",
+        "I will take them to the checkout"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "\"I will take them to the checkout!\" (Do t'i çoj te arka!)."
+    },
+    {
+      "id": "a1-u08-l13-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo numrin që kërkon Ermali dhe zgjidh përgjigjen e saktë:",
+      "audioTextEn": "Can I try on the white ones in size forty-two, please?",
+      "options": [
+        "Numrin 42",
+        "Numrin 40",
+        "Numrin 44",
+        "Numrin 48"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "\"size forty-two\" = numri 42."
+    },
+    {
+      "id": "a1-u08-l13-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht frazën e Ermalit: \"Sa kushtojnë të bardhat?\"",
+      "acceptedEn": [
+        "How much are the white ones?",
+        "How much are the white ones"
+      ],
+      "hintSq": "Përdor 'How much are...' dhe 'ones'.",
+      "errorTags": [],
+      "explanationSq": "\"How much are the white ones?\""
+    },
+    {
+      "id": "a1-u08-l13-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët krahasore nga dialogu te City Shoes me kuptimin e tyre:",
+      "pairs": [
+        {"id": "p1", "en": "slightly cheaper", "sq": "pak më të lira"},
+        {"id": "p2", "en": "softer", "sq": "më të buta"},
+        {"id": "p3", "en": "wider", "sq": "më të gjera"},
+        {"id": "p4", "en": "much better", "sq": "shumë më mirë"}
+      ],
+      "errorTags": [],
+      "explanationSq": "Katër shprehje krahasore shumë të dobishme kur provon këpucë."
+    }
+  ]
+}

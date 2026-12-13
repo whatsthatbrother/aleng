@@ -1,0 +1,325 @@
+{
+  "id": "a1-u07-l10-reading-practice",
+  "unitId": "a1-u07-city",
+  "order": 13,
+  "day": 5,
+  "section": 3,
+  "type": "reading",
+  "titleSq": "Praktikë leximi: Lëvizja me transport publik",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-read-u07-tram-ride",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Artikulli: Lëvizja në qytet me transport publik",
+      "en": "Getting Around by Public Transport — Metro, Tram & Taxi Stand",
+      "noteSq": "Ky artikull shpjegon kur ia vlen të përdorësh metronë, tramvajin mbi tokë dhe stacionin zyrtar të taksive kur viziton një qytet të madh."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali kyçe nga artikulli",
+      "items": [
+        {
+          "en": "The metro is usually the fastest way to cross town because it does not stop for street traffic.",
+          "sq": "Metroja është zakonisht mënyra më e shpejtë për të përshkuar qytetin sepse nuk ndalon nga trafiku rrugor.",
+          "tokens": [
+            "The",
+            "metro",
+            "is",
+            "usually",
+            "the",
+            "fastest",
+            "way",
+            "to",
+            "cross",
+            "town",
+            "because",
+            "it",
+            "does",
+            "not",
+            "stop",
+            "for",
+            "street",
+            "traffic"
+          ]
+        },
+        {
+          "en": "Above ground, a tram lets you watch the streets, parks, and bright streetlamps while you travel.",
+          "sq": "Mbi tokë, një tramvaj ju lejon të shihni rrugët, parqet dhe shtyllat e ndriçimit ndërsa udhëtoni.",
+          "tokens": [
+            "Above",
+            "ground",
+            "a",
+            "tram",
+            "lets",
+            "you",
+            "watch",
+            "the",
+            "streets",
+            "parks",
+            "and",
+            "bright",
+            "streetlamps",
+            "while",
+            "you",
+            "travel"
+          ]
+        },
+        {
+          "en": "Always buy a ticket before boarding and keep it with you until you exit.",
+          "sq": "Blini gjithmonë një biletë para se të hipni dhe mbajeni me vete derisa të zbrisni.",
+          "tokens": [
+            "Always",
+            "buy",
+            "a",
+            "ticket",
+            "before",
+            "boarding",
+            "and",
+            "keep",
+            "it",
+            "with",
+            "you",
+            "until",
+            "you",
+            "exit"
+          ]
+        },
+        {
+          "en": "If you carry heavy luggage late at night, look for an official taxi stand near the station.",
+          "sq": "Nëse mbani bagazhe të rënda natën vonë, kërkoni një stacion zyrtar taksish pranë stacionit.",
+          "tokens": [
+            "If",
+            "you",
+            "carry",
+            "heavy",
+            "luggage",
+            "late",
+            "at",
+            "night",
+            "look",
+            "for",
+            "an",
+            "official",
+            "taxi",
+            "stand",
+            "near",
+            "the",
+            "station"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l10-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas artikullit «Lëvizja në qytet me transport publik», çfarë ju kursen transporti publik në një qytet të madh?",
+      "options": [
+        "Kohë dhe para",
+        "Bileta dhe harta",
+        "Hotele dhe rrugë",
+        "Bagazhe dhe kohë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Paragrafi i parë thotë: \"When you visit a large city, public transport saves you time and money.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l10-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Pse është metroja zakonisht mënyra më e shpejtë për të përshkuar qytetin?",
+      "options": [
+        "Sepse ka ndalesa vetëm pranë hoteleve të mëdha",
+        "Sepse nuk ndalon nga trafiku i rrugëve mbi tokë",
+        "Sepse nuk kërkon biletë para se të hipësh në tren",
+        "Sepse udhëton vetëm gjatë orëve të mbrëmjes"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Teksti sqaron: \"The metro is usually the fastest way to cross town because it does not stop for street traffic.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l10-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë mund të shohësh nga dritarja ndërsa udhëton me tramvaj mbi tokë?",
+      "options": [
+        "Vetëm tunele dhe tabela blu metroje",
+        "Parkingje të mbyllura dhe stacione policie",
+        "Rrugët, parqet dhe shtyllat e ndritshme të rrugës",
+        "Vetëm urat e lumit dhe muzeun historik"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Paragrafi i dytë thotë: \"a tram lets you watch the streets, parks, and bright streetlamps while you travel.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l10-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga këshilla e artikullit për biletën e tramvajit:",
+      "sentenceWithBlank": "Always buy a ticket before ___ and keep it with you until you exit.",
+      "accepted": [
+        "boarding"
+      ],
+      "options": [
+        "walking",
+        "turning",
+        "parking",
+        "boarding"
+      ],
+      "explanationSq": "Teksti thotë: \"Always buy a ticket before boarding\" (para se të hipni).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l10-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga artikulli dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Always buy a ticket before boarding and keep it with you until you exit.",
+      "options": [
+        "Always check a map before walking and leave it on the wooden bench.",
+        "Always buy a ticket before boarding and keep it with you until you exit.",
+        "Always find a taxi stand before sunset and wait beside the bookstore.",
+        "Always watch the traffic lights before crossing and stay on the sidewalk."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Këshilla e artikullit: \"Always buy a ticket before boarding and keep it with you until you exit.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l10-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Ku sugjeron artikulli të kërkosh një stacion zyrtar taksish natën vonë?",
+      "options": [
+        "Pranë stacionit ose bri një parkingu të madh",
+        "Përballë bibliotekës ose prapa kinemasë",
+        "Nën mbikalim ose te rrethrrotullimi verior",
+        "Brenda parkut ose te shatërvani prej guri"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Paragrafi i tretë thotë: \"look for an official taxi stand near the station or beside a big parking lot.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l10-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën për 'bagazhe' nga paragrafi i tretë i artikullit:",
+      "sentenceWithBlank": "If you carry heavy ___ late at night, look for an official taxi stand.",
+      "accepted": [
+        "luggage"
+      ],
+      "options": [
+        "traffic",
+        "ticket",
+        "luggage",
+        "streetlamp"
+      ],
+      "explanationSq": "'heavy luggage' = bagazhe të rënda.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l10-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga artikulli: \"Metroja është mënyra më e shpejtë për të përshkuar qytetin.\"",
+      "tokens": [
+        "The",
+        "metro",
+        "is",
+        "the",
+        "fastest",
+        "way",
+        "to",
+        "cross",
+        "town",
+        "are",
+        "bus",
+        "slow"
+      ],
+      "acceptedEn": [
+        "The metro is the fastest way to cross town.",
+        "The metro is the fastest way to cross town"
+      ],
+      "explanationSq": "Fjalia nga fjalori i artikullit: \"The metro is the fastest way to cross town.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l10-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga mbyllja e artikullit: \"Shoferët njohin rrugët më të mira.\"",
+      "tokens": [
+        "know",
+        "best",
+        "Drivers",
+        "routes",
+        "the"
+      ],
+      "acceptedEn": [
+        "Drivers know the best routes.",
+        "Drivers know the best routes"
+      ],
+      "explanationSq": "Paragrafi i tretë thotë: \"Drivers know the best routes and bring you straight to your door.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l10-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga paragrafi i tretë dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Drivers know the best routes and bring you straight to your door.",
+      "options": [
+        "Shoferët e autobusit ndalojnë pranë çdo shtylle ndriçimi.",
+        "Këmbësorët kalojnë rrugën pranë vijave të bardha.",
+        "Tramvaji ju lejon të shihni parqet ndërsa udhëtoni.",
+        "Shoferët njohin rrugët më të mira dhe ju çojnë drejt te dera."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "\"Drivers know the best routes and bring you straight to your door.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l10-ex11",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet e artikullit «Lëvizja me transport publik» me kuptimin e tyre:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "street traffic",
+          "sq": "trafik rrugor"
+        },
+        {
+          "id": "p2",
+          "en": "above ground",
+          "sq": "mbi tokë"
+        },
+        {
+          "id": "p3",
+          "en": "heavy luggage",
+          "sq": "bagazhe të rënda"
+        },
+        {
+          "id": "p4",
+          "en": "official taxi stand",
+          "sq": "stacion zyrtar taksish"
+        }
+      ],
+      "explanationSq": "Shprehjet kyçe të transportit publik në artikull.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l10-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë nga fjalori i artikullit: \"Një tramvaj ju lejon të shihni rrugët.\"",
+      "acceptedEn": [
+        "A tram lets you watch the streets.",
+        "A tram lets you watch the streets",
+        "A tram lets you see the streets.",
+        "A tram lets you see the streets"
+      ],
+      "hintSq": "Përdor 'A tram lets you watch...'.",
+      "explanationSq": "Shembulli në fjalorin e artikullit: \"A tram lets you watch the streets.\"",
+      "errorTags": []
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "a1-u07-l20-writing-test",
+  "unitId": "a1-u07-city",
+  "order": 24,
+  "day": 8,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Përshkruaj lagjen tënde dhe si arrihet aty",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-u07-my-neighborhood",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Përshkruaj lagjen tënde dhe si arrihet aty",
+      "en": "My neighborhood is... + Walk straight along the street + Turn left near... + There is a bus stop opposite...",
+      "noteSq": "Shkruaj një paragraf të shkurtër (të paktën 30 fjalë) duke përdorur fjalët e detyrueshme 'street', 'turn' dhe 'near', urdhëroren për drejtimet dhe të paktën dy vende të qytetit (bookstore, park, bus stop, metro)."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për «Përshkruaj lagjen tënde»",
+      "items": [
+        {
+          "en": "My neighborhood is quiet and friendly. Walk straight along the main street past the bookstore, then turn left near the small park. There is a bus stop opposite my building, so visiting me is very easy!",
+          "sq": "Lagjja ime është e qetë dhe miqësore. Ec drejt përgjatë rrugës kryesore pranë librarisë, pastaj kthehu majtas pranë parkut të vogël. Ka një stacion autobusi përballë pallatit tim, ndaj të më vizitosh është shumë e lehtë!",
+          "tokens": [
+            "My",
+            "neighborhood",
+            "is",
+            "quiet",
+            "and",
+            "friendly",
+            "Walk",
+            "straight",
+            "along",
+            "the",
+            "main",
+            "street",
+            "past",
+            "the",
+            "bookstore",
+            "then",
+            "turn",
+            "left",
+            "near",
+            "the",
+            "small",
+            "park"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Lista e kontrollit para se të dorëzosh shkrimin",
+      "wrong": "Neighborhood is quiet. Turn to left near park. Is a bus stop opposite of my building.",
+      "right": "My neighborhood is quiet. Turn left near the park. There is a bus stop opposite my building.",
+      "whySq": "1) Mos harro kryefjalën ('My neighborhood', 'There is'). 2) Thuaj 'Turn left' (pa 'to') dhe 'opposite my building' (pa 'of'). 3) Përfshi fjalët 'street', 'turn' dhe 'near'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Përshkruaj lagjen tënde», cila fjali hyrëse e nis paragrafin natyrshëm dhe saktë?",
+      "options": [
+        "My neighborhood is quiet and friendly.",
+        "Neighborhood very quiet and friendly is.",
+        "I am neighborhood quiet and friendly.",
+        "Is my neighborhood a quiet and friendly."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Hyrja model e saktë është: \"My neighborhood is quiet and friendly.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l20-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e parë të detyrueshme ('street') në tekstin model të lagjes:",
+      "sentenceWithBlank": "Walk straight along the main ___ past the bookstore, then turn left near the small park.",
+      "accepted": [
+        "street"
+      ],
+      "options": [
+        "bench",
+        "street",
+        "statue",
+        "metro"
+      ],
+      "explanationSq": "Fjala kyçe e detyrueshme është 'street': \"Walk straight along the main street past the bookstore\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l20-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e dytë të detyrueshme ('turn') për të dhënë udhëzimin e kthesës:",
+      "sentenceWithBlank": "Walk straight along the main street past the bookstore, then ___ left near the small park.",
+      "accepted": [
+        "turn"
+      ],
+      "options": [
+        "walk",
+        "stop",
+        "turn",
+        "cross"
+      ],
+      "explanationSq": "Përdorim urdhëroren 'turn left': \"then turn left near the small park.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l20-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e tretë të detyrueshme ('near') për të treguar çfarë ka afër:",
+      "sentenceWithBlank": "Walk straight along the main street past the bookstore, then turn left ___ the small park.",
+      "accepted": [
+        "near"
+      ],
+      "options": [
+        "straight",
+        "left",
+        "across",
+        "near"
+      ],
+      "explanationSq": "Fjala kyçe 'near' tregon afërsinë: \"turn left near the small park.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l20-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Përshkruaj lagjen tënde» është plotësisht e saktë në gramatikë dhe parafjalë?",
+      "options": [
+        "There is a bus stop opposite of my building, so visiting I is very easy!",
+        "There is a bus stop opposite my building, so visiting me is very easy!",
+        "Is a bus stop opposite to my building, so visiting me is very easy!",
+        "There are a bus stop opposite my building, so visiting me are very easy!"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'There is a bus stop' + 'opposite my building' (pa 'of') + 'visiting me' (përemër kundrinor).",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l20-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila lidhëz lidh saktë arsyen me pasojën në fjalinë mbyllëse të tekstit model?",
+      "options": [
+        "There is a bus stop opposite my building, but visiting me is very easy!",
+        "There is a bus stop opposite my building, or visiting me is very easy!",
+        "There is a bus stop opposite my building, so visiting me is very easy!",
+        "There is a bus stop opposite my building, because visiting me is very easy!"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'so' (ndaj / prandaj) lidh faktin e stacionit të autobusit me pasojën ('visiting me is very easy').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l20-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë qendrore nga teksti model dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Walk straight along the main street past the bookstore, then turn left near the small park.",
+      "options": [
+        "Walk straight along the wide avenue past the statue, then turn right near the museum.",
+        "Walk straight along the main street past the pharmacy, then turn left near the bridge.",
+        "Walk straight through the old square past the bakery, then stop opposite the metro.",
+        "Walk straight along the main street past the bookstore, then turn left near the small park."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjalia model: \"Walk straight along the main street past the bookstore, then turn left near the small park.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l20-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë hyrëse të paragrafit: \"Lagjja ime është e qetë dhe miqësore.\"",
+      "tokens": [
+        "My",
+        "neighborhood",
+        "is",
+        "quiet",
+        "and",
+        "friendly",
+        "are",
+        "a",
+        "very"
+      ],
+      "acceptedEn": [
+        "My neighborhood is quiet and friendly.",
+        "My neighborhood is quiet and friendly"
+      ],
+      "explanationSq": "Hyrja e saktë model: \"My neighborhood is quiet and friendly.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l20-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e fjalisë së drejtimit: \"Pastaj kthehu majtas pranë parkut të vogël.\"",
+      "tokens": [
+        "near",
+        "then",
+        "park",
+        "left",
+        "the",
+        "turn",
+        "small"
+      ],
+      "acceptedEn": [
+        "then turn left near the small park",
+        "Then turn left near the small park.",
+        "Then turn left near the small park"
+      ],
+      "explanationSq": "Rendi i saktë: \"Then turn left near the small park.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l20-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pjesën e fundit të tekstit model: \"Ka një stacion autobusi përballë pallatit tim.\"",
+      "tokens": [
+        "There",
+        "is",
+        "a",
+        "bus",
+        "stop",
+        "opposite",
+        "my",
+        "building",
+        "are",
+        "of",
+        "to"
+      ],
+      "acceptedEn": [
+        "There is a bus stop opposite my building.",
+        "There is a bus stop opposite my building"
+      ],
+      "explanationSq": "Fjalia model pa 'of' pas 'opposite': \"There is a bus stop opposite my building.\"",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l20-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Cila kërkesë e listës së kontrollit për «Përshkruaj lagjen tënde» plotësohet nga fjalia \"Walk straight along the main street, then turn left\"?",
+      "options": [
+        "Përdorimi i urdhërores për drejtimet (Walk straight, Turn left)",
+        "Përdorimi i kohës së shkuar për një udhëtim të kaluar",
+        "Shkrimi i një emaili zyrtar drejtuar drejtorit të bankës",
+        "Përshkrimi i motit dhe temperaturave të dimrit"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Lista e kontrollit kërkon përdorimin e urdhërores për drejtimet (Walk straight, Turn left).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l20-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë model për lagjen tënde: \"Ec drejt përgjatë rrugës kryesore pranë librarisë.\"",
+      "acceptedEn": [
+        "Walk straight along the main street past the bookstore.",
+        "Walk straight along the main street past the bookstore",
+        "Go straight along the main street past the bookstore.",
+        "Go straight along the main street past the bookstore"
+      ],
+      "hintSq": "Përdor 'Walk straight along the main street past the bookstore.'",
+      "explanationSq": "Fjalia model në anglisht: \"Walk straight along the main street past the bookstore.\"",
+      "errorTags": []
+    }
+  ]
+}

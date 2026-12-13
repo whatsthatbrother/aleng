@@ -1,0 +1,260 @@
+{
+  "id": "a1-u07-l19-listening-test",
+  "unitId": "a1-u07-city",
+  "order": 23,
+  "day": 8,
+  "section": 5,
+  "type": "listening",
+  "titleSq": "Test dëgjimi: Orientimi dhe transporti në qytet",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si ta kalosh me sukses testin e dëgjimit",
+      "en": "Catch landmarks (statue, bridge, bookstore) + turns (left/right/straight) + numbers (3 stops, 10 minutes)",
+      "noteSq": "Gjatë dëgjimit fokusohu te pikat e referimit, drejtimi i kthesës (majtas apo djathtas), mjeti i transportit (metro, tram, bus, taxi) dhe numrat (minuta ose ndalesa)."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Llojet e njoftimeve dhe udhëzimeve që do të dëgjosh",
+      "items": [
+        {
+          "en": "Next stop: Central Museum. Please keep your ticket until you exit.",
+          "sq": "Ndalesa tjetër: Muzeu Qendror. Ju lutem mbani biletën derisa të zbrisni.",
+          "tokens": [
+            "Next",
+            "stop",
+            "Central",
+            "Museum",
+            "Please",
+            "keep",
+            "your",
+            "ticket",
+            "until",
+            "you",
+            "exit"
+          ]
+        },
+        {
+          "en": "Turn right after the fire station, then walk two blocks north.",
+          "sq": "Kthehu djathtas pas stacionit të zjarrfikësve, pastaj ec dy blloqe drejt veriut.",
+          "tokens": [
+            "Turn",
+            "right",
+            "after",
+            "the",
+            "fire",
+            "station",
+            "then",
+            "walk",
+            "two",
+            "blocks",
+            "north"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l19-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo udhëzimin e kalimtarit dhe zgjidh çfarë duhet të bësh së pari:",
+      "audioTextEn": "Go straight along this street for three minutes, then turn left at the police station.",
+      "options": [
+        "Të kthehesh djathtas te stacioni i zjarrfikësve",
+        "Të ecësh drejt përgjatë rrugës për tre minuta",
+        "Të kalosh urën prej guri para semaforit",
+        "Të presësh tramvajin te stoli prej druri"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Hapi i parë në udhëzim është: \"Go straight along this street for three minutes.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l19-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo njoftimin e transportit dhe zgjidh ku ndalon tramvaji:",
+      "audioTextEn": "Tram number five stops opposite the bookstore, right next to the tall streetlamp.",
+      "options": [
+        "Përballë librarisë, pikërisht pranë shtyllës së lartë të ndriçimit",
+        "Prapa kinemasë, pikërisht pranë parkingut të madh publik",
+        "Nën mbikalim, pikërisht pranë stacionit të taksive të verdha",
+        "Ndërmjet dy bankave, pikërisht pranë shatërvanit të sheshit"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Njoftimi thotë: \"opposite the bookstore, right next to the tall streetlamp.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l19-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e turistit dhe zgjidh çfarë po kërkon ai:",
+      "audioTextEn": "Excuse me, does the blue metro line go directly to the central hospital?",
+      "options": [
+        "Nëse linja blu shkon drejtpërdrejt te muzeu historik",
+        "Nëse ka një stacion taksish pranë parkingut",
+        "Nëse linja blu e metrosë shkon drejtpërdrejt te spitali qendror",
+        "Nëse bileta e tramvajit blihet para se të hipësh"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Turisti pyet: \"does the blue metro line go directly to the central hospital?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l19-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën me mbaresë -s dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "bridges",
+      "options": [
+        "benches",
+        "buses",
+        "blocks",
+        "bridges"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjala e dëgjuar është 'bridges' (/ˈbrɪdʒɪz/).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l19-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë mohore dhe zgjidh variantin e saktë:",
+      "audioTextEn": "I don't see any pharmacy on this avenue, so let's ask her.",
+      "options": [
+        "I don't see any pharmacy on this avenue, so let's ask her.",
+        "I don't see any bakery in this square, so let's ask him.",
+        "I don't know anything about this street, so let's call them.",
+        "I don't have any map in my bag, so let's check the sign."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia e dëgjuar: \"I don't see any pharmacy on this avenue, so let's ask her.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l19-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo bisedën e shkurtër: sa shpesh vjen autobusi i natës?",
+      "audioTextEn": "The night bus does not come every ten minutes; it arrives every twenty minutes.",
+      "options": [
+        "Çdo pesë minuta",
+        "Çdo njëzet minuta",
+        "Çdo dhjetë minuta",
+        "Çdo tridhjetë minuta"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Kujdes mohimin në fillim: 'does not come every ten minutes; it arrives every twenty minutes.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l19-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo përshkrimin e lagjes dhe zgjidh fjalinë e vërtetë:",
+      "audioTextEn": "My neighborhood is quiet and historic. There is a bronze statue in the small park.",
+      "options": [
+        "Lagjja është e zhurmshme dhe moderne, me një mbikalim të madh.",
+        "Lagjja ka një stacion të madh treni dhe dy kryqëzime të rrezikshme.",
+        "Lagjja është e qetë dhe historike, me një statujë bronzi në parkun e vogël.",
+        "Lagjja është shumë larg qendrës dhe nuk ka asnjë stacion autobusi."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Dëgjuam: \"My neighborhood is quiet and historic. There is a bronze statue in the small park.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l19-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo udhëzimin e rrugës: çfarë duhet të përdorësh për të kaluar sigurt?",
+      "audioTextEn": "This intersection is very crowded, so always use the pedestrian crossing.",
+      "options": [
+        "Stacionin e taksive",
+        "Rrethrrotullimin verior",
+        "Parkingun e madh",
+        "Vendkalimin e këmbësorëve"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'pedestrian crossing' = vendkalimi i këmbësorëve.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l19-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh fjalinë e plotë që dëgjon:",
+      "audioTextEn": "Walk past the post office and cross the stone bridge.",
+      "options": [
+        "Walk through the park and stop at the wooden bench.",
+        "Walk past the post office and cross the stone bridge.",
+        "Turn left at the town hall and follow the river path.",
+        "Wait beside the bookstore and watch the green trams."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjalia e dëgjuar: \"Walk past the post office and cross the stone bridge.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l19-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe që dëgjohet shpesh në udhëzimet me metro (\"ndalesa\"):",
+      "sentenceWithBlank": "Stay on the blue line for three ___, then get off at the museum.",
+      "accepted": [
+        "stops"
+      ],
+      "options": [
+        "stops",
+        "maps",
+        "benches",
+        "lights"
+      ],
+      "explanationSq": "'three stops' = tri ndalesa (me shqiptim /s/ në fund).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l19-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e dëgjuar në stacion: \"Blini gjithmonë një biletë para se të hipni.\"",
+      "tokens": [
+        "Always",
+        "buy",
+        "a",
+        "ticket",
+        "before",
+        "boarding",
+        "after",
+        "buys",
+        "the"
+      ],
+      "acceptedEn": [
+        "Always buy a ticket before boarding.",
+        "Always buy a ticket before boarding"
+      ],
+      "explanationSq": "Njoftimi i rëndësishëm i transportit: \"Always buy a ticket before boarding.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l19-ex12",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e pyetjes: \"A mund të më ndihmoni të gjej rrugën kryesore?\"",
+      "tokens": [
+        "main",
+        "Can",
+        "find",
+        "me",
+        "street",
+        "you",
+        "the",
+        "help"
+      ],
+      "acceptedEn": [
+        "Can you help me find the main street?",
+        "Can you help me find the main street"
+      ],
+      "explanationSq": "Rendi i saktë: \"Can you help me find the main street?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    }
+  ]
+}

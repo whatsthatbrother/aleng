@@ -1,0 +1,109 @@
+{
+  "id": "a1-dial-u08-checkout-line",
+  "cefr": "A1",
+  "titleEn": "At the Clothing Store Checkout",
+  "titleSq": "Te arka e dyqanit të rrobave",
+  "settingSq": "Lindita paguan për një bluzë me kapuç dhe një rrip te arka e dyqanit.",
+  "estMinutes": 4,
+  "xp": 20,
+  "speakers": [
+    {
+      "id": "a",
+      "name": "Lindita",
+      "roleSq": "Kliente"
+    },
+    {
+      "id": "b",
+      "name": "Cashier",
+      "roleSq": "Arkëtar"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "a1-dial-u08-checkout-line-t1",
+      "speakerId": "b",
+      "textEn": "Good afternoon! Did you find everything you needed today?",
+      "translationSq": "Mirëdita! A gjetët gjithçka që ju duhej sot?"
+    },
+    {
+      "id": "a1-dial-u08-checkout-line-t2",
+      "speakerId": "a",
+      "textEn": "Yes, thank you! I have this warm green hoodie and a brown leather belt.",
+      "translationSq": "Po, faleminderit! Kam këtë bluzë të ngrohtë jeshile me kapuç dhe një rrip lëkure kafe."
+    },
+    {
+      "id": "a1-dial-u08-checkout-line-t3",
+      "speakerId": "b",
+      "textEn": "Great choices! Let me remove the plastic hanger for you.",
+      "translationSq": "Zgjedhje të shkëlqyera! Më lejoni t'ju heq varësen plastike."
+    },
+    {
+      "id": "a1-dial-u08-checkout-line-t4",
+      "speakerId": "a",
+      "textEn": "Thank you. Does this hoodie have a front pocket and a metal zipper?",
+      "translationSq": "Faleminderit. A ka kjo bluzë me kapuç xhep përpara dhe zinxhir metalik?"
+    },
+    {
+      "id": "a1-dial-u08-checkout-line-t5",
+      "speakerId": "b",
+      "textEn": "Yes, it has two deep pockets and a strong zipper. Your total is thirty-nine euros.",
+      "translationSq": "Po, ka dy xhepa të thellë dhe një zinxhir të fortë. Totali juaj është tridhjetë e nëntë euro."
+    },
+    {
+      "id": "a1-dial-u08-checkout-line-t6",
+      "speakerId": "a",
+      "textEn": "Wait a second, let me open my purse. Can I pay by card?",
+      "translationSq": "Prisni një sekondë, të hap çantën e dorës. A mund të paguaj me kartë?"
+    },
+    {
+      "id": "a1-dial-u08-checkout-line-t7",
+      "speakerId": "b",
+      "textEn": "Of course! Just tap your card here. Would you like a paper bag?",
+      "translationSq": "Patjetër! Thjesht afroni kartën këtu. A dëshironi një qese letre?"
+    },
+    {
+      "id": "a1-dial-u08-checkout-line-t8",
+      "speakerId": "a",
+      "textEn": "Yes, please! Here is my receipt inside my purse. Thanks a lot!",
+      "translationSq": "Po, ju lutem! Ja kuponi brenda çantës sime. Faleminderit shumë!"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "a1-dial-u08-checkout-line-q1",
+      "promptSq": "Çfarë po blen Lindita te dyqani?",
+      "options": [
+        "Një bluzë jeshile me kapuç dhe një rrip",
+        "Dy palë sandale dhe një çantë",
+        "Një pallto të zezë dhe doreza",
+        "Një këmishë të bardhë dhe kopsa"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Lindita blen \"this warm green hoodie and a brown leather belt\"."
+    },
+    {
+      "id": "a1-dial-u08-checkout-line-q2",
+      "promptSq": "Sa është shuma totale e blerjes?",
+      "options": [
+        "Njëzet e nëntë euro",
+        "Tridhjetë e nëntë euro",
+        "Dyzet e nëntë euro",
+        "Tridhjetë e pesë euro"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Arkëtari thotë: \"Your total is thirty-nine euros.\""
+    },
+    {
+      "id": "a1-dial-u08-checkout-line-q3",
+      "promptSq": "Si zgjedh të paguajë Lindita?",
+      "options": [
+        "Me monedha në dorë",
+        "Me kupon dhurate",
+        "Me kartë bankare",
+        "Me transfertë ditën tjetër"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Lindita pyet: \"Can I pay by card?\" dhe afron kartën."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "a1-speak-u07-ask-directions",
+  "cefr": "A1",
+  "titleSq": "Pyetja për drejtime në qendër të qytetit",
+  "settingSq": "Je turist në një qytet të ri dhe pyet një banor lokal si të shkosh te stacioni i metrosë.",
+  "aiPersonaName": "Liam",
+  "aiPersonaRoleSq": "Banor lokal",
+  "xp": 25,
+  "goalsSq": [
+    "Pyet me mirësjellje ku ndodhet stacioni i metrosë",
+    "Përdor 'Does the...' ose 'Do I turn...' për të konfirmuar rrugën",
+    "Falëndero me përemër kundrinor ('Thank you for helping me')"
+  ],
+  "targetPhrases": [
+    "Excuse me, where is the metro station?",
+    "Do I turn left at the police station?",
+    "Thank you for helping me!"
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u07-ask-directions-t1",
+      "aiTextEn": "Hello! You look a bit lost. Can I help you find a place?",
+      "aiTranslationSq": "Përshëndetje! Dukesh pak i humbur. A mund të të ndihmoj të gjesh një vend?",
+      "goalSq": "Pyet për stacionin e metrosë ose librarinë",
+      "hintEn": "Excuse me, where is the nearest metro station?",
+      "acceptedKeywords": [
+        "metro",
+        "station",
+        "bookstore",
+        "where",
+        "excuse"
+      ],
+      "sampleReplyEn": "Excuse me, where is the nearest metro station?"
+    },
+    {
+      "id": "a1-speak-u07-ask-directions-t2",
+      "aiTextEn": "Walk straight past the statue and turn left at the police station.",
+      "aiTranslationSq": "Ec drejt pranë statujës dhe kthehu majtas te stacioni i policisë.",
+      "goalSq": "Pyet nëse është larg ose konfirmo kthesën",
+      "hintEn": "Do I turn left after the statue? Is it far?",
+      "acceptedKeywords": [
+        "left",
+        "right",
+        "far",
+        "walk",
+        "statue",
+        "minutes"
+      ],
+      "sampleReplyEn": "Do I turn left at the police station? Is it far from here?"
+    },
+    {
+      "id": "a1-speak-u07-ask-directions-t3",
+      "aiTextEn": "Not at all, just five minutes on foot! The entrance is opposite the bookstore.",
+      "aiTranslationSq": "Aspak, vetëm pesë minuta në këmbë! Hyrja është përballë librarisë.",
+      "goalSq": "Falëndero me mirësjellje",
+      "hintEn": "Thank you very much for helping me!",
+      "acceptedKeywords": [
+        "thank",
+        "thanks",
+        "help",
+        "nice",
+        "day"
+      ],
+      "sampleReplyEn": "Thank you very much for helping me! Have a nice day."
+    }
+  ]
+}

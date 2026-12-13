@@ -1,0 +1,290 @@
+{
+  "id": "a1-u07-l12-grammar-b-practice",
+  "unitId": "a1-u07-city",
+  "order": 15,
+  "day": 5,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore B: Përemrat kundrinorë dhe drejtimet",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Praktikë e kombinuar në situata reale qyteti",
+      "en": "Verb + me / him / her / it / us / them  +  along / past / across / through / opposite",
+      "noteSq": "Kujto: përemri kundrinor vjen pas foljes ose parafjalës ('wait for them', 'thank him', 'next to it'), dhe çdo parafjalë drejtimi ka kuptim të saktë hapësinor."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Modele të shpejta për praktikë",
+      "items": [
+        {
+          "en": "Deni buys a map and reads it on a bench.",
+          "sq": "Deni blen një hartë dhe e lexon atë në një stol.",
+          "tokens": [
+            "Deni",
+            "buys",
+            "a",
+            "map",
+            "and",
+            "reads",
+            "it",
+            "on",
+            "a",
+            "bench"
+          ]
+        },
+        {
+          "en": "Thank you for helping us find the tram stop!",
+          "sq": "Faleminderit që na ndihmove të gjejmë ndalesën e tramvajit!",
+          "tokens": [
+            "Thank",
+            "you",
+            "for",
+            "helping",
+            "us",
+            "find",
+            "the",
+            "tram",
+            "stop"
+          ]
+        },
+        {
+          "en": "Walk through the square and cross the street opposite the bank.",
+          "sq": "Ec nëpër shesh dhe kalo rrugën përballë bankës.",
+          "tokens": [
+            "Walk",
+            "through",
+            "the",
+            "square",
+            "and",
+            "cross",
+            "the",
+            "street",
+            "opposite",
+            "the",
+            "bank"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l12-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin kundrinor për 'a map' (njëjës, send):",
+      "sentenceWithBlank": "I have a paper city map, and I keep ___ in my bag.",
+      "accepted": [
+        "it"
+      ],
+      "options": [
+        "him",
+        "her",
+        "it",
+        "them"
+      ],
+      "explanationSq": "Për sendet në njëjës ('a map') përdoret përemri kundrinor 'it'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l12-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Do të kalosh nga njëra anë e rrugës në tjetrën te vijat e bardha. Cila parafjalë duhet?",
+      "options": [
+        "Walk across the street at the crosswalk.",
+        "Walk through the street at the crosswalk.",
+        "Walk opposite the street at the crosswalk.",
+        "Walk behind the street at the crosswalk."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Për të kaluar nga njëra anë e rrugës në tjetrën përdoret 'across'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l12-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin kundrinor pas parafjalës 'for' (për 'we'):",
+      "sentenceWithBlank": "The yellow taxi is waiting for ___ outside the hotel.",
+      "accepted": [
+        "us"
+      ],
+      "options": [
+        "we",
+        "us",
+        "our",
+        "they"
+      ],
+      "explanationSq": "Pas parafjalës 'for' përdoret përemri kundrinor 'us'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l12-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Besniku po flet me Hanën (Hannah). Si thotë ai 'E falënderoj atë për ndihmën'?",
+      "options": [
+        "I thank she for the help.",
+        "I her thank for the help.",
+        "I thank him for the help.",
+        "I thank her for the help."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Për femër ('Hannah') pas foljes 'thank' përdoret 'her'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l12-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo udhëzimin e plotë dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Walk through the old town and turn left past the statue.",
+      "options": [
+        "Walk along the old town and turn right across the statue.",
+        "Walk through the old town and turn left past the statue.",
+        "Walk opposite the old town and stop under the statue.",
+        "Walk behind the old town and wait beside the statue."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'through the old town' = nëpër qytetin e vjetër; 'past the statue' = pasi kalon statujën.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l12-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ecja nëpër qytet e ndihmon atë (Deni).\"",
+      "tokens": [
+        "Walking",
+        "through",
+        "the",
+        "city",
+        "helps",
+        "him",
+        "he",
+        "help",
+        "to"
+      ],
+      "acceptedEn": [
+        "Walking through the city helps him.",
+        "Walking through the city helps him"
+      ],
+      "explanationSq": "Pas 'helps' vjen përemri kundrinor 'him': \"Walking through the city helps him.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l12-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën për 'përmes / nëpër park':",
+      "sentenceWithBlank": "It is a nice shortcut if you walk ___ the park.",
+      "accepted": [
+        "through"
+      ],
+      "options": [
+        "opposite",
+        "through",
+        "next",
+        "far"
+      ],
+      "explanationSq": "'through the park' = përmes / nëpër park (nga brenda tij).",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u07-l12-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë 'them' për dy vende ('the museum and the library')?",
+      "options": [
+        "We want to visit they on Saturday.",
+        "We want to them visit on Saturday.",
+        "We want to visit them on Saturday.",
+        "We want to visit it on Saturday."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për dy vende në shumës përdorim 'them' pas foljes 'visit'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l12-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Prit për mua pranë shtyllës së ndriçimit.\"",
+      "tokens": [
+        "near",
+        "Wait",
+        "streetlamp",
+        "for",
+        "the",
+        "me"
+      ],
+      "acceptedEn": [
+        "Wait for me near the streetlamp.",
+        "Wait for me near the streetlamp"
+      ],
+      "explanationSq": "Rendi i saktë: \"Wait for me near the streetlamp.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l12-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Follow me along this quiet street to the taxi stand.",
+      "options": [
+        "Më ndiq përgjatë kësaj rruge të qetë deri te stacioni i taksive.",
+        "Më prit përballë kësaj rruge të qetë pranë stacionit të policisë.",
+        "Kalo përtej këtij bulevardi të gjerë deri te libraria e madhe.",
+        "Ulu në stolin prej druri pranë stacionit të zjarrfikësve."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Follow me along this quiet street' = Më ndiq përgjatë kësaj rruge të qetë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l12-ex11",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat me përemër kundrinor me përkthimin e saktë:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "help me",
+          "sq": "më ndihmo"
+        },
+        {
+          "id": "p2",
+          "en": "ask him",
+          "sq": "pyete atë (mashkull)"
+        },
+        {
+          "id": "p3",
+          "en": "tell us",
+          "sq": "na trego"
+        },
+        {
+          "id": "p4",
+          "en": "meet them",
+          "sq": "takoji ata / ato"
+        }
+      ],
+      "explanationSq": "Përemrat kundrinorë vendosen gjithmonë pas foljes në anglisht.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l12-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Faleminderit që më ndihmove!\"",
+      "acceptedEn": [
+        "Thank you for helping me!",
+        "Thank you for helping me",
+        "Thanks for helping me!",
+        "Thanks for helping me"
+      ],
+      "hintSq": "Përdor 'Thank you for helping me!'.",
+      "explanationSq": "Shprehja natyrale me përemër kundrinor: \"Thank you for helping me!\"",
+      "errorTags": []
+    }
+  ]
+}

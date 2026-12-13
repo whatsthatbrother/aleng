@@ -1,0 +1,317 @@
+{
+  "id": "a1-u07-l13-dialog-2",
+  "unitId": "a1-u07-city",
+  "order": 16,
+  "day": 6,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Dialog 2: Gjetja e stacionit të metrosë",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u07-metro-help",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu: Gjetja e stacionit të metrosë",
+      "en": "Finding the Metro Station — Besnik & Hannah",
+      "noteSq": "Besniku pyet Hanën pranë sheshit se si të gjejë stacionin më të afërt të metrosë dhe nëse linja blu shkon drejtpërdrejt te muzeu qendror."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe nga dialogu",
+      "items": [
+        {
+          "en": "Excuse me! Can you help me find the nearest metro station?",
+          "sq": "Më falni! A mund të më ndihmoni të gjej stacionin më të afërt të metrosë?",
+          "tokens": [
+            "Excuse",
+            "me",
+            "Can",
+            "you",
+            "help",
+            "me",
+            "find",
+            "the",
+            "nearest",
+            "metro",
+            "station"
+          ]
+        },
+        {
+          "en": "Walk straight along this street and go past the old statue.",
+          "sq": "Ecni drejt përgjatë kësaj rruge dhe kaloni pranë statujës së vjetër.",
+          "tokens": [
+            "Walk",
+            "straight",
+            "along",
+            "this",
+            "street",
+            "and",
+            "go",
+            "past",
+            "the",
+            "old",
+            "statue"
+          ]
+        },
+        {
+          "en": "Turn left at the police station, then walk across the small bridge.",
+          "sq": "Kthehuni majtas te stacioni i policisë, pastaj kaloni përtej urës së vogël.",
+          "tokens": [
+            "Turn",
+            "left",
+            "at",
+            "the",
+            "police",
+            "station",
+            "then",
+            "walk",
+            "across",
+            "the",
+            "small",
+            "bridge"
+          ]
+        },
+        {
+          "en": "Yes, it stops right in front of it after three stops. Have a great trip!",
+          "sq": "Po, ndalon pikërisht para tij pas tri ndalesash. Udhëtim të mbarë!",
+          "tokens": [
+            "Yes",
+            "it",
+            "stops",
+            "right",
+            "in",
+            "front",
+            "of",
+            "it",
+            "after",
+            "three",
+            "stops",
+            "Have",
+            "a",
+            "great",
+            "trip"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l13-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Gjetja e stacionit të metrosë», çfarë kërkon Besniku nga Hannah?",
+      "options": [
+        "Stacionin më të afërt të metrosë",
+        "Stacionin më të afërt të taksive",
+        "Një librari të qetë në shesh",
+        "Një parking falas prapa muzeut"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Besniku pyet: \"Excuse me! Can you help me find the nearest metro station?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l13-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapin e parë të udhëzimit të Hanës dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Sure! Walk straight along this street and go past the old statue.",
+      "options": [
+        "Sure! Turn right along this avenue and stop near the stone fountain.",
+        "Sure! Walk straight along this street and go past the old statue.",
+        "Sure! Walk across this bridge and go past the red fire station.",
+        "Sure! Go straight through this park and wait beside the bookstore."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Hannah i thotë: \"Sure! Walk straight along this street and go past the old statue.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l13-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në udhëzimin e Hanës pas statujës:",
+      "sentenceWithBlank": "Turn left at the ___ station, then walk across the small bridge.",
+      "accepted": [
+        "police"
+      ],
+      "options": [
+        "train",
+        "fire",
+        "police",
+        "metro"
+      ],
+      "explanationSq": "Hannah thotë: \"Turn left at the police station, then walk across the small bridge.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l13-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë mund të shohë Besniku pikërisht pranë hyrjes së metrosë?",
+      "options": [
+        "Një stol prej druri dhe tri taksi të verdha",
+        "Një furrë buke dhe një tabelë të madhe jeshile",
+        "Një shtyllë të lartë ndriçimi dhe një tabelë blu metroje",
+        "Një mbikalim të gjerë dhe një rrethrrotullim"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Hannah thotë: \"You can see a tall streetlamp and a blue metro sign right next to it.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l13-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Besnikut për hyrjen e metrosë dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Is the metro entrance opposite the big bookstore?",
+      "options": [
+        "A është hyrja e metrosë prapa stacionit të policisë?",
+        "A është hyrja e metrosë pranë urës së vogël?",
+        "A është hyrja e metrosë para muzeut qendror?",
+        "A është hyrja e metrosë përballë librarisë së madhe?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'opposite the big bookstore' = përballë librarisë së madhe.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l13-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën në pyetjen e Besnikut për linjën blu të metrosë:",
+      "sentenceWithBlank": "Does the blue line go ___ to the central museum?",
+      "accepted": [
+        "directly"
+      ],
+      "options": [
+        "directly",
+        "opposite",
+        "across",
+        "behind"
+      ],
+      "explanationSq": "Besniku pyet: \"Does the blue line go directly to the central museum?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l13-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Pas sa ndalesash e çon linja blu Besnikun pikërisht para muzeut qendror?",
+      "options": [
+        "Pas dy ndalesash të shkurtra",
+        "Pas tri ndalesash",
+        "Pas katër ndalesash",
+        "Pas pesë ndalesash"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Hannah përgjigjet: \"Yes, it stops right in front of it after three stops.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l13-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen e Besnikut: \"A kthehem majtas apo djathtas pas statujës?\"",
+      "tokens": [
+        "Do",
+        "I",
+        "turn",
+        "left",
+        "or",
+        "right",
+        "after",
+        "the",
+        "statue",
+        "Does",
+        "before",
+        "is"
+      ],
+      "acceptedEn": [
+        "Do I turn left or right after the statue?",
+        "Do I turn left or right after the statue"
+      ],
+      "explanationSq": "Replika e saktë nga dialogu: \"Do I turn left or right after the statue?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u07-l13-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e replikës së Besnikut: \"A shkon linja blu drejtpërdrejt te muzeu qendror?\"",
+      "tokens": [
+        "line",
+        "blue",
+        "go",
+        "Does",
+        "central",
+        "the",
+        "to",
+        "directly",
+        "museum",
+        "the"
+      ],
+      "acceptedEn": [
+        "Does the blue line go directly to the central museum?",
+        "Does the blue line go directly to the central museum"
+      ],
+      "explanationSq": "Rendi i saktë: \"Does the blue line go directly to the central museum?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l13-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e fundit të Hanës dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Yes, it stops right in front of it after three stops. Have a great trip!",
+      "options": [
+        "Yes, it stops right in front of it after three stops. Have a great trip!",
+        "Yes, it stops right behind it after two stops. Have a nice evening!",
+        "No, it turns right opposite the bookstore after four stops. Good luck!",
+        "Yes, it arrives every ten minutes beside the bench. See you soon!"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Hannah mbyll bisedën me: \"Yes, it stops right in front of it after three stops. Have a great trip!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l13-ex11",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat e dialogut «Gjetja e stacionit të metrosë» me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "the nearest metro station",
+          "sq": "stacioni më i afërt i metrosë"
+        },
+        {
+          "id": "p2",
+          "en": "past the old statue",
+          "sq": "pranë statujës së vjetër"
+        },
+        {
+          "id": "p3",
+          "en": "a tall streetlamp",
+          "sq": "një shtyllë e lartë ndriçimi"
+        },
+        {
+          "id": "p4",
+          "en": "after three stops",
+          "sq": "pas tri ndalesash"
+        }
+      ],
+      "explanationSq": "Detajet kyçe nga udhëzimet e Hanës për Besnikun.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l13-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe frazën nga dialogu: \"A mund të më ndihmoni të gjej stacionin e metrosë?\"",
+      "acceptedEn": [
+        "Can you help me find the metro station?",
+        "Can you help me find the metro station",
+        "Could you help me find the metro station?",
+        "Could you help me find the metro station"
+      ],
+      "hintSq": "Përdor 'Can you help me find...'.",
+      "explanationSq": "Përemri kundrinor 'me' shkon pas foljes 'help': \"Can you help me find the metro station?\"",
+      "errorTags": []
+    }
+  ]
+}

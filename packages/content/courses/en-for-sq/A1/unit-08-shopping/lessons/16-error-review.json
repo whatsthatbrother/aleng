@@ -1,0 +1,181 @@
+{
+  "id": "a1-u08-l16-error-review",
+  "unitId": "a1-u08-shopping",
+  "order": 20,
+  "day": 6,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Gabimet tipike: Mbiemri, krahasorja dhe one / ones",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "4 kurthe klasike për shqipfolësit në dyqan",
+      "en": "Adj + Noun (no -s) • cheaper (not more cheap) • How much (price) vs How many (count) • this one / these ones",
+      "noteSq": "Ky mësim ndreq katër gabimet më të shpeshta që ndodhin kur përkthejmë drejtpërdrejt nga shqipja në anglisht."
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Përmbledhje e gabimeve për t'u shmangur",
+      "wrong": "two hoodies greens • more cheap than • How many costs this? • I like the blue.",
+      "right": "two green hoodies • cheaper than • How much is this? • I like the blue one.",
+      "whySq": "Mbiemri vjen para emrit pa '-s', mbiemrat e shkurtër marrin '-er', çmimi pyetet me 'How much', dhe ngjyra pa emër ndiqet nga 'one/ones'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u08-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Një nxënës shkroi: \"I bought two hoodies greens yesterday.\" Cila është forma e saktë?",
+      "options": [
+        "I bought two greens hoodies yesterday.",
+        "I bought two green hoodies yesterday.",
+        "I bought two hoodies green yesterday.",
+        "I bought greens two hoodies yesterday."
+      ],
+      "correctIndex": 1,
+      "errorTags": ["ALB_ADJ_POSITION"],
+      "explanationSq": "Mbiemri 'green' vendoset para emrit 'hoodies' dhe nuk merr kurrë '-s'."
+    },
+    {
+      "id": "a1-u08-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Ndreq gabimin te krahasorja: \"This leather belt is more cheap than that one.\"",
+      "options": [
+        "This leather belt is cheap than that one.",
+        "This leather belt is more cheaper than that one.",
+        "This leather belt is cheaper than that one.",
+        "This leather belt is cheapest than that one."
+      ],
+      "correctIndex": 2,
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "'cheap' është mbiemër i shkurtër, prandaj merr '-er' ('cheaper'), kurrë 'more cheap'."
+    },
+    {
+      "id": "a1-u08-l16-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Shmang gabimin 'How many' për çmimin — plotëso pyetjen e saktë:",
+      "sentenceWithBlank": "___ do these white sneakers cost?",
+      "accepted": ["How much", "how much"],
+      "options": ["How much", "How many", "What many", "How price"],
+      "errorTags": ["ALB_UNCOUNTABLE"],
+      "explanationSq": "Sa herë pyesim për çmimin përdorim 'How much', edhe kur artikulli është në shumës."
+    },
+    {
+      "id": "a1-u08-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Ndreq gabimin me 'one / ones': \"I prefer the brown sandals to the black.\"",
+      "options": [
+        "I prefer the brown sandals to the black ones.",
+        "I prefer the brown sandals to the black one.",
+        "I prefer the brown sandals to the blacks.",
+        "I prefer the brown sandals to the a black."
+      ],
+      "correctIndex": 0,
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "'sandals' është në shumës, ndaj pas 'the black' duhet 'ones'."
+    },
+    {
+      "id": "a1-u08-l16-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Shmang gabimin 'more big' — plotëso krahasoren e saktë:",
+      "sentenceWithBlank": "Do you have a ___ purse? This one is too small for my phone.",
+      "accepted": ["bigger"],
+      "options": ["more big", "biger", "most big", "bigger"],
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"],
+      "explanationSq": "Krahasorja e 'big' është 'bigger' (me dy 'g')."
+    },
+    {
+      "id": "a1-u08-l16-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje është e saktë kur pyet për NUMRIN e xhepave të një xhakete?",
+      "options": [
+        "How much pockets does this jacket have?",
+        "How many pocket does this jacket have?",
+        "How many pockets has this jacket?",
+        "How many pockets does this jacket have?"
+      ],
+      "correctIndex": 3,
+      "errorTags": ["ALB_DO_SUPPORT"],
+      "explanationSq": "'pockets' numërohen → 'How many pockets', dhe në pyetje me 'have' përdorim 'does'."
+    },
+    {
+      "id": "a1-u08-l16-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndreq dhe ndërto saktë: \"Kjo xhaketë e kuqe është më e mirë se ajo gri.\"",
+      "tokens": ["This", "red", "jacket", "is", "better", "than", "the", "grey", "one", "gooder", "more", "ones"],
+      "acceptedEn": [
+        "This red jacket is better than the grey one.",
+        "This red jacket is better than the grey one"
+      ],
+      "errorTags": ["ALB_WORD_ORDER"],
+      "explanationSq": "Përdor 'better' (jo 'gooder') dhe 'the grey one' për njëjës."
+    },
+    {
+      "id": "a1-u08-l16-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Shmang gabimin 'expensiver' — plotëso saktë:",
+      "sentenceWithBlank": "Wool coats are ___ than cotton hoodies.",
+      "accepted": ["more expensive"],
+      "options": ["expensiver", "more expensive", "more expensiver", "expensive"],
+      "errorTags": [],
+      "explanationSq": "Mbiemri i gjatë 'expensive' formon krahasoren me 'more expensive'."
+    },
+    {
+      "id": "a1-u08-l16-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka përdorimin e saktë të 'this one / these ones'?",
+      "options": [
+        "These one fits me very well.",
+        "This ones are too tight for me.",
+        "These ones fit me much better.",
+        "This one are cheaper than those."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'These ones' (shumës) lidhet me foljen në shumës 'fit'."
+    },
+    {
+      "id": "a1-u08-l16-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët pa gabuar pozicionin e mbiemrit: \"Ajo mban një çantë dore kafe të butë.\"",
+      "tokens": ["carries", "brown", "soft", "She", "purse", "a"],
+      "acceptedEn": [
+        "She carries a soft brown purse.",
+        "She carries a soft brown purse"
+      ],
+      "errorTags": ["ALB_ADJ_POSITION"],
+      "explanationSq": "Mbiemrat 'soft' dhe 'brown' vijnë para emrit 'purse'."
+    },
+    {
+      "id": "a1-u08-l16-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke shmangur 'more nice': \"Këto atlete janë më të bukura se ato.\"",
+      "acceptedEn": [
+        "These sneakers are nicer than those ones.",
+        "These sneakers are nicer than those.",
+        "These sneakers are nicer than those ones",
+        "These sneakers are nicer than those"
+      ],
+      "hintSq": "Përdor 'nicer than'.",
+      "errorTags": [],
+      "explanationSq": "'nice' → 'nicer than'."
+    },
+    {
+      "id": "a1-u08-l16-ex12",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh fjalinë që NUK ka gabim gramatikor:",
+      "audioTextEn": "How much is this warm blue coat?",
+      "options": [
+        "How much is this warm blue coat?",
+        "How many is this coat blue warm?",
+        "How much are this warm blue coat?",
+        "How much costs this coat warm blue?"
+      ],
+      "correctIndex": 0,
+      "errorTags": ["ALB_ADJ_POSITION"],
+      "explanationSq": "\"How much is this warm blue coat?\" është 100% e saktë."
+    }
+  ]
+}

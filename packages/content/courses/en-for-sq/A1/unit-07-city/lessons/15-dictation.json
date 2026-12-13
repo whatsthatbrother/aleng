@@ -1,0 +1,283 @@
+{
+  "id": "a1-u07-l15-dictation",
+  "unitId": "a1-u07-city",
+  "order": 18,
+  "day": 6,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktim: Dëgjo dhe shkruaj drejtime e vende",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Strategjia e diktimit në Njësinë 7",
+      "en": "Listen -> Catch silent letters (straight, right, bridge) -> Check -s endings & contractions",
+      "noteSq": "Në fjalorin e qytetit ka shumë fjalë që shkruhen ndryshe nga sa dëgjohen: 'straight' (gh e heshtur), 'pharmacy' (ph = /f/), 'avenue', 'pedestrian', 'opposite' dhe 'doesn't'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali model për diktim",
+      "items": [
+        {
+          "en": "Walk straight along this avenue and turn right at the pharmacy.",
+          "sq": "Ec drejt përgjatë këtij bulevardi dhe kthehu djathtas te farmacia.",
+          "tokens": [
+            "Walk",
+            "straight",
+            "along",
+            "this",
+            "avenue",
+            "and",
+            "turn",
+            "right",
+            "at",
+            "the",
+            "pharmacy"
+          ]
+        },
+        {
+          "en": "Does this bus stop opposite the bookstore near the bridge?",
+          "sq": "A ndalon ky autobus përballë librarisë pranë urës?",
+          "tokens": [
+            "Does",
+            "this",
+            "bus",
+            "stop",
+            "opposite",
+            "the",
+            "bookstore",
+            "near",
+            "the",
+            "bridge"
+          ]
+        },
+        {
+          "en": "She doesn't know anything about the night tram schedule.",
+          "sq": "Ajo nuk di asgjë për orarin e tramvajit të natës.",
+          "tokens": [
+            "She",
+            "doesn't",
+            "know",
+            "anything",
+            "about",
+            "the",
+            "night",
+            "tram",
+            "schedule"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes shkrimin e fjalëve të vështira të qytetit",
+      "wrong": "Go streit past the farmasi and kros the brixh.",
+      "right": "Go straight past the pharmacy and cross the bridge.",
+      "whySq": "'straight' ka 'gh' të heshtur, 'pharmacy' shkruhet me 'ph', dhe 'bridge' ka 'dg' para 'e'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin dhe zgjidh shkrimin plotësisht të saktë:",
+      "audioTextEn": "Go straight past the pharmacy and turn right.",
+      "options": [
+        "Go streight past the farmacy and turn rite.",
+        "Go straight past the pharmacy and turn right.",
+        "Go straight passed the pharmacy and turn wright.",
+        "Go strait past the pharmasy and turn right."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Shkrimi i saktë: 'straight', 'past', 'pharmacy' dhe 'right'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Does the blue metro stop opposite the bookstore?",
+      "options": [
+        "Does the blue metro stop opposite the bookstore?",
+        "Dos the blue metro stop oposite the bookstor?",
+        "Does the blue metro stops opposite the bookstore?",
+        "Do the blue metro stop opposit the bookstore?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Does' + 'stop' (pa -s) + 'opposite' (dy 'p', një 's').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l15-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh shkrimin e saktë të fjalëve me 'c/s' dhe 'gh':",
+      "audioTextEn": "Wait at the traffic light near the police station.",
+      "options": [
+        "Weight at the trafic lite near the polis station.",
+        "Wait at the traffic lite near the police stasion.",
+        "Wait at the traffic light near the police station.",
+        "Wait at the trafic light near the polise station."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'traffic' ka dy 'f', 'light' ka 'gh' të heshtur, dhe 'police' mbaron me '-ce'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l15-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin me kontraktime dhe zgjidh variantin e saktë:",
+      "audioTextEn": "He doesn't see any taxi stand near the bridge.",
+      "options": [
+        "He don't see any taxi stand near the brij.",
+        "He doesnt see no taxi stand near the bridge.",
+        "He doesn't see any taksi stand near the brige.",
+        "He doesn't see any taxi stand near the bridge."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Kujdes apostrofin te 'doesn't', 'any' (jo 'no'), 'taxi' dhe 'bridge'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l15-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Shkruaj fjalën që mungon me shkrim të saktë (\"drejt\"):",
+      "sentenceWithBlank": "Walk ___ along the stone avenue for five minutes.",
+      "accepted": [
+        "straight"
+      ],
+      "explanationSq": "Fjala 'straight' shkruhet s-t-r-a-i-g-h-t.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l15-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Shkruaj fjalën që mungon me shkrim të saktë (\"farmaci\"):",
+      "sentenceWithBlank": "There is an open ___ on the corner next to the bakery.",
+      "accepted": [
+        "pharmacy"
+      ],
+      "explanationSq": "'pharmacy' fillon me 'ph' (shqiptohet /f/).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l15-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Shkruaj fjalën që mungon me shkrim të saktë (\"përmes / nëpër\"):",
+      "sentenceWithBlank": "We often walk ___ the quiet park on Sunday mornings.",
+      "accepted": [
+        "through"
+      ],
+      "explanationSq": "'through' shkruhet t-h-r-o-u-g-h (me 'gh' të heshtur).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l15-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë me shumës dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Three buses cross two bridges beside the parks.",
+      "options": [
+        "Three busis cross two bridgs beside the parks.",
+        "Three buses cross two bridges beside the parks.",
+        "Three busses kross two bridges beside the parcs.",
+        "Three buses cross too bridges besid the parks."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'buses' (një 's' në mes), 'cross', 'bridges' dhe 'parks'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l15-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e diktimit: \"Përdor vendkalimin e këmbësorëve pranë sheshit.\"",
+      "tokens": [
+        "Use",
+        "the",
+        "pedestrian",
+        "crossing",
+        "near",
+        "the",
+        "square",
+        "on",
+        "overpass",
+        "are"
+      ],
+      "acceptedEn": [
+        "Use the pedestrian crossing near the square.",
+        "Use the pedestrian crossing near the square"
+      ],
+      "explanationSq": "Shkrimi i saktë: \"Use the pedestrian crossing near the square.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l15-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e diktimit: \"Hyrja është pranë shtyllës së lartë të ndriçimit.\"",
+      "tokens": [
+        "next",
+        "entrance",
+        "The",
+        "to",
+        "tall",
+        "is",
+        "the",
+        "streetlamp"
+      ],
+      "acceptedEn": [
+        "The entrance is next to the tall streetlamp.",
+        "The entrance is next to the tall streetlamp"
+      ],
+      "explanationSq": "Rendi dhe shkrimi i saktë: \"The entrance is next to the tall streetlamp.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u07-l15-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht me drejtshkrim të saktë: \"Kthehu majtas te semafori.\"",
+      "acceptedEn": [
+        "Turn left at the traffic light.",
+        "Turn left at the traffic light"
+      ],
+      "hintSq": "Kujdes shkrimin e 'traffic' dhe 'light'.",
+      "explanationSq": "\"Turn left at the traffic light.\"",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l15-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht me drejtshkrim të saktë: \"Nuk di asgjë për këtë rrugë.\"",
+      "acceptedEn": [
+        "I don't know anything about this street.",
+        "I don't know anything about this street",
+        "I do not know anything about this street.",
+        "I do not know anything about this street"
+      ],
+      "hintSq": "Kujdes 'know' (k e heshtur) dhe 'anything'.",
+      "explanationSq": "\"I don't know anything about this street.\"",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    }
+  ]
+}

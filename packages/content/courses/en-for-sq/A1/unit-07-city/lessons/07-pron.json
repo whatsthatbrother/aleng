@@ -1,0 +1,357 @@
+{
+  "id": "a1-u07-l07-pron",
+  "unitId": "a1-u07-city",
+  "order": 8,
+  "day": 3,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Mbaresa -s (/s/, /z/, /ɪz/)",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Tri mënyrat e shqiptimit të mbaresës -s / -es",
+      "en": "/s/ (pas p, t, k, f)  •  /z/ (pas zanoreve e tingujve të zëshëm)  •  /ɪz/ (pas s, sh, ch, x, ge)",
+      "noteSq": "Në anglisht mbaresa '-s' (si te shumësi 'parks', 'cars', 'buses' ashtu edhe te foljet 'stops', 'crosses') ndryshon tingull sipas tingullit të fundit të fjalës bazë."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Tabela e tingujve -s në fjalorin e qytetit",
+      "headers": [
+        "Tingulli",
+        "Kur përdoret",
+        "Shembuj nga qyteti",
+        "IPA"
+      ],
+      "rows": [
+        [
+          "/s/",
+          "Pas tingujve të pazëshëm (p, t, k, f)",
+          "stops, parks, streets",
+          "/stɑːps/, /pɑːrks/, /striːts/"
+        ],
+        [
+          "/z/",
+          "Pas zanoreve dhe r, n, l, d, g, m",
+          "cars, stores, trams, signs",
+          "/kɑːrz/, /stɔːrz/, /træmz/"
+        ],
+        [
+          "/ɪz/",
+          "Pas s, z, sh, ch, x, dʒ (ge)",
+          "buses, bridges, benches",
+          "/ˈbʌsɪz/, /ˈbrɪdʒɪz/, /ˈbɛntʃɪz/"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Dëgjo dhe dallo mbaresën -s në fjali",
+      "items": [
+        {
+          "en": "Three buses cross two bridges near the parks.",
+          "sq": "Tre autobusë kalojnë dy ura pranë parqeve.",
+          "tokens": [
+            "Three",
+            "buses",
+            "cross",
+            "two",
+            "bridges",
+            "near",
+            "the",
+            "parks"
+          ]
+        },
+        {
+          "en": "The tram stops beside the bookstores and cafes.",
+          "sq": "Tramvaji ndalon pranë librarive dhe kafeneve.",
+          "tokens": [
+            "The",
+            "tram",
+            "stops",
+            "beside",
+            "the",
+            "bookstores",
+            "and",
+            "cafes"
+          ]
+        },
+        {
+          "en": "Many cars drive along the wide streets.",
+          "sq": "Shumë makina ecin përgjatë rrugëve të gjera.",
+          "tokens": [
+            "Many",
+            "cars",
+            "drive",
+            "along",
+            "the",
+            "wide",
+            "streets"
+          ]
+        },
+        {
+          "en": "Small stores open early near the bus stops.",
+          "sq": "Dyqanet e vogla hapen herët pranë stacioneve të autobusit.",
+          "tokens": [
+            "Small",
+            "stores",
+            "open",
+            "early",
+            "near",
+            "the",
+            "bus",
+            "stops"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim i shpeshtë te shqipfolësit",
+      "wrong": "buses si 'buss' (1 rrokje) ose bridges si 'bridgs'",
+      "right": "buses /ˈbʌsɪz/ (2 rrokje) dhe bridges /ˈbrɪdʒɪz/ (2 rrokje)",
+      "whySq": "Kur fjala mbaron me tinguj fërshëllyes (s, ch, ge), mbaresa '-es' shton një rrokje të re /ɪz/ — mos e gëlltit!"
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë i shqiptimit",
+      "promptSq": "Cila fjalë mbaron me rrokjen ekstra /ɪz/ në shumës?",
+      "options": [
+        "parks (/pɑːrks/)",
+        "cars (/kɑːrz/)",
+        "bridges (/ˈbrɪdʒɪz/)",
+        "stops (/stɑːps/)"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'bridge' mbaron me tingullin /dʒ/, prandaj 'bridges' shqiptohet /ˈbrɪdʒɪz/ me dy rrokje."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u07-l07-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si shqiptohet mbaresa '-s' te fjala \"stops\" (/stɑːps/)?",
+      "options": [
+        "Si /s/ sepse 'p' është tingull i pazëshëm",
+        "Si /z/ sepse 'p' është tingull i zëshëm",
+        "Si /ɪz/ duke shtuar një rrokje të re",
+        "Nuk shqiptohet fare në fund të fjalës"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pas tingullit të pazëshëm /p/, mbaresa '-s' lexohet /s/: stops /stɑːps/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l07-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën me mbaresën /ɪz/ dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "buses",
+      "options": [
+        "parks",
+        "buses",
+        "stops",
+        "cars"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'buses' shqiptohet /ˈbʌsɪz/ me dy rrokje të qarta.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l07-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Në cilin grup fjalësh mbaresa '-s' lexohet /z/ në të dyja fjalët?",
+      "options": [
+        "stops dhe parks",
+        "buses dhe bridges",
+        "cars dhe stores",
+        "streets dhe benches"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'cars' (/kɑːrz/) dhe 'stores' (/stɔːrz/) mbarojnë me tinguj të zëshëm, ndaj '-s' lexohet /z/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l07-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo çiftin dhe zgjidh fjalën që dëgjon:",
+      "audioTextEn": "bridges",
+      "options": [
+        "benches",
+        "streets",
+        "stores",
+        "bridges"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjala e dëgjuar është 'bridges' (/ˈbrɪdʒɪz/ = ura).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l07-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Pse fjala \"parks\" ka mbaresën /s/ dhe jo /z/?",
+      "options": [
+        "Sepse ka dy zanore në mes të fjalës",
+        "Sepse tingulli /k/ para '-s' është i pazëshëm",
+        "Sepse është fjalë e huazuar nga frëngjishtja",
+        "Sepse të gjitha vendet e qytetit lexohen me /s/"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Tingulli /k/ është i pazëshëm (kordat e zërit nuk dridhen), prandaj '-s' lexohet /s/: parks /pɑːrks/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l07-ex06",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilën fjalë me shqiptimin e saktë të mbaresës -s:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "stops / parks",
+          "sq": "mbaresa /s/"
+        },
+        {
+          "id": "p2",
+          "en": "cars / stores",
+          "sq": "mbaresa /z/"
+        },
+        {
+          "id": "p3",
+          "en": "buses / bridges",
+          "sq": "mbaresa /ɪz/"
+        },
+        {
+          "id": "p4",
+          "en": "benches / watches",
+          "sq": "mbaresa /ɪz/ (pas ch)"
+        }
+      ],
+      "explanationSq": "Tre rregullat e mbaresës '-s' vlejnë për të gjithë emrat në shumës dhe foljet në vetën e tretë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l07-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e plotë dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Three buses cross two bridges near the parks.",
+      "options": [
+        "Three buses cross two bridges near the parks.",
+        "Three cars cross two streets near the stores.",
+        "Two buses stop near three bridges and a park.",
+        "Three trams pass two stations near the square."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kjo fjali kombinon të tre tingujt: buses (/ɪz/), bridges (/ɪz/) dhe parks (/s/).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l07-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shumësin e fjalës 'bridge' në fjalinë për qytetin (mbaresa /ɪz/):",
+      "sentenceWithBlank": "Our city has four old stone ___ over the river.",
+      "accepted": [
+        "bridges"
+      ],
+      "options": [
+        "bridge",
+        "bridges",
+        "bridgs",
+        "bridging"
+      ],
+      "explanationSq": "Shumësi i 'bridge' është 'bridges' (/ˈbrɪdʒɪz/).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l07-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen 'stop' në vetën e tretë njëjës (mbaresa /s/):",
+      "sentenceWithBlank": "The night bus ___ right outside the bookstore.",
+      "accepted": [
+        "stops"
+      ],
+      "options": [
+        "stop",
+        "stopping",
+        "stops",
+        "stopes"
+      ],
+      "explanationSq": "Me 'The night bus' (= it) folja merr '-s': 'stops' (/stɑːps/).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l07-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e shqiptimit: \"Tramvaji ndalon pranë librarive dhe kafeneve.\"",
+      "tokens": [
+        "The",
+        "tram",
+        "stops",
+        "beside",
+        "the",
+        "bookstores",
+        "and",
+        "cafes",
+        "stop",
+        "are"
+      ],
+      "acceptedEn": [
+        "The tram stops beside the bookstores and cafes.",
+        "The tram stops beside the bookstores and cafes"
+      ],
+      "explanationSq": "Vëre kontrastin: 'stops' (/s/), 'bookstores' (/z/) dhe 'cafes' (/z/).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u07-l07-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë NUK ka mbaresën /ɪz/ në shumës?",
+      "options": [
+        "buses",
+        "bridges",
+        "benches",
+        "streets"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'streets' mbaron me /t/ të pazëshëm, ndaj merr /s/ (/striːts/), jo /ɪz/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u07-l07-ex12",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Dyqanet pranë parkut hapen herët.\"",
+      "tokens": [
+        "near",
+        "stores",
+        "park",
+        "The",
+        "open",
+        "the",
+        "early"
+      ],
+      "acceptedEn": [
+        "The stores near the park open early.",
+        "The stores near the park open early"
+      ],
+      "explanationSq": "Rendi i saktë: \"The stores near the park open early.\" ('stores' me /z/).",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    }
+  ]
+}
