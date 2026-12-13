@@ -1,0 +1,230 @@
+{
+  "id": "a1-u05-l18-mixed-review-2",
+  "unitId": "a1-u05-home",
+  "order": 22,
+  "day": 8,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 2: Situata reale në shtëpi e hotel",
+  "estMinutes": 10,
+  "xp": 20,
+  "exercises": [
+    {
+      "id": "a1-u05-l18-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Sapë ke mbërritur në City Hotel me rezervim. Çfarë i thua recepsionistit?",
+      "options": [
+        "Hi, I'd like to check in, please. I have a reservation.",
+        "Hello, there is a big bathtub in my living room.",
+        "Please leave your wet shoes on the doormat here.",
+        "Good morning, put the clean cups in the cupboard."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Për check-in në hotel përdorim: \"I'd like to check in, please. I have a reservation.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l18-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Një mik të pyet: \"Where is the bathroom in your new flat?\". Cila përgjigje është më e qartë?",
+      "options": [
+        "Yes, there are four wooden chairs in the kitchen.",
+        "It is down the hall on the left, next to the bedroom.",
+        "Breakfast is from seven to ten o'clock tomorrow.",
+        "No, I can't find the silver toaster on the counter."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'down the hall on the left, next to the bedroom' jep drejtim të saktë brenda apartamentit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l18-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë për shtëpinë e Oltës pranë Korçës:",
+      "sentenceWithBlank": "Upstairs ___ two bedrooms and a clean blue bathroom.",
+      "accepted": [
+        "there are"
+      ],
+      "options": [
+        "there are",
+        "there is",
+        "it has",
+        "have"
+      ],
+      "explanationSq": "'two bedrooms' është shumës, ndaj kërkon 'there are'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l18-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë 'can't' për të shpjeguar qetësinë e dhomës së gjumit?",
+      "options": [
+        "You don't can hear the traffic from the back garden.",
+        "You can't to hear the traffic from the back garden.",
+        "You can't hear the traffic from the back garden.",
+        "You not can hear the traffic from the back garden."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Forma e saktë mohore është 'can't + folja bazë' ('can't hear').",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u05-l18-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e agjentit imobiliar dhe zgjidh përgjigjen më të përshtatshme:",
+      "audioTextEn": "How many bedrooms do you need in your new apartment?",
+      "options": [
+        "The silver faucet is above the kitchen sink.",
+        "Don't forget to lock the front door at night.",
+        "Here is your room key on the third floor.",
+        "I need two quiet bedrooms and a bright balcony."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Pyetja 'How many bedrooms do you need?' kërkon numrin e dhomave të gjumit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l18-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e saktë në fjalinë për kopshtin pas shtëpisë:",
+      "sentenceWithBlank": "Her father grows fresh tomatoes and mint ___ the garden.",
+      "accepted": [
+        "in"
+      ],
+      "options": [
+        "in",
+        "on",
+        "under",
+        "between"
+      ],
+      "explanationSq": "Për hapësira të rrethuara si kopshti përdorim 'in the garden'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l18-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Në cilën fjalë të kësaj fjalie dëgjohet zanorja /ɛ/ (si 'e' shqipe) dhe JO /æ/?",
+      "options": [
+        "kettle",
+        "lamp",
+        "pan",
+        "bag"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'kettle' (/ˈkɛtəl/ = çajnik) ka /ɛ/, ndërsa 'lamp', 'pan' dhe 'bag' kanë /æ/.",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l18-ex08",
+      "kind": "word_bank",
+      "promptSq": "Formo fjalinë: 'A mund të më tregosh dhomën e ndenjjes?'",
+      "tokens": [
+        "Can",
+        "you",
+        "show",
+        "me",
+        "the",
+        "living",
+        "room",
+        "to",
+        "shows",
+        "do"
+      ],
+      "acceptedEn": [
+        "Can you show me the living room?",
+        "Can you show me the living room"
+      ],
+      "explanationSq": "Kërkesa me 'Can you show me...' nuk merr as 'to' dhe as 'do'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u05-l18-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për të thënë: 'Ka dy bimë të gjelbra në ballkon.'",
+      "tokens": [
+        "balcony",
+        "green",
+        "There",
+        "two",
+        "plants",
+        "are",
+        "on",
+        "the"
+      ],
+      "acceptedEn": [
+        "There are two green plants on the balcony.",
+        "There are two green plants on the balcony"
+      ],
+      "explanationSq": "Rendi i saktë: There are + two green plants + on the balcony.",
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l18-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: 'Ku është çelësi im i shtëpisë?'",
+      "acceptedEn": [
+        "Where is my house key?",
+        "Where is my house key",
+        "Where's my house key?",
+        "Where's my house key"
+      ],
+      "hintSq": "Përdor 'Where is my house key?'",
+      "explanationSq": "'çelësi im i shtëpisë' = 'my house key'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l18-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo udhëzimin e shkurtër dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Close the white curtains and turn on the small lamp.",
+      "options": [
+        "Hapi perdet e bardha dhe fike llambën e madhe.",
+        "Mbylli perdet e bardha dhe ndize llambën e vogël.",
+        "Vendosi librat mbi raft dhe ulu pranë dritares.",
+        "Kyçe derën kryesore dhe lëre çelësin mbi tavolinë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Close the white curtains' = 'Mbylli perdet e bardha'; 'turn on the small lamp' = 'ndize llambën e vogël'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l18-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh situatën me shprehjen më të përshtatshme në anglisht:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Po mirëpret një mik në shtëpi",
+          "sq": "Make yourself at home!"
+        },
+        {
+          "id": "p2",
+          "en": "Po pyet për orarin e mëngjesit në hotel",
+          "sq": "What time is breakfast?"
+        },
+        {
+          "id": "p3",
+          "en": "Po kërkon leje për të hapur dritaren",
+          "sq": "Can I open the window?"
+        },
+        {
+          "id": "p4",
+          "en": "Po i kujton mikut të kyçë derën natën",
+          "sq": "Don't forget to lock the door."
+        }
+      ],
+      "explanationSq": "Të katërta këto shprehje janë gati për përdorim të menjëhershëm në biseda reale.",
+      "errorTags": []
+    }
+  ]
+}

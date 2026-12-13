@@ -1,0 +1,275 @@
+{
+  "id": "a1-u04-l16-error-review",
+  "unitId": "a1-u04-food",
+  "order": 20,
+  "day": 6,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Rishikim gabimesh: Emrat e panumërueshëm, nyjat dhe /w/ vs /v/",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "5 kurthet kryesore të shqipfolësve në Njësinë 4",
+      "en": "1) Uncountable (some bread, jo 'a bread')  •  2) Articles (an omelet)  •  3) some/any  •  4) how much/many  •  5) /w/ vs /v/",
+      "noteSq": "Këto pesë gabime vijnë direkt nga transferimi fjalë për fjalë nga shqipja. Pasi t'i kapësh një herë, porosia dhe biseda në anglisht bëhen menjëherë natyrale."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Gabimi tipik kundrejt formës së saktë",
+      "headers": [
+        "Gabimi i shpeshtë",
+        "Forma e saktë",
+        "Pse?"
+      ],
+      "rows": [
+        [
+          "I want a bread and two waters.",
+          "I'd like some bread and two bottles of water.",
+          "Emrat e panumërueshëm nuk marrin 'a/an' as '-s'."
+        ],
+        [
+          "She cooks omelet with cucumber.",
+          "She cooks an omelet with a cucumber.",
+          "Emrat e numërueshëm në njëjës kërkojnë 'a/an'."
+        ],
+        [
+          "We don't have some honey left.",
+          "We don't have any honey left.",
+          "Fjalitë mohore dhe pyetjet e zakonshme marrin 'any'."
+        ],
+        [
+          "How many milk / How much eggs?",
+          "How much milk / How many eggs?",
+          "'How much' për të panumërueshëm, 'How many' për shumës."
+        ],
+        [
+          "'varm vater' / 'vite vine'",
+          "warm water / white wine (/w/)",
+          "Për /w/ rrumbullakos buzët pa dhëmbë."
+        ]
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Korrigjoje para se të flasësh",
+      "wrong": "How many olive oil do we have? We don't have some olive oil.",
+      "right": "How much olive oil do we have? We don't have any olive oil.",
+      "whySq": "'Olive oil' është lëng i panumërueshëm -> 'How much', dhe fjalia mohore kërkon 'any'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Një shok thotë: \"Can I have a bread and two milks?\". Cila është forma e korrigjuar?",
+      "options": [
+        "Can I have breads and two milk?",
+        "Can I have an bread and two milks?",
+        "Can I have some breads and a milk?",
+        "Can I have some bread and two glasses of milk?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Bread' dhe 'milk' janë të panumërueshëm: përdor 'some bread' dhe njësi matëse 'two glasses of milk'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e ka të plotë nyjën para emrit të numërueshëm në njëjës?",
+      "options": [
+        "I need clean napkin and fork, please.",
+        "I need a clean napkin and a fork, please.",
+        "I need an clean napkin and fork, please.",
+        "I need clean a napkin and a fork, please."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Të dy emrat ('napkin' dhe 'fork') janë të numërueshëm në njëjës, ndaj kërkojnë nyjën 'a'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u04-l16-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo gabimin me 'some / any' në fjalinë mohore:",
+      "sentenceWithBlank": "Sorry, we do not have ___ peach jam left today.",
+      "accepted": [
+        "any"
+      ],
+      "options": [
+        "any",
+        "some",
+        "many"
+      ],
+      "explanationSq": "Me mohoren 'do not have' përdoret gjithmonë 'any', kurrë 'some'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej pyetjen e VETME të saktë me 'How much / How many':",
+      "options": [
+        "How much butter do we need for the pancakes?",
+        "How many butter do we need for the pancakes?",
+        "How much pancakes do we need for breakfast?",
+        "How many sugar do you take in your tea?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Butter' është i panumërueshëm -> 'How much butter'. 'Pancakes' do të donte 'How many', kurse 'sugar' 'How much'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l16-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes dallimin /w/ kundrejt /v/ dhe zgjidh kuptimin e fjalës që dëgjon:",
+      "audioTextEn": "vine",
+      "options": [
+        "verë (pije)",
+        "i lagur",
+        "hardhi",
+        "ujë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fjala e dëgjuar me /v/ është 'vine' (hardhi), ndërsa 'verë (pije)' është 'wine' (/w/).",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l16-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo mungesën e nyjës 'an' para fjalës që nis me tingull zanor:",
+      "sentenceWithBlank": "My father makes ___ omelet and boils water in the kettle.",
+      "accepted": [
+        "an"
+      ],
+      "options": [
+        "an",
+        "a",
+        "some"
+      ],
+      "explanationSq": "'Omelet' është i numërueshëm në njëjës dhe fillon me zanore -> 'an omelet'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u04-l16-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali shmang gabimin tipik të 'want' dhe të emrave të panumërueshëm?",
+      "options": [
+        "I want a cheese and a coffee.",
+        "I would like cheeses and some water.",
+        "I would like a white cheese and waters.",
+        "I would like some white cheese and a cup of coffee."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'I would like' është e sjellshme, 'some white cheese' respekton emrin e panumërueshëm dhe 'a cup of coffee' numëron kafenë.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l16-ex08",
+      "kind": "word_bank",
+      "promptSq": "Korrigjo dhe ndërto fjalinë e saktë (jo 'How many cereal'): \"Sa drithëra ka në tas?\"",
+      "tokens": [
+        "How",
+        "much",
+        "cereal",
+        "is",
+        "in",
+        "the",
+        "bowl",
+        "many",
+        "are",
+        "a"
+      ],
+      "acceptedEn": [
+        "How much cereal is in the bowl?",
+        "How much cereal is in the bowl"
+      ],
+      "explanationSq": "'Cereal' është i panumërueshëm dhe merr 'How much' + 'is'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l16-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët me parafjalën e saktë (jo 'with card'): \"A mund të paguaj me kartë?\"",
+      "tokens": [
+        "by",
+        "pay",
+        "I",
+        "card",
+        "Can"
+      ],
+      "acceptedEn": [
+        "Can I pay by card?",
+        "Can I pay by card"
+      ],
+      "explanationSq": "Në anglisht pagesa me kartë thuhet 'pay by card', jo 'pay with card'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l16-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh cila prej tyre ka shqiptimin e saktë me /w/ dhe /v/:",
+      "audioTextEn": "We want very warm water, not vinegar.",
+      "options": [
+        "We want white wine, not vegetables.",
+        "We want very warm water, not vinegar.",
+        "We want wet napkins, not warm bread.",
+        "We want cold lemonade, not herbal tea."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjalia e dëgjuar është: \"We want very warm water, not vinegar.\"",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l16-ex11",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'some' (ofertë e sjellshme me 'Would you like'):",
+      "sentenceWithBlank": "Would you like ___ fresh lemonade with ice?",
+      "accepted": [
+        "some"
+      ],
+      "options": [
+        "some",
+        "many",
+        "a"
+      ],
+      "explanationSq": "Kur ofrojmë diçka me 'Would you like...?', përdorim 'some' para emrave të panumërueshëm ('some fresh lemonade').",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l16-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke shmangur gabimin e nyjës dhe të 'how many': \"Sa kripë ka në këtë supë?\"",
+      "acceptedEn": [
+        "How much salt is in this soup?",
+        "How much salt is there in this soup?",
+        "How much salt is in this soup"
+      ],
+      "hintSq": "'Salt' është i panumërueshëm -> përdor \"How much salt is...\".",
+      "explanationSq": "Përkthimi i saktë është: \"How much salt is in this soup?\"",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    }
+  ]
+}

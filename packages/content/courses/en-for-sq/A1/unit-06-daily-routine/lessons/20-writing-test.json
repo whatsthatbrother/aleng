@@ -1,0 +1,282 @@
+{
+  "id": "a1-u06-l20-writing-test",
+  "unitId": "a1-u06-daily-routine",
+  "order": 24,
+  "day": 7,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Dita ime tipike",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-02-routine",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Dita ime tipike",
+      "en": "Every day, I wake up at ... in the morning. + I make coffee / eat breakfast. + Then I go to work / study at ...",
+      "noteSq": "Përshkruaj rutinën tënde ditore (të paktën 18 fjalë): kur zgjohesh ('wake'), çfarë bën në mëngjes ('morning'), punën ose studimet ('work') dhe mbrëmjen. Kontrollo: përdor 'at' para orës, 'in the morning' për pjesën e ditës dhe 'make coffee / make breakfast' (me make, jo do)."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për «Dita ime tipike»",
+      "items": [
+        {
+          "en": "Every day, I wake up at seven o'clock in the morning. I make coffee and eat breakfast. Then I go to work at nine.",
+          "sq": "Çdo ditë, zgjohem në orën shtatë në mëngjes. Bëj kafe dhe ha mëngjes. Pastaj shkoj në punë në orën nëntë.",
+          "tokens": [
+            "Every",
+            "day",
+            "I",
+            "wake",
+            "up",
+            "at",
+            "seven",
+            "o'clock",
+            "in",
+            "the",
+            "morning",
+            "I",
+            "make",
+            "coffee",
+            "and",
+            "eat",
+            "breakfast",
+            "Then",
+            "I",
+            "go",
+            "to",
+            "work",
+            "at",
+            "nine"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Lista e kontrollit para se të shkruash",
+      "wrong": "Every day wake up in seven o'clock. I do coffee and go to work in nine.",
+      "right": "Every day, I wake up at seven o'clock in the morning. I make coffee and go to work at nine.",
+      "whySq": "1) Mos e hiq kryefjalën 'I'. 2) Përdor 'at' para orës (at seven o'clock, at nine), jo 'in'. 3) Përdor 'make coffee' dhe 'make breakfast', jo 'do'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Dita ime tipike», cila fjali hyrëse përdor saktë parafjalën e orës dhe pjesën e ditës?",
+      "options": [
+        "Every day, I wake up in seven o'clock at the morning.",
+        "Every day, I wake up at seven o'clock in the morning.",
+        "Every day, wake up at seven o'clock in the morning.",
+        "Every day, I wakes up at seven o'clock in the morning."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Para orës përdoret 'at' (at seven o'clock) dhe për mëngjesin 'in the morning'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u06-l20-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Në listën e kontrollit për «Dita ime tipike», cila fjali përdor saktë 'make' në vend të 'do'?",
+      "options": [
+        "I do coffee and eat breakfast before work.",
+        "I do breakfast and drink coffee in the morning.",
+        "I make coffee and eat breakfast in the morning.",
+        "I am do coffee and eat breakfast every day."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kafeja dhe mëngjesi marrin gjithmonë 'make': \"I make coffee and eat breakfast in the morning.\"",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l20-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Dita ime tipike» lidh natyrshëm mëngjesin me nisjen për në punë?",
+      "options": [
+        "Then I go to work at nine.",
+        "Then go I to work in nine.",
+        "Then I goes to work at nine.",
+        "Then I going to work on nine."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia model e saktë është: \"Then I go to work at nine.\"",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u06-l20-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali plotëson të gjitha fjalët e detyrueshme të detyrës («wake», «morning», «work»)?",
+      "options": [
+        "I sleep at eleven and relax after dinner every night.",
+        "I vacuum the rug and wash the dishes on Sunday.",
+        "I pack lunch and take a break with cold lemonade.",
+        "I wake up at seven in the morning and go to work at nine."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Kjo fjali përfshin të tri fjalët e kërkuara: 'wake', 'morning' dhe 'work'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l20-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme në fjalinë model të «Dita ime tipike» (Folja 'wake up'):",
+      "sentenceWithBlank": "Every day, I ___ up at seven o'clock in the morning.",
+      "accepted": [
+        "wake"
+      ],
+      "options": [
+        "wake",
+        "make",
+        "work",
+        "sleep"
+      ],
+      "explanationSq": "Fjalia model nis me: \"Every day, I wake up at seven o'clock in the morning.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l20-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe për pjesën e ditës në «Dita ime tipike»:",
+      "sentenceWithBlank": "Every day, I wake up at seven o'clock in the ___.",
+      "accepted": [
+        "morning"
+      ],
+      "options": [
+        "evening",
+        "morning",
+        "night",
+        "bedtime"
+      ],
+      "explanationSq": "Për mëngjesin përdoret shprehja fikse 'in the morning'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l20-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e saktë para orës në fjalinë model të «Dita ime tipike»:",
+      "sentenceWithBlank": "Then I go to work ___ nine.",
+      "accepted": [
+        "at"
+      ],
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "explanationSq": "Para orëve të sakta përdorim gjithmonë 'at': 'at seven o'clock', 'at nine'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u06-l20-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga «Dita ime tipike» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "I make coffee and eat breakfast.",
+      "options": [
+        "I make coffee and eat breakfast.",
+        "I do coffee and eat breakfast.",
+        "I make coffee and it breakfast.",
+        "I makes coffee and eat breakfast."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia model e saktë: \"I make coffee and eat breakfast.\"",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l20-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë hyrëse model për «Dita ime tipike»: \"Çdo ditë, zgjohem në orën shtatë në mëngjes.\"",
+      "tokens": [
+        "Every",
+        "day",
+        "I",
+        "wake",
+        "up",
+        "at",
+        "seven",
+        "o'clock",
+        "in",
+        "the",
+        "morning",
+        "on",
+        "wakes",
+        "am"
+      ],
+      "acceptedEn": [
+        "Every day, I wake up at seven o'clock in the morning.",
+        "Every day I wake up at seven o'clock in the morning.",
+        "Every day I wake up at seven o'clock in the morning"
+      ],
+      "explanationSq": "Fjalia model është: \"Every day, I wake up at seven o'clock in the morning.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l20-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e tretë model të «Dita ime tipike»: \"Pastaj shkoj në punë në orën nëntë.\"",
+      "tokens": [
+        "work",
+        "Then",
+        "nine",
+        "go",
+        "I",
+        "at",
+        "to"
+      ],
+      "acceptedEn": [
+        "Then I go to work at nine.",
+        "Then I go to work at nine"
+      ],
+      "explanationSq": "Rendi i saktë: \"Then I go to work at nine.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l20-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë model për «Dita ime tipike»: \"Bëj kafe dhe ha mëngjes.\"",
+      "acceptedEn": [
+        "I make coffee and eat breakfast.",
+        "I make coffee and eat breakfast"
+      ],
+      "hintSq": "Përdor 'I make coffee' (me make, jo do).",
+      "explanationSq": "Përkthimi model në anglisht: \"I make coffee and eat breakfast.\"",
+      "errorTags": [
+        "ALB_MAKE_DO",
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u06-l20-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe këtë fjali shtesë për mbylljen e «Dita ime tipike»: \"Në mbrëmje studioj anglisht dhe fle në njëmbëdhjetë.\"",
+      "acceptedEn": [
+        "In the evening, I study English and sleep at eleven.",
+        "In the evening I study English and sleep at eleven.",
+        "In the evening I study English and sleep at eleven",
+        "In the evening, I study English and go to sleep at eleven.",
+        "In the evening I study English and go to sleep at eleven."
+      ],
+      "hintSq": "Përdor 'In the evening' dhe 'at eleven'.",
+      "explanationSq": "Fjali e shkëlqyer për të mbyllur paragrafin e rutinës ditore!",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_SUBJECT_DROP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "a1-u04-l20-writing-test",
+  "unitId": "a1-u04-food",
+  "order": 24,
+  "day": 7,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Mesazh mikut për kafe",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-03-cafe-message",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Mesazh mikut për kafe",
+      "en": "Hi [Name]! + Are you free on [Day]? + Let's meet for coffee at [Time] + See you soon!",
+      "noteSq": "Shkruaj një mesazh të shkurtër (të paktën 15 fjalë) një shoku/shoqeje për ta ftuar për kafe. Përdor fjalët e detyrueshme 'coffee', 'free' dhe 'meet', vendos 'on' para ditës ('on Friday') dhe 'at' para orës ('at five o'clock')."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për «Mesazh mikut për kafe»",
+      "items": [
+        {
+          "en": "Hi Sara! Are you free on Friday afternoon? Let's meet for coffee at five o'clock near the park. See you soon!",
+          "sq": "Tung Sara! A je e lirë të premten pasdite? Takohemi për kafe në orën pesë afër parkut. Shihemi së shpejti!",
+          "tokens": [
+            "Hi",
+            "Sara",
+            "Are",
+            "you",
+            "free",
+            "on",
+            "Friday",
+            "afternoon",
+            "Let's",
+            "meet",
+            "for",
+            "coffee",
+            "at",
+            "five",
+            "o'clock",
+            "near",
+            "the",
+            "park"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Lista e kontrollit para se të dërgosh mesazhin",
+      "wrong": "Are you free in friday? Let's meet for coffee on five o'clock.",
+      "right": "Are you free on Friday? Let's meet for coffee at five o'clock.",
+      "whySq": "1) Ditët e javës marrin parafjalën 'on' dhe shkruhen me shkronjë të madhe ('on Friday'). 2) Orët marrin parafjalën 'at' ('at five o'clock')."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Mesazh mikut për kafe», cilat janë tri fjalët kyçe të detyrueshme?",
+      "options": [
+        "bread, cheese, butter",
+        "water, kettle, napkin",
+        "coffee, free, meet",
+        "menu, bill, waiter"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Detyra «Mesazh mikut për kafe» kërkon fjalët 'coffee', 'free' ('Are you free...?') dhe 'meet' ('Let's meet...').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l20-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje e mesazhit model përdor saktë parafjalën dhe shkronjën e madhe për ditën e javës?",
+      "options": [
+        "Are you free on Friday afternoon?",
+        "Are you free in friday afternoon?",
+        "Are you free at Friday afternoon?",
+        "You are free on friday afternoon?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Ditët e javës në anglisht shkruhen me shkronjë të madhe dhe marrin parafjalën 'on' ('on Friday afternoon').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l20-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Mesazh mikut për kafe» e përdor saktë parafjalën e orës?",
+      "options": [
+        "Let's meet for coffee on five o'clock near the park.",
+        "Let's meet for coffee at five o'clock near the park.",
+        "Let's meet for coffee in five o'clock near the park.",
+        "Let's meet to coffee at five o'clock near the park."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Orët marrin gjithmonë 'at' ('at five o'clock'), dhe shprehja për ftesë është 'meet for coffee'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l20-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila mbyllje i përshtatet më mirë një mesazhi miqësor si «Mesazh mikut për kafe»?",
+      "options": [
+        "Everything comes to nine euros.",
+        "Dear Sir or Madam, thank you.",
+        "Small stands accept cash only.",
+        "See you soon!"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Në mesazhin model mbyllja e ngrohtë dhe e shkurtër është: \"See you soon!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l20-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të parë nga mesazhi model «Mesazh mikut për kafe» (i/e lirë):",
+      "sentenceWithBlank": "Hi Sara! Are you ___ on Friday afternoon?",
+      "accepted": [
+        "free"
+      ],
+      "options": [
+        "free",
+        "warm",
+        "sweet",
+        "cheap"
+      ],
+      "explanationSq": "Për të pyetur nëse miku ka kohë të lirë shkruajmë: \"Are you free on Friday afternoon?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l20-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë nga «Mesazh mikut për kafe» (takohemi):",
+      "sentenceWithBlank": "Let's ___ for coffee at five o'clock near the park.",
+      "accepted": [
+        "meet"
+      ],
+      "options": [
+        "meet",
+        "cook",
+        "boil",
+        "slice"
+      ],
+      "explanationSq": "Për të propozuar një takim përdorim \"Let's meet for coffee...\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l20-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë në ftesën për kafe («Mesazh mikut për kafe»):",
+      "sentenceWithBlank": "Let's meet for ___ at five o'clock near the park.",
+      "accepted": [
+        "coffee"
+      ],
+      "options": [
+        "coffee",
+        "garlic",
+        "napkin",
+        "kettle"
+      ],
+      "explanationSq": "Fjalia model është: \"Let's meet for coffee at five o'clock near the park.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l20-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e ftesës nga «Mesazh mikut për kafe» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Let's meet for coffee at five o'clock near the park.",
+      "options": [
+        "Let's eat warm bread at seven o'clock near the bakery.",
+        "Let's buy fresh apples on Saturday morning at the market.",
+        "Let's meet for coffee at five o'clock near the park.",
+        "Let's order cold lemonade at six o'clock in the cafe."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fjalia e dëgjuar nga mesazhi model është: \"Let's meet for coffee at five o'clock near the park.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l20-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen hapëse nga «Mesazh mikut për kafe»: \"Tung Sara! A je e lirë të premten pasdite?\"",
+      "tokens": [
+        "Hi",
+        "Sara",
+        "Are",
+        "you",
+        "free",
+        "on",
+        "Friday",
+        "afternoon",
+        "in",
+        "at",
+        "is"
+      ],
+      "acceptedEn": [
+        "Hi Sara! Are you free on Friday afternoon?",
+        "Hi Sara Are you free on Friday afternoon"
+      ],
+      "explanationSq": "Hyrja model e mesazhit është: \"Hi Sara! Are you free on Friday afternoon?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l20-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e propozimit nga «Mesazh mikut për kafe»: \"Takohemi për kafe në orën pesë afër parkut.\"",
+      "tokens": [
+        "coffee",
+        "five",
+        "near",
+        "Let's",
+        "for",
+        "o'clock",
+        "the",
+        "meet",
+        "at",
+        "park"
+      ],
+      "acceptedEn": [
+        "Let's meet for coffee at five o'clock near the park.",
+        "Let's meet for coffee at five o'clock near the park"
+      ],
+      "explanationSq": "Rendi i saktë i fjalisë model është: \"Let's meet for coffee at five o'clock near the park.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l20-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen dhe mbylljen e mesazhit model dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Hi Sara! Are you free on Friday afternoon? See you soon!",
+      "options": [
+        "Hi Sara! Are you free on Friday afternoon? See you soon!",
+        "Hi Sara! Are you busy on Sunday morning? Goodbye now!",
+        "Hi Liam! Can I pay by card today? Have a good one!",
+        "Hi Era! Would you like an iced coffee? Thank you!"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Mesazhi nis me \"Hi Sara! Are you free on Friday afternoon?\" dhe mbyllet me \"See you soon!\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l20-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht këtë ftesë për «Mesazh mikut për kafe»: \"A je e lirë të shtunën? Takohemi për kafe në orën pesë.\"",
+      "acceptedEn": [
+        "Are you free on Saturday? Let's meet for coffee at five o'clock.",
+        "Are you free on Saturday? Let's meet for coffee at five.",
+        "Are you free on Saturday? Let's meet for coffee at five o'clock"
+      ],
+      "hintSq": "Përdor \"on Saturday\", \"Let's meet for coffee\" dhe \"at five o'clock\".",
+      "explanationSq": "Përkthimi i saktë: \"Are you free on Saturday? Let's meet for coffee at five o'clock.\"",
+      "errorTags": []
+    }
+  ]
+}

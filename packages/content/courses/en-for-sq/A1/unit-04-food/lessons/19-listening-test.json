@@ -1,0 +1,263 @@
+{
+  "id": "a1-u04-l19-listening-test",
+  "unitId": "a1-u04-food",
+  "order": 23,
+  "day": 7,
+  "section": 5,
+  "type": "listening",
+  "titleSq": "Test dëgjimi: Porositë, pazarët dhe mëngjesi",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Udhëzim për Testin e Dëgjimit (Njësia 4)",
+      "en": "Catch quantities (one loaf, two pancakes, six euros)  •  Catch 'some/any' & 'for here/to go'  •  Catch /w/ vs /v/",
+      "noteSq": "Dëgjo me kujdes çdo regjistrim para se të zgjedhësh përgjigjen. Përqendrohu te numrat, çmimet, ushqimet e porositura dhe mohimet ('without sugar', 'no honey left', 'cash only')."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Çfarë të dëgjosh me vëmendje",
+      "items": [
+        {
+          "en": "One black coffee without sugar and a bottle of still water.",
+          "sq": "Një kafe e zezë pa sheqer dhe një shishe ujë pa gaz.",
+          "tokens": [
+            "One",
+            "black",
+            "coffee",
+            "without",
+            "sugar",
+            "and",
+            "a",
+            "bottle",
+            "of",
+            "still",
+            "water"
+          ]
+        },
+        {
+          "en": "That comes to nine euros altogether. Cash only at this stand.",
+          "sq": "Bën nëntë euro gjithsej. Vetëm para kesh te kjo tezgë.",
+          "tokens": [
+            "That",
+            "comes",
+            "to",
+            "nine",
+            "euros",
+            "altogether",
+            "Cash",
+            "only",
+            "at",
+            "this",
+            "stand"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l19-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo porosinë në kafene dhe zgjidh çfarë do të paguajë klientja:",
+      "audioTextEn": "I would like a medium iced coffee and a cheese sandwich to go. How much is that? Six euros, please.",
+      "options": [
+        "Katër euro",
+        "Gjashtë euro",
+        "Tetë euro",
+        "Nëntë euro"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në fund të regjistrimit dëgjohet qartë çmimi: \"Six euros, please.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l19-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo porosinë e drekës dhe zgjidh si e do klientja kafenë e saj:",
+      "audioTextEn": "After lunch, I would like a black coffee without sugar, and then the bill, please.",
+      "options": [
+        "Kafe të ftohtë me akull dhe qumësht",
+        "Kafe të gjatë me dy lugë sheqer",
+        "Çaj jeshil me mjaltë dhe limon",
+        "Kafe të zezë pa sheqer"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Klientja kërkon \"a black coffee without sugar\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l19-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo bisedën në furrë dhe zgjidh cilin produkt NUK e kanë më:",
+      "audioTextEn": "We have warm bread, fresh pancakes, and peach jam, but we do not have any honey left today.",
+      "options": [
+        "Mjaltë (honey)",
+        "Bukë të ngrohtë (warm bread)",
+        "Petulla të freskëta (fresh pancakes)",
+        "Reçel pjeshke (peach jam)"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Furrtari thotë: \"we do not have any honey left today.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l19-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo njoftimin e pazarit të fundjavës dhe zgjidh këshillën e saktë:",
+      "audioTextEn": "You can buy fresh bread, red apples, and vegetables here, but small stands accept cash only.",
+      "options": [
+        "Tezgat e vogla pranojnë vetëm kartë bankare.",
+        "Pazari i fundjavës është i hapur vetëm të hënën.",
+        "Tezgat e vogla pranojnë vetëm para në dorë (kesh).",
+        "Mollët e kuqe shiten vetëm bashkë me rrobat."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Njoftimi paralajmëron: \"small stands accept cash only.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l19-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo përshkrimin e mëngjesit dhe zgjidh çfarë gatuan babai:",
+      "audioTextEn": "My father cooks a warm omelet with fresh tomatoes, green cucumber, and a little olive oil.",
+      "options": [
+        "Një omëletë të ngrohtë me domate, kastravec dhe pak vaj ulliri",
+        "Drithëra me qumësht të ftohtë dhe reçel pjeshke",
+        "Dy petulla të ngrohta me mjaltë dhe gjalpë",
+        "Supë perimesh me hudhër dhe bukë të thekur"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Babai gatuan \"a warm omelet with fresh tomatoes, green cucumber, and a little olive oil.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l19-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me vëmendje tingujt /w/ dhe /v/ dhe zgjidh fjalinë e saktë:",
+      "audioTextEn": "We want warm water and white wine with our vegetables.",
+      "options": [
+        "We want cold lemonade and red wine with our salad.",
+        "We want wet napkins and vinegar with our bread.",
+        "We want hot tea and fresh fruit after breakfast.",
+        "We want warm water and white wine with our vegetables."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjalia e saktë është: \"We want warm water and white wine with our vegetables.\"",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l19-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e kamarierit dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "How many glasses of fresh lemonade and how many paper napkins would you like?",
+      "options": [
+        "Sa kavanoza reçel dhe sa bukë të ngrohta dëshironi?",
+        "Sa gota limonadë të freskët dhe sa peceta letre do të donit?",
+        "Sa kushton një gotë limonadë dhe një sanduiç me djathë?",
+        "A dëshironi limonadën këtu apo me vete?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'glasses of fresh lemonade' = gota limonade të freskët; 'paper napkins' = peceta letre.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l19-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo çfarë bën Drita në kuzhinë dhe zgjidh pajisjen që ajo përdor:",
+      "audioTextEn": "Drita wakes up early and boils cold water in the silver kettle for herbal tea.",
+      "options": [
+        "Një tas i madh qelqi",
+        "Një thikë e mprehtë kuzhine",
+        "Një çajnik i argjendtë (silver kettle)",
+        "Një shishe e madhe uji"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Drita zien ujin \"in the silver kettle\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l19-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe që përsëritet në bisedat e mëngjesit (shalqi):",
+      "sentenceWithBlank": "Drita slices sweet ___ and ripe peaches into a large bowl.",
+      "accepted": [
+        "watermelon"
+      ],
+      "options": [
+        "watermelon",
+        "lemonade",
+        "cucumber",
+        "vinegar"
+      ],
+      "explanationSq": "Fjala e duhur është 'watermelon' (shalqi).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l19-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e dëgjuar në arkë: \"A mund ta marrim llogarinë dhe të paguajmë me kartë?\"",
+      "tokens": [
+        "Can",
+        "we",
+        "have",
+        "the",
+        "bill",
+        "and",
+        "pay",
+        "by",
+        "card",
+        "with",
+        "is",
+        "a"
+      ],
+      "acceptedEn": [
+        "Can we have the bill and pay by card?",
+        "Can we have the bill and pay by card"
+      ],
+      "explanationSq": "Shprehja e plotë e sjellshme: \"Can we have the bill and pay by card?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l19-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e pyetjes: \"Sa kavanoza mjaltë ju duhen?\"",
+      "tokens": [
+        "jars",
+        "need",
+        "many",
+        "do",
+        "of",
+        "How",
+        "you",
+        "honey"
+      ],
+      "acceptedEn": [
+        "How many jars of honey do you need?",
+        "How many jars of honey do you need"
+      ],
+      "explanationSq": "'jars' është i numërueshëm në shumës -> \"How many jars of honey do you need?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l19-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Askush nuk pi pije të gazuara; të gjithë shijojnë limonadë të freskët.\"",
+      "acceptedEn": [
+        "Nobody drinks soda; everyone enjoys fresh lemonade.",
+        "Nobody drinks soda, everyone enjoys fresh lemonade.",
+        "Nobody drinks soda; everyone enjoys fresh lemonade"
+      ],
+      "hintSq": "Përdor \"Nobody drinks soda\" dhe \"everyone enjoys fresh lemonade\".",
+      "explanationSq": "Në anglisht thuhet: \"Nobody drinks soda; everyone enjoys fresh lemonade.\"",
+      "errorTags": []
+    }
+  ]
+}

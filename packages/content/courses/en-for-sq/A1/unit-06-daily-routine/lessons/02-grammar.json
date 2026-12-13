@@ -2,16 +2,18 @@
   "id": "a1-u06-l02-grammar",
   "unitId": "a1-u06-daily-routine",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "Present Simple (-s në vetën e 3-të) dhe make vs do",
-  "estMinutes": 5,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
       "kind": "formula",
       "titleSq": "Present Simple (-s në vetën III) dhe make vs. do",
-      "en": "I / You / We / They + verb • He / She / It + verb-s / -es",
-      "noteSq": "Te veta e 3-të njëjës shtohet '-s' (works) ose '-es' pas -sh/-ch/-o/-ss (watches, goes). Kujto dallimin: 'make' për prodhim/ushqim, 'do' për detyra."
+      "en": "I / You / We / They + verb • He / She / It + verb-s / -es / -ies",
+      "noteSq": "Te veta e 3-të njëjës shtohet '-s' (works), '-es' pas -sh/-ch/-o/-ss/-x (washes, watches, goes), dhe '-ies' kur folja mbaron me bashkëtingëllore + y (studies). Kujto dallimin: 'make' për krijim/ushqim (make coffee, make breakfast), 'do' për detyra e aktivitete (do homework, do exercise)."
     },
     {
       "kind": "table",
@@ -31,20 +33,20 @@
         ],
         [
           "he / she / it",
-          "folja + -s / -es",
-          "She wakes up at 7. / He goes.",
+          "folja + -s / -es / -ies",
+          "She wakes up at 7. / He studies.",
           "Mos harro -s!"
         ],
         [
           "make",
           "krijim, ushqim, vendim",
-          "make coffee, make breakfast",
+          "make coffee, make breakfast, make the bed",
           "Jo 'do coffee'"
         ],
         [
           "do",
           "punë, detyra, ushtrime",
-          "do homework, do exercise",
+          "do homework, do exercise, do the laundry",
           "Jo 'make homework'"
         ]
       ]
@@ -81,6 +83,52 @@
             "every",
             "day"
           ]
+        },
+        {
+          "en": "My sister studies English for one hour every evening.",
+          "sq": "Motra ime studion anglisht për një orë çdo mbrëmje.",
+          "tokens": [
+            "My",
+            "sister",
+            "studies",
+            "English",
+            "for",
+            "one",
+            "hour",
+            "every",
+            "evening"
+          ]
+        },
+        {
+          "en": "Ardit washes his face and makes breakfast before seven.",
+          "sq": "Arditi lan fytyrën dhe përgatit mëngjesin para orës shtatë.",
+          "tokens": [
+            "Ardit",
+            "washes",
+            "his",
+            "face",
+            "and",
+            "makes",
+            "breakfast",
+            "before",
+            "seven"
+          ]
+        },
+        {
+          "en": "We do exercise in the park three times a week.",
+          "sq": "Ne bëjmë ushtrime fizike në park tri herë në javë.",
+          "tokens": [
+            "We",
+            "do",
+            "exercise",
+            "in",
+            "the",
+            "park",
+            "three",
+            "times",
+            "a",
+            "week"
+          ]
         }
       ]
     },
@@ -90,6 +138,32 @@
       "wrong": "She work in Prishtina. / I do coffee every morning.",
       "right": "She works in Prishtina. / I make coffee every morning.",
       "whySq": "Folja me 'he/she/it' merr gjithmonë '-s', ndërsa përgatitja e kafesë e ushqimit përdor 'make'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjali ka formën e saktë të foljes në vetën e 3-të njëjës?",
+      "options": [
+        "My brother watch the news at eight.",
+        "My brother watches the news at eight.",
+        "My brother watching the news at eight.",
+        "My brother watchs the news at eight."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Foljet që mbarojnë me '-ch' (si 'watch') marrin '-es' te he/she/it: 'watches'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cili kombinim me 'make' ose 'do' është i saktë në anglisht?",
+      "options": [
+        "She does breakfast every morning.",
+        "He makes his homework at six.",
+        "She makes breakfast and does exercise.",
+        "They make the laundry on Sunday."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për ushqimin përdorim 'make' (make breakfast), ndërsa për ushtrimet fizike dhe punët e shtëpisë përdorim 'do' (do exercise, do the laundry)."
     }
   ],
   "grammarTopic": {

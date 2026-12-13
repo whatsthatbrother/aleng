@@ -1,0 +1,221 @@
+{
+  "id": "a1-u05-l06-dialog-practice",
+  "unitId": "a1-u05-home",
+  "order": 7,
+  "day": 3,
+  "section": 2,
+  "type": "listening",
+  "titleSq": "Praktikë dialogu: Check-in në hotel",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-04-hotel-checkin",
+  "exercises": [
+    {
+      "id": "a1-u05-l06-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Markut në «Check-in në hotel» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Good evening! Welcome to City Hotel. How may I help you?",
+      "options": [
+        "Good morning! Welcome to City Hotel. How may I help you?",
+        "Good evening! Welcome to City Hotel. How may I help you?",
+        "Good evening! Welcome to Plaza Hotel. How can I help you?",
+        "Good afternoon! Welcome to City Hotel. Do you need a room?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Marku e hap bisedën me: \"Good evening! Welcome to City Hotel. How may I help you?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l06-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Check-in në hotel», në emër të kujt është rezervimi i dhomës?",
+      "options": [
+        "Në emër të Klea Berishës",
+        "Në emër të Mark Berishës",
+        "Në emër të Gent Kelmendit",
+        "Në emër të Lori Hoxhës"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Klea thotë: \"I have a reservation under Klea Berisha.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l06-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë dokumenti i kërkon recepsionisti Mark Kleas para se t'i japë çelësin?",
+      "options": [
+        "Kartën e kreditit",
+        "Biletën e udhëtimit",
+        "Pasaportën e saj",
+        "Konfirmimin me email"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Marku pyet me mirësjellje: \"Could you show me your passport, please?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l06-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Në cilin kat ndodhet dhoma e Kleas në City Hotel?",
+      "options": [
+        "Në katin e parë",
+        "Në katin e dytë",
+        "Në katin e katërt",
+        "Në katin e tretë"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Marku i tregon: \"Your room is on the third floor.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l06-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Kleas në «Check-in në hotel» dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Here you go! What time is breakfast tomorrow morning?",
+      "options": [
+        "Urdhëroni! Në çfarë ore mbyllet recepsioni sot në mbrëmje?",
+        "Urdhëroni! Në çfarë ore është darka sonte në restorant?",
+        "Urdhëroni! Në çfarë ore është mëngjesi nesër në mëngjes?",
+        "Faleminderit! Në cilin kat shërbehet kafja e mëngjesit?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "\"What time is breakfast tomorrow morning?\" = \"Në çfarë ore është mëngjesi nesër në mëngjes?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l06-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas Markut, gjatë cilave orë shërbehet mëngjesi në City Hotel?",
+      "options": [
+        "Nga ora gjashtë deri në nëntë",
+        "Nga ora shtatë deri në dhjetë",
+        "Nga ora tetë deri në njëmbëdhjetë",
+        "Nga ora shtatë deri në nëntë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Marku përgjigjet: \"Breakfast is from seven to ten o'clock.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l06-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Kleas në City Hotel:",
+      "sentenceWithBlank": "Hi, I'd like to check in, please. I have a ___ under Klea Berisha.",
+      "accepted": [
+        "reservation"
+      ],
+      "options": [
+        "reservation",
+        "passport",
+        "breakfast",
+        "balcony"
+      ],
+      "explanationSq": "Për të thënë që ke rezervuar dhomë në hotel përdoret \"I have a reservation\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l06-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e saktë për katin e dhomës në «Check-in në hotel»:",
+      "sentenceWithBlank": "Your room is ___ the third floor.",
+      "accepted": [
+        "on"
+      ],
+      "options": [
+        "on",
+        "in",
+        "under",
+        "at"
+      ],
+      "explanationSq": "Për katet e ndërtesave në anglisht përdoret gjithmonë parafjala \"on\" (on the third floor).",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l06-ex09",
+      "kind": "word_bank",
+      "promptSq": "Formo fjalinë e Markut kur i jep Kleas çelësin e dhomës:",
+      "tokens": [
+        "Here",
+        "is",
+        "your",
+        "room",
+        "key",
+        "are",
+        "door",
+        "my"
+      ],
+      "acceptedEn": [
+        "Here is your room key.",
+        "Here is your room key"
+      ],
+      "explanationSq": "Marku thotë: \"Here is your room key.\" (Ja çelësi i dhomës suaj.)",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l06-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për të formuar pyetjen e mirësjellshme të Markut për pasaportën:",
+      "tokens": [
+        "passport",
+        "show",
+        "me",
+        "Could",
+        "your",
+        "you"
+      ],
+      "acceptedEn": [
+        "Could you show me your passport?",
+        "Could you show me your passport"
+      ],
+      "explanationSq": "Pyetja e mirësjellshme formohet me rendin: Could + you + show + me + your passport?",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u05-l06-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe shprehjen e Kleas në City Hotel: 'Dhoma juaj është në katin e tretë.'",
+      "acceptedEn": [
+        "Your room is on the third floor.",
+        "Your room is on the third floor"
+      ],
+      "hintSq": "Përdor 'on the third floor'.",
+      "explanationSq": "Përkthimi i saktë nga dialogu është: \"Your room is on the third floor.\"",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l06-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat kyçe të dialogut «Check-in në hotel» me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "I'd like to check in",
+          "sq": "Do të doja të bëj check-in"
+        },
+        {
+          "id": "p2",
+          "en": "on the third floor",
+          "sq": "në katin e tretë"
+        },
+        {
+          "id": "p3",
+          "en": "Here is your room key",
+          "sq": "Ja çelësi i dhomës suaj"
+        },
+        {
+          "id": "p4",
+          "en": "Enjoy your stay!",
+          "sq": "Këndshëm qëndrimin!"
+        }
+      ],
+      "explanationSq": "Këto katër shprehje përdoren në pothuajse çdo recepsion hoteli në gjuhën angleze.",
+      "errorTags": []
+    }
+  ]
+}

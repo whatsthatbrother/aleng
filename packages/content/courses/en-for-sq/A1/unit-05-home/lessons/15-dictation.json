@@ -1,0 +1,295 @@
+{
+  "id": "a1-u05-l15-dictation",
+  "unitId": "a1-u05-home",
+  "order": 18,
+  "day": 6,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktim: Dëgjo dhe shkruaj saktë fjalët e shtëpisë",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Strategjia e diktimit për fjalorin e shtëpisë",
+      "en": "Listen -> Catch contractions (there's, don't, can't) -> Check compound nouns",
+      "noteSq": "Në diktimin e Njësisë 5 kushto vëmendje dy gjërave: fjalëve të përbëra që shkruhen bashkë (bookshelf, dishwasher, nightstand, bathtub, doormat) dhe fjalëve me tingullin /æ/ (mat, pan, flat, lamp)."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali tipike për diktim në Njësinë 5",
+      "items": [
+        {
+          "en": "There's a tall bookshelf next to the armchair.",
+          "sq": "Ka një raft të lartë librash pranë kolltukut.",
+          "tokens": [
+            "There's",
+            "a",
+            "tall",
+            "bookshelf",
+            "next",
+            "to",
+            "the",
+            "armchair"
+          ]
+        },
+        {
+          "en": "Don't forget to put the plates in the dishwasher.",
+          "sq": "Mos harro t'i vendosësh pjatat në enëlarëse.",
+          "tokens": [
+            "Don't",
+            "forget",
+            "to",
+            "put",
+            "the",
+            "plates",
+            "in",
+            "the",
+            "dishwasher"
+          ]
+        },
+        {
+          "en": "Cold water runs from the silver kitchen faucet.",
+          "sq": "Uji i ftohtë rrjedh nga rubineti i argjendtë i kuzhinës.",
+          "tokens": [
+            "Cold",
+            "water",
+            "runs",
+            "from",
+            "the",
+            "silver",
+            "kitchen",
+            "faucet"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes shkrimin e fjalëve që dëgjohen ndryshe",
+      "wrong": "Put the kap in the kabord above the foset.",
+      "right": "Put the cup in the cupboard above the faucet.",
+      "whySq": "'cupboard' ka shkronjë 'p' të heshtur (/ˈkʌbərd/), dhe 'faucet' shkruhet me 'au' dhe 'c'. Praktikoji me vëmendje në diktim."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u05-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin dhe zgjidh shkrimin plotësisht të saktë:",
+      "audioTextEn": "There's a bright doormat near the front door.",
+      "options": [
+        "Theres a brite dormat near the front dor.",
+        "There's a bright doormat near the front door.",
+        "There's a bright doormat neer the frant door.",
+        "Theirs a bright doormat near the front door."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Kujdes apostrofin te 'There's' dhe shkrimin e fjalës së përbërë 'doormat'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u05-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e kuzhinës dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Put the clean cups in the cupboard above the sink.",
+      "options": [
+        "Put the clean cups in the cupboard above the sink.",
+        "Put the cleen cups in the cubord above the sink.",
+        "Put the clean cups in the cupboard above the think.",
+        "Put the clean kups in the cupbord above the sink."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'cupboard' (dollap enësh) shkruhet me 'pb', edhe pse 'p'-ja nuk shqiptohet.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u05-l15-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin me kontraktime dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Don't leave wet dishes on the wooden counter.",
+      "options": [
+        "Dont leave wet dishez on the wuden counter.",
+        "Don't live wet dishes on the wooden counter.",
+        "Don't leave wet dishes on the wooden counter.",
+        "Don't leave wet dishes on the wooden caunter."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'leave' (lë) ka 'ea', 'dishes' ka '-es' dhe 'counter' ka 'ou'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u05-l15-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalët e dhomës së gjumit dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Her bedroom has a firm mattress and a nightstand.",
+      "options": [
+        "Her bedrum has a firm matres and a naitstand.",
+        "Her bedroom has a firm matress and a nightstend.",
+        "Her bedroom has a ferm mattress and a nightstand.",
+        "Her bedroom has a firm mattress and a nightstand."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'mattress' shkruhet me dy 't' dhe dy 's', ndërsa 'nightstand' ka 'gh' të heshtur.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u05-l15-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen për pajisjet dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Can I use the microwave and the toaster?",
+      "options": [
+        "Can I use the maikrowave and the toster?",
+        "Can I use the microwave and the toaster?",
+        "Can I yuz the microwave and the toaster?",
+        "Can I use the microwav and the toester?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'microwave' (mikrovalë) dhe 'toaster' (thekëse buke me 'oa') shkruhen kështu.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u05-l15-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë me fjalë /æ/ dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "There is a black pan next to the red lamp.",
+      "options": [
+        "There is a black pen next to the red lamp.",
+        "There is a blak pan next to the red lemp.",
+        "There is a black pan next to the red lamp.",
+        "There is a black pan nekst to the red lamp."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Dallo 'pan' (tigan, me 'a') nga 'pen' (stilolaps) dhe 'lamp' (me 'a').",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l15-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Shkruaj fjalën e saktë të banjos (rubinet — kujdes shkrimin me 'au'):",
+      "sentenceWithBlank": "Please turn off the silver ___ after washing your hands.",
+      "accepted": [
+        "faucet"
+      ],
+      "options": [
+        "faucet",
+        "foset",
+        "fauset",
+        "faucit"
+      ],
+      "explanationSq": "Shkrimi i saktë është 'faucet' (f-a-u-c-e-t).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u05-l15-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e përbërë për raftin e librave:",
+      "sentenceWithBlank": "My English novels are on the tall wooden ___.",
+      "accepted": [
+        "bookshelf"
+      ],
+      "options": [
+        "bookshelf",
+        "bukshalf",
+        "bookshelv",
+        "bookself"
+      ],
+      "explanationSq": "'book' + 'shelf' = 'bookshelf' (raft librash).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u05-l15-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e diktuar: 'Nuk mund ta dëgjojmë trafikun në dhomën e gjumit.'",
+      "tokens": [
+        "We",
+        "can't",
+        "hear",
+        "the",
+        "traffic",
+        "in",
+        "the",
+        "bedroom",
+        "here",
+        "don't"
+      ],
+      "acceptedEn": [
+        "We can't hear the traffic in the bedroom.",
+        "We can't hear the traffic in the bedroom"
+      ],
+      "explanationSq": "Kujdes dallimin në shkrim mes 'hear' (dëgjoj) dhe 'here' (këtu).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u05-l15-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e diktuar mbi dhomën e ndenjjes:",
+      "tokens": [
+        "sofa",
+        "wool",
+        "rug",
+        "a",
+        "under",
+        "There's",
+        "the"
+      ],
+      "acceptedEn": [
+        "There's a wool rug under the sofa.",
+        "There's a wool rug under the sofa"
+      ],
+      "explanationSq": "Fjalia e saktë është: \"There's a wool rug under the sofa.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l15-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht me drejtshkrim të saktë: 'Vendosi pjatat në enëlarëse.'",
+      "acceptedEn": [
+        "Put the plates in the dishwasher.",
+        "Put the plates in the dishwasher",
+        "Put the dishes in the dishwasher.",
+        "Put the dishes in the dishwasher"
+      ],
+      "hintSq": "Përdor 'Put the plates in the dishwasher.'",
+      "explanationSq": "Kujdes shkrimin e fjalës 'dishwasher' (dish + washer).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u05-l15-ex12",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e fundit të diktimit dhe zgjidh variantin plotësisht të saktë:",
+      "audioTextEn": "Our apartment is on the fourth floor near the park.",
+      "options": [
+        "Our apartment is on the forth flor near the park.",
+        "Are apartment is on the fourth floor near the park.",
+        "Our apartament is on the fourth floor near the park.",
+        "Our apartment is on the fourth floor near the park."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Kujdes: 'apartment' (jo 'apartament' si në shqip), 'fourth' (me 'ou') dhe 'floor' (me dy 'o').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    }
+  ]
+}

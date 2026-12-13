@@ -1,0 +1,237 @@
+{
+  "id": "a1-u05-l16-error-review",
+  "unitId": "a1-u05-home",
+  "order": 20,
+  "day": 7,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Rishikim gabimesh: Kurthet tipike në Njësinë 5",
+  "estMinutes": 10,
+  "xp": 20,
+  "exercises": [
+    {
+      "id": "a1-u05-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej dhe korrigjo gabimin tipik shqip-anglisht: \"In our kitchen has a small dishwasher.\"",
+      "options": [
+        "There is a small dishwasher in our kitchen.",
+        "In our kitchen have a small dishwasher.",
+        "There are a small dishwasher in our kitchen.",
+        "Has a small dishwasher in our kitchen."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kur tregojmë se diçka ekziston në një vend, përdorim 'There is' (njëjës), kurrë 'has/have'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e korrigjon saktë gabimin \"There is three rugs in the house\"?",
+      "options": [
+        "There is three rug in the house.",
+        "There are three rugs in the house.",
+        "Have three rugs in the house.",
+        "It are three rugs in the house."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'three rugs' është shumës, ndaj kërkon 'There are', jo 'There is'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej variantin e saktë në vend të gabimit: \"Can I to open the living room window?\"",
+      "options": [
+        "Do I can open the living room window?",
+        "Can I opening the living room window?",
+        "Can I open the living room window?",
+        "I can to open the living room window?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas foljes modale 'can' NUK përdoret kurrë 'to' dhe as 'do': 'Can I open...?'",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Korrigjo gabimin në urdhëroren mohore: \"No forget to turn off the faucet!\"",
+      "options": [
+        "Not forget to turn off the faucet!",
+        "Doesn't forget to turn off the faucet!",
+        "No forgetting to turn off the faucet!",
+        "Don't forget to turn off the faucet!"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Urdhërorja mohore në anglisht formohet gjithmonë me 'Don't + folja bazë'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo parafjalën e gabuar (jo 'in home', por ...):",
+      "sentenceWithBlank": "My parents are ___ home every Sunday evening.",
+      "accepted": [
+        "at"
+      ],
+      "options": [
+        "at",
+        "in",
+        "to",
+        "on"
+      ],
+      "explanationSq": "Shprehja fikse në anglisht është 'at home' (pa 'in' dhe pa 'the').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo parafjalën e gabuar për katin e apartamentit (jo 'in the fourth floor'):",
+      "sentenceWithBlank": "Lori's cozy flat is ___ the fourth floor.",
+      "accepted": [
+        "on"
+      ],
+      "options": [
+        "on",
+        "in",
+        "at",
+        "under"
+      ],
+      "explanationSq": "Katet e ndërtesave marrin gjithmonë parafjalën 'on' (on the fourth floor).",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë parafjalën 'next to' (pa lënë 'to' jashtë)?",
+      "options": [
+        "The tall bookshelf is next to the armchair.",
+        "The tall bookshelf is next the armchair.",
+        "The tall bookshelf is next of the armchair.",
+        "The tall bookshelf is next at the armchair."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Parafjala e përbërë është gjithmonë 'next to' (ngjitur me / pranë), kurrë vetëm 'next'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo foljen e gabuar në shprehjen 'Ndjehu si në shtëpinë tënde' (jo 'Do yourself...'):",
+      "sentenceWithBlank": "Welcome! Please ___ yourself at home.",
+      "accepted": [
+        "make"
+      ],
+      "options": [
+        "make",
+        "do",
+        "be",
+        "take"
+      ],
+      "explanationSq": "Shprehja fikse përdor foljen 'make': 'Make yourself at home!'",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo katër versione të fjalisë dhe zgjidh të vetmen pa asnjë gabim:",
+      "audioTextEn": "He can warm his dinner in the microwave.",
+      "options": [
+        "He cans warm his dinner in the microwave.",
+        "He can warm his dinner in the microwave.",
+        "He can to warm his dinner in the microwave.",
+        "He can warms his dinner in the microwave."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "As 'can' dhe as folja pas saj ('warm') nuk marrin '-s' dhe nuk kanë 'to'.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex10",
+      "kind": "word_bank",
+      "promptSq": "Korrigjo dhe ndërto fjalinë e saktë për 'Ka dy llamba mbi komodina':",
+      "tokens": [
+        "There",
+        "are",
+        "two",
+        "lamps",
+        "on",
+        "the",
+        "nightstands",
+        "is",
+        "Has",
+        "in"
+      ],
+      "acceptedEn": [
+        "There are two lamps on the nightstands.",
+        "There are two lamps on the nightstands"
+      ],
+      "explanationSq": "Shumësi kërkon 'There are', dhe sipërfaqja kërkon 'on'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke shmangur gabimet me 'no' dhe 'to': 'Mos e lër derën e ballkonit hapur.'",
+      "acceptedEn": [
+        "Don't leave the balcony door open.",
+        "Don't leave the balcony door open",
+        "Do not leave the balcony door open.",
+        "Do not leave the balcony door open"
+      ],
+      "hintSq": "Fillo me 'Don't leave...'",
+      "explanationSq": "'Don't leave the balcony door open.' — përdorim 'Don't + folja bazë', jo 'No leave'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u05-l16-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilin gabim të shpeshtë me formën e tij të korrigjuar:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Has a rug under the sofa ->",
+          "sq": "There is a rug under the sofa."
+        },
+        {
+          "id": "p2",
+          "en": "Can I to use the sink? ->",
+          "sq": "Can I use the sink?"
+        },
+        {
+          "id": "p3",
+          "en": "No touch the hot pan! ->",
+          "sq": "Don't touch the hot pan!"
+        },
+        {
+          "id": "p4",
+          "en": "I am in home now. ->",
+          "sq": "I am at home now."
+        }
+      ],
+      "explanationSq": "Shmangia e këtyre katër kurtheve e bën anglishten tënde menjëherë më të pastër dhe natyrale.",
+      "errorTags": []
+    }
+  ]
+}

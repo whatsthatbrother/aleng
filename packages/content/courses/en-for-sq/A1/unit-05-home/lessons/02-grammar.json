@@ -2,9 +2,11 @@
   "id": "a1-u05-l02-grammar",
   "unitId": "a1-u05-home",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "There is / There are dhe vendndodhja",
-  "estMinutes": 5,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
@@ -80,6 +82,49 @@
             "the",
             "bed"
           ]
+        },
+        {
+          "en": "The house keys are on the kitchen table.",
+          "sq": "Çelësat e shtëpisë janë mbi tavolinën e kuzhinës.",
+          "tokens": [
+            "The",
+            "house",
+            "keys",
+            "are",
+            "on",
+            "the",
+            "kitchen",
+            "table"
+          ]
+        },
+        {
+          "en": "There is a warm rug under the wooden chair.",
+          "sq": "Ka një qilim të ngrohtë poshtë karriges prej druri.",
+          "tokens": [
+            "There",
+            "is",
+            "a",
+            "warm",
+            "rug",
+            "under",
+            "the",
+            "wooden",
+            "chair"
+          ]
+        },
+        {
+          "en": "Is there a quiet balcony in your apartment?",
+          "sq": "A ka një ballkon të qetë në apartamentin tënd?",
+          "tokens": [
+            "Is",
+            "there",
+            "a",
+            "quiet",
+            "balcony",
+            "in",
+            "your",
+            "apartment"
+          ]
         }
       ]
     },
@@ -89,6 +134,32 @@
       "wrong": "In the room has two beds. / There is four chairs.",
       "right": "There are two beds in the room. / There are four chairs.",
       "whySq": "Anglishtja kërkon kryefjalën formale 'There', dhe folja (is/are) përshtatet me emrin që vjen pas saj."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Si thua saktë 'Ka dy karrige pranë dritares'?",
+      "options": [
+        "Has two chairs next to the window.",
+        "There is two chairs next to the window.",
+        "There are two chairs next to the window.",
+        "They have two chairs next to the window."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për shumës ('two chairs') përdoret 'There are', kurrë 'Has' dhe as 'There is'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila parafjalë tregon se qeni fle poshtë tavolinës?",
+      "options": [
+        "on the table",
+        "under the table",
+        "in the table",
+        "next to the table"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'under' do të thotë 'poshtë / nën', ndërsa 'on' = mbi, 'in' = brenda dhe 'next to' = ngjitur me."
     }
   ],
   "grammarTopic": {

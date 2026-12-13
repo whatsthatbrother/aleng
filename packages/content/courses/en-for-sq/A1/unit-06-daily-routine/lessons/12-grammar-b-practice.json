@@ -1,0 +1,281 @@
+{
+  "id": "a1-u06-l12-grammar-b-practice",
+  "unitId": "a1-u06-daily-routine",
+  "order": 15,
+  "day": 4,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore B: Pyetje, mohore dhe shpeshtësia",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Ushtrim intensiv: Do / Does dhe ndajfoljet e shpeshtësisë",
+      "en": "Wh-word + do/does + S + verb? • S + don't/doesn't + verb • S + never + verb",
+      "noteSq": "Praktiko pyetjet me fjalë pyetëse ('What time do you...?', 'When does she...?'), përgjigjet e shkurtra ('Yes, I do / No, he doesn't') dhe përdorimin e saktë të 'always, usually, often, sometimes, never'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Pyetje dhe përgjigje model",
+      "items": [
+        {
+          "en": "What time does your father leave for work?",
+          "sq": "Në ç'orë niset babai yt për në punë?",
+          "tokens": [
+            "What",
+            "time",
+            "does",
+            "your",
+            "father",
+            "leave",
+            "for",
+            "work"
+          ]
+        },
+        {
+          "en": "We do not watch television before noon.",
+          "sq": "Ne nuk shohim televizor para mesditës.",
+          "tokens": [
+            "We",
+            "do",
+            "not",
+            "watch",
+            "television",
+            "before",
+            "noon"
+          ]
+        },
+        {
+          "en": "She never skips breakfast on busy weekdays.",
+          "sq": "Ajo nuk e anashkalon kurrë mëngjesin në ditët e zëna të javës.",
+          "tokens": [
+            "She",
+            "never",
+            "skips",
+            "breakfast",
+            "on",
+            "busy",
+            "weekdays"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l12-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen me fjalën ndihmëse të duhur:",
+      "sentenceWithBlank": "What time ___ your sister get home from university?",
+      "accepted": [
+        "does"
+      ],
+      "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+      ],
+      "explanationSq": "Me 'your sister' (she) përdorim 'does' dhe foljen bazë 'get'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l12-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë mohore për 'they':",
+      "sentenceWithBlank": "They ___ order fast food during the work week.",
+      "accepted": [
+        "don't",
+        "do not"
+      ],
+      "options": [
+        "doesn't",
+        "don't",
+        "aren't",
+        "not"
+      ],
+      "explanationSq": "Me 'they' mohimi në Present Simple bëhet me 'don't' (do not).",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l12-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje me fjalën pyetëse 'When' është plotësisht e saktë?",
+      "options": [
+        "When does Erion study English?",
+        "When does Erion studies English?",
+        "When Erion studies English?",
+        "When do Erion study English?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Rendi i saktë: 'When + does + Erion + study (forma bazë)?'",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l12-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Një mik të pyet: \"Do you take the bus to work?\" Cila përgjigje e shkurtër mohore është e saktë?",
+      "options": [
+        "No, I am not.",
+        "No, I doesn't.",
+        "No, I don't.",
+        "No, I not take."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pyetjes 'Do you...?' i përgjigjemi shkurt me 'Yes, I do.' ose 'No, I don't.'",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l12-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka formën e saktë me 'never' për vetën e tretë njëjës?",
+      "options": [
+        "Altin doesn't never oversleep on Monday.",
+        "Altin never oversleep on Monday.",
+        "Altin don't oversleep never on Monday.",
+        "Altin never oversleeps on Monday."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Me 'never' folja rri në pohore dhe merr '-s' te veta III: \"Altin never oversleeps on Monday.\"",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l12-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh variantin gramatikisht të saktë:",
+      "audioTextEn": "She doesn't drink coffee in the evening.",
+      "options": [
+        "She don't drink coffee in the evening.",
+        "She doesn't drink coffee in the evening.",
+        "She doesn't drinks coffee in the evening.",
+        "She not drinks coffee in the evening."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'doesn't' folja është 'drink' (pa '-s'): \"She doesn't drink coffee in the evening.\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l12-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë me ndajfoljen e shpeshtësisë që ka kuptimin 'shpesh':",
+      "sentenceWithBlank": "We ___ walk through the park after dinner.",
+      "accepted": [
+        "often"
+      ],
+      "options": [
+        "never",
+        "often",
+        "rarely",
+        "seldom"
+      ],
+      "explanationSq": "'often' = shpesh. Vendoset para foljes kryesore 'walk'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l12-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen: \"A i lan ai enët pas darkës?\"",
+      "tokens": [
+        "Does",
+        "he",
+        "wash",
+        "the",
+        "dishes",
+        "after",
+        "dinner",
+        "washes",
+        "Do",
+        "is"
+      ],
+      "acceptedEn": [
+        "Does he wash the dishes after dinner?",
+        "Does he wash the dishes after dinner"
+      ],
+      "explanationSq": "Pyetja me 'Does' përdor foljen bazë 'wash': \"Does he wash the dishes after dinner?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l12-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ne shpesh marrim një pushim në mesditë.\"",
+      "tokens": [
+        "break",
+        "We",
+        "noon",
+        "take",
+        "often",
+        "a",
+        "at"
+      ],
+      "acceptedEn": [
+        "We often take a break at noon.",
+        "We often take a break at noon"
+      ],
+      "explanationSq": "'often' vjen para foljes 'take': \"We often take a break at noon.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l12-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka rendin e saktë të ndajfoljes 'sometimes' me foljen 'are'?",
+      "options": [
+        "We are sometimes tired on Friday night.",
+        "We sometimes are tired on Friday night.",
+        "Are we sometimes tired on Friday night.",
+        "We are tired sometimes on Friday night always."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pas foljes 'to be' (am/is/are), ndajfolja vendoset menjëherë pas saj: \"We are sometimes tired on Friday night.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l12-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"A vrapon ajo në park në mëngjes?\"",
+      "acceptedEn": [
+        "Does she jog in the park in the morning?",
+        "Does she jog in the park in the morning"
+      ],
+      "hintSq": "Nis pyetjen me 'Does she jog...?'",
+      "explanationSq": "Pyetja e saktë në anglisht: \"Does she jog in the park in the morning?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l12-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Nuk e anashkaloj kurrë mëngjesin.\"",
+      "acceptedEn": [
+        "I never skip breakfast.",
+        "I never skip breakfast"
+      ],
+      "hintSq": "Mos përdor 'don't' bashkë me 'never'!",
+      "explanationSq": "Me 'never' nuk përdoret 'don't': \"I never skip breakfast.\"",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_SUBJECT_DROP"
+      ]
+    }
+  ]
+}

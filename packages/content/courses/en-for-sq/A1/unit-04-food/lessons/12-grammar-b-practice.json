@@ -1,0 +1,280 @@
+{
+  "id": "a1-u04-l12-grammar-b-practice",
+  "unitId": "a1-u04-food",
+  "order": 15,
+  "day": 4,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore B: how much / many, would like dhe some / any",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përmbledhje praktike: pyetjet e sasisë dhe 'some / any'",
+      "en": "some (pohore & oferta me Would you like...?)  •  any (mohore & pyetje me Do you have...?)  •  How much / How many",
+      "noteSq": "Kujdes: edhe pse 'Would you like some tea?' është pyetje, përdorim 'some' (jo 'any') sepse po ofrojmë diçka me edukatë. Në pyetje të zakonshme ('Do you have any honey?') dhe mohore ('We do not have any honey') përdorim 'any'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në dialogë të shkurtër",
+      "items": [
+        {
+          "en": "Do you have any strawberry jam? — No, we do not have any left.",
+          "sq": "A keni reçel luleshtrydhesh? — Jo, nuk na ka mbetur fare.",
+          "tokens": [
+            "Do",
+            "you",
+            "have",
+            "any",
+            "strawberry",
+            "jam",
+            "No",
+            "we",
+            "do",
+            "not",
+            "have",
+            "any",
+            "left"
+          ]
+        },
+        {
+          "en": "How many cucumbers are in the kitchen? — There are three.",
+          "sq": "Sa kastravecë ka në kuzhinë? — Janë tre.",
+          "tokens": [
+            "How",
+            "many",
+            "cucumbers",
+            "are",
+            "in",
+            "the",
+            "kitchen",
+            "There",
+            "are",
+            "three"
+          ]
+        },
+        {
+          "en": "How much cereal do you eat for breakfast?",
+          "sq": "Sa drithëra ha për mëngjes?",
+          "tokens": [
+            "How",
+            "much",
+            "cereal",
+            "do",
+            "you",
+            "eat",
+            "for",
+            "breakfast"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l12-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Je në furrë dhe do të pyesësh nëse kanë mjaltë. Cila fjali është e saktë?",
+      "options": [
+        "Do you have a honey today?",
+        "Do you have many honey today?",
+        "Do you have any honey today?",
+        "Do you have honeys today?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Në pyetje të thjeshta për praninë e një ushqimi përdorim 'any' ('Do you have any honey?').",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l12-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Shitësi përgjigjet se nuk kanë më vaj ulliri. Cila fjali mohore është e saktë?",
+      "options": [
+        "We do not have some olive oil left.",
+        "We do not have any olive oil left.",
+        "We do not have many olive oil left.",
+        "We do not have a olive oil left."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në fjalitë mohore ('do not have') përdorim 'any', jo 'some'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l12-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'much' ose 'many':",
+      "sentenceWithBlank": "How ___ glasses of lemonade would you like?",
+      "accepted": [
+        "many"
+      ],
+      "options": [
+        "many",
+        "much",
+        "some"
+      ],
+      "explanationSq": "'Glasses' (gotat) janë të numërueshme në shumës, ndaj pyesim 'How many glasses of lemonade...?'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l12-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'much' ose 'many':",
+      "sentenceWithBlank": "How ___ garlic do you put in the tomato soup?",
+      "accepted": [
+        "much"
+      ],
+      "options": [
+        "much",
+        "many",
+        "any"
+      ],
+      "explanationSq": "'Garlic' trajtohet si emër i panumërueshëm, ndaj merr 'How much garlic'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l12-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo ofertën e sjellshme dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Would you like some homemade jam with your pancake?",
+      "options": [
+        "Would you like some homemade jam with your pancake?",
+        "Would you like any homemade jams with your pancake?",
+        "Do you want many homemade jam with your pancake?",
+        "Would you to like some homemade jam with your pancake?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Në oferta të sjellshme me 'Would you like...?' përdorim 'some' ('some homemade jam').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l12-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Do të pyesësh çmimin e pjeshkëve në pazar (shumës). Cila pyetje është e saktë?",
+      "options": [
+        "How many are these ripe peaches?",
+        "How much is these ripe peaches?",
+        "How many cost these ripe peaches?",
+        "How much are these ripe peaches?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Për çmimin e sendeve në shumës përdorim 'How much are...?' ('How much are these ripe peaches?').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l12-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'some' ose 'any' në fjalinë mohore:",
+      "sentenceWithBlank": "There isn't ___ cereal left in the kitchen.",
+      "accepted": [
+        "any"
+      ],
+      "options": [
+        "any",
+        "some",
+        "many"
+      ],
+      "explanationSq": "Me foljen mohore 'isn't' përdorim gjithmonë 'any' ('There isn't any cereal').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l12-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen: \"Sa sheqer dëshiron në çaj?\"",
+      "tokens": [
+        "How",
+        "much",
+        "sugar",
+        "would",
+        "you",
+        "like",
+        "in",
+        "your",
+        "tea",
+        "many",
+        "sugars",
+        "is"
+      ],
+      "acceptedEn": [
+        "How much sugar would you like in your tea?",
+        "How much sugar would you like in your tea"
+      ],
+      "explanationSq": "'Sugar' është i panumërueshëm ('How much sugar') dhe 'would you like' është forma e sjellshme.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l12-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"A do të donit të uleshit pranë dritares?\"",
+      "tokens": [
+        "by",
+        "Would",
+        "sit",
+        "window",
+        "like",
+        "you",
+        "the",
+        "to"
+      ],
+      "acceptedEn": [
+        "Would you like to sit by the window?",
+        "Would you like to sit by the window"
+      ],
+      "explanationSq": "Pas 'Would you like' vjen 'to + folje' ('Would you like to sit...').",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l12-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e sasisë dhe zgjidh përgjigjen logjike:",
+      "audioTextEn": "How many slices of watermelon would you like?",
+      "options": [
+        "It is five euros, please.",
+        "No, we do not have any honey.",
+        "Just two cold slices, please.",
+        "Yes, I boil water in the kettle."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'How many slices...?' kërkon një numër: \"Just two cold slices, please.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l12-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka përdorim të saktë të 'would like' dhe nyjës?",
+      "options": [
+        "She would like to eat omelet now.",
+        "She would like to eat an omelet now.",
+        "She would like eat an omelet now.",
+        "She would likes to eat an omelet now."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'would like' nuk merr '-s' në vetën e tretë ('She would like'), merr 'to' para foljes dhe 'an' para 'omelet'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u04-l12-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Sa kushtojnë këto dy petulla?\"",
+      "acceptedEn": [
+        "How much are these two pancakes?",
+        "How much are these two pancakes",
+        "How much do these two pancakes cost?"
+      ],
+      "hintSq": "Përdor \"How much are...\" për çmimin në shumës.",
+      "explanationSq": "Në anglisht thuhet: \"How much are these two pancakes?\"",
+      "errorTags": []
+    }
+  ]
+}

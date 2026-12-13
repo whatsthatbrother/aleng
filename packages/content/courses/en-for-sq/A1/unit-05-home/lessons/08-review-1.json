@@ -1,0 +1,232 @@
+{
+  "id": "a1-u05-l08-review-1",
+  "unitId": "a1-u05-home",
+  "order": 10,
+  "day": 4,
+  "section": 2,
+  "type": "review",
+  "titleSq": "Përsëritje 1: Dhomat, 'there is/are' dhe bisedat",
+  "estMinutes": 10,
+  "xp": 20,
+  "exercises": [
+    {
+      "id": "a1-u05-l08-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Po i tregon një miku dhomën e ndenjjes. Cila fjali është gramatikisht e saktë?",
+      "options": [
+        "In the living room has a big window.",
+        "There are a big window in the living room.",
+        "There is a big window in the living room.",
+        "The living room it has a big window."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për një send në njëjës ('a big window') përdorim 'There is', kurrë 'Has'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u05-l08-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'There is' ose 'There are' për kuzhinën e Gentit:",
+      "sentenceWithBlank": "___ four wooden chairs around the kitchen table.",
+      "accepted": [
+        "There are"
+      ],
+      "options": [
+        "There are",
+        "There is",
+        "Have",
+        "It is"
+      ],
+      "explanationSq": "'four wooden chairs' është në shumës, ndaj kërkon 'There are'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l08-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Ku ndodhen çelësat kur dikush thotë: \"The keys are under the newspaper on the desk\"?",
+      "options": [
+        "Poshtë gazetës mbi tryezën e punës",
+        "Mbi gazetën poshtë tryezës së punës",
+        "Brenda sirtarit të tryezës së punës",
+        "Pranë gazetës mbi krevatin e dhomës"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'under' = poshtë, 'on' = mbi, 'desk' = tryezë pune.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l08-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën e mikpritjes dhe zgjidh kuptimin e saj në shqip:",
+      "audioTextEn": "Come in! Make yourself at home, and leave your coat by the door.",
+      "options": [
+        "Mirupafshim! Faleminderit që na vizitove sot në shtëpi.",
+        "Hyr! Ndjehu si në shtëpinë tënde dhe lëre pallton te dera.",
+        "Më fal, ku ndodhet banjoja në këtë apartament të ri?",
+        "Urdhëro çelësin e dhomës suaj në katin e tretë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Make yourself at home' = 'Ndjehu si në shtëpinë tënde'; 'by the door' = 'te dera'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l08-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e saktë për shprehjen 'jam në shtëpi':",
+      "sentenceWithBlank": "Call me after six o'clock because I am ___ home.",
+      "accepted": [
+        "at"
+      ],
+      "options": [
+        "at",
+        "in",
+        "to",
+        "on"
+      ],
+      "explanationSq": "Me fjalën 'home' përdorim gjithmonë 'at home' (jo 'in home').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l08-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë në këtë fjali shqiptohet me zanoren e hapur /æ/?",
+      "options": [
+        "desk",
+        "shelf",
+        "bed",
+        "lamp"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'lamp' (/læmp/) ka zanoren /æ/, ndërsa 'desk', 'shelf' dhe 'bed' kanë /ɛ/.",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l08-ex07",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: 'Ka një ballkon të vogël pranë dhomës së gjumit.'",
+      "acceptedEn": [
+        "There is a small balcony next to the bedroom.",
+        "There is a small balcony next to the bedroom",
+        "There's a small balcony next to the bedroom.",
+        "There's a small balcony next to the bedroom"
+      ],
+      "hintSq": "Fillo me 'There is a small balcony...'",
+      "explanationSq": "Përdorim 'There is' (njëjës) + 'next to' (pranë / ngjitur me).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l08-ex08",
+      "kind": "word_bank",
+      "promptSq": "Formo pyetjen: 'A ka një tavolinë dhe karrige në kuzhinë?'",
+      "tokens": [
+        "Is",
+        "there",
+        "a",
+        "table",
+        "and",
+        "chairs",
+        "in",
+        "the",
+        "kitchen",
+        "Has",
+        "on"
+      ],
+      "acceptedEn": [
+        "Is there a table and chairs in the kitchen?",
+        "Is there a table and chairs in the kitchen"
+      ],
+      "explanationSq": "Pyetja me 'there is' formohet duke nxjerrë 'Is' përpara: 'Is there...?'",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u05-l08-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për të thënë: 'Dhoma e gjumit sheh nga kopshti i qetë.'",
+      "tokens": [
+        "garden",
+        "bedroom",
+        "faces",
+        "The",
+        "quiet",
+        "the"
+      ],
+      "acceptedEn": [
+        "The bedroom faces the quiet garden.",
+        "The bedroom faces the quiet garden"
+      ],
+      "explanationSq": "Rendi i saktë: kryefjala ('The bedroom') + folja ('faces') + kundrinori ('the quiet garden').",
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l08-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen në recepsionin e hotelit dhe zgjidh përgjigjen më të përshtatshme:",
+      "audioTextEn": "Excuse me, what floor is my room on?",
+      "options": [
+        "Your room is on the third floor, next to the elevator.",
+        "Breakfast is from seven to ten o'clock in the morning.",
+        "I have a reservation under Klea Berisha, please.",
+        "Thank you, please show me your passport at the desk."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pyetja 'what floor is my room on?' kërkon numrin e katit ('on the third floor').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l08-ex11",
+      "kind": "translate_en_sq",
+      "promptEn": "The kitchen is right next to the hallway.",
+      "acceptedSq": [
+        "Kuzhina është mu pranë korridorit.",
+        "Kuzhina është mu pranë korridorit",
+        "Kuzhina është pikërisht pranë korridorit.",
+        "Kuzhina është pikërisht pranë korridorit",
+        "Kuzhina është ngjitur me korridorin.",
+        "Kuzhina është ngjitur me korridorin"
+      ],
+      "explanationSq": "'right next to' = 'mu pranë / ngjitur me'; 'hallway' = 'korridor'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l08-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët dhe shprehjet e deritanishme të Njësisë 5 me kuptimin e saktë:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "living room",
+          "sq": "dhomë ndenjeje"
+        },
+        {
+          "id": "p2",
+          "en": "hallway",
+          "sq": "korridor hyrës"
+        },
+        {
+          "id": "p3",
+          "en": "right over there",
+          "sq": "mu atje"
+        },
+        {
+          "id": "p4",
+          "en": "on the third floor",
+          "sq": "në katin e tretë"
+        }
+      ],
+      "explanationSq": "Këto fjalë dhe shprehje janë themeli i përshkrimit të shtëpisë dhe orientimit brenda ndërtesës.",
+      "errorTags": []
+    }
+  ]
+}

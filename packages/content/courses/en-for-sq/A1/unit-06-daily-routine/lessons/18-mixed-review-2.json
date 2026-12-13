@@ -1,0 +1,285 @@
+{
+  "id": "a1-u06-l18-mixed-review-2",
+  "unitId": "a1-u06-daily-routine",
+  "order": 22,
+  "day": 6,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 2: Pasditja, punët e shtëpisë dhe mbrëmja",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përsëritje gjithëpërfshirëse — Pjesa 2 (Mbrëmja & Fundjava)",
+      "en": "Log off -> Take a break -> Cook / Wash the dishes / Vacuum -> Study -> Bedtime",
+      "noteSq": "Në këtë përsëritje kombinojmë fjalorin e pasdites, punëve të shtëpisë dhe mbrëmjes me ndajfoljet e shpeshtësisë (always, usually, often, sometimes, rarely, never) dhe pyetjet/mohoret në Present Simple."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Rutina e mbrëmjes në fjali natyrale",
+      "items": [
+        {
+          "en": "After work, I relax for twenty minutes and cook a healthy dinner.",
+          "sq": "Pas punës, çlodhem për njëzet minuta dhe gatuaj një darkë të shëndetshme.",
+          "tokens": [
+            "After",
+            "work",
+            "I",
+            "relax",
+            "for",
+            "twenty",
+            "minutes",
+            "and",
+            "cook",
+            "a",
+            "healthy",
+            "dinner"
+          ]
+        },
+        {
+          "en": "We tidy up the kitchen and set the alarm before bedtime.",
+          "sq": "Ne e vëmë në rregull kuzhinën dhe vendosim alarmin para orës së gjumit.",
+          "tokens": [
+            "We",
+            "tidy",
+            "up",
+            "the",
+            "kitchen",
+            "and",
+            "set",
+            "the",
+            "alarm",
+            "before",
+            "bedtime"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l18-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje përshkruan mbylljen e kompjuterit kur mbaron orari i punës?",
+      "options": [
+        "set off",
+        "log off",
+        "wake up",
+        "tidy up"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'log off' do të thotë mbyll kompjuterin/punën në fund të orarit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l18-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë me foljen e saktë për punët e shtëpisë:",
+      "sentenceWithBlank": "On Sunday morning, my brother ___ the living room floor.",
+      "accepted": [
+        "vacuums"
+      ],
+      "options": [
+        "vacuum",
+        "shaves",
+        "vacuums",
+        "oversleeps"
+      ],
+      "explanationSq": "Me 'my brother' (he), 'vacuum' merr '-s': 'vacuums'.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l18-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali tregon që zakonisht gatuani në shtëpi dhe rrallë porositni ushqim?",
+      "options": [
+        "We usually cook at home and rarely order food.",
+        "We never cook at home and always order food.",
+        "We cook usually at home and order food rarely.",
+        "We don't rarely order food and usually cook."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Ndajfoljet 'usually' dhe 'rarely' vendosen para foljeve kryesore 'cook' dhe 'order'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l18-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e mbrëmjes dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "I feel tired after a long walk, so I rest for half an hour.",
+      "options": [
+        "Ndihem plot energji pas vrapit, ndaj studioj gjysmë ore.",
+        "Ndihem i uritur pas punës, ndaj gatuaj për gjysmë ore.",
+        "Ndihem i lodhur pas një shëtitjeje të gjatë, ndaj pushoj gjysmë ore.",
+        "Ndihem i qetë pas dushit, ndaj lexoj lajmet për gjysmë ore."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'tired' = i lodhur; 'rest for half an hour' = pushoj për gjysmë ore.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l18-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen për rutinën e studimit në mbrëmje:",
+      "sentenceWithBlank": "___ your sister practice English with you after dinner?",
+      "accepted": [
+        "Does"
+      ],
+      "options": [
+        "Do",
+        "Is",
+        "Are",
+        "Does"
+      ],
+      "explanationSq": "Për 'your sister' (she), pyetja në Present Simple fillon me 'Does'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l18-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali me 'seldom' ose 'never' është gramatikisht e saktë?",
+      "options": [
+        "He doesn't seldom watch television at night.",
+        "He seldom watches television at night.",
+        "He seldom watch television at night.",
+        "He doesn't watches television at night."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me 'seldom' (rrallëherë) nuk përdoret 'doesn't', dhe folja 'watch' merr '-es' te 'he': 'watches'.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l18-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Mbaj një orar të rregullt gjumi.\"",
+      "tokens": [
+        "I",
+        "keep",
+        "a",
+        "regular",
+        "sleep",
+        "schedule",
+        "keeps",
+        "am",
+        "slip"
+      ],
+      "acceptedEn": [
+        "I keep a regular sleep schedule.",
+        "I keep a regular sleep schedule"
+      ],
+      "explanationSq": "Fjalia e saktë: \"I keep a regular sleep schedule.\"",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u06-l18-ex08",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ne takohemi dy herë në javë pas pune.\"",
+      "tokens": [
+        "a",
+        "after",
+        "We",
+        "twice",
+        "week",
+        "work",
+        "meet"
+      ],
+      "acceptedEn": [
+        "We meet twice a week after work.",
+        "We meet twice a week after work"
+      ],
+      "explanationSq": "'twice a week' = dy herë në javë. Rendi i saktë: \"We meet twice a week after work.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l18-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "They finish their chores quickly and relax with a book.",
+      "options": [
+        "They finish their chores quickly and relax with a book.",
+        "They finishes their chores quickly and relax with a book.",
+        "They finish their shores quickly and relax with a book.",
+        "They finish their chores quickly and relaxes with a book."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Me 'They' të dyja foljet janë në formën bazë ('finish', 'relax') dhe 'chores' = punë shtëpie.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l18-ex10",
+      "kind": "match_pairs",
+      "promptSq": "Lidh mbiemrat dhe ndajfoljet e rutinës me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u06-l18-ex10-p1",
+          "en": "busy",
+          "sq": "i zënë (me punë)"
+        },
+        {
+          "id": "a1-u06-l18-ex10-p2",
+          "en": "healthy",
+          "sq": "i shëndetshëm"
+        },
+        {
+          "id": "a1-u06-l18-ex10-p3",
+          "en": "regular",
+          "sq": "i rregullt"
+        },
+        {
+          "id": "a1-u06-l18-ex10-p4",
+          "en": "twice",
+          "sq": "dy herë"
+        }
+      ],
+      "explanationSq": "Fjalë shumë të dobishme për të vlerësuar rutinën dhe zakonet e përditshme.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l18-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ai nuk sheh televizor para darkës.\"",
+      "acceptedEn": [
+        "He does not watch television before dinner.",
+        "He does not watch television before dinner",
+        "He doesn't watch television before dinner.",
+        "He doesn't watch television before dinner",
+        "He does not watch TV before dinner.",
+        "He doesn't watch TV before dinner."
+      ],
+      "hintSq": "Përdor 'doesn't watch' (pa '-es' te 'watch').",
+      "explanationSq": "Pas 'doesn't', folja 'watch' rri në formën bazë.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l18-ex12",
+      "kind": "translate_en_sq",
+      "promptEn": "We shop for groceries on Friday evening.",
+      "acceptedSq": [
+        "Ne bëjmë pazar të premten në mbrëmje",
+        "Ne bëjmë pazar të premten në mbrëmje.",
+        "Bëjmë pazar të premten në mbrëmje",
+        "Bëjmë pazar të premten në mbrëmje."
+      ],
+      "explanationSq": "'shop for groceries' = bëj pazar ushqimesh; 'on Friday evening' = të premten në mbrëmje.",
+      "errorTags": []
+    }
+  ]
+}

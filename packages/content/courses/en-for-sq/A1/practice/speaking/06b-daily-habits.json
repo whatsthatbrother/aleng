@@ -1,0 +1,71 @@
+{
+  "id": "a1-speak-u06-daily-habits",
+  "cefr": "A1",
+  "titleSq": "Bisedë për rutinën e përditshme",
+  "settingSq": "Bisedon me mikun tënd anglez, Tom, për zakonet e mëngjesit dhe mbrëmjes gjatë javës.",
+  "aiPersonaName": "Tom",
+  "aiPersonaRoleSq": "Miku nga Mançesteri",
+  "xp": 25,
+  "goalsSq": [
+    "Trego në ç'orë zgjohesh duke përdorur një ndajfolje shpeshtësie (always/usually)",
+    "Përgjigju me 'I do / I do not' për zakonet e punës ose mësimit",
+    "Pyet Tomin për orarin e tij të gjumit me 'Do you...?'"
+  ],
+  "targetPhrases": [
+    "I usually wake up at seven o'clock.",
+    "I always pack lunch, and I do not skip breakfast.",
+    "What time do you usually go to bed?"
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u06-daily-habits-t1",
+      "aiTextEn": "Hey! What time do you usually wake up on weekdays?",
+      "aiTranslationSq": "Hej! Në ç'orë zgjohesh zakonisht gjatë ditëve të javës?",
+      "goalSq": "Thuaj orën kur zgjohesh me 'always' ose 'usually'",
+      "hintEn": "I usually wake up at seven o'clock.",
+      "acceptedKeywords": [
+        "usually",
+        "always",
+        "wake",
+        "at",
+        "seven",
+        "six",
+        "eight"
+      ],
+      "sampleReplyEn": "I usually wake up at seven o'clock and set my alarm every night."
+    },
+    {
+      "id": "a1-speak-u06-daily-habits-t2",
+      "aiTextEn": "Nice! Do you drink coffee before work, and do you cook dinner at home?",
+      "aiTranslationSq": "Bukurosh! A pi kafe para punës dhe a gatuan darkë në shtëpi?",
+      "goalSq": "Përgjigju me Present Simple (pohore dhe/ose mohore)",
+      "hintEn": "Yes, I drink coffee, and I often cook dinner at home.",
+      "acceptedKeywords": [
+        "coffee",
+        "cook",
+        "dinner",
+        "home",
+        "never",
+        "often",
+        "sometimes"
+      ],
+      "sampleReplyEn": "Yes, I always drink coffee in the morning, and I often cook dinner at home."
+    },
+    {
+      "id": "a1-speak-u06-daily-habits-t3",
+      "aiTextEn": "That sounds healthy! I try to sleep at eleven. What about your bedtime?",
+      "aiTranslationSq": "Tingëllon e shëndetshme! Unë përpiqem të fle në njëmbëdhjetë. Po ora jote e gjumit?",
+      "goalSq": "Trego orën kur shkon në shtrat në mbrëmje",
+      "hintEn": "My bedtime is usually ten thirty.",
+      "acceptedKeywords": [
+        "bed",
+        "bedtime",
+        "sleep",
+        "ten",
+        "eleven",
+        "night"
+      ],
+      "sampleReplyEn": "My bedtime is usually ten thirty because I never like to oversleep."
+    }
+  ]
+}

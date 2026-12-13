@@ -1,0 +1,372 @@
+{
+  "id": "a1-u05-l07-pron",
+  "unitId": "a1-u05-home",
+  "order": 8,
+  "day": 3,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Zanorja e hapur /æ/ kundrejt /ɛ/",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si prodhohet zanorja e hapur /æ/ (mat, flat, lamp)",
+      "en": "/æ/ = goja e hapur si te 'a' + gjuha përpara si te 'e'",
+      "noteSq": "Shqipja ka vetëm tingullin 'e' (/ɛ/) dhe 'a' (/a/), por jo /æ/. Nëse thua 'met' në vend të 'mat' ose 'pen' në vend të 'pan', bashkëfolësi dëgjon një fjalë krejt tjetër!"
+    },
+    {
+      "kind": "table",
+      "titleSq": "Çifte minimale dhe fjalë shtëpie me /æ/",
+      "headers": [
+        "Me /æ/",
+        "IPA",
+        "Kuptimi",
+        "Krahaso me /ɛ/"
+      ],
+      "rows": [
+        [
+          "mat",
+          "/mæt/",
+          "tapet dere",
+          "met (/mɛt/ = takova)"
+        ],
+        [
+          "pan",
+          "/pæn/",
+          "tigan",
+          "pen (/pɛn/ = stilolaps)"
+        ],
+        [
+          "bag",
+          "/bæɡ/",
+          "çantë",
+          "beg (/bɛɡ/ = lutem me përgjërim)"
+        ],
+        [
+          "flat / lamp / bath",
+          "/flæt/ • /læmp/ • /bæθ/",
+          "apartament • llambë • vaskë",
+          "Mos i mbyll si 'flet' apo 'lemp'"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Dëgjo dhe përsërit fjali me tingullin /æ/",
+      "items": [
+        {
+          "en": "Leave your bag on the mat inside the flat.",
+          "sq": "Lëre çantën mbi tapetin brenda apartamentit.",
+          "tokens": [
+            "Leave",
+            "your",
+            "bag",
+            "on",
+            "the",
+            "mat",
+            "inside",
+            "the",
+            "flat"
+          ]
+        },
+        {
+          "en": "There is a black pan next to the red lamp.",
+          "sq": "Ka një tigan të zi pranë llambës së kuqe.",
+          "tokens": [
+            "There",
+            "is",
+            "a",
+            "black",
+            "pan",
+            "next",
+            "to",
+            "the",
+            "red",
+            "lamp"
+          ]
+        },
+        {
+          "en": "I met my neighbor by the front mat.",
+          "sq": "Takova fqinjin tim pranë tapetit të hyrjes.",
+          "tokens": [
+            "I",
+            "met",
+            "my",
+            "neighbor",
+            "by",
+            "the",
+            "front",
+            "mat"
+          ]
+        },
+        {
+          "en": "There is a clean bath in this small flat.",
+          "sq": "Ka një vaskë të pastër në këtë apartament të vogël.",
+          "tokens": [
+            "There",
+            "is",
+            "a",
+            "clean",
+            "bath",
+            "in",
+            "this",
+            "small",
+            "flat"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim i shpeshtë te shqipfolësit",
+      "wrong": "Put the pen on the stove! (kur do të thuash 'tiganin')",
+      "right": "Put the pan on the stove! (/pæn/ me gojë më të hapur)",
+      "whySq": "'pen' (/pɛn/) është stilolaps, ndërsa 'pan' (/pæn/) është tigan kuzhine. Hape nofullën poshtë për /æ/."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë i shqiptimit",
+      "promptSq": "Cila fjalë ka zanoren e hapur /æ/ (jo /ɛ/)?",
+      "options": [
+        "met",
+        "pen",
+        "lamp",
+        "beg"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'lamp' shqiptohet /læmp/ me zanoren e hapur /æ/, ndërsa 'met', 'pen' dhe 'beg' kanë /ɛ/."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u05-l07-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes zanoren dhe zgjidh fjalën që dëgjon:",
+      "audioTextEn": "mat",
+      "options": [
+        "mat",
+        "met",
+        "map",
+        "men"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'mat' (/mæt/ = tapet dere) ka zanore më të hapur se 'met' (/mɛt/ = takova).",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dallimin /æ/ kundrejt /ɛ/ dhe zgjidh fjalën e saktë:",
+      "audioTextEn": "pan",
+      "options": [
+        "pen",
+        "pet",
+        "pan",
+        "peg"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'pan' (/pæn/ = tigan) shqiptohet me /æ/, ndërsa 'pen' (/pɛn/ = stilolaps) me /ɛ/.",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën dhe dallo nëse ka tingullin /æ/ apo /ɛ/:",
+      "audioTextEn": "bag",
+      "options": [
+        "beg",
+        "bag",
+        "bed",
+        "bet"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'bag' (/bæɡ/ = çantë) ka zanoren e hapur /æ/, ndryshe nga 'beg' (/bɛɡ/) ose 'bed' (/bɛd/).",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cili grup fjalësh ka zanoren e hapur /æ/ në secilën fjalë (në anglishten amerikane)?",
+      "options": [
+        "bed, pen, met",
+        "desk, shelf, beg",
+        "red, key, ten",
+        "flat, lamp, bath"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Të tria fjalët 'flat' (/flæt/), 'lamp' (/læmp/) dhe 'bath' (/bæθ/) kanë zanoren /æ/.",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë ndryshimi kuptimor ka çifti minimal 'pan' (/pæn/) kundrejt 'pen' (/pɛn/)?",
+      "options": [
+        "'pan' = tigan, 'pen' = stilolaps",
+        "'pan' = stilolaps, 'pen' = tigan",
+        "'pan' = tapet, 'pen' = takova",
+        "'pan' = çantë, 'pen' = llambë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Një ndryshim i vogël zanoreje ndryshon kuptimin: 'pan' (tigan) vs 'pen' (stilolaps).",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e plotë dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Leave your bag on the mat inside the flat.",
+      "options": [
+        "Leave your beg on the met inside the flat.",
+        "Leave your bag on the bed inside the flat.",
+        "Leave your bag on the mat inside the flat.",
+        "Leave your pen on the mat inside the flat."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fjalia ka tri fjalë me /æ/: 'bag' (/bæɡ/), 'mat' (/mæt/) dhe 'flat' (/flæt/).",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo kontrastin /æ/ dhe /ɛ/ në këtë fjali dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "There is a black pan next to the red lamp.",
+      "options": [
+        "There is a black pen next to the red lamp.",
+        "There is a black pan next to the red lamp.",
+        "There is a red pan next to the black desk.",
+        "There is a black pan under the blue lamp."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'black' (/blæk/), 'pan' (/pæn/) dhe 'lamp' (/læmp/) kanë /æ/, ndërsa 'next' dhe 'red' kanë /ɛ/.",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me tingullin /æ/ që do të thotë 'apartament' (anglishte britanike):",
+      "sentenceWithBlank": "My cousin lives in a cozy ___ near the park.",
+      "accepted": [
+        "flat"
+      ],
+      "options": [
+        "flat",
+        "flet",
+        "bed",
+        "pen"
+      ],
+      "explanationSq": "'flat' (/flæt/) është fjala për apartament me zanoren e hapur /æ/.",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh fjalën e saktë sipas kuptimit në kuzhinë (tigan, me /æ/):",
+      "sentenceWithBlank": "Wash the black ___ in the kitchen sink.",
+      "accepted": [
+        "pan"
+      ],
+      "options": [
+        "pan",
+        "pen",
+        "met",
+        "beg"
+      ],
+      "explanationSq": "Në kuzhinë lajmë 'pan' (/pæn/ = tigan), jo 'pen' (/pɛn/ = stilolaps).",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë në këtë listë ka zanoren /ɛ/ (si 'e' në shqip) dhe JO /æ/?",
+      "options": [
+        "mat (/mæt/)",
+        "bag (/bæɡ/)",
+        "lamp (/læmp/)",
+        "met (/mɛt/)"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'met' shqiptohet /mɛt/ me zanoren /ɛ/, ndërsa 'mat', 'bag' dhe 'lamp' kanë /æ/.",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë me tri fjalë me /æ/: 'Llamba është pranë vaskës në apartament.'",
+      "tokens": [
+        "The",
+        "lamp",
+        "is",
+        "next",
+        "to",
+        "the",
+        "bath",
+        "in",
+        "the",
+        "flat",
+        "pen",
+        "met"
+      ],
+      "acceptedEn": [
+        "The lamp is next to the bath in the flat.",
+        "The lamp is next to the bath in the flat"
+      ],
+      "explanationSq": "Praktiko me zë të lartë /æ/ te 'lamp', 'bath' dhe 'flat'.",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u05-l07-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e çifteve minimale me shqiptimin dhe kuptimin e saktë:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "mat (/mæt/)",
+          "sq": "tapet dere"
+        },
+        {
+          "id": "p2",
+          "en": "met (/mɛt/)",
+          "sq": "takova"
+        },
+        {
+          "id": "p3",
+          "en": "bag (/bæɡ/)",
+          "sq": "çantë"
+        },
+        {
+          "id": "p4",
+          "en": "bath (/bæθ/)",
+          "sq": "vaskë / banjë"
+        }
+      ],
+      "explanationSq": "Dallimi i qartë mes /æ/ dhe /ɛ/ e bën të folurin tënd shumë më të kuptueshëm.",
+      "errorTags": [
+        "ALB_AE_VOWEL"
+      ]
+    }
+  ]
+}

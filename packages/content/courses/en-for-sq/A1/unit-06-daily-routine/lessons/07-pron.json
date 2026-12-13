@@ -1,0 +1,380 @@
+{
+  "id": "a1-u06-l07-pron",
+  "unitId": "a1-u06-daily-routine",
+  "order": 8,
+  "day": 2,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Zanorja e shkurtër /ɪ/ vs e gjatë /iː/",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dallimi thelbësor: /ɪ/ (e shkurtër) kundrejt /iː/ (e gjatë)",
+      "en": "/ɪ/ (live, slip, it, sit, wick)  ≠  /iː/ (leave, sleep, eat, seat, week)",
+      "noteSq": "Shqipja ka vetëm një tingull 'i', prandaj nxënësit shpesh i shqiptojnë njësoj 'live' dhe 'leave' ose 'sleep' dhe 'slip'. /iː/ është e gjatë me buzë të tërhequra si buzëqeshje, kurse /ɪ/ është shumë e shkurtër dhe e relaksuar."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Çifte minimale të rutinës ditore (/ɪ/ vs /iː/)",
+      "headers": [
+        "E shkurtër /ɪ/",
+        "IPA",
+        "E gjatë /iː/",
+        "IPA"
+      ],
+      "rows": [
+        [
+          "live (jetoj)",
+          "/lɪv/",
+          "leave (largohem / nisem)",
+          "/liːv/"
+        ],
+        [
+          "slip (rrëshqas)",
+          "/slɪp/",
+          "sleep (fle)",
+          "/sliːp/"
+        ],
+        [
+          "it (ai/ajo - send)",
+          "/ɪt/",
+          "eat (ha)",
+          "/iːt/"
+        ],
+        [
+          "sit (ulem)",
+          "/sɪt/",
+          "seat (vend uljeje)",
+          "/siːt/"
+        ],
+        [
+          "wick (fitil)",
+          "/wɪk/",
+          "week (javë)",
+          "/wiːk/"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Dëgjo dhe përsërit fjali me të dy tingujt",
+      "items": [
+        {
+          "en": "We live near the park and leave for work at eight.",
+          "sq": "Ne jetojmë pranë parkut dhe nisemi për punë në tetë.",
+          "tokens": [
+            "We",
+            "live",
+            "near",
+            "the",
+            "park",
+            "and",
+            "leave",
+            "for",
+            "work",
+            "at",
+            "eight"
+          ]
+        },
+        {
+          "en": "Please sit in the quiet seat near the window.",
+          "sq": "Ju lutem uluni te vendi i qetë pranë dritares.",
+          "tokens": [
+            "Please",
+            "sit",
+            "in",
+            "the",
+            "quiet",
+            "seat",
+            "near",
+            "the",
+            "window"
+          ]
+        },
+        {
+          "en": "I sleep well every week and eat a warm breakfast.",
+          "sq": "Fle mirë çdo javë dhe ha një mëngjes të ngrohtë.",
+          "tokens": [
+            "I",
+            "sleep",
+            "well",
+            "every",
+            "week",
+            "and",
+            "eat",
+            "a",
+            "warm",
+            "breakfast"
+          ]
+        },
+        {
+          "en": "Be careful not to slip when you get out of the shower.",
+          "sq": "Ki kujdes të mos rrëshqasësh kur del nga dushi.",
+          "tokens": [
+            "Be",
+            "careful",
+            "not",
+            "to",
+            "slip",
+            "when",
+            "you",
+            "get",
+            "out",
+            "of",
+            "the",
+            "shower"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim i shpeshtë te shqipfolësit",
+      "wrong": "I slip eight hours and live the house at seven. (/ɪ/ në vend të /iː/)",
+      "right": "I sleep eight hours and leave the house at seven. (/sliːp/, /liːv/)",
+      "whySq": "Nëse e shkurton zanoren te 'sleep' dhe 'leave', dëgjuesi kupton 'slip' (rrëshqas) dhe 'live' (jetoj)!"
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë i shqiptimit",
+      "promptSq": "Cila fjalë ka zanoren e gjatë /iː/ (si te 'sheep')?",
+      "options": [
+        "slip",
+        "live",
+        "leave",
+        "sit"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'leave' (/liːv/) ka zanore të gjatë /iː/, ndërsa 'slip', 'live' dhe 'sit' kanë zanoren e shkurtër /ɪ/."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l07-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën me zanore të gjatë ose të shkurtër dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "leave",
+      "options": [
+        "live",
+        "leave",
+        "lift",
+        "lip"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjala e dëgjuar është 'leave' (/liːv/ = nisem / largohem), me zanore të gjatë /iː/.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes dhe zgjidh fjalën që dëgjon:",
+      "audioTextEn": "sleep",
+      "options": [
+        "sleep",
+        "slip",
+        "skip",
+        "ship"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'sleep' (/sliːp/ = fle) shqiptohet me zanore të gjatë /iː/, ndryshe nga 'slip' (/slɪp/).",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën e shkurtër dhe zgjidh cilën dëgjove:",
+      "audioTextEn": "sit",
+      "options": [
+        "seat",
+        "sheet",
+        "sweet",
+        "sit"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'sit' (/sɪt/ = ulem) ka zanoren e shkurtër /ɪ/, kurse 'seat' (/siːt/) ka /iː/ të gjatë.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "week",
+      "options": [
+        "wick",
+        "wink",
+        "week",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'week' (/wiːk/ = javë) ka zanore të gjatë /iː/, kurse 'wick' (/wɪk/ = fitil) ka /ɪ/ të shkurtër.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë ka zanoren e shkurtër /ɪ/ (si te 'ship')?",
+      "options": [
+        "live",
+        "eat",
+        "seat",
+        "week"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'live' (/lɪv/) shqiptohet me /ɪ/ të shkurtër; 'eat', 'seat' dhe 'week' kanë të gjitha /iː/ të gjatë.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cili çift fjalësh ka të njëjtën zanore të gjatë /iː/?",
+      "options": [
+        "sit dhe slip",
+        "live dhe it",
+        "wick, sit dhe slip",
+        "eat dhe sleep"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Të dyja 'eat' (/iːt/) dhe 'sleep' (/sliːp/) kanë zanoren e gjatë /iː/.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh fjalën e saktë sipas kuptimit (\"Nisemi për në punë në orën shtatë\"):",
+      "sentenceWithBlank": "We ___ for work at seven o'clock.",
+      "accepted": [
+        "leave"
+      ],
+      "options": [
+        "live",
+        "leave",
+        "slip",
+        "sit"
+      ],
+      "explanationSq": "'leave' (/liːv/) do të thotë 'nisem / largohem', kurse 'live' (/lɪv/) do të thotë 'jetoj'.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë me fjalën e duhur (\"Ju lutem uluni në këtë vend\"):",
+      "sentenceWithBlank": "Please ___ in this comfortable seat.",
+      "accepted": [
+        "sit"
+      ],
+      "options": [
+        "seat",
+        "sit",
+        "eat",
+        "sleep"
+      ],
+      "explanationSq": "Folja 'ulem' është 'sit' (/sɪt/), ndërsa emri 'vend uljeje' është 'seat' (/siːt/).",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e plotë dhe zgjidh variantin e saktë:",
+      "audioTextEn": "I eat breakfast before I leave home.",
+      "options": [
+        "I it breakfast before I live home.",
+        "I eat breakfast before I leave home.",
+        "I eat breakfast before I live home.",
+        "I sit breakfast before I leave home."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Të dyja foljet kanë /iː/ të gjatë: 'eat' (/iːt/) dhe 'leave' (/liːv/).",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ne jetojmë këtu dhe nisemi në shtatë.\"",
+      "tokens": [
+        "We",
+        "live",
+        "here",
+        "and",
+        "leave",
+        "at",
+        "seven",
+        "sleep",
+        "sit"
+      ],
+      "acceptedEn": [
+        "We live here and leave at seven.",
+        "We live here and leave at seven"
+      ],
+      "explanationSq": "Kujdes kontrastin në shqiptim: 'live' (/lɪv/ = jetojmë) dhe 'leave' (/liːv/ = nisemi).",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex11",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e çifteve minimale me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u06-l07-ex11-p1",
+          "en": "live (/lɪv/)",
+          "sq": "jetoj"
+        },
+        {
+          "id": "a1-u06-l07-ex11-p2",
+          "en": "leave (/liːv/)",
+          "sq": "nisem / largohem"
+        },
+        {
+          "id": "a1-u06-l07-ex11-p3",
+          "en": "slip (/slɪp/)",
+          "sq": "rrëshqas"
+        },
+        {
+          "id": "a1-u06-l07-ex11-p4",
+          "en": "sleep (/sliːp/)",
+          "sq": "fle"
+        }
+      ],
+      "explanationSq": "Dallimi i gjatësisë së zanores ndryshon plotësisht kuptimin e fjalës.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l07-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Fle shtatë orë çdo javë.\"",
+      "acceptedEn": [
+        "I sleep seven hours every week.",
+        "I sleep seven hours every week"
+      ],
+      "hintSq": "Përdor 'sleep' dhe 'week' (të dyja me /iː/).",
+      "explanationSq": "Fjalia e saktë është: \"I sleep seven hours every week.\"",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL",
+        "ALB_SUBJECT_DROP"
+      ]
+    }
+  ]
+}

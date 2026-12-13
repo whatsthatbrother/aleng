@@ -1,0 +1,435 @@
+{
+  "id": "a1-u06-l11-grammar-b",
+  "unitId": "a1-u06-daily-routine",
+  "order": 14,
+  "day": 4,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Gramatika B: Mohore & pyetje me do/does dhe ndajfoljet e shpeshtësisë",
+  "estMinutes": 10,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u06-do-does-adverbs",
+    "slug": "present-simple-do-does-and-frequency-adverbs",
+    "cefr": "A1",
+    "titleSq": "Present Simple (mohore & pyetje me do / does) dhe ndajfoljet e shpeshtësisë",
+    "explanationSq": "Për të formuar fjali mohore dhe pyetëse në Present Simple përdorim foljen ndihmëse 'do' (me I/you/we/they) ose 'does' (me he/she/it), ndërsa folja kryesore kthehet në formën bazë (pa '-s'): 'She does not skip breakfast', 'Does he jog in the park?'. Ndajfoljet e shpeshtësisë (always, usually, often, sometimes, never) vendosen PARA foljes kryesore ('I always pack lunch'), por PAS foljes 'to be' ('My bedtime is always ten thirty').",
+    "albanianContrastSq": "Shqipja nuk përdor folje ndihmëse si 'do/does' në pyetje e mohore ('A pi kafe?' → 'Do you drink coffee?', jo 'Drink you coffee?'). Gjithashtu shqipja lejon mohimin e dyfishtë ('Nuk fle kurrë mbi orar'), kurse anglishtja ndalon kategorikisht 'don't never': thuhet vetëm 'I never oversleep'.",
+    "commonErrors": [
+      {
+        "wrong": "Does she wakes up early?",
+        "right": "Does she wake up early?",
+        "noteSq": "Kur përdorim 'does' ose 'doesn't', folja kryesore e humb mbaresën '-s'!",
+        "errorTag": "ALB_DO_SUPPORT"
+      },
+      {
+        "wrong": "You cook dinner every evening?",
+        "right": "Do you cook dinner every evening?",
+        "noteSq": "Pyetjet në Present Simple fillojnë me 'Do' ose 'Does' para kryefjalës.",
+        "errorTag": "ALB_DO_SUPPORT"
+      },
+      {
+        "wrong": "I don't never oversleep on weekdays.",
+        "right": "I never oversleep on weekdays.",
+        "noteSq": "Anglishtja nuk lejon mohim të dyfishtë: 'never' është vetë mohore, ndaj mos shto 'don't'.",
+        "errorTag": "ALB_DOUBLE_NEGATION"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Formula: Mohore, pyetje me do/does dhe pozicioni i ndajfoljeve",
+      "en": "Mohore: S + don't / doesn't + verb (bazë) • Pyetje: Do / Does + S + verb (bazë)? • S + always/usually/often/sometimes/never + verb",
+      "noteSq": "Mbaj mend dy rregulla të arta: 1) Sapo hyn 'does / doesn't', folja kryesore rri në formën bazë pa '-s'. 2) Me 'never' nuk përdoret kurrë 'don't / doesn't'."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Strukturat kryesore dhe shkalla e shpeshtësisë",
+      "headers": [
+        "Struktura / Ndajfolja",
+        "Rregulli",
+        "Shembull i saktë"
+      ],
+      "rows": [
+        [
+          "I / you / we / they (mohore)",
+          "do not (don't) + folja bazë",
+          "I do not skip breakfast."
+        ],
+        [
+          "he / she / it (mohore)",
+          "does not (doesn't) + folja bazë",
+          "He does not like running early."
+        ],
+        [
+          "Pyetje (Do / Does)",
+          "Do / Does + kryefjala + folja bazë?",
+          "Does your roommate jog in the park?"
+        ],
+        [
+          "always (100%) / usually (80%)",
+          "Para foljes kryesore (pas 'to be')",
+          "I always pack lunch. / It is usually quiet."
+        ],
+        [
+          "often (60%) / sometimes (40%) / never (0%)",
+          "never = pa 'don't / doesn't'!",
+          "We never rush on Sunday."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst (kliko për shqiptimin)",
+      "items": [
+        {
+          "en": "Do you usually wake up at six thirty?",
+          "sq": "A zgjohesh zakonisht në gjashtë e gjysmë?",
+          "tokens": [
+            "Do",
+            "you",
+            "usually",
+            "wake",
+            "up",
+            "at",
+            "six",
+            "thirty"
+          ]
+        },
+        {
+          "en": "He does not drink coffee after five o'clock.",
+          "sq": "Ai nuk pi kafe pas orës pesë.",
+          "tokens": [
+            "He",
+            "does",
+            "not",
+            "drink",
+            "coffee",
+            "after",
+            "five",
+            "o'clock"
+          ]
+        },
+        {
+          "en": "Does she pack lunch before leaving for work?",
+          "sq": "A e paketon ajo drekën para se të niset për punë?",
+          "tokens": [
+            "Does",
+            "she",
+            "pack",
+            "lunch",
+            "before",
+            "leaving",
+            "for",
+            "work"
+          ]
+        },
+        {
+          "en": "I never oversleep on weekdays because I set the alarm.",
+          "sq": "Nuk fle kurrë mbi orar gjatë javës sepse e vendos alarmin.",
+          "tokens": [
+            "I",
+            "never",
+            "oversleep",
+            "on",
+            "weekdays",
+            "because",
+            "I",
+            "set",
+            "the",
+            "alarm"
+          ]
+        },
+        {
+          "en": "We often listen to music and sometimes wash the dishes together.",
+          "sq": "Ne shpesh dëgjojmë muzikë dhe ndonjëherë i lajmë enët bashkë.",
+          "tokens": [
+            "We",
+            "often",
+            "listen",
+            "to",
+            "music",
+            "and",
+            "sometimes",
+            "wash",
+            "the",
+            "dishes",
+            "together"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "2 kurthe klasike nga shqipja (do/does & never)",
+      "wrong": "Does he works late? / I don't never eat fast food.",
+      "right": "Does he work late? / I never eat fast food.",
+      "whySq": "1) Kur kemi 'Does', folja nuk merr '-s' ('work', jo 'works'). 2) 'never' është mohore më vete — mos e bashko me 'don't' ose 'doesn't'!"
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila pyetje me 'does' është gramatikisht e saktë?",
+      "options": [
+        "Does Ilir packs lunch every morning?",
+        "Do Ilir pack lunch every morning?",
+        "Does Ilir pack lunch every morning?",
+        "Ilir packs lunch every morning?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Me 'Ilir' (he) përdorim 'Does' + foljen bazë 'pack' pa '-s': \"Does Ilir pack lunch every morning?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si thuhet saktë 'Ajo nuk fle kurrë mbi orar'?",
+      "options": [
+        "She doesn't never oversleep.",
+        "She never oversleeps.",
+        "She don't oversleep never.",
+        "She never oversleep."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pa mohim të dyfishtë ('never' mjafton) dhe me '-s' te folja 'oversleeps' për 'she'.",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_3RD_PERSON_S"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l11-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen me foljen e duhur ndihmëse ('Do' ose 'Does'):",
+      "sentenceWithBlank": "___ your brother jog in the park before breakfast?",
+      "accepted": [
+        "Does"
+      ],
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "explanationSq": "'your brother' = he (veta III njëjës), prandaj pyetja nis me 'Does'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë mohore me formën e saktë të foljes:",
+      "sentenceWithBlank": "Altin does not ___ breakfast because it gives him energy.",
+      "accepted": [
+        "skip"
+      ],
+      "options": [
+        "skips",
+        "skipping",
+        "skip",
+        "skipped"
+      ],
+      "explanationSq": "Pas 'does not' (doesn't), folja kryesore kthehet në formën bazë 'skip' pa '-s'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mohore është e saktë në anglisht?",
+      "options": [
+        "My roommate don't like running early.",
+        "My roommate does not likes running early.",
+        "My roommate not likes running early.",
+        "My roommate does not like running early."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Me 'my roommate' (he/she) përdorim 'does not' + foljen bazë 'like'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e vendos ndajfoljen 'usually' në vendin e saktë?",
+      "options": [
+        "I usually cook dinner at seven o'clock.",
+        "Usually cook I dinner at seven o'clock.",
+        "I cook usually dinner at seven o'clock.",
+        "I cook dinner usually at seven o'clock."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Ndajfoljet e shpeshtësisë vendosen PARA foljes kryesore: \"I usually cook dinner at seven o'clock.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali me 'never' shmang gabimin e mohimit të dyfishtë?",
+      "options": [
+        "We don't never wash the dishes at night.",
+        "We never wash the dishes at night.",
+        "We not never wash the dishes at night.",
+        "We doesn't never wash the dishes at night."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në anglisht nuk përdoret 'don't' me 'never'. Forma e saktë është \"We never wash the dishes at night.\"",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh ndajfoljen që tregon 0% shpeshtësi (asnjëherë):",
+      "sentenceWithBlank": "I ___ drink espresso at midnight because I want to sleep well.",
+      "accepted": [
+        "never"
+      ],
+      "options": [
+        "always",
+        "usually",
+        "often",
+        "never"
+      ],
+      "explanationSq": "'never' (kurrë) tregon 0% shpeshtësi dhe lidhet me foljen pohore 'drink'.",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen dhe zgjidh përgjigjen e shkurtër të saktë:",
+      "audioTextEn": "Does Hana pack lunch at home?",
+      "options": [
+        "Yes, she do.",
+        "Yes, she packs.",
+        "Yes, she does.",
+        "Yes, she is."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kur pyetja fillon me 'Does she...?', përgjigjja e shkurtër është 'Yes, she does.' ose 'No, she doesn't.'",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen: \"A e vendos gjithmonë alarmin?\"",
+      "tokens": [
+        "Do",
+        "you",
+        "always",
+        "set",
+        "the",
+        "alarm",
+        "Does",
+        "sets",
+        "are"
+      ],
+      "acceptedEn": [
+        "Do you always set the alarm?",
+        "Do you always set the alarm"
+      ],
+      "explanationSq": "Rendi i pyetjes me ndajfolje: 'Do + you + always + set + the alarm?'",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ajo nuk fle para mesnatës.\"",
+      "tokens": [
+        "sleep",
+        "not",
+        "before",
+        "She",
+        "does",
+        "midnight"
+      ],
+      "acceptedEn": [
+        "She does not sleep before midnight.",
+        "She does not sleep before midnight"
+      ],
+      "explanationSq": "Rendi i mohores në vetën III: \"She does not sleep before midnight.\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Ku vendoset 'always' kur folja e fjalisë është 'to be' (is/am/are)?",
+      "options": [
+        "My bedtime always is ten thirty.",
+        "Always my bedtime is ten thirty.",
+        "My bedtime is always ten thirty.",
+        "My bedtime is ten thirty always."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Me foljen 'to be' (am/is/are), ndajfolja vendoset PAS saj: \"My bedtime is always ten thirty.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ai nuk punon të dielave.\"",
+      "acceptedEn": [
+        "He does not work on Sundays.",
+        "He does not work on Sundays",
+        "He doesn't work on Sundays.",
+        "He doesn't work on Sundays"
+      ],
+      "hintSq": "Përdor 'does not work' (pa '-s' te 'work').",
+      "explanationSq": "Mohore në vetën III njëjës: \"He does not work on Sundays.\" / \"He doesn't work on Sundays.\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l11-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh ndajfoljet e shpeshtësisë me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u06-l11-ex12-p1",
+          "en": "always",
+          "sq": "gjithmonë"
+        },
+        {
+          "id": "a1-u06-l11-ex12-p2",
+          "en": "usually",
+          "sq": "zakonisht"
+        },
+        {
+          "id": "a1-u06-l11-ex12-p3",
+          "en": "often",
+          "sq": "shpesh"
+        },
+        {
+          "id": "a1-u06-l11-ex12-p4",
+          "en": "sometimes",
+          "sq": "ndonjëherë"
+        }
+      ],
+      "explanationSq": "Shkalla e shpeshtësisë: always > usually > often > sometimes > rarely > never.",
+      "errorTags": []
+    }
+  ]
+}

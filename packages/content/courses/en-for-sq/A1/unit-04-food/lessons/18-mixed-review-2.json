@@ -1,0 +1,292 @@
+{
+  "id": "a1-u04-l18-mixed-review-2",
+  "unitId": "a1-u04-food",
+  "order": 22,
+  "day": 6,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 2: How much / many, would like dhe dialogët",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për testet finale — Pjesa 2",
+      "en": "How much (uncountable / price)  •  How many (plural)  •  Would you like...?  •  /w/ vs /v/",
+      "noteSq": "Kjo përsëritje bashkon Gramatikën B ('how much / how many', 'would like') me skenarët e furrës së bukës, pazarit të fundjavës dhe mëngjesit në familje."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shprehje të gatshme për komunikim real",
+      "items": [
+        {
+          "en": "How many eggs and how much milk do we need for pancakes?",
+          "sq": "Sa vezë dhe sa qumësht na duhen për petulla?",
+          "tokens": [
+            "How",
+            "many",
+            "eggs",
+            "and",
+            "how",
+            "much",
+            "milk",
+            "do",
+            "we",
+            "need",
+            "for",
+            "pancakes"
+          ]
+        },
+        {
+          "en": "Would you like to pay in cash or by card?",
+          "sq": "A do të donit të paguanit me para kesh apo me kartë?",
+          "tokens": [
+            "Would",
+            "you",
+            "like",
+            "to",
+            "pay",
+            "in",
+            "cash",
+            "or",
+            "by",
+            "card"
+          ]
+        },
+        {
+          "en": "How much is a jar of homemade peach jam?",
+          "sq": "Sa kushton një kavanoz me reçel pjeshke shtëpie?",
+          "tokens": [
+            "How",
+            "much",
+            "is",
+            "a",
+            "jar",
+            "of",
+            "homemade",
+            "peach",
+            "jam"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l18-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Po gatuan petulla në mëngjes. Cila pyetje lidh saktë të dyja rregullat ('how many' dhe 'how much')?",
+      "options": [
+        "How many eggs and how much milk do we need?",
+        "How much eggs and how many milk do we need?",
+        "How many egg and how much milks do we need?",
+        "How much eggs and how much milk do we need?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'eggs' numërohet në shumës ('How many eggs'), kurse 'milk' është i panumërueshëm ('how much milk').",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l18-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Në pazarin e fundjavës, si pyet shitësin sa kushtojnë domatet e freskëta?",
+      "options": [
+        "How many are these fresh tomatoes?",
+        "How much is these fresh tomatoes?",
+        "How much are these fresh tomatoes?",
+        "How many cost these fresh tomatoes?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për çmimin e një emri në shumës ('fresh tomatoes') përdorim 'How much are...?'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l18-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur në ofertën e sjellshme:",
+      "sentenceWithBlank": "___ you like a cup of herbal tea after dinner?",
+      "accepted": [
+        "Would"
+      ],
+      "options": [
+        "Would",
+        "Are",
+        "Does",
+        "Have"
+      ],
+      "explanationSq": "'Would you like...?' është pyetja e sjellshme për të ofruar ushqim ose pije.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l18-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen në furrë dhe zgjidh përgjigjen më të saktë:",
+      "audioTextEn": "How many loaves of warm bread would you like today?",
+      "options": [
+        "Yes, I pay by card.",
+        "It is six euros altogether.",
+        "We don't have any honey left.",
+        "Just two loaves, please."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Pyetjes \"How many loaves...?\" i përgjigjemi me sasinë: \"Just two loaves, please.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l18-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'much' ose 'many' në pyetjen për sallatën:",
+      "sentenceWithBlank": "How ___ vinegar and olive oil do you add to the salad?",
+      "accepted": [
+        "much"
+      ],
+      "options": [
+        "much",
+        "many",
+        "some"
+      ],
+      "explanationSq": "Të dyja 'vinegar' dhe 'olive oil' janë lëngje të panumërueshme -> 'How much'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l18-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka përdorim të saktë të 'would like' me një folje?",
+      "options": [
+        "We would like order a Greek salad.",
+        "We would like to order a Greek salad.",
+        "We would likes to order a Greek salad.",
+        "We would to like order a Greek salad."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Struktura e saktë është 'subject + would like + to + verb' ('We would like to order...').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l18-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo çiftin me /w/ dhe /v/ dhe zgjidh fjalinë që dëgjon:",
+      "audioTextEn": "The waiter pours warm water into the silver kettle.",
+      "options": [
+        "The waiter pours warm water into the silver kettle.",
+        "The baker puts white wine beside the vinegar.",
+        "The seller brings fresh vegetables to the local market.",
+        "The customer orders iced coffee and a cheese sandwich."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia e dëgjuar është: \"The waiter pours warm water into the silver kettle.\"",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l18-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"A do të donit të paguanit me kartë apo kesh?\"",
+      "tokens": [
+        "Would",
+        "you",
+        "like",
+        "to",
+        "pay",
+        "by",
+        "card",
+        "or",
+        "cash",
+        "with",
+        "is",
+        "a"
+      ],
+      "acceptedEn": [
+        "Would you like to pay by card or cash?",
+        "Would you like to pay by card or cash"
+      ],
+      "explanationSq": "Kjo pyetje përdoret në çdo kafene dhe dyqan: \"Would you like to pay by card or cash?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l18-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Sa pjeshkë të pjekura bleve në pazar?\"",
+      "tokens": [
+        "peaches",
+        "many",
+        "you",
+        "How",
+        "buy",
+        "ripe",
+        "did"
+      ],
+      "acceptedEn": [
+        "How many ripe peaches did you buy?",
+        "How many ripe peaches did you buy"
+      ],
+      "explanationSq": "Rendi i saktë është: \"How many ripe peaches did you buy?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l18-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Në tregimin e mëngjesit familjar, çfarë do të thotë fjala \"ripe\" te fraza \"ripe peaches\"?",
+      "options": [
+        "të ftohta",
+        "të gjelbra",
+        "të shtrenjta",
+        "të pjekura"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'ripe' do të thotë 'i pjekur' (për fruta e perime).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l18-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Gjithçka bën nëntë euro. Faleminderit!\"",
+      "acceptedEn": [
+        "Everything comes to nine euros. Thank you!",
+        "Everything is nine euros. Thank you!",
+        "Everything comes to nine euros. Thank you"
+      ],
+      "hintSq": "Përdor \"Everything comes to nine euros.\".",
+      "explanationSq": "Shprehja natyrale në arkë është: \"Everything comes to nine euros. Thank you!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l18-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh pyetjet praktike me përgjigjen e duhur:",
+      "pairs": [
+        {
+          "id": "a1-u04-l18-ex12-p1",
+          "en": "How much is a jar of jam?",
+          "sq": "It is three euros."
+        },
+        {
+          "id": "a1-u04-l18-ex12-p2",
+          "en": "How many pancakes would you like?",
+          "sq": "Two warm pancakes, please."
+        },
+        {
+          "id": "a1-u04-l18-ex12-p3",
+          "en": "Is that for here or to go?",
+          "sq": "To go, please."
+        },
+        {
+          "id": "a1-u04-l18-ex12-p4",
+          "en": "Do you have any honey left?",
+          "sq": "No, only homemade peach jam."
+        }
+      ],
+      "explanationSq": "Tani je gati për testin e dëgjimit, testin e shkrimit dhe Checkpoint-in e Njësisë 4.",
+      "errorTags": []
+    }
+  ]
+}

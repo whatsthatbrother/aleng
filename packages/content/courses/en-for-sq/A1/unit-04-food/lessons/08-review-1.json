@@ -1,0 +1,292 @@
+{
+  "id": "a1-u04-l08-review-1",
+  "unitId": "a1-u04-food",
+  "order": 10,
+  "day": 3,
+  "section": 2,
+  "type": "review",
+  "titleSq": "Përsëritje 1: Kafeneja, nyjat dhe shqiptimi",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përmbledhje e Seksioneve 1–2",
+      "en": "a/an (countable) • some (uncountable) • Can I get / I'd like • /w/ vs /v/",
+      "noteSq": "Kjo përsëritje lidh fjalorin e ushqimit dhe kafenesë, nyjat a/an/some, shprehjet e sjellshme të porosisë dhe dallimin /w/ kundrejt /v/."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali kyçe për përsëritje",
+      "items": [
+        {
+          "en": "I would like a cheese sandwich and a glass of still water.",
+          "sq": "Do të doja një sanduiç me djathë dhe një gotë ujë pa gaz.",
+          "tokens": [
+            "I",
+            "would",
+            "like",
+            "a",
+            "cheese",
+            "sandwich",
+            "and",
+            "a",
+            "glass",
+            "of",
+            "still",
+            "water"
+          ]
+        },
+        {
+          "en": "Can we have an orange juice and the bill, please?",
+          "sq": "A mund të marrim një lëng portokalli dhe faturën, ju lutem?",
+          "tokens": [
+            "Can",
+            "we",
+            "have",
+            "an",
+            "orange",
+            "juice",
+            "and",
+            "the",
+            "bill",
+            "please"
+          ]
+        },
+        {
+          "en": "The vegetable soup is very warm and delicious.",
+          "sq": "Supa me perime është shumë e ngrohtë dhe e shijshme.",
+          "tokens": [
+            "The",
+            "vegetable",
+            "soup",
+            "is",
+            "very",
+            "warm",
+            "and",
+            "delicious"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l08-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Je i etur në kafene dhe do ujë pa gaz. Cila porosi është e saktë?",
+      "options": [
+        "I would like a water, please.",
+        "I would like two cold waters with lemon, please.",
+        "I would like a bottle of still water, please.",
+        "I would like an still water, please."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Water' është i panumërueshëm, ndaj përdorim njësi matëse ('a bottle of still water') ose 'some water'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l08-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Ke mbaruar drekën në restorant dhe po ngrihesh. Si e kërkon faturën me edukatë?",
+      "options": [
+        "Can we have the bill, please?",
+        "Could we see the menu, please?",
+        "Is that for here or to go?",
+        "Does this dish have meat?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "\"Can we have the bill, please?\" është mënyra standarde dhe e sjellshme për të kërkuar faturën.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l08-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso nyjën e saktë para emrit në njëjës:",
+      "sentenceWithBlank": "My brother eats ___ egg and warm toast every morning.",
+      "accepted": [
+        "an"
+      ],
+      "options": [
+        "a",
+        "an",
+        "some"
+      ],
+      "explanationSq": "'Egg' është i numërueshëm në njëjës dhe fillon me tingull zanor, ndaj merr 'an'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u04-l08-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo porosinë e klientit dhe zgjidh çfarë kërkon ai:",
+      "audioTextEn": "I am thirsty. Can I get a cold orange juice to go?",
+      "options": [
+        "Një kafe të nxehtë për ta pirë në kafene",
+        "Një gotë qumësht të ftohtë me mjaltë",
+        "Një supë të ngrohtë me perime dhe bukë",
+        "Një lëng portokalli të ftohtë me vete"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'thirsty' = i etur, 'cold orange juice to go' = lëng portokalli të ftohtë me vete.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l08-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cilin mjet tavoline përdor për të ngrënë supën?",
+      "options": [
+        "a sharp kitchen knife",
+        "a clean spoon",
+        "a small fork",
+        "a tall glass"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'spoon' do të thotë lugë ('Use a spoon for the soup.').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l08-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur për të thënë \"i uritur\":",
+      "sentenceWithBlank": "I am very ___ after work. Let's order lunch!",
+      "accepted": [
+        "hungry"
+      ],
+      "options": [
+        "hungry",
+        "thirsty",
+        "sweet",
+        "fresh"
+      ],
+      "explanationSq": "'hungry' = i uritur, ndërsa 'thirsty' = i etur.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l08-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes shqiptimin /w/ kundrejt /v/ dhe zgjidh fjalinë e saktë:",
+      "audioTextEn": "We want warm water and fresh vegetables.",
+      "options": [
+        "We want warm water and fresh vegetables.",
+        "We want white wine and cold vinegar.",
+        "We need wet plates and green apples.",
+        "We buy brown eggs and white cheese."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia e dëgjuar është: \"We want warm water and fresh vegetables.\"",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l08-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e sjellshme: \"Do të doja një supë domatesh dhe pak bukë.\"",
+      "tokens": [
+        "I",
+        "would",
+        "like",
+        "a",
+        "tomato",
+        "soup",
+        "and",
+        "some",
+        "bread",
+        "breads",
+        "an"
+      ],
+      "acceptedEn": [
+        "I would like a tomato soup and some bread.",
+        "I would like a tomato soup and some bread"
+      ],
+      "explanationSq": "'Bread' merr 'some bread', kurrë 'a bread' ose 'breads'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l08-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e pyetjes në restorant: \"A mund ta shoh listën e ushqimeve, ju lutem?\"",
+      "tokens": [
+        "menu",
+        "I",
+        "see",
+        "please",
+        "Could",
+        "the"
+      ],
+      "acceptedEn": [
+        "Could I see the menu, please?",
+        "Could I see the menu please"
+      ],
+      "explanationSq": "Rendi i saktë i pyetjes së sjellshme është: \"Could I see the menu, please?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l08-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali NUK ka gabim gramatikor me emrat e panumërueshëm?",
+      "options": [
+        "The waiter brings two breads and a milk.",
+        "She drinks black coffee without sugar.",
+        "Give me a sugar for my hot tea.",
+        "We eat rices with grilled chicken."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'coffee' dhe 'sugar' përdoren saktë pa '-s' në \"She drinks black coffee without sugar.\"",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l08-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Kjo tortë është shumë e ëmbël, por e shijshme.\"",
+      "acceptedEn": [
+        "This cake is very sweet, but delicious.",
+        "This cake is very sweet, but it is delicious.",
+        "This cake is very sweet but delicious"
+      ],
+      "hintSq": "Përdor \"cake\", \"very sweet\" dhe \"delicious\".",
+      "explanationSq": "Në anglisht thuhet: \"This cake is very sweet, but delicious.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l08-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh mjetet e tavolinës dhe vaktet me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u04-l08-ex12-p1",
+          "en": "breakfast",
+          "sq": "mëngjes (vakt)"
+        },
+        {
+          "id": "a1-u04-l08-ex12-p2",
+          "en": "knife",
+          "sq": "thikë"
+        },
+        {
+          "id": "a1-u04-l08-ex12-p3",
+          "en": "plate",
+          "sq": "pjatë"
+        },
+        {
+          "id": "a1-u04-l08-ex12-p4",
+          "en": "thirsty",
+          "sq": "i etur"
+        }
+      ],
+      "explanationSq": "Këto fjalë përdoren vazhdimisht në bisedat e përditshme rreth ushqimit.",
+      "errorTags": []
+    }
+  ]
+}

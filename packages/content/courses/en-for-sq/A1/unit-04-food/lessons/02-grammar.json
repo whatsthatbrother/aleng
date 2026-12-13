@@ -2,9 +2,11 @@
   "id": "a1-u04-l02-grammar",
   "unitId": "a1-u04-food",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "Nyjat a / an dhe emrat e panumërueshëm",
-  "estMinutes": 5,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
@@ -83,6 +85,58 @@
             "of",
             "coffee"
           ]
+        },
+        {
+          "en": "She eats an egg and some warm bread for breakfast.",
+          "sq": "Ajo ha një vezë dhe pak bukë të ngrohtë për mëngjes.",
+          "tokens": [
+            "She",
+            "eats",
+            "an",
+            "egg",
+            "and",
+            "some",
+            "warm",
+            "bread",
+            "for",
+            "breakfast"
+          ]
+        },
+        {
+          "en": "We need a bottle of still water and some white cheese.",
+          "sq": "Na duhet një shishe ujë pa gaz dhe pak djathë i bardhë.",
+          "tokens": [
+            "We",
+            "need",
+            "a",
+            "bottle",
+            "of",
+            "still",
+            "water",
+            "and",
+            "some",
+            "white",
+            "cheese"
+          ]
+        },
+        {
+          "en": "There is an orange on the plate and some milk in the glass.",
+          "sq": "Ka një portokall në pjatë dhe pak qumësht në gotë.",
+          "tokens": [
+            "There",
+            "is",
+            "an",
+            "orange",
+            "on",
+            "the",
+            "plate",
+            "and",
+            "some",
+            "milk",
+            "in",
+            "the",
+            "glass"
+          ]
         }
       ]
     },
@@ -92,6 +146,32 @@
       "wrong": "I want a bread and two waters. / Give me a apple.",
       "right": "I would like some bread and two bottles of water. / Give me an apple.",
       "whySq": "Përdor 'some' ose një njësi matëse (a slice of bread, a bottle of water) për lëngjet e drithërat, dhe 'an' para zanores."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Si e porosit me saktësi bukën dhe ujin në kafene?",
+      "options": [
+        "I would like a bread and two waters.",
+        "I would like some bread and two bottles of water.",
+        "I would like breads and a water.",
+        "I would like an bread and water."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Bread' dhe 'water' janë të panumërueshëm: përdorim 'some bread' dhe njësi matëse si 'two bottles of water'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila frazë e përdor saktë nyjën 'an'?",
+      "options": [
+        "an cheese sandwich",
+        "an bottle of juice",
+        "an egg for breakfast",
+        "an glass of milk"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Egg' fillon me tingull zanor (/e/) dhe është emër i numërueshëm në njëjës, ndaj merr 'an'."
     }
   ],
   "grammarTopic": {

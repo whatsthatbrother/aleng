@@ -1,0 +1,258 @@
+{
+  "id": "a1-u04-l13-dialog-2",
+  "unitId": "a1-u04-food",
+  "order": 16,
+  "day": 4,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Dialog 2: Në furrën e bukës në lagje",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u04-bakery-order",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu: At the Corner Bakery (Në furrën e bukës në lagje)",
+      "en": "What would you like today?  •  How many loaves of bread?  •  How much is everything altogether?",
+      "noteSq": "Mirela hyn në furrën e lagjes në mëngjes për të blerë bukë të ngrohtë, dy petulla të freskëta, reçel pjeshke shtëpie, limonadë të ftohtë dhe dy peceta letre."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kryesore të dialogut «Në furrën e bukës në lagje»",
+      "items": [
+        {
+          "en": "Baker: Good morning! What would you like today?",
+          "sq": "Furrtari: Mirëmëngjes! Çfarë do të dëshironit sot?"
+        },
+        {
+          "en": "Mirela: Hello! I would like some warm bread and two fresh pancakes, please.",
+          "sq": "Mirela: Përshëndetje! Do të doja pak bukë të ngrohtë dhe dy petulla të freskëta, ju lutem."
+        },
+        {
+          "en": "Baker: We do not have any honey left, but we have some homemade peach jam.",
+          "sq": "Furrtari: Nuk kemi më mjaltë, por kemi pak reçel pjeshke të bërë në shtëpi."
+        },
+        {
+          "en": "Mirela: That sounds delicious! How much is a small jar of peach jam?",
+          "sq": "Mirela: Tingëllon e shijshme! Sa kushton një kavanoz i vogël me reçel pjeshke?"
+        },
+        {
+          "en": "Baker: Everything comes to nine euros. Thank you and enjoy your breakfast!",
+          "sq": "Furrtari: Gjithçka bën nëntë euro. Faleminderit dhe ju bëftë mirë mëngjesi!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l13-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Në furrën e bukës në lagje», çfarë porosit Mirela në fillim të bisedës?",
+      "options": [
+        "Një omëletë me djathë dhe një kafe të zezë",
+        "Pak bukë të ngrohtë dhe dy petulla të freskëta",
+        "Dy kavanoza mjaltë dhe një shishe vaj ulliri",
+        "Një sallatë me kastravec dhe një shalqi të ëmbël"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Mirela thotë: \"I would like some warm bread and two fresh pancakes, please.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l13-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Sa bukë (loaves of bread) i duhen Mirelës në «Në furrën e bukës në lagje»?",
+      "options": [
+        "Dy bukë të mëdha",
+        "Tre bukë të ngrohta",
+        "Katër feta buke",
+        "Vetëm një bukë (Just one loaf)"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Kur furrtari pyet \"How many loaves of bread do you need?\", Mirela përgjigjet: \"Just one loaf, please.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l13-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e furrtarit në «Në furrën e bukës në lagje» dhe zgjidh çfarë produkti ka në vend të mjaltit:",
+      "audioTextEn": "We do not have any honey left, but we have some homemade peach jam.",
+      "options": [
+        "Reçel pjeshke të bërë në shtëpi",
+        "Reçel luleshtrydhesh me sheqer",
+        "Gjalpë të freskët fshati",
+        "Kos natyral me fruta"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Furrtari ofron \"some homemade peach jam\" pasi nuk kanë më mjaltë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l13-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në pyetjen e furrtarit nga «Në furrën e bukës në lagje»:",
+      "sentenceWithBlank": "Of course! How many ___ of bread do you need?",
+      "accepted": [
+        "loaves"
+      ],
+      "options": [
+        "loaves",
+        "glasses",
+        "plates",
+        "kettles"
+      ],
+      "explanationSq": "Njësia matëse për bukë të plota është 'loaf' (shumësi: 'loaves of bread').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l13-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga pyetja e Mirelës për çmimin e reçelit të pjeshkës:",
+      "sentenceWithBlank": "That sounds delicious! How much is a small ___ of peach jam?",
+      "accepted": [
+        "jar"
+      ],
+      "options": [
+        "jar",
+        "cup",
+        "fork",
+        "knife"
+      ],
+      "explanationSq": "Reçeli shitet në kavanoz: \"a small jar of peach jam\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l13-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë pijeje i propozon furrtari Mirelës pasi ajo pyet për kavanozin e reçelit?",
+      "options": [
+        "Një kafe të nxehtë me qumësht",
+        "Një çaj bimor me limon",
+        "Një limonadë të ftohtë (a cold lemonade)",
+        "Një shishe ujë me gaz"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Furrtari pyet: \"It is three euros. Would you like a cold lemonade too?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l13-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e Mirelës në «Në furrën e bukës në lagje» dhe zgjidh çfarë kërkon ajo shtesë:",
+      "audioTextEn": "Yes, please, and two paper napkins. How much is everything altogether?",
+      "options": [
+        "Dy gota qelqi dhe një thikë",
+        "Një pirun të pastër dhe një lugë",
+        "Një çajnik elektrik dhe pak kripë",
+        "Dy peceta letre (two paper napkins)"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Mirela pranon limonadën dhe shton: \"and two paper napkins. How much is everything altogether?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l13-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo mbylljen e furrtarit në «Në furrën e bukës në lagje» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Everything comes to nine euros. Thank you and enjoy your breakfast!",
+      "options": [
+        "Everything comes to nine euros. Thank you and enjoy your breakfast!",
+        "Everything comes to six euros. Thank you and enjoy your lunch!",
+        "Everything comes to three euros. Thank you and have a good one!",
+        "Everything comes to ten euros. Thank you and see you tomorrow!"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Furrtari e mbyll bisedën me: \"Everything comes to nine euros. Thank you and enjoy your breakfast!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l13-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen e Mirelës nga «Në furrën e bukës në lagje»: \"A keni reçel luleshtrydhesh ose mjaltë?\"",
+      "tokens": [
+        "Do",
+        "you",
+        "have",
+        "any",
+        "strawberry",
+        "jam",
+        "or",
+        "honey",
+        "some",
+        "is",
+        "a"
+      ],
+      "acceptedEn": [
+        "Do you have any strawberry jam or honey?",
+        "Do you have any strawberry jam or honey"
+      ],
+      "explanationSq": "Pyetja e saktë në dialog është: \"Do you have any strawberry jam or honey?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l13-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e pyetjes së Mirelës në fund të «Në furrën e bukës në lagje»: \"Sa bëjnë të gjitha bashkë?\"",
+      "tokens": [
+        "everything",
+        "How",
+        "altogether",
+        "is",
+        "much"
+      ],
+      "acceptedEn": [
+        "How much is everything altogether?",
+        "How much is everything altogether"
+      ],
+      "explanationSq": "Shprehja natyrale për shumën totale është: \"How much is everything altogether?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l13-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht nga «Në furrën e bukës në lagje»: \"Nuk kemi më mjaltë.\"",
+      "acceptedEn": [
+        "We do not have any honey left.",
+        "We don't have any honey left.",
+        "We do not have any honey left",
+        "We don't have any honey left"
+      ],
+      "hintSq": "Përdor \"any honey left\".",
+      "explanationSq": "Furrtari thotë: \"We do not have any honey left.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l13-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat kyçe të dialogut «Në furrën e bukës në lagje» me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u04-l13-ex12-p1",
+          "en": "two fresh pancakes",
+          "sq": "dy petulla të freskëta"
+        },
+        {
+          "id": "a1-u04-l13-ex12-p2",
+          "en": "homemade peach jam",
+          "sq": "reçel pjeshke shtëpie"
+        },
+        {
+          "id": "a1-u04-l13-ex12-p3",
+          "en": "two paper napkins",
+          "sq": "dy peceta letre"
+        },
+        {
+          "id": "a1-u04-l13-ex12-p4",
+          "en": "Everything comes to nine euros.",
+          "sq": "Gjithçka bën nëntë euro."
+        }
+      ],
+      "explanationSq": "Këto shprehje lidhin fjalorin e ri me blerjet reale në furrën e bukës.",
+      "errorTags": []
+    }
+  ]
+}

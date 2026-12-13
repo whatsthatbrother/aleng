@@ -1,0 +1,279 @@
+{
+  "id": "a1-u06-l16-error-review",
+  "unitId": "a1-u06-daily-routine",
+  "order": 20,
+  "day": 6,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Rishikim gabimesh: 4 kurthet tipike të shqipfolësve",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "4 gabimet më të shpeshta në Njësinë 6",
+      "en": "1) he/she/it -s  •  2) do/does + base verb  •  3) never (jo don't never)  •  4) make vs do",
+      "noteSq": "Ky mësim mbledh 4 gabimet më të zakonshme që vijnë nga transferimi i strukturave të shqipes në anglisht, në mënyrë që t'i dallosh e t'i shmangësh automatikisht."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Tabela krahasuese: Gabim kundrejt Saktë",
+      "headers": [
+        "Kategoria",
+        "Gabim tipik",
+        "Forma e saktë"
+      ],
+      "rows": [
+        [
+          "Veta III (-s / -es)",
+          "He wake up at six and study.",
+          "He wakes up at six and studies."
+        ],
+        [
+          "Ndihmësja do / does",
+          "Does she works here? / She don't jog.",
+          "Does she work here? / She doesn't jog."
+        ],
+        [
+          "Mohimi i dyfishtë",
+          "I don't never oversleep.",
+          "I never oversleep."
+        ],
+        [
+          "make vs do",
+          "I do coffee and make my homework.",
+          "I make coffee and do my homework."
+        ]
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Rregulli i dyfishtë i vetës III",
+      "wrong": "Does he makes breakfast and don't never clean?",
+      "right": "Does he make breakfast and never clean?",
+      "whySq": "Sapo hyn 'Does', folja 'make' humb '-s'. Dhe 'never' nuk shoqërohet kurrë me 'don't / doesn't'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej fjalinë e VETME pa gabim në vetën e tretë njëjës:",
+      "options": [
+        "My brother leave home at seven thirty.",
+        "My brother leaves home at seven thirty.",
+        "My brother leaving home at seven thirty.",
+        "My brother is leave home at seven thirty."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me 'my brother' (he) në Present Simple pohore, folja merr '-s': 'leaves'.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Korrigjo gabimin në fjalinë: \"Does Ana takes the eight o'clock bus?\"",
+      "options": [
+        "Do Ana takes the eight o'clock bus?",
+        "Does Ana taking the eight o'clock bus?",
+        "Does Ana take the eight o'clock bus?",
+        "Is Ana take the eight o'clock bus?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kur kemi 'Does', folja kryesore kthehet në formën bazë 'take' (pa '-s').",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Korrigjo gabimin e mohimit të dyfishtë: \"They don't never skip breakfast.\"",
+      "options": [
+        "They never skip breakfast.",
+        "They doesn't never skip breakfast.",
+        "They not never skip breakfast.",
+        "They never doesn't skip breakfast."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Hiqet 'don't' sepse 'never' e bën vetë fjalinë mohore: \"They never skip breakfast.\"",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali i përdor saktë të dyja foljet 'make' dhe 'do'?",
+      "options": [
+        "I do breakfast and make the laundry on Sunday.",
+        "I do the bed and make exercise in the morning.",
+        "I make homework and do coffee before work.",
+        "I make the bed and do the dishes after breakfast."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Kolokacionet e sakta janë 'make the bed' dhe 'do the dishes'.",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë mohore pa gabuar ndihmësen:",
+      "sentenceWithBlank": "Erion ___ order fast food during the week.",
+      "accepted": [
+        "doesn't",
+        "does not"
+      ],
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "not"
+      ],
+      "explanationSq": "Me 'Erion' (he) përdoret 'doesn't' (does not), jo 'don't'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë duke shmangur gabimin 'make vs do':",
+      "sentenceWithBlank": "Every morning, my father ___ strong coffee for the whole family.",
+      "accepted": [
+        "makes"
+      ],
+      "options": [
+        "does",
+        "do",
+        "makes",
+        "make"
+      ],
+      "explanationSq": "Për kafenë përdoret 'make' dhe me 'my father' (he) bëhet 'makes'.",
+      "errorTags": [
+        "ALB_MAKE_DO",
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje është e saktë kur pyet mikun për rutinën e tij?",
+      "options": [
+        "Wake you up at seven on weekdays?",
+        "Do you wake up at seven on weekdays?",
+        "Are you wake up at seven on weekdays?",
+        "Does you wake up at seven on weekdays?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pyetja në Present Simple me 'you' nis me 'Do you + folja bazë': \"Do you wake up at seven on weekdays?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh versionin e saktë gramatikor:",
+      "audioTextEn": "She never rushes on Sunday morning.",
+      "options": [
+        "She doesn't never rush on Sunday morning.",
+        "She never rush on Sunday morning.",
+        "She never rushes on Sunday morning.",
+        "She don't rushes on Sunday morning."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'never' + folja në vetën III me '-es' (pas '-sh'): \"She never rushes on Sunday morning.\"",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex09",
+      "kind": "word_bank",
+      "promptSq": "Korrigjo dhe ndërto saktë: \"Ai nuk e bën detyrën e shtëpisë para darkës.\"",
+      "tokens": [
+        "He",
+        "doesn't",
+        "do",
+        "his",
+        "homework",
+        "before",
+        "dinner",
+        "make",
+        "does",
+        "don't"
+      ],
+      "acceptedEn": [
+        "He doesn't do his homework before dinner.",
+        "He doesn't do his homework before dinner"
+      ],
+      "explanationSq": "Kujdes të dyja pikat: 'doesn't' + folja bazë 'do' (jo 'make' dhe jo 'does').",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët saktë: \"A bën ushtrime fizike tri herë në javë?\"",
+      "tokens": [
+        "three",
+        "you",
+        "exercise",
+        "a",
+        "Do",
+        "times",
+        "do",
+        "week"
+      ],
+      "acceptedEn": [
+        "Do you do exercise three times a week?",
+        "Do you do exercise three times a week"
+      ],
+      "explanationSq": "'Do' e parë është ndihmëse pyetëse, 'do' e dytë është pjesë e shprehjes 'do exercise'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pa gabim: \"Motra ime nuk fle kurrë para orës njëmbëdhjetë.\"",
+      "acceptedEn": [
+        "My sister never sleeps before eleven.",
+        "My sister never sleeps before eleven",
+        "My sister never sleeps before eleven o'clock.",
+        "My sister never sleeps before eleven o'clock"
+      ],
+      "hintSq": "Përdor 'never sleeps' (pa 'doesn't' dhe me '-s' te 'sleeps').",
+      "explanationSq": "Pa mohim të dyfishtë dhe me '-s' te veta III: \"My sister never sleeps before eleven.\"",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l16-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pa gabim: \"A bën kafe çdo mëngjes?\"",
+      "acceptedEn": [
+        "Do you make coffee every morning?",
+        "Do you make coffee every morning"
+      ],
+      "hintSq": "Përdor 'Do you' dhe foljen 'make' (jo 'do coffee').",
+      "explanationSq": "Pyetje me 'Do you' dhe kolokacioni 'make coffee': \"Do you make coffee every morning?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_MAKE_DO"
+      ]
+    }
+  ]
+}

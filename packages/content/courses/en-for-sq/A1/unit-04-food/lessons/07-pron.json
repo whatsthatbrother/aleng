@@ -1,0 +1,369 @@
+{
+  "id": "a1-u04-l07-pron",
+  "unitId": "a1-u04-food",
+  "order": 8,
+  "day": 2,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Dallimi /w/ dhe /v/ në kuzhinë e kafene",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si dallohet /w/ nga /v/",
+      "en": "/w/ = buzë të rrumbullakosura pa dhëmbë (water, warm, wine)  •  /v/ = dhëmbët e sipërm te buza e poshtme (vegetables, vinegar, very)",
+      "noteSq": "Shqipja ka tingullin /v/, por nuk ka /w/. Për 'water', 'warm' dhe 'wine', mos i prek buzët me dhëmbë — rrumbullakosi buzët si për të thënë 'u' të shpejtë ('uu-ater')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalë ushqimi dhe çifte minimale: /w/ kundrejt /v/",
+      "headers": [
+        "Me /w/",
+        "IPA",
+        "Me /v/",
+        "IPA & Kuptimi"
+      ],
+      "rows": [
+        [
+          "water (ujë)",
+          "/ˈwɔːtər/",
+          "very (shumë)",
+          "/ˈveri/ — shumë"
+        ],
+        [
+          "warm (i ngrohtë)",
+          "/wɔːrm/",
+          "vegetables (perime)",
+          "/ˈvedʒtəbəlz/ — perime"
+        ],
+        [
+          "wine (verë)",
+          "/waɪn/",
+          "vine (hardhi)",
+          "/vaɪn/ — hardhi"
+        ],
+        [
+          "wet (i lagur)",
+          "/wet/",
+          "vet (veteriner)",
+          "/vet/ — veteriner"
+        ],
+        [
+          "west (perëndim)",
+          "/west/",
+          "vinegar (uthull)",
+          "/ˈvɪnɪɡər/ — uthull"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Dëgjo dhe përsërit fjali me /w/ dhe /v/",
+      "items": [
+        {
+          "en": "We want warm water with our vegetables.",
+          "sq": "Ne duam ujë të ngrohtë me perimet tona.",
+          "tokens": [
+            "We",
+            "want",
+            "warm",
+            "water",
+            "with",
+            "our",
+            "vegetables"
+          ]
+        },
+        {
+          "en": "The waiter brings white wine and vinegar.",
+          "sq": "Kamarieri sjell verë të bardhë dhe uthull.",
+          "tokens": [
+            "The",
+            "waiter",
+            "brings",
+            "white",
+            "wine",
+            "and",
+            "vinegar"
+          ]
+        },
+        {
+          "en": "This vegetable soup is very warm and fresh.",
+          "sq": "Kjo supë me perime është shumë e ngrohtë dhe e freskët.",
+          "tokens": [
+            "This",
+            "vegetable",
+            "soup",
+            "is",
+            "very",
+            "warm",
+            "and",
+            "fresh"
+          ]
+        },
+        {
+          "en": "I would like a glass of water, please.",
+          "sq": "Do të doja një gotë ujë, ju lutem.",
+          "tokens": [
+            "I",
+            "would",
+            "like",
+            "a",
+            "glass",
+            "of",
+            "water",
+            "please"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim i shpeshtë i shqipfolësve",
+      "wrong": "I want 'varm vater' and 'vite vine'. (shqiptim me /v/)",
+      "right": "I want warm water and white wine. (/wɔːrm ˈwɔːtər/, /waɪt waɪn/)",
+      "whySq": "Nëse thua 'vine' (/vaɪn/) në vend të 'wine' (/waɪn/), po thua 'hardhi' në vend të 'verë'! Mbaji buzët të rrumbullakosura për çdo 'w'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë i shqiptimit",
+      "promptSq": "Cila fjalë fillon me tingullin /w/ (buzë të rrumbullakosura, pa dhëmbë)?",
+      "options": [
+        "vinegar",
+        "warm",
+        "vegetables",
+        "very"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'warm' (/wɔːrm/) fillon me /w/, ndërsa 'vinegar', 'vegetables' dhe 'very' fillojnë me /v/."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l07-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën dhe dallo saktë tingullin /w/ kundrejt /v/:",
+      "audioTextEn": "wine",
+      "options": [
+        "vine",
+        "wine",
+        "fine",
+        "line"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjala e dëgjuar është 'wine' (/waɪn/ = verë), me buzë të rrumbullakosura, jo 'vine' (/vaɪn/ = hardhi).",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën e kuzhinës dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "vinegar",
+      "options": [
+        "water",
+        "waiter",
+        "winter",
+        "vinegar"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'vinegar' (/ˈvɪnɪɡər/ = uthull) fillon me tingullin e zëshëm /v/.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes çiftin minimal dhe zgjidh fjalën që dëgjon:",
+      "audioTextEn": "wet",
+      "options": [
+        "wet",
+        "vet",
+        "west",
+        "vest"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'wet' (/wet/ = i lagur) fillon me /w/, ndërsa 'vet' (/vet/ = veteriner) fillon me /v/.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Në cilin grup të gjitha fjalët fillojnë me tingullin /w/?",
+      "options": [
+        "water, vinegar, very",
+        "vegetables, warm, wine",
+        "water, warm, wine",
+        "vine, waiter, vegetables"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'water', 'warm' dhe 'wine' fillojnë të gjitha me tingullin /w/.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Si pozicionohet goja kur shqipton fjalën \"water\" (/ˈwɔːtər/)?",
+      "options": [
+        "Buzët rrumbullakosen përpara dhe dhëmbët NUK prekin buzën e poshtme",
+        "Dhëmbët e sipërm prekin fort buzën e poshtme si te shkronja 'v'",
+        "Maja e gjuhës vendoset mes dhëmbëve si te tingulli 'th'",
+        "Buzët mbyllen plotësisht dhe hapen me shpërthim të fortë si te tingulli 'b'"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Për /w/ buzët rrumbullakosen si për 'u' të shkurtër, pa i prekur me dhëmbë.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën dhe zgjidh atë që fillon me tingullin /v/:",
+      "audioTextEn": "vegetables",
+      "options": [
+        "water",
+        "waiter",
+        "vegetables",
+        "warm"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'vegetables' (/ˈvedʒtəbəlz/ = perime) nis me tingullin /v/.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me tingullin /w/ që do të thotë \"i ngrohtë\":",
+      "sentenceWithBlank": "We want ___ water with our breakfast.",
+      "accepted": [
+        "warm"
+      ],
+      "options": [
+        "warm",
+        "very",
+        "vine",
+        "vest"
+      ],
+      "explanationSq": "'warm' (/wɔːrm/ = i ngrohtë) përdoret për ujin, bukën ose supën e ngrohtë.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me tingullin /v/ që do të thotë \"uthull\":",
+      "sentenceWithBlank": "She adds a little ___ to the fresh salad.",
+      "accepted": [
+        "vinegar"
+      ],
+      "options": [
+        "vinegar",
+        "water",
+        "wine",
+        "waiter"
+      ],
+      "explanationSq": "'vinegar' (/ˈvɪnɪɡər/) do të thotë uthull dhe nis me /v/.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e plotë me /w/ dhe /v/ dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "This vegetable soup is very warm.",
+      "options": [
+        "This vegetable soup is wet and cold.",
+        "This vinegar sauce is very sweet.",
+        "This white wine is very warm.",
+        "This vegetable soup is very warm."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjalia kombinon /v/ te 'vegetable' e 'very' me /w/ te 'warm'.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë për të praktikuar /w/ dhe /v/: \"Kamarieri sjell ujë të ngrohtë dhe perime.\"",
+      "tokens": [
+        "The",
+        "waiter",
+        "brings",
+        "warm",
+        "water",
+        "and",
+        "vegetables",
+        "is",
+        "are",
+        "a"
+      ],
+      "acceptedEn": [
+        "The waiter brings warm water and vegetables.",
+        "The waiter brings warm water and vegetables"
+      ],
+      "explanationSq": "Fjalët 'waiter', 'warm' dhe 'water' shqiptohen me /w/, ndërsa 'vegetables' me /v/.",
+      "errorTags": [
+        "ALB_V_FOR_W",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht duke dalluar /w/ dhe /v/: \"Kjo verë e bardhë është shumë e freskët.\"",
+      "acceptedEn": [
+        "This white wine is very fresh.",
+        "This white wine is very fresh"
+      ],
+      "hintSq": "Përdor \"white wine\" (/w/) dhe \"very\" (/v/).",
+      "explanationSq": "Në anglisht thuhet: \"This white wine is very fresh.\"",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l07-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët me /w/ dhe /v/ me kuptimin e saktë në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u04-l07-ex12-p1",
+          "en": "wine",
+          "sq": "verë (pije)"
+        },
+        {
+          "id": "a1-u04-l07-ex12-p2",
+          "en": "vine",
+          "sq": "hardhi"
+        },
+        {
+          "id": "a1-u04-l07-ex12-p3",
+          "en": "vegetables",
+          "sq": "perime"
+        },
+        {
+          "id": "a1-u04-l07-ex12-p4",
+          "en": "vinegar",
+          "sq": "uthull"
+        }
+      ],
+      "explanationSq": "Dallimi /w/ kundrejt /v/ ruan kuptimin e saktë të çdo fjale.",
+      "errorTags": [
+        "ALB_V_FOR_W"
+      ]
+    }
+  ]
+}

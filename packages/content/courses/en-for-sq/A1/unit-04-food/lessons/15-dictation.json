@@ -1,0 +1,279 @@
+{
+  "id": "a1-u04-l15-dictation",
+  "unitId": "a1-u04-food",
+  "order": 18,
+  "day": 5,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktim: Dëgjo dhe shkruaj saktë ushqimet dhe porositë",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Strategjia e diktimit në Njësinë 4",
+      "en": "Listen -> Catch 'w' vs 'v' & contractions (I'd like, isn't) -> Check spelling (cucumber, omelet, kettle, vegetables)",
+      "noteSq": "Në diktimin e ushqimit dhe kafenesë, kushto vëmendje shkronjave që nuk lexohen siç shkruhen ('bread', 'juice', 'cheese', 'vegetables', 'cereal', 'lemonade') dhe dallimit 'w' kundrejt 'v'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali kyçe për diktim",
+      "items": [
+        {
+          "en": "I'd like a cheese omelet and some warm bread, please.",
+          "sq": "Do të doja një omëletë me djathë dhe pak bukë të ngrohtë, ju lutem.",
+          "tokens": [
+            "I'd",
+            "like",
+            "a",
+            "cheese",
+            "omelet",
+            "and",
+            "some",
+            "warm",
+            "bread",
+            "please"
+          ]
+        },
+        {
+          "en": "How much olive oil and vinegar do you need?",
+          "sq": "Sa vaj ulliri dhe uthull ju duhen?",
+          "tokens": [
+            "How",
+            "much",
+            "olive",
+            "oil",
+            "and",
+            "vinegar",
+            "do",
+            "you",
+            "need"
+          ]
+        },
+        {
+          "en": "Please put two clean napkins beside the kettle.",
+          "sq": "Ju lutem vendosni dy peceta të pastra pranë çajnikut.",
+          "tokens": [
+            "Please",
+            "put",
+            "two",
+            "clean",
+            "napkins",
+            "beside",
+            "the",
+            "kettle"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes shkrimin e fjalëve që dëgjohen ndryshe",
+      "wrong": "I buy fresh vedzetabls, kukamber and lemanejd.",
+      "right": "I buy fresh vegetables, cucumber, and lemonade.",
+      "whySq": "Fjalët 'vegetables', 'cucumber', 'cereal', 'juice' dhe 'lemonade' kërkojnë kujdes të veçantë në drejtshkrim."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin dhe zgjidh shkrimin plotësisht të saktë:",
+      "audioTextEn": "Can I have a glass of fresh orange juice, please?",
+      "options": [
+        "Can I have a glas of fresh oranj juis, please?",
+        "Can I have a glass of fresh orange juce, please?",
+        "Can I have a glass of fresh orange juice, please?",
+        "Can I have a glass of fresh oringe juice, please?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Shkrimi i saktë është 'glass' (dy 's'), 'orange' dhe 'juice' (u-i-c-e).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e furrës dhe zgjidh variantin e saktë me kontraktime:",
+      "audioTextEn": "I'd like two warm pancakes and a jar of peach jam.",
+      "options": [
+        "I'd like two warm pancakes and a jar of peach jam.",
+        "I'd like to warm pancakes and a jar of peach jam.",
+        "Id like two warm pankakes and a jar of peech jam.",
+        "I'd like two varm pancakes and a jar of peach jam."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kontraktimi i saktë është 'I'd like', numri 'two' (jo 'to'), 'warm' me 'w' dhe 'peach' me 'ea'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë me /w/ dhe /v/ dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "We wash fresh vegetables in cold water.",
+      "options": [
+        "Ve wash fresh vegetables in cold water.",
+        "We wash fresh wegetables in cold water.",
+        "We wash fresh vegetables in cold vater.",
+        "We wash fresh vegetables in cold water."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'We', 'wash' dhe 'water' shkruhen me 'w', ndërsa 'vegetables' me 'v'.",
+      "errorTags": [
+        "ALB_V_FOR_W",
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin e mëngjesit dhe zgjidh fjalinë pa gabime drejtshkrimore:",
+      "audioTextEn": "My sister eats cereal with milk and honey.",
+      "options": [
+        "My sister eats sirial with milk and hani.",
+        "My sister eats cereal with milk and honey.",
+        "My sister eats cereal with milk and huney.",
+        "My sister eets cereal with milk and honey."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Shkrimi i saktë është 'eats', 'cereal' (c-e-r-e-a-l) dhe 'honey' (h-o-n-e-y).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Shkruaj fjalën e dëgjuar që do të thotë \"çajnik\" (kujdes dy 't'-të):",
+      "sentenceWithBlank": "Boil some cold water in the silver ___.",
+      "accepted": [
+        "kettle"
+      ],
+      "explanationSq": "'kettle' shkruhet me dy 't' dhe 'le' në fund (k-e-t-t-l-e).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Shkruaj fjalën që do të thotë \"kastravec\":",
+      "sentenceWithBlank": "Add fresh tomatoes and green ___ to the bowl.",
+      "accepted": [
+        "cucumber"
+      ],
+      "explanationSq": "'cucumber' shkruhet c-u-c-u-m-b-e-r.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e çmimit dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "How much is a bottle of olive oil?",
+      "options": [
+        "How much is a botle of olive oil?",
+        "How many is a bottle of olive oil?",
+        "How much is a bottle of olive oil?",
+        "How much is a bottle of oliv ojl?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'bottle' ka dy 't', kurse 'olive oil' shkruhet si dy fjalë të ndara.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo porosinë e pijes dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Would you like a cold lemonade and a napkin?",
+      "options": [
+        "Would you like a cold lemonade and a napkin?",
+        "Wold you like a cold lemonade and a napkin?",
+        "Would you like a cold lemonad and a nepkin?",
+        "Would you like a cold lemonade and a napken?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kujdes shkronjën e heshtur 'l' te 'Would' dhe shkrimin 'lemonade', 'napkin'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e diktuar: \"Nuk ka fare hudhër në këtë supë.\"",
+      "tokens": [
+        "There",
+        "isn't",
+        "any",
+        "garlic",
+        "in",
+        "this",
+        "soup",
+        "some",
+        "are",
+        "a"
+      ],
+      "acceptedEn": [
+        "There isn't any garlic in this soup.",
+        "There isn't any garlic in this soup"
+      ],
+      "explanationSq": "Në mohore përdorim 'isn't any garlic' sepse 'garlic' është i panumërueshëm.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e kuzhinës dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "He cuts sweet watermelon with a sharp knife.",
+      "options": [
+        "He cuts sweet watermelon with a sharp nife.",
+        "He cuts sweet watermelon with a sharp knife.",
+        "He cuts sweet vatermelon with a sharp knife.",
+        "He cuts swet watermelon with a sharp knife."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Kujdes 'k'-në e heshtur te 'knife' dhe 'w'-në te 'watermelon'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION",
+        "ALB_V_FOR_W"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex11",
+      "kind": "fill_blank",
+      "promptSq": "Shkruaj fjalën që do të thotë \"i shijshëm\" (fillon me 'd'):",
+      "sentenceWithBlank": "This homemade peach jam is really ___!",
+      "accepted": [
+        "delicious"
+      ],
+      "explanationSq": "'delicious' shkruhet d-e-l-i-c-i-o-u-s.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u04-l15-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht me drejtshkrim të saktë: \"Sa feta shalqiri dëshironi?\"",
+      "acceptedEn": [
+        "How many slices of watermelon would you like?",
+        "How many slices of watermelon would you like",
+        "How many slices of watermelon do you want?"
+      ],
+      "hintSq": "Përdor \"How many slices of watermelon\".",
+      "explanationSq": "Shkrimi i saktë: \"How many slices of watermelon would you like?\"",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": "a1-u05-l20-writing-test",
+  "unitId": "a1-u05-home",
+  "order": 24,
+  "day": 8,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Dhoma ime e preferuar në shtëpi",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-u05-dream-room",
+  "exercises": [
+    {
+      "id": "a1-u05-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Përshkruaj dhomën tënde të preferuar në shtëpi», cila fjali hyrëse është më natyrale dhe e saktë?",
+      "options": [
+        "My favorite room at home is the bright living room.",
+        "Favorite my room in home is living room bright.",
+        "Is my favorite room at house the bright living room.",
+        "My favorite room at home are the bright living room."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia hyrëse model është: \"My favorite room at home is the bright living room.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l20-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë 'there is', 'there are' dhe parafjalën 'next to' si në tekstin model të «Përshkruaj dhomën tënde të preferuar në shtëpi»?",
+      "options": [
+        "There are a comfortable armchair next to a tall wooden bookshelf, and there is two green plants on the balcony.",
+        "There is a comfortable armchair next to a tall wooden bookshelf, and there are two green plants on the balcony.",
+        "Has a comfortable armchair next a tall wooden bookshelf, and have two green plants on the balcony.",
+        "There is comfortable armchair next to tall wooden bookshelf, and there are two green plants in the balcony."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'a comfortable armchair' (njëjës) -> 'There is'; 'two green plants' (shumës) -> 'there are'; 'next to' dhe 'on the balcony'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l20-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme \"there\" në tekstin model të «Përshkruaj dhomën tënde të preferuar në shtëpi»:",
+      "sentenceWithBlank": "Under the coffee table, ___ is a soft blue rug where I love to read.",
+      "accepted": [
+        "there"
+      ],
+      "options": [
+        "there",
+        "their",
+        "it",
+        "has"
+      ],
+      "explanationSq": "Për të thënë 'ka një qilim të butë blu', përdorim 'there is' (jo 'their' dhe jo 'has').",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u05-l20-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe \"room\" në fjalinë hyrëse të «Përshkruaj dhomën tënde të preferuar në shtëpi»:",
+      "sentenceWithBlank": "My favorite ___ at home is the bright living room.",
+      "accepted": [
+        "room"
+      ],
+      "options": [
+        "room",
+        "floor",
+        "table",
+        "plant"
+      ],
+      "explanationSq": "Fjala kyçe e kërkuar nga detyra është 'room': \"My favorite room at home is the bright living room.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l20-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme \"next\" për parafjalën e vendit 'next to':",
+      "sentenceWithBlank": "There is a comfortable armchair ___ to a tall wooden bookshelf.",
+      "accepted": [
+        "next"
+      ],
+      "options": [
+        "next",
+        "under",
+        "near",
+        "between"
+      ],
+      "explanationSq": "'next to' = 'pranë / ngjitur me', fjalë kyçe e kërkuar në detyrën e shkrimit.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l20-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila lidhëz bashkon më natyrshëm dy pjesët e fjalisë në tekstin model: \"There is a comfortable armchair next to a tall wooden bookshelf, ___ there are two green plants on the balcony\"?",
+      "options": [
+        "or",
+        "because",
+        "and",
+        "while"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Lidhëza 'and' shton detajin e dytë të përshkrimit të dhomës së ndenjjes dhe ballkonit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l20-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse me parafjalën 'Under' ka rend fjalësh dhe pikësim të saktë?",
+      "options": [
+        "Under the coffee table there is soft blue rug where I love read.",
+        "Under coffee table, there are a soft blue rug where I love to read.",
+        "There is under the coffee table a blue soft rug where love to read.",
+        "Under the coffee table, there is a soft blue rug where I love to read."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjalia mbyllëse model është: \"Under the coffee table, there is a soft blue rug where I love to read.\"",
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l20-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga teksti model i «Përshkruaj dhomën tënde të preferuar në shtëpi» dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "There is a comfortable armchair next to a tall wooden bookshelf.",
+      "options": [
+        "There is a comfortable armchair next to a tall wooden bookshelf.",
+        "There is a comfortable armchair next to a small kitchen table.",
+        "There are two comfortable armchairs next to a tall wooden bookshelf.",
+        "There is a wooden armchair under a tall comfortable bookshelf."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia model është: \"There is a comfortable armchair next to a tall wooden bookshelf.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l20-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e parë të paragrafit model: 'Dhoma ime e preferuar në shtëpi është dhoma e ndritshme e ndenjjes.'",
+      "tokens": [
+        "My",
+        "favorite",
+        "room",
+        "at",
+        "home",
+        "is",
+        "the",
+        "bright",
+        "living",
+        "room",
+        "in",
+        "are"
+      ],
+      "acceptedEn": [
+        "My favorite room at home is the bright living room.",
+        "My favorite room at home is the bright living room"
+      ],
+      "explanationSq": "Kujdes: 'at home' (jo 'in home') dhe mbiemri 'bright' para emrit 'living room'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l20-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për detajin e qilimit nga teksti model:",
+      "tokens": [
+        "rug",
+        "blue",
+        "a",
+        "there",
+        "soft",
+        "is",
+        "Under",
+        "the",
+        "table"
+      ],
+      "acceptedEn": [
+        "Under the table there is a soft blue rug.",
+        "Under the table there is a soft blue rug",
+        "Under the table, there is a soft blue rug.",
+        "Under the table, there is a soft blue rug"
+      ],
+      "explanationSq": "Rendi: Under the table + there is + a soft blue rug.",
+      "errorTags": [
+        "ALB_ADJ_POSITION"
+      ]
+    },
+    {
+      "id": "a1-u05-l20-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë për detyrën e shkrimit: 'Ka dy lule të gjelbra në ballkon.'",
+      "acceptedEn": [
+        "There are two green plants on the balcony.",
+        "There are two green plants on the balcony",
+        "There are two green flowers on the balcony.",
+        "There are two green flowers on the balcony"
+      ],
+      "hintSq": "Përdor 'There are two green plants on the balcony.'",
+      "explanationSq": "Në tekstin model përdoret: \"there are two green plants on the balcony.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u05-l20-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh pjesët e paragrafit model të «Përshkruaj dhomën tënde të preferuar në shtëpi» me shqipen:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "the bright living room",
+          "sq": "dhoma e ndritshme e ndenjjes"
+        },
+        {
+          "id": "p2",
+          "en": "next to a tall wooden bookshelf",
+          "sq": "pranë një rafti të lartë librash prej druri"
+        },
+        {
+          "id": "p3",
+          "en": "two green plants on the balcony",
+          "sq": "dy lule të gjelbra në ballkon"
+        },
+        {
+          "id": "p4",
+          "en": "a soft blue rug where I love to read",
+          "sq": "një qilim i butë blu ku më pëlqen të lexoj"
+        }
+      ],
+      "explanationSq": "Me këto elemente mund të shkruash një paragraf të plotë, të saktë dhe të gjallë mbi dhomën tënde të preferuar.",
+      "errorTags": []
+    }
+  ]
+}

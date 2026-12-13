@@ -1,0 +1,305 @@
+{
+  "id": "a1-u06-l15-dictation",
+  "unitId": "a1-u06-daily-routine",
+  "order": 18,
+  "day": 5,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktim: Dëgjo dhe shkruaj rutinën saktë",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Strategjia e diktimit në Njësinë 6",
+      "en": "Listen -> Catch -s / -es & don't / doesn't -> Check /ɪ/ vs /iː/ spelling",
+      "noteSq": "Në diktimin e rutinës ditore kushto vëmendje: mbaresës '-s/-es' (wakes, washes, studies), kontraktimeve (don't, doesn't), fjalëve me shkrim të veçantë (breakfast, vacuum, shampoo, hairbrush) dhe çifteve /ɪ/ vs /iː/ (live/leave, sleep/slip)."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali model për diktim",
+      "items": [
+        {
+          "en": "She wakes up at six thirty and makes coffee right away.",
+          "sq": "Ajo zgjohet në gjashtë e gjysmë dhe bën kafe menjëherë.",
+          "tokens": [
+            "She",
+            "wakes",
+            "up",
+            "at",
+            "six",
+            "thirty",
+            "and",
+            "makes",
+            "coffee",
+            "right",
+            "away"
+          ]
+        },
+        {
+          "en": "He doesn't skip breakfast because it gives him energy.",
+          "sq": "Ai nuk e anashkalon mëngjesin sepse i jep energji.",
+          "tokens": [
+            "He",
+            "doesn't",
+            "skip",
+            "breakfast",
+            "because",
+            "it",
+            "gives",
+            "him",
+            "energy"
+          ]
+        },
+        {
+          "en": "We vacuum the rug and wash the dishes on Sunday.",
+          "sq": "Ne fshijmë qilimin me korrent dhe lajmë enët të dielën.",
+          "tokens": [
+            "We",
+            "vacuum",
+            "the",
+            "rug",
+            "and",
+            "wash",
+            "the",
+            "dishes",
+            "on",
+            "Sunday"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes shkrimin e fjalëve që dëgjohen ndryshe",
+      "wrong": "I vakum the floor, then I take a shauer with shampu.",
+      "right": "I vacuum the floor, then I take a shower with shampoo.",
+      "whySq": "'vacuum' ka dy 'u', 'shower' shkruhet me 'ow', dhe 'shampoo' mbaron me dy 'o'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin dhe zgjidh shkrimin plotësisht të saktë:",
+      "audioTextEn": "I vacuum the living room and wash the dishes.",
+      "options": [
+        "I vakum the living room and wash the dishes.",
+        "I vacuum the living room and wash the dishes.",
+        "I vacum the living room and wash the dishis.",
+        "I vacuum the leaving room and wash the dishes."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Shkrimi i saktë: 'vacuum' (me dy 'u'), 'living' (jo 'leaving') dhe 'dishes'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë mohore me kontraktim dhe zgjidh variantin e saktë:",
+      "audioTextEn": "He doesn't oversleep because he sets his alarm.",
+      "options": [
+        "He doesn't oversleep because he sets his alarm.",
+        "He don't oversleep because he sets his alarm.",
+        "He doesn't oversleeps because he sets his alarm.",
+        "He doesn't overslip because he set his alarm."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kontraktimi i saktë është 'doesn't' + folja bazë 'oversleep' (me 'ee'), dhe 'sets' me '-s'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e mëngjesit dhe zgjidh shkrimin pa gabime:",
+      "audioTextEn": "She uses soap, mint shampoo, and a wooden hairbrush.",
+      "options": [
+        "She uses sop, mint shampu, and a wooden hairbrush.",
+        "She uses soap, mint shampoo, and a wuden herbush.",
+        "She uses soap, mint shampoo, and a wooden hairbrush.",
+        "She use soap, mint shampo, and a wooden hairbrush."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kujdes shkrimin e saktë: 'soap', 'shampoo' dhe 'hairbrush'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e shpejtë dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "What time do you leave for work every weekday?",
+      "options": [
+        "What time do you live for work every weekday?",
+        "What time does you leave for work every weekday?",
+        "What time you leave for work every wikday?",
+        "What time do you leave for work every weekday?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Dëgjohet 'do you leave' (/liːv/ = nisesh) dhe 'weekday' (me 'ee').",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL",
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh shkrimin e saktë të foljeve:",
+      "audioTextEn": "My sister studies English and does her homework daily.",
+      "options": [
+        "My sister studies English and does her homework daily.",
+        "My sister studys English and does her homework daily.",
+        "My sister studies English and makes her homework daily.",
+        "My sister study English and do her homework daily."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'study' bëhet 'studies' (y -> ies) dhe detyrat marrin 'does her homework'.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me shkrimin e saktë në diktim (\"Ai paketon drekën në një kuti jeshile\"):",
+      "sentenceWithBlank": "He ___ his lunch in a green box before leaving.",
+      "accepted": [
+        "packs"
+      ],
+      "options": [
+        "paks",
+        "packs",
+        "pack",
+        "backs"
+      ],
+      "explanationSq": "Folja 'pack' shkruhet me 'ck' dhe merr '-s' te veta III: 'packs'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION",
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me shkrimin e saktë në anglisht (\"ora e gjumit\"):",
+      "sentenceWithBlank": "Our usual ___ is ten thirty on school nights.",
+      "accepted": [
+        "bedtime"
+      ],
+      "options": [
+        "bedtaim",
+        "bettime",
+        "bedtime",
+        "badtime"
+      ],
+      "explanationSq": "'bedtime' shkruhet si një fjalë e vetme (bed + time).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex08",
+      "kind": "word_bank",
+      "promptSq": "Shkruaj me fjalë diktimin: \"Nuk fle kurrë mbi orar të hënave.\"",
+      "tokens": [
+        "I",
+        "never",
+        "oversleep",
+        "on",
+        "Mondays",
+        "don't",
+        "oversleeps",
+        "at"
+      ],
+      "acceptedEn": [
+        "I never oversleep on Mondays.",
+        "I never oversleep on Mondays"
+      ],
+      "explanationSq": "Pa 'don't' me 'never' dhe me parafjalën 'on' para ditëve të javës: \"I never oversleep on Mondays.\"",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e diktimit: \"A bën gjithmonë një pushim pas drekës?\"",
+      "tokens": [
+        "break",
+        "always",
+        "you",
+        "take",
+        "Do",
+        "lunch",
+        "a",
+        "after"
+      ],
+      "acceptedEn": [
+        "Do you always take a break after lunch?",
+        "Do you always take a break after lunch"
+      ],
+      "explanationSq": "Rendi i saktë: \"Do you always take a break after lunch?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e shkurtër dhe zgjidh variantin e saktë:",
+      "audioTextEn": "I make breakfast and drink tea at seven.",
+      "options": [
+        "I do breakfast and drink tea at seven.",
+        "I make breakfast and drink tea at seven.",
+        "I make brekfast and drink ti at seven.",
+        "I makes breakfast and drinks tea at seven."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Përdoret 'make breakfast' (me 'ea') dhe 'tea' (jo 'ti').",
+      "errorTags": [
+        "ALB_MAKE_DO",
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht: \"Ajo kreh flokët me një furçë flokësh.\"",
+      "acceptedEn": [
+        "She brushes her hair with a hairbrush.",
+        "She brushes her hair with a hairbrush"
+      ],
+      "hintSq": "Përdor 'brushes' (-es) dhe 'hairbrush'.",
+      "explanationSq": "Fjalia e saktë: \"She brushes her hair with a hairbrush.\"",
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l15-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht: \"Ne nuk porosisim ushqim të shpejtë.\"",
+      "acceptedEn": [
+        "We do not order fast food.",
+        "We do not order fast food",
+        "We don't order fast food.",
+        "We don't order fast food"
+      ],
+      "hintSq": "Përdor 'do not' ose 'don't' + 'order'.",
+      "explanationSq": "Fjalia e saktë: \"We do not order fast food.\" ose \"We don't order fast food.\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    }
+  ]
+}

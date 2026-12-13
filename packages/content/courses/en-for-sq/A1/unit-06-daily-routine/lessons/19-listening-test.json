@@ -1,0 +1,273 @@
+{
+  "id": "a1-u06-l19-listening-test",
+  "unitId": "a1-u06-daily-routine",
+  "order": 23,
+  "day": 7,
+  "section": 5,
+  "type": "listening",
+  "titleSq": "Test dëgjimi: Rutina ditore nga mëngjesi në darkë",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për testin e dëgjimit (Njësia 6)",
+      "en": "Listen for: times (6:20, 7:30, 10:30) • frequency (always, never) • /ɪ/ vs /iː/",
+      "noteSq": "Në këtë test dëgjimi do të kapësh oraret e sakta, zakonet e mëngjesit e të mbrëmjes, dallimin 'make vs do', format mohore me 'doesn't' dhe çiftet e shqiptimit /ɪ/ kundrejt /iː/."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kujdes detajet që ndryshojnë kuptimin në dëgjim",
+      "items": [
+        {
+          "en": "I leave the house at six thirty, and I never oversleep.",
+          "sq": "Nisem nga shtëpia në gjashtë e gjysmë dhe nuk fle kurrë mbi orar.",
+          "tokens": [
+            "I",
+            "leave",
+            "the",
+            "house",
+            "at",
+            "six",
+            "thirty",
+            "and",
+            "I",
+            "never",
+            "oversleep"
+          ]
+        },
+        {
+          "en": "Does he pack lunch at home, or does he buy food near work?",
+          "sq": "A e paketon ai drekën në shtëpi apo blen ushqim pranë punës?",
+          "tokens": [
+            "Does",
+            "he",
+            "pack",
+            "lunch",
+            "at",
+            "home",
+            "or",
+            "does",
+            "he",
+            "buy",
+            "food",
+            "near",
+            "work"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l19-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo rutinën e mëngjesit dhe zgjidh në ç'orë zgjohet folësi:",
+      "audioTextEn": "On weekdays I set my alarm for six fifteen and get up right away.",
+      "options": [
+        "Në orën 06:00",
+        "Në orën 06:15",
+        "Në orën 06:30",
+        "Në orën 07:15"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Folësi thotë qartë: \"set my alarm for six fifteen\" (gjashtë e pesëmbëdhjetë).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l19-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh çfarë bën ajo pas dushit:",
+      "audioTextEn": "After taking a warm shower with shampoo, she combs her hair and gets dressed.",
+      "options": [
+        "Lan enët dhe fshin kuzhinën",
+        "Bën një sy gjumë të shkurtër",
+        "Kreh flokët dhe vishet",
+        "Vrapon lehtë në parkun e qytetit"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Dëgjohet: \"she combs her hair and gets dressed\" (kreh flokët dhe vishet).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l19-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes zanoren (/ɪ/ ose /iː/) dhe zgjidh fjalinë që dëgjon:",
+      "audioTextEn": "Please sit in the front seat on the bus.",
+      "options": [
+        "Please sit in the front seat on the bus.",
+        "Please seat in the front sit on the bus.",
+        "Please slip in the front seat on the bus.",
+        "Please sleep in the front sit on the bus."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Folja është 'sit' (/sɪt/ = ulu) dhe emri është 'seat' (/siːt/ = vend uljeje).",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l19-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo bisedën e shkurtër dhe zgjidh si shkon folësi në punë:",
+      "audioTextEn": "I do not drive in city traffic; I walk twenty minutes through the park.",
+      "options": [
+        "Me makinën e tij personale",
+        "Me autobusin e orës tetë",
+        "Me biçikletë pranë lumit",
+        "Në këmbë përmes parkut"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Ai thotë: \"I do not drive in city traffic; I walk twenty minutes through the park.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l19-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen dhe zgjidh përgjigjen më të saktë:",
+      "audioTextEn": "Does your brother make breakfast before leaving for work?",
+      "options": [
+        "Yes, he makes eggs and toast every morning.",
+        "Yes, he does his laundry on Sunday.",
+        "No, he doesn't live near the station.",
+        "No, I never oversleep on weekdays."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pyetja është për vëllanë ('he') dhe përgatitjen e mëngjesit ('make breakfast').",
+      "errorTags": [
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l19-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo rutinën e së dielës dhe zgjidh cila punë e shtëpisë përmendet:",
+      "audioTextEn": "Every Sunday morning, we vacuum the rug and take out the trash before noon.",
+      "options": [
+        "Hekurosja e këmishave dhe blerja e ushqimeve",
+        "Fshirja e qilimit me korrent dhe nxjerrja e mbeturinave",
+        "Larja e rrobave dhe ujitja e luleve në ballkon",
+        "Gatimi i drekës dhe larja e enëve në mbrëmje"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Dëgjohet: \"vacuum the rug and take out the trash\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l19-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo zakonin e mbrëmjes dhe zgjidh kur studion anglisht folësi:",
+      "audioTextEn": "I usually take a short break at six, cook dinner, and study English at eight.",
+      "options": [
+        "Në orën gjashtë pasdite",
+        "Para se të gatuajë darkën",
+        "Në orën tetë në mbrëmje",
+        "Vetëm të dielën në mëngjes"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Folësi thotë: \"and study English at eight.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l19-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë mohore dhe zgjidh çfarë NUK bën folësi:",
+      "audioTextEn": "I never skip breakfast, and I rarely order fast food at night.",
+      "options": [
+        "Nuk bën dush në mëngjes",
+        "Nuk pi ujë pas pune",
+        "Nuk fle para mesnatës",
+        "Nuk e anashkalon kurrë mëngjesin"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'never skip breakfast' = nuk e anashkaloj kurrë mëngjesin.",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u06-l19-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe që përdoret për orarin e gjumit në mbrëmje:",
+      "sentenceWithBlank": "My sister stays up late, but my ___ is always ten thirty.",
+      "accepted": [
+        "bedtime"
+      ],
+      "options": [
+        "weekday",
+        "bedtime",
+        "homework",
+        "housework"
+      ],
+      "explanationSq": "'bedtime' = ora e gjumit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l19-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e dëgjuar: \"Ai bën detyrat e shtëpisë dhe pastaj çlodhet.\"",
+      "tokens": [
+        "He",
+        "does",
+        "his",
+        "homework",
+        "and",
+        "then",
+        "relaxes",
+        "makes",
+        "relax",
+        "do"
+      ],
+      "acceptedEn": [
+        "He does his homework and then relaxes.",
+        "He does his homework and then relaxes"
+      ],
+      "explanationSq": "Me 'He': 'does his homework' dhe 'relaxes' (-es pas -x).",
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_MAKE_DO"
+      ]
+    },
+    {
+      "id": "a1-u06-l19-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ne jetojmë afër parkut dhe nisemi në shtatë.\"",
+      "tokens": [
+        "near",
+        "and",
+        "We",
+        "seven",
+        "leave",
+        "live",
+        "the",
+        "at",
+        "park"
+      ],
+      "acceptedEn": [
+        "We live near the park and leave at seven.",
+        "We live near the park and leave at seven"
+      ],
+      "explanationSq": "Kujdes dallimin: 'live' (jetojmë) dhe 'leave' (nisemi).",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l19-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"A e vendos alarmin çdo natë?\"",
+      "acceptedEn": [
+        "Do you set the alarm every night?",
+        "Do you set the alarm every night",
+        "Do you set your alarm every night?",
+        "Do you set your alarm every night"
+      ],
+      "hintSq": "Përdor 'Do you set the alarm...?'",
+      "explanationSq": "Pyetja e saktë në Present Simple: \"Do you set the alarm every night?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    }
+  ]
+}

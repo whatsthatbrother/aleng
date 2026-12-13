@@ -1,0 +1,115 @@
+{
+  "id": "a1-dial-u04-bakery-order",
+  "cefr": "A1",
+  "titleEn": "At the Corner Bakery",
+  "titleSq": "Në furrën e bukës në lagje",
+  "settingSq": "Mirela hyn në furrën e bukës në mëngjes për të blerë bukë, petulla dhe lëng limoni.",
+  "estMinutes": 4,
+  "xp": 20,
+  "speakers": [
+    {
+      "id": "a",
+      "name": "Mirela",
+      "roleSq": "Kliente"
+    },
+    {
+      "id": "b",
+      "name": "Baker",
+      "roleSq": "Furrtari"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "a1-dial-u04-bakery-order-t1",
+      "speakerId": "b",
+      "textEn": "Good morning! What would you like today?",
+      "translationSq": "Mirëmëngjes! Çfarë do të dëshironit sot?"
+    },
+    {
+      "id": "a1-dial-u04-bakery-order-t2",
+      "speakerId": "a",
+      "textEn": "Hello! I would like some warm bread and two fresh pancakes, please.",
+      "translationSq": "Përshëndetje! Do të doja pak bukë të ngrohtë dhe dy petulla të freskëta, ju lutem."
+    },
+    {
+      "id": "a1-dial-u04-bakery-order-t3",
+      "speakerId": "b",
+      "textEn": "Of course! How many loaves of bread do you need?",
+      "translationSq": "Patjetër! Sa bukë ju duhen?"
+    },
+    {
+      "id": "a1-dial-u04-bakery-order-t4",
+      "speakerId": "a",
+      "textEn": "Just one loaf, please. Do you have any strawberry jam or honey?",
+      "translationSq": "Vetëm një bukë, ju lutem. A keni reçel luleshtrydhesh ose mjaltë?"
+    },
+    {
+      "id": "a1-dial-u04-bakery-order-t5",
+      "speakerId": "b",
+      "textEn": "We do not have any honey left, but we have some homemade peach jam.",
+      "translationSq": "Nuk kemi më mjaltë, por kemi pak reçel pjeshke të bërë në shtëpi."
+    },
+    {
+      "id": "a1-dial-u04-bakery-order-t6",
+      "speakerId": "a",
+      "textEn": "That sounds delicious! How much is a small jar of peach jam?",
+      "translationSq": "Tingëllon e shijshme! Sa kushton një kavanoz i vogël me reçel pjeshke?"
+    },
+    {
+      "id": "a1-dial-u04-bakery-order-t7",
+      "speakerId": "b",
+      "textEn": "It is three euros. Would you like a cold lemonade too?",
+      "translationSq": "Kushton tre euro. A do të donit edhe një limonadë të ftohtë?"
+    },
+    {
+      "id": "a1-dial-u04-bakery-order-t8",
+      "speakerId": "a",
+      "textEn": "Yes, please, and two paper napkins. How much is everything altogether?",
+      "translationSq": "Po, ju lutem, dhe dy peceta letre. Sa bëjnë të gjitha bashkë?"
+    },
+    {
+      "id": "a1-dial-u04-bakery-order-t9",
+      "speakerId": "b",
+      "textEn": "Everything comes to nine euros. Thank you and enjoy your breakfast!",
+      "translationSq": "Gjithçka bën nëntë euro. Faleminderit dhe ju bëftë mirë mëngjesi!"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "a1-dial-u04-bakery-order-q1",
+      "promptSq": "Cilin produkt NUK e ka më furra e bukës?",
+      "options": [
+        "Bukë të ngrohtë",
+        "Mjaltë",
+        "Reçel pjeshke",
+        "Limonadë të ftohtë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Furrtari thotë: \"We do not have any honey left.\""
+    },
+    {
+      "id": "a1-dial-u04-bakery-order-q2",
+      "promptSq": "Sa kushton kavanozi i vogël me reçel pjeshke?",
+      "options": [
+        "Dy euro",
+        "Katër euro",
+        "Tre euro",
+        "Pesë euro"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Furrtari sqaron: \"It is three euros.\""
+    },
+    {
+      "id": "a1-dial-u04-bakery-order-q3",
+      "promptSq": "Sa paguan Mirela gjithsej?",
+      "options": [
+        "Nëntë euro",
+        "Shtatë euro",
+        "Tetë euro",
+        "Dhjetë euro"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Në fund furrtari thotë: \"Everything comes to nine euros.\""
+    }
+  ]
+}

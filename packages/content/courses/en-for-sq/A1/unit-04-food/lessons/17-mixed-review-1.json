@@ -1,0 +1,291 @@
+{
+  "id": "a1-u04-l17-mixed-review-1",
+  "unitId": "a1-u04-food",
+  "order": 21,
+  "day": 6,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 1: Fjalori i plotë dhe porosia",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për testet finale — Pjesa 1",
+      "en": "Vocab 1–3 (48 fjalë) • a / an / some / any • Polite café & restaurant phrases",
+      "noteSq": "Kjo përsëritje bashkon të gjithë fjalorin e njësisë (kafene, restorant, furrë buke, mëngjes në shtëpi) me nyjat dhe shprehjet e sjellshme të porosisë."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali model nga gjithë Njësia 4",
+      "items": [
+        {
+          "en": "Could I get an iced coffee to go and two warm pancakes?",
+          "sq": "A mund të marr një kafe të ftohtë me vete dhe dy petulla të ngrohta?",
+          "tokens": [
+            "Could",
+            "I",
+            "get",
+            "an",
+            "iced",
+            "coffee",
+            "to",
+            "go",
+            "and",
+            "two",
+            "warm",
+            "pancakes"
+          ]
+        },
+        {
+          "en": "We have some ripe peaches, but we do not have any watermelon.",
+          "sq": "Kemi disa pjeshkë të pjekura, por nuk kemi fare shalqi.",
+          "tokens": [
+            "We",
+            "have",
+            "some",
+            "ripe",
+            "peaches",
+            "but",
+            "we",
+            "do",
+            "not",
+            "have",
+            "any",
+            "watermelon"
+          ]
+        },
+        {
+          "en": "Everything was delicious! Can we pay by card?",
+          "sq": "Gjithçka ishte e shijshme! A mund të paguajmë me kartë?",
+          "tokens": [
+            "Everything",
+            "was",
+            "delicious",
+            "Can",
+            "we",
+            "pay",
+            "by",
+            "card"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l17-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në mëngjes po përgatit sallatë me domate. Cili çift përbërësish nga fjalori i ri shkon më mirë me sallatën?",
+      "options": [
+        "peach jam and cereal",
+        "green cucumber and olive oil",
+        "warm pancakes and honey",
+        "silver kettle and lemonade"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'green cucumber' (kastravec i gjelbër) dhe 'olive oil' (vaj ulliri) janë përbërës klasikë sallate.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l17-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë 'some' në pohore dhe 'any' në mohore?",
+      "options": [
+        "We have any cheese, but we don't have some butter.",
+        "We have a cheese, but we don't have any butters.",
+        "We have some cheeses, but we don't have a butter.",
+        "We have some cheese, but we don't have any butter."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Në pohore përdorim 'some cheese', ndërsa në mohore 'any butter' (të dyja të panumërueshme).",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ]
+    },
+    {
+      "id": "a1-u04-l17-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që do të thotë \"furrë buke\":",
+      "sentenceWithBlank": "Our corner ___ opens early and sells warm bread.",
+      "accepted": [
+        "bakery"
+      ],
+      "options": [
+        "bakery",
+        "kettle",
+        "napkin",
+        "cereal"
+      ],
+      "explanationSq": "'bakery' do të thotë furrë buke.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l17-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo bisedën e shkurtër dhe zgjidh çfarë do klienti:",
+      "audioTextEn": "Excuse me, could I have a clean fork and a paper napkin, please?",
+      "options": [
+        "Një thikë të mprehtë dhe një lugë për supën",
+        "Një filxhan çaj të nxehtë dhe pak sheqer",
+        "Një pirun të pastër dhe një pecetë letre",
+        "Një gotë ujë të ftohtë dhe listën e ushqimeve"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'a clean fork' = një pirun i pastër; 'a paper napkin' = një pecetë letre.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l17-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Kur mbaron së ngrëni në restorant dhe ushqimi të pëlqeu shumë, çfarë i thua kamarierit?",
+      "options": [
+        "Thank you, everything was delicious!",
+        "Is that for here or to go?",
+        "How many loaves of bread do you need?",
+        "Small stands accept cash only."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "\"Thank you, everything was delicious!\" është komplimenti më natyral në fund të vaktit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l17-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso nyjën e saktë para emrit të numërueshëm:",
+      "sentenceWithBlank": "I would like ___ iced coffee and a cheese sandwich.",
+      "accepted": [
+        "an"
+      ],
+      "options": [
+        "an",
+        "a",
+        "any"
+      ],
+      "explanationSq": "'iced' fillon me tingull zanor (/aɪ/), ndaj merr nyjën 'an' ('an iced coffee').",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u04-l17-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e kuzhinës dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "My mother cooks grilled chicken with rice and garlic.",
+      "options": [
+        "My mother cooks baked potatoes with fish and salt.",
+        "My mother cooks grilled chicken with rice and garlic.",
+        "My mother cooks vegetable soup with bread and cheese.",
+        "My mother cooks pasta with tomato sauce and butter."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjalia e dëgjuar është: \"My mother cooks grilled chicken with rice and garlic.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l17-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"A mund të marr një gotë limonadë të freskët?\"",
+      "tokens": [
+        "Can",
+        "I",
+        "have",
+        "a",
+        "glass",
+        "of",
+        "fresh",
+        "lemonade",
+        "an",
+        "are",
+        "lemonades"
+      ],
+      "acceptedEn": [
+        "Can I have a glass of fresh lemonade?",
+        "Can I have a glass of fresh lemonade"
+      ],
+      "explanationSq": "Për pije përdorim njësinë 'a glass of fresh lemonade'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l17-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Kosi natyral shkon mirë me mjaltë dhe pjeshkë.\"",
+      "tokens": [
+        "goes",
+        "honey",
+        "yogurt",
+        "with",
+        "well",
+        "Natural",
+        "and",
+        "peaches"
+      ],
+      "acceptedEn": [
+        "Natural yogurt goes well with honey and peaches.",
+        "Natural yogurt goes well with honey and peaches"
+      ],
+      "explanationSq": "Rendi i saktë është: \"Natural yogurt goes well with honey and peaches.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l17-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë do të thotë \"i etur\" në anglisht?",
+      "options": [
+        "hungry",
+        "sweet",
+        "thirsty",
+        "ripe"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'thirsty' = i etur; 'hungry' = i uritur; 'ripe' = i pjekur.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l17-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"A keni pak çaj jeshil ose kafe të zezë?\"",
+      "acceptedEn": [
+        "Do you have any green tea or black coffee?",
+        "Do you have some green tea or black coffee?",
+        "Do you have any green tea or black coffee"
+      ],
+      "hintSq": "Përdor \"Do you have any...\" dhe \"green tea or black coffee\".",
+      "explanationSq": "Në anglisht pyesim natyrshëm: \"Do you have any green tea or black coffee?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l17-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e ushqimit dhe kuzhinës me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u04-l17-ex12-p1",
+          "en": "omelet",
+          "sq": "omëletë"
+        },
+        {
+          "id": "a1-u04-l17-ex12-p2",
+          "en": "watermelon",
+          "sq": "shalqi"
+        },
+        {
+          "id": "a1-u04-l17-ex12-p3",
+          "en": "olive oil",
+          "sq": "vaj ulliri"
+        },
+        {
+          "id": "a1-u04-l17-ex12-p4",
+          "en": "waiter",
+          "sq": "kamarier"
+        }
+      ],
+      "explanationSq": "Tani e zotëron me siguri fjalorin themelor të Njësisë 4.",
+      "errorTags": []
+    }
+  ]
+}

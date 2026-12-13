@@ -1,0 +1,276 @@
+{
+  "id": "a1-u06-l17-mixed-review-1",
+  "unitId": "a1-u06-daily-routine",
+  "order": 21,
+  "day": 6,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 1: Mëngjesi dhe puna",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përsëritje gjithëpërfshirëse — Pjesa 1 (Mëngjesi & Puna)",
+      "en": "Wake up -> Wash / Shave / Hairbrush -> Make breakfast -> Pack lunch -> Commute",
+      "noteSq": "Kjo përsëritje teston bashkë të gjithë fjalorin e mëngjesit dhe udhëtimit në punë, format pohore/mohore/pyetëse në Present Simple dhe shqiptimin /ɪ/ vs /iː/."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Sekuenca e mëngjesit në fjali të plota",
+      "items": [
+        {
+          "en": "I set the alarm for six and get up right away.",
+          "sq": "E vendos alarmin për në gjashtë dhe ngrihem menjëherë.",
+          "tokens": [
+            "I",
+            "set",
+            "the",
+            "alarm",
+            "for",
+            "six",
+            "and",
+            "get",
+            "up",
+            "right",
+            "away"
+          ]
+        },
+        {
+          "en": "She takes a shower with shampoo and packs her lunch.",
+          "sq": "Ajo bën dush me shampo dhe paketon drekën e saj.",
+          "tokens": [
+            "She",
+            "takes",
+            "a",
+            "shower",
+            "with",
+            "shampoo",
+            "and",
+            "packs",
+            "her",
+            "lunch"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u06-l17-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila sekuencë e mëngjesit ka kuptim logjik dhe gramatikë të saktë?",
+      "options": [
+        "First I wake up, then I take a shower and get dressed.",
+        "First I get dressed, then I take a shower and wake up.",
+        "First I wakes up, then I takes a shower and gets dressed.",
+        "First wake up I, then take a shower and get dressed."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Me 'I' foljet rrinë në formën bazë (wake up, take, get) dhe rendi kohor është logjik.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l17-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë me foljen e duhur në vetën e tretë njëjës:",
+      "sentenceWithBlank": "My colleague ___ to the office by bus every morning.",
+      "accepted": [
+        "commutes"
+      ],
+      "options": [
+        "commute",
+        "commutes",
+        "commuting",
+        "is commute"
+      ],
+      "explanationSq": "Me 'my colleague' (he/she), 'commute' merr '-s': 'commutes'.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l17-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë përdor kur lan dhëmbët në mëngjes?",
+      "options": [
+        "A hairbrush and soap",
+        "Mint shampoo and a towel",
+        "A toothbrush and toothpaste",
+        "A green lunch box"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'toothbrush' (furçë dhëmbësh) dhe 'toothpaste' (pastë dhëmbësh).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l17-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen dhe zgjidh përgjigjen më natyrale:",
+      "audioTextEn": "Do you drive to work or walk?",
+      "options": [
+        "Yes, I usually sleep at eleven.",
+        "I walk because it only takes fifteen minutes.",
+        "No, I never wash the dishes.",
+        "I have a dental appointment at four."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pyetja jep dy alternativa ('drive or walk'), prandaj përgjigjja e duhur tregon njërën prej tyre.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l17-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë mohore për një person që nuk pi kafe në mëngjes:",
+      "sentenceWithBlank": "Drita ___ drink coffee; she prefers green tea.",
+      "accepted": [
+        "doesn't",
+        "does not"
+      ],
+      "options": [
+        "don't",
+        "isn't",
+        "not",
+        "doesn't"
+      ],
+      "explanationSq": "Për 'Drita' (she), mohimi në Present Simple është 'doesn't' + 'drink'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l17-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë ka zanoren e gjatë /iː/ ashtu si fjala 'week'?",
+      "options": [
+        "sit",
+        "live",
+        "slip",
+        "eat"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'eat' (/iːt/) dhe 'week' (/wiːk/) kanë të dyja zanoren e gjatë /iː/.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u06-l17-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Turni i tij i mëngjesit fillon në shtatë.\"",
+      "tokens": [
+        "His",
+        "morning",
+        "shift",
+        "starts",
+        "at",
+        "seven",
+        "start",
+        "on",
+        "is"
+      ],
+      "acceptedEn": [
+        "His morning shift starts at seven.",
+        "His morning shift starts at seven"
+      ],
+      "explanationSq": "'His morning shift' = it (veta III), ndaj 'start' merr '-s': \"His morning shift starts at seven.\"",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u06-l17-ex08",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Duhet të bëhem gati për takimin tim.\"",
+      "tokens": [
+        "ready",
+        "for",
+        "need",
+        "I",
+        "appointment",
+        "to",
+        "my",
+        "get"
+      ],
+      "acceptedEn": [
+        "I need to get ready for my appointment.",
+        "I need to get ready for my appointment"
+      ],
+      "explanationSq": "Rendi i saktë: \"I need to get ready for my appointment.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u06-l17-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "I usually arrive at the office before nine.",
+      "options": [
+        "Zakonisht largohem nga zyra para orës nëntë.",
+        "Zakonisht mbërrij në zyrë para orës nëntë.",
+        "Zakonisht bëj një pushim në orën nëntë.",
+        "Zakonisht ha mëngjes në zyrë në orën nëntë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'arrive at the office before nine' = mbërrij në zyrë para orës nëntë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l17-ex10",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat e mëngjesit me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u06-l17-ex10-p1",
+          "en": "get dressed",
+          "sq": "vishem"
+        },
+        {
+          "id": "a1-u06-l17-ex10-p2",
+          "en": "make the bed",
+          "sq": "rregulloj krevatin"
+        },
+        {
+          "id": "a1-u06-l17-ex10-p3",
+          "en": "set off",
+          "sq": "nisem (për rrugë)"
+        },
+        {
+          "id": "a1-u06-l17-ex10-p4",
+          "en": "pack lunch",
+          "sq": "paketoj drekën"
+        }
+      ],
+      "explanationSq": "Shprehje kryesore për të përshkruar mëngjesin para punës.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u06-l17-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"A rruhet babai yt çdo mëngjes?\"",
+      "acceptedEn": [
+        "Does your father shave every morning?",
+        "Does your father shave every morning"
+      ],
+      "hintSq": "Përdor 'Does your father shave...?' (pa '-s' te 'shave').",
+      "explanationSq": "Pyetje në vetën III: \"Does your father shave every morning?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u06-l17-ex12",
+      "kind": "translate_en_sq",
+      "promptEn": "Morning air makes me energetic.",
+      "acceptedSq": [
+        "Ajri i mëngjesit më jep energji",
+        "Ajri i mëngjesit më jep energji.",
+        "Ajri i mëngjesit më bën plot energji",
+        "Ajri i mëngjesit më bën plot energji."
+      ],
+      "explanationSq": "'energetic' = plot energji / energjik.",
+      "errorTags": []
+    }
+  ]
+}

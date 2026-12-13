@@ -1,0 +1,322 @@
+{
+  "id": "a1-u04-l06-dialog-practice",
+  "unitId": "a1-u04-food",
+  "order": 7,
+  "day": 2,
+  "section": 2,
+  "type": "listening",
+  "titleSq": "Praktikë dialogu: Porosia në kafene",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-01-cafe-order",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Biseda e mëngjesit me baristin",
+      "en": "Can I get a ...?  •  For here or to go?  •  Can I pay by card?",
+      "noteSq": "Në dialogun «Porosia në kafene», Era porosit shpejt te baristi Liam: një kafe të ftohtë mesatare, një sanduiç me djathë dhe paguan me kartë."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe nga «Porosia në kafene»",
+      "items": [
+        {
+          "en": "Good morning! How can I help you today?",
+          "sq": "Mirëmëngjes! Si mund t'ju ndihmoj sot?",
+          "tokens": [
+            "Good",
+            "morning",
+            "How",
+            "can",
+            "I",
+            "help",
+            "you",
+            "today"
+          ]
+        },
+        {
+          "en": "Can I get a medium iced coffee and a cheese sandwich, please?",
+          "sq": "A mund të marr një kafe të ftohtë mesatare dhe një sanduiç me djathë, ju lutem?",
+          "tokens": [
+            "Can",
+            "I",
+            "get",
+            "a",
+            "medium",
+            "iced",
+            "coffee",
+            "and",
+            "a",
+            "cheese",
+            "sandwich",
+            "please"
+          ]
+        },
+        {
+          "en": "Sure! Is that for here or to go?",
+          "sq": "Patjetër! Për këtu apo me vete?",
+          "tokens": [
+            "Sure",
+            "Is",
+            "that",
+            "for",
+            "here",
+            "or",
+            "to",
+            "go"
+          ]
+        },
+        {
+          "en": "To go, please. Can I pay by card?",
+          "sq": "Me vete, ju lutem. A mund të paguaj me kartë?",
+          "tokens": [
+            "To",
+            "go",
+            "please",
+            "Can",
+            "I",
+            "pay",
+            "by",
+            "card"
+          ]
+        },
+        {
+          "en": "Yes, of course. That's six euros. Have a good one!",
+          "sq": "Po, sigurisht. Janë gjashtë euro. Kalofshi mirë!",
+          "tokens": [
+            "Yes",
+            "of",
+            "course",
+            "That's",
+            "six",
+            "euros",
+            "Have",
+            "a",
+            "good",
+            "one"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Mënyra natyrale për të paguar",
+      "wrong": "Can I pay with card?",
+      "right": "Can I pay by card?",
+      "whySq": "Për mënyrën e pagesës me kartë në anglisht përdoret parafjala 'by' ('pay by card'), ndërsa për para në dorë thuhet 'pay in cash'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u04-l06-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e baristit Liam në «Porosia në kafene» dhe zgjidh replikën e saktë:",
+      "audioTextEn": "Good morning! How can I help you today?",
+      "options": [
+        "Good morning! How can I help you today?",
+        "Good evening! Are you ready to pay today?",
+        "Good morning! Would you like hot tea today?",
+        "Good afternoon! Is that order for here today?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Baristi Liam e nis bisedën me: \"Good morning! How can I help you today?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l06-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Porosia në kafene», çfarë porosit Era për të ngrënë dhe për të pirë?",
+      "options": [
+        "Një çaj të nxehtë dhe një mollë të kuqe",
+        "Një kafe të ftohtë mesatare dhe një sanduiç me djathë",
+        "Një kafe të zezë të madhe me dy vezë të ziera dhe bukë të thekur",
+        "Një lëng portokalli të freskët dhe një supë domatesh"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Era thotë: \"Can I get a medium iced coffee and a cheese sandwich, please?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l06-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Liamit pasi merr porosinë e Erës dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Sure! Is that for here or to go?",
+      "options": [
+        "Patjetër! A e doni kafenë me qumësht apo pa qumësht?",
+        "Patjetër! A do të paguani me kartë apo me para në dorë?",
+        "Patjetër! Për këtu apo me vete?",
+        "Patjetër! A dëshironi edhe një sanduiç tjetër?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "\"Is that for here or to go?\" pyet nëse klienti do të ulet në kafene apo do ta marrë porosinë me vete.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l06-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Si i përgjigjet Era pyetjes së Liamit dhe si dëshiron të paguajë në «Porosia në kafene»?",
+      "options": [
+        "Për këtu dhe me kupon zbritjeje",
+        "Me vete dhe me para në dorë",
+        "Për këtu dhe me kartë bankare",
+        "Me vete dhe me kartë bankare"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Era përgjigjet: \"To go, please. Can I pay by card?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l06-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në porosinë e Erës («Porosia në kafene»):",
+      "sentenceWithBlank": "Hi! Can I get a medium iced ___ and a cheese sandwich, please?",
+      "accepted": [
+        "coffee"
+      ],
+      "options": [
+        "coffee",
+        "butter",
+        "tomato",
+        "lemon"
+      ],
+      "explanationSq": "Era porosit një kafe të ftohtë mesatare: \"a medium iced coffee\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l06-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e saktë nga pyetja e Erës për pagesën:",
+      "sentenceWithBlank": "To go, please. Can I pay ___ card?",
+      "accepted": [
+        "by"
+      ],
+      "options": [
+        "by",
+        "at",
+        "on",
+        "for"
+      ],
+      "explanationSq": "Shprehja e saktë për pagesën me kartë është \"pay by card\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l06-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e fundit të Liamit në «Porosia në kafene» dhe zgjidh çmimin e saktë:",
+      "audioTextEn": "Yes, of course. That's six euros. Have a good one!",
+      "options": [
+        "Pesë euro",
+        "Gjashtë euro",
+        "Tetë euro",
+        "Nëntë euro"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Liam thotë qartë: \"That's six euros.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l06-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen e Erës për pagesën nga «Porosia në kafene»: \"Me vete, ju lutem. A mund të paguaj me kartë?\"",
+      "tokens": [
+        "To",
+        "go",
+        "please",
+        "Can",
+        "I",
+        "pay",
+        "by",
+        "card",
+        "with",
+        "are",
+        "the"
+      ],
+      "acceptedEn": [
+        "To go, please. Can I pay by card?",
+        "To go please Can I pay by card"
+      ],
+      "explanationSq": "Replika e plotë e Erës është: \"To go, please. Can I pay by card?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l06-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e pyetjes së Liamit në «Porosia në kafene»: \"A është për këtu apo me vete?\"",
+      "tokens": [
+        "to",
+        "here",
+        "that",
+        "go",
+        "for",
+        "or",
+        "Is"
+      ],
+      "acceptedEn": [
+        "Is that for here or to go?",
+        "Is that for here or to go"
+      ],
+      "explanationSq": "Rendi i saktë në pyetjen e baristit është: \"Is that for here or to go?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u04-l06-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë shprehja mbyllëse \"Have a good one!\" që përdor Liam në fund të bisedës?",
+      "options": [
+        "Kthehuni nesër herët!",
+        "Merrni një sanduiç tjetër!",
+        "Ju lutem prisni te dera e kafenesë për pak minuta!",
+        "Kalofshi mirë / Ditë të mbarë!"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "\"Have a good one!\" është një urim i ngrohtë dhe i përditshëm që do të thotë \"Kalofshi mirë!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l06-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht replikën nga «Porosia në kafene»: \"Po, sigurisht. Janë gjashtë euro.\"",
+      "acceptedEn": [
+        "Yes, of course. That's six euros.",
+        "Yes, of course. That is six euros.",
+        "Yes of course. That's six euros"
+      ],
+      "hintSq": "Përdor \"of course\" dhe \"That's six euros\".",
+      "explanationSq": "Baristi përgjigjet: \"Yes, of course. That's six euros.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u04-l06-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat kryesore të dialogut «Porosia në kafene» me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u04-l06-ex12-p1",
+          "en": "a medium iced coffee",
+          "sq": "një kafe të ftohtë mesatare"
+        },
+        {
+          "id": "a1-u04-l06-ex12-p2",
+          "en": "a cheese sandwich",
+          "sq": "një sanduiç me djathë"
+        },
+        {
+          "id": "a1-u04-l06-ex12-p3",
+          "en": "Can I pay by card?",
+          "sq": "A mund të paguaj me kartë?"
+        },
+        {
+          "id": "a1-u04-l06-ex12-p4",
+          "en": "That's six euros.",
+          "sq": "Janë gjashtë euro."
+        }
+      ],
+      "explanationSq": "Këto janë katër shprehjet më praktike për të porositur shpejt në kafene.",
+      "errorTags": []
+    }
+  ]
+}
