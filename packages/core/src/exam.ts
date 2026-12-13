@@ -341,3 +341,173 @@ export function evaluateLongestOptionStrategy(
     bySkill,
   };
 }
+
+export interface ShortestOptionBiasStats {
+  total: number;
+  shortestCorrectCount: number;
+  shortestCorrectRate: number;
+  uniqueShortestCount: number;
+  uniqueShortestRate: number;
+  dominantShortestCount: number;
+  dominantShortestRate: number;
+  bySkill: Record<
+    ExamObjectiveSkill,
+    {
+      total: number;
+      shortestCorrectCount: number;
+      shortestCorrectRate: number;
+      uniqueShortestCount: number;
+      uniqueShortestRate: number;
+      dominantShortestCount: number;
+      dominantShortestRate: number;
+    }
+  >;
+}
+
+/**
+ * Measures how often the "pick the shortest option" heuristic gets the right answer:
+ * tie-inclusive (correctLen === minLen), uniquely shortest (correctLen < min(others)),
+ * and dominantly shortest (min(others) > correctLen * 1.2).
+ */
+export function evaluateShortestOptionStrategy(
+  questions: ReadonlyArray<{
+    skill: ExamObjectiveSkill;
+    options: readonly string[];
+    correctIndex: number;
+  }>
+): ShortestOptionBiasStats {
+  const skills: ExamObjectiveSkill[] = [
+    "vocab",
+    "grammar",
+    "reading",
+    "listening",
+  ];
+  const bySkill = Object.fromEntries(
+    skills.map((sk) => [
+      sk,
+      {
+        total: 0,
+        shortestCorrectCount: 0,
+        shortestCorrectRate: 0,
+        uniqueShortestCount: 0,
+        uniqueShortestRate: 0,
+        dominantShortestCount: 0,
+        dominantShortestRate: 0,
+      },
+    ])
+  ) as ShortestOptionBiasStats["bySkill"];
+
+  let shortestCorrectCount = 0;
+  let uniqueShortestCount = 0;
+  let dominantShortestCount = 0;
+
+  for (const q of questions) {
+    const lengths = q.options.map((o) => o.trim().length);
+    const minLen = Math.min(...lengths);
+    const correctLen = lengths[q.correctIndex] ?? 0;
+    const otherLengths = lengths.filter((_, i) => i !== q.correctIndex);
+    const otherMin = otherLengths.length > 0 ? Math.min(...otherLengths) : 0;
+
+    const isShortest = correctLen === minLen;
+    const isUniqueShortest = otherLengths.length > 0 && correctLen < otherMin;
+    const isDominantShortest = isUniqueShortest && otherMin > correctLen * 1.2;
+
+    const bucket = bySkill[q.skill];
+    bucket.total += 1;
+    if (isShortest) {
+      shortestCorrectCount += 1;
+      bucket.shortestCorrectCount += 1;
+    }
+    if (isUniqueShortest) {
+      uniqueShortestCount += 1;
+      bucket.uniqueShortestCount += 1;
+    }
+    if (isDominantShortest) {
+      dominantShortestCount += 1;
+      bucket.dominantShortestCount += 1;
+    }
+  }
+
+  for (const sk of skills) {
+    const b = bySkill[sk];
+    b.shortestCorrectRate = b.total > 0 ? b.shortestCorrectCount / b.total : 0;
+    b.uniqueShortestRate = b.total > 0 ? b.uniqueShortestCount / b.total : 0;
+    b.dominantShortestRate = b.total > 0 ? b.dominantShortestCount / b.total : 0;
+  }
+
+  const total = questions.length;
+  return {
+    total,
+    shortestCorrectCount,
+    shortestCorrectRate: total > 0 ? shortestCorrectCount / total : 0,
+    uniqueShortestCount,
+    uniqueShortestRate: total > 0 ? uniqueShortestCount / total : 0,
+    dominantShortestCount,
+    dominantShortestRate: total > 0 ? dominantShortestCount / total : 0,
+    bySkill,
+  };
+}
+
+export interface ExamAntiGamingReport {
+  total: number;
+  longest: LongestOptionBiasStats;
+  shortest: ShortestOptionBiasStats;
+  lengthRankCounts: [number, number, number, number];
+  lengthRankRates: [number, number, number, number];
+  alwaysPickIndexCounts: [number, number, number, number];
+  alwaysPickIndexRates: [number, number, number, number];
+}
+
+/**
+ * Evaluates all blind test-taking strategies ("longest", "shortest", "always option N")
+ * plus the 1..4 option length-rank distribution for a 4-option exam bank.
+ */
+export function evaluateExamAntiGamingStats(
+  questions: ReadonlyArray<{
+    skill: ExamObjectiveSkill;
+    options: readonly string[];
+    correctIndex: number;
+  }>
+): ExamAntiGamingReport {
+  const longest = evaluateLongestOptionStrategy(questions);
+  const shortest = evaluateShortestOptionStrategy(questions);
+  const lengthRankCounts: [number, number, number, number] = [0, 0, 0, 0];
+  const alwaysPickIndexCounts: [number, number, number, number] = [0, 0, 0, 0];
+
+  for (const q of questions) {
+    if (q.correctIndex >= 0 && q.correctIndex < 4) {
+      alwaysPickIndexCounts[q.correctIndex] =
+        (alwaysPickIndexCounts[q.correctIndex] ?? 0) + 1;
+    }
+    if (q.options.length === 4) {
+      const sorted = q.options
+        .map((o, idx) => ({ len: o.trim().length, idx }))
+        .sort((a, b) => a.len - b.len || a.idx - b.idx);
+      const rankPos = sorted.findIndex((entry) => entry.idx === q.correctIndex);
+      if (rankPos >= 0 && rankPos < 4) {
+        lengthRankCounts[rankPos] = (lengthRankCounts[rankPos] ?? 0) + 1;
+      }
+    }
+  }
+
+  const denom = Math.max(1, questions.length);
+  return {
+    total: questions.length,
+    longest,
+    shortest,
+    lengthRankCounts,
+    lengthRankRates: [
+      lengthRankCounts[0] / denom,
+      lengthRankCounts[1] / denom,
+      lengthRankCounts[2] / denom,
+      lengthRankCounts[3] / denom,
+    ],
+    alwaysPickIndexCounts,
+    alwaysPickIndexRates: [
+      alwaysPickIndexCounts[0] / denom,
+      alwaysPickIndexCounts[1] / denom,
+      alwaysPickIndexCounts[2] / denom,
+      alwaysPickIndexCounts[3] / denom,
+    ],
+  };
+}

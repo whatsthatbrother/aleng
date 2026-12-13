@@ -30,7 +30,7 @@
         "Në mënyrë krejtësisht të pamundur e absurde",
         "Me gjasa të arsyeshme e të besueshme",
         "Vetëm për të fituar duartrokitje publike",
-        "Si fakt i pamohueshëm dhe i provuar 100%"
+        "Si fakt i pamohueshëm dhe i provuar"
       ],
       "correctIndex": 1,
       "explanationSq": "'Plausible / plausibly' = i besueshëm në logjikë (mos e ngatërro me 'applause'!)."
@@ -40,10 +40,10 @@
       "skill": "vocab",
       "promptSq": "Zgjidh parafjalën e saktë C1 pas 'attribute': 'Economists attribute the drop ___ better scheduling.'",
       "options": [
-        "with",
-        "from",
+        "by",
+        "of",
         "to",
-        "into"
+        "in"
       ],
       "correctIndex": 2,
       "explanationSq": "Kolokacioni i fiksuar është 'attribute X TO Y' (ia vesh X-in Y-it)."
@@ -82,7 +82,7 @@
         "The panel recommended that each clinic submits weekly logs.",
         "The panel recommended that each clinic submit weekly logs.",
         "The panel recommended each clinic to submitting weekly logs.",
-        "The panel recommended that each clinic will submitting logs."
+        "The panel recommended that each clinic will submit the logs."
       ],
       "correctIndex": 1,
       "explanationSq": "Pas 'recommend / insist / require that', lidhësorja formale përdor foljen bazë pa '-s' ('submit')."
@@ -93,9 +93,9 @@
       "promptSq": "Cila fjali përdor saktë strukturën e çarë (Cleft Sentence) për theks?",
       "options": [
         "What commuters value most are that buses arrive on time.",
-        "It is operational reliability who matters to daily drivers.",
+        "It is operational reliability who matters to drivers.",
         "What commuters value most is consistent arrival times.",
-        "What commuters value most are reliable morning schedules."
+        "What commuters value most are reliable daily schedules."
       ],
       "correctIndex": 2,
       "explanationSq": "Fjalia e çarë 'What ... is ...' veçon elementin kryesor me njëjës ('is')."
@@ -135,8 +135,8 @@
       "options": [
         "Neni i rishikuar u fshi 48 orë para mbledhjes nga këshilltarja.",
         "Këshilltarja insistoi që neni të shpërndahej 48 orë para.",
-        "Këshilltarja kërkoi që neni të mbahej sekret deri në votim.",
-        "Askush nuk e mori nenin edhe pse kaluan 48 orë nga mbledhja."
+        "Këshilltarja kërkoi që neni të mbahej sekret në votim.",
+        "Askush nuk e mori nenin edhe pas 48 orësh nga takimi."
       ],
       "correctIndex": 1,
       "explanationSq": "'Insisted that the revised clause be circulated' (mandative subjunctive passive)."
@@ -147,10 +147,10 @@
       "promptSq": "Dëgjo dhe trego cili është shkaku sipas folësit:",
       "audioTextEn": "What triggered the sudden resignation was not wages, but chronic lack of clarity.",
       "options": [
-        "Pagat e ulëta shkaktuan dorëheqjen e papritur të drejtorit.",
-        "Dorëheqja u tërhoq pasi u rritën pagat dhe qartësia në ekip.",
+        "Pagat e ulëta shkaktuan dorëheqjen e papritur.",
+        "Dorëheqja u tërhoq pasi u rritën pagat e ekipit.",
         "Shkaku s'ishin pagat, por mungesa kronike e qartësisë.",
-        "Mungesa e qartësisë nuk pati asnjë rol në dorëheqjen e tij."
+        "Mungesa e qartësisë nuk pati rol në dorëheqje."
       ],
       "correctIndex": 2,
       "explanationSq": "Wh-cleft sentence kontraston shkakun e vërtetë ('not wages, but chronic lack of clarity')."
@@ -175,7 +175,7 @@
       "promptSq": "Çfarë do të thotë 'ubiquitous' në një analizë teknologjike?",
       "options": [
         "I pranishëm kudo njëkohësisht",
-        "Jashtëzakonisht i rrallë në praktikë",
+        "I rrallë në praktikën e përditshme",
         "I vjetruar dhe jashtë përdorimit",
         "I diskutueshëm në rrethet teknike"
       ],
@@ -200,10 +200,10 @@
       "skill": "vocab",
       "promptSq": "Zgjidh kuptimin e saktë të 'placate' kritikët:",
       "options": [
-        "I provokoj kritikët me deklarata të ashpra",
-        "I censuroj komentet kritike në publik",
+        "I provokoj kritikët me fjalë",
+        "I censuroj komentet kritike",
         "I qetësoj / ua zbus pakënaqësinë",
-        "I injoroj plotësisht kërkesat e tyre"
+        "I injoroj kërkesat e tyre"
       ],
       "correctIndex": 2,
       "explanationSq": "'Placate' = qetësoj dikë që është i zemëruar ose kritik."
@@ -252,10 +252,10 @@
       "skill": "vocab",
       "promptSq": "Çfarë do të thotë 'ephemeral'?",
       "options": [
-        "I përhershëm dhe i pandryshueshëm",
-        "Thelbësor për strukturën kryesore",
+        "I përhershëm e i gjatë",
+        "Thelbësor për strukturën",
         "Jetëshkurtër / kalimtar",
-        "I kushtueshëm në afat të gjatë"
+        "I kushtueshëm në kohë"
       ],
       "correctIndex": 2,
       "explanationSq": "'Ephemeral' = që zgjat shumë pak kohë."
@@ -317,12 +317,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë me përmbysje të saktë pas 'Little':",
       "options": [
-        "Little did they know about the hidden clause.",
-        "Little they knew about the hidden contract clause.",
-        "Little had they know about the hidden clause.",
-        "Little knew they about the hidden clause then."
+        "Little they knew about the hidden bank clause.",
+        "Little had they know about the clause.",
+        "Little knew they about the hidden clause then.",
+        "Little did they know about the hidden clause."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'Little' në fillim kërkon përmbysje me ndihmëse: 'Little did they know...'."
     },
     {
@@ -330,12 +330,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso me fjalinë kushtore të përzier (Mixed Conditional):",
       "options": [
-        "If she didn't miss the flight, she would have been in Zurich now.",
         "If she hadn't missed the flight, she would be in Zurich now.",
+        "If she didn't miss the flight, she would be in Zurich.",
         "If she hadn't missed the flight, she would have been in Zurich now.",
-        "Had she not missed the early flight, she will be in Zurich now."
+        "Had she not missed the flight, she will be in Zurich."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Shkak i së shkuarës (Past Perfect) me pasojë në të tashmen ('would be ... now')."
     },
     {
@@ -344,11 +344,11 @@
       "promptSq": "Zgjidh fjalinë e saktë me frazë pjesore (participle clause):",
       "options": [
         "Walking down the quiet corridor, the overhead lights flickered.",
-        "Reviewing the final audit carefully, the budget was approved.",
         "Having reviewed the audit, the committee approved the budget.",
+        "Reviewing the final audit carefully, the budget was approved.",
         "Being completely exhausted after work, the last train arrived late."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "Kryefjala e fjalisë kryesore ('the committee') duhet të përputhet me vepruesin e pjesores ('Having reviewed')."
     },
     {
@@ -358,10 +358,10 @@
       "options": [
         "they had made",
         "did they had made",
-        "have they making",
-        "had they made"
+        "had they made",
+        "have they making"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanationSq": "'Scarcely had ... than/when' kërkon përmbysje me 'had'."
     },
     {
@@ -369,12 +369,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh strukturën e saktë pas 'It is imperative that':",
       "options": [
-        "every applicant submit the form.",
-        "every applicant submits the form on time.",
-        "every applicant to submit the form now.",
-        "every applicant submitting the final form."
+        "every applicant submits the form.",
+        "every applicant to submit it.",
+        "every applicant submitting it.",
+        "every applicant submit the form."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "Mandative subjunctive: pas 'imperative that' përdoret forma bazë e foljes ('submit')."
     },
     {
@@ -382,12 +382,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: '___ as I admire her ambition, I cannot endorse the timeline.'",
       "options": [
-        "Despite",
         "Much",
+        "Despite",
         "Although",
         "However"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "'Much as + subject + verb' = sado që / megjithëse."
     },
     {
@@ -395,12 +395,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh përdorimin e saktë të 'whom':",
       "options": [
-        "The candidate whom applied yesterday morning was hired.",
-        "The candidate whom we spoke yesterday was impressive.",
+        "The candidate whom applied yesterday was hired.",
         "The candidate with whom we spoke was impressive.",
-        "Whom do you think will win the regional contract?"
+        "The candidate whom we spoke was impressive.",
+        "Whom do you think will win this contract?"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "Pas parafjalës ('with') përdoret 'whom'."
     },
     {
@@ -408,12 +408,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'So ___ was the backlash that the policy was withdrawn.'",
       "options": [
-        "rapidly",
+        "fastly",
         "a rapid",
-        "so rapidly",
-        "rapid"
+        "rapid",
+        "so fast"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanationSq": "'So + adjective + was + noun + that...'."
     },
     {
@@ -421,12 +421,12 @@
       "skill": "grammar",
       "promptSq": "Zgjidh fjalinë me 'no sooner ... than':",
       "options": [
-        "No sooner had the bell rung than they left.",
-        "No sooner had the bell rung when the students left.",
-        "No sooner the bell had rung than they all left.",
-        "No sooner did the bell rung than they left early."
+        "No sooner had the bell rung when they left.",
+        "No sooner the bell rang than they left.",
+        "No sooner did the bell rung than they left.",
+        "No sooner had the bell rung than they left."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanationSq": "'No sooner had ... than ...' (jo 'when')."
     },
     {
@@ -434,12 +434,12 @@
       "skill": "grammar",
       "promptSq": "Plotëso: 'He is believed ___ the manuscript before 1990.'",
       "options": [
-        "to write",
         "to have written",
+        "to write",
         "to be writing",
         "having write"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanationSq": "Për veprim të përfunduar para së tashmes pas 'is believed' përdoret perfect infinitive: 'to have written'."
     },
     {
@@ -448,11 +448,11 @@
       "promptSq": "Zgjidh fjalinë e saktë me 'whether':",
       "options": [
         "We must decide if to proceed or pause the audit.",
-        "We must decide whether proceeding or pausing now.",
         "We must decide whether to proceed or pause.",
-        "We must decide if or not to proceed with it."
+        "We must decide whether proceeding now.",
+        "We must decide if or not to proceed."
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanationSq": "Para infinitivit ('to proceed') përdoret 'whether', jo 'if'."
     },
     {
@@ -461,12 +461,12 @@
       "promptSq": "Dëgjo dhe trego cili është paradoksi kryesor në fjalimin e ekonomistit:",
       "audioTextEn": "Paradoxically, cities that widened highways to relieve congestion ended up inducing more private car trips within two years.",
       "options": [
+        "Zgjerimi i autostradave e uli përgjithmonë trafikun urban",
+        "Transporti publik u zgjerua dhe uli makinat private në qytet",
         "Zgjerimi i rrugëve nxiti më shumë udhëtime me makina",
-        "Zgjerimi i autostradave e uli përgjithmonë trafikun brenda dy vitesh",
-        "Transporti publik u zgjerua dhe uli udhëtimet me makina private",
-        "Shoferët shmangën autostradat e zgjeruara për dy vjet rresht"
+        "Shoferët shmangën autostradat e zgjeruara për dy vjet"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'ended up inducing more private car trips within two years'."
     },
     {
@@ -476,11 +476,11 @@
       "audioTextEn": "While the correlation looked striking, the authors omitted socioeconomic controls, rendering causal claims premature.",
       "options": [
         "Korrelacioni ishte i dobët sepse kishte shumë pak pjesëmarrës",
-        "Mungonin kontrollet socioekonomike, duke e bërë shkakësinë të parakohshme",
         "Autorët përfshinë kontrolle socioekonomike por s'gjetën korrelacion",
-        "Studimi u botua para se të mblidheshin të dhënat klinike"
+        "Studimi u botua para se të mblidheshin të dhënat klinike",
+        "Mungonin kontrollet socioekonomike, duke e bërë shkakësinë të parakohshme"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'omitted socioeconomic controls, rendering causal claims premature'."
     },
     {
@@ -489,12 +489,12 @@
       "promptSq": "Dëgjo dhe trego çfarë propozon arkitekti për ndërtesat historike:",
       "audioTextEn": "Rather than gutting historic facades for glass towers, adaptive reuse preserves cultural memory while cutting embodied carbon.",
       "options": [
-        "Rrënimi i fasadave historike për kulla qelqi ul karbonin",
-        "Ndërtimi i kullave prej xhami mbron kujtesën kulturore",
         "Ripërdorimi përshtatës ruan kujtesën dhe ul karbonin",
-        "Mbyllja e ndërtesave historike është e vetmja rrugë e sigurt"
+        "Rrënimi i fasadave historike ul karbonin",
+        "Ndërtimi i kullave mbron kujtesën kulturore",
+        "Mbyllja e ndërtesave historike është zgjidhja e vetme"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "'adaptive reuse preserves cultural memory while cutting embodied carbon'."
     },
     {
@@ -504,11 +504,11 @@
       "audioTextEn": "Ostensibly, he stepped down to spend time with family, yet insiders cite irreconcilable differences over the merger.",
       "options": [
         "Dha dorëheqjen vetëm për të kaluar më shumë kohë me familjen",
-        "Probleme shëndetësore që u shfaqën pas bashkimit të kompanive",
-        "Kërkesë për pagë më të lartë e cila u refuzua nga bordi",
-        "Mospajtime të papajtueshme mbi bashkimin e kompanive"
+        "Mospajtime të papajtueshme mbi bashkimin e kompanive",
+        "Probleme shëndetësore që u shfaqën pas bashkimit",
+        "Kërkesë për pagë më të lartë e cila u refuzua"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "'insiders cite irreconcilable differences over the merger'."
     },
     {
@@ -517,12 +517,12 @@
       "promptSq": "Dëgjo dhe trego çfarë e bën të besueshëm një raport mjedisor:",
       "audioTextEn": "Independent verification of raw sensor data matters far more than glossy sustainability pledges.",
       "options": [
+        "Premtimet e lëmuara të qëndrueshmërisë në broshura",
+        "Fjalimet publike mbi objektivat vullnetare",
         "Verifikimi i pavarur i të dhënave të sensorëve",
-        "Premtimet e lëmuara të qëndrueshmërisë në broshurat publike",
-        "Fjalimet publike të kompanisë mbi objektivat vullnetare",
-        "Raportet e brendshme pa kontroll nga palë të pavarura"
+        "Raportet e brendshme pa kontroll të pavarur"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'Independent verification of raw sensor data'."
     },
     {
@@ -531,12 +531,12 @@
       "promptSq": "Dëgjo dhe gjej pse u shty miratimi i ligjit:",
       "audioTextEn": "Were the ministry to publish the impact assessment this week, parliament could vote before recess; otherwise, it slips to autumn.",
       "options": [
-        "Parlamenti e refuzoi ligjin pasi lexoi vlerësimin e ndikimit",
-        "Ministria ende s'ka publikuar vlerësimin e ndikimit",
-        "Parlamenti është tashmë në pushime dhe s'mund të votojë këtë javë",
-        "Ministria e publikoi raportin por votimi u shty për në vjeshtë"
+        "Parlamenti e refuzoi ligjin pasi lexoi raportin.",
+        "Parlamenti është tashmë në pushime dhe s'voton këtë javë",
+        "Ministria e publikoi raportin por votimi u shty",
+        "Ministria ende s'ka publikuar vlerësimin e ndikimit"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'Were the ministry to publish the impact assessment...' tregon se pa të shtyhet në vjeshtë."
     },
     {
@@ -545,12 +545,12 @@
       "promptSq": "Dëgjo dhe trego çfarë rrezikon automatizimi i pakontrolluar:",
       "audioTextEn": "Automating a flawed workflow simply scales errors faster unless teams first eliminate redundant handoffs.",
       "options": [
-        "Automatizimi korrigjon menjëherë gabimet e një procesi të dobët",
-        "Ul shpejtësinë e procesit derisa të shtohen më shumë hapa",
         "Shkallëzon gabimet më shpejt nëse s'hiqen hapat e tepërt",
+        "Automatizimi korrigjon menjëherë gabimet e procesit",
+        "Ul shpejtësinë derisa të shtohen më shumë hapa",
         "Eliminon automatikisht hapat e tepërt pa ndërhyrjen e ekipit"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "'simply scales errors faster unless teams first eliminate redundant handoffs'."
     },
     {
@@ -559,12 +559,12 @@
       "promptSq": "Dëgjo dhe gjej çfarë vlerëson paneli i përzgjedhjes:",
       "audioTextEn": "We prioritize candidates who articulate nuanced trade-offs over those who recite textbook buzzwords.",
       "options": [
-        "Kandidatët që recitojnë fjalë kyçe nga tekstet universitare",
-        "Kandidatët që shmangin diskutimin e kompromiseve të vështira",
-        "Ata që flasin më shpejt duke përdorur terma të rëndë teknikë",
-        "Ata që shpjegojnë me nuancë kompromiset e vendimeve"
+        "Kandidatët që recitojnë fjalë kyçe nga tekstet",
+        "Ata që shpjegojnë me nuancë kompromiset e vendimeve",
+        "Kandidatët që shmangin kompromiset e vështira",
+        "Ata që flasin shpejt me terma të rëndë teknikë"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanationSq": "'articulate nuanced trade-offs'."
     },
     {
@@ -573,12 +573,12 @@
       "promptSq": "Dëgjo dhe trego si u zbut konflikti mes banorëve dhe bashkisë:",
       "audioTextEn": "By holding neighborhood assemblies prior to drafting the zoning map, planners disarmed skepticism early.",
       "options": [
-        "Me takime me lagjet para hartimit të hartës zonale",
         "Duke miratuar hartën zonale para se të dëgjonin banorët",
         "Duke rritur gjobat për ankesat e banorëve në lagje",
+        "Me takime me lagjet para hartimit të hartës zonale",
         "Duke shtyrë hartimin e hartës zonale për pesë vjet"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanationSq": "'holding neighborhood assemblies prior to drafting the zoning map'."
     },
     {
@@ -587,12 +587,12 @@
       "promptSq": "Dëgjo dhe gjej kuptimin e vërejtjes së redaktorit:",
       "audioTextEn": "Your opening thesis is compelling, yet the third section digresses into biographical trivia that dilutes the argument.",
       "options": [
-        "Teza hyrëse është e dobët dhe nuk bind asnjë lexues",
-        "Seksioni i tretë devijon në detaje biografike",
-        "Teksti është tepër konciz dhe i mungojnë detajet biografike",
-        "Të gjitha seksionet duhen rishkruar nga fillimi pa citime"
+        "Teza hyrëse është e dobët dhe nuk bind",
+        "Teksti është tepër konciz dhe pa detaje biografike",
+        "Të gjitha seksionet duhen rishkruar nga fillimi",
+        "Seksioni i tretë devijon në detaje biografike"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanationSq": "'the third section digresses into biographical trivia that dilutes the argument'."
     },
     {
@@ -601,12 +601,12 @@
       "promptSq": "Dëgjo dhe trego pse dështoi fushata e riciklimit:",
       "audioTextEn": "Ambiguous bin labels confused residents, proving that goodwill alone cannot overcome poor interface design.",
       "options": [
+        "Etiketat e paqarta të koshave krijuan konfuzion",
         "Banorëve u mungonte vullneti i mirë për të ricikluar",
         "Etiketat ishin të qarta por kamionët nuk erdhën në kohë",
-        "Etiketat e paqarta të koshave krijuan konfuzion",
         "Fushata ishte tepër e shtrenjtë për buxhetin e bashkisë"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanationSq": "'Ambiguous bin labels confused residents'."
     },
     {
@@ -615,12 +615,12 @@
       "passageId": "c1-p1",
       "promptSq": "Çfarë bind më fuqishëm shoferët të lënë makinën private?",
       "options": [
+        "Ulja e ndjeshme e çmimit të biletave mujore sot",
         "Besueshmëria e orareve dhe parashikueshmëria",
-        "Ulja e ndjeshme e çmimit të biletave mujore për të gjithë shoferët",
-        "Aplikacionet moderne celulare me ndërfaqe dhe harta interaktive",
-        "Fushatat abstrakte publicitare mbi mbrojtjen e mjedisit urban"
+        "Aplikacionet celulare me harta të detajuara",
+        "Fushatat abstrakte mbi mbrojtjen e mjedisit urban"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'it is operational reliability—far more than heavily discounted ticket fares—that persuades habitual drivers'."
     },
     {
@@ -629,12 +629,12 @@
       "passageId": "c1-p1",
       "promptSq": "Çfarë zbuluan auditimet e shitjeve pas zhvendosjes së dërgesave para agimit?",
       "options": [
-        "Blerësit u zhvendosën masivisht drejt qendrave tregtare periferike",
+        "Blerësit u zhvendosën masivisht drejt qendrave periferike",
+        "Tregtarët e vegjël humbën furnizimet e freskëta ditore",
         "Rrugët e qeta rritën qarkullimin e furrave e farmacive",
-        "Tregtarët e vegjël nuk mundën të merrnin furnizime të freskëta ditore",
-        "Nuk pati asnjë ndryshim të matshëm në kohën e qëndrimit të këmbësorëve"
+        "Nuk pati asnjë ndryshim në kohën e qëndrimit të njerëzve"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'calmer, cleaner avenues actually lengthened average foot-traffic stays and boosted weekday turnover for bakeries and pharmacies'."
     },
     {
@@ -643,12 +643,12 @@
       "passageId": "c1-p1",
       "promptSq": "Si e çarmatosën zyrtarët skepticizmin në 90 ditët e para?",
       "options": [
-        "Me ndalime të përhershme rrugore të shpallura menjëherë brenda natës",
-        "Duke shpërndarë bileta falas vjetore për të gjithë banorët e qendrës",
-        "Me panele mujore që tregonin uljen e vonesave",
-        "Duke zgjeruar unazat rrugore paralelisht me korsitë e autobusëve"
+        "Me ndalime rrugore të shpallura brenda natës",
+        "Me bileta falas vjetore për banorët e qendrës",
+        "Me zgjerimin e unazave rrugore pranë autobusëve",
+        "Me panele mujore që tregonin uljen e vonesave"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "'published monthly punctuality dashboards... verified seven-minute reductions in morning delays disarmed vocal skepticism'."
     },
     {
@@ -657,12 +657,12 @@
       "passageId": "c1-p1",
       "promptSq": "Pse udhëtarët e shohin transportin publik si mjet emergjence?",
       "options": [
-        "Sepse stacionet kryesore nuk kanë korridore të hijezuara për këmbësorë",
-        "Sepse autobusët qarkullojnë vetëm jashtë orarit të punës së zyrave",
-        "Sepse aplikacionet celulare nuk tregojnë tabelat në kohë reale",
-        "Sepse koha e udhëtimit luhatet paparashikueshëm"
+        "Sepse koha e udhëtimit luhatet paparashikueshëm",
+        "Sepse stacionet s'kanë korridore të hijezuara",
+        "Sepse autobusët qarkullojnë vetëm jashtë orarit",
+        "Sepse aplikacionet s'tregojnë oraret reale"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanationSq": "'When commuters cannot estimate whether an eight-kilometer trip will take eighteen minutes or forty-five'."
     },
     {
@@ -671,12 +671,12 @@
       "passageId": "c1-p1",
       "promptSq": "Çfarë rezultati u pa në Lubjanë brenda gjashtë muajve?",
       "options": [
-        "U rrit shpejtësia e hipjes dhe udhëtimet jashtë pikut",
         "Shpejtësia e hipjes ra ndërsa biletat u rritën",
+        "U rrit shpejtësia e hipjes dhe udhëtimet jashtë pikut",
         "U rrit trafiku i furgonëve gjatë orëve të mëngjesit",
         "Vetëm udhëtarët e punës përdorën korsitë e reja"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'boarding speeds rose measurably within six months, and off-peak ridership climbed alongside workday commuting'."
     },
     {
@@ -685,12 +685,12 @@
       "passageId": "c1-p2",
       "promptSq": "Pse e kundërshtojnë llogaritjen e zhvilluesve ekspertët e mjedisit?",
       "options": [
-        "Sepse xhamat e trefishtë dhe pompat nuk kursejnë energji në dimër",
+        "Sepse xhamat e trefishtë s'kursejnë mjaft energji në dimër",
+        "Sepse ndërtesat prej guri s'pranojnë izolim të brendshëm",
         "Sepse shembja humbet karbonin e mishëruar të strukturës",
-        "Sepse ndërtesat prej guri nuk pranojnë izolim të brendshëm modern",
-        "Sepse kullat e reja prej qelqi kushtojnë më pak në ndërtim fillestar"
+        "Sepse kullat prej qelqi kushtojnë më pak në ndërtimin fillestar"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'Tearing down a structurally sound building immediately liquidates that invested carbon'."
     },
     {
@@ -699,12 +699,12 @@
       "passageId": "c1-p2",
       "promptSq": "Sa kohë mund t'i duhet një kulle efikase të shlyejë borxhin e karbonit?",
       "options": [
-        "Më pak se pesë vjet falë pompave moderne të nxehtësisë dhe xhamave",
-        "Rreth shtatëdhjetë vjet nëse ruhen muret ekzistuese prej tullash",
-        "Tridhjetë deri në pesëdhjetë vjet funksionim",
-        "Asnjë vit nëse përdoret çimento dhe çelik i prodhuar në vend"
+        "Më pak se pesë vjet falë pompave të nxehtësisë",
+        "Rreth shtatëdhjetë vjet kur ruhen muret prej tulle",
+        "Asnjë vit kur përdoret çimento e prodhuar në vend",
+        "Tridhjetë deri në pesëdhjetë vjet funksionim"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "'may require thirty to fifty years of pristine operation merely to repay the upfront carbon debt'."
     },
     {
@@ -713,12 +713,12 @@
       "passageId": "c1-p2",
       "promptSq": "Çfarë efekti patën konvertimet në Grac dhe Trieste?",
       "options": [
-        "Dëbuan brenda natës banorët afatgjatë për shkak të qirave të larta",
-        "U shembën pak vite më vonë sepse s'përmbushnin kodet sizmike",
-        "U shndërruan në kulla qelqi për degët e korporatave financiare",
-        "Tërhoqën artizanë të pavarur dhe banim kooperative"
+        "Tërhoqën artizanë të pavarur dhe banim kooperative",
+        "Dëbuan brenda natës banorët afatgjatë nga qiratë",
+        "U shembën pak vite më vonë nga kodet sizmike",
+        "U shndërruan në kulla qelqi për korporata financiare"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanationSq": "'attracted independent artisans rather than pricing out long-term residents overnight'."
     },
     {
@@ -727,12 +727,12 @@
       "passageId": "c1-p2",
       "promptSq": "Çfarë pengon shpesh ripërdorimin përshtatës sipas fundit të tekstit?",
       "options": [
+        "Pamundësia teknike për forcimin e strukturës me çelik",
         "Rregulloret dhe lehtësitë fiskale pro shembjes",
-        "Pamundësia teknike për të forcuar strukturat e vjetra me çelik",
-        "Refuzimi i sociologëve urbanë për të ndryshuar muret e brendshme",
-        "Mungesa e plotë e inxhinierëve që njohin standardet sizmike"
+        "Refuzimi i sociologëve urbanë për ndryshime brenda",
+        "Mungesa e inxhinierëve për kodet sizmike"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'when regulatory frameworks stop favoring demolition through outdated tax write-offs'."
     },
     {
@@ -741,12 +741,12 @@
       "passageId": "c1-p2",
       "promptSq": "Si i zgjidhin inxhinierët sfidat e sigurisë në ndërtesa të vjetra?",
       "options": [
-        "Duke derdhur themele krejt të reja pas shembjes totale të objektit",
+        "Duke derdhur themele të reja pas shembjes totale",
+        "Duke i kthyer objektet vetëm në muze me hyrje",
         "Me përforcime çeliku dhe ndarje të kthyeshme",
-        "Duke i përdorur objektet historike vetëm si muze me hyrje të kufizuar",
-        "Duke kërkuar përjashtim të plotë nga standardet bashkëkohore sizmike"
+        "Duke kërkuar përjashtim nga kodet sizmike"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'targeted steel bracing and reversible interior partitions can meet contemporary safety thresholds'."
     },
     {
@@ -755,12 +755,12 @@
       "passageId": "c1-p3",
       "promptSq": "Çfarë ndodh kur automatizohet një proces i çrregullt?",
       "options": [
-        "Bllokimet administrative zhduken menjëherë pas demonstrimit të panelit",
-        "Stafi administrativ shkurton përgjysmë orët e korrigjimit me telefon",
-        "Përhap gabimet dhe dorëzimet e dobëta më shpejt",
-        "Kodet diagnostikuese unifikohen automatikisht mes dymbëdhjetë klinikave"
+        "Bllokimet administrative zhduken shpejt",
+        "Stafi shkurton përgjysmë orët e korrigjimit",
+        "Kodet diagnostikuese unifikohen mes klinikave",
+        "Përhap gabimet dhe dorëzimet e dobëta më shpejt"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "'accelerates flawed handoffs and propagates subtle data errors at machine speed'."
     },
     {
@@ -769,12 +769,12 @@
       "passageId": "c1-p3",
       "promptSq": "Pse dështoi automatizimi në rrjetin rajonal spitalor?",
       "options": [
+        "Sepse kodet diagnostikuese mes klinikave ishin të papërputhura",
         "Sepse pacientët refuzuan të përdornin portalin online për takime",
         "Sepse recepsionistët fikën njoftimet automatike që javën e parë",
-        "Sepse softueri nuk kishte funksion për planifikimin e vizitave",
-        "Sepse kodet diagnostikuese mes klinikave ishin të papërputhura"
+        "Sepse softueri nuk kishte funksion për planifikimin e vizitave"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanationSq": "'before reconciling inconsistent diagnostic codes among departments'."
     },
     {
@@ -783,12 +783,12 @@
       "passageId": "c1-p3",
       "promptSq": "Çfarë zbulojnë shpesh organizatat kur heqin hapat e tepërt?",
       "options": [
+        "Se vonesa vinte nga shkrimi i ngadaltë në tastierë",
         "Se gjysma e vonesës vinte nga përgjegjësia e paqartë",
-        "Se vonesa vinte kryesisht nga shkrimi i ngadaltë i nëpunësve në tastierë",
-        "Se arkivat fizike në letër ishin më të shpejta se çdo panel digjital",
-        "Se nuk kanë më nevojë për asnjë kontroll njerëzor në përjashtime"
+        "Se arkivat në letër ishin më të shpejta se digjitalet",
+        "Se nuk kanë më nevojë për kontroll njerëzor"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanationSq": "'half their perceived delay stemmed not from slow typing, but from ambiguous accountability between teams'."
     },
     {
@@ -797,12 +797,12 @@
       "passageId": "c1-p3",
       "promptSq": "Për cilat raste duhen ruajtur pikat e kontrollit njerëzor?",
       "options": [
-        "Për faturat rutinë me vlera të vogla dhe pa asnjë përjashtim ligjor",
+        "Për faturat rutinë me vlera të vogla pa përjashtime ligjore",
+        "Për çdo njoftim automatik brenda një milisekonde tani",
         "Për vendime me peshë ose paqartësi (p.sh. sigurime)",
-        "Për çdo njoftim automatik që dërgohet brenda një milisekonde",
-        "Vetëm gjatë muajit të parë derisa stafi mëson kodet e reja"
+        "Vetëm gjatë muajit të parë derisa mësohen kodet e reja"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanationSq": "'high-stakes or ambiguous decisions—such as insurance denials or academic appeals'."
     },
     {
@@ -811,12 +811,12 @@
       "passageId": "c1-p3",
       "promptSq": "Si duhet ta matin suksesin e automatizimit institucionet e disiplinuara?",
       "options": [
-        "Me numrin teorik të klikimeve të kursyera në prezantimin e shitësit",
-        "Me shpejtësinë në milisekonda të algoritmit të shpërndarjes",
-        "Me uljen e ripunimit dhe pakënaqësisë së qytetarëve",
-        "Me uljen e menjëhershme të stafeve në recepsionet spitalore"
+        "Me numrin e klikimeve të kursyera në prezantim",
+        "Me shpejtësinë në milisekonda të shpërndarjes",
+        "Me uljen e menjëhershme të stafeve në recepsion",
+        "Me uljen e ripunimit dhe pakënaqësisë së qytetarëve"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanationSq": "'whether downstream rework and citizen frustration measurably decline'."
     }
   ],

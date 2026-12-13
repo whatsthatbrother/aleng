@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { getAllFinalExams } from "@aleng/content";
 import {
+  evaluateExamAntiGamingStats,
   evaluateLongestOptionStrategy,
+  evaluateShortestOptionStrategy,
   getNextCefrLevel,
   isHigherCefr,
   scoreFinalExam,
@@ -208,29 +210,82 @@ describe("selectFinalExamQuestions", () => {
   });
 });
 
-describe("final exam anti-gaming length balance", () => {
-  it("ensures the 'pick the longest option' heuristic scores < 40% across every level and skill", () => {
+describe("final exam anti-gaming length and index balance", () => {
+  it("ensures longest, shortest, and always-pick-option-N strategies all score < 40% and length ranks stay in 15%-35%", () => {
     const exams = getAllFinalExams();
     expect(exams).toHaveLength(6);
     for (const exam of exams) {
-      const stats = evaluateLongestOptionStrategy(exam.questions);
+      const report = evaluateExamAntiGamingStats(exam.questions);
+      const longStats = evaluateLongestOptionStrategy(exam.questions);
+      const shortStats = evaluateShortestOptionStrategy(exam.questions);
+
+      // "Always pick longest" < 40% total, dominant <= 30%
       expect(
-        stats.longestCorrectRate,
+        longStats.longestCorrectRate,
         `${exam.cefr} overall longest-option rate`
       ).toBeLessThan(0.4);
       expect(
-        stats.dominantLongestRate,
+        longStats.dominantLongestRate,
         `${exam.cefr} overall dominant-longest rate`
       ).toBeLessThanOrEqual(0.3);
 
+      // "Always pick shortest" (both unique and tie-inclusive) < 40% total, dominant <= 30%
+      expect(
+        shortStats.uniqueShortestRate,
+        `${exam.cefr} overall unique-shortest rate`
+      ).toBeLessThan(0.4);
+      expect(
+        shortStats.shortestCorrectRate,
+        `${exam.cefr} overall shortest-option rate`
+      ).toBeLessThan(0.4);
+      expect(
+        shortStats.dominantShortestRate,
+        `${exam.cefr} overall dominant-shortest rate`
+      ).toBeLessThanOrEqual(0.3);
+
+      // Length-rank distribution (1=shortest .. 4=longest): each rank in [15%, 35%]
+      for (let rank = 0; rank < 4; rank++) {
+        const rate = report.lengthRankRates[rank]!;
+        expect(
+          rate,
+          `${exam.cefr} length rank ${rank + 1} rate (${(rate * 100).toFixed(1)}%)`
+        ).toBeGreaterThanOrEqual(0.15);
+        expect(
+          rate,
+          `${exam.cefr} length rank ${rank + 1} rate (${(rate * 100).toFixed(1)}%)`
+        ).toBeLessThanOrEqual(0.35);
+      }
+
+      // "Always pick option N" (N = 0, 1, 2, 3): each < 40%
+      for (let optIdx = 0; optIdx < 4; optIdx++) {
+        const rate = report.alwaysPickIndexRates[optIdx]!;
+        expect(
+          rate,
+          `${exam.cefr} always-pick option ${optIdx} rate (${(rate * 100).toFixed(1)}%)`
+        ).toBeLessThan(0.4);
+      }
+
+      // Per-skill symmetric checks
       for (const sk of ["vocab", "grammar", "reading", "listening"] as const) {
         expect(
-          stats.bySkill[sk].longestCorrectRate,
+          longStats.bySkill[sk].longestCorrectRate,
           `${exam.cefr} ${sk} longest-option rate`
         ).toBeLessThan(0.4);
         expect(
-          stats.bySkill[sk].dominantLongestRate,
+          longStats.bySkill[sk].dominantLongestRate,
           `${exam.cefr} ${sk} dominant-longest rate`
+        ).toBeLessThanOrEqual(0.3);
+        expect(
+          shortStats.bySkill[sk].uniqueShortestRate,
+          `${exam.cefr} ${sk} unique-shortest rate`
+        ).toBeLessThan(0.4);
+        expect(
+          shortStats.bySkill[sk].shortestCorrectRate,
+          `${exam.cefr} ${sk} shortest-option rate`
+        ).toBeLessThan(0.4);
+        expect(
+          shortStats.bySkill[sk].dominantShortestRate,
+          `${exam.cefr} ${sk} dominant-shortest rate`
         ).toBeLessThanOrEqual(0.3);
       }
     }

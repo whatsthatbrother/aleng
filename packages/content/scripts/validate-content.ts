@@ -510,8 +510,16 @@ for (const levelDir of levelDirs) {
           const skillCounts = { vocab: 0, grammar: 0, reading: 0, listening: 0 };
           const skillDominantLongest = { vocab: 0, grammar: 0, reading: 0, listening: 0 };
           const skillStrictLongest = { vocab: 0, grammar: 0, reading: 0, listening: 0 };
+          const skillUniqueShortest = { vocab: 0, grammar: 0, reading: 0, listening: 0 };
+          const skillStrictShortest = { vocab: 0, grammar: 0, reading: 0, listening: 0 };
+          const skillDominantShortest = { vocab: 0, grammar: 0, reading: 0, listening: 0 };
+          const lengthRankCounts = [0, 0, 0, 0];
+          const examCorrectIdxCounts = [0, 0, 0, 0];
           let totalDominantLongest = 0;
           let totalStrictLongest = 0;
+          let totalUniqueShortest = 0;
+          let totalStrictShortest = 0;
+          let totalDominantShortest = 0;
 
           for (const q of exam.questions) {
             if (qIds.has(q.id)) {
@@ -544,14 +552,41 @@ for (const levelDir of levelDirs) {
 
             const lens = q.options.map((o) => o.trim().length);
             const maxLen = Math.max(...lens);
+            const minLen = Math.min(...lens);
             const corrLen = lens[q.correctIndex] ?? 0;
-            const otherMax = Math.max(...lens.filter((_, i) => i !== q.correctIndex));
+            const otherLens = lens.filter((_, i) => i !== q.correctIndex);
+            const otherMax = otherLens.length > 0 ? Math.max(...otherLens) : 0;
+            const otherMin = otherLens.length > 0 ? Math.min(...otherLens) : 0;
+
             if (corrLen === maxLen) {
               totalStrictLongest += 1;
               skillStrictLongest[q.skill] += 1;
               if (corrLen > otherMax * 1.2) {
                 totalDominantLongest += 1;
                 skillDominantLongest[q.skill] += 1;
+              }
+            }
+            if (corrLen === minLen) {
+              totalStrictShortest += 1;
+              skillStrictShortest[q.skill] += 1;
+            }
+            if (otherLens.length > 0 && corrLen < otherMin) {
+              totalUniqueShortest += 1;
+              skillUniqueShortest[q.skill] += 1;
+              if (otherMin > corrLen * 1.2) {
+                totalDominantShortest += 1;
+                skillDominantShortest[q.skill] += 1;
+              }
+            }
+
+            if (q.options.length === 4 && q.correctIndex >= 0 && q.correctIndex < 4) {
+              examCorrectIdxCounts[q.correctIndex] = (examCorrectIdxCounts[q.correctIndex] ?? 0) + 1;
+              const sortedLens = lens
+                .map((len, idx) => ({ len, idx }))
+                .sort((a, b) => a.len - b.len || a.idx - b.idx);
+              const rankPos = sortedLens.findIndex((entry) => entry.idx === q.correctIndex);
+              if (rankPos >= 0 && rankPos < 4) {
+                lengthRankCounts[rankPos] = (lengthRankCounts[rankPos] ?? 0) + 1;
               }
             }
 
@@ -564,8 +599,13 @@ for (const levelDir of levelDirs) {
             }
           }
 
-          const totalDomPct = totalDominantLongest / Math.max(1, exam.questions.length);
-          const totalStrictPct = totalStrictLongest / Math.max(1, exam.questions.length);
+          const totalQ = Math.max(1, exam.questions.length);
+          const totalDomPct = totalDominantLongest / totalQ;
+          const totalStrictPct = totalStrictLongest / totalQ;
+          const totalUniqShortPct = totalUniqueShortest / totalQ;
+          const totalStrictShortPct = totalStrictShortest / totalQ;
+          const totalDomShortPct = totalDominantShortest / totalQ;
+
           if (totalDomPct > 0.3) {
             errors.push(
               `Final exam "${exam.id}" has ${(totalDomPct * 100).toFixed(1)}% questions where correct option is >20% longer than 2nd longest (max 30%)`
@@ -576,6 +616,37 @@ for (const levelDir of levelDirs) {
               `Final exam "${exam.id}" has ${(totalStrictPct * 100).toFixed(1)}% questions where correct option is longest (must be < 40%)`
             );
           }
+          if (totalUniqShortPct >= 0.4) {
+            errors.push(
+              `Final exam "${exam.id}" has ${(totalUniqShortPct * 100).toFixed(1)}% questions where correct option is uniquely shortest (must be < 40%)`
+            );
+          }
+          if (totalStrictShortPct >= 0.4) {
+            errors.push(
+              `Final exam "${exam.id}" has ${(totalStrictShortPct * 100).toFixed(1)}% questions where correct option is shortest (must be < 40%)`
+            );
+          }
+          if (totalDomShortPct > 0.3) {
+            errors.push(
+              `Final exam "${exam.id}" has ${(totalDomShortPct * 100).toFixed(1)}% questions where correct option is >20% shorter than 2nd shortest (max 30%)`
+            );
+          }
+          for (let rank = 0; rank < 4; rank++) {
+            const rankPct = (lengthRankCounts[rank] ?? 0) / totalQ;
+            if (rankPct < 0.15 || rankPct > 0.35) {
+              errors.push(
+                `Final exam "${exam.id}" length rank ${rank + 1} (1=shortest..4=longest) is ${(rankPct * 100).toFixed(1)}% (must be between 15% and 35%)`
+              );
+            }
+          }
+          for (let idx = 0; idx < 4; idx++) {
+            const idxPct = (examCorrectIdxCounts[idx] ?? 0) / totalQ;
+            if (idxPct >= 0.4) {
+              errors.push(
+                `Final exam "${exam.id}" has ${(idxPct * 100).toFixed(1)}% answers at correctIndex=${idx} (must be < 40%)`
+              );
+            }
+          }
           for (const sk of ["vocab", "grammar", "reading", "listening"] as const) {
             const minReq = exam.minPerSkill[sk];
             if (skillCounts[sk] < minReq) {
@@ -583,8 +654,12 @@ for (const levelDir of levelDirs) {
                 `Final exam "${exam.id}" expected at least ${minReq} "${sk}" questions, got ${skillCounts[sk]}`
               );
             }
-            const skDomPct = skillDominantLongest[sk] / Math.max(1, skillCounts[sk]);
-            const skStrictPct = skillStrictLongest[sk] / Math.max(1, skillCounts[sk]);
+            const skDenom = Math.max(1, skillCounts[sk]);
+            const skDomPct = skillDominantLongest[sk] / skDenom;
+            const skStrictPct = skillStrictLongest[sk] / skDenom;
+            const skUniqShortPct = skillUniqueShortest[sk] / skDenom;
+            const skStrictShortPct = skillStrictShortest[sk] / skDenom;
+            const skDomShortPct = skillDominantShortest[sk] / skDenom;
             if (skDomPct > 0.3) {
               errors.push(
                 `Final exam "${exam.id}" skill "${sk}" has ${(skDomPct * 100).toFixed(1)}% dominant-longest correct options (max 30%)`
@@ -593,6 +668,21 @@ for (const levelDir of levelDirs) {
             if (skStrictPct >= 0.4) {
               errors.push(
                 `Final exam "${exam.id}" skill "${sk}" has ${(skStrictPct * 100).toFixed(1)}% longest-correct options (must be < 40%)`
+              );
+            }
+            if (skUniqShortPct >= 0.4) {
+              errors.push(
+                `Final exam "${exam.id}" skill "${sk}" has ${(skUniqShortPct * 100).toFixed(1)}% uniquely-shortest correct options (must be < 40%)`
+              );
+            }
+            if (skStrictShortPct >= 0.4) {
+              errors.push(
+                `Final exam "${exam.id}" skill "${sk}" has ${(skStrictShortPct * 100).toFixed(1)}% shortest-correct options (must be < 40%)`
+              );
+            }
+            if (skDomShortPct > 0.3) {
+              errors.push(
+                `Final exam "${exam.id}" skill "${sk}" has ${(skDomShortPct * 100).toFixed(1)}% dominant-shortest correct options (max 30%)`
               );
             }
           }
