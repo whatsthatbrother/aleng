@@ -23,6 +23,13 @@ const magicLinkSchema = z.object({
   email: z.string().trim().email("Shkruaj një email të vlefshëm."),
 });
 
+const dailyMinutesSchema = z.coerce
+  .number()
+  .int()
+  .refine((v): v is 15 | 30 | 60 => v === 15 || v === 30 || v === 60, {
+    message: "Zgjidh 15, 30 ose 60 minuta në ditë.",
+  });
+
 const onboardingSchema = z.object({
   displayName: z
     .string()
@@ -33,6 +40,7 @@ const onboardingSchema = z.object({
   goal: z.enum(["work", "travel", "study", "diaspora"]),
   accentPref: z.enum(["US", "UK"]),
   dailyGoalXp: z.coerce.number().int().min(10).max(200),
+  dailyMinutes: dailyMinutesSchema.default(60),
 });
 
 function translateAuthError(message: string): string {
@@ -224,6 +232,7 @@ export async function saveOnboardingAction(
     goal: formData.get("goal"),
     accentPref: formData.get("accentPref"),
     dailyGoalXp: formData.get("dailyGoalXp"),
+    dailyMinutes: formData.get("dailyMinutes") ?? 60,
   });
 
   if (!parsed.success) {
@@ -248,6 +257,7 @@ export async function saveOnboardingAction(
     p_goal: parsed.data.goal,
     p_accent_pref: parsed.data.accentPref,
     p_daily_goal_xp: parsed.data.dailyGoalXp,
+    p_daily_minutes: parsed.data.dailyMinutes,
   });
 
   if (onboardingError) {
@@ -263,6 +273,7 @@ const updatePrefsSchema = z.object({
   goal: z.enum(["work", "travel", "study", "diaspora"]),
   accentPref: z.enum(["US", "UK"]),
   dailyGoalXp: z.number().int().min(10).max(200),
+  dailyMinutes: dailyMinutesSchema.default(60),
 });
 
 export async function updateProfilePrefsAction(
@@ -291,6 +302,7 @@ export async function updateProfilePrefsAction(
       goal: parsed.data.goal,
       accent_pref: parsed.data.accentPref,
       daily_goal_xp: parsed.data.dailyGoalXp,
+      daily_minutes: parsed.data.dailyMinutes,
     })
     .eq("user_id", userId);
 

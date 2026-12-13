@@ -38,10 +38,38 @@ export const profiles = pgTable("profiles", {
   nativeDialect: dialectEnum("native_dialect").default("tosk").notNull(),
   goal: learningGoalEnum("goal").default("work").notNull(),
   dailyGoalXp: integer("daily_goal_xp").default(20).notNull(),
+  dailyMinutes: integer("daily_minutes").default(60).notNull(),
   accentPref: accentPrefEnum("accent_pref").default("US").notNull(),
   currentLevel: cefrCodeEnum("current_level").default("A1").notNull(),
   createdAt: timestamp("created_at", { withTimezone: true }).defaultNow().notNull(),
 });
+
+export const userDailyProgress = pgTable(
+  "user_daily_progress",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => profiles.userId, { onDelete: "cascade" }),
+    levelCode: cefrCodeEnum("level_code").notNull(),
+    dayNumber: integer("day_number").notNull(),
+    unitId: text("unit_id")
+      .notNull()
+      .references(() => units.id, { onDelete: "cascade" }),
+    lessonIds: text("lesson_ids").array().notNull(),
+    completedAt: timestamp("completed_at", { withTimezone: true })
+      .defaultNow()
+      .notNull(),
+  },
+  (t) => [
+    uniqueIndex("user_daily_progress_user_level_day_idx").on(
+      t.userId,
+      t.levelCode,
+      t.dayNumber
+    ),
+    index("user_daily_progress_user_level_idx").on(t.userId, t.levelCode),
+  ]
+);
 
 export const userLessonProgress = pgTable(
   "user_lesson_progress",

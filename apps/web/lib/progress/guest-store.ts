@@ -2,11 +2,14 @@
 
 import { useSyncExternalStore } from "react";
 import {
+  DEFAULT_DAILY_MINUTES,
   State,
   calculateLessonXp,
   newCard,
+  normalizeDailyMinutes,
   reviewCard,
   updateStreak,
+  type DailyMinutes,
   type Grade,
   type StreakState,
 } from "@aleng/core";
@@ -73,6 +76,7 @@ export interface GuestPrefs {
   nativeDialect: NativeDialect;
   goal: LearningGoal;
   dailyGoalXp: number;
+  dailyMinutes: DailyMinutes;
   accentPref: AccentPref;
 }
 
@@ -97,6 +101,7 @@ export const DEFAULT_GUEST_STATE: GuestState = {
   nativeDialect: "tosk",
   goal: "work",
   dailyGoalXp: 20,
+  dailyMinutes: DEFAULT_DAILY_MINUTES,
   accentPref: "US",
   completedLessons: {},
   completedPractice: {},
@@ -182,6 +187,7 @@ function normalizeLoadedState(parsed: Partial<GuestState>): GuestState {
   return {
     ...DEFAULT_GUEST_STATE,
     ...parsed,
+    dailyMinutes: normalizeDailyMinutes(parsed.dailyMinutes),
     streak: {
       ...DEFAULT_GUEST_STATE.streak,
       ...(parsed.streak ?? {}),

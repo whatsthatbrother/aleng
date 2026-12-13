@@ -14,6 +14,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { cn } from "@/lib/utils";
+import type { DailyMinutes } from "@aleng/core";
 import type {
   AccentPref,
   LearningGoal,
@@ -26,6 +27,7 @@ interface OnboardingFormProps {
   initialDialect?: NativeDialect;
   initialAccent?: AccentPref;
   initialDailyXp?: number;
+  initialDailyMinutes?: DailyMinutes;
 }
 
 const goalOptions: Array<{ value: LearningGoal; label: string }> = [
@@ -42,6 +44,16 @@ const dailyOptions = [
   { value: 100, label: "100 XP", note: "Intensive (20 min)" },
 ];
 
+const dailyMinutesOptions: Array<{
+  value: DailyMinutes;
+  label: string;
+  note: string;
+}> = [
+  { value: 15, label: "15 min/ditë", note: "Ritëm i lehtë" },
+  { value: 30, label: "30 min/ditë", note: "Ritëm mesatar" },
+  { value: 60, label: "60 min/ditë", note: "Kurs 90-ditor (Rekomanduar)" },
+];
+
 const initialState: AuthActionState = {};
 
 export function OnboardingForm({
@@ -50,6 +62,7 @@ export function OnboardingForm({
   initialDialect = "tosk",
   initialAccent = "US",
   initialDailyXp = 30,
+  initialDailyMinutes = 60,
 }: OnboardingFormProps) {
   const [state, action, pending] = useActionState(
     saveOnboardingAction,
@@ -59,6 +72,8 @@ export function OnboardingForm({
   const [dialect, setDialect] = useState<NativeDialect>(initialDialect);
   const [accent, setAccent] = useState<AccentPref>(initialAccent);
   const [dailyXp, setDailyXp] = useState<number>(initialDailyXp);
+  const [dailyMinutes, setDailyMinutes] =
+    useState<DailyMinutes>(initialDailyMinutes);
 
   return (
     <Card className="w-full max-w-lg border-border/70 bg-card/90 shadow-xl">
@@ -87,6 +102,7 @@ export function OnboardingForm({
           <input type="hidden" name="nativeDialect" value={dialect} />
           <input type="hidden" name="accentPref" value={accent} />
           <input type="hidden" name="dailyGoalXp" value={dailyXp} />
+          <input type="hidden" name="dailyMinutes" value={dailyMinutes} />
 
           <div className="space-y-1.5">
             <Label htmlFor="displayName">Si quhesh?</Label>
@@ -178,7 +194,29 @@ export function OnboardingForm({
           </div>
 
           <div className="space-y-2">
-            <Label>Qëllimi ditor</Label>
+            <Label>Koha ditore e studimit</Label>
+            <div className="grid grid-cols-3 gap-2">
+              {dailyMinutesOptions.map((item) => (
+                <button
+                  key={item.value}
+                  type="button"
+                  onClick={() => setDailyMinutes(item.value)}
+                  className={cn(
+                    "rounded-xl border px-3 py-2 text-left transition-colors",
+                    dailyMinutes === item.value
+                      ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
+                      : "border-border/70 bg-background/40 text-muted-foreground hover:text-foreground"
+                  )}
+                >
+                  <div className="text-xs font-bold">{item.label}</div>
+                  <div className="text-[11px] opacity-80">{item.note}</div>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="space-y-2">
+            <Label>Qëllimi ditor (XP)</Label>
             <div className="grid grid-cols-2 gap-2">
               {dailyOptions.map((item) => (
                 <button

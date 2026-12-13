@@ -22,7 +22,9 @@ import {
 } from "lucide-react";
 import {
   ACHIEVEMENT_DEFS,
+  ALLOWED_DAILY_MINUTES,
   evaluateAchievements,
+  type DailyMinutes,
 } from "@aleng/core";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -62,6 +64,7 @@ export interface ProfileSummary {
   goal: "work" | "travel" | "study" | "diaspora";
   accentPref: AccentPref;
   dailyGoalXp: number;
+  dailyMinutes: DailyMinutes;
   currentLevel: "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
   totalXp: number;
   todayXp: number;
@@ -118,6 +121,7 @@ export function ProfileView({
   const displayName = serverProfile?.displayName ?? guest.displayName;
   const accentPref = serverProfile?.accentPref ?? guest.accentPref;
   const dailyGoalXp = serverProfile?.dailyGoalXp ?? guest.dailyGoalXp;
+  const dailyMinutes = serverProfile?.dailyMinutes ?? guest.dailyMinutes;
   const totalXp = serverProfile?.totalXp ?? guest.totalXp;
   const todayXp = serverProfile
     ? serverProfile.todayXp
@@ -228,6 +232,7 @@ export function ProfileView({
   const applyPrefsUpdate = (patch: {
     accentPref?: AccentPref;
     dailyGoalXp?: number;
+    dailyMinutes?: DailyMinutes;
     nativeDialect?: "geg" | "tosk";
     goal?: "work" | "travel" | "study" | "diaspora";
   }) => {
@@ -242,6 +247,7 @@ export function ProfileView({
       const res = await updateProfilePrefsAction({
         accentPref: patch.accentPref ?? accentPref,
         dailyGoalXp: patch.dailyGoalXp ?? dailyGoalXp,
+        dailyMinutes: patch.dailyMinutes ?? dailyMinutes,
         nativeDialect: patch.nativeDialect ?? dialect,
         goal: patch.goal ?? goal,
       });
@@ -586,6 +592,28 @@ export function ProfileView({
                   )}
                 >
                   {acc === "US" ? "EN · US" : "EN · UK"}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-muted-foreground">Koha ditore e studimit</span>
+            <div className="flex flex-wrap gap-1.5">
+              {ALLOWED_DAILY_MINUTES.map((mins) => (
+                <button
+                  key={mins}
+                  type="button"
+                  disabled={isPending}
+                  onClick={() => applyPrefsUpdate({ dailyMinutes: mins })}
+                  className={cn(
+                    "rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors",
+                    dailyMinutes === mins
+                      ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
+                      : "border-border text-muted-foreground hover:text-foreground"
+                  )}
+                >
+                  {mins} min
                 </button>
               ))}
             </div>

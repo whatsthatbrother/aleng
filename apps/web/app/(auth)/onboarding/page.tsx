@@ -1,4 +1,5 @@
 import { redirect } from "next/navigation";
+import { normalizeDailyMinutes, type DailyMinutes } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import { OnboardingForm } from "@/features/auth/onboarding-form";
 import type {
@@ -15,6 +16,7 @@ export default async function OnboardingPage() {
     goal: LearningGoal;
     accent_pref: AccentPref;
     daily_goal_xp: number;
+    daily_minutes?: number | null;
   } | null = null;
 
   if (supabase) {
@@ -27,7 +29,7 @@ export default async function OnboardingPage() {
     const { data: profile } = await supabase
       .from("profiles")
       .select(
-        "display_name, native_dialect, goal, accent_pref, daily_goal_xp"
+        "display_name, native_dialect, goal, accent_pref, daily_goal_xp, daily_minutes"
       )
       .eq("user_id", userId)
       .maybeSingle();
@@ -45,6 +47,9 @@ export default async function OnboardingPage() {
         initialGoal={initialProfile?.goal ?? "work"}
         initialAccent={initialProfile?.accent_pref ?? "US"}
         initialDailyXp={initialProfile?.daily_goal_xp ?? 30}
+        initialDailyMinutes={
+          normalizeDailyMinutes(initialProfile?.daily_minutes) as DailyMinutes
+        }
       />
     </div>
   );

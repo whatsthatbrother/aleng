@@ -1,5 +1,8 @@
 import { getCourse, getUnitsForLevel } from "@aleng/content";
-import { DEFAULT_UNIT_UNLOCK_SCORE } from "@aleng/core";
+import {
+  DEFAULT_UNIT_UNLOCK_SCORE,
+  normalizeDailyMinutes,
+} from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import {
   ProfileView,
@@ -57,7 +60,7 @@ export default async function ProfilePage() {
         supabase
           .from("profiles")
           .select(
-            "display_name, native_dialect, goal, accent_pref, daily_goal_xp, current_level"
+            "display_name, native_dialect, goal, accent_pref, daily_goal_xp, daily_minutes, current_level"
           )
           .eq("user_id", userId)
           .maybeSingle(),
@@ -188,6 +191,7 @@ export default async function ProfilePage() {
             : "work",
         accentPref: profile?.accent_pref === "UK" ? "UK" : "US",
         dailyGoalXp: profile?.daily_goal_xp ?? 20,
+        dailyMinutes: normalizeDailyMinutes(profile?.daily_minutes),
         currentLevel,
         totalXp,
         todayXp,

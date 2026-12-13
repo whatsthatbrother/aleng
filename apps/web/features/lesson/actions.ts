@@ -11,7 +11,9 @@ import {
 import {
   calculateLessonXp,
   DEFAULT_UNIT_UNLOCK_SCORE,
+  findDaySlotForLesson,
   gradeExercise,
+  isDaySlotCompleted,
 } from "@aleng/core";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import { createAdminSupabaseClient } from "@/lib/supabase/admin";
@@ -35,6 +37,8 @@ export interface CompleteLessonResult {
 }
 
 function findUnitContext(unitId: string): {
+  levelCode?: string;
+  levelUnits?: UnitWithLessons[];
   currentUnitEntry?: UnitWithLessons;
   nextUnitEntry?: UnitWithLessons;
 } {
@@ -43,6 +47,8 @@ function findUnitContext(unitId: string): {
     const idx = units.findIndex((u) => u.unit.id === unitId);
     if (idx >= 0) {
       return {
+        levelCode: lvl.code,
+        levelUnits: units,
         currentUnitEntry: units[idx],
         nextUnitEntry: units[idx + 1],
       };
@@ -57,7 +63,8 @@ export async function completeLessonAction(
   const input = completeLessonSchema.parse(rawInput);
 
   const lesson = getLesson(input.lessonId);
-  const { currentUnitEntry, nextUnitEntry } = findUnitContext(lesson.unitId);
+  const { levelCode, levelUnits, currentUnitEntry, nextUnitEntry } =
+    findUnitContext(lesson.unitId);
 
   let correctCount = 0;
   const serverMistakes: Array<{
@@ -196,6 +203,62 @@ export async function completeLessonAction(
     is_checkpoint?: boolean;
     checkpoint_passed?: boolean;
   };
+
+  // Persist day completion on the server when all lessons of this day slot are completed
+  if (levelCode && levelUnits && levelUnits.length > 0) {
+    const planUnits = levelUnits.map(({ unit, lessons }) => ({
+      unitId: unit.id,
+      unitOrder: unit.order,
+      titleSq: unit.titleSq,
+      dialogueIds: unit.dialogueIds,
+      readingIds: unit.readingIds,
+      writingIds: unit.writingIds,
+      lessons: lessons.map((l) => ({
+        id: l.id,
+        order: l.order,
+        type: l.type,
+        titleSq: l.titleSq,
+        estMinutes: l.estMinutes,
+        xp: l.xp,
+        day: l.day,
+        section: l.section,
+      })),
+    }));
+    const slot = findDaySlotForLesson(planUnits, lesson.id);
+    if (slot) {
+      const slotLessonIds = slot.lessons.map((l) => l.id);
+      const { data: doneRows } = await adminSupabase
+        .from("user_lesson_progress")
+        .select("lesson_id")
+        .eq("user_id", userId)
+        .eq("status", "completed")
+        .in("lesson_id", slotLessonIds);
+
+      const doneSet = new Set<string>(
+        (doneRows ?? []).map((r) => r.lesson_id as string)
+      );
+      doneSet.add(lesson.id);
+
+      if (isDaySlotCompleted(slot, doneSet)) {
+        const { error: dayErr } = await adminSupabase
+          .from("user_daily_progress")
+          .upsert(
+            {
+              user_id: userId,
+              level_code: levelCode,
+              day_number: slot.globalDay,
+              unit_id: slot.unitId,
+              lesson_ids: slotLessonIds,
+              completed_at: new Date().toISOString(),
+            },
+            { onConflict: "user_id,level_code,day_number" }
+          );
+        if (dayErr) {
+          console.error("user_daily_progress upsert failed:", dayErr);
+        }
+      }
+    }
+  }
 
   revalidatePath("/learn");
   revalidatePath("/profile");

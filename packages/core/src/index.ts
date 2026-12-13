@@ -10,3 +10,4 @@ export * from "./achievements";
 export * from "./graders/index";
 export * from "./interactive-drills";
 export * from "./style-analyzer";
+export * from "./daily-plan";

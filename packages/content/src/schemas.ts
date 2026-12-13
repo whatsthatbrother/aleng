@@ -307,6 +307,8 @@ export const lessonSchema = z.object({
   id: z.string().min(1),
   unitId: z.string().min(1),
   order: z.number().int().positive(),
+  day: z.number().int().min(1).max(8).optional(),
+  section: z.number().int().min(1).max(5).optional(),
   type: lessonTypeEnum,
   titleSq: z.string().min(1),
   estMinutes: z.number().int().positive().default(4),

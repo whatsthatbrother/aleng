@@ -23,8 +23,16 @@ import {
   Volume2,
 } from "lucide-react";
 import type { CefrLevel, LevelData, UnitWithLessons } from "@aleng/content";
-import { DEFAULT_UNIT_UNLOCK_SCORE, isUnitUnlocked } from "@aleng/core";
+import {
+  buildDailyPlan,
+  DEFAULT_DAILY_MINUTES,
+  DEFAULT_UNIT_UNLOCK_SCORE,
+  groupUnitLessonsByDay,
+  isUnitUnlocked,
+  type DailyMinutes,
+} from "@aleng/core";
 import { getTodayGuestXp, useGuestState } from "@/lib/progress/guest-store";
+import { TodayPlanCard } from "./today-plan-card";
 import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
@@ -49,6 +57,10 @@ interface UnitPathMapProps {
   serverCompletedLessons?: Record<string, { bestScore: number }>;
   serverTodayXp?: number;
   serverDailyGoalXp?: number;
+  serverDailyMinutes?: DailyMinutes;
+  serverDueSrsCount?: number;
+  serverUnresolvedMistakesCount?: number;
+  serverCompletedDaysByLevel?: Record<string, number>;
   serverPassedExams?: Record<string, boolean>;
 }
 
@@ -56,6 +68,12 @@ const lessonIconByType: Record<string, typeof BookOpen> = {
   vocab: Sparkles,
   grammar: BookOpen,
   phrases: MessageCircle,
+  listening: Headphones,
+  pron: Volume2,
+  speaking: Mic,
+  reading: BookOpen,
+  writing: PenLine,
+  review: RotateCcw,
   checkpoint: Trophy,
 };
 
@@ -63,6 +81,12 @@ const lessonLabelByType: Record<string, string> = {
   vocab: "Fjalori",
   grammar: "Gramatika",
   phrases: "Fraza reale",
+  listening: "Dëgjim & Dialog",
+  pron: "Shqiptim",
+  speaking: "Të folur",
+  reading: "Lexim",
+  writing: "Shkrim",
+  review: "Përsëritje",
   checkpoint: "Checkpoint",
 };
 
@@ -74,6 +98,10 @@ export function UnitPathMap({
   serverCompletedLessons = {},
   serverTodayXp = 0,
   serverDailyGoalXp = 20,
+  serverDailyMinutes = DEFAULT_DAILY_MINUTES,
+  serverDueSrsCount = 0,
+  serverUnresolvedMistakesCount = 0,
+  serverCompletedDaysByLevel = {},
   serverPassedExams = {},
 }: UnitPathMapProps) {
   const guestState = useGuestState();
@@ -98,6 +126,47 @@ export function UnitPathMap({
   const dailyGoalXp = isAuthenticated
     ? serverDailyGoalXp
     : guestState.dailyGoalXp;
+  const dailyMinutes = isAuthenticated
+    ? serverDailyMinutes
+    : guestState.dailyMinutes;
+  const dueSrsCount = isAuthenticated
+    ? serverDueSrsCount
+    : Object.values(guestState.srsCards).filter(
+        (c) => c.due <= `${todayIso}T23:59:59.999Z`
+      ).length;
+  const unresolvedMistakesCount = isAuthenticated
+    ? serverUnresolvedMistakesCount
+    : guestState.mistakes.filter((m) => !m.resolved).length;
+
+  const completedLessonIdSet = new Set(Object.keys(completedMap));
+  const dailyPlan = buildDailyPlan({
+    levelCode: level.code,
+    units: unitsWithLessons.map(({ unit, lessons }) => ({
+      unitId: unit.id,
+      unitOrder: unit.order,
+      titleSq: unit.titleSq,
+      dialogueIds: unit.dialogueIds,
+      readingIds: unit.readingIds,
+      writingIds: unit.writingIds,
+      lessons: lessons.map((l) => ({
+        id: l.id,
+        order: l.order,
+        type: l.type,
+        titleSq: l.titleSq,
+        estMinutes: l.estMinutes,
+        xp: l.xp,
+        day: l.day,
+        section: l.section,
+      })),
+    })),
+    completedLessonIds: completedLessonIdSet,
+    serverCompletedDaysCount: isAuthenticated
+      ? (serverCompletedDaysByLevel[level.code] ?? 0)
+      : undefined,
+    dailyMinutes,
+    dueSrsCount,
+    unresolvedMistakesCount,
+  });
   const dailyGoalPercent = Math.min(
     100,
     Math.round((todayXp / Math.max(1, dailyGoalXp)) * 100)
@@ -235,6 +304,9 @@ export function UnitPathMap({
           })}
         </div>
       )}
+
+      {/* Today's Daily Plan Card */}
+      {dailyPlan && <TodayPlanCard plan={dailyPlan} />}
 
       {/* Level + Daily Goal Summary */}
       <div className="grid gap-3 md:grid-cols-3">
@@ -439,132 +511,200 @@ export function UnitPathMap({
                 </CardHeader>
 
                 {isExpanded && (
-                  <CardContent className="pt-2 space-y-2.5">
-                    {lessons.map((lesson, lessonIdx) => {
-                      const LessonIcon =
-                        lessonIconByType[lesson.type] ?? CheckCircle2;
-                      const typeLabel =
-                        lessonLabelByType[lesson.type] ?? lesson.type;
+                  <CardContent className="pt-2 space-y-4">
+                    {(() => {
+                      const lessonIndexById = new Map<string, number>();
+                      lessons.forEach((l, idx) => lessonIndexById.set(l.id, idx));
+                      const dayGroups = groupUnitLessonsByDay(
+                        lessons.map((l) => ({
+                          id: l.id,
+                          order: l.order,
+                          type: l.type,
+                          titleSq: l.titleSq,
+                          estMinutes: l.estMinutes,
+                          xp: l.xp,
+                          day: l.day,
+                          section: l.section,
+                        }))
+                      );
+                      const lessonById = new Map(lessons.map((l) => [l.id, l]));
 
-                      const completion = completedMap[lesson.id];
-                      const isCompleted = Boolean(completion);
-                      const isCheckpoint = lesson.type === "checkpoint";
-                      const checkpointNeedsRetry =
-                        isCheckpoint &&
-                        completion !== undefined &&
-                        completion.bestScore <
-                          (unit.unlockRule.minCheckpointScore ??
-                            DEFAULT_UNIT_UNLOCK_SCORE);
+                      return dayGroups.map((group) => {
+                        const groupCompletedCount = group.lessons.filter((l) =>
+                          Boolean(completedMap[l.id])
+                        ).length;
+                        const groupAllDone =
+                          group.lessons.length > 0 &&
+                          groupCompletedCount === group.lessons.length;
 
-                      const prevLesson =
-                        lessonIdx > 0 ? lessons[lessonIdx - 1] : null;
-                      const lessonUnlocked =
-                        lessonIdx === 0 ||
-                        Boolean(prevLesson && completedMap[prevLesson.id]);
-                      const isCurrent =
-                        (lessonUnlocked && !isCompleted) ||
-                        checkpointNeedsRetry;
-
-                      return (
-                        <div
-                          key={lesson.id}
-                          className={cn(
-                            "flex items-center justify-between gap-3 rounded-xl border p-3",
-                            checkpointNeedsRetry &&
-                              "border-amber-500/50 bg-amber-50/70 dark:bg-amber-950/20",
-                            isCurrent &&
-                              !checkpointNeedsRetry &&
-                              "border-emerald-500/40 bg-emerald-500/10",
-                            isCompleted &&
-                              !checkpointNeedsRetry &&
-                              "border-emerald-500/30 bg-emerald-50/70 dark:bg-emerald-950/20",
-                            !lessonUnlocked &&
-                              "border-border/60 bg-background/50 opacity-75"
-                          )}
-                        >
-                          <div className="flex items-center gap-3 min-w-0">
-                            <div
-                              className={cn(
-                                "flex h-9 w-9 shrink-0 items-center justify-center rounded-lg",
-                                checkpointNeedsRetry &&
-                                  "bg-amber-600 text-white dark:bg-amber-500 dark:text-zinc-950",
-                                isCurrent &&
-                                  !checkpointNeedsRetry &&
-                                  "bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950",
-                                isCompleted &&
-                                  !checkpointNeedsRetry &&
-                                  "bg-emerald-500/20 text-emerald-700 dark:text-emerald-400",
-                                !lessonUnlocked &&
-                                  "bg-muted text-muted-foreground"
-                              )}
-                            >
-                              {isCompleted && !checkpointNeedsRetry ? (
-                                <CheckCircle2 className="h-4 w-4" />
-                              ) : (
-                                <LessonIcon className="h-4 w-4" />
-                              )}
+                        return (
+                          <div
+                            key={`${unit.id}-day-${group.unitDay}`}
+                            className="space-y-2"
+                          >
+                            <div className="flex flex-wrap items-center justify-between gap-2 px-1">
+                              <div className="flex flex-wrap items-center gap-2">
+                                <span
+                                  className={cn(
+                                    "inline-flex items-center rounded-md px-2 py-0.5 text-[11px] font-bold",
+                                    groupAllDone
+                                      ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
+                                      : "bg-muted text-foreground"
+                                  )}
+                                >
+                                  Dita {group.unitDay}
+                                </span>
+                                {group.sectionTitleSq && (
+                                  <span className="text-[11px] font-medium text-muted-foreground">
+                                    {group.sectionTitleSq}
+                                  </span>
+                                )}
+                              </div>
+                              <span className="text-[11px] font-semibold text-muted-foreground">
+                                {groupCompletedCount}/{group.lessons.length} mësime
+                              </span>
                             </div>
-                            <div className="min-w-0">
-                              <p className="text-sm font-semibold leading-snug">
-                                {lesson.titleSq}
-                              </p>
-                              <p className="text-xs text-muted-foreground mt-0.5">
-                                {typeLabel} • {lesson.estMinutes} min • +
-                                {lesson.xp} XP
-                                {completion &&
-                                  ` • ${Math.round(completion.bestScore * 100)}%`}
-                                {isCheckpoint &&
-                                  (!completion || checkpointNeedsRetry) &&
-                                  " • Kërkon ≥ 80%"}
-                              </p>
+
+                            <div className="space-y-2">
+                              {group.lessons.map((groupLesson) => {
+                                const lesson = lessonById.get(groupLesson.id);
+                                if (!lesson) return null;
+                                const lessonIdx =
+                                  lessonIndexById.get(lesson.id) ?? 0;
+                                const LessonIcon =
+                                  lessonIconByType[lesson.type] ?? CheckCircle2;
+                                const typeLabel =
+                                  lessonLabelByType[lesson.type] ?? lesson.type;
+
+                                const completion = completedMap[lesson.id];
+                                const isCompleted = Boolean(completion);
+                                const isCheckpoint =
+                                  lesson.type === "checkpoint";
+                                const checkpointNeedsRetry =
+                                  isCheckpoint &&
+                                  completion !== undefined &&
+                                  completion.bestScore <
+                                    (unit.unlockRule.minCheckpointScore ??
+                                      DEFAULT_UNIT_UNLOCK_SCORE);
+
+                                const prevLesson =
+                                  lessonIdx > 0 ? lessons[lessonIdx - 1] : null;
+                                const lessonUnlocked =
+                                  lessonIdx === 0 ||
+                                  Boolean(
+                                    prevLesson && completedMap[prevLesson.id]
+                                  );
+                                const isCurrent =
+                                  (lessonUnlocked && !isCompleted) ||
+                                  checkpointNeedsRetry;
+
+                                return (
+                                  <div
+                                    key={lesson.id}
+                                    className={cn(
+                                      "flex items-center justify-between gap-3 rounded-xl border p-3",
+                                      checkpointNeedsRetry &&
+                                        "border-amber-500/50 bg-amber-50/70 dark:bg-amber-950/20",
+                                      isCurrent &&
+                                        !checkpointNeedsRetry &&
+                                        "border-emerald-500/40 bg-emerald-500/10",
+                                      isCompleted &&
+                                        !checkpointNeedsRetry &&
+                                        "border-emerald-500/30 bg-emerald-50/70 dark:bg-emerald-950/20",
+                                      !lessonUnlocked &&
+                                        "border-border/60 bg-background/50 opacity-75"
+                                    )}
+                                  >
+                                    <div className="flex items-center gap-3 min-w-0">
+                                      <div
+                                        className={cn(
+                                          "flex h-9 w-9 shrink-0 items-center justify-center rounded-lg",
+                                          checkpointNeedsRetry &&
+                                            "bg-amber-600 text-white dark:bg-amber-500 dark:text-zinc-950",
+                                          isCurrent &&
+                                            !checkpointNeedsRetry &&
+                                            "bg-emerald-600 text-white dark:bg-emerald-500 dark:text-zinc-950",
+                                          isCompleted &&
+                                            !checkpointNeedsRetry &&
+                                            "bg-emerald-500/20 text-emerald-700 dark:text-emerald-400",
+                                          !lessonUnlocked &&
+                                            "bg-muted text-muted-foreground"
+                                        )}
+                                      >
+                                        {isCompleted && !checkpointNeedsRetry ? (
+                                          <CheckCircle2 className="h-4 w-4" />
+                                        ) : (
+                                          <LessonIcon className="h-4 w-4" />
+                                        )}
+                                      </div>
+                                      <div className="min-w-0">
+                                        <p className="text-sm font-semibold leading-snug">
+                                          {lesson.titleSq}
+                                        </p>
+                                        <p className="text-xs text-muted-foreground mt-0.5">
+                                          {typeLabel} • {lesson.estMinutes} min • +
+                                          {lesson.xp} XP
+                                          {completion &&
+                                            ` • ${Math.round(completion.bestScore * 100)}%`}
+                                          {isCheckpoint &&
+                                            (!completion ||
+                                              checkpointNeedsRetry) &&
+                                            " • Kërkon ≥ 80%"}
+                                        </p>
+                                      </div>
+                                    </div>
+
+                                    {lessonUnlocked ? (
+                                      <Link
+                                        href={`/lesson/${lesson.id}`}
+                                        className={cn(
+                                          buttonVariants({
+                                            size: "sm",
+                                            variant:
+                                              isCompleted &&
+                                              !checkpointNeedsRetry
+                                                ? "outline"
+                                                : "default",
+                                          }),
+                                          "shrink-0 font-semibold",
+                                          checkpointNeedsRetry &&
+                                            "bg-amber-600 text-white hover:bg-amber-500 dark:bg-amber-500 dark:text-zinc-950",
+                                          isCurrent &&
+                                            !checkpointNeedsRetry &&
+                                            "bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400"
+                                        )}
+                                      >
+                                        {checkpointNeedsRetry ? (
+                                          <>
+                                            <RotateCcw className="mr-1 h-3.5 w-3.5" />
+                                            Riprovo
+                                          </>
+                                        ) : isCompleted ? (
+                                          <>
+                                            <RotateCcw className="mr-1 h-3.5 w-3.5" />
+                                            Përsërit
+                                          </>
+                                        ) : (
+                                          <>
+                                            <Play className="mr-1 h-3.5 w-3.5 fill-current" />
+                                            Fillo
+                                          </>
+                                        )}
+                                      </Link>
+                                    ) : (
+                                      <span className="inline-flex items-center gap-1 rounded-lg border border-border/60 px-2.5 py-1.5 text-xs font-medium text-muted-foreground shrink-0">
+                                        <Lock className="h-3 w-3" />
+                                        Mbyllur
+                                      </span>
+                                    )}
+                                  </div>
+                                );
+                              })}
                             </div>
                           </div>
-
-                          {lessonUnlocked ? (
-                            <Link
-                              href={`/lesson/${lesson.id}`}
-                              className={cn(
-                                buttonVariants({
-                                  size: "sm",
-                                  variant:
-                                    isCompleted && !checkpointNeedsRetry
-                                      ? "outline"
-                                      : "default",
-                                }),
-                                "shrink-0 font-semibold",
-                                checkpointNeedsRetry &&
-                                  "bg-amber-600 text-white hover:bg-amber-500 dark:bg-amber-500 dark:text-zinc-950",
-                                isCurrent &&
-                                  !checkpointNeedsRetry &&
-                                  "bg-emerald-600 text-white hover:bg-emerald-500 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400"
-                              )}
-                            >
-                              {checkpointNeedsRetry ? (
-                                <>
-                                  <RotateCcw className="mr-1 h-3.5 w-3.5" />
-                                  Riprovo
-                                </>
-                              ) : isCompleted ? (
-                                <>
-                                  <RotateCcw className="mr-1 h-3.5 w-3.5" />
-                                  Përsërit
-                                </>
-                              ) : (
-                                <>
-                                  <Play className="mr-1 h-3.5 w-3.5 fill-current" />
-                                  Fillo
-                                </>
-                              )}
-                            </Link>
-                          ) : (
-                            <span className="inline-flex items-center gap-1 rounded-lg border border-border/60 px-2.5 py-1.5 text-xs font-medium text-muted-foreground shrink-0">
-                              <Lock className="h-3 w-3" />
-                              Mbyllur
-                            </span>
-                          )}
-                        </div>
-                      );
-                    })}
+                        );
+                      });
+                    })()}
 
                     {isUnlocked &&
                       ((unit.dialogueIds?.length ?? 0) > 0 ||

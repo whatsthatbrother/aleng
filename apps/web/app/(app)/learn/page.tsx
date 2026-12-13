@@ -1,4 +1,9 @@
 import { getCourse, getUnitsForLevel, type CefrLevel } from "@aleng/content";
+import {
+  DEFAULT_DAILY_MINUTES,
+  normalizeDailyMinutes,
+  type DailyMinutes,
+} from "@aleng/core";
 import { getServerAuthClaims } from "@/lib/supabase/server";
 import { UnitPathMap } from "@/features/path/unit-path-map";
 
@@ -20,16 +25,24 @@ export default async function LearnPage({
   const serverPassedExams: Record<string, boolean> = {};
   let serverTodayXp = 0;
   let serverDailyGoalXp = 20;
+  let serverDailyMinutes: DailyMinutes = DEFAULT_DAILY_MINUTES;
+  let serverDueSrsCount = 0;
+  let serverUnresolvedMistakesCount = 0;
+  const serverCompletedDaysByLevel: Record<string, number> = {};
   let profileLevel: string | undefined;
 
   const { supabase, userId } = await getServerAuthClaims();
   if (supabase && userId) {
       isAuthenticated = true;
+      const nowIso = new Date().toISOString();
       const [
         { data: progressRows },
         { data: profile },
         { data: todayXpRows },
         { data: passedExamRows },
+        { count: dueSrsCount },
+        { count: unresolvedMistakesCount },
+        { data: dailyProgressRows },
       ] = await Promise.all([
         supabase
           .from("user_lesson_progress")
@@ -38,7 +51,7 @@ export default async function LearnPage({
           .eq("status", "completed"),
         supabase
           .from("profiles")
-          .select("daily_goal_xp, current_level")
+          .select("daily_goal_xp, daily_minutes, current_level")
           .eq("user_id", userId)
           .maybeSingle(),
         supabase
@@ -52,6 +65,20 @@ export default async function LearnPage({
           .eq("user_id", userId)
           .eq("passed", true)
           .like("test_id", "exam-final-%"),
+        supabase
+          .from("srs_cards")
+          .select("id", { count: "exact", head: true })
+          .eq("user_id", userId)
+          .lte("due", nowIso),
+        supabase
+          .from("mistakes")
+          .select("id", { count: "exact", head: true })
+          .eq("user_id", userId)
+          .eq("resolved", false),
+        supabase
+          .from("user_daily_progress")
+          .select("level_code, day_number")
+          .eq("user_id", userId),
       ]);
 
       for (const row of progressRows ?? []) {
@@ -63,12 +90,24 @@ export default async function LearnPage({
         const suffix = row.test_id.replace("exam-final-", "").toUpperCase();
         serverPassedExams[suffix] = true;
       }
+      for (const row of dailyProgressRows ?? []) {
+        const code = String(row.level_code ?? "");
+        if (code) {
+          serverCompletedDaysByLevel[code] =
+            (serverCompletedDaysByLevel[code] ?? 0) + 1;
+        }
+      }
       if (profile?.daily_goal_xp) {
         serverDailyGoalXp = profile.daily_goal_xp;
+      }
+      if (profile?.daily_minutes !== undefined) {
+        serverDailyMinutes = normalizeDailyMinutes(profile.daily_minutes);
       }
       if (profile?.current_level) {
         profileLevel = profile.current_level;
       }
+      serverDueSrsCount = dueSrsCount ?? 0;
+      serverUnresolvedMistakesCount = unresolvedMistakesCount ?? 0;
       serverTodayXp = (todayXpRows ?? []).reduce(
         (sum, r) => sum + (r.amount ?? 0),
         0
@@ -101,6 +140,10 @@ export default async function LearnPage({
         serverCompletedLessons={serverCompletedLessons}
         serverTodayXp={serverTodayXp}
         serverDailyGoalXp={serverDailyGoalXp}
+        serverDailyMinutes={serverDailyMinutes}
+        serverDueSrsCount={serverDueSrsCount}
+        serverUnresolvedMistakesCount={serverUnresolvedMistakesCount}
+        serverCompletedDaysByLevel={serverCompletedDaysByLevel}
         serverPassedExams={serverPassedExams}
       />
     </div>
