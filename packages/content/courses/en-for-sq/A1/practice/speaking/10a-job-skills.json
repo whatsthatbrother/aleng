@@ -1,0 +1,72 @@
+{
+  "id": "a1-speak-u10-job-skills",
+  "cefr": "A1",
+  "titleSq": "Intervistë e shkurtër për aftësitë në punë",
+  "settingSq": "Bisedon me një menaxhere për profesionin tënd dhe çfarë di të bësh me 'can / can't'.",
+  "aiPersonaName": "Rachel",
+  "aiPersonaRoleSq": "Menaxhere burimesh njerëzore",
+  "xp": 25,
+  "goalsSq": [
+    "Trego profesionin ose fushën tënde",
+    "Përmend dy aftësi me 'I can...' dhe një kufizim me 'I can't...'",
+    "Përdor fjalor zyre (coworker, scanner, English, computer)"
+  ],
+  "targetPhrases": [
+    "I am a designer and I can use English well.",
+    "I can work with coworkers in a team, but I can't code yet.",
+    "Thank you for this opportunity!"
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u10-job-skills-t1",
+      "aiTextEn": "Welcome! Tell me a little about your current job or studies.",
+      "aiTranslationSq": "Mirë se erdhe! Më trego pak për punën tënde aktuale ose studimet.",
+      "goalSq": "Trego profesionin ose studimet me 'I am a...'",
+      "hintEn": "I am a student and I work in a small office.",
+      "acceptedKeywords": [
+        "am",
+        "work",
+        "student",
+        "office",
+        "job",
+        "teacher",
+        "nurse",
+        "designer",
+        "developer"
+      ],
+      "sampleReplyEn": "Hello Rachel! I am a junior designer and I work in a small office."
+    },
+    {
+      "id": "a1-speak-u10-job-skills-t2",
+      "aiTextEn": "Great! What skills can you use well at work, and is there anything you can't do yet?",
+      "aiTranslationSq": "Shkëlqyeshëm! Cilat aftësi di t'i përdorësh mirë në punë dhe a ka diçka që s'di ta bësh ende?",
+      "goalSq": "Përdor 'I can...' dhe 'I can't...'",
+      "hintEn": "I can speak English and organize files, but I can't drive.",
+      "acceptedKeywords": [
+        "can",
+        "can't",
+        "cannot",
+        "english",
+        "files",
+        "team",
+        "computer"
+      ],
+      "sampleReplyEn": "I can speak English and help coworkers, but I can't build websites yet."
+    },
+    {
+      "id": "a1-speak-u10-job-skills-t3",
+      "aiTextEn": "You sound very motivated! We will call you on Friday.",
+      "aiTranslationSq": "Tingëllon shumë i motivuar! Do të të telefonojmë të premten.",
+      "goalSq": "Falëndero dhe mbyll me mirësjellje",
+      "hintEn": "Thank you very much! Have a nice day.",
+      "acceptedKeywords": [
+        "thank",
+        "thanks",
+        "friday",
+        "nice",
+        "day"
+      ],
+      "sampleReplyEn": "Thank you very much, Rachel! I look forward to Friday."
+    }
+  ]
+}

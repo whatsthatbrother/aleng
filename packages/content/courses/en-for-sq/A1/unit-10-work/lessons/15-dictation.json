@@ -1,0 +1,307 @@
+{
+  "id": "a1-u10-l15-dictation",
+  "unitId": "a1-u10-work",
+  "order": 18,
+  "day": 5,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktim: Dëgjo dhe shkruaj saktë për punën dhe zyrën",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Strategjia e diktimit për Njësinë 10",
+      "en": "Listen -> Catch 'was / were' & 'can / can't' -> Check silent letters (know, write, Wednesday, honest, receipt)",
+      "noteSq": "Në diktimin e kësaj njësie, kushto vëmendje shkronjave të heshtura ('Wednesday', 'receipt', 'honest', 'know', 'write') dhe fjalëve të përbëra të zyrës ('briefcase', 'breakroom', 'paperclip', 'paycheck')."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali tipike për diktim",
+      "items": [
+        {
+          "en": "Our honest accountant checks every receipt on Wednesday.",
+          "sq": "Kontabilisti ynë i ndershëm kontrollon çdo faturë të mërkurën.",
+          "tokens": [
+            "Our",
+            "honest",
+            "accountant",
+            "checks",
+            "every",
+            "receipt",
+            "on",
+            "Wednesday"
+          ]
+        },
+        {
+          "en": "I left my leather briefcase beside the tall filing cabinet.",
+          "sq": "E lashë çantën time prej lëkure pranë dollapit të lartë të dosjeve.",
+          "tokens": [
+            "I",
+            "left",
+            "my",
+            "leather",
+            "briefcase",
+            "beside",
+            "the",
+            "tall",
+            "filing",
+            "cabinet"
+          ]
+        },
+        {
+          "en": "Were your coworkers in the breakroom an hour ago?",
+          "sq": "A ishin kolegët e tu në dhomën e pushimit para një ore?",
+          "tokens": [
+            "Were",
+            "your",
+            "coworkers",
+            "in",
+            "the",
+            "breakroom",
+            "an",
+            "hour",
+            "ago"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes drejtshkrimin e fjalëve të zyrës",
+      "wrong": "On Wensday I put the reseet in my brifcase for an our.",
+      "right": "On Wednesday I put the receipt in my briefcase for an hour.",
+      "whySq": "Fjalët 'Wednesday', 'receipt', 'briefcase' dhe 'hour' shkruhen ndryshe nga mënyra si dëgjohen — kontrolloji gjithmonë me sy!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin dhe zgjidh shkrimin plotësisht të saktë:",
+      "audioTextEn": "I know how to write clear emails on Wednesday.",
+      "options": [
+        "I now how to right clear emails on Wensday.",
+        "I know how to write clear emails on Wednesday.",
+        "I kno how to rite clear emails on Wednsday.",
+        "I know how to wrigt clear emails on Wenesday."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Shkrimi i saktë ka 'k' te 'know', 'w' te 'write' dhe 'd' te 'Wednesday'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin dhe zgjidh versionin pa asnjë gabim drejtshkrimi:",
+      "audioTextEn": "Please keep the receipt for an honest accountant.",
+      "options": [
+        "Please keep the receipt for an honest accountant.",
+        "Please keep the reseet for an onest accountant.",
+        "Please keep the recipt for a honest acountant.",
+        "Please keep the recipe for an honist accountant."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Receipt' shkruhet me 'ei' dhe 'p' të heshtur; 'honest' ka 'h' të heshtur dhe merr 'an'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l15-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë për pajisjet e zyrës dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Remove every paperclip before using the office scanner.",
+      "options": [
+        "Remove every paperklip before using the ofice scaner.",
+        "Remove evry paperclip before useing the office scaner.",
+        "Remove every paperclip before using the office scanner.",
+        "Remov every peiperclip before using the office scanner."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Paperclip' shkruhet si një fjalë e vetme dhe 'scanner' ka 'nn' të dyfishtë.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l15-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin me 'was / were' dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Her cubicle was bright and her coworkers were kind.",
+      "options": [
+        "Her kyubicle was brite and her coworkers were kind.",
+        "Her cubical was bright and her coworkers where kind.",
+        "Her cubicle was bright and her coworkes were kind.",
+        "Her cubicle was bright and her coworkers were kind."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Kujdes shkrimin e 'cubicle', 'bright' (me 'gh') dhe 'were' (jo 'where').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l15-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë për kartën e punës dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Clip your shiny work badge onto the blue lanyard.",
+      "options": [
+        "Clip your shiny work badge onto the blue lanyard.",
+        "Clip your shini work bage onto the blue laniard.",
+        "Clip your shiny work badg onto the blu lanyard.",
+        "Clip your shiney work badge onto the blue lenyard."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Badge' shkruhet me 'dg' dhe 'lanyard' me 'y'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l15-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin për takimin dhe zgjidh versionin e saktë:",
+      "audioTextEn": "The client meeting was an hour long yesterday.",
+      "options": [
+        "The klajent meeting was a our long yesterday.",
+        "The client meeting was an hour long yesterday.",
+        "The client meting was an hower long yestarday.",
+        "The client meeting was a hour long yesterdey."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Client' (ie) dhe 'an hour' (h e heshtur).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l15-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me shkrim të saktë (\"e mërkurë\"):",
+      "sentenceWithBlank": "Our weekly team briefing is on ___ morning.",
+      "accepted": [
+        "Wednesday"
+      ],
+      "options": [
+        "Wednesday",
+        "Wensday",
+        "Wednsday",
+        "Wenesday"
+      ],
+      "explanationSq": "'Wednesday' shkruhet gjithmonë me 'd' të heshtur pas 'e'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l15-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e përbërë të zyrës (\"çantë pune\"):",
+      "sentenceWithBlank": "He put the signed contracts inside his brown ___.",
+      "accepted": [
+        "briefcase"
+      ],
+      "options": [
+        "briefcase",
+        "brifcase",
+        "breafcase",
+        "briefkase"
+      ],
+      "explanationSq": "'Briefcase' = brief + case (me 'ie').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l15-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e diktimit: \"Paga jonë mujore vjen të premten.\"",
+      "tokens": [
+        "Our",
+        "monthly",
+        "paycheck",
+        "arrives",
+        "on",
+        "Friday",
+        "in",
+        "arrive",
+        "were"
+      ],
+      "acceptedEn": [
+        "Our monthly paycheck arrives on Friday.",
+        "Our monthly paycheck arrives on Friday"
+      ],
+      "explanationSq": "Me ditët e javës përdoret 'on': \"Our monthly paycheck arrives on Friday.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l15-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e diktimit: \"Të lutem dëgjo udhëzimet me kujdes.\"",
+      "tokens": [
+        "carefully",
+        "to",
+        "listen",
+        "instructions",
+        "Please",
+        "the"
+      ],
+      "acceptedEn": [
+        "Please listen to the instructions carefully.",
+        "Please listen to the instructions carefully"
+      ],
+      "explanationSq": "Rendi i saktë: \"Please listen to the instructions carefully.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l15-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht (diktim përkthimi): \"A ishin kolegët në dhomën e pushimit?\"",
+      "acceptedEn": [
+        "Were the coworkers in the breakroom?",
+        "Were the coworkers in the breakroom",
+        "Were the colleagues in the breakroom?",
+        "Were the colleagues in the breakroom"
+      ],
+      "hintSq": "Përdor 'Were the coworkers in the breakroom?'",
+      "explanationSq": "Pyetja e saktë është: \"Were the coworkers in the breakroom?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l15-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilën fjalë me shkrimin e saj të saktë dhe kuptimin:",
+      "pairs": [
+        {
+          "id": "a1-u10-l15-ex12-p1",
+          "en": "receipt",
+          "sq": "faturë / kupon (me 'p')"
+        },
+        {
+          "id": "a1-u10-l15-ex12-p2",
+          "en": "lanyard",
+          "sq": "shirit qafe për kartë"
+        },
+        {
+          "id": "a1-u10-l15-ex12-p3",
+          "en": "stapler",
+          "sq": "kapëse letre (aparat)"
+        },
+        {
+          "id": "a1-u10-l15-ex12-p4",
+          "en": "honest",
+          "sq": "i ndershëm (me 'h')"
+        }
+      ],
+      "explanationSq": "Shkëlqyeshëm! Tani i shkruan pa gabime fjalët më sfiduese të Njësisë 10.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    }
+  ]
+}

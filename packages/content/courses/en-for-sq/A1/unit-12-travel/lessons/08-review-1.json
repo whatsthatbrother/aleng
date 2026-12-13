@@ -1,0 +1,199 @@
+{
+  "id": "a1-u12-l08-review-1",
+  "unitId": "a1-u12-travel",
+  "order": 10,
+  "day": 3,
+  "section": 2,
+  "type": "review",
+  "titleSq": "Përsëritje 1: Aeroporti, hoteli dhe say vs tell",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përmbledhje e Seksioneve 1–2",
+      "en": "at the airport / hotel • luggage & information (is, pa -s) • tell + person vs say + fjalë",
+      "noteSq": "Përforco fjalorin e aeroportit e hotelit, shprehjet e check-in-it, theksin e fjalëve dhe rregullat për 'luggage/information' dhe 'say/tell'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali kyçe për përsëritje",
+      "items": [
+        {
+          "en": "Could you tell me which gate my flight leaves from?",
+          "sq": "A mund të më tregoni nga cila portë niset fluturimi im?",
+          "tokens": ["Could", "you", "tell", "me", "which", "gate", "my", "flight", "leaves", "from"]
+        },
+        {
+          "en": "My hand luggage is light, so I do not need to check a bag.",
+          "sq": "Bagazhi im i dorës është i lehtë, ndaj nuk kam nevojë të dorëzoj valixhe.",
+          "tokens": ["My", "hand", "luggage", "is", "light"]
+        },
+        {
+          "en": "The receptionist said that breakfast starts at seven.",
+          "sq": "Recepsionistja tha se mëngjesi fillon në orën shtatë.",
+          "tokens": ["The", "receptionist", "said", "that", "breakfast", "starts", "at", "seven"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l08-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Je te recepsioni i hotelit dhe do të marrësh kodin e Wi-Fi. Cila fjali është e saktë?",
+      "options": [
+        "Could you say me the Wi-Fi password?",
+        "Could you tell me the Wi-Fi password?",
+        "Could you tell to me the Wi-Fi password?",
+        "Could you say us the Wi-Fi password?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Kur përmend personin ('me'), përdoret 'tell me', kurrë 'say me' ose 'tell to me'.",
+      "errorTags": ["ALB_SAY_TELL"]
+    },
+    {
+      "id": "a1-u12-l08-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e saktë ('is' ose 'are') për bagazhin e dorës:",
+      "sentenceWithBlank": "All of our hand luggage ___ under eight kilos.",
+      "accepted": ["is"],
+      "options": ["is", "are"],
+      "explanationSq": "'Luggage' është gjithmonë i panumërueshëm dhe merr foljen në njëjës 'is'.",
+      "errorTags": ["ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l08-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë \"round-trip ticket\" kur blen biletë avioni?",
+      "options": [
+        "Biletë vetëm vajtje pa kthim",
+        "Biletë për autobusin e aeroportit",
+        "Biletë vajtje-ardhje me kthim",
+        "Biletë me vonesë të gjatë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Round-trip' = vajtje-ardhje, ndërsa 'one-way' = vetëm vajtje.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l08-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo njoftimin në aeroport dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "There is a twenty-minute delay on the morning flight to Rome.",
+      "options": [
+        "Ka një vonesë njëzetminutëshe në fluturimin e mëngjesit për në Romë.",
+        "Fluturimi i mëngjesit për në Romë është anuluar për shkak të shiut.",
+        "Treni i mëngjesit për në Romë niset nga peroni njëzet.",
+        "Pasagjerët për në Romë duhet të kthehen te porta pas një ore."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'A twenty-minute delay' = një vonesë njëzetminutëshe.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l08-ex05",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"A mund të më tregoni ku është peroni dy?\"",
+      "tokens": ["Could", "you", "tell", "me", "where", "platform", "two", "is", "say", "are", "to"],
+      "acceptedEn": [
+        "Could you tell me where platform two is?",
+        "Could you tell me where platform two is"
+      ],
+      "explanationSq": "Përdorim 'tell me' dhe rendin e pyetjes indirekte 'where platform two is'.",
+      "errorTags": ["ALB_SAY_TELL", "ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l08-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur të hotelit për hapjen e derës së dhomës:",
+      "sentenceWithBlank": "Please tap your ___ on the hotel door to enter.",
+      "accepted": ["keycard"],
+      "options": ["keycard", "runway", "ferry", "timetable"],
+      "explanationSq": "'Keycard' = kartë çelësi elektronike për dhomën e hotelit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l08-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë 'say' dhe 'information'?",
+      "options": [
+        "The agent said me two useful informations at the desk.",
+        "The agent told that the informations are ready on the screen.",
+        "The agent said the flight information is on the screen.",
+        "The agent say to the informations on the screen."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Said' përdoret pa person direkt, dhe 'information' është njëjës ('is'), pa '-s'.",
+      "errorTags": ["ALB_SAY_TELL", "ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l08-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Treni niset nga peroni dy.\"",
+      "acceptedEn": [
+        "The train leaves from platform two.",
+        "The train leaves from platform two",
+        "The train departs from platform two.",
+        "The train departs from platform two"
+      ],
+      "hintSq": "Përdor 'leaves from' ose 'departs from' + 'platform two'.",
+      "explanationSq": "Në anglisht thuhet: \"The train leaves from platform two.\"",
+      "errorTags": ["ALB_PREPOSITION"]
+    },
+    {
+      "id": "a1-u12-l08-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"A është ky një fluturim direkt?\"",
+      "tokens": ["flight", "this", "a", "Is", "direct"],
+      "acceptedEn": [
+        "Is this a direct flight?",
+        "Is this a direct flight"
+      ],
+      "explanationSq": "Pyetja me 'to be' fillon me 'Is': \"Is this a direct flight?\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l08-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e udhëtarit dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Hurry or we will miss the airport bus!",
+      "options": [
+        "Hurry or we will cancel the airport bus!",
+        "Hurry or we will board the airport train!",
+        "Hurry or we will reserve the hotel room!",
+        "Hurry or we will miss the airport bus!"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Miss the bus' = humbas autobusin.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l08-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë ka theksin në rrokjen e dytë kur e shqipton në anglisht?",
+      "options": [
+        "hoTEL",
+        "AIRport",
+        "PASSport",
+        "LUGgage"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'hoTEL' e ka theksin në rrokjen e dytë (/hoʊˈtɛl/), ndryshe nga tri fjalët e tjera.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l08-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët kyçe të aeroportit dhe udhëtimit me kuptimin e saktë:",
+      "pairs": [
+        { "id": "p1", "en": "boarding pass", "sq": "kartë imbarkimi" },
+        { "id": "p2", "en": "one-way", "sq": "vetëm vajtje" },
+        { "id": "p3", "en": "abroad", "sq": "jashtë shtetit" },
+        { "id": "p4", "en": "souvenir", "sq": "suvenir / kujtim" }
+      ],
+      "explanationSq": "Fjalor thelbësor i njësisë 12 për udhëtime brenda dhe jashtë shtetit.",
+      "errorTags": []
+    }
+  ]
+}

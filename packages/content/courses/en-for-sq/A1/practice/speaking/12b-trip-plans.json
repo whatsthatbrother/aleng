@@ -1,0 +1,72 @@
+{
+  "id": "a1-speak-u12-trip-plans",
+  "cefr": "A1",
+  "titleSq": "Planet e udhëtimit me 'be going to'",
+  "settingSq": "I tregon agjentes së udhëtimeve planet e tua për pushimet e ardhshme me 'going to'.",
+  "aiPersonaName": "Laura",
+  "aiPersonaRoleSq": "Agjente udhëtimesh",
+  "xp": 25,
+  "goalsSq": [
+    "Trego destinacionin me 'I am going to visit / fly to...'",
+    "Thuaj çfarë do të paketosh ose ku do të qëndrosh",
+    "Përdor fjalor udhëtimi (luggage, campsite, hotel, aisle seat, postcard)"
+  ],
+  "targetPhrases": [
+    "Next month I am going to visit Rome.",
+    "We are going to stay at a small hotel near the center.",
+    "I am going to book an aisle seat and pack light luggage."
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u12-trip-plans-t1",
+      "aiTextEn": "Hello! Where are you going to travel for your next holiday?",
+      "aiTranslationSq": "Përshëndetje! Ku do të udhëtosh për pushimet e tua të radhës?",
+      "goalSq": "Përgjigju me 'I am going to...'",
+      "hintEn": "I am going to fly to Rome for four days.",
+      "acceptedKeywords": [
+        "going",
+        "visit",
+        "fly",
+        "travel",
+        "italy",
+        "rome",
+        "coast",
+        "beach",
+        "mountains"
+      ],
+      "sampleReplyEn": "Hello Laura! Next month I am going to fly to Rome with my brother."
+    },
+    {
+      "id": "a1-speak-u12-trip-plans-t2",
+      "aiTextEn": "Wonderful! Are you going to stay at a hotel or a campsite, and do you prefer a window or aisle seat?",
+      "aiTranslationSq": "Mrekullueshëm! A do të qëndrosh në hotel apo në kamping dhe a preferon vend te dritarja apo në korridor?",
+      "goalSq": "Trego vendin e qëndrimit dhe vendin në avion",
+      "hintEn": "We are going to stay at a hotel, and I prefer an aisle seat.",
+      "acceptedKeywords": [
+        "hotel",
+        "campsite",
+        "aisle",
+        "window",
+        "seat",
+        "stay"
+      ],
+      "sampleReplyEn": "We are going to stay at a small hotel, and I am going to book an aisle seat."
+    },
+    {
+      "id": "a1-speak-u12-trip-plans-t3",
+      "aiTextEn": "All set! Remember to bring light luggage and have a fantastic trip!",
+      "aiTranslationSq": "Gjithçka gati! Mos harro të marrësh bagazhe të lehta dhe udhëtim fantastik!",
+      "goalSq": "Falëndero dhe thuaj se do t'i dërgosh kartolinë",
+      "hintEn": "Thank you very much! I am going to send a postcard.",
+      "acceptedKeywords": [
+        "thank",
+        "thanks",
+        "postcard",
+        "luggage",
+        "trip",
+        "bye"
+      ],
+      "sampleReplyEn": "Thank you very much, Laura! I am going to pack light luggage and send a postcard."
+    }
+  ]
+}

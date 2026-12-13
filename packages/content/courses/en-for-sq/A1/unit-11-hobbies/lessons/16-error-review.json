@@ -1,0 +1,284 @@
+{
+  "id": "a1-u11-l16-error-review",
+  "unitId": "a1-u11-hobbies",
+  "order": 20,
+  "day": 7,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Rishikim gabimesh: didn't go, Did you see, like + -ing dhe -ed",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "4 kurthet kryesore të Njësisë 11 për shqipfolësit",
+      "en": "didn't + V1 • Did + S + V1? • like/love/enjoy + -ing • -ed = /t/, /d/, /ɪd/",
+      "noteSq": "Ky mësim fokuson gabimet tipike nga transferimi i shqipes në anglisht: 'didn't went', 'Did you saw?', 'enjoy to play', 'I drink always', dhe leximi i '-ed' me rrokje shtesë aty ku nuk duhet."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Tabela e korrigjimeve të shpejta",
+      "headers": [
+        "Gabim tipik",
+        "Forma e saktë",
+        "Pse?"
+      ],
+      "rows": [
+        [
+          "I didn't went fishing.",
+          "I didn't go fishing.",
+          "Pas 'didn't' folja kthehet në bazë (V1)."
+        ],
+        [
+          "Did you saw the swans?",
+          "Did you see the swans?",
+          "'Did' mban kohën e shkuar; folja mbetet bazë."
+        ],
+        [
+          "She enjoys to bake.",
+          "She enjoys baking.",
+          "Pas 'enjoy / love / like' përdorim '-ing'."
+        ],
+        [
+          "worked -> work-ed (2 rrokje)",
+          "worked -> /wɜːrkt/ (1 rrokje)",
+          "/ɪd/ thuhet VETËM pas 't' ose 'd' (visited, wanted)."
+        ]
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes edhe dyshen 'never + don't' dhe 'gym'",
+      "wrong": "I never don't go to the gym (duke menduar gjimnazin).",
+      "right": "I never go to the gym (palestër).",
+      "whySq": "'Never' është vetë mohim (pa 'don't'), dhe 'gym' do të thotë palestër — shkolla e mesme është 'high school'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u11-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Korrigjo gabimin në fjalinë: \"I didn't went to the book club yesterday.\"",
+      "options": [
+        "I didn't going to the book club yesterday.",
+        "I didn't go to the book club yesterday.",
+        "I don't went to the book club yesterday.",
+        "I didn't goes to the book club yesterday."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'didn't' përdoret gjithmonë forma bazë e foljes ('go'), kurrë 'went'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u11-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Korrigjo pyetjen e gabuar: \"Did you saw the white swans by the river?\"",
+      "options": [
+        "Did you seen the white swans by the river?",
+        "Do you saw the white swans by the river?",
+        "Did you see the white swans by the river?",
+        "Saw you the white swans by the river?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Me 'Did' në pyetje, folja 'see' mbetet në formën bazë: 'Did you see...?'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u11-l16-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e shmang gabimin me foljen 'enjoy'?",
+      "options": [
+        "Andi enjoys to bake cakes on Saturdays.",
+        "Andi enjoys bake cakes on Saturdays.",
+        "Andi enjoy baking cakes on Saturdays.",
+        "Andi enjoys baking cakes on Saturdays."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Pas 'enjoy' përdoret gjithmonë forma '-ing' ('baking'), kurrë 'to + folje'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila nga këto folje NUK duhet lexuar me dy rrokje (/ɪd/)?",
+      "options": [
+        "baked (/beɪkt/)",
+        "visited (/ˈvɪzɪtɪd/)",
+        "wanted (/ˈwɑːntɪd/)",
+        "painted (/ˈpeɪntɪd/)"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Baked' mbaron me /k/ (jo /t/ ose /d/), ndaj lexohet me një rrokje /beɪkt/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l16-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo fjalinë duke vendosur formën e saktë pas 'didn't' ('ate' -> ?):",
+      "sentenceWithBlank": "We were not hungry, so we didn't ___ any pizza.",
+      "accepted": [
+        "eat"
+      ],
+      "options": [
+        "eat",
+        "ate",
+        "eating",
+        "eats"
+      ],
+      "explanationSq": "Pas 'didn't' përdoret forma bazë 'eat', jo 'ate'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u11-l16-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo fjalinë duke vendosur formën e saktë pas 'Did' ('bought' -> ?):",
+      "sentenceWithBlank": "Did Bora ___ a new watercolor set last week?",
+      "accepted": [
+        "buy"
+      ],
+      "options": [
+        "buy",
+        "bought",
+        "buyed",
+        "buying"
+      ],
+      "explanationSq": "Në pyetje me 'Did', folja kthehet në formën bazë 'buy'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u11-l16-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka rendin e saktë të ndajfoljes 'always'?",
+      "options": [
+        "She plays always the violin on Sunday.",
+        "She always plays the violin on Sunday.",
+        "Always she plays the violin on Sunday.",
+        "She plays the violin always on Sunday."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Always' vendoset para foljes kryesore 'plays': 'She always plays...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l16-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e saktë dhe dallo versionin pa gabime gramatikore:",
+      "audioTextEn": "I didn't feel tired, and I never miss our weekend walk.",
+      "options": [
+        "I didn't felt tired, and I never don't miss our weekend walk.",
+        "I don't feel tired, and I miss never our weekend walk.",
+        "I didn't feel tired, and I never miss our weekend walk.",
+        "I didn't feel tired, and I never doesn't miss our weekend walk."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Të dy rregullat zbatohen saktë: 'didn't feel' dhe 'never miss' (pa mohim të dyfishtë).",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l16-ex09",
+      "kind": "word_bank",
+      "promptSq": "Korrigjo dhe ndërto saktë: \"A shkove për bowling mbrëmë?\"",
+      "tokens": [
+        "Did",
+        "you",
+        "go",
+        "bowling",
+        "last",
+        "night",
+        "went",
+        "do",
+        "to"
+      ],
+      "acceptedEn": [
+        "Did you go bowling last night?",
+        "Did you go bowling last night"
+      ],
+      "explanationSq": "'Did you go bowling...?' (jo 'Did you went' dhe jo 'to bowling').",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u11-l16-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët pa gabime: \"Ne nuk pimë kafe vonë natën.\"",
+      "tokens": [
+        "coffee",
+        "We",
+        "night",
+        "didn't",
+        "at",
+        "drink",
+        "late"
+      ],
+      "acceptedEn": [
+        "We didn't drink coffee late at night.",
+        "We didn't drink coffee late at night"
+      ],
+      "explanationSq": "Pas 'didn't' vjen forma bazë 'drink': \"We didn't drink coffee late at night.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l16-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke shmangur gabimin e shpeshtë: \"Nuk e pashë shokun tim në palestër dje.\"",
+      "acceptedEn": [
+        "I didn't see my friend at the gym yesterday.",
+        "I did not see my friend at the gym yesterday.",
+        "I didn't see my friend in the gym yesterday.",
+        "I didn't see my friend at the gym yesterday"
+      ],
+      "hintSq": "Përdor 'didn't see' dhe 'gym'.",
+      "explanationSq": "'Didn't see' (jo 'didn't saw') dhe 'at the gym' (palestër).",
+      "errorTags": [
+        "ALB_FALSE_FRIEND",
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u11-l16-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalinë e gabuar me korrigjimin e saj të saktë:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "I didn't went home.",
+          "sq": "I didn't go home."
+        },
+        {
+          "id": "p2",
+          "en": "Did you saw him?",
+          "sq": "Did you see him?"
+        },
+        {
+          "id": "p3",
+          "en": "She loves to painting.",
+          "sq": "She loves painting."
+        },
+        {
+          "id": "p4",
+          "en": "He never doesn't run.",
+          "sq": "He never runs."
+        }
+      ],
+      "explanationSq": "Duke dalluar këto katër gabime, shmang 80% të pasaktësive të A1 në këtë temë!",
+      "errorTags": []
+    }
+  ]
+}

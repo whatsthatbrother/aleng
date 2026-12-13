@@ -1,0 +1,185 @@
+{
+  "id": "a1-u12-l16-error-review",
+  "unitId": "a1-u12-travel",
+  "order": 20,
+  "day": 6,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Rishikim gabimesh: Uncountable, say/tell dhe 'be going to'",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "3 kurthet kryesore për shqipfolësit në Njësinë 12",
+      "en": "1) luggage/information/advice + is (pa -s) • 2) tell + person vs say • 3) am/is/are + going to + verb",
+      "noteSq": "Ky mësim pastron gabimet më të shpeshta që vijnë nga përkthimi fjalë për fjalë nga shqipja në anglisht."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Tabela e korrigjimit të gabimeve",
+      "headers": ["Gabimi tipik", "Forma e saktë", "Pse?"],
+      "rows": [
+        ["My luggages are heavy.", "My luggage is heavy.", "'Luggage' nuk ka shumës dhe merr 'is'."],
+        ["I need two informations.", "I need some information.", "'Information' dhe 'advice' nuk marrin '-s'."],
+        ["Please say me the gate.", "Please tell me the gate.", "'Tell' merr direkt personin ('me/him/us')."],
+        ["I going to fly tomorrow.", "I am going to fly tomorrow.", "Mos harro kurrë 'am/is/are' para 'going to'."],
+        ["We are going visit Rome.", "We are going to visit Rome.", "Mos harro 'to' para foljes bazë."]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej fjalinë e SAKTË (pa gabimin me emrat e panumërueshëm):",
+      "options": [
+        "The hotel gave us very good advices.",
+        "The hotel gave us two useful advices.",
+        "The hotel gave us some good advice.",
+        "The hotel gave us a good advices."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Advice' (këshillë) është i panumërueshëm si 'luggage' e 'information' — përdorim 'some advice', kurrë 'advices'.",
+      "errorTags": ["ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Një udhëtar shkroi gabim: \"Please say me when the ferry leaves.\" Cili është korrigjimi i saktë?",
+      "options": [
+        "Please tell me when the ferry leaves.",
+        "Please tell to me when the ferry leaves.",
+        "Please say to me when does the ferry leave.",
+        "Please telling me when the ferry leaves."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Me person direkt ('me') përdoret 'tell me' pa 'to'.",
+      "errorTags": ["ALB_SAY_TELL"]
+    },
+    {
+      "id": "a1-u12-l16-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo gabimin e mungesës së 'am/is/are' te 'be going to':",
+      "sentenceWithBlank": "My sister ___ going to pack her backpack tonight.",
+      "accepted": ["is"],
+      "options": ["is", "are", "am", "do"],
+      "explanationSq": "Para 'going to' duhet patjetër folja 'to be' ('My sister is going to...').",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka gabim te struktura 'be going to'?",
+      "options": [
+        "We are going to stay at a quiet campsite.",
+        "Are you going to book an aisle seat?",
+        "They are not going to cancel the trip.",
+        "I am going buy a postcard at the shop."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Në opsionin e fundit mungon 'to': duhej \"I am going to buy a postcard at the shop.\"",
+      "errorTags": ["ALB_PREPOSITION"]
+    },
+    {
+      "id": "a1-u12-l16-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Zgjidh formën e saktë për të shmangur gabimin 'luggages':",
+      "sentenceWithBlank": "Where ___ all my luggage? I left it near reception.",
+      "accepted": ["is"],
+      "options": ["is", "are"],
+      "explanationSq": "'Luggage' merr gjithmonë foljen në njëjës 'is'.",
+      "errorTags": ["ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l16-ex06",
+      "kind": "word_bank",
+      "promptSq": "Korrigjo fjalinë e gabuar 'She said me the room number' duke ndërtuar versionin e saktë:",
+      "tokens": ["She", "told", "me", "the", "room", "number", "said", "to", "a"],
+      "acceptedEn": [
+        "She told me the room number.",
+        "She told me the room number"
+      ],
+      "explanationSq": "E shkuara e 'tell' është 'told': \"She told me the room number.\"",
+      "errorTags": ["ALB_SAY_TELL"]
+    },
+    {
+      "id": "a1-u12-l16-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë 'say' (kur NUK përmendet personi direkt pas foljes)?",
+      "options": [
+        "He told that the flight is on time.",
+        "He said that the flight is on time.",
+        "He said us that the flight is on time.",
+        "He told hello to the pilot."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Kur nuk ka person direkt pas foljes, përdoret 'said': \"He said that the flight is on time.\"",
+      "errorTags": ["ALB_SAY_TELL"]
+    },
+    {
+      "id": "a1-u12-l16-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pa bërë gabimin 'informations': \"Ky informacion është shumë i dobishëm.\"",
+      "acceptedEn": [
+        "This information is very helpful.",
+        "This information is very helpful",
+        "This information is very useful.",
+        "This information is very useful"
+      ],
+      "hintSq": "Përdor 'This information is...' (njëjës!).",
+      "explanationSq": "'Information' është i panumërueshëm: 'This information is very useful/helpful.'",
+      "errorTags": ["ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l16-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në pyetjen me 'be going to':",
+      "sentenceWithBlank": "Are they going ___ visit the old harbor tomorrow?",
+      "accepted": ["to"],
+      "options": ["to", "for", "at", "in"],
+      "explanationSq": "Gjithmonë 'going to + folje bazë': \"Are they going to visit...\"",
+      "errorTags": ["ALB_PREPOSITION"]
+    },
+    {
+      "id": "a1-u12-l16-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e korrigjuar dhe zgjidh variantin 100% të saktë:",
+      "audioTextEn": "I am going to leave my luggage at the hotel.",
+      "options": [
+        "I going to leave my luggage at the hotel.",
+        "I am going to leave my luggages at the hotel.",
+        "I am going leave my luggage at the hotel.",
+        "I am going to leave my luggage at the hotel."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Të gjitha elementet janë të sakta: 'I am going to leave' + 'my luggage' (pa '-s').",
+      "errorTags": ["ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l16-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e korrigjuara: \"Ajo na dha këshilla të dobishme.\"",
+      "tokens": ["useful", "gave", "She", "advice", "us"],
+      "acceptedEn": [
+        "She gave us useful advice.",
+        "She gave us useful advice"
+      ],
+      "explanationSq": "'Advice' nuk merr '-s' dhe as 'a': \"She gave us useful advice.\"",
+      "errorTags": ["ALB_UNCOUNTABLE", "ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l16-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilin gabim të shpeshtë me korrigjimin e saktë:",
+      "pairs": [
+        { "id": "p1", "en": "two luggages", "sq": "two pieces of luggage" },
+        { "id": "p2", "en": "say me the time", "sq": "tell me the time" },
+        { "id": "p3", "en": "I going to fly", "sq": "I am going to fly" },
+        { "id": "p4", "en": "some informations", "sq": "some information" }
+      ],
+      "explanationSq": "Katër rregulla të arta për anglisht të pastër në udhëtime.",
+      "errorTags": ["ALB_UNCOUNTABLE", "ALB_SAY_TELL"]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "id": "a1-u10-l08-review-1",
+  "unitId": "a1-u10-work",
+  "order": 10,
+  "day": 3,
+  "section": 2,
+  "type": "review",
+  "titleSq": "Përsëritje 1: Profesionet, 'can / can't' dhe shqiptimi",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përmbledhje e Seksioneve 1–2",
+      "en": "a / an + profession • Subject + can / can't + verb • Silent letters (know, write, hour, receipt)",
+      "noteSq": "Para se të kalosh në fjalorin e ri të zyrës dhe kohën e shkuar 'was / were', përsërit profesionet, frazat e punës, 'can / can't' dhe shkronjat e heshtura."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali përsëritëse nga 9 mësimet e para",
+      "items": [
+        {
+          "en": "My brother is an electrician and he can fix any socket.",
+          "sq": "Vëllai im është elektricist dhe di të rregullojë çdo prizë.",
+          "tokens": [
+            "My",
+            "brother",
+            "is",
+            "an",
+            "electrician",
+            "and",
+            "he",
+            "can",
+            "fix",
+            "any",
+            "socket"
+          ]
+        },
+        {
+          "en": "I'm working from home today, so please send me an email.",
+          "sq": "Po punoj nga shtëpia sot, ndaj të lutem më dërgo një email.",
+          "tokens": [
+            "I'm",
+            "working",
+            "from",
+            "home",
+            "today",
+            "so",
+            "please",
+            "send",
+            "me",
+            "an",
+            "email"
+          ]
+        },
+        {
+          "en": "We have an honest accountant who checks every receipt on Wednesday.",
+          "sq": "Kemi një kontabilist të ndershëm që kontrollon çdo faturë të mërkurën.",
+          "tokens": [
+            "We",
+            "have",
+            "an",
+            "honest",
+            "accountant",
+            "who",
+            "checks",
+            "every",
+            "receipt",
+            "on",
+            "Wednesday"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kontrolli i dy gabimeve kryesore",
+      "wrong": "He is architect and he cans to draw plans.",
+      "right": "He is an architect and he can draw plans.",
+      "whySq": "Vendos nyjën 'an' para 'architect' (zanore) dhe përdor 'can + folje bazë' pa '-s' dhe pa 'to'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l08-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë plotësisht të saktë për profesionin dhe aftësinë:",
+      "options": [
+        "She is pharmacist and she cans to help patients.",
+        "She is a pharmacist and she can help patients.",
+        "She is an pharmacist and she can helping patients.",
+        "She is a pharmacist and she can to help patients."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'A pharmacist' (bashkëtingëllore) dhe 'can help' (pa '-s', pa 'to').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l08-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cili profesion ndërton mobilie prej druri si tavolina dhe rafte?",
+      "options": [
+        "A carpenter",
+        "A dentist",
+        "A receptionist",
+        "A journalist"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Carpenter' = zdrukthëtar, personi që punon drurin dhe bën mobilie.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l08-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Një koleg të falënderon për ndihmën me printerin. Si përgjigjesh natyrshëm?",
+      "options": [
+        "What do you do for a living?",
+        "I am an honest accountant.",
+        "No problem at all!",
+        "My shift starts on Wednesday."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'No problem at all!' (Asnjë problem fare!) është përgjigjja më natyrale miqësore.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l08-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë ka shkronjë të heshtur në fillim të saj?",
+      "options": [
+        "manager",
+        "salary",
+        "laptop",
+        "write"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Te 'write' (/raɪt/), shkronja 'w' në fillim është e heshtur.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l08-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e punës dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Sorry, I'm in a meeting right now. Can I call you back?",
+      "options": [
+        "Të lutem ruaje kuponin për kontabilistin të mërkurën.",
+        "Më fal, po punoj nga shtëpia sot dhe nuk kam laptop.",
+        "Gëzohem që u njohëm! Çfarë pune bën në këtë zyrë?",
+        "Më fal, jam në mbledhje tani. A mund të të marr mbrapsht?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'I'm in a meeting right now. Can I call you back?' = Jam në mbledhje tani. A mund të të marr mbrapsht?",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l08-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Can you update your resume before the job interview?",
+      "options": [
+        "Can you bring your laptop before the client meeting?",
+        "Can you check the invoices before Wednesday afternoon?",
+        "Can you update your resume before the job interview?",
+        "Can you call the plumber before the office closes?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fjalia e dëgjuar është: \"Can you update your resume before the job interview?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l08-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur për profesionin (rrobaqepës):",
+      "sentenceWithBlank": "The ___ shortened my blue jacket in one day.",
+      "accepted": [
+        "tailor"
+      ],
+      "options": [
+        "tailor",
+        "baker",
+        "mechanic",
+        "plumber"
+      ],
+      "explanationSq": "'Tailor' = rrobaqepës.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l08-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen e saktë pas 'can't' (pa 'to', pa '-s'):",
+      "sentenceWithBlank": "I can design logos, but I can't ___ computer code yet.",
+      "accepted": [
+        "write"
+      ],
+      "options": [
+        "write",
+        "writes",
+        "writing",
+        "to write"
+      ],
+      "explanationSq": "Pas 'can't' përdoret forma bazë e foljes: 'write'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l08-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ajo di të menaxhojë një ekip të madh.\"",
+      "tokens": [
+        "She",
+        "can",
+        "manage",
+        "a",
+        "big",
+        "team",
+        "to",
+        "manages",
+        "are"
+      ],
+      "acceptedEn": [
+        "She can manage a big team.",
+        "She can manage a big team"
+      ],
+      "explanationSq": "'Can manage' pa '-s' dhe pa 'to': \"She can manage a big team.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l08-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Kompania planifikon të punësojë një inxhinier.\"",
+      "tokens": [
+        "an",
+        "company",
+        "plans",
+        "engineer",
+        "The",
+        "hire",
+        "to"
+      ],
+      "acceptedEn": [
+        "The company plans to hire an engineer.",
+        "The company plans to hire an engineer"
+      ],
+      "explanationSq": "Rendi i saktë: \"The company plans to hire an engineer.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l08-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ai është një koleg i organizuar dhe punëtor.\"",
+      "acceptedEn": [
+        "He is an organized and hardworking colleague.",
+        "He is an organized and hardworking colleague",
+        "He is an organized and hardworking coworker.",
+        "He is an organized and hardworking coworker"
+      ],
+      "hintSq": "Mos harro 'an' para 'organized'!",
+      "explanationSq": "Para zanores 'organized' përdoret nyja 'an': \"He is an organized and hardworking colleague.\"",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u10-l08-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e punës nga Seksioni 1–2 me kuptimin e saktë:",
+      "pairs": [
+        {
+          "id": "a1-u10-l08-ex12-p1",
+          "en": "full-time",
+          "sq": "me kohë të plotë"
+        },
+        {
+          "id": "a1-u10-l08-ex12-p2",
+          "en": "bookshop",
+          "sq": "librari (dyqan librash)"
+        },
+        {
+          "id": "a1-u10-l08-ex12-p3",
+          "en": "salary",
+          "sq": "pagë mujore"
+        },
+        {
+          "id": "a1-u10-l08-ex12-p4",
+          "en": "apply",
+          "sq": "aplikoj"
+        }
+      ],
+      "explanationSq": "Shumë mirë! Je gati për fjalorin e ri të pajisjeve të zyrës në Seksionin 3.",
+      "errorTags": []
+    }
+  ]
+}

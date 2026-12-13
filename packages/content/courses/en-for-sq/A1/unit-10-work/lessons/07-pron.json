@@ -1,0 +1,389 @@
+{
+  "id": "a1-u10-l07-pron",
+  "unitId": "a1-u10-work",
+  "order": 8,
+  "day": 2,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Shkronjat e heshtura në fjalët e punës",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Shkronjat që shkruhen por NUK shqiptohen (Silent Letters)",
+      "en": "know (/noʊ/) • write (/raɪt/) • listen (/ˈlɪsən/) • hour (/aʊər/) • Wednesday (/ˈwɛnzdeɪ/) • honest (/ˈɑːnɪst/) • receipt (/rɪˈsiːt/)",
+      "noteSq": "Ndryshe nga shqipja ku lexohet çdo shkronjë, anglishtja ka shumë shkronja të heshtura: 'k' para 'n' (know), 'w' para 'r' (write), 't' te listen, 'h' te hour/honest, 'd' te Wednesday dhe 'p' te receipt."
+    },
+    {
+      "kind": "table",
+      "titleSq": "7 fjalë kyçe me shkronja të heshtura",
+      "headers": [
+        "Fjala",
+        "Shkronja e heshtur",
+        "IPA (US / UK)",
+        "Kuptimi"
+      ],
+      "rows": [
+        [
+          "know",
+          "k",
+          "/noʊ/ · /nəʊ/",
+          "di / njoh"
+        ],
+        [
+          "write",
+          "w",
+          "/raɪt/",
+          "shkruaj"
+        ],
+        [
+          "listen",
+          "t",
+          "/ˈlɪsən/",
+          "dëgjoj"
+        ],
+        [
+          "hour",
+          "h",
+          "/aʊər/ · /aʊə/",
+          "orë (60 min)"
+        ],
+        [
+          "Wednesday",
+          "d (e para)",
+          "/ˈwɛnzdeɪ/",
+          "e mërkurë"
+        ],
+        [
+          "honest",
+          "h",
+          "/ˈɑːnɪst/ · /ˈɒnɪst/",
+          "i ndershëm"
+        ],
+        [
+          "receipt",
+          "p",
+          "/rɪˈsiːt/",
+          "faturë / kupon"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Dëgjo dhe përsërit fjalitë me shkronja të heshtura",
+      "items": [
+        {
+          "en": "I know how to write a clear email in English.",
+          "sq": "Di si të shkruaj një email të qartë në anglisht.",
+          "tokens": [
+            "I",
+            "know",
+            "how",
+            "to",
+            "write",
+            "a",
+            "clear",
+            "email",
+            "in",
+            "English"
+          ]
+        },
+        {
+          "en": "Please listen carefully during our Wednesday meeting.",
+          "sq": "Të lutem dëgjo me kujdes gjatë mbledhjes sonë të së mërkurës.",
+          "tokens": [
+            "Please",
+            "listen",
+            "carefully",
+            "during",
+            "our",
+            "Wednesday",
+            "meeting"
+          ]
+        },
+        {
+          "en": "He is an honest coworker who never wastes an hour.",
+          "sq": "Ai është një koleg i ndershëm që nuk humbet asnjë orë.",
+          "tokens": [
+            "He",
+            "is",
+            "an",
+            "honest",
+            "coworker",
+            "who",
+            "never",
+            "wastes",
+            "an",
+            "hour"
+          ]
+        },
+        {
+          "en": "Keep the paper receipt for the office accountant.",
+          "sq": "Ruaje kuponin e letrës për kontabilistin e zyrës.",
+          "tokens": [
+            "Keep",
+            "the",
+            "paper",
+            "receipt",
+            "for",
+            "the",
+            "office",
+            "accountant"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim i shpeshtë te shqipfolësit",
+      "wrong": "I k-now how to v-rite and lis-ten; a hour, a honest man, re-ceipt (me 'p').",
+      "right": "I know (/noʊ/) how to write (/raɪt/) and listen (/ˈlɪsən/); an hour, an honest man, receipt (/rɪˈsiːt/).",
+      "whySq": "Meqë 'h' te 'hour' dhe 'honest' është e heshtur, ato fillojnë me tingull zanor, ndaj marrin nyjën 'an' ('an hour', 'an honest manager')!"
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë i shqiptimit",
+      "promptSq": "Cila fjalë ka shkronjën 'p' plotësisht të heshtur?",
+      "options": [
+        "printer (/ˈprɪntər/)",
+        "paperclip (/ˈpeɪpərklɪp/)",
+        "receipt (/rɪˈsiːt/)",
+        "company (/ˈkʌmpəni/)"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Te 'receipt' (/rɪˈsiːt/), shkronja 'p' shkruhet por NUK lexohet kurrë.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l07-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shkronjë është e heshtur në fjalën 'know' (di / njoh)?",
+      "options": [
+        "Shkronja 'k'",
+        "Shkronja 'n'",
+        "Shkronja 'o'",
+        "Asnjë shkronjë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Te 'know' (/noʊ/), 'k' para 'n' nuk shqiptohet kurrë.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l07-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Si shqiptohet saktë dita e javës 'Wednesday'?",
+      "options": [
+        "/ˈwɛdnɛsdeɪ/ (me 'd' të fortë)",
+        "/ˈwɛnzdeɪ/ (pa 'd'-në e parë)",
+        "/ˈviːnzdeɪ/ (me 'v' në fillim)",
+        "/ˈwɛdɪsdeɪ/ (me 'i' në mes)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Te 'Wednesday' (/ˈwɛnzdeɪ/), shkronja 'd' e parë është e heshtur.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l07-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Pse themi 'an hour' dhe 'an honest coworker' në vend të 'a'?",
+      "options": [
+        "Sepse të dyja fjalët janë në numrin shumës",
+        "Sepse të dyja fjalët janë profesione të zyrës",
+        "Sepse 'h' është e heshtur dhe fjala nis me tingull zanor",
+        "Sepse 'a' nuk përdoret kurrë para fjalëve me 'h'"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Te 'hour' (/aʊər/) dhe 'honest' (/ˈɑːnɪst/), 'h' nuk lexohet, ndaj fjala nis me zanore dhe merr 'an'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u10-l07-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shkronjë NUK lexohet në fjalën 'listen'?",
+      "options": [
+        "Shkronja 'l'",
+        "Shkronja 's'",
+        "Shkronja 'n'",
+        "Shkronja 't'"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Listen' shqiptohet /ˈlɪsən/ — shkronja 't' është e heshtur.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l07-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën me shkronjë të heshtur dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "receipt",
+      "options": [
+        "recipe",
+        "reseet",
+        "resit",
+        "receipt"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjala është 'receipt' (/rɪˈsiːt/) me 'p' të heshtur.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l07-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh versionin e saktë me 'know' dhe 'write':",
+      "audioTextEn": "I know how to write short reports.",
+      "options": [
+        "I now how to right short reports.",
+        "I no how to rite short reports.",
+        "I know how to write short reports.",
+        "I know how to ride short reports."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Know' (di) ka 'k' të heshtur dhe 'write' (shkruaj) ka 'w' të heshtur.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l07-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso nyjën e duhur para fjalës 'hour' (ku 'h' është e heshtur):",
+      "sentenceWithBlank": "Our client meeting lasts ___ hour.",
+      "accepted": [
+        "an"
+      ],
+      "options": [
+        "an",
+        "a",
+        "the",
+        "two"
+      ],
+      "explanationSq": "Meqë 'h' te 'hour' nuk shqiptohet, përdorim 'an hour'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u10-l07-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me 't' të heshtur (\"Dëgjoje menaxherin me kujdes.\"):",
+      "sentenceWithBlank": "Please ___ to the manager carefully.",
+      "accepted": [
+        "listen"
+      ],
+      "options": [
+        "listen",
+        "write",
+        "know",
+        "receipt"
+      ],
+      "explanationSq": "'Listen' (/ˈlɪsən/) shkruhet me 't', por 't' nuk shqiptohet.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l07-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Mbledhja jonë e së mërkurës është një orë e gjatë.\"",
+      "tokens": [
+        "Our",
+        "Wednesday",
+        "meeting",
+        "is",
+        "an",
+        "hour",
+        "long",
+        "a",
+        "are",
+        "to"
+      ],
+      "acceptedEn": [
+        "Our Wednesday meeting is an hour long.",
+        "Our Wednesday meeting is an hour long"
+      ],
+      "explanationSq": "Kujdes shkrimin e 'Wednesday' (d e heshtur) dhe 'an hour' (h e heshtur).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l07-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ajo është një kolege e ndershme.\"",
+      "tokens": [
+        "honest",
+        "She",
+        "an",
+        "coworker",
+        "is"
+      ],
+      "acceptedEn": [
+        "She is an honest coworker.",
+        "She is an honest coworker"
+      ],
+      "explanationSq": "Meqë 'h' te 'honest' është e heshtur, përdorim nyjën 'an': \"She is an honest coworker.\"",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u10-l07-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ruaje kuponin për kontabilistin.\"",
+      "acceptedEn": [
+        "Keep the receipt for the accountant.",
+        "Keep the receipt for the accountant",
+        "Save the receipt for the accountant.",
+        "Save the receipt for the accountant"
+      ],
+      "hintSq": "Përdor fjalën 'receipt' (me 'p' të heshtur).",
+      "explanationSq": "'Keep the receipt for the accountant.' — 'receipt' shqiptohet /rɪˈsiːt/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u10-l07-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilën fjalë me shkronjën e saj të heshtur:",
+      "pairs": [
+        {
+          "id": "a1-u10-l07-ex12-p1",
+          "en": "write (/raɪt/)",
+          "sq": "'w' e heshtur"
+        },
+        {
+          "id": "a1-u10-l07-ex12-p2",
+          "en": "honest (/ˈɑːnɪst/)",
+          "sq": "'h' e heshtur"
+        },
+        {
+          "id": "a1-u10-l07-ex12-p3",
+          "en": "receipt (/rɪˈsiːt/)",
+          "sq": "'p' e heshtur"
+        },
+        {
+          "id": "a1-u10-l07-ex12-p4",
+          "en": "Wednesday (/ˈwɛnzdeɪ/)",
+          "sq": "'d' e heshtur"
+        }
+      ],
+      "explanationSq": "Njohja e shkronjave të heshtura përmirëson menjëherë shqiptimin dhe dëgjimin tënd.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    }
+  ]
+}

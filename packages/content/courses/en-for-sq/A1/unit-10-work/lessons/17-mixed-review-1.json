@@ -1,0 +1,297 @@
+{
+  "id": "a1-u10-l17-mixed-review-1",
+  "unitId": "a1-u10-work",
+  "order": 21,
+  "day": 6,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 1: Fjalori i zyrës dhe 'can / can't'",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Integrimi i fjalorit të plotë të Njësisë 10 me 'can / can't'",
+      "en": "Professions (nurse, architect, developer) + Office items (scanner, stapler, badge) + Abilities (can / can't)",
+      "noteSq": "Në këtë përsëritje bashkojmë të gjitha profesionet, pajisjet e zyrës dhe aftësitë me 'can / can't' në situata reale pune."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj të përzier nga puna e përditshme",
+      "items": [
+        {
+          "en": "An experienced mechanic can check car brakes in twenty minutes.",
+          "sq": "Një mekanik me përvojë di t'i kontrollojë frenat e makinës për njëzet minuta.",
+          "tokens": [
+            "An",
+            "experienced",
+            "mechanic",
+            "can",
+            "check",
+            "car",
+            "brakes",
+            "in",
+            "twenty",
+            "minutes"
+          ]
+        },
+        {
+          "en": "Can you clip your work badge onto this lanyard before entering?",
+          "sq": "A mund ta vendosësh kartën e punës në këtë shirit para se të hysh?",
+          "tokens": [
+            "Can",
+            "you",
+            "clip",
+            "your",
+            "work",
+            "badge",
+            "onto",
+            "this",
+            "lanyard",
+            "before",
+            "entering"
+          ]
+        },
+        {
+          "en": "Good employees listen carefully and ask polite questions when a task is unclear.",
+          "sq": "Punonjësit e mirë dëgjojnë me kujdes dhe bëjnë pyetje të sjellshme kur një detyrë është e paqartë.",
+          "tokens": [
+            "Good",
+            "employees",
+            "listen",
+            "carefully",
+            "and",
+            "ask",
+            "polite",
+            "questions",
+            "when",
+            "a",
+            "task",
+            "is",
+            "unclear"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes 'chef' (kryekuzhinier) vs 'manager / boss' (shef zyre)",
+      "wrong": "My office chef led our software meeting this morning.",
+      "right": "My office manager led our software meeting this morning.",
+      "whySq": "Në anglisht 'chef' është vetëm kryekuzhinieri në restorant; shefi i zyrës quhet 'manager' ose 'boss'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l17-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Kush të ndihmon në klinikë kur ke nevojë për këshilla për ilaçet dhe dozën?",
+      "options": [
+        "A pharmacist",
+        "A carpenter",
+        "A bus driver",
+        "A web developer"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Pharmacist' = farmacist.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l17-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Si i drejtohesh kolegut kur do të mësosh nëse di të përdorë skanerin?",
+      "options": [
+        "Do you can use the scanner?",
+        "Can you use the scanner?",
+        "Can you to use the scanner?",
+        "Are you can use the scanner?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pyetja me 'can' nuk përdor 'do/are' dhe as 'to': \"Can you use the scanner?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l17-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cili objekt mban dosjet dhe kopjet e kontratave të rregulluara në zyrë?",
+      "options": [
+        "A breakroom",
+        "A lanyard",
+        "A filing cabinet",
+        "A desk lamp"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Filing cabinet' = dollap dosjesh.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l17-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Në një kompani teknologjie, si quhet drejtuesi i ekipit (shmang false friend 'chef')?",
+      "options": [
+        "The chef",
+        "The baker",
+        "The tailor",
+        "The manager"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Chef' është kryekuzhinieri; drejtuesi në zyrë është 'manager' ose 'boss'.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u10-l17-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga artikulli i zakoneve të punës dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Helping a new coworker builds trust across the team.",
+      "options": [
+        "Helping a new coworker builds trust across the team.",
+        "Calling a local plumber fixes pipes across the office.",
+        "Leaving a brown briefcase opens doors across the clinic.",
+        "Wearing a blue lanyard brings coffee across the room."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia e dëgjuar është: \"Helping a new coworker builds trust across the team.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l17-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Good workers arrive on time and keep their desks neat.",
+      "options": [
+        "Punonjësit e rinj punojnë me kohë të pjesshme çdo të premte.",
+        "Punonjësit e mirë mbërrijnë në kohë dhe mbajnë tavolinat e rregullta.",
+        "Menaxherët e mirë organizojnë mbledhje të shkurtra çdo mëngjes.",
+        "Kolegët e mirë hanë drekë bashkë në dhomën e pushimit."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Arrive on time' = mbërrijnë në kohë; 'keep their desks neat' = mbajnë tavolinat e rregullta.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l17-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën për personin që pret vizitorët në hyrje të zyrës:",
+      "sentenceWithBlank": "The friendly ___ greeted every guest at the front desk.",
+      "accepted": [
+        "receptionist"
+      ],
+      "options": [
+        "receptionist",
+        "electrician",
+        "accountant",
+        "architect"
+      ],
+      "explanationSq": "'Receptionist' = recepsionist / recepsioniste.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l17-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën për kapësen që bashkon fletët e raportit:",
+      "sentenceWithBlank": "Pass me the ___, please; I need to fasten these five pages.",
+      "accepted": [
+        "stapler"
+      ],
+      "options": [
+        "stapler",
+        "paycheck",
+        "breakroom",
+        "cubicle"
+      ],
+      "explanationSq": "'Stapler' = kapëse letre (aparat).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l17-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Mund të aplikosh online për këtë vend pune sot.\"",
+      "tokens": [
+        "You",
+        "can",
+        "apply",
+        "online",
+        "for",
+        "this",
+        "job",
+        "today",
+        "to",
+        "applies",
+        "were"
+      ],
+      "acceptedEn": [
+        "You can apply online for this job today.",
+        "You can apply online for this job today"
+      ],
+      "explanationSq": "Fjalia e saktë: \"You can apply online for this job today.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l17-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ajo ka tre vite përvojë pune.\"",
+      "tokens": [
+        "years",
+        "experience",
+        "has",
+        "of",
+        "She",
+        "work",
+        "three"
+      ],
+      "acceptedEn": [
+        "She has three years of work experience.",
+        "She has three years of work experience"
+      ],
+      "explanationSq": "Rendi i saktë: \"She has three years of work experience.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l17-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Përditëso CV-në tënde para intervistës.\"",
+      "acceptedEn": [
+        "Update your resume before the interview.",
+        "Update your resume before the interview",
+        "Update your CV before the interview.",
+        "Update your CV before the interview"
+      ],
+      "hintSq": "Përdor 'Update your resume before...'",
+      "explanationSq": "'Update your resume before the interview.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l17-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh profesionin me detyrën e tij kryesore:",
+      "pairs": [
+        {
+          "id": "a1-u10-l17-ex12-p1",
+          "en": "baker",
+          "sq": "bakes fresh bread"
+        },
+        {
+          "id": "a1-u10-l17-ex12-p2",
+          "en": "architect",
+          "sq": "designs modern buildings"
+        },
+        {
+          "id": "a1-u10-l17-ex12-p3",
+          "en": "accountant",
+          "sq": "checks invoices and receipts"
+        },
+        {
+          "id": "a1-u10-l17-ex12-p4",
+          "en": "plumber",
+          "sq": "fixes leaking pipes"
+        }
+      ],
+      "explanationSq": "Shumë mirë! Lidhja e profesionit me veprimin e forcon kujtesën afatgjatë.",
+      "errorTags": []
+    }
+  ]
+}

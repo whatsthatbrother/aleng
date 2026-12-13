@@ -1,0 +1,250 @@
+{
+  "id": "a1-u11-l20-writing-test",
+  "unitId": "a1-u11-hobbies",
+  "order": 24,
+  "day": 8,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Mesazh për fundjavën e kaluar (Past Simple)",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-u11-last-weekend-story",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Mesazh për fundjavën e kaluar",
+      "en": "Hi [Name]! Last weekend I went... • We saw / ate / played... • I didn't [V1] on Sunday!",
+      "noteSq": "Shkruaj një mesazh (të paktën 30 fjalë) për një mik ku tregon çfarë bëre fundjavën e kaluar duke përdorur fjalët kyçe 'went', 'ate', 'weekend', të paktën tri folje në Past Simple dhe një mohore me 'didn't + folje bazë'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për «Mesazh për fundjavën e kaluar»",
+      "items": [
+        {
+          "en": "Hi Luka! Last weekend I went to the lake with my cousins. We saw white swans, ate fresh sandwiches on the shore, and played a board game at home. I didn't work at all on Sunday!",
+          "sq": "Përshëndetje Luka! Fundjavën e kaluar shkova në liqen me kushërinjtë e mi. Pamë mjellma të bardha, hëngrëm sanduiçë të freskët në breg dhe luajtëm një lojë tavoline në shtëpi. Nuk punova fare të dielën!",
+          "tokens": [
+            "Last",
+            "weekend",
+            "I",
+            "went",
+            "to",
+            "the",
+            "lake",
+            "with",
+            "my",
+            "cousins"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Lista e kontrollit para se të dërgosh mesazhin",
+      "wrong": "Last weekend I go to the lake and I didn't worked on Sunday.",
+      "right": "Last weekend I went to the lake and I didn't work on Sunday.",
+      "whySq": "1) Përdor Past Simple ('went', 'saw', 'ate', 'played') për veprime të përfunduara. 2) Pas 'didn't' përdor gjithmonë foljen bazë pa '-ed' ('didn't work'). 3) Shkruaj të paktën 30 fjalë."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u11-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Mesazh për fundjavën e kaluar», cilat janë tri fjalët kyçe të detyrueshme?",
+      "options": [
+        "always, often, never",
+        "went, ate, weekend",
+        "like, love, hobby",
+        "morning, wake, work"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Detyra kërkon fjalët kyçe: 'went' (folje e parregullt), 'ate' (folje e shkuar) dhe 'weekend' (fundjavë).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l20-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali hyrëse i përshtatet më mirë mesazhit «Mesazh për fundjavën e kaluar»?",
+      "options": [
+        "Dear Sir or Madam, I am writing to apply for a job.",
+        "Every day, I wake up at seven o'clock in the morning.",
+        "Hi Luka! Last weekend I went to the lake with my cousins.",
+        "Goodbye Luka! Thank you for the museum ticket."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Hyrja model e mesazhit informal është: \"Hi Luka! Last weekend I went to the lake with my cousins.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l20-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mohore përmbush saktë pikën e kontrollit \"Përdore 'didn't + folje bazë' (pa '-ed')\"?",
+      "options": [
+        "I didn't worked at all on Sunday!",
+        "I don't worked at all on Sunday!",
+        "I didn't working at all on Sunday!",
+        "I didn't work at all on Sunday!"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjalia mbyllëse model është: \"I didn't work at all on Sunday!\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u11-l20-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali zhvilluese nga teksti model përdor saktë tri folje në Past Simple?",
+      "options": [
+        "We saw white swans, ate fresh sandwiches on the shore, and played a board game at home.",
+        "We see white swans, eat fresh sandwiches on the shore, and play a board game at home.",
+        "We saw white swans, eated fresh sandwiches on the shore, and played a board game at home.",
+        "We seen white swans, ate fresh sandwiches on the shore, and play a board game at home."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Të tria foljet janë saktë në Past Simple: 'saw', 'ate' dhe 'played'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l20-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të parë ('went') në tekstin model të «Mesazh për fundjavën e kaluar»:",
+      "sentenceWithBlank": "Hi Luka! Last weekend I ___ to the lake with my cousins.",
+      "accepted": [
+        "went"
+      ],
+      "options": [
+        "went",
+        "go",
+        "goed",
+        "going"
+      ],
+      "explanationSq": "Fjala kyçe 'went' tregon lëvizjen në të shkuarën: \"Last weekend I went to the lake with my cousins.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l20-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë ('ate') në tekstin model:",
+      "sentenceWithBlank": "We saw white swans, ___ fresh sandwiches on the shore, and played a board game at home.",
+      "accepted": [
+        "ate"
+      ],
+      "options": [
+        "ate",
+        "eat",
+        "eated",
+        "eaten"
+      ],
+      "explanationSq": "Në tekstin model përdoret 'ate': \"ate fresh sandwiches on the shore\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l20-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë ('weekend') në hyrjen e mesazhit:",
+      "sentenceWithBlank": "Hi Luka! Last ___ I went to the lake with my cousins.",
+      "accepted": [
+        "weekend"
+      ],
+      "options": [
+        "weekend",
+        "shore",
+        "board",
+        "swan"
+      ],
+      "explanationSq": "'Last weekend' = fundjavën e kaluar.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l20-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga «Mesazh për fundjavën e kaluar» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "We saw white swans, ate fresh sandwiches on the shore, and played a board game at home.",
+      "options": [
+        "We saw small fish, ate warm muffins in the kitchen, and played chess at home.",
+        "We saw white swans, ate fresh sandwiches on the shore, and played a board game at home.",
+        "We see white swans, ate fresh sandwiches on the shore, and played a board game at home.",
+        "We saw white swans, drank hot tea on the shore, and solved a crossword at home."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjalia model e mesazhit është: \"We saw white swans, ate fresh sandwiches on the shore, and played a board game at home.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l20-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë hyrëse model: \"Fundjavën e kaluar shkova në liqen me kushërinjtë e mi.\"",
+      "tokens": [
+        "Last",
+        "weekend",
+        "I",
+        "went",
+        "to",
+        "the",
+        "lake",
+        "with",
+        "my",
+        "cousins",
+        "go",
+        "at"
+      ],
+      "acceptedEn": [
+        "Last weekend I went to the lake with my cousins.",
+        "Last weekend, I went to the lake with my cousins.",
+        "Last weekend I went to the lake with my cousins"
+      ],
+      "explanationSq": "Fjalia model e hyrjes është: \"Last weekend I went to the lake with my cousins.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l20-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e fjalisë mbyllëse model: \"Nuk punova fare të dielën!\"",
+      "tokens": [
+        "all",
+        "I",
+        "on",
+        "didn't",
+        "Sunday",
+        "at",
+        "work"
+      ],
+      "acceptedEn": [
+        "I didn't work at all on Sunday!",
+        "I didn't work at all on Sunday.",
+        "I didn't work at all on Sunday"
+      ],
+      "explanationSq": "Rendi i saktë: \"I didn't work at all on Sunday!\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l20-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht për mesazhin: \"Luajtëm një lojë tavoline në shtëpi.\"",
+      "acceptedEn": [
+        "We played a board game at home.",
+        "We played a board game at home"
+      ],
+      "hintSq": "Përdor 'played a board game'.",
+      "explanationSq": "Në tekstin model përdoret: \"played a board game at home\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l20-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Sa fjalë minimum duhet të ketë mesazhi yt në detyrën «Mesazh për fundjavën e kaluar»?",
+      "options": [
+        "Të paktën 10 fjalë",
+        "Të paktën 18 fjalë",
+        "Të paktën 30 fjalë",
+        "Të paktën 80 fjalë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Udhëzimi i detyrës kërkon të paktën 30 fjalë me Past Simple dhe një mohore me 'didn't'.",
+      "errorTags": []
+    }
+  ]
+}

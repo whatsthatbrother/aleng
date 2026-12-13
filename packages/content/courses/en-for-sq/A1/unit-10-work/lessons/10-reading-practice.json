@@ -1,0 +1,289 @@
+{
+  "id": "a1-u10-l10-reading-practice",
+  "unitId": "a1-u10-work",
+  "order": 13,
+  "day": 4,
+  "section": 3,
+  "type": "reading",
+  "titleSq": "Praktikë leximi: Java e parë e Tanës në punë",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-read-u10-first-office",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Tregimi: Tana's First Week at Work",
+      "en": "Last Monday was... • There was a silver desk lamp... • By Friday afternoon, Tana wasn't nervous anymore.",
+      "noteSq": "Tana fillon punën e parë në një studio arkitekture në Tiranë. Vër re si përdoren fjalët e zyrës dhe 'was / wasn't' për të treguar javën e saj të parë."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Paragrafët e tregimit për lexim",
+      "items": [
+        {
+          "en": "Last Monday was Tana's very first day at an architecture studio in Tirana. At nine o'clock, she was a little nervous, so she held her brown briefcase tightly and clipped her shiny badge onto her lanyard.",
+          "sq": "Të hënën e kaluar ishte dita e parë fare e Tanës në një studio arkitekture në Tiranë. Në orën nëntë, ajo ishte pak në ankth, ndaj mbajti fort çantën e saj kafe të punës dhe vendosi kartën e ndritshme në shirit.",
+          "tokens": [
+            "Last",
+            "Monday",
+            "was",
+            "Tana's",
+            "very",
+            "first",
+            "day",
+            "at",
+            "an",
+            "architecture",
+            "studio",
+            "in",
+            "Tirana"
+          ]
+        },
+        {
+          "en": "Her desk was inside a bright cubicle near a large window. On her desk, there was a silver desk lamp, a black stapler, and a box of paperclips.",
+          "sq": "Tavolina e saj ishte brenda një këndi të ndritshëm pune pranë një dritareje të madhe. Mbi tavolinë kishte një llambë të argjendtë, një kapëse të zezë dhe një kuti me kapëse letre.",
+          "tokens": [
+            "Her",
+            "desk",
+            "was",
+            "inside",
+            "a",
+            "bright",
+            "cubicle",
+            "near",
+            "a",
+            "large",
+            "window"
+          ]
+        },
+        {
+          "en": "By Friday afternoon, Tana wasn't nervous anymore. She can organize client folders quickly, and she loves chatting with her friendly team in the breakroom.",
+          "sq": "Deri të premten pasdite, Tana nuk ishte më në ankth. Ajo di t'i organizojë shpejt dosjet e klientëve dhe i pëlqen të bisedojë me ekipin e saj miqësor në dhomën e pushimit.",
+          "tokens": [
+            "By",
+            "Friday",
+            "afternoon",
+            "Tana",
+            "wasn't",
+            "nervous",
+            "anymore"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Koha e shkuar e 'there is' -> 'there was'",
+      "wrong": "On her desk, there is a silver desk lamp last Monday.",
+      "right": "On her desk, there was a silver desk lamp last Monday.",
+      "whySq": "Kur tregojmë çfarë kishte në të shkuarën (Last Monday), 'there is' bëhet 'there was'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l10-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në tregimin «Java e parë e Tanës në punë», në çfarë vendi pune filloi Tana të hënën e kaluar?",
+      "options": [
+        "Në një studio arkitekture në Tiranë",
+        "Në një klinikë dentare pranë bulevardit",
+        "Në një librari të madhe në qendër",
+        "Në një redaksi gazetash në Prishtinë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Paragrafi i parë thotë: \"Last Monday was Tana's very first day at an architecture studio in Tirana.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l10-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Si ndihej Tana në orën nëntë të mëngjesit ditën e parë?",
+      "options": [
+        "Shumë e fjetur pas rrugës së gjatë me autobus",
+        "Pak në ankth, ndaj mbajti fort çantën e punës",
+        "E mërzitur sepse humbi kartën e hyrjes në recepsion",
+        "Plotësisht e qetë dhe pa asnjë emocion"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Teksti thotë: \"At nine o'clock, she was a little nervous, so she held her brown briefcase tightly.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l10-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cilat sende gjendeshin mbi tavolinën e Tanës në këndin e saj të punës?",
+      "options": [
+        "Një kafe e nxehtë, një gazetë ditore dhe një kalendar i kuq",
+        "Dy telefona zyre, një fjalor i trashë dhe një fletore jeshile",
+        "Një llambë e argjendtë, një kapëse e zezë dhe kapëse letre",
+        "Një skaner i madh, një çantë blu dhe një printer i ri"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Paragrafi i dytë thotë: \"there was a silver desk lamp, a black stapler, and a box of paperclips.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l10-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë i tregoi kolegu Ardi Tanës gjatë javës së parë?",
+      "options": [
+        "Ku ndodhet parkingu i biçikletave pas pallatit",
+        "Si të shkruajë kode të reja në kompjuterin e zyrës",
+        "Kur merret leja vjetore gjatë muajit gusht",
+        "Si të përdorë skanerin e zyrës dhe dollapin e dosjeve"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Teksti thotë: \"Her coworker Ardi showed her how to use the office scanner and the tall filing cabinet.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l10-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga tregimi i Tanës dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Her desk was inside a bright cubicle near a large window.",
+      "options": [
+        "Her desk was inside a bright cubicle near a large window.",
+        "Her briefcase was beside a tall filing cabinet near the door.",
+        "Her badge was clipped onto a shiny lanyard in the breakroom.",
+        "Her coworker Ardi was at a client meeting near the center."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia e dëgjuar nga paragrafi i dytë është: \"Her desk was inside a bright cubicle near a large window.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l10-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë mbyllëse të tregimit dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "She can organize client folders quickly, and she loves chatting with her friendly team in the breakroom.",
+      "options": [
+        "Ajo di të projektojë ura të sigurta dhe punon me kohë të pjesshme.",
+        "Ajo di t'i organizojë shpejt dosjet e klientëve dhe i pëlqen të bisedojë me ekipin në dhomën e pushimit.",
+        "Ajo nuk mund të përdorë ende skanerin dhe kërkon ndihmë nga recepsionisti.",
+        "Ajo ishte shumë e lodhur të premten dhe u kthye herët në shtëpi."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Paragrafi i tretë tregon se Tana organizon shpejt dosjet dhe bisedon me ekipin miqësor në dhomën e pushimit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l10-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në paragrafin e parë të tregimit:",
+      "sentenceWithBlank": "She held her brown ___ tightly and clipped her shiny badge onto her lanyard.",
+      "accepted": [
+        "briefcase"
+      ],
+      "options": [
+        "briefcase",
+        "breakroom",
+        "paycheck",
+        "scanner"
+      ],
+      "explanationSq": "Në tregim shkruhet: \"she held her brown briefcase tightly\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l10-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën mohore në paragrafin e tretë (\"nuk ishte më në ankth\"):",
+      "sentenceWithBlank": "By Friday afternoon, Tana ___ nervous anymore.",
+      "accepted": [
+        "wasn't",
+        "was not"
+      ],
+      "options": [
+        "wasn't",
+        "weren't",
+        "isn't",
+        "can't"
+      ],
+      "explanationSq": "Me kryefjalën 'Tana' (she) në të shkuarën mohore përdoret 'wasn't'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l10-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga tregimi: \"Të hënën e kaluar ishte dita e parë e Tanës.\"",
+      "tokens": [
+        "Last",
+        "Monday",
+        "was",
+        "Tana's",
+        "first",
+        "day",
+        "were",
+        "is",
+        "a"
+      ],
+      "acceptedEn": [
+        "Last Monday was Tana's first day.",
+        "Last Monday was Tana's first day"
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Last Monday was Tana's first day.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l10-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ajo di t'i organizojë shpejt dosjet e klientëve.\"",
+      "tokens": [
+        "organize",
+        "She",
+        "folders",
+        "quickly",
+        "can",
+        "client"
+      ],
+      "acceptedEn": [
+        "She can organize client folders quickly.",
+        "She can organize client folders quickly"
+      ],
+      "explanationSq": "Rendi i saktë: \"She can organize client folders quickly.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l10-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht nga tregimi: \"Kolegu i saj Ardi i tregoi skanerin.\"",
+      "acceptedEn": [
+        "Her coworker Ardi showed her the scanner.",
+        "Her coworker Ardi showed her the scanner"
+      ],
+      "hintSq": "Përdor 'Her coworker Ardi showed her...'",
+      "explanationSq": "Përkthimi i saktë është: \"Her coworker Ardi showed her the scanner.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l10-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh detajet nga «Java e parë e Tanës në punë» me kuptimin e tyre:",
+      "pairs": [
+        {
+          "id": "a1-u10-l10-ex12-p1",
+          "en": "architecture studio",
+          "sq": "studio arkitekture"
+        },
+        {
+          "id": "a1-u10-l10-ex12-p2",
+          "en": "silver desk lamp",
+          "sq": "llambë e argjendtë tavoline"
+        },
+        {
+          "id": "a1-u10-l10-ex12-p3",
+          "en": "tall filing cabinet",
+          "sq": "dollap i lartë dosjesh"
+        },
+        {
+          "id": "a1-u10-l10-ex12-p4",
+          "en": "friendly team",
+          "sq": "ekip miqësor"
+        }
+      ],
+      "explanationSq": "Këto detaje vijnë drejtpërdrejt nga tregimi i javës së parë të Tanës.",
+      "errorTags": []
+    }
+  ]
+}

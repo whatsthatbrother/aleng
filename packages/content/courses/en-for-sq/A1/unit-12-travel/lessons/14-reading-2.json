@@ -1,0 +1,199 @@
+{
+  "id": "a1-u12-l14-reading-2",
+  "unitId": "a1-u12-travel",
+  "order": 17,
+  "day": 5,
+  "section": 4,
+  "type": "reading",
+  "titleSq": "Leximi 2: Udhëtimi i muajit tjetër në Romë",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-read-u12-italy-plans",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Email-i: Next Month's Trip to Rome",
+      "en": "are going to fly to Rome • departure gate six • duty-free shop • send you a colorful postcard",
+      "noteSq": "Albina i shkruan shoqes së saj Sarës për udhëtimin katër-ditor në Romë me vëllain, duke përdorur 'be going to' dhe fjalorin e aeroportit."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali kyçe nga email-i i Albinës",
+      "items": [
+        {
+          "en": "Next month, my brother and I are going to fly to Rome for four days.",
+          "sq": "Muajin tjetër, vëllai im dhe unë do të fluturojmë për në Romë për katër ditë.",
+          "tokens": ["Next", "month", "my", "brother", "and", "I", "are", "going", "to", "fly", "to", "Rome"]
+        },
+        {
+          "en": "Our flight leaves from departure gate six at nine o'clock in the morning.",
+          "sq": "Fluturimi ynë niset nga porta e nisjes gjashtë në orën nëntë në mëngjes.",
+          "tokens": ["Our", "flight", "leaves", "from", "departure", "gate", "six", "at", "nine", "o'clock"]
+        },
+        {
+          "en": "In Rome, we are going to walk past famous bridges, eat real pasta, and send you a colorful postcard.",
+          "sq": "Në Romë do të ecim pranë urave të famshme, do të hamë makarona të vërteta dhe do të të dërgojmë një kartolinë plot ngjyra.",
+          "tokens": ["we", "are", "going", "to", "walk", "past", "famous", "bridges"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l14-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në email-in «Next Month's Trip to Rome», me kë dhe për sa ditë do të shkojë Albina në Romë?",
+      "options": [
+        "Me motrën e saj për tri ditë",
+        "Me prindërit e saj për shtatë ditë",
+        "Me vëllain e saj për katër ditë",
+        "Me shoqen e saj Sarën për pesë ditë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Albina shkruan: \"Next month, my brother and I are going to fly to Rome for four days.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l14-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Pse ka rezervuar Albina një vend në korridor (aisle seat) në avion?",
+      "options": [
+        "Sepse i pëlqen të shtrijë këmbët",
+        "Sepse kushton më lirë se vendi te dritarja",
+        "Sepse dëshiron të fotografojë retë",
+        "Sepse është më pranë kabinës së pilotit"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Teksti thotë: \"I already booked an aisle seat because I like stretching my legs.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l14-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso çfarë po paketon Albina për rehati në avion në «Next Month's Trip to Rome»:",
+      "sentenceWithBlank": "I am packing my soft ___ for the flight.",
+      "accepted": ["travel pillow"],
+      "options": ["travel pillow", "life jacket", "compass", "campsite"],
+      "explanationSq": "Albina shkruan: \"and I am packing my soft travel pillow.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l14-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Nga cila portë nisjeje dhe në çfarë ore niset fluturimi i Albinës?",
+      "options": [
+        "Nga porta katër në orën shtatë",
+        "Nga porta tetë në orën dhjetë",
+        "Nga porta gjashtë në orën nëntë në mëngjes",
+        "Nga porta dymbëdhjetë në mesditë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Paragrafi 2 thotë: \"Our flight leaves from departure gate six at nine o'clock in the morning.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l14-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso vendin pranë të cilit do të marrin nga një ekspres para hipjes:",
+      "sentenceWithBlank": "Before boarding, we are going to grab espresso near the ___ shop.",
+      "accepted": ["duty-free"],
+      "options": ["duty-free", "postcard", "runway", "hostel"],
+      "explanationSq": "Teksti thotë: \"we are going to grab espresso near the duty-free shop.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l14-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga email-i i Albinës dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "We are going to send you a colorful postcard from the city center!",
+      "options": [
+        "We are going to buy you a travel pillow from the airport!",
+        "We are going to send you a colorful postcard from the city center!",
+        "We are going to bring you fresh fruit from the local market!",
+        "We are going to show you our passport at the departure gate!"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Albina premton: \"send you a colorful postcard from the city center!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l14-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga fjalori i leximit: \"Kam rezervuar tashmë një vend në korridor.\"",
+      "tokens": ["I", "already", "booked", "an", "aisle", "seat", "a", "window", "is"],
+      "acceptedEn": [
+        "I already booked an aisle seat.",
+        "I already booked an aisle seat"
+      ],
+      "explanationSq": "Nga fjalori i leximit: \"I already booked an aisle seat.\"",
+      "errorTags": ["ALB_ARTICLE_OMISSION", "ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l14-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të kontrollojnë Albina dhe vëllai i saj para hipjes, sipas paragrafit të dytë?",
+      "options": [
+        "Çantat e tyre të vogla të shpinës",
+        "Busullën dhe pajisjet e kampingut",
+        "Biletat e tragetit të natës",
+        "Çelësat e dhomës së hotelit"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Teksti thotë: \"and check our small backpacks.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l14-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga paragrafi i dytë: \"Fluturimi ynë niset nga porta e nisjes gjashtë.\"",
+      "tokens": ["departure", "leaves", "Our", "six", "flight", "from", "gate"],
+      "acceptedEn": [
+        "Our flight leaves from departure gate six.",
+        "Our flight leaves from departure gate six"
+      ],
+      "explanationSq": "Rendi i saktë: \"Our flight leaves from departure gate six.\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l14-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cila veprimtari NUK përmendet në planet e Albinës për Romën?",
+      "options": [
+        "Të ecin pranë urave të famshme",
+        "Të hanë makarona të vërteta",
+        "Të dërgojnë një kartolinë nga qendra",
+        "Të flenë në një kamping malor"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Albina përmend urat e famshme, makaronat e vërteta dhe kartolinën — jo kamping malor.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l14-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe nga fjalori i leximit: \"Do të të dërgojmë një kartolinë plot ngjyra.\"",
+      "acceptedEn": [
+        "We are going to send you a colorful postcard.",
+        "We are going to send you a colorful postcard",
+        "We're going to send you a colorful postcard.",
+        "We're going to send you a colorful postcard"
+      ],
+      "hintSq": "Përdor 'We are going to send you a colorful postcard.'",
+      "explanationSq": "Nga fjalori i leximit: \"We are going to send you a colorful postcard.\"",
+      "errorTags": ["ALB_ADJ_POSITION"]
+    },
+    {
+      "id": "a1-u12-l14-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet nga email-i «Next Month's Trip to Rome» me kuptimin e saktë:",
+      "pairs": [
+        { "id": "p1", "en": "aisle seat", "sq": "vend në korridor" },
+        { "id": "p2", "en": "duty-free", "sq": "dyqan pa taksa doganore" },
+        { "id": "p3", "en": "famous bridges", "sq": "ura të famshme" },
+        { "id": "p4", "en": "talk soon", "sq": "flasim shpejt" }
+      ],
+      "explanationSq": "Fjalët dhe shprehjet kyçe nga email-i i Albinës për Sarën.",
+      "errorTags": []
+    }
+  ]
+}

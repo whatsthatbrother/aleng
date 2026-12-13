@@ -1,0 +1,418 @@
+{
+  "id": "a1-u11-l11-grammar-b",
+  "unitId": "a1-u11-hobbies",
+  "order": 14,
+  "day": 5,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Gramatikë B: Past Simple (foljet e rregullta, 20 të parregullta, didn't, Did...?)",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e Past Simple (pohore, mohore, pyetëse)",
+      "en": "+ Subject + verb-ed / V2 (went, saw)  •  - Subject + didn't + V1 (go, see)  •  ? Did + Subject + V1?",
+      "noteSq": "Past Simple përdoret për veprime të përfunduara në të shkuarën (yesterday, last weekend, two days ago). Forma është e njëjtë për të gjitha vetat (I/you/he/she/we/they)! Në mohore dhe pyetëse përdorim 'didn't' dhe 'Did', kurse folja kryesore kthehet në formën bazë (V1)."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Foljet e rregullta (-ed) dhe 20 foljet e parregullta më të shpeshta",
+      "headers": [
+        "Kategoria",
+        "Bazë (V1) -> Past Simple (V2)",
+        "Kuptimi"
+      ],
+      "rows": [
+        [
+          "Të rregullta (+ -ed)",
+          "play -> played • stay -> stayed • bake -> baked • visit -> visited",
+          "luajta • qëndrova • poqa • vizitova"
+        ],
+        [
+          "Të parregullta (1–5)",
+          "go -> went • see -> saw • have -> had • do -> did • make -> made",
+          "shkova • pashë • pata • bëra • krijova"
+        ],
+        [
+          "Të parregullta (6–10)",
+          "take -> took • come -> came • get -> got • give -> gave • eat -> ate",
+          "mora • erdha • mora/u bëra • dhashë • hëngra"
+        ],
+        [
+          "Të parregullta (11–15)",
+          "drink -> drank • buy -> bought • read -> read (/rɛd/) • write -> wrote • meet -> met",
+          "piva • bleva • lexova • shkrova • takova"
+        ],
+        [
+          "Të parregullta (16–20)",
+          "say -> said • tell -> told • leave -> left • feel -> felt • find -> found",
+          "thashë • tregova • u nisa/lashë • ndjeva • gjeta"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "5 shembuj në kontekst (klikoni fjalët për shqiptimin)",
+      "items": [
+        {
+          "en": "Last weekend I went fishing and saw two white swans.",
+          "sq": "Fundjavën e kaluar shkova për peshkim dhe pashë dy mjellma të bardha.",
+          "tokens": [
+            "Last",
+            "weekend",
+            "I",
+            "went",
+            "fishing",
+            "and",
+            "saw",
+            "two",
+            "white",
+            "swans"
+          ]
+        },
+        {
+          "en": "She bought a new sketchbook and wrote a short story.",
+          "sq": "Ajo bleu një bllok të ri skicash dhe shkroi një tregim të shkurtër.",
+          "tokens": [
+            "She",
+            "bought",
+            "a",
+            "new",
+            "sketchbook",
+            "and",
+            "wrote",
+            "a",
+            "short",
+            "story"
+          ]
+        },
+        {
+          "en": "We met our cousins, ate warm pizza, and drank hot tea.",
+          "sq": "Takuam kushërinjtë tanë, hëngrëm pica të ngrohta dhe pimë çaj të nxehtë.",
+          "tokens": [
+            "We",
+            "met",
+            "our",
+            "cousins",
+            "ate",
+            "warm",
+            "pizza",
+            "and",
+            "drank",
+            "hot",
+            "tea"
+          ]
+        },
+        {
+          "en": "He didn't go bowling because he felt tired after work.",
+          "sq": "Ai nuk shkoi për bowling sepse u ndie i lodhur pas pune.",
+          "tokens": [
+            "He",
+            "didn't",
+            "go",
+            "bowling",
+            "because",
+            "he",
+            "felt",
+            "tired",
+            "after",
+            "work"
+          ]
+        },
+        {
+          "en": "Did you find your paintbrush and take photos by the lake?",
+          "sq": "A e gjete furçën e pikturës dhe a bëre fotografi pranë liqenit?",
+          "tokens": [
+            "Did",
+            "you",
+            "find",
+            "your",
+            "paintbrush",
+            "and",
+            "take",
+            "photos",
+            "by",
+            "the",
+            "lake"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabimi nr. 1 i shqipfolësve me 'didn't' dhe 'Did...?'",
+      "wrong": "I didn't went to the lake. / Did you saw my brother?",
+      "right": "I didn't go to the lake. / Did you see my brother?",
+      "whySq": "Në shqip folja mbetet në të shkuarën ('nuk shkova', 'a e pe?'), por në anglisht 'didn't' dhe 'Did' e mbajnë vetë kohën e shkuar — folja pas tyre kthehet GJITHMONË në formën bazë ('go', 'see', 'play')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjali mohore në Past Simple është plotësisht e saktë?",
+      "options": [
+        "We didn't went kayaking on Sunday.",
+        "We didn't go kayaking on Sunday.",
+        "We don't went kayaking on Sunday.",
+        "We didn't going kayaking on Sunday."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'didn't' vendoset gjithmonë forma bazë e foljes ('go'), kurrë 'went'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila është forma e saktë në Past Simple për foljen e parregullt 'buy' (blej)?",
+      "options": [
+        "buyed",
+        "brought",
+        "bought",
+        "baught"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "E shkuara e 'buy' është 'bought' (/bɔːt/). ('Brought' është e shkuara e 'bring'.)"
+    }
+  ],
+  "grammarTopic": {
+    "id": "gr-a1-u11-past-simple-reg-irreg",
+    "slug": "past-simple-regular-and-irregular",
+    "titleSq": "Past Simple: foljet e rregullta (-ed), 20 foljet e parregullta, didn't dhe Did...?",
+    "explanationSq": "Past Simple shpreh veprime të përfunduara në të shkuarën (yesterday, last weekend, last week). Foljet e rregullta marrin '-ed' (played, visited, baked), ndërsa foljet e parregullta kanë formë të veçantë (go->went, see->saw, have->had, do->did, make->made, take->took, come->came, get->got, give->gave, eat->ate, drink->drank, buy->bought, read->read, write->wrote, meet->met, say->said, tell->told, leave->left, feel->felt, find->found). Për mohore përdorim 'didn't + V1' dhe për pyetje 'Did + kryefjalë + V1?'.",
+    "albanianContrastSq": "Në shqip edhe në mohore e pyetje folja qëndron në të shkuarën ('nuk shkova', 'a pe?'), kurse në anglisht folja ndihmëse 'did / didn't' e merr kohën e shkuar dhe folja kryesore kthehet në formën bazë ('didn't go', 'Did you see?'). Gjithashtu kujdes shqiptimin e 'read' në Past Simple: shkruhet njësoj por lexohet /rɛd/ (si ngjyra 'red').",
+    "commonErrors": [
+      {
+        "wrong": "I didn't went to the book club.",
+        "right": "I didn't go to the book club.",
+        "noteSq": "Pas 'didn't' përdoret gjithmonë forma bazë ('go'), kurrë V2 ('went').",
+        "errorTag": "ALB_DO_SUPPORT"
+      },
+      {
+        "wrong": "Did you saw the football match?",
+        "right": "Did you see the football match?",
+        "noteSq": "Me 'Did' në pyetje, folja kryesore kthehet në formën bazë ('see').",
+        "errorTag": "ALB_DO_SUPPORT"
+      },
+      {
+        "wrong": "She buyed a watercolor set yesterday.",
+        "right": "She bought a watercolor set yesterday.",
+        "noteSq": "'Buy' është folje e parregullt: buy -> bought (jo 'buyed').",
+        "errorTag": "ALB_SPELLING_PRONUNCIATION"
+      }
+    ],
+    "cefr": "A1"
+  },
+  "exercises": [
+    {
+      "id": "a1-u11-l11-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh formën e saktë në Past Simple: \"Yesterday we ___ fresh sandwiches by the lake.\"",
+      "options": [
+        "eated",
+        "ate",
+        "eat",
+        "eaten"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Eat' është folje e parregullt: eat -> ate.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l11-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje në Past Simple është formuar saktë?",
+      "options": [
+        "Did you went fishing with your uncle?",
+        "Do you went fishing with your uncle?",
+        "Did you go fishing with your uncle?",
+        "Went you fishing with your uncle?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pyetja në Past Simple formohet me 'Did + kryefjalë + folje bazë (go)'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l11-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën Past Simple të foljes 'take' (marr/bëj foto):",
+      "sentenceWithBlank": "They ___ lots of funny photos on the grassy shore.",
+      "accepted": [
+        "took"
+      ],
+      "options": [
+        "took",
+        "taked",
+        "take",
+        "taking"
+      ],
+      "explanationSq": "'Take' është folje e parregullt: take -> took.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l11-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën mohore në Past Simple ('not feel'):",
+      "sentenceWithBlank": "We ___ tired at all after kayaking.",
+      "accepted": [
+        "didn't feel",
+        "did not feel"
+      ],
+      "options": [
+        "didn't feel",
+        "didn't felt",
+        "don't felt",
+        "not felt"
+      ],
+      "explanationSq": "Mohore në Past Simple: 'didn't + formë bazë (feel)', kurrë 'didn't felt'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l11-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cili çift i foljeve të parregullta është plotësisht i saktë?",
+      "options": [
+        "leave -> leaved, find -> finded",
+        "drink -> drinked, write -> writed",
+        "meet -> meeted, tell -> telled",
+        "leave -> left, find -> found"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Format e sakta të parregullta janë: leave -> left dhe find -> found.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l11-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë në Past Simple dhe zgjidh tekstin e saktë (kujdes shqiptimin e 'read' /rɛd/):",
+      "audioTextEn": "I stayed home and read two chapters of my novel.",
+      "options": [
+        "I stayed home and read two chapters of my novel.",
+        "I stay home and read two chapters of my novel.",
+        "I stayed home and wrote two chapters of my novel.",
+        "I left home and read two chapters of my novel."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Read' në Past Simple shkruhet njësoj, por shqiptohet /rɛd/. Dëgjohet 'stayed' dhe 'read'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l11-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Plotëso fjalinë: \"Last Sunday, Ema ___ her cousins and ___ an apple pie.\"",
+      "options": [
+        "meet / bake",
+        "met / baked",
+        "meeted / baked",
+        "met / boke"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Meet' është e parregullt ('met'), ndërsa 'bake' është e rregullt ('baked').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l11-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mohore: \"Ai nuk bleu një tabelë të re shahu.\"",
+      "tokens": [
+        "He",
+        "didn't",
+        "buy",
+        "a",
+        "new",
+        "chessboard",
+        "bought",
+        "doesn't",
+        "the"
+      ],
+      "acceptedEn": [
+        "He didn't buy a new chessboard.",
+        "He didn't buy a new chessboard"
+      ],
+      "explanationSq": "Pas 'didn't' përdoret forma bazë 'buy', jo 'bought'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l11-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për pyetjen: \"Çfarë bëre të dielën në mbrëmje?\"",
+      "tokens": [
+        "do",
+        "What",
+        "Sunday",
+        "did",
+        "on",
+        "you",
+        "evening"
+      ],
+      "acceptedEn": [
+        "What did you do on Sunday evening?",
+        "What did you do on Sunday evening"
+      ],
+      "explanationSq": "Rendi në pyetjet me WH në Past Simple: 'What + did + you + do + ...?'",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l11-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me Past Simple të foljes 'give' (jap):",
+      "sentenceWithBlank": "My sister ___ me a thin paintbrush for my birthday.",
+      "accepted": [
+        "gave"
+      ],
+      "options": [
+        "gave",
+        "gived",
+        "give",
+        "gives"
+      ],
+      "explanationSq": "'Give' është folje e parregullt: give -> gave.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l11-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ne u nisëm nga shtëpia në shtatë e gjysmë.\"",
+      "acceptedEn": [
+        "We left home at seven thirty.",
+        "We left home at seven thirty",
+        "We left home at 7:30.",
+        "We left home at 7:30"
+      ],
+      "hintSq": "Përdor Past Simple të 'leave' ('left').",
+      "explanationSq": "'Leave home' në Past Simple bëhet 'left home': \"We left home at seven thirty.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l11-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh foljet bazë (V1) me format e tyre të parregullta në Past Simple (V2):",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "make",
+          "sq": "made (bëra / krijova)"
+        },
+        {
+          "id": "p2",
+          "en": "come",
+          "sq": "came (erdha)"
+        },
+        {
+          "id": "p3",
+          "en": "drink",
+          "sq": "drank (piva)"
+        },
+        {
+          "id": "p4",
+          "en": "say",
+          "sq": "said (thashë)"
+        }
+      ],
+      "explanationSq": "Këto janë katër nga 20 foljet më të shpeshta të parregullta në anglisht.",
+      "errorTags": []
+    }
+  ]
+}

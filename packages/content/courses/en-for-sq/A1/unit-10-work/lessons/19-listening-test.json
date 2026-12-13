@@ -1,0 +1,318 @@
+{
+  "id": "a1-u10-l19-listening-test",
+  "unitId": "a1-u10-work",
+  "order": 23,
+  "day": 7,
+  "section": 5,
+  "type": "listening",
+  "titleSq": "Test dëgjimi: Bisedë në dhomën e pushimit",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-dial-u10-team-lunch",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Testi i dëgjimit: Chatting in the Breakroom",
+      "en": "Were you a software developer...? • No, I wasn't! • I can write clean code, though I can't draw!",
+      "noteSq": "Rina (dizajnere) dhe Klevisi (programues) bisedojnë gjatë pushimit të drekës në 'breakroom' për punët e mëparshme dhe aftësitë e tyre."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe të dialogut të testit",
+      "items": [
+        {
+          "en": "Hey Klevis! Were you a software developer at your previous job too?",
+          "sq": "Hej Klevis! A ishe zhvillues softueri edhe në punën tënde të mëparshme?",
+          "tokens": [
+            "Hey",
+            "Klevis",
+            "Were",
+            "you",
+            "a",
+            "software",
+            "developer",
+            "at",
+            "your",
+            "previous",
+            "job",
+            "too"
+          ]
+        },
+        {
+          "en": "No, I wasn't! Three years ago, I was a part-time tutor and a cafe waiter.",
+          "sq": "Jo, nuk isha! Para tri vitesh isha mësues me kohë të pjesshme dhe kamarier kafeneje.",
+          "tokens": [
+            "No",
+            "I",
+            "wasn't",
+            "Three",
+            "years",
+            "ago",
+            "I",
+            "was",
+            "a",
+            "part-time",
+            "tutor",
+            "and",
+            "a",
+            "cafe",
+            "waiter"
+          ]
+        },
+        {
+          "en": "I can write clean code and explain technical ideas simply, though I can't draw at all!",
+          "sq": "Di të shkruaj kod të pastër dhe të shpjegoj ide teknike thjesht, megjithëse nuk di të vizatoj fare!",
+          "tokens": [
+            "I",
+            "can",
+            "write",
+            "clean",
+            "code",
+            "and",
+            "explain",
+            "technical",
+            "ideas",
+            "simply",
+            "though",
+            "I",
+            "can't",
+            "draw",
+            "at",
+            "all"
+          ]
+        },
+        {
+          "en": "Let us grab a coffee in the breakroom before the two o'clock meeting.",
+          "sq": "Le të marrim nga një kafe në dhomën e pushimit para takimit të orës dy.",
+          "tokens": [
+            "Let",
+            "us",
+            "grab",
+            "a",
+            "coffee",
+            "in",
+            "the",
+            "breakroom",
+            "before",
+            "the",
+            "two",
+            "o'clock",
+            "meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Vëmendje në test: 'Were you...?' -> 'No, I wasn't!'",
+      "wrong": "Were you a software developer before? — No, I weren't!",
+      "right": "Were you a software developer before? — No, I wasn't!",
+      "whySq": "Pyetja përdor 'you -> were', por kur përgjigjesh për veten ('I'), kthehet në 'I was / I wasn't'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l19-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Bisedë në dhomën e pushimit», çfarë pune bënte Klevisi para tri vitesh?",
+      "options": [
+        "Mësues me kohë të pjesshme dhe kamarier kafeneje",
+        "Kontabilist në bankë dhe menaxher projektesh",
+        "Arkitekt në studio dhe shofer autobusi",
+        "Gazetar lokal dhe rrobaqepës me kohë të plotë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Klevisi thotë: \"Three years ago, I was a part-time tutor and a cafe waiter.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l19-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Si i përshkruan Klevisi oraret dhe kolegët e punës së tij të mëparshme?",
+      "options": [
+        "Oraret ishin të shkurtra, por kolegët ishin shumë të rreptë në çdo detyrë",
+        "Oraret ishin të lodhshme, por kolegët ishin të sjellshëm dhe mbështetës",
+        "Oraret ishin fleksibël dhe punonte gjithmonë nga shtëpia",
+        "Oraret ishin vetëm paradite dhe nuk kishte asnjë koleg"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Klevisi thotë: \"Yes, they were tiring, but my coworkers were super kind and supportive.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l19-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cilat dy aftësi përmend Klevisi se di t'i përdorë më mirë në projektet aktuale?",
+      "options": [
+        "Të vizatojë postera reklamash dhe të gatuajë makarona të freskëta",
+        "Të riparojë printera të vjetër dhe të shesë libra në qendër",
+        "Të shkruajë kod të pastër dhe të shpjegojë ide teknike thjesht",
+        "Të kontrollojë fatura mujore dhe të drejtojë klinikën e qytetit"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Klevisi thotë: \"I can write clean code and explain technical ideas simply.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l19-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Pse thotë Rina se ajo dhe Klevisi bëjnë një ekip të mirë?",
+      "options": [
+        "Sepse të dy punojnë me kohë të pjesshme çdo të premte nga shtëpia në qendër",
+        "Sepse të dy kanë studiuar arkitekturë në Prishtinë",
+        "Sepse të dy dinë të përdorin skanerin e ri shpejt",
+        "Sepse ajo di të dizajnojë grafika dhe ai di ta ndërtojë aplikacionin"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Rina thotë: \"I can design graphics, and you can build the app!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l19-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen hapëse të Rinës dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Hey Klevis! Were you a software developer at your previous job too?",
+      "options": [
+        "Hey Klevis! Were you a software developer at your previous job too?",
+        "Hey Klevis! Were your hours very long at your previous job too?",
+        "Hey Klevis! What skills can you use best in our current projects?",
+        "Hey Klevis! Let us grab a coffee before the two o'clock meeting."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Rina e hap bisedën me: \"Hey Klevis! Were you a software developer at your previous job too?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l19-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e Klevisit dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Let us grab a coffee in the breakroom before the two o'clock meeting.",
+      "options": [
+        "Le të skanojmë kontratën në zyrë para takimit të orës tre.",
+        "Le të marrim nga një kafe në dhomën e pushimit para takimit të orës dy.",
+        "Le të pyesim menaxherin për pagën para fundit të javës.",
+        "Le të vendosim çantat pranë dollapit para se të nisë orari."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Klevisi propozon të marrin nga një kafe në 'breakroom' para takimit të orës 2.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l19-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në replikën e Klevisit (\"nuk di të vizatoj fare!\"):",
+      "sentenceWithBlank": "I can write clean code, though I can't ___ at all!",
+      "accepted": [
+        "draw"
+      ],
+      "options": [
+        "draw",
+        "build",
+        "grab",
+        "explain"
+      ],
+      "explanationSq": "Klevisi thotë: \"though I can't draw at all!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l19-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso mbiemrin që përdor Klevisi për kolegët e tij të mëparshëm (\"mbështetës\"):",
+      "sentenceWithBlank": "My coworkers were super kind and ___.",
+      "accepted": [
+        "supportive"
+      ],
+      "options": [
+        "supportive",
+        "tiring",
+        "previous",
+        "technical"
+      ],
+      "explanationSq": "Klevisi thotë: \"my coworkers were super kind and supportive.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l19-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen e Rinës: \"A ishin oraret e tua shumë të gjata atëherë?\"",
+      "tokens": [
+        "Were",
+        "your",
+        "hours",
+        "very",
+        "long",
+        "back",
+        "then",
+        "Was",
+        "did",
+        "are"
+      ],
+      "acceptedEn": [
+        "Were your hours very long back then?",
+        "Were your hours very long back then"
+      ],
+      "explanationSq": "Rina pyet: \"Were your hours very long back then?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l19-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga replika e Rinës: \"Unë di të dizajnoj grafika.\"",
+      "tokens": [
+        "graphics",
+        "can",
+        "design",
+        "I"
+      ],
+      "acceptedEn": [
+        "I can design graphics.",
+        "I can design graphics"
+      ],
+      "explanationSq": "Rina thotë: \"I can design graphics.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l19-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht nga dialogu: \"Cilat aftësi mund të përdorësh më mirë në projektet tona aktuale?\"",
+      "acceptedEn": [
+        "What skills can you use best in our current projects?",
+        "What skills can you use best in our current projects"
+      ],
+      "hintSq": "Përdor 'What skills can you use best in our current projects?'",
+      "explanationSq": "Kujdes 'current projects' (jo 'actual projects'): \"What skills can you use best in our current projects?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l19-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat nga dialogu «Bisedë në dhomën e pushimit» me kuptimin e tyre:",
+      "pairs": [
+        {
+          "id": "a1-u10-l19-ex12-p1",
+          "en": "previous job",
+          "sq": "puna e mëparshme"
+        },
+        {
+          "id": "a1-u10-l19-ex12-p2",
+          "en": "part-time tutor",
+          "sq": "mësues me kohë të pjesshme"
+        },
+        {
+          "id": "a1-u10-l19-ex12-p3",
+          "en": "clean code",
+          "sq": "kod i pastër"
+        },
+        {
+          "id": "a1-u10-l19-ex12-p4",
+          "en": "two o'clock meeting",
+          "sq": "takimi i orës dy"
+        }
+      ],
+      "explanationSq": "Të lumtë! E kalove me sukses testin e dëgjimit të Njësisë 10.",
+      "errorTags": []
+    }
+  ]
+}

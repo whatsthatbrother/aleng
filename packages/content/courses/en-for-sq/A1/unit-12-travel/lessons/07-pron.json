@@ -1,0 +1,231 @@
+{
+  "id": "a1-u12-l07-pron",
+  "unitId": "a1-u12-travel",
+  "order": 8,
+  "day": 2,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Theksi i fjalës në fjalorin e udhëtimit",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Theksi në rrokjen e 1-rë kundrejt rrokjes së 2-të",
+      "en": "Emra të përbërë: AIR-port, PASS-port, POST-card, LUG-gage • Të tjera: ho-TEL, re-SERVE, de-PART",
+      "noteSq": "Në shqip themi 'pa-sa-POR-të' ose 'ho-TEL', por në anglisht emrat e përbërë të udhëtimit (AIRport, PASSport, POSTcard, CAMPsite, LUGgage) e mbajnë theksin fort në rrokjen e PARË, ndërsa 'hoTEL', 'reSERVE' dhe 'dePART' në rrokjen e dytë."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Krahasimi i theksit te fjalët e udhëtimit",
+      "headers": [
+        "Theksi në rrokjen e 1-rë",
+        "IPA",
+        "Theksi në rrokjen e 2-të",
+        "IPA"
+      ],
+      "rows": [
+        ["AIR-port", "/ˈɛrpɔːrt/", "ho-TEL", "/hoʊˈtɛl/"],
+        ["PASS-port", "/ˈpæspɔːrt/", "re-SERVE", "/rɪˈzɜːrv/"],
+        ["POST-card", "/ˈpoʊstkɑːrd/", "de-PART", "/dɪˈpɑːrt/"],
+        ["LUG-gage", "/ˈlʌɡɪdʒ/", "ar-RIVE", "/əˈraɪv/"]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Dëgjo dhe dallo theksin në fjali reale",
+      "items": [
+        {
+          "en": "Please show your passport at the airport departure gate.",
+          "sq": "Ju lutem tregoni pasaportën te porta e nisjes në aeroport.",
+          "tokens": ["Please", "show", "your", "passport", "at", "the", "airport", "departure", "gate"]
+        },
+        {
+          "en": "We are going to leave our luggage at the hotel.",
+          "sq": "Do ta lëmë bagazhin tonë në hotel.",
+          "tokens": ["We", "are", "going", "to", "leave", "our", "luggage", "at", "the", "hotel"]
+        },
+        {
+          "en": "I want to reserve a quiet room near the station.",
+          "sq": "Dua të rezervoj një dhomë të qetë pranë stacionit.",
+          "tokens": ["I", "want", "to", "reserve", "a", "quiet", "room", "near", "the", "station"]
+        },
+        {
+          "en": "Our train will depart after I buy a postcard.",
+          "sq": "Treni ynë do të niset pasi të blej një kartolinë.",
+          "tokens": ["Our", "train", "will", "depart", "after", "I", "buy", "a", "postcard"]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabimi tipik i shqipfolësve me theksin dhe shkronjat e heshtura",
+      "wrong": "pass-PORT / air-PORT / aj-sël (për 'aisle')",
+      "right": "PASS-port / AIR-port / /aɪl/ (pa 's' te 'aisle')",
+      "whySq": "Vendos theksin në fillim te 'PASSport' e 'AIRport', ruaje në fund te 'hoTEL' e 'dePART', dhe mos e shqipto kurrë 's'-në te fjala 'aisle'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l07-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila rrokje theksohet në anglisht te fjala \"airport\"?",
+      "options": [
+        "Rrokja e dytë në fund (air-PORT)",
+        "Rrokja e parë (AIR-port)",
+        "Të dyja rrokjet njësoj",
+        "Asnjëra nuk ka theks"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Emri i përbërë 'airport' theksohet fort në rrokjen e parë: AIR-port (/ˈɛrpɔːrt/).",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l07-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë e ka theksin në rrokjen e DYTË në anglisht?",
+      "options": [
+        "PASSport",
+        "LUGgage",
+        "hoTEL",
+        "POSTcard"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'hoTEL' (/hoʊˈtɛl/) theksohet në rrokjen e dytë, ndërsa 'PASSport', 'LUGgage' dhe 'POSTcard' në të parën.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l07-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën me theks në rrokjen e parë dhe zgjidh atë që dëgjon:",
+      "audioTextEn": "passport",
+      "options": [
+        "passport",
+        "reserve",
+        "depart",
+        "hotel"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjala e dëgjuar është 'PASSport' (/ˈpæspɔːrt/) me theks në rrokjen e parë.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l07-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo foljen me theks në rrokjen e dytë dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "reserve",
+      "options": [
+        "postcard",
+        "luggage",
+        "airport",
+        "reserve"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'reSERVE' (/rɪˈzɜːrv/ = rezervoj) e ka theksin në rrokjen e dytë.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l07-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Si shqiptohet saktë fjala \"aisle\" (vend në korridor)?",
+      "options": [
+        "/aɪl/ — shkronja 's' nuk lexohet fare",
+        "/aɪsl/ — me 's' të fortë në mes",
+        "/eɪzəl/ — si fjalë dyrrokëshe",
+        "/iːsl/ — me 'i' të gjatë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Te fjala 'aisle', shkronja 's' është e heshtur, ndaj shqiptohet /aɪl/ (njësoj si 'I'll').",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l07-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me theks në rrokjen e dytë që do të thotë 'nisem':",
+      "sentenceWithBlank": "Our evening train will ___ at seven o'clock.",
+      "accepted": ["depart"],
+      "options": ["depart", "postcard", "luggage", "passport"],
+      "explanationSq": "'dePART' (/dɪˈpɑːrt/) do të thotë 'nisem' dhe ka theksin në rrokjen e dytë.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l07-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën dhe zgjidh variantin që dëgjon:",
+      "audioTextEn": "postcard",
+      "options": [
+        "passport",
+        "postcard",
+        "platform",
+        "depart"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjala e dëgjuar është 'POSTcard' (/ˈpoʊstkɑːrd/) me theks në rrokjen e parë.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l07-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cili çift fjalësh ka të DYJA fjalët me theks në rrokjen e PARË?",
+      "options": [
+        "hoTEL dhe dePART",
+        "reSERVE dhe AIRport",
+        "dePART dhe PASSport",
+        "LUGgage dhe POSTcard"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Si 'LUGgage' (/ˈlʌɡɪdʒ/) ashtu edhe 'POSTcard' (/ˈpoʊstkɑːrd/) theksohen në rrokjen e parë.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l07-ex09",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilën fjalë udhëtimi me modelin e saktë të theksit:",
+      "pairs": [
+        { "id": "p1", "en": "AIR-port", "sq": "aeroport (rrokja e 1-rë)" },
+        { "id": "p2", "en": "ho-TEL", "sq": "hotel (rrokja e 2-të)" },
+        { "id": "p3", "en": "re-SERVE", "sq": "rezervoj (rrokja e 2-të)" },
+        { "id": "p4", "en": "LUG-gage", "sq": "bagazh (rrokja e 1-rë)" }
+      ],
+      "explanationSq": "Dallimi i qartë mes theksit në rrokjen e parë dhe rrokjes së dytë e bën shqiptimin shumë natyral.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l07-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e plotë dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "We are going to leave our luggage at the hotel.",
+      "options": [
+        "We are going to leave our passport at the airport.",
+        "We are going to leave our postcards at the station.",
+        "We are going to leave our luggage at the hotel.",
+        "We are going to reserve our tickets at the hotel."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fjalia kombinon 'LUGgage' (rrokja e 1-rë) dhe 'hoTEL' (rrokja e 2-të).",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l07-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e shqiptimit: \"Ju lutem tregoni pasaportën në aeroport.\"",
+      "tokens": ["Please", "show", "your", "passport", "at", "the", "airport", "in", "hotel", "are"],
+      "acceptedEn": [
+        "Please show your passport at the airport.",
+        "Please show your passport at the airport"
+      ],
+      "explanationSq": "Praktiko me zë të lartë: 'Please show your PASSport at the AIRport.'",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l07-ex12",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me theks në rrokjen e dytë në këtë fjali hoteli:",
+      "sentenceWithBlank": "Let us ___ a double room before July.",
+      "accepted": ["reserve"],
+      "options": ["reserve", "airport", "suitcase", "backpack"],
+      "explanationSq": "'reSERVE' (/rɪˈzɜːrv/) do të thotë 'rezervoj'.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    }
+  ]
+}

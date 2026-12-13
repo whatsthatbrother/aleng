@@ -1,0 +1,366 @@
+{
+  "id": "a1-u11-l07-pron",
+  "unitId": "a1-u11-hobbies",
+  "order": 8,
+  "day": 3,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Mbaresa -ed (/t/, /d/, /ɪd/)",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Tri mënyrat e shqiptimit të mbaresës '-ed' në Past Simple",
+      "en": "-ed -> /t/ (worked, baked)  •  /d/ (played, stayed)  •  /ɪd/ (visited, wanted)",
+      "noteSq": "Shkronja 'e' te '-ed' NUK lexohet pothuajse kurrë! Ajo formon rrokje të re (/ɪd/) VETËM kur folja mbaron me tingullin /t/ ose /d/ (visit -> visited, want -> wanted)."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Rregulli i artë për /t/, /d/ dhe /ɪd/",
+      "headers": [
+        "Shqiptimi",
+        "Kur përdoret?",
+        "Shembuj",
+        "IPA"
+      ],
+      "rows": [
+        [
+          "/t/",
+          "Pas tingujve të pazëshëm (p, k, f, s, sh, ch)",
+          "worked, baked, watched",
+          "/wɜːrkt/, /beɪkt/"
+        ],
+        [
+          "/d/",
+          "Pas zanoreve dhe tingujve të zëshëm (l, n, r, v, y)",
+          "played, stayed, listened",
+          "/pleɪd/, /steɪd/"
+        ],
+        [
+          "/ɪd/",
+          "VETËM pas tingullit /t/ ose /d/",
+          "visited, wanted, painted",
+          "/ˈvɪzɪtɪd/, /ˈwɑːntɪd/"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Dëgjo dhe dallo mbaresën '-ed' në fjali",
+      "items": [
+        {
+          "en": "She baked a cake and played chess with her brother.",
+          "sq": "Ajo poqi një tortë dhe luajti shah me vëllanë.",
+          "tokens": [
+            "She",
+            "baked",
+            "a",
+            "cake",
+            "and",
+            "played",
+            "chess",
+            "with",
+            "her",
+            "brother"
+          ]
+        },
+        {
+          "en": "We visited the museum and stayed until five o'clock.",
+          "sq": "Ne vizituam muzeun dhe qëndruam deri në orën pesë.",
+          "tokens": [
+            "We",
+            "visited",
+            "the",
+            "museum",
+            "and",
+            "stayed",
+            "until",
+            "five",
+            "o'clock"
+          ]
+        },
+        {
+          "en": "He worked hard all week and wanted a quiet Sunday.",
+          "sq": "Ai punoi fort gjithë javën dhe deshi një të diel të qetë.",
+          "tokens": [
+            "He",
+            "worked",
+            "hard",
+            "all",
+            "week",
+            "and",
+            "wanted",
+            "a",
+            "quiet",
+            "Sunday"
+          ]
+        },
+        {
+          "en": "They watched a comedy movie and laughed together.",
+          "sq": "Ata panë një film komedi dhe qeshën bashkë.",
+          "tokens": [
+            "They",
+            "watched",
+            "a",
+            "comedy",
+            "movie",
+            "and",
+            "laughed",
+            "together"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabimi më i shpeshtë i shqipfolësve me '-ed'",
+      "wrong": "I work-ed and play-ed yesterday. (me dy rrokje)",
+      "right": "I worked (/wɜːrkt/) and played (/pleɪd/) yesterday. (një rrokje)",
+      "whySq": "Fjalët 'worked', 'baked', 'played' dhe 'stayed' kanë vetëm NJË rrokje. Vetëm pas 't' ose 'd' ('visited', 'wanted') shtohet rrokja /ɪd/."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë i shqiptimit",
+      "promptSq": "Cila folje e ka mbaresën '-ed' të shqiptuar si rrokje më vete /ɪd/?",
+      "options": [
+        "worked",
+        "played",
+        "visited",
+        "baked"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Visit' mbaron me tingullin /t/, prandaj 'visited' shqiptohet /ˈvɪzɪtɪd/ me rrokje shtesë /ɪd/."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u11-l07-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Si shqiptohet mbaresa '-ed' te folja 'worked'?",
+      "options": [
+        "Si tingulli /t/ (/wɜːrkt/)",
+        "Si tingulli /d/ (/wɜːrkd/)",
+        "Si rrokja /ɪd/ (/wɜːrkɪd/)",
+        "Si /z/ (/wɜːrkz/)"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Work' mbaron me tingullin e pazëshëm /k/, prandaj '-ed' shqiptohet /t/: /wɜːrkt/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l07-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Si shqiptohet mbaresa '-ed' te folja 'played'?",
+      "options": [
+        "Si rrokja /ɪd/ (/pleɪɪd/)",
+        "Si tingulli /d/ (/pleɪd/)",
+        "Si tingulli /t/ (/pleɪt/)",
+        "Si /s/ (/pleɪs/)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Play' mbaron me tingull zanor (të zëshëm), prandaj '-ed' shqiptohet /d/: /pleɪd/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l07-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila nga këto folje e shqipton '-ed' si /ɪd/ (me një rrokje shtesë)?",
+      "options": [
+        "baked",
+        "stayed",
+        "wanted",
+        "watched"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Want' mbaron me /t/, ndaj 'wanted' shqiptohet /ˈwɑːntɪd/ me rrokjen /ɪd/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l07-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo foljen në Past Simple dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "baked",
+      "options": [
+        "stayed",
+        "visited",
+        "wanted",
+        "baked"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjala e dëgjuar është 'baked' (/beɪkt/) — mbaresa '-ed' tingëllon si /t/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l07-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo foljen dhe zgjidh grupin e saktë të shqiptimit:",
+      "audioTextEn": "visited",
+      "options": [
+        "visited — shqiptohet me /ɪd/",
+        "visited — shqiptohet me /t/",
+        "visited — shqiptohet me /d/",
+        "visited — 'd' është e heshtur"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Visited' (/ˈvɪzɪtɪd/) ka tingullin /t/ para '-ed', prandaj dëgjohet rrokja /ɪd/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l07-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cili çift foljesh e ka të njëjtin shqiptim /t/ në fund?",
+      "options": [
+        "played / stayed",
+        "worked dhe baked",
+        "visited dhe wanted",
+        "stayed dhe visited"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Të dyja foljet 'work' dhe 'bake' mbarojnë me /k/ (tingull i pazëshëm), ndaj 'worked' dhe 'baked' mbarojnë me /t/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l07-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh versionin e saktë me foljet në Past Simple:",
+      "audioTextEn": "She baked a cake and played chess with her brother.",
+      "options": [
+        "She bakes a cake and plays chess with her brother.",
+        "She baked a cake and stayed home with her brother.",
+        "She baked a cake and played chess with her brother.",
+        "She visited a cafe and played chess with her brother."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Në fjali dëgjohen 'baked' (/beɪkt/) dhe 'played' (/pleɪd/).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l07-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë me foljen e rregullt në Past Simple ('stay' -> /d/):",
+      "sentenceWithBlank": "We visited the museum and ___ until five o'clock.",
+      "accepted": [
+        "stayed"
+      ],
+      "options": [
+        "stayed",
+        "stay",
+        "staying",
+        "stays"
+      ],
+      "explanationSq": "'Stayed' (/steɪd/) shqiptohet me /d/ pa shtuar rrokje të dytë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l07-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e rregullt në Past Simple ('paint' -> /ɪd/):",
+      "sentenceWithBlank": "Bora ___ blue mountains in her sketchbook yesterday.",
+      "accepted": [
+        "painted"
+      ],
+      "options": [
+        "painted",
+        "paint",
+        "paints",
+        "painting"
+      ],
+      "explanationSq": "Meqë 'paint' mbaron me /t/, 'painted' shqiptohet /ˈpeɪntɪd/ me /ɪd/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l07-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ne vizituam muzeun dhe qëndruam deri në orën pesë.\"",
+      "tokens": [
+        "We",
+        "visited",
+        "the",
+        "museum",
+        "and",
+        "stayed",
+        "until",
+        "five",
+        "o'clock",
+        "visit",
+        "stay"
+      ],
+      "acceptedEn": [
+        "We visited the museum and stayed until five o'clock.",
+        "We visited the museum and stayed until five o'clock"
+      ],
+      "explanationSq": "'Visited' (/ɪd/) dhe 'stayed' (/d/) janë dy folje të rregullta me shqiptim të ndryshëm të '-ed'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l07-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ajo poqi një tortë dhe luajti shah.\"",
+      "tokens": [
+        "cake",
+        "She",
+        "and",
+        "baked",
+        "played",
+        "a",
+        "chess"
+      ],
+      "acceptedEn": [
+        "She baked a cake and played chess.",
+        "She baked a cake and played chess"
+      ],
+      "explanationSq": "'Baked' (/beɪkt/) dhe 'played' (/pleɪd/) shqiptohen të dyja me një rrokje.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l07-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilën folje me grupin e saktë të shqiptimit të mbaresës '-ed':",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "worked",
+          "sq": "/t/ — një rrokje (/wɜːrkt/)"
+        },
+        {
+          "id": "p2",
+          "en": "stayed",
+          "sq": "/d/ — një rrokje (/steɪd/)"
+        },
+        {
+          "id": "p3",
+          "en": "wanted",
+          "sq": "/ɪd/ — dy rrokje (/ˈwɑːntɪd/)"
+        },
+        {
+          "id": "p4",
+          "en": "baked",
+          "sq": "/t/ — një rrokje (/beɪkt/)"
+        }
+      ],
+      "explanationSq": "Mbaj mend: /ɪd/ përdoret vetëm pas tingujve /t/ dhe /d/ ('wanted', 'visited').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    }
+  ]
+}

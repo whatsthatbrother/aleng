@@ -2,9 +2,11 @@
   "id": "a1-u10-l02-grammar",
   "unitId": "a1-u10-work",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "Can / Can't dhe 'False Friends' të punës",
-  "estMinutes": 5,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
@@ -79,6 +81,52 @@
             "local",
             "bookshop"
           ]
+        },
+        {
+          "en": "He can drive a company van, but he can't fix engines.",
+          "sq": "Ai di të ngasë një furgon kompanie, por nuk di të rregullojë motorë.",
+          "tokens": [
+            "He",
+            "can",
+            "drive",
+            "a",
+            "company",
+            "van",
+            "but",
+            "he",
+            "can't",
+            "fix",
+            "engines"
+          ]
+        },
+        {
+          "en": "Can you organize these folders before the morning meeting?",
+          "sq": "A mund t'i organizosh këto dosje para mbledhjes së mëngjesit?",
+          "tokens": [
+            "Can",
+            "you",
+            "organize",
+            "these",
+            "folders",
+            "before",
+            "the",
+            "morning",
+            "meeting"
+          ]
+        },
+        {
+          "en": "My current office is near the public library.",
+          "sq": "Zyra ime e tanishme është pranë bibliotekës publike.",
+          "tokens": [
+            "My",
+            "current",
+            "office",
+            "is",
+            "near",
+            "the",
+            "public",
+            "library"
+          ]
         }
       ]
     },
@@ -88,6 +136,36 @@
       "wrong": "She can to drive a car. / I bought pens at the library.",
       "right": "She can drive a car. / I bought pens at the bookshop.",
       "whySq": "Pas 'can' vendos direkt foljen pa 'to', dhe dallo 'library' (bibliotekë) nga 'bookshop/bookstore' (librari)."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Zgjidh formën e saktë me foljen modale 'can':",
+      "options": [
+        "She cans design websites.",
+        "She can to design websites.",
+        "She can design websites.",
+        "She can designing websites."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Pas 'can' përdoret gjithmonë forma bazë e foljes, pa '-s', pa 'to' dhe pa '-ing'.",
+      "errorTags": []
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si thuhet në anglisht 'punë e tanishme' (pa rënë në kurthin e false friend)?",
+      "options": [
+        "actual job",
+        "current job",
+        "library job",
+        "fabric job"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Current' do të thotë i tanishëm / aktual; 'actual' ka kuptimin i vërtetë / faktik.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
     }
   ],
   "grammarTopic": {

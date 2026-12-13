@@ -1,0 +1,73 @@
+{
+  "id": "a1-speak-u11-last-weekend",
+  "cefr": "A1",
+  "titleSq": "Çfarë bëre fundjavën e kaluar?",
+  "settingSq": "Të hënën në mëngjes, shoku yt të pyet çfarë bëre fundjavën e kaluar në Past Simple.",
+  "aiPersonaName": "Ben",
+  "aiPersonaRoleSq": "Shok klase",
+  "xp": 25,
+  "goalsSq": [
+    "Përdor të paktën dy folje në Past Simple (went, saw, ate, played, visited)",
+    "Përdor një mohore me 'didn't'",
+    "Pyet Benin me 'Did you...?'"
+  ],
+  "targetPhrases": [
+    "Last weekend I went to the lake and saw my cousins.",
+    "We ate fresh fruit and played board games.",
+    "I didn't work on Sunday. Did you have fun?"
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u11-last-weekend-t1",
+      "aiTextEn": "Good morning! What did you do last weekend?",
+      "aiTranslationSq": "Mirëmëngjes! Çfarë bëre fundjavën e kaluar?",
+      "goalSq": "Trego dy aktivitete në Past Simple",
+      "hintEn": "I went to the park, met my friends, and drank coffee.",
+      "acceptedKeywords": [
+        "went",
+        "visited",
+        "played",
+        "met",
+        "ate",
+        "saw",
+        "stayed",
+        "read",
+        "baked"
+      ],
+      "sampleReplyEn": "Good morning, Ben! On Saturday I went kayaking with my cousins and ate sandwiches by the lake."
+    },
+    {
+      "id": "a1-speak-u11-last-weekend-t2",
+      "aiTextEn": "Wow, that sounds amazing! Did you stay up late on Sunday night?",
+      "aiTranslationSq": "Uau, tingëllon mrekullueshëm! A qëndrove vonë zgjuar të dielën natën?",
+      "goalSq": "Përgjigju me 'Yes, I did' ose 'No, I didn't'",
+      "hintEn": "No, I didn't stay up late because I felt tired.",
+      "acceptedKeywords": [
+        "did",
+        "didn't",
+        "slept",
+        "stayed",
+        "early",
+        "late",
+        "home"
+      ],
+      "sampleReplyEn": "No, I didn't stay up late because I felt tired after bowling."
+    },
+    {
+      "id": "a1-speak-u11-last-weekend-t3",
+      "aiTextEn": "Smart choice! I stayed home and finished a crossword puzzle.",
+      "aiTranslationSq": "Zgjedhje e zgjuar! Unë qëndrova në shtëpi dhe mbarova një fjalëkryq.",
+      "goalSq": "Reago shkurt dhe pozitivisht",
+      "hintEn": "That sounds relaxing too! Have a good week.",
+      "acceptedKeywords": [
+        "nice",
+        "great",
+        "relaxing",
+        "good",
+        "week",
+        "fun"
+      ],
+      "sampleReplyEn": "That sounds very relaxing too! Have a great week, Ben."
+    }
+  ]
+}

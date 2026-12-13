@@ -1,0 +1,205 @@
+{
+  "id": "a1-u12-l15-dictation",
+  "unitId": "a1-u12-travel",
+  "order": 18,
+  "day": 5,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktim: Dëgjo dhe shkruaj saktë fjalitë e udhëtimit",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Strategjia e diktimit për udhëtimet",
+      "en": "Dëgjo -> Kap fjalët me shkrim të veçantë (aisle, luggage, cruise, seatbelt) -> Kontrollo 'going to'",
+      "noteSq": "Në diktimin e Njësisë 12 kushto vëmendje shkronjave të heshtura ('aisle', 'cruise'), mbaresave pa '-s' ('luggage', 'information') dhe strukturës 'am/is/are going to'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali model për diktim",
+      "items": [
+        {
+          "en": "My luggage is light, and I have an aisle seat.",
+          "sq": "Bagazhi im është i lehtë dhe kam një vend në korridor.",
+          "tokens": ["My", "luggage", "is", "light", "and", "I", "have", "an", "aisle", "seat"]
+        },
+        {
+          "en": "We are going to take a cruise on Thursday.",
+          "sq": "Do të bëjmë një lundrim të enjten.",
+          "tokens": ["We", "are", "going", "to", "take", "a", "cruise", "on", "Thursday"]
+        },
+        {
+          "en": "Please tell me where the departure gate is.",
+          "sq": "Ju lutem më tregoni ku është porta e nisjes.",
+          "tokens": ["Please", "tell", "me", "where", "the", "departure", "gate", "is"]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabime të shpeshta drejtshkrimore në udhëtime",
+      "wrong": "ajl seat / lugage / kruz / pasport",
+      "right": "aisle seat / luggage / cruise / passport",
+      "whySq": "'Aisle' ka 's' të heshtur, 'luggage' ka dy 'g', 'cruise' shkruhet me 'ui', dhe 'passport' ka dy 's'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin dhe zgjidh shkrimin plotësisht të saktë:",
+      "audioTextEn": "I booked an aisle seat near the front.",
+      "options": [
+        "I booked an isle seet near the front.",
+        "I booked an aisle seat near the front.",
+        "I booked a ail seat near the front.",
+        "I buked an aisle seat near the front."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Shkrimi i saktë është 'booked', 'an aisle seat' (me 's' të heshtur).",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh variantin pa gabime drejtshkrimore:",
+      "audioTextEn": "My luggage is safe behind reception.",
+      "options": [
+        "My luggage is safe behind reception.",
+        "My lugage is safe behind reseption.",
+        "My luggages is safe behind reception.",
+        "My luggage are safe behind reception."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Luggage' shkruhet me dy 'g', pa '-s', dhe merr 'is'.",
+      "errorTags": ["ALB_UNCOUNTABLE", "ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l15-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me drejtshkrim të saktë ('cruise') për lundrimin me anije:",
+      "sentenceWithBlank": "Our summer ___ visits three sunny islands.",
+      "accepted": ["cruise"],
+      "options": ["cruise", "cruse", "croose", "kruise"],
+      "explanationSq": "Fjala shkruhet 'cruise' (/kruːz/).",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l15-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin me 'be going to' dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "She is going to send a postcard from Rome.",
+      "options": [
+        "She going to send a postkard from Rome.",
+        "She is going send a postcard from Rome.",
+        "She is going to send a postcard from Rome.",
+        "She is going to sent a postcard from Rome."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Struktura dhe shkrimi i saktë: 'She is going to send a postcard from Rome.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l15-ex05",
+      "kind": "word_bank",
+      "promptSq": "Dëgjo dhe ndërto fjalinë: \"Ju lutem lidhni rripin e sigurimit tani.\"",
+      "tokens": ["Please", "fasten", "your", "seatbelt", "now", "fast", "belt", "are"],
+      "acceptedEn": [
+        "Please fasten your seatbelt now.",
+        "Please fasten your seatbelt now"
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Please fasten your seatbelt now.\"",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l15-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e aeroportit dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Our flight departs from gate fourteen at noon.",
+      "options": [
+        "Our flite departs from gate forteen at noon.",
+        "Our flight departs from gate four at noon.",
+        "Our flight arrives from gate fourteen at noon.",
+        "Our flight departs from gate fourteen at noon."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Shkrimi i saktë: 'flight' (me 'gh'), 'departs', 'fourteen'.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l15-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Shkruaj fjalën e saktë për 'pasaportë' (kujdes dy 's'-të):",
+      "sentenceWithBlank": "Keep your ___ ready at the departure gate.",
+      "accepted": ["passport"],
+      "options": ["passport", "pasport", "passpord", "pasbort"],
+      "explanationSq": "'Passport' shkruhet me dy 's' dhe përfundon me 't'.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l15-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht si diktim: \"Kemi nevojë për pak informacion.\"",
+      "acceptedEn": [
+        "We need some information.",
+        "We need some information"
+      ],
+      "hintSq": "Kujdes: 'information' shkruhet pa '-s' në fund.",
+      "explanationSq": "Forma e saktë është: \"We need some information.\"",
+      "errorTags": ["ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l15-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin për kampingun dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Carry a simple compass at the mountain campsite.",
+      "options": [
+        "Cary a simpel compas at the mountain kampsite.",
+        "Carry a simple compass at the modern airport.",
+        "Carry a simple compass at the mountain campsite.",
+        "Carry a small suitcase at the mountain campsite."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kujdes dy 'r' te 'carry', dy 's' te 'compass' dhe 'campsite' si një fjalë.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l15-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e diktimit: \"Kam pak lodhje nga ndryshimi i orës.\"",
+      "tokens": ["little", "have", "I", "lag", "a", "jet"],
+      "acceptedEn": [
+        "I have a little jet lag.",
+        "I have a little jet lag"
+      ],
+      "explanationSq": "Rendi i saktë: \"I have a little jet lag.\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l15-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh variantin me shkrimin dhe gramatikën e saktë:",
+      "audioTextEn": "Could you tell me where the duty-free shop is?",
+      "options": [
+        "Could you say me where the duty-free shop is?",
+        "Could you tell me where the duty-free shop is?",
+        "Could you tell me were the duty-free shop is?",
+        "Could you tell to me where the duty-free shop is?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Përdoret 'tell me' dhe fjala pyetëse 'where' (jo 'were').",
+      "errorTags": ["ALB_SAY_TELL", "ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l15-ex12",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me shkrim të saktë për 'rezervim' në hotel:",
+      "sentenceWithBlank": "I have a hotel ___ for three nights.",
+      "accepted": ["reservation"],
+      "options": ["reservation", "rezervation", "reservashion", "resevation"],
+      "explanationSq": "Në anglisht shkruhet 'reservation' (me 's' dhe '-tion').",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    }
+  ]
+}

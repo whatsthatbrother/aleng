@@ -1,0 +1,72 @@
+{
+  "id": "a1-speak-u11-free-time",
+  "cefr": "A1",
+  "titleSq": "Bisedë për hobit dhe kohën e lirë",
+  "settingSq": "Takon një shoqe të re në klubin e lagjes dhe flisni çfarë ju pëlqen të bëni në kohën e lirë.",
+  "aiPersonaName": "Clara",
+  "aiPersonaRoleSq": "Anëtare e klubit të librit",
+  "xp": 25,
+  "goalsSq": [
+    "Përdor 'I like / love / hate + -ing'",
+    "Përdor një ndajfolje shpeshtësie (always, often, never)",
+    "Përmend të paktën dy hobi"
+  ],
+  "targetPhrases": [
+    "I love reading books and baking on weekends.",
+    "I often play board games with friends.",
+    "I hate waiting in long lines."
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u11-free-time-t1",
+      "aiTextEn": "Welcome to our club! What do you love doing in your free time?",
+      "aiTranslationSq": "Mirë se erdhe në klubin tonë! Çfarë të pëlqen shumë të bësh në kohën e lirë?",
+      "goalSq": "Përgjigju me 'I love/like + -ing'",
+      "hintEn": "I love reading, painting, and baking cakes.",
+      "acceptedKeywords": [
+        "love",
+        "like",
+        "enjoy",
+        "reading",
+        "painting",
+        "baking",
+        "playing",
+        "swimming",
+        "walking"
+      ],
+      "sampleReplyEn": "Thanks Clara! I love reading novels and baking cakes on Saturday afternoons."
+    },
+    {
+      "id": "a1-speak-u11-free-time-t2",
+      "aiTextEn": "Nice! How often do you play board games or go bowling with friends?",
+      "aiTranslationSq": "Bukur! Sa shpesh luan lojëra tavoline ose shkon për bowling me miqtë?",
+      "goalSq": "Përdor always/usually/often/sometimes/never",
+      "hintEn": "I often play board games, and I sometimes go bowling.",
+      "acceptedKeywords": [
+        "always",
+        "usually",
+        "often",
+        "sometimes",
+        "never",
+        "rarely"
+      ],
+      "sampleReplyEn": "I often play board games on weekends, and I sometimes go bowling in winter."
+    },
+    {
+      "id": "a1-speak-u11-free-time-t3",
+      "aiTextEn": "We should play a chess match after book club! See you on Saturday!",
+      "aiTranslationSq": "Duhet të luajmë një lojë shahu pas klubit të librit! Shihemi të shtunën!",
+      "goalSq": "Prano me entuziazëm",
+      "hintEn": "Sounds great! I love playing chess. See you on Saturday!",
+      "acceptedKeywords": [
+        "yes",
+        "great",
+        "chess",
+        "saturday",
+        "see",
+        "sure"
+      ],
+      "sampleReplyEn": "Sounds great, Clara! I love playing chess, so see you on Saturday!"
+    }
+  ]
+}

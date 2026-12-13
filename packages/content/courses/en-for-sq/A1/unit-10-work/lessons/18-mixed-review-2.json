@@ -1,0 +1,296 @@
+{
+  "id": "a1-u10-l18-mixed-review-2",
+  "unitId": "a1-u10-work",
+  "order": 22,
+  "day": 6,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 2: E kaluara ('was/were') dhe puna sot",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Krahasimi i karrierës: Dikur ('was / were') vs Sot ('am / is / can')",
+      "en": "Three years ago I was a student / They were strict -> Today I am a nurse / I can speak English",
+      "noteSq": "Në bisedat e punës shpesh tregon ku ishe dikur ('was / were') dhe çfarë di të bësh sot ('can / can't'). Ushtro të dyja bashkë!"
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali që ndërthurin të shkuarën dhe të tashmen",
+      "items": [
+        {
+          "en": "Last year I was a part-time assistant, and now I am a full-time designer.",
+          "sq": "Vitin e kaluar isha asistent me kohë të pjesshme, dhe tani jam dizajner me kohë të plotë.",
+          "tokens": [
+            "Last",
+            "year",
+            "I",
+            "was",
+            "a",
+            "part-time",
+            "assistant",
+            "and",
+            "now",
+            "I",
+            "am",
+            "a",
+            "full-time",
+            "designer"
+          ]
+        },
+        {
+          "en": "Yesterday the office was quiet because our coworkers were at a conference.",
+          "sq": "Dje zyra ishte e qetë sepse kolegët tanë ishin në një konferencë.",
+          "tokens": [
+            "Yesterday",
+            "the",
+            "office",
+            "was",
+            "quiet",
+            "because",
+            "our",
+            "coworkers",
+            "were",
+            "at",
+            "a",
+            "conference"
+          ]
+        },
+        {
+          "en": "Were you nervous before your first paycheck? — No, I wasn't!",
+          "sq": "A ishe në ankth para pagës sate të parë? — Jo, nuk isha!",
+          "tokens": [
+            "Were",
+            "you",
+            "nervous",
+            "before",
+            "your",
+            "first",
+            "paycheck",
+            "No",
+            "I",
+            "wasn't"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Koha e fjalisë varet nga fjala kohore",
+      "wrong": "Two years ago my coworkers are interns, and today they were managers.",
+      "right": "Two years ago my coworkers were interns, and today they are managers.",
+      "whySq": "'Two years ago' kërkon 'were', ndërsa 'today' kërkon 'are'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l18-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Plotëso saktë kontrastin kohor: \"Two years ago he ___ a student, and today he ___ a developer.\"",
+      "options": [
+        "is / was",
+        "was / is",
+        "were / is",
+        "was / were"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Two years ago' kërkon 'was', ndërsa 'today' kërkon 'is'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l18-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh pyetjen e saktë për ditën e djeshme në zyrë:",
+      "options": [
+        "Were your coworkers helpful yesterday?",
+        "Was your coworkers helpful yesterday?",
+        "Did your coworkers helpful yesterday?",
+        "Are your coworkers helpful yesterday?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Your coworkers' (shumës) + 'yesterday' kërkon 'Were'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l18-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Plotëso bisedën: \"Was the Wednesday workshop useful?\" — \"Yes, ___!\"",
+      "options": [
+        "they were",
+        "she was",
+        "it was",
+        "it is"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'The Wednesday workshop' zëvendësohet me 'it': \"Yes, it was!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l18-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali i bashkon saktë të shkuarën 'wasn't' dhe aftësinë 'can'?",
+      "options": [
+        "Last month I weren't ready, but now I can to help.",
+        "Last month I didn't was ready, but now I cans help.",
+        "Last month I isn't ready, but now I can helping.",
+        "Last month I wasn't ready, but now I can help."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'I wasn't ready' (e shkuar mohore) + 'I can help' (pa 'to', pa '-s').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l18-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Yesterday I was in the office all morning, so I wasn't at home.",
+      "options": [
+        "Yesterday I was in the office all morning, so I wasn't at home.",
+        "Yesterday I were in the office all morning, so I weren't at home.",
+        "Yesterday we was in the breakroom all afternoon, so we wasn't busy.",
+        "Today I am in the office all morning, so I can't come home."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Me kryefjalën 'I' përdorim 'was' dhe 'wasn't'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l18-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "It was one hour long, and the clients were very happy with our work.",
+      "options": [
+        "Ishte gjysmë ore i gjatë dhe klientët nuk ishin në zyrë.",
+        "Ishte një orë i gjatë dhe klientët ishin shumë të kënaqur me punën tonë.",
+        "Është dy orë i gjatë dhe kolegët janë të lodhur nga puna.",
+        "Ishte një orë i shkurtër, por skaneri ishte i prishur dje."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'It was one hour long, and the clients were very happy with our work.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l18-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen e saktë të së shkuarës për numrin shumës (\"detyrat e mia të para\"):",
+      "sentenceWithBlank": "Everyone was once a beginner, and my first tasks ___ quite hard.",
+      "accepted": [
+        "were"
+      ],
+      "options": [
+        "were",
+        "was",
+        "is",
+        "wasn't"
+      ],
+      "explanationSq": "'My first tasks' është në shumës, ndaj merr 'were'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l18-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'can' ose 'can't' sipas kuptimit (\"por nuk di ende...\"):",
+      "sentenceWithBlank": "I can organize client folders well, but I ___ fix the old printer yet.",
+      "accepted": [
+        "can't",
+        "cannot"
+      ],
+      "options": [
+        "can't",
+        "can",
+        "wasn't",
+        "weren't"
+      ],
+      "explanationSq": "Lidhëza 'but' dhe 'yet' tregojnë mohim: 'can't'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l18-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"A ishe ti në takimin me klientët gjithashtu?\"",
+      "tokens": [
+        "Were",
+        "you",
+        "at",
+        "the",
+        "client",
+        "meeting",
+        "too",
+        "Was",
+        "did",
+        "in"
+      ],
+      "acceptedEn": [
+        "Were you at the client meeting too?",
+        "Were you at the client meeting too"
+      ],
+      "explanationSq": "Pyetja e saktë është: \"Were you at the client meeting too?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l18-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Paga ime e parë ishte shumë emocionuese.\"",
+      "tokens": [
+        "exciting",
+        "was",
+        "first",
+        "very",
+        "My",
+        "paycheck"
+      ],
+      "acceptedEn": [
+        "My first paycheck was very exciting.",
+        "My first paycheck was very exciting"
+      ],
+      "explanationSq": "Rendi i saktë: \"My first paycheck was very exciting.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l18-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Dje isha i zënë, por kolegët e mi ishin shumë ndihmues.\"",
+      "acceptedEn": [
+        "Yesterday I was busy, but my coworkers were very helpful.",
+        "Yesterday I was busy, but my coworkers were very helpful",
+        "Yesterday I was busy, but my colleagues were very helpful.",
+        "Yesterday I was busy, but my colleagues were very helpful"
+      ],
+      "hintSq": "Përdor 'I was busy' dhe 'my coworkers were very helpful'.",
+      "explanationSq": "Kontrasti i saktë njëjës/shumës: 'I was' dhe 'my coworkers were'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l18-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjen kohore me fjalinë që i përshtatet:",
+      "pairs": [
+        {
+          "id": "a1-u10-l18-ex12-p1",
+          "en": "Three years ago",
+          "sq": "I was a part-time tutor."
+        },
+        {
+          "id": "a1-u10-l18-ex12-p2",
+          "en": "Right now",
+          "sq": "I'm in a meeting."
+        },
+        {
+          "id": "a1-u10-l18-ex12-p3",
+          "en": "Every Friday",
+          "sq": "I work from home."
+        },
+        {
+          "id": "a1-u10-l18-ex12-p4",
+          "en": "Yesterday afternoon",
+          "sq": "The printer was broken."
+        }
+      ],
+      "explanationSq": "Je gati për testet përfundimtare të dëgjimit dhe shkrimit në Ditën 7!",
+      "errorTags": []
+    }
+  ]
+}

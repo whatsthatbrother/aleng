@@ -1,0 +1,258 @@
+{
+  "id": "a1-u10-l20-writing-test",
+  "unitId": "a1-u10-work",
+  "order": 24,
+  "day": 7,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Dita ime e parë në punë ('was / were')",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-u10-first-job-memory",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Detyra e shkrimit: Dita ime e parë në punë ose shkollë",
+      "en": "Fjalët kyçe: was • were • first (të paktën 30 fjalë)",
+      "noteSq": "Shkruaj një paragraf të shkurtër duke kujtuar ditën tënde të parë në një punë ose kurs të ri. Përdor 'was' (njëjës), 'were' (shumës) dhe 'wasn't' (mohore), me kryefjalë të qartë në çdo fjali."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model i detyrës",
+      "items": [
+        {
+          "en": "My first day at the new office was very exciting. At nine o'clock I was a little nervous, but my coworkers were warm and patient. The breakroom was cozy, so by afternoon I wasn't stressed at all.",
+          "sq": "Dita ime e parë në zyrën e re ishte shumë emocionuese. Në orën nëntë isha pak në ankth, por kolegët e mi ishin të ngrohtë dhe të durueshëm. Dhoma e pushimit ishte komode, ndaj deri pasdite nuk isha fare i stresuar.",
+          "tokens": [
+            "My",
+            "first",
+            "day",
+            "at",
+            "the",
+            "new",
+            "office",
+            "was",
+            "very",
+            "exciting"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kontrolli para dorëzimit të paragrafit",
+      "wrong": "At nine o'clock was nervous, and my coworkers was warm and patient.",
+      "right": "At nine o'clock I was a little nervous, but my coworkers were warm and patient.",
+      "whySq": "Mos e hiq kryefjalën 'I' ('I was', jo 'was') dhe përdor 'were' me shumësin 'my coworkers'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën e shkrimit «Dita ime e parë në punë ose shkollë», cila fjali hyrëse është më e përshtatshme?",
+      "options": [
+        "My first day at the new office was very exciting.",
+        "Please send the invoice to our accountant by Friday.",
+        "Can you fix the old printer in the corner today?",
+        "Goodbye everyone, thank you for coming to lunch."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Hyrja model prezanton menjëherë temën në të shkuarën: \"My first day at the new office was very exciting.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l20-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për kontrast në paragrafin model: \"At nine o'clock I was a little nervous, ___ my coworkers were warm and patient.\"",
+      "options": [
+        "because",
+        "but",
+        "or",
+        "when"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'But' (por) lidh ndjenjën e ankthit me mikpritjen e ngrohtë të kolegëve.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l20-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Dita ime e parë në punë» është plotësisht e saktë gramatikisht?",
+      "options": [
+        "At nine o'clock was a little nervous, but my coworkers was patient.",
+        "At nine o'clock I were a little nervous, but my coworkers were patient.",
+        "At nine o'clock I was a little nervous, but my coworkers were warm and patient.",
+        "At nine o'clock I am a little nervous, but my coworkers was warm and patient."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'I was' (njëjës me kryefjalë 'I') dhe 'my coworkers were' (shumës).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l20-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e mbyll më natyrshëm paragrafin e ditës së parë në zyrë?",
+      "options": [
+        "Hello! My name is Tana and I live in Tirana.",
+        "Where were you yesterday at three o'clock?",
+        "Remove every paperclip before scanning the pages.",
+        "The breakroom was cozy, so by afternoon I wasn't stressed at all."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Mbyllja model tregon rezultatin pozitiv deri pasdite duke përdorur 'was' dhe 'wasn't'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l20-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë hyrëse të tekstit model dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "My first day at the new office was very exciting.",
+      "options": [
+        "My first day at the new office was very exciting.",
+        "My first week at the old clinic were very tiring.",
+        "My first meeting with the new boss is very short.",
+        "My first paycheck at the tech company was very late."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia model është: \"My first day at the new office was very exciting.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l20-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë mbyllëse të tekstit model dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "The breakroom was cozy, so by afternoon I wasn't stressed at all.",
+      "options": [
+        "Skaneri ishte i shpejtë, ndaj në mëngjes mbarova shpejt.",
+        "Dhoma e pushimit ishte komode, ndaj deri pasdite nuk isha fare i stresuar.",
+        "Zyra ishte shumë e zhurmshme, ndaj pasdite shkova në shtëpi.",
+        "Kolegët ishin në mbledhje, ndaj në drekë isha vetëm."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Cozy' = komode / e ngrohtë; 'wasn't stressed at all' = nuk isha fare i stresuar.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l20-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme të parë (\"first\") në tekstin model:",
+      "sentenceWithBlank": "My ___ day at the new office was very exciting.",
+      "accepted": [
+        "first"
+      ],
+      "options": [
+        "first",
+        "last",
+        "busy",
+        "next"
+      ],
+      "explanationSq": "'First' është një nga fjalët kyçe të detyrueshme të detyrës së shkrimit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l20-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme të dytë (\"were\") në tekstin model:",
+      "sentenceWithBlank": "At nine o'clock I was a little nervous, but my coworkers ___ warm and patient.",
+      "accepted": [
+        "were"
+      ],
+      "options": [
+        "were",
+        "was",
+        "are",
+        "wasn't"
+      ],
+      "explanationSq": "'My coworkers' është shumës, ndaj kërkon 'were'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l20-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model: \"Dhoma e pushimit ishte komode.\"",
+      "tokens": [
+        "The",
+        "breakroom",
+        "was",
+        "cozy",
+        "were",
+        "is",
+        "a"
+      ],
+      "acceptedEn": [
+        "The breakroom was cozy.",
+        "The breakroom was cozy"
+      ],
+      "explanationSq": "Fjalia model është: \"The breakroom was cozy.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l20-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e fjalisë model: \"Deri pasdite nuk isha fare i stresuar.\"",
+      "tokens": [
+        "stressed",
+        "all",
+        "By",
+        "wasn't",
+        "afternoon",
+        "I",
+        "at"
+      ],
+      "acceptedEn": [
+        "By afternoon I wasn't stressed at all.",
+        "By afternoon I wasn't stressed at all"
+      ],
+      "explanationSq": "Rendi i saktë: \"By afternoon I wasn't stressed at all.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l20-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë model të detyrës: \"Në orën nëntë isha pak në ankth.\"",
+      "acceptedEn": [
+        "At nine o'clock I was a little nervous.",
+        "At nine o'clock I was a little nervous",
+        "At nine o'clock, I was a little nervous.",
+        "At nine o'clock, I was a little nervous"
+      ],
+      "hintSq": "Përdor 'At nine o'clock I was a little nervous.'",
+      "explanationSq": "Mos harro kryefjalën 'I' para 'was': \"At nine o'clock I was a little nervous.\"",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u10-l20-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh pjesët e paragrafit model «Dita ime e parë në punë» me rolin e tyre:",
+      "pairs": [
+        {
+          "id": "a1-u10-l20-ex12-p1",
+          "en": "My first day at the new office was very exciting.",
+          "sq": "Fjalia hyrëse (prezanton ditën)"
+        },
+        {
+          "id": "a1-u10-l20-ex12-p2",
+          "en": "At nine o'clock I was a little nervous,",
+          "sq": "Ndjenja në mëngjes ('was')"
+        },
+        {
+          "id": "a1-u10-l20-ex12-p3",
+          "en": "but my coworkers were warm and patient.",
+          "sq": "Kontrasti me kolegët ('were')"
+        },
+        {
+          "id": "a1-u10-l20-ex12-p4",
+          "en": "so by afternoon I wasn't stressed at all.",
+          "sq": "Mbyllja me rezultat ('wasn't')"
+        }
+      ],
+      "explanationSq": "Tani je plotësisht gati të shkruash paragrafin tënd dhe të kalosh te Checkpoint-i final!",
+      "errorTags": []
+    }
+  ]
+}

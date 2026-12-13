@@ -1,0 +1,195 @@
+{
+  "id": "a1-u12-l20-writing-test",
+  "unitId": "a1-u12-travel",
+  "order": 24,
+  "day": 7,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Email për planet e pushimeve ('be going to')",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-u12-holiday-plans",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Detyra e shkrimit: Email për planet e pushimeve (min. 30 fjalë)",
+      "en": "Fjalët e detyrueshme: going • luggage (njëjës!) • visit",
+      "noteSq": "Shkruaj një email të shkurtër një miku ku tregon planet e tua të pushimeve me 'am/is/are going to + folje bazë': ku do të shkosh, çfarë do të paketosh dhe çfarë do të vizitosh."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hi Dea! Next month I am going to fly to Rome for four days.",
+          "sq": "Përshëndetje Dea! Muajin tjetër do të fluturoj për në Romë për katër ditë.",
+          "tokens": ["Hi", "Dea", "Next", "month", "I", "am", "going", "to", "fly", "to", "Rome", "for", "four", "days"]
+        },
+        {
+          "en": "I am going to pack light luggage and bring my travel pillow.",
+          "sq": "Do të paketoj bagazhe të lehta dhe do të marr jastëkun tim të udhëtimit.",
+          "tokens": ["I", "am", "going", "to", "pack", "light", "luggage", "and", "bring", "my", "travel", "pillow"]
+        },
+        {
+          "en": "We are going to visit famous squares and send you a nice postcard!",
+          "sq": "Do të vizitojmë sheshe të famshme dhe do të të dërgojmë një kartolinë të bukur!",
+          "tokens": ["We", "are", "going", "to", "visit", "famous", "squares", "and", "send", "you", "a", "nice", "postcard"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Email për planet e pushimeve ('be going to')», cila fjali hyrëse është më natyrale dhe e saktë?",
+      "options": [
+        "Dear Sir, my luggages are delayed yesterday.",
+        "Hi Dea! Next month I am going to fly to Rome for four days.",
+        "Goodbye Dea, I visited Rome last winter.",
+        "Hello! Send me two informations about the bus."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Hyrja model përdor përshëndetje miqësore dhe strukturën 'I am going to fly...'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l20-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e parë të detyrueshme ('going') në fjalinë model të email-it:",
+      "sentenceWithBlank": "Next month I am ___ to fly to Rome for four days.",
+      "accepted": ["going"],
+      "options": ["going", "go", "went", "goes"],
+      "explanationSq": "Struktura e ardhshme e detyrueshme është 'am going to + folje bazë'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l20-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e dytë të detyrueshme ('luggage', njëjës!) në fjalinë model:",
+      "sentenceWithBlank": "I am going to pack light ___ and bring my travel pillow.",
+      "accepted": ["luggage"],
+      "options": ["luggage", "luggages", "baggages", "informations"],
+      "explanationSq": "'Luggage' nuk merr kurrë '-s': \"I am going to pack light luggage.\"",
+      "errorTags": ["ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l20-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e tretë të detyrueshme ('visit') në fjalinë mbyllëse të modelit:",
+      "sentenceWithBlank": "We are going to ___ famous squares and send you a nice postcard!",
+      "accepted": ["visit"],
+      "options": ["visit", "visits", "visiting", "visited"],
+      "explanationSq": "Pas 'are going to' folja mbetet në formën bazë 'visit'.",
+      "errorTags": ["ALB_3RD_PERSON_S"]
+    },
+    {
+      "id": "a1-u12-l20-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali plotëson saktë listën e kontrollit të detyrës «Email për planet e pushimeve»?",
+      "options": [
+        "I am going to pack light luggage and visit famous squares.",
+        "I going to pack light luggages and visits famous squares.",
+        "I am going pack light luggage and visited famous squares.",
+        "I am going to packed two luggages and visit squares."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Përdor saktë 'am going to + folje bazë' dhe 'luggage' në njëjës.",
+      "errorTags": ["ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l20-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model të paketimit për email-in: \"Do të paketoj bagazhe të lehta dhe do të marr jastëkun tim të udhëtimit.\"",
+      "tokens": ["I", "am", "going", "to", "pack", "light", "luggage", "and", "bring", "my", "travel", "pillow", "luggages", "is", "for"],
+      "acceptedEn": [
+        "I am going to pack light luggage and bring my travel pillow.",
+        "I am going to pack light luggage and bring my travel pillow"
+      ],
+      "explanationSq": "Fjalia e dytë e modelit: \"I am going to pack light luggage and bring my travel pillow.\"",
+      "errorTags": ["ALB_UNCOUNTABLE", "ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l20-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh lidhëzën e duhur për të bashkuar dy plane në email: \"We are going to visit famous squares ___ send you a nice postcard!\"",
+      "options": [
+        "because",
+        "but",
+        "and",
+        "or"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Lidhëza 'and' bashkon dy veprime që do të bëhen njëra pas tjetrës.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l20-ex08",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e parë model: \"Muajin tjetër do të fluturoj për në Romë për katër ditë.\"",
+      "tokens": ["fly", "Next", "I", "month", "am", "to", "going", "to", "Rome", "for", "four", "days"],
+      "acceptedEn": [
+        "Next month I am going to fly to Rome for four days.",
+        "Next month I am going to fly to Rome for four days"
+      ],
+      "explanationSq": "Fjalia hyrëse model: \"Next month I am going to fly to Rome for four days.\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l20-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë mbyllëse nga teksti model dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "We are going to visit famous squares and send you a nice postcard!",
+      "options": [
+        "We are going to visit small islands and bring you fresh fruit!",
+        "We are going to stay at a quiet hotel and buy a guidebook!",
+        "We are going to take the morning ferry and watch the bay!",
+        "We are going to visit famous squares and send you a nice postcard!"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Mbyllja model është: \"We are going to visit famous squares and send you a nice postcard!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l20-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Cila kërkesë është pjesë e udhëzimeve të detyrës «Email për planet e pushimeve ('be going to')»?",
+      "options": [
+        "Të shkruash të paktën 30 fjalë duke përdorur 'going to'",
+        "Të shkruash një letër zyrtare ankesë për aeroportin",
+        "Të përdorësh vetëm kohën e shkuar për pushimet e vjetshme",
+        "Të shkruash 'luggages' në shumës të paktën dy herë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Detyra kërkon të paktën 30 fjalë me 'be going to', fjalën 'luggage' në njëjës dhe 'visit'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l20-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht fjalinë e dytë model: \"Do të paketoj bagazhe të lehta dhe do të marr jastëkun tim të udhëtimit.\"",
+      "acceptedEn": [
+        "I am going to pack light luggage and bring my travel pillow.",
+        "I am going to pack light luggage and bring my travel pillow",
+        "I'm going to pack light luggage and bring my travel pillow.",
+        "I'm going to pack light luggage and bring my travel pillow"
+      ],
+      "hintSq": "Përdor 'I am going to pack light luggage and bring my travel pillow.'",
+      "explanationSq": "Përkthimi model: \"I am going to pack light luggage and bring my travel pillow.\"",
+      "errorTags": ["ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l20-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh pjesët e email-it model për planet e pushimeve me përkthimin e tyre:",
+      "pairs": [
+        { "id": "p1", "en": "fly to Rome for four days", "sq": "fluturoj për në Romë për katër ditë" },
+        { "id": "p2", "en": "pack light luggage", "sq": "paketoj bagazhe të lehta" },
+        { "id": "p3", "en": "visit famous squares", "sq": "vizitojmë sheshe të famshme" },
+        { "id": "p4", "en": "send you a nice postcard", "sq": "të të dërgojmë një kartolinë të bukur" }
+      ],
+      "explanationSq": "Tani je plotësisht gati të shkruash email-in tënd për planet e pushimeve!",
+      "errorTags": []
+    }
+  ]
+}

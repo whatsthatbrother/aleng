@@ -1,0 +1,192 @@
+{
+  "id": "a1-u12-l18-mixed-review-2",
+  "unitId": "a1-u12-travel",
+  "order": 22,
+  "day": 6,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 2: Përmbledhje e plotë e Njësisë 12",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje finale para testeve të Seksionit 5",
+      "en": "Check-in & Airport • Campsite & Cruise • Uncountables & say/tell • be going to • Word stress",
+      "noteSq": "Kjo përsëritje kombinon të gjitha temat kryesore të Njësisë 12 — komunikimin në aeroport e hotel, kampingun, lundrimin, gramatikën dhe shqiptimin."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali përmbledhëse të nivelit A1",
+      "items": [
+        {
+          "en": "Next week we are going to take the morning ferry and visit the old lighthouse.",
+          "sq": "Javën tjetër do të marrim tragetin e mëngjesit dhe do të vizitojmë farin e vjetër detar.",
+          "tokens": ["Next", "week", "we", "are", "going", "to", "take", "the", "morning", "ferry"]
+        },
+        {
+          "en": "The receptionist told me that my luggage is safe in the locked room.",
+          "sq": "Recepsionistja më tha se bagazhi im është i sigurt në dhomën e kyçur.",
+          "tokens": ["The", "receptionist", "told", "me", "that", "my", "luggage", "is", "safe"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l18-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Je në recepsion dhe do të pyesësh ku mund ta lësh bagazhin shtesë. Cila fjali është e saktë?",
+      "options": [
+        "Could you say me where to leave my luggages?",
+        "Could you tell me where to leave my extra luggage?",
+        "Could you tell to me where to leave my luggage?",
+        "Could you say us where to leave our luggages?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Tell me' (pa 'to') dhe 'extra luggage' (i panumërueshëm, pa '-s').",
+      "errorTags": ["ALB_SAY_TELL", "ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l18-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e duhur ('is' ose 'are') në pyetjen me 'be going to':",
+      "sentenceWithBlank": "___ the flight from Tirana going to arrive on time?",
+      "accepted": ["Is"],
+      "options": ["Is", "Are", "Am", "Does"],
+      "explanationSq": "'The flight' është njëjës (it), ndaj pyetja nis me 'Is'.",
+      "errorTags": ["ALB_DO_SUPPORT"]
+    },
+    {
+      "id": "a1-u12-l18-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cili çift fjalësh e ka theksin në rrokjen e DYTË te të dyja fjalët?",
+      "options": [
+        "AIRport dhe LUGgage",
+        "PASSport dhe POSTcard",
+        "hoTEL dhe dePART",
+        "CAMPsite dhe reSERVE"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Si 'hoTEL' ashtu edhe 'dePART' theksohen në rrokjen e dytë.",
+      "errorTags": ["ALB_SPELLING_PRONUNCIATION"]
+    },
+    {
+      "id": "a1-u12-l18-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo njoftimin e ekuipazhit dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Please keep your seatbelt fastened until the plane stops at the terminal.",
+      "options": [
+        "Ju lutem mbajeni rripin e sigurimit të lidhur derisa avioni të ndalojë te terminali.",
+        "Ju lutem tregoni pasaportën dhe kartën e imbarkimit para se të hyni në terminal.",
+        "Ju lutem lëreni bagazhin e dorës poshtë ndenjëses deri në uljen e avionit.",
+        "Ju lutem kontrolloni orarin e nisjes për tragetin e mëngjesit."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Keep your seatbelt fastened' = mbaje rripin e sigurimit të lidhur.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l18-ex05",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Do të blej disa dhurata vendase nesër.\"",
+      "tokens": ["I", "am", "going", "to", "buy", "some", "local", "gifts", "tomorrow", "is", "bought", "a"],
+      "acceptedEn": [
+        "I am going to buy some local gifts tomorrow.",
+        "I am going to buy some local gifts tomorrow"
+      ],
+      "explanationSq": "Plan i ardhshëm me 'be going to': \"I am going to buy some local gifts tomorrow.\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l18-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në këtë këshillë sigurie në det:",
+      "sentenceWithBlank": "Make sure you know where your ___ is before the cruise begins.",
+      "accepted": ["life jacket"],
+      "options": ["life jacket", "travel pillow", "departure gate", "duty-free"],
+      "explanationSq": "'Life jacket' = jelek shpëtimi në anije ose traget.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l18-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali shpreh saktë një plan mohues me 'be going to'?",
+      "options": [
+        "They are not going to stay in the city this weekend.",
+        "They do not going to stay in the city this weekend.",
+        "They not going to stay in the city this weekend.",
+        "They are not going stay in the city this weekend."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Mohoja e saktë: 'They are not going to stay...'",
+      "errorTags": ["ALB_DO_SUPPORT"]
+    },
+    {
+      "id": "a1-u12-l18-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"A do të udhëtosh jashtë shtetit këtë verë?\"",
+      "acceptedEn": [
+        "Are you going to travel abroad this summer?",
+        "Are you going to travel abroad this summer"
+      ],
+      "hintSq": "Përdor 'Are you going to travel abroad...?'",
+      "explanationSq": "'Abroad' = jashtë shtetit (pa parafjalë 'to' para saj).",
+      "errorTags": ["ALB_PREPOSITION"]
+    },
+    {
+      "id": "a1-u12-l18-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Më pëlqen të udhëtoj me bagazh të lehtë.\"",
+      "tokens": ["light", "I", "with", "travel", "like", "to", "luggage"],
+      "acceptedEn": [
+        "I like to travel with light luggage.",
+        "I like to travel with light luggage"
+      ],
+      "explanationSq": "Rendi i saktë: \"I like to travel with light luggage.\"",
+      "errorTags": ["ALB_WORD_ORDER", "ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l18-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë i thua mikut kur sapo po niset për në aeroport?",
+      "options": [
+        "Where is my keycard?",
+        "My reservation is canceled.",
+        "Check the ferry timetable.",
+        "Have a smooth and safe flight!"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Have a smooth and safe flight!' = Paç një fluturim të qetë dhe të sigurt!",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l18-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e udhëtarit dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Online check-in saves a lot of time at the airport.",
+      "options": [
+        "Online check-in costs a lot of money at the hotel.",
+        "Morning check-in takes a lot of time at the station.",
+        "Online check-in needs a new visa at the gate.",
+        "Online check-in saves a lot of time at the airport."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Online check-in saves a lot of time' = Regjistrimi online kursen shumë kohë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l18-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet kyçe të Njësisë 12 me kuptimin e saktë:",
+      "pairs": [
+        { "id": "p1", "en": "jet lag", "sq": "lodhje nga ndryshimi i orës" },
+        { "id": "p2", "en": "departure gate", "sq": "portë nisjeje" },
+        { "id": "p3", "en": "duty-free shop", "sq": "dyqan pa taksa doganore" },
+        { "id": "p4", "en": "travel advice", "sq": "këshilla udhëtimi (pa -s)" }
+      ],
+      "explanationSq": "Fjalor dhe shprehje thelbësore për mbylljen e Njësisë 12.",
+      "errorTags": []
+    }
+  ]
+}

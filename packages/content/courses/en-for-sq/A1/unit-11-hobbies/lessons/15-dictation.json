@@ -1,0 +1,290 @@
+{
+  "id": "a1-u11-l15-dictation",
+  "unitId": "a1-u11-hobbies",
+  "order": 18,
+  "day": 6,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktim: Hobit dhe Past Simple në dëgjim",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Strategjia e diktimit për Njësinë 11",
+      "en": "Catch -ed endings (/t/, /d/, /ɪd/) • Catch didn't + V1 • Check tricky hobby spellings",
+      "noteSq": "Në diktimin e kësaj njësie kushtoji vëmendje mbaresës '-ed' (worked, baked, stayed, visited), foljeve të parregullta (bought, wrote, caught, read /rɛd/) dhe fjalëve të përbëra (chessboard, sketchbook, paintbrush, crossword)."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali model për diktim",
+      "items": [
+        {
+          "en": "She bought a sketchbook and painted with watercolor.",
+          "sq": "Ajo bleu një bllok skicash dhe pikturoi me bojëra uji.",
+          "tokens": [
+            "She",
+            "bought",
+            "a",
+            "sketchbook",
+            "and",
+            "painted",
+            "with",
+            "watercolor"
+          ]
+        },
+        {
+          "en": "We didn't go bowling because we stayed home.",
+          "sq": "Nuk shkuam për bowling sepse qëndruam në shtëpi.",
+          "tokens": [
+            "We",
+            "didn't",
+            "go",
+            "bowling",
+            "because",
+            "we",
+            "stayed",
+            "home"
+          ]
+        },
+        {
+          "en": "Did you solve the newspaper crossword yesterday?",
+          "sq": "A e zgjidhe fjalëkryqin e gazetës dje?",
+          "tokens": [
+            "Did",
+            "you",
+            "solve",
+            "the",
+            "newspaper",
+            "crossword",
+            "yesterday"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes shkrimin e fjalëve që dëgjohen ndryshe",
+      "wrong": "I bot a skechbuk and went kayeking.",
+      "right": "I bought a sketchbook and went kayaking.",
+      "whySq": "Fjalët 'bought', 'sketchbook', 'kayaking', 'sewing' dhe 'chessboard' kanë shkrim specifik — dëgjoji dhe kontrolloji shkronjë për shkronjë."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u11-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin dhe zgjidh shkrimin plotësisht të saktë:",
+      "audioTextEn": "I bought a new sketchbook and watercolor set.",
+      "options": [
+        "I bot a new skechbook and watercolor set.",
+        "I bought a new sketchbook and watercolor set.",
+        "I brought a new sketchbook and watercolors set.",
+        "I bought a new sketchbok and watercoler set."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Shkrimi i saktë është 'bought', 'sketchbook' dhe 'watercolor'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë në Past Simple dhe zgjidh variantin e saktë:",
+      "audioTextEn": "We didn't feel tired after kayaking on the lake.",
+      "options": [
+        "We didn't felt tired after kayaking on the lake.",
+        "We don't feel tired after kayaking on the lake.",
+        "We didn't feel tired after kayaking on the lake.",
+        "We didn't feel tired after kayeking on the lake."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Dëgjohet 'didn't feel' (jo 'felt') dhe 'kayaking' me 'a' pas 'y'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l15-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë me folje të rregullta '-ed' dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "She baked lemon muffins and visited her aunt.",
+      "options": [
+        "She bake lemon muffins and visit her aunt.",
+        "She bakt lemon muffins and visited her aunt.",
+        "She baked lemon mafins and visitted her aunt.",
+        "She baked lemon muffins and visited her aunt."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Baked' (/beɪkt/) dhe 'visited' (/ˈvɪzɪtɪd/) shkruhen me '-ed' (dhe 'visited' me një 't').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l15-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Did you play chess on the wooden chessboard?",
+      "options": [
+        "Did you play chess on the wooden chessboard?",
+        "Did you played chess on the wooden chessboard?",
+        "Do you play chess on the woden chesboard?",
+        "Did you play ches on the wooden chessboard?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Dëgjohet 'Did you play' (formë bazë), 'chess' (dy 's') dhe 'chessboard'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l15-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e diktuar që mbaron me tingullin e heshtur 'gh' ('bleva'):",
+      "sentenceWithBlank": "Yesterday we ___ fresh fruit on the way to the lake.",
+      "accepted": [
+        "bought"
+      ],
+      "options": [
+        "bought",
+        "bot",
+        "baught",
+        "buyed"
+      ],
+      "explanationSq": "E shkuara e 'buy' shkruhet 'bought' (me 'ough').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l15-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e përbërë për fjalëkryq ('cross' + 'word'):",
+      "sentenceWithBlank": "My father solved a newspaper ___ on Sunday morning.",
+      "accepted": [
+        "crossword"
+      ],
+      "options": [
+        "crossword",
+        "crosword",
+        "crosswurd",
+        "krosword"
+      ],
+      "explanationSq": "'Crossword' shkruhet si një fjalë e vetme me dy 's'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l15-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë me 'sewing' dhe 'paintbrush' dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "She loves painting with a paintbrush, though she hates sewing.",
+      "options": [
+        "She loves painting with a paintbrash, though she hates soing.",
+        "She loves painting with a paintbrush, though she hates sewing.",
+        "She loves painting with a paintbrush, tho she hates suing.",
+        "She love painting with a paintbrush, though she hates sewing."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Paintbrush' shkruhet me 'u', dhe 'sewing' shkruhet me 'ew' (megjithëse lexohet /ˈsoʊɪŋ/).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l15-ex08",
+      "kind": "word_bank",
+      "promptSq": "Shkruaj me fjalë diktimin: \"U nisëm nga shtëpia herët në mëngjes.\"",
+      "tokens": [
+        "We",
+        "left",
+        "home",
+        "early",
+        "in",
+        "the",
+        "morning",
+        "leave",
+        "leaved",
+        "at"
+      ],
+      "acceptedEn": [
+        "We left home early in the morning.",
+        "We left home early in the morning"
+      ],
+      "explanationSq": "Fjalia e saktë e diktimit: \"We left home early in the morning.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l15-ex09",
+      "kind": "word_bank",
+      "promptSq": "Shkruaj me fjalë diktimin: \"Takuam kushërinjtë dhe hëngrëm pica të shijshme.\"",
+      "tokens": [
+        "We",
+        "met",
+        "our",
+        "cousins",
+        "and",
+        "ate",
+        "delicious",
+        "pizza",
+        "meet",
+        "eat"
+      ],
+      "acceptedEn": [
+        "We met our cousins and ate delicious pizza.",
+        "We met our cousins and ate delicious pizza"
+      ],
+      "explanationSq": "'Met' (meet) dhe 'ate' (eat) janë në Past Simple.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l15-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e diktimit: \"Shpesh shkojmë për bowling në dimër.\"",
+      "tokens": [
+        "bowling",
+        "We",
+        "winter",
+        "often",
+        "in",
+        "go"
+      ],
+      "acceptedEn": [
+        "We often go bowling in winter.",
+        "We often go bowling in winter"
+      ],
+      "explanationSq": "'Often' vjen para foljes 'go': \"We often go bowling in winter.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l15-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht (diktim përkthimi): \"Ajo shkroi një mesazh të shkurtër dje.\"",
+      "acceptedEn": [
+        "She wrote a short message yesterday.",
+        "She wrote a short message yesterday"
+      ],
+      "hintSq": "Përdor Past Simple të 'write' ('wrote').",
+      "explanationSq": "'Write' -> 'wrote' (shkronja 'w' në fillim është e heshtur!).",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l15-ex12",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë përmbyllëse dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "We came home at nine and played a board game.",
+      "options": [
+        "We come home at nine and played a board game.",
+        "We came home at nine and play a board game.",
+        "We came home at nine and played a board game.",
+        "We cam home at nine and played a bord game."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Të dyja foljet janë në Past Simple: 'came' (come) dhe 'played' (play), plus 'board game'.",
+      "errorTags": []
+    }
+  ]
+}

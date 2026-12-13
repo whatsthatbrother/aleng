@@ -1,0 +1,198 @@
+{
+  "id": "a1-u12-l19-listening-test",
+  "unitId": "a1-u12-travel",
+  "order": 23,
+  "day": 7,
+  "section": 5,
+  "type": "listening",
+  "titleSq": "Test dëgjimi: Rikuperimi pas udhëtimit të gjatë",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-dial-u12-summer-trip",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu i testit: Recovering from Jet Lag",
+      "en": "Harbor Hotel • jet lag after eight hours • locked luggage room • morning ferry",
+      "noteSq": "Miri sapo ka mbërritur në Harbor Hotel pas një fluturimi 8-orësh dhe bisedon me recepsionisten Elenën për dhomën, bagazhin dhe planet e së nesërmes."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe për testin e dëgjimit",
+      "items": [
+        {
+          "en": "The flight was smooth, but I have a little jet lag after eight hours in the air.",
+          "sq": "Fluturimi ishte i qetë, por kam pak lodhje nga ndryshimi i orës pas tetë orësh në ajër.",
+          "tokens": ["The", "flight", "was", "smooth", "but", "I", "have", "a", "little", "jet", "lag"]
+        },
+        {
+          "en": "We have a locked luggage room behind reception, and it is free for guests.",
+          "sq": "Kemi një dhomë bagazhesh të kyçur pas recepsionit dhe është falas për mysafirët.",
+          "tokens": ["We", "have", "a", "locked", "luggage", "room", "behind", "reception"]
+        },
+        {
+          "en": "Tomorrow I am going to visit the harbor and buy some local gifts.",
+          "sq": "Nesër do të vizitoj portin dhe do të blej disa dhurata vendase.",
+          "tokens": ["Tomorrow", "I", "am", "going", "to", "visit", "the", "harbor"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l19-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në bisedën «Recovering from Jet Lag», si quhet hoteli ku mbërrin Miri?",
+      "options": [
+        "Mountain View Hotel",
+        "Harbor Hotel",
+        "City Center Hostel",
+        "Airport Gate Hotel"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Elena e mirëpret duke thënë: \"Welcome to Harbor Hotel!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l19-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Sa orë në ajër zgjati fluturimi i Mirit në dialogun «Recovering from Jet Lag»?",
+      "options": [
+        "Gjashtë orë",
+        "Katër orë",
+        "Tetë orë",
+        "Dhjetë orë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Miri thotë: \"I have a little jet lag after eight hours in the air.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l19-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo përgjigjen e Elenës në «Recovering from Jet Lag» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Every backpacker feels tired after a long flight! Let me give you your room key right away.",
+      "options": [
+        "Every backpacker feels tired after a long flight! Let me give you your room key right away.",
+        "Every tourist feels hungry after a long cruise! Let me show you the breakfast room.",
+        "Every passenger feels happy after a smooth trip! Let me take your heavy suitcase.",
+        "Every backpacker feels excited before a flight! Let me print your boarding pass."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Elena thotë: \"Every backpacker feels tired after a long flight! Let me give you your room key right away.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l19-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në pyetjen e Mirit për bagazhin shtesë:",
+      "sentenceWithBlank": "Could you ___ me where I can leave my extra luggage until check-out on Sunday?",
+      "accepted": ["tell"],
+      "options": ["tell", "say"],
+      "explanationSq": "Miri pyet: \"Could you tell me where I can leave my extra luggage...\"",
+      "errorTags": ["ALB_SAY_TELL"]
+    },
+    {
+      "id": "a1-u12-l19-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Ku ndodhet dhoma e bagazheve (locked luggage room) dhe sa kushton ajo për mysafirët?",
+      "options": [
+        "Në katin e tretë dhe kushton pesë euro",
+        "Pranë portit dhe është e hapur vetëm natën",
+        "Në bodrum dhe paguhet të dielën",
+        "Pas recepsionit dhe është falas për mysafirët"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Elena thotë: \"We have a locked luggage room behind reception, and it is free for guests.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l19-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo planet e Mirit për të nesërmen dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Tomorrow I am going to visit the harbor and buy some local gifts.",
+      "options": [
+        "Nesër do të kthehem në aeroport dhe do të marr fluturimin e parë.",
+        "Nesër do të vizitoj portin dhe do të blej disa dhurata vendase.",
+        "Nesër do të fle në një kamping të qetë pranë detit.",
+        "Nesër do të takoj prindërit dhe do të blej fruta në treg."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Miri thotë: \"Tomorrow I am going to visit the harbor and buy some local gifts.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l19-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë këshille u kishte dhënë Elena mysafirëve të tjerë në «Recovering from Jet Lag»?",
+      "options": [
+        "Se trageti i mëngjesit ofron pamjen më të bukur të gjirit",
+        "Se dyqani duty-free mbyllet në orën dhjetë",
+        "Se autobusi i aeroportit ka vonesë të dielën",
+        "Se mëngjesi i hotelit shërbehet në orën gjashtë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Elena thotë: \"I said to our other guests that the morning ferry offers the best view of the bay!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l19-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur nga dialogu i Mirit për lodhjen pas fluturimit:",
+      "sentenceWithBlank": "The flight was smooth, but I have a little ___ after eight hours in the air.",
+      "accepted": ["jet lag"],
+      "options": ["jet lag", "seatbelt", "compass", "postcard"],
+      "explanationSq": "Miri thotë: \"I have a little jet lag after eight hours in the air.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l19-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse të Mirit: \"Do të pushoj tani dhe do të zgjohem herët nesër.\"",
+      "tokens": ["I", "am", "going", "to", "rest", "now", "and", "wake", "up", "early", "tomorrow", "is", "late", "for"],
+      "acceptedEn": [
+        "I am going to rest now and wake up early tomorrow.",
+        "I am going to rest now and wake up early tomorrow"
+      ],
+      "explanationSq": "Miri e mbyll bisedën me: \"I am going to rest now and wake up early tomorrow.\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l19-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga replika e Elenës: \"Kemi një dhomë bagazhesh të kyçur pas recepsionit.\"",
+      "tokens": ["behind", "have", "locked", "We", "a", "luggage", "room", "reception"],
+      "acceptedEn": [
+        "We have a locked luggage room behind reception.",
+        "We have a locked luggage room behind reception"
+      ],
+      "explanationSq": "Elena thotë: \"We have a locked luggage room behind reception.\"",
+      "errorTags": ["ALB_WORD_ORDER", "ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l19-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe nga biseda: \"A patët një fluturim të qetë?\"",
+      "acceptedEn": [
+        "Did you have a smooth flight?",
+        "Did you have a smooth flight"
+      ],
+      "hintSq": "Përdor 'Did you have a smooth flight?'",
+      "explanationSq": "Elena e pyet Mirin në fillim: \"Did you have a smooth flight?\"",
+      "errorTags": ["ALB_DO_SUPPORT"]
+    },
+    {
+      "id": "a1-u12-l19-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat nga «Recovering from Jet Lag» me kuptimin e tyre në shqip:",
+      "pairs": [
+        { "id": "p1", "en": "a smooth flight", "sq": "një fluturim i qetë" },
+        { "id": "p2", "en": "extra luggage", "sq": "bagazh shtesë" },
+        { "id": "p3", "en": "free for guests", "sq": "falas për mysafirët" },
+        { "id": "p4", "en": "the morning ferry", "sq": "trageti i mëngjesit" }
+      ],
+      "explanationSq": "Shprehjet kryesore të testit të dëgjimit në Harbor Hotel.",
+      "errorTags": []
+    }
+  ]
+}

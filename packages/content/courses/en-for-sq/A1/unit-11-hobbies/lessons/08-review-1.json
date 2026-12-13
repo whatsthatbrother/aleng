@@ -1,0 +1,286 @@
+{
+  "id": "a1-u11-l08-review-1",
+  "unitId": "a1-u11-hobbies",
+  "order": 10,
+  "day": 4,
+  "section": 2,
+  "type": "review",
+  "titleSq": "Përsëritje 1: Hobit, pëlqimet dhe shqiptimi -ed",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përmbledhje e Seksioneve 1 dhe 2",
+      "en": "like/love/enjoy + -ing • always/usually/never + verb • -ed (/t/, /d/, /ɪd/)",
+      "noteSq": "Para se të kalojmë te fjalori i ri dhe Past Simple i plotë, kontrollo tre shtyllat: pëlqimet me '-ing', rendin e ndajfoljeve të shpeshtësisë dhe shqiptimin e '-ed'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali kyçe për përsëritje të shpejtë",
+      "items": [
+        {
+          "en": "I enjoy cycling along the lake on Sunday mornings.",
+          "sq": "Shijoj çiklizmin buzë liqenit të dielave në mëngjes.",
+          "tokens": [
+            "I",
+            "enjoy",
+            "cycling",
+            "along",
+            "the",
+            "lake",
+            "on",
+            "Sunday",
+            "mornings"
+          ]
+        },
+        {
+          "en": "She is always excited before a music concert.",
+          "sq": "Ajo është gjithmonë e emocionuar para një koncerti muzikor.",
+          "tokens": [
+            "She",
+            "is",
+            "always",
+            "excited",
+            "before",
+            "a",
+            "music",
+            "concert"
+          ]
+        },
+        {
+          "en": "We never miss the weekend book club at four o'clock.",
+          "sq": "Ne nuk e humbasim kurrë klubin e librit të fundjavës në orën katër.",
+          "tokens": [
+            "We",
+            "never",
+            "miss",
+            "the",
+            "weekend",
+            "book",
+            "club"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u11-l08-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë foljen 'enjoy' me hobi?",
+      "options": [
+        "My aunt enjoys to garden on weekends.",
+        "My aunt enjoys gardening on weekends.",
+        "My aunt enjoy gardening on weekends.",
+        "My aunt enjoys garden on weekends."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'enjoy' përdoret gjithmonë forma '-ing' ('gardening'), dhe për 'my aunt' folja merr '-s' ('enjoys').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l08-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë ku ndajfolja 'usually' është vendosur në vendin e saktë:",
+      "options": [
+        "They play usually tennis now.",
+        "Usually they are playing tennis after work.",
+        "They usually play tennis after work.",
+        "They play tennis usually after work."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Ndajfoljet e shpeshtësisë ('usually') vendosen para foljes kryesore ('play').",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l08-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur për palestër (kujdes mikun e rremë!):",
+      "sentenceWithBlank": "My brother goes to the ___ four times a week.",
+      "accepted": [
+        "gym"
+      ],
+      "options": [
+        "gym",
+        "high school",
+        "novel",
+        "ticket"
+      ],
+      "explanationSq": "'Gym' në anglisht është palestër (jo gjimnaz).",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u11-l08-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Si i thua mikut me mirësjellje se je i zënë sot dhe do ta lini për herë tjetër?",
+      "options": [
+        "Sounds good!",
+        "Are you free tonight?",
+        "Count me in right now!",
+        "Maybe next time!"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Maybe next time!' përdoret kur nuk mundesh sot, por do të tregosh mirësjellje.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l08-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "In my free time, I prefer quiet cafés to loud clubs.",
+      "options": [
+        "Në kohën time të lirë, preferoj kafenetë e qeta para klubeve të zhurmshme.",
+        "Në kohën time të lirë, shkoj gjithmonë në klube të zhurmshme me miqtë.",
+        "Në fundjavë, nuk pi kurrë kafe dhe qëndroj në palestër.",
+        "Pas pune, më pëlqen të luaj në kitarë me shokët e klasës."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Prefer A to B' do të thotë 'preferoj A-në para B-së'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l08-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila folje e ka mbaresën '-ed' të shqiptuar si /d/ (një rrokje)?",
+      "options": [
+        "visited",
+        "stayed",
+        "wanted",
+        "worked"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Stayed' (/steɪd/) mbaron me tingullin e zëshëm /d/. 'Worked' ka /t/, kurse 'visited' e 'wanted' kanë /ɪd/.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l08-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën e detyrueshme pas foljes 'listen':",
+      "sentenceWithBlank": "She loves listening ___ jazz while painting.",
+      "accepted": [
+        "to"
+      ],
+      "options": [
+        "to",
+        "at",
+        "for",
+        "with"
+      ],
+      "explanationSq": "Në anglisht thuhet gjithmonë 'listen to + muzikë/këngë'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u11-l08-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ai nuk e humbet kurrë ndeshjen e futbollit.\"",
+      "tokens": [
+        "He",
+        "never",
+        "misses",
+        "the",
+        "football",
+        "match",
+        "doesn't",
+        "miss",
+        "is"
+      ],
+      "acceptedEn": [
+        "He never misses the football match.",
+        "He never misses the football match"
+      ],
+      "explanationSq": "'Never' bart vetë mohimin (pa 'doesn't') dhe vjen para foljes 'misses'.",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "a1-u11-l08-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ajo është gjithmonë e qetë dhe krijuese.\"",
+      "tokens": [
+        "creative",
+        "She",
+        "always",
+        "and",
+        "is",
+        "calm"
+      ],
+      "acceptedEn": [
+        "She is always calm and creative.",
+        "She is always calm and creative"
+      ],
+      "explanationSq": "Me foljen 'to be' ('is'), ndajfolja 'always' vendoset pas saj: 'She is always...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l08-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën e fjalorit të hobive dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "pottery",
+      "options": [
+        "photography",
+        "knitting",
+        "pottery",
+        "origami"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fjala e dëgjuar është 'pottery' (qeramikë / punim balte).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l08-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Më pëlqen të udhëtoj me miqtë në verë.\"",
+      "acceptedEn": [
+        "I like traveling with friends in summer.",
+        "I like travelling with friends in summer.",
+        "I like traveling with my friends in summer.",
+        "I like traveling with friends in summer",
+        "I like travelling with friends in summer"
+      ],
+      "hintSq": "Përdor 'I like traveling...'.",
+      "explanationSq": "Pas 'like' përdoret forma '-ing': 'I like traveling with friends in summer.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l08-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh mbiemrat dhe foljet e hobive me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "relaxing",
+          "sq": "çlodhës"
+        },
+        {
+          "id": "p2",
+          "en": "exciting",
+          "sq": "emocionues"
+        },
+        {
+          "id": "p3",
+          "en": "collect",
+          "sq": "koleksionoj"
+        },
+        {
+          "id": "p4",
+          "en": "join",
+          "sq": "bashkohem"
+        }
+      ],
+      "explanationSq": "Këto fjalë përdoren shpesh kur flasim për hobit dhe klubet e fundjavës.",
+      "errorTags": []
+    }
+  ]
+}

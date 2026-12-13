@@ -1,0 +1,200 @@
+{
+  "id": "a1-u12-l12-grammar-b-practice",
+  "unitId": "a1-u12-travel",
+  "order": 15,
+  "day": 4,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatike B: Plane pushimesh me 'be going to'",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përdorimi aktiv i 'be going to' në pyetje, mohore dhe përgjigje të shkurtra",
+      "en": "Are you going to fly? -> Yes, I am. / No, I'm not. • What are you going to pack?",
+      "noteSq": "Në përgjigjet e shkurtra përsërisim vetëm foljen 'to be' ('Yes, we are', 'No, he isn't'), pa e përsëritur 'going to'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Mini-dialogë me 'be going to'",
+      "items": [
+        {
+          "en": "What are we going to pack for our July holiday?",
+          "sq": "Çfarë do të paketojmë për pushimet tona të korrikut?",
+          "tokens": ["What", "are", "we", "going", "to", "pack", "for", "our", "July", "holiday"]
+        },
+        {
+          "en": "Is your brother going to book a window seat? — No, he isn't.",
+          "sq": "A do të rezervojë vëllai yt vend te dritarja? — Jo.",
+          "tokens": ["Is", "your", "brother", "going", "to", "book", "a", "window", "seat"]
+        },
+        {
+          "en": "They are going to wake up early to catch the ferry.",
+          "sq": "Ata do të zgjohen herët për të kapur tragetin.",
+          "tokens": ["They", "are", "going", "to", "wake", "up", "early", "to", "catch", "the", "ferry"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l12-ex01",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen për planet e verës me formën e duhur të 'to be':",
+      "sentenceWithBlank": "___ our parents going to join us on Friday?",
+      "accepted": ["Are"],
+      "options": ["Are", "Is", "Am", "Do"],
+      "explanationSq": "'Our parents' është shumës, prandaj pyetja nis me 'Are'.",
+      "errorTags": ["ALB_DO_SUPPORT"]
+    },
+    {
+      "id": "a1-u12-l12-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Dikush të pyet: \"Are you going to stay at a hotel?\" Si jep përgjigje të shkurtër mohore?",
+      "options": [
+        "No, I don't.",
+        "No, I am not going.",
+        "No, I'm not.",
+        "No, I not am."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Përgjigjja e shkurtër e saktë me 'be going to' përdor vetëm 'am/is/are': \"No, I'm not.\"",
+      "errorTags": ["ALB_DO_SUPPORT"]
+    },
+    {
+      "id": "a1-u12-l12-ex03",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mohore: \"Ajo nuk do të humbasë fluturimin e saj.\"",
+      "tokens": ["She", "is", "not", "going", "to", "miss", "her", "flight", "does", "misses", "are"],
+      "acceptedEn": [
+        "She is not going to miss her flight.",
+        "She is not going to miss her flight"
+      ],
+      "explanationSq": "Mohoja me 'she': \"She is not going to miss her flight.\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l12-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë ku folja pas 'going to' është në formën e saktë:",
+      "options": [
+        "Kledi is going to brings our compass.",
+        "Kledi is going to bringing our compass.",
+        "Kledi is going to brought our compass.",
+        "Kledi is going to bring our compass."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Pas 'going to' vjen gjithmonë folja bazë pa asnjë mbaresë: 'bring'.",
+      "errorTags": ["ALB_3RD_PERSON_S"]
+    },
+    {
+      "id": "a1-u12-l12-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen dhe zgjidh variantin e saktë:",
+      "audioTextEn": "What are we going to pack for our July holiday?",
+      "options": [
+        "What are we going to pack for our July holiday?",
+        "Where are we going to stay for our July holiday?",
+        "When are we going to leave for our July holiday?",
+        "How are we going to travel for our July holiday?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pyetja e dëgjuar fillon me 'What are we going to pack...'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l12-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'going to' + folja e saktë ('buy') në këtë plan aeroporti:",
+      "sentenceWithBlank": "Before boarding, I am ___ buy a coffee near gate six.",
+      "accepted": ["going to"],
+      "options": ["going to", "go to", "going", "to going"],
+      "explanationSq": "Formula e plotë pas 'am' është 'going to': \"I am going to buy...\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l12-ex07",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Ata do të sjellin fruta të freskëta nga tregu.\"",
+      "tokens": ["bring", "going", "They", "fresh", "are", "fruit", "to"],
+      "acceptedEn": [
+        "They are going to bring fresh fruit.",
+        "They are going to bring fresh fruit"
+      ],
+      "explanationSq": "Rendi: They + are + going + to + bring + fresh fruit.",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l12-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Si pyet shokun nëse do të blejë dhurata në dyqanin duty-free?",
+      "options": [
+        "Are you going to buy gifts at the duty-free shop?",
+        "Do you going to buy gifts at the duty-free shop?",
+        "You are going to buy gifts at the duty-free shop?",
+        "Is you going to buy gifts at the duty-free shop?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pyetja me 'you' fillon me 'Are you going to + folje bazë'.",
+      "errorTags": ["ALB_DO_SUPPORT"]
+    },
+    {
+      "id": "a1-u12-l12-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Do t'i dërgoj një kartolinë gjyshes.\"",
+      "acceptedEn": [
+        "I am going to send a postcard to Grandmother.",
+        "I am going to send a postcard to Grandmother",
+        "I am going to send a postcard to my grandmother.",
+        "I am going to send a postcard to my grandmother",
+        "I'm going to send a postcard to my grandmother.",
+        "I'm going to send a postcard to my grandmother"
+      ],
+      "hintSq": "Përdor 'I am going to send a postcard to...'",
+      "explanationSq": "Fjalia e saktë: \"I am going to send a postcard to my grandmother.\"",
+      "errorTags": ["ALB_SUBJECT_DROP"]
+    },
+    {
+      "id": "a1-u12-l12-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Përgjigju pozitivisht dhe shkurt pyetjes: \"Is Nora going to take the morning ferry?\"",
+      "options": [
+        "Yes, she does.",
+        "Yes, she is.",
+        "Yes, she going.",
+        "Yes, is she."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Përgjigjja e shkurtër pohore me 'Is Nora...' është \"Yes, she is.\"",
+      "errorTags": ["ALB_DO_SUPPORT"]
+    },
+    {
+      "id": "a1-u12-l12-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ne nuk do të udhëtojmë me makinë këtë fundjavë.\"",
+      "tokens": ["We", "are", "not", "going", "to", "travel", "by", "car", "this", "weekend", "do", "is", "in"],
+      "acceptedEn": [
+        "We are not going to travel by car this weekend.",
+        "We are not going to travel by car this weekend"
+      ],
+      "explanationSq": "Mohoja e plotë: \"We are not going to travel by car this weekend.\"",
+      "errorTags": ["ALB_WORD_ORDER", "ALB_PREPOSITION"]
+    },
+    {
+      "id": "a1-u12-l12-ex12",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo planin e Mirit për të nesërmen dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "I am going to rest now and wake up early tomorrow.",
+      "options": [
+        "I am going to pack now and leave early tomorrow.",
+        "I am going to eat now and swim early tomorrow.",
+        "I am going to rest now and wake up early tomorrow.",
+        "I am going to read now and walk early tomorrow."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fjalia e dëgjuar është: \"I am going to rest now and wake up early tomorrow.\"",
+      "errorTags": []
+    }
+  ]
+}

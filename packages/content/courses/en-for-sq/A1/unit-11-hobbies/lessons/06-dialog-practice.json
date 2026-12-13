@@ -1,0 +1,294 @@
+{
+  "id": "a1-u11-l06-dialog-practice",
+  "unitId": "a1-u11-hobbies",
+  "order": 7,
+  "day": 3,
+  "section": 2,
+  "type": "listening",
+  "titleSq": "Praktikë dialogu: Klubi i hobive të fundjavës",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u11-weekend-club",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu: Anëtarësimi në një klub hobish të fundjavës",
+      "en": "Do you like playing board games? • Count me in for Saturday's book club!",
+      "noteSq": "Sindi dhe Andi bisedojnë për hobit e fundjavës: shahun, pjekjen e ëmbëlsirave, pikturën me bojëra uji, bowlingun dhe kajakun."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe nga biseda e Sindit dhe Andit",
+      "items": [
+        {
+          "en": "Sindi: Hi Andi! Do you like playing board games or doing crossword puzzles on weekends?",
+          "sq": "Sindi: Përshëndetje Andi! A të pëlqen të luash lojëra tavoline apo fjalëkryqe në fundjavë?",
+          "tokens": [
+            "Do",
+            "you",
+            "like",
+            "playing",
+            "board",
+            "games",
+            "on",
+            "weekends"
+          ]
+        },
+        {
+          "en": "Andi: I love playing chess on a wooden chessboard, and I enjoy baking cakes at home too!",
+          "sq": "Andi: Më pëlqen shumë të luaj shah në tabelë druri dhe shijoj edhe pjekjen e tortave në shtëpi!",
+          "tokens": [
+            "I",
+            "love",
+            "playing",
+            "chess",
+            "on",
+            "a",
+            "wooden",
+            "chessboard"
+          ]
+        },
+        {
+          "en": "Sindi: Our neighborhood book club meets every Saturday afternoon at four o'clock.",
+          "sq": "Sindi: Klubi ynë i librit në lagje mblidhet çdo të shtunë pasdite në orën katër.",
+          "tokens": [
+            "Our",
+            "neighborhood",
+            "book",
+            "club",
+            "meets",
+            "every",
+            "Saturday",
+            "afternoon"
+          ]
+        },
+        {
+          "en": "Andi: Count me in for Saturday's book club! I will bring homemade cookies.",
+          "sq": "Andi: Më llogarit edhe mua për klubin e librit të shtunën! Do të sjell biskota shtëpie.",
+          "tokens": [
+            "Count",
+            "me",
+            "in",
+            "for",
+            "Saturday's",
+            "book",
+            "club"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Shprehje e dobishme për ftesa",
+      "wrong": "Count me inside for the club!",
+      "right": "Count me in for Saturday's book club!",
+      "whySq": "Shprehja idiomatike 'Count me in!' do të thotë 'Më llogarit edhe mua / Po vij patjetër!' — gjithmonë me 'in', jo 'inside'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u11-l06-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Anëtarësimi në një klub hobish të fundjavës», çfarë i pëlqen shumë Andit të bëjë në shtëpi?",
+      "options": [
+        "Të qepë rroba për motrën",
+        "Të pjekë torta dhe të luajë shah",
+        "Të shkojë për peshkim herët në mëngjes",
+        "Të zgjidhë detyra matematike çdo mbrëmje"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Andi thotë: \"I love playing chess on a wooden chessboard, and I enjoy baking cakes at home too!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l06-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Kur mblidhet klubi i librit në lagjen e Sindit?",
+      "options": [
+        "Çdo të premte pasdite në orën pesë",
+        "Çdo të diel paradite në orën dhjetë",
+        "Çdo të shtunë pasdite në orën katër",
+        "Çdo të mërkurë në mbrëmje në orën shtatë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Sindi thotë: \"Our neighborhood book club meets every Saturday afternoon at four o'clock.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l06-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e Andit për blerjen e javës së kaluar dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "I bought a new sketchbook and watercolor set last week.",
+      "options": [
+        "I bought a new chessboard and watercolor set last week.",
+        "I bought a new sketchbook and paintbrush set last month.",
+        "I brought a new sketchbook and watercolor set last week.",
+        "I bought a new sketchbook and watercolor set last week."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Andi thotë: \"I bought a new sketchbook and watercolor set last week.\" (Bleva një bllok të ri skicash dhe bojëra uji javën e kaluar).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l06-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë urren të bëjë motra e Sindit sipas dialogut?",
+      "options": [
+        "Ajo urren të qepë rroba",
+        "Ajo urren pikturën",
+        "Ajo urren të luajë shah me miqtë",
+        "Ajo urren të hajë biskota shtëpie"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Sindi thotë: \"My sister loves painting with a thin paintbrush, though she hates sewing clothes.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l06-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo çfarë bën Sindi me miqtë në dimër dhe në verë:",
+      "audioTextEn": "We often go bowling in winter, and in summer we love kayaking on the lake.",
+      "options": [
+        "Shpesh shkojmë për bowling në dimër, kurse në verë na pëlqen kajaku në liqen.",
+        "Shpesh shkojmë për peshkim në dimër, kurse në verë luajmë tenis në park.",
+        "Rrallë shkojmë për bowling në vjeshtë, kurse në pranverë bëjmë piknik.",
+        "Shpesh luajmë shah në dimër, kurse në verë notojmë në pishinën e qytetit."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Sindi thotë: \"We often go bowling in winter, and in summer we love kayaking on the lake.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l06-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në pyetjen e Sindit për lojërat e tavolinës:",
+      "sentenceWithBlank": "Do you like playing ___ games or doing crossword puzzles on weekends?",
+      "accepted": [
+        "board"
+      ],
+      "options": [
+        "board",
+        "wooden",
+        "thin",
+        "lake"
+      ],
+      "explanationSq": "Fraza e saktë nga dialogu është 'board games' (lojëra tavoline).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l06-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga replika e Sindit për hobin e motrës së saj:",
+      "sentenceWithBlank": "My sister loves painting with a thin ___.",
+      "accepted": [
+        "paintbrush"
+      ],
+      "options": [
+        "paintbrush",
+        "chessboard",
+        "crossword",
+        "cookie"
+      ],
+      "explanationSq": "Në dialog Sindi thotë: \"My sister loves painting with a thin paintbrush.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l06-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e Andit: \"Më llogarit edhe mua për klubin e librit të shtunën!\"",
+      "tokens": [
+        "Count",
+        "me",
+        "in",
+        "for",
+        "Saturday's",
+        "book",
+        "club",
+        "on",
+        "is",
+        "out"
+      ],
+      "acceptedEn": [
+        "Count me in for Saturday's book club!",
+        "Count me in for Saturday's book club"
+      ],
+      "explanationSq": "Shprehja e saktë nga dialogu është: \"Count me in for Saturday's book club!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l06-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e fjalisë së Andit: \"Do të sjell biskota shtëpie.\"",
+      "tokens": [
+        "cookies",
+        "I",
+        "bring",
+        "homemade",
+        "will"
+      ],
+      "acceptedEn": [
+        "I will bring homemade cookies.",
+        "I will bring homemade cookies"
+      ],
+      "explanationSq": "Andi premton në fund të dialogut: \"I will bring homemade cookies.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u11-l06-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialog, Andi pyet: \"Do you ever go bowling or kayaking with your friends?\". Çfarë do të thotë 'ever' në këtë pyetje?",
+      "options": [
+        "Gjithmonë pa përjashtim",
+        "Ndonjëherë",
+        "Kurrë",
+        "Vetëm dje pasdite"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në pyetje si 'Do you ever...?', fjala 'ever' do të thotë 'ndonjëherë'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l06-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht fjalinë nga dialogu: \"Më pëlqen shumë të luaj shah në një tabelë shahu prej druri.\"",
+      "acceptedEn": [
+        "I love playing chess on a wooden chessboard.",
+        "I love playing chess on a wooden chessboard"
+      ],
+      "hintSq": "Përdor 'playing chess' dhe 'wooden chessboard'.",
+      "explanationSq": "Fjalia e saktë nga dialogu është: \"I love playing chess on a wooden chessboard.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u11-l06-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet nga dialogu i Sindit dhe Andit me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "wooden chessboard",
+          "sq": "tabelë shahu prej druri"
+        },
+        {
+          "id": "p2",
+          "en": "neighborhood book club",
+          "sq": "klubi i librit në lagje"
+        },
+        {
+          "id": "p3",
+          "en": "homemade cookies",
+          "sq": "biskota shtëpie"
+        },
+        {
+          "id": "p4",
+          "en": "kayaking on the lake",
+          "sq": "lundrim me kajak në liqen"
+        }
+      ],
+      "explanationSq": "Këto janë katër shprehjet kryesore të dialogut «Anëtarësimi në një klub hobish të fundjavës».",
+      "errorTags": []
+    }
+  ]
+}

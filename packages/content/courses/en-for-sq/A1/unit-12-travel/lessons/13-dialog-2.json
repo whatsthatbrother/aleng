@@ -1,0 +1,201 @@
+{
+  "id": "a1-u12-l13-dialog-2",
+  "unitId": "a1-u12-travel",
+  "order": 16,
+  "day": 4,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Dialogu 2: Planifikimi i lundrimit dhe kampingut veror",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u12-hotel-plans",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu: Planning a Summer Cruise and Campsite",
+      "en": "We are going to stay at a quiet campsite • Are we going to take a day cruise?",
+      "noteSq": "Dea dhe vëllai i saj Kledi planifikojnë pushimet e korrikut përgjatë bregdetit duke përdorur 'be going to' dhe fjalorin e ri."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kryesore të Deas dhe Kledit",
+      "items": [
+        {
+          "en": "We are going to stay at a quiet campsite for three nights, so I am packing our compass and flashlights.",
+          "sq": "Do të qëndrojmë në një kamping të qetë për tri net, ndaj po paketoj busullën dhe elektrikët e dorës.",
+          "tokens": ["We", "are", "going", "to", "stay", "at", "a", "quiet", "campsite", "for", "three", "nights"]
+        },
+        {
+          "en": "The boat captain told us there is a life jacket for every passenger on board.",
+          "sq": "Kapiteni i anijes na tha se ka një jelek shpëtimi për çdo pasagjer në bord.",
+          "tokens": ["The", "boat", "captain", "told", "us", "there", "is", "a", "life", "jacket"]
+        },
+        {
+          "en": "They are going to drive down on Friday morning and bring fresh fruit from the market.",
+          "sq": "Ata do të vijnë me makinë të premten në mëngjes dhe do të sjellin fruta të freskëta nga tregu.",
+          "tokens": ["They", "are", "going", "to", "drive", "down", "on", "Friday", "morning"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l13-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Planning a Summer Cruise and Campsite», për sa net do të qëndrojnë Dea dhe Kledi në kamping?",
+      "options": [
+        "Për pesë net të plota",
+        "Për tri net",
+        "Për katër net rresht",
+        "Vetëm për një natë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Kledi thotë: \"We are going to stay at a quiet campsite for three nights.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l13-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Deas për të enjten dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Are we going to take a day cruise to the small islands on Thursday?",
+      "options": [
+        "Are we going to take a night ferry to the big harbor on Thursday?",
+        "Are we going to take a morning bus to the mountain on Thursday?",
+        "Are we going to take a day cruise to the small islands on Thursday?",
+        "Are we going to take a fast train to the capital on Thursday?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Dea pyet: \"Are we going to take a day cruise to the small islands on Thursday?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l13-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso çfarë po paketon Kledi bashkë me elektrikët e dorës (flashlights):",
+      "sentenceWithBlank": "I am packing our ___ and flashlights.",
+      "accepted": ["compass"],
+      "options": ["compass", "passport", "seatbelt", "keycard"],
+      "explanationSq": "Kledi thotë: \"I am packing our compass and flashlights.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l13-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë u tha kapiteni i anijes (boat captain) Deas dhe Kledit për sigurinë në bord?",
+      "options": [
+        "Se ka një jelek shpëtimi për çdo pasagjer",
+        "Se anija niset vetëm kur moti është me re",
+        "Se pasagjerët nuk lejohen të marrin fruta",
+        "Se lundrimi ditor zgjat shtatë orë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kledi thotë: \"The boat captain told us there is a life jacket for every passenger on board.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l13-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen e saktë ('told' ose 'said') në fjalinë e Kledit:",
+      "sentenceWithBlank": "The boat captain ___ us there is a life jacket for every passenger.",
+      "accepted": ["told"],
+      "options": ["told", "said"],
+      "explanationSq": "Pas foljes vjen direkt personi ('us'), ndaj përdoret 'told us'.",
+      "errorTags": ["ALB_SAY_TELL"]
+    },
+    {
+      "id": "a1-u12-l13-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Kur do të vijnë prindërit e Deas dhe Kledit me makinë dhe çfarë do të sjellin?",
+      "options": [
+        "Të enjten në darkë me pajisje kampingu",
+        "Të shtunën në mesditë me çanta shpine",
+        "Të dielën pasdite me karta imbarkimi",
+        "Të premten në mëngjes me fruta të freskëta"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Kledi thotë: \"They are going to drive down on Friday morning and bring fresh fruit from the market.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l13-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto planin e Deas nga dialogu: \"Do t'i dërgoj një kartolinë gjyshes nga qyteti bregdetar!\"",
+      "tokens": ["I", "am", "going", "to", "send", "a", "postcard", "to", "Grandmother", "is", "for", "sent"],
+      "acceptedEn": [
+        "I am going to send a postcard to Grandmother.",
+        "I am going to send a postcard to Grandmother",
+        "I am going to send a postcard to Grandmother!"
+      ],
+      "explanationSq": "Dea thotë: \"I am going to send a postcard to Grandmother from the beach town!\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l13-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo reagimin e Kledit në fund të dialogut dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "She is going to love that! Let us check our travel list one more time.",
+      "options": [
+        "Asaj do t'i pëlqejë shumë! Le ta kontrollojmë listën e udhëtimit edhe një herë.",
+        "Ajo do të vijë me tren! Le ta gjejmë peronin e duhur edhe një herë.",
+        "Asaj nuk i pëlqen kampingu! Le të rezervojmë një hotel pranë detit.",
+        "Ajo do të sjellë busullën! Le t'i paketojmë valixhet menjëherë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kledi thotë: \"She is going to love that! Let us check our travel list one more time.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l13-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për pyetjen e Deas: \"A do të na bashkohen prindërit të premten?\"",
+      "tokens": ["going", "our", "Are", "parents", "join", "to", "us", "on", "Friday"],
+      "acceptedEn": [
+        "Are our parents going to join us on Friday?",
+        "Are our parents going to join us on Friday"
+      ],
+      "explanationSq": "Dea pyet: \"Are our parents going to join us on Friday or stay in the city?\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l13-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Kujt do t'i dërgojë Dea kartolinën nga qyteti bregdetar në dialogun «Planning a Summer Cruise and Campsite»?",
+      "options": [
+        "Mësueses së saj të anglishtes",
+        "Gjyshes së saj",
+        "Kapitenit të anijes",
+        "Shoqes së saj të klasës"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Dea thotë: \"I am going to send a postcard to Grandmother from the beach town!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l13-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe nga dialogu: \"Do të qëndrojmë në një kamping të qetë për tri net.\"",
+      "acceptedEn": [
+        "We are going to stay at a quiet campsite for three nights.",
+        "We are going to stay at a quiet campsite for three nights",
+        "We're going to stay at a quiet campsite for three nights.",
+        "We're going to stay at a quiet campsite for three nights"
+      ],
+      "hintSq": "Përdor 'We are going to stay at a quiet campsite...'",
+      "explanationSq": "Kledi thotë: \"We are going to stay at a quiet campsite for three nights.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l13-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh shprehjet nga dialogu «Planning a Summer Cruise and Campsite» me përkthimin e tyre:",
+      "pairs": [
+        { "id": "p1", "en": "July holiday along the coast", "sq": "pushimet e korrikut përgjatë bregdetit" },
+        { "id": "p2", "en": "take a day cruise", "sq": "bëjmë një lundrim ditor" },
+        { "id": "p3", "en": "drive down on Friday morning", "sq": "vijnë me makinë të premten në mëngjes" },
+        { "id": "p4", "en": "check our travel list", "sq": "kontrollojmë listën e udhëtimit" }
+      ],
+      "explanationSq": "Shprehjet kryesore të bisedës së Deas dhe Kledit.",
+      "errorTags": []
+    }
+  ]
+}

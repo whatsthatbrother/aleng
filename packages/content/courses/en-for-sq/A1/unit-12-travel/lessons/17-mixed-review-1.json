@@ -1,0 +1,192 @@
+{
+  "id": "a1-u12-l17-mixed-review-1",
+  "unitId": "a1-u12-travel",
+  "order": 21,
+  "day": 6,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 1: Fjalori i udhëtimit dhe 'be going to'",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Bashkimi i aftësive: Aeroport + Kamping + 'be going to'",
+      "en": "Vocab (seatbelt, aisle seat, campsite, cruise, jet lag) + Grammar (be going to, uncountables, say/tell)",
+      "noteSq": "Në Seksionin 5 përsërisim të gjitha njohuritë e Njësisë 12 në situata reale udhëtimi për t'u përgatitur për testin përfundimtar të A1."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali të plota udhëtimi",
+      "items": [
+        {
+          "en": "Every backpacker checks the ferry timetable before leaving.",
+          "sq": "Çdo udhëtar me çantë shpine kontrollon tabelën e orareve të tragetit para nisjes.",
+          "tokens": ["Every", "backpacker", "checks", "the", "ferry", "timetable", "before", "leaving"]
+        },
+        {
+          "en": "We are going to explore the old harbor and buy a souvenir.",
+          "sq": "Do të eksplorojmë portin e vjetër dhe do të blejmë një suvenir.",
+          "tokens": ["We", "are", "going", "to", "explore", "the", "old", "harbor"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l17-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Je në një fluturim 8-orësh dhe dëshiron të flesh rehat. Çfarë të ndihmon më shumë?",
+      "options": [
+        "A mountain compass",
+        "A soft travel pillow",
+        "A ferry timetable",
+        "A hotel keycard"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Travel pillow' = jastëk udhëtimi për rehati gjatë fluturimeve të gjata.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l17-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e duhur ('is' ose 'are') për planin e verës:",
+      "sentenceWithBlank": "My brother and I ___ going to fly to Italy next month.",
+      "accepted": ["are"],
+      "options": ["are", "is", "am"],
+      "explanationSq": "'My brother and I' = we, ndaj merr 'are going to fly'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l17-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo këshillën e udhëtimit dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Check the departure board to find your gate number.",
+      "options": [
+        "Kontrollo tabelën e nisjeve për të gjetur numrin e portës.",
+        "Trego pasaportën te recepsioni për të marrë çelësin.",
+        "Lidh rripin e sigurimit para se të ulet avioni.",
+        "Pi ujë të freskët pas fluturimit për të kaluar lodhjen."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Departure board' = tabela e nisjeve; 'gate number' = numri i portës.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l17-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali është e saktë gramatikisht në recepsionin e hotelit?",
+      "options": [
+        "Can you say me where the luggage room is?",
+        "Can you tell me where the luggages room is?",
+        "Can you tell me where the luggage room is?",
+        "Can you tell to me where the luggage room is?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Tell me' (pa 'to') dhe 'luggage room' (pa '-s').",
+      "errorTags": ["ALB_SAY_TELL", "ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l17-ex05",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ajo do të rezervojë një biletë vajtje-ardhje.\"",
+      "tokens": ["She", "is", "going", "to", "book", "a", "round-trip", "ticket", "are", "books", "one"],
+      "acceptedEn": [
+        "She is going to book a round-trip ticket.",
+        "She is going to book a round-trip ticket"
+      ],
+      "explanationSq": "'Round-trip ticket' = biletë vajtje-ardhje.",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l17-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që do të thotë 'bujtinë rinore' ku shpesh flenë backpackers:",
+      "sentenceWithBlank": "Many young backpackers stay at a friendly ___.",
+      "accepted": ["hostel"],
+      "options": ["hostel", "runway", "seatbelt", "compass"],
+      "explanationSq": "'Hostel' = bujtinë rinore / strehim i lirë për udhëtarë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l17-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë NUK është mjet transporti?",
+      "options": [
+        "ferry",
+        "plane",
+        "train",
+        "guidebook"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Guidebook' është libër udhërrëfyes, ndërsa 'ferry', 'plane' dhe 'train' janë mjete transporti.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l17-ex08",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"A do të eksplorojmë qytetin e vjetër nesër?\"",
+      "tokens": ["explore", "we", "Are", "town", "going", "the", "old", "to", "tomorrow"],
+      "acceptedEn": [
+        "Are we going to explore the old town tomorrow?",
+        "Are we going to explore the old town tomorrow"
+      ],
+      "explanationSq": "Pyetja: \"Are we going to explore the old town tomorrow?\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l17-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Avioni ynë ulet në mesditë.\"",
+      "acceptedEn": [
+        "Our plane lands at noon.",
+        "Our plane lands at noon"
+      ],
+      "hintSq": "Përdor foljen 'lands' (veta e 3-të njëjës) dhe 'at noon'.",
+      "explanationSq": "Në anglisht: \"Our plane lands at noon.\"",
+      "errorTags": ["ALB_3RD_PERSON_S", "ALB_PREPOSITION"]
+    },
+    {
+      "id": "a1-u12-l17-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e udhëtarit dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "I only have one carry-on bag under eight kilos.",
+      "options": [
+        "I only have one heavy suitcase over ten kilos.",
+        "I only have one travel pillow and a guidebook.",
+        "I only have one carry-on bag under eight kilos.",
+        "I only have one round-trip ticket for July."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Carry-on bag' = bagazh dore që merret në kabinë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l17-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë do të thotë mbiemri \"unforgettable\" në fjalinë \"Our trip to Valbona was unforgettable\"?",
+      "options": [
+        "i paharrueshëm",
+        "shumë i vonuar",
+        "pa ndalesa",
+        "jashtë shtetit"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Unforgettable' = i paharrueshëm.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l17-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e njësisë me përkthimin e tyre në shqip:",
+      "pairs": [
+        { "id": "p1", "en": "carry-on", "sq": "bagazh dore" },
+        { "id": "p2", "en": "timetable", "sq": "tabelë orarësh" },
+        { "id": "p3", "en": "lighthouse", "sq": "far detar" },
+        { "id": "p4", "en": "smooth", "sq": "i qetë / pa tronditje" }
+      ],
+      "explanationSq": "Përsëritje e fjalorit të zgjeruar të udhëtimeve.",
+      "errorTags": []
+    }
+  ]
+}

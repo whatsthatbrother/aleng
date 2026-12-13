@@ -2,9 +2,11 @@
   "id": "a1-u12-l02-grammar",
   "unitId": "a1-u12-travel",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "Luggage / Information (pa -s) dhe say vs tell",
-  "estMinutes": 5,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
@@ -81,6 +83,49 @@
             "your",
             "luggage"
           ]
+        },
+        {
+          "en": "My luggage is light because I only packed one backpack.",
+          "sq": "Bagazhi im është i lehtë sepse paketova vetëm një çantë shpine.",
+          "tokens": [
+            "My",
+            "luggage",
+            "is",
+            "light",
+            "because",
+            "I",
+            "only",
+            "packed",
+            "one",
+            "backpack"
+          ]
+        },
+        {
+          "en": "The receptionist gave us helpful travel advice.",
+          "sq": "Recepsionistja na dha këshilla të dobishme udhëtimi.",
+          "tokens": [
+            "The",
+            "receptionist",
+            "gave",
+            "us",
+            "helpful",
+            "travel",
+            "advice"
+          ]
+        },
+        {
+          "en": "She said goodbye to her parents before boarding.",
+          "sq": "Ajo u tha mirupafshim prindërve para hipjes.",
+          "tokens": [
+            "She",
+            "said",
+            "goodbye",
+            "to",
+            "her",
+            "parents",
+            "before",
+            "boarding"
+          ]
         }
       ]
     },
@@ -90,6 +135,32 @@
       "wrong": "My luggages are late. / Please say me the time.",
       "right": "My luggage is late. / Please tell me the time.",
       "whySq": "'Luggage' e 'information' nuk marrin kurrë '-s' (dhe marrin 'is'), ndërsa 'tell' përdoret sa herë përmend dëgjuesin ('me/you/us')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjali përdor saktë emrin e panumërueshëm 'luggage'?",
+      "options": [
+        "Our luggages are on the bus.",
+        "Our luggage is on the bus.",
+        "Our luggage are on the bus.",
+        "We have two luggages."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Luggage' nuk merr kurrë '-s' dhe shoqërohet me foljen në njëjës 'is'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Zgjidh fjalinë e saktë me 'tell' ose 'say':",
+      "options": [
+        "Please say me your room number.",
+        "She told goodbye to her friend.",
+        "Please tell me your room number.",
+        "He say us the flight is on time."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kur pas foljes vjen direkt personi ('me'), përdoret 'tell': 'Please tell me your room number.'"
     }
   ],
   "grammarTopic": {

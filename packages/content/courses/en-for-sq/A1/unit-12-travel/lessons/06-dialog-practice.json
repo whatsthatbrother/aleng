@@ -1,0 +1,205 @@
+{
+  "id": "a1-u12-l06-dialog-practice",
+  "unitId": "a1-u12-travel",
+  "order": 7,
+  "day": 2,
+  "section": 2,
+  "type": "listening",
+  "titleSq": "Praktikë dialogu: Te porta e nisjes në aeroport",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u12-airport-gate",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Dialogu: Te porta e nisjes në aeroport (At the Departure Gate)",
+      "en": "May I see your passport and ticket? • Do you have an aisle seat or a window seat?",
+      "noteSq": "Fationi kontrollon biletën dhe vendin e uljes me punonjësen e linjës ajrore te porta 14 para nisjes së fluturimit."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kyçe nga dialogu",
+      "items": [
+        {
+          "en": "Good morning! Welcome to departure gate fourteen. May I see your passport and ticket?",
+          "sq": "Mirëmëngjes! Mirë se vini te porta e nisjes katërmbëdhjetë. A mund të shoh pasaportën dhe biletën tuaj?",
+          "tokens": ["Good", "morning", "Welcome", "to", "departure", "gate", "fourteen"]
+        },
+        {
+          "en": "I only have one small backpack and a travel pillow.",
+          "sq": "Kam vetëm një çantë të vogël shpine dhe një jastëk udhëtimi.",
+          "tokens": ["I", "only", "have", "one", "small", "backpack", "and", "a", "travel", "pillow"]
+        },
+        {
+          "en": "I have an aisle seat, row twelve. Is the plane going to leave on time?",
+          "sq": "Kam vend në korridor, rreshti dymbëdhjetë. A do të niset avioni në kohë?",
+          "tokens": ["I", "have", "an", "aisle", "seat", "row", "twelve"]
+        },
+        {
+          "en": "Remember to fasten your seatbelt during takeoff.",
+          "sq": "Mos harroni të lidhni rripin e sigurimit gjatë ngritjes.",
+          "tokens": ["Remember", "to", "fasten", "your", "seatbelt", "during", "takeoff"]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u12-l06-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «At the Departure Gate», te cila portë nisjeje mirëpret punonjësja Fationin?",
+      "options": [
+        "Te porta dymbëdhjetë e nisjes",
+        "Te porta katërmbëdhjetë",
+        "Te porta e pestë e terminalit",
+        "Te porta e dytë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Punonjësja e aeroportit thotë: \"Welcome to departure gate fourteen.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l06-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e Fationit te porta e nisjes dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "I only have one small backpack and a travel pillow.",
+      "options": [
+        "I only have one large suitcase and a travel pillow.",
+        "I only have one small backpack and a travel pillow.",
+        "I only have two small backpacks and a warm jacket.",
+        "I only have one small handbag and a thick guidebook."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fationi thotë: \"I only have one small backpack and a travel pillow.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l06-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë vendi uljeje dhe në cilin rresht e ka Fationi në «At the Departure Gate»?",
+      "options": [
+        "Vend te dritarja, rreshti i parë",
+        "Vend në mes, rreshti dhjetë",
+        "Vend në korridor, rreshti dymbëdhjetë",
+        "Vend te dritarja, rreshti katërmbëdhjetë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fationi përgjigjet: \"I have an aisle seat, row twelve.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l06-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në pyetjen e punonjëses te porta 14:",
+      "sentenceWithBlank": "May I see your ___ and ticket?",
+      "accepted": ["passport"],
+      "options": ["passport", "postcard", "compass", "campsite"],
+      "explanationSq": "Punonjësja kërkon pasaportën dhe biletën: \"May I see your passport and ticket?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l06-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo udhëzimin e sigurisë nga punonjësja e aeroportit dhe zgjidh kuptimin në shqip:",
+      "audioTextEn": "Yes, boarding is going to start in fifteen minutes. Remember to fasten your seatbelt during takeoff.",
+      "options": [
+        "Po, hipja fillon pas pesëmbëdhjetë minutash. Lidhni rripin e sigurimit gjatë ngritjes.",
+        "Jo, fluturimi ka vonesë njëzet minuta dhe duhet të prisni te terminali tjetër.",
+        "Po, hipja ka filluar tashmë, ndaj tregoni kartën e imbarkimit menjëherë.",
+        "Jo, porta katërmbëdhjetë është mbyllur dhe pasagjerët po kalojnë te porta gjashtë."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "\"Boarding is going to start in fifteen minutes. Remember to fasten your seatbelt during takeoff.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l06-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen e Fationit nga dialogu: \"A do të niset avioni në kohë?\"",
+      "tokens": ["Is", "the", "plane", "going", "to", "leave", "on", "time", "are", "late", "for"],
+      "acceptedEn": [
+        "Is the plane going to leave on time?",
+        "Is the plane going to leave on time"
+      ],
+      "explanationSq": "Fationi pyet: \"Is the plane going to leave on time?\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l06-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur në pyetjen e Fationit për dyqanin pranë portës:",
+      "sentenceWithBlank": "Can I still buy a quick ___ at the duty-free shop nearby?",
+      "accepted": ["postcard"],
+      "options": ["postcard", "luggage", "keycard", "runway"],
+      "explanationSq": "Fationi pyet: \"Can I still buy a quick postcard at the duty-free shop nearby?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l06-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Deri në çfarë ore duhet të kthehet Fationi te porta e nisjes sipas punonjëses?",
+      "options": [
+        "Deri në orën dhjetë e gjysmë",
+        "Deri në orën nëntë e një çerek",
+        "Deri në mesditë pa pesë minuta",
+        "Deri në orën njëmbëdhjetë fiks"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Punonjësja i thotë: \"just be back here by ten thirty.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l06-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e punonjëses: \"Mos harroni të lidhni rripin e sigurimit gjatë ngritjes.\"",
+      "tokens": ["fasten", "Remember", "seatbelt", "to", "during", "your", "takeoff"],
+      "acceptedEn": [
+        "Remember to fasten your seatbelt during takeoff.",
+        "Remember to fasten your seatbelt during takeoff"
+      ],
+      "explanationSq": "Rendi i saktë: \"Remember to fasten your seatbelt during takeoff.\"",
+      "errorTags": ["ALB_WORD_ORDER"]
+    },
+    {
+      "id": "a1-u12-l06-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Ku ndodhet dyqani duty-free sipas bisedës «At the Departure Gate»?",
+      "options": [
+        "Në katin e poshtëm pranë kontrollit të pasaportave",
+        "Jashtë terminalit kryesor pranë autobusëve",
+        "Në skajin tjetër të aeroportit te porta njëzet",
+        "Pikërisht pas tyre, pranë portës së nisjes"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Punonjësja thotë: \"the duty-free shop is right behind us.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u12-l06-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe replikën mbyllëse të Fationit: \"Faleminderit për gjithë informacionin e dobishëm.\"",
+      "acceptedEn": [
+        "Thanks for all the helpful information.",
+        "Thanks for all the helpful information",
+        "Thank you for all the helpful information.",
+        "Thank you for all the helpful information"
+      ],
+      "hintSq": "Kujdes: 'information' nuk merr kurrë '-s'!",
+      "explanationSq": "Fationi thotë: \"Thanks for all the helpful information.\" (pa '-s' te 'information').",
+      "errorTags": ["ALB_UNCOUNTABLE"]
+    },
+    {
+      "id": "a1-u12-l06-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat nga dialogu «At the Departure Gate» me kuptimin e tyre në shqip:",
+      "pairs": [
+        { "id": "p1", "en": "departure gate fourteen", "sq": "porta e nisjes katërmbëdhjetë" },
+        { "id": "p2", "en": "an aisle seat, row twelve", "sq": "vend në korridor, rreshti dymbëdhjetë" },
+        { "id": "p3", "en": "fasten your seatbelt", "sq": "lidhni rripin e sigurimit" },
+        { "id": "p4", "en": "be back here by ten thirty", "sq": "kthehuni këtu deri në dhjetë e gjysmë" }
+      ],
+      "explanationSq": "Shprehjet kryesore të bisedës te porta e nisjes.",
+      "errorTags": []
+    }
+  ]
+}

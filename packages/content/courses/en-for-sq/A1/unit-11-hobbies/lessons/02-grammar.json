@@ -2,9 +2,11 @@
   "id": "a1-u11-l02-grammar",
   "unitId": "a1-u11-hobbies",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "Like/love + -ing dhe rendi i 'always / never'",
-  "estMinutes": 5,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
@@ -81,6 +83,45 @@
             "weekend",
             "walk"
           ]
+        },
+        {
+          "en": "They usually play football on Saturday afternoons.",
+          "sq": "Ata zakonisht luajnë futboll të shtunave pasdite.",
+          "tokens": [
+            "They",
+            "usually",
+            "play",
+            "football",
+            "on",
+            "Saturday",
+            "afternoons"
+          ]
+        },
+        {
+          "en": "My brother is always cheerful after swimming.",
+          "sq": "Vëllai im është gjithmonë i gëzuar pas notit.",
+          "tokens": [
+            "My",
+            "brother",
+            "is",
+            "always",
+            "cheerful",
+            "after",
+            "swimming"
+          ]
+        },
+        {
+          "en": "We often enjoy watching comedy movies together.",
+          "sq": "Ne shpesh shijojmë shikimin e filmave komedi bashkë.",
+          "tokens": [
+            "We",
+            "often",
+            "enjoy",
+            "watching",
+            "comedy",
+            "movies",
+            "together"
+          ]
         }
       ]
     },
@@ -90,6 +131,32 @@
       "wrong": "I drink always coffee. / I never don't go to the gym.",
       "right": "I always drink coffee. / I never go to the gym.",
       "whySq": "Ndajfolja vjen para foljes kryesore ('always drink'), dhe 'never' bart vetë mohimin pa 'don't'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjali përdor saktë formën '-ing' pas foljes së pëlqimit?",
+      "options": [
+        "She loves swim in the lake.",
+        "She loves swimming in the lake.",
+        "She love swimming in the lake.",
+        "She loves swims in the lake."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'loves' përdorim formën '-ing' ('swimming'), dhe veta e tretë njëjës merr '-s' ('She loves')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Ku vendoset ndajfolja 'always' në fjalinë me foljen 'to be'?",
+      "options": [
+        "He always is ready for tennis.",
+        "Always he is ready for tennis.",
+        "He is always ready for tennis.",
+        "He is ready always for tennis."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Me foljen 'to be' ('am / is / are'), ndajfolja e shpeshtësisë vendoset PAS saj: 'He is always...'."
     }
   ],
   "grammarTopic": {

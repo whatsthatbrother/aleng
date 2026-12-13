@@ -1,0 +1,293 @@
+{
+  "id": "a1-u10-l12-grammar-b-practice",
+  "unitId": "a1-u10-work",
+  "order": 15,
+  "day": 4,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore B: 'was / were' në punë",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Praktikë e shpejtë: zgjedhja mes 'was' dhe 'were'",
+      "en": "Singular (I / he / she / it / the office) -> was / wasn't • Plural + you (you / we / they / coworkers) -> were / weren't",
+      "noteSq": "Kontrollo gjithmonë kryefjalën para se të zgjedhësh 'was' ose 'were', dhe ki kujdes shprehjet e së shkuarës si 'yesterday', 'last week', 'two years ago'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Modele pyetjesh dhe përgjigjesh me 'was / were'",
+      "items": [
+        {
+          "en": "Was the scanner ready this morning? — No, it wasn't.",
+          "sq": "A ishte gati skaneri sot në mëngjes? — Jo, nuk ishte.",
+          "tokens": [
+            "Was",
+            "the",
+            "scanner",
+            "ready",
+            "this",
+            "morning",
+            "No",
+            "it",
+            "wasn't"
+          ]
+        },
+        {
+          "en": "Were the new interns at the workshop? — Yes, they were!",
+          "sq": "A ishin praktikantët e rinj në punëtori? — Po, ishin!",
+          "tokens": [
+            "Were",
+            "the",
+            "new",
+            "interns",
+            "at",
+            "the",
+            "workshop",
+            "Yes",
+            "they",
+            "were"
+          ]
+        },
+        {
+          "en": "Last year I wasn't a manager yet; I was a junior assistant.",
+          "sq": "Vitin e kaluar nuk isha ende menaxher; isha asistent i ri.",
+          "tokens": [
+            "Last",
+            "year",
+            "I",
+            "wasn't",
+            "a",
+            "manager",
+            "yet",
+            "I",
+            "was",
+            "a",
+            "junior",
+            "assistant"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Mos përdor 'am / is / are' me fjalë të së shkuarës",
+      "wrong": "Last Friday our team is very tired after the launch.",
+      "right": "Last Friday our team was very tired after the launch.",
+      "whySq": "Fjala 'Last Friday' tregon të shkuarën, ndaj 'is' duhet zëvendësuar me 'was'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l12-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Plotëso bisedën e punës: \"___ you at the downtown branch on Tuesday?\" — \"Yes, I ___.\"",
+      "options": [
+        "Was / were",
+        "Were / was",
+        "Did / was",
+        "Are / were"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me 'you' pyesim 'Were you...?', dhe me 'I' përgjigjemi 'Yes, I was.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l12-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë për ditën e djeshme në zyrë:",
+      "options": [
+        "Both laptops were on the desk yesterday morning.",
+        "Both laptops was on the desk yesterday morning.",
+        "Both laptops is on the desk yesterday morning.",
+        "Both laptops wasn't on the desk yesterday morning."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Both laptops' është në shumës, ndaj merr 'were'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l12-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Plotëso fjalinë mohore: \"The folders ___ in the filing cabinet, so we checked the shelf.\"",
+      "options": [
+        "wasn't",
+        "isn't",
+        "weren't",
+        "didn't"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'The folders' (shumës) merr formën mohore 'weren't'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l12-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila pyetje kërkon vendndodhjen e menaxheres dje?",
+      "options": [
+        "Where were the manager yesterday?",
+        "Where did the manager was yesterday?",
+        "Where is the manager yesterday?",
+        "Where was the manager yesterday?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'The manager' (njëjës) kërkon 'was': \"Where was the manager yesterday?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l12-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "My first boss was very patient when I was a beginner.",
+      "options": [
+        "My first boss was very patient when I was a beginner.",
+        "My first boss were very patient when I were a beginner.",
+        "My first boss wasn't patient when I am a beginner.",
+        "My first coworkers was very patient when I was a beginner."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Si 'My first boss' ashtu edhe 'I' janë njëjës dhe marrin 'was'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l12-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dialogun e shkurtër dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Were the invoices ready on Wednesday? — No, they weren't.",
+      "options": [
+        "A ishin klientët në zyrë të mërkurën? — Po, ishin.",
+        "A ishin gati faturat të mërkurën? — Jo, nuk ishin.",
+        "A ishte gati skaneri të hënën? — Jo, nuk ishte.",
+        "A ishe ti në dhomën e pushimit dje? — Po, isha."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Were the invoices ready on Wednesday? — No, they weren't.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l12-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'was' ose 'were':",
+      "sentenceWithBlank": "Last winter, Ardi and Blerta ___ in the same design team.",
+      "accepted": [
+        "were"
+      ],
+      "options": [
+        "were",
+        "was",
+        "is",
+        "wasn't"
+      ],
+      "explanationSq": "'Ardi and Blerta' janë dy persona (they), ndaj marrin 'were'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l12-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pyetjen me 'Was' ose 'Were':",
+      "sentenceWithBlank": "___ your new desk lamp bright enough last night?",
+      "accepted": [
+        "Was",
+        "was"
+      ],
+      "options": [
+        "Was",
+        "Were",
+        "Did",
+        "Are"
+      ],
+      "explanationSq": "'Your new desk lamp' (it) është njëjës, ndaj pyetja nis me 'Was'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l12-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Vitin e kaluar ajo nuk ishte menaxhere.\"",
+      "tokens": [
+        "Last",
+        "year",
+        "she",
+        "wasn't",
+        "a",
+        "manager",
+        "weren't",
+        "isn't",
+        "did"
+      ],
+      "acceptedEn": [
+        "Last year she wasn't a manager.",
+        "Last year she wasn't a manager"
+      ],
+      "explanationSq": "Mos harro 'wasn't' dhe nyjën 'a' para profesionit: \"Last year she wasn't a manager.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l12-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"A ishin kolegët e tu në takimin e mëngjesit?\"",
+      "tokens": [
+        "your",
+        "at",
+        "Were",
+        "morning",
+        "coworkers",
+        "meeting",
+        "the"
+      ],
+      "acceptedEn": [
+        "Were your coworkers at the morning meeting?",
+        "Were your coworkers at the morning meeting"
+      ],
+      "explanationSq": "Pyetja nis me 'Were': \"Were your coworkers at the morning meeting?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l12-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Dje nuk ishim të lodhur në punë.\"",
+      "acceptedEn": [
+        "Yesterday we weren't tired at work.",
+        "Yesterday we weren't tired at work",
+        "We weren't tired at work yesterday.",
+        "We weren't tired at work yesterday",
+        "Yesterday we were not tired at work.",
+        "Yesterday we were not tired at work"
+      ],
+      "hintSq": "Përdor 'we weren't tired...'",
+      "explanationSq": "Me 'we' në mohore përdoret 'weren't': \"Yesterday we weren't tired at work.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l12-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilën pyetje me përgjigjen e shkurtër të saktë:",
+      "pairs": [
+        {
+          "id": "a1-u10-l12-ex12-p1",
+          "en": "Was the report clear?",
+          "sq": "Yes, it was."
+        },
+        {
+          "id": "a1-u10-l12-ex12-p2",
+          "en": "Were you at the clinic?",
+          "sq": "No, I wasn't."
+        },
+        {
+          "id": "a1-u10-l12-ex12-p3",
+          "en": "Were the rooms quiet?",
+          "sq": "Yes, they were."
+        },
+        {
+          "id": "a1-u10-l12-ex12-p4",
+          "en": "Was Sokol in Tirana?",
+          "sq": "No, he wasn't."
+        }
+      ],
+      "explanationSq": "Përgjigjet e shkurtra përshtaten gjithmonë me përemrin e kryefjalës.",
+      "errorTags": []
+    }
+  ]
+}

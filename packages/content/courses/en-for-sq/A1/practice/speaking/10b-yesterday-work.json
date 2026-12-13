@@ -1,0 +1,71 @@
+{
+  "id": "a1-speak-u10-yesterday-work",
+  "cefr": "A1",
+  "titleSq": "Si ishte dita jote dje në punë?",
+  "settingSq": "Bisedon me kolegun tënd për ditën e djeshme duke përdorur 'was / were / wasn't / weren't'.",
+  "aiPersonaName": "Daniel",
+  "aiPersonaRoleSq": "Koleg zyre",
+  "xp": 25,
+  "goalsSq": [
+    "Trego ku ishe dje duke përdorur 'I was...'",
+    "Përshkruaj si ishte dita me 'It was...' ose 'wasn't'",
+    "Pyet kolegun me 'Were you...?'"
+  ],
+  "targetPhrases": [
+    "Yesterday I was in the office all morning.",
+    "It was busy, but my coworkers were very helpful.",
+    "Were you at the client meeting too?"
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u10-yesterday-work-t1",
+      "aiTextEn": "Hey! I didn't see you in the breakroom yesterday. Where were you?",
+      "aiTranslationSq": "Hej! Nuk të pashë në dhomën e pushimit dje. Ku ishe?",
+      "goalSq": "Përgjigju me 'I was...' ose 'I wasn't...'",
+      "hintEn": "I was at a meeting downtown all morning.",
+      "acceptedKeywords": [
+        "was",
+        "wasn't",
+        "office",
+        "home",
+        "meeting",
+        "clinic",
+        "school"
+      ],
+      "sampleReplyEn": "Hi Daniel! I was at a client meeting downtown, so I wasn't in the breakroom."
+    },
+    {
+      "id": "a1-speak-u10-yesterday-work-t2",
+      "aiTextEn": "Oh, I see! Was the meeting long, and were the clients happy?",
+      "aiTranslationSq": "Oh, kuptoj! A ishte i gjatë takimi dhe a ishin të kënaqur klientët?",
+      "goalSq": "Përgjigju me 'was' dhe 'were'",
+      "hintEn": "Yes, it was long, and they were very happy.",
+      "acceptedKeywords": [
+        "was",
+        "were",
+        "happy",
+        "long",
+        "short",
+        "good",
+        "busy"
+      ],
+      "sampleReplyEn": "It was one hour long, and the clients were very happy with our work."
+    },
+    {
+      "id": "a1-speak-u10-yesterday-work-t3",
+      "aiTextEn": "Awesome news! Let us grab coffee together today.",
+      "aiTranslationSq": "Lajm i shkëlqyer! Le të marrim kafe bashkë sot.",
+      "goalSq": "Prano ftesën me mirësjellje",
+      "hintEn": "Sure! Let us go to the breakroom at noon.",
+      "acceptedKeywords": [
+        "sure",
+        "yes",
+        "coffee",
+        "great",
+        "breakroom",
+        "thanks"
+      ],
+      "sampleReplyEn": "Sure, Daniel! Let us meet in the breakroom at twelve o'clock."
+    }
+  ]
+}

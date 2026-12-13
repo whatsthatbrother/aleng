@@ -1,0 +1,275 @@
+{
+  "id": "a1-u10-l16-error-review",
+  "unitId": "a1-u10-work",
+  "order": 20,
+  "day": 6,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Përsëritje gabimesh: 'was/were', 'can' pa 'to' dhe shkronjat e heshtura",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "4 kurthet kryesore të Njësisë 10 për shqipfolësit",
+      "en": "1) was vs were • 2) can + verb (PA 'to') • 3) wasn't / weren't (PA 'did') • 4) silent letters (an hour, receipt)",
+      "noteSq": "Ky mësim pastron 4 gabimet më të shpeshta që bëjnë nxënësit në Njësinë 10 para provimeve të Seksionit 5."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Tabela e korrigjimit të shpejtë",
+      "headers": [
+        "Gabimi tipik",
+        "Forma e saktë",
+        "Pse?"
+      ],
+      "rows": [
+        [
+          "Where was you yesterday?",
+          "Where were you yesterday?",
+          "'You' merr gjithmonë 'were'."
+        ],
+        [
+          "She can to use the scanner.",
+          "She can use the scanner.",
+          "Pas 'can / can't' nuk vihet 'to'."
+        ],
+        [
+          "They didn't were in the office.",
+          "They weren't in the office.",
+          "Mohimi i 'were' është 'weren't', pa 'did'."
+        ],
+        [
+          "Wait a hour for the receipt.",
+          "Wait an hour for the receipt.",
+          "'h' te 'hour' është e heshtur -> 'an hour'."
+        ]
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "False friends + nyja e profesionit",
+      "wrong": "He is chef in a library and buys novels in actual office.",
+      "right": "He is a chef near the library and buys novels at the bookshop.",
+      "whySq": "Vendos 'a' para profesionit ('a chef'), dallo 'library' (bibliotekë) nga 'bookshop' (librari) dhe përdor 'current' për 'i tanishëm'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u10-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej fjalinë e SAKTË (kujdes 'was' vs 'were'):",
+      "options": [
+        "Where was you on Monday morning?",
+        "Where were you on Monday morning?",
+        "Where did you were on Monday morning?",
+        "Where are you on Monday morning?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me 'you' në të shkuarën përdoret gjithmonë 'were' pa 'did'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e përdor saktë foljen modale 'can' (pa 'to' dhe pa '-s')?",
+      "options": [
+        "My coworker can organize every filing cabinet.",
+        "My coworker cans organize every filing cabinet.",
+        "My coworker can to organize every filing cabinet.",
+        "My coworker can organizing every filing cabinet."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Can' ndiqet direkt nga forma bazë 'organize', pa '-s' dhe pa 'to'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l16-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mohore në të shkuarën është e SAKTË?",
+      "options": [
+        "We didn't were in the breakroom at noon.",
+        "We wasn't in the breakroom at noon.",
+        "We weren't in the breakroom at noon.",
+        "We aren't in the breakroom yesterday."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Me 'we' në mohore përdoret 'weren't' (kurrë 'didn't were' ose 'wasn't').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka nyjën e saktë para fjalëve me 'h' të heshtur?",
+      "options": [
+        "She waited a hour for a honest answer.",
+        "She waited a hour for an honest answer.",
+        "She waited an hour for a honest answer.",
+        "She waited an hour for an honest answer."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Të dyja fjalët 'hour' dhe 'honest' kanë 'h' të heshtur dhe nisin me tingull zanor, ndaj marrin 'an'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u10-l16-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e korrigjuar dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "I can't find the stapler, and my coworkers weren't here.",
+      "options": [
+        "I can't find the stapler, and my coworkers weren't here.",
+        "I can't to find the stapler, and my coworkers wasn't here.",
+        "I don't can find the stapler, and my coworkers didn't were here.",
+        "I can't finding the stapler, and my coworkers isn't here."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Can't find' (pa 'to') dhe 'coworkers weren't' (shumës në mohore).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l16-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e saktë dhe zgjidh versionin pa gabim gramatikor:",
+      "audioTextEn": "Were the nurses busy at the clinic last Wednesday?",
+      "options": [
+        "Was the nurses busy at the clinic last Wednesday?",
+        "Were the nurses busy at the clinic last Wednesday?",
+        "Did the nurses were busy at the clinic last Wednesday?",
+        "Are the nurses busy at the clinic last Wednesday?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'The nurses' (shumës) + 'last Wednesday' (e shkuar) kërkon 'Were'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l16-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo gabimin duke vendosur formën e saktë mohore (\"nuk ishte i prishur\"):",
+      "sentenceWithBlank": "The new scanner ___ broken; it just needed paper.",
+      "accepted": [
+        "wasn't",
+        "was not"
+      ],
+      "options": [
+        "wasn't",
+        "weren't",
+        "didn't",
+        "isn't"
+      ],
+      "explanationSq": "'The new scanner' (njëjës) në të shkuarën mohore merr 'wasn't'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l16-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur (shmang false friend 'actual' për 'i tanishëm'):",
+      "sentenceWithBlank": "My ___ job as a junior designer is very creative.",
+      "accepted": [
+        "current"
+      ],
+      "options": [
+        "current",
+        "actual",
+        "library",
+        "fabric"
+      ],
+      "explanationSq": "'Current' = i tanishëm / aktual; 'actual' do të thotë i vërtetë / faktik.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u10-l16-ex09",
+      "kind": "word_bank",
+      "promptSq": "Korrigjo dhe ndërto saktë: \"Ai nuk mund të vijë të mërkurën.\"",
+      "tokens": [
+        "He",
+        "can't",
+        "come",
+        "on",
+        "Wednesday",
+        "to",
+        "comes",
+        "doesn't"
+      ],
+      "acceptedEn": [
+        "He can't come on Wednesday.",
+        "He can't come on Wednesday"
+      ],
+      "explanationSq": "Pas 'can't' vjen direkt 'come' (pa 'to' dhe pa '-s').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u10-l16-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët saktë: \"A ishin dosjet brenda dollapit?\"",
+      "tokens": [
+        "inside",
+        "the",
+        "Were",
+        "cabinet",
+        "folders",
+        "the"
+      ],
+      "acceptedEn": [
+        "Were the folders inside the cabinet?",
+        "Were the folders inside the cabinet"
+      ],
+      "explanationSq": "Pyetja në shumës nis me 'Were': \"Were the folders inside the cabinet?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u10-l16-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pa gabime: \"Dje nuk isha në bibliotekë; isha te libraria.\"",
+      "acceptedEn": [
+        "Yesterday I wasn't at the library; I was at the bookshop.",
+        "Yesterday I wasn't at the library; I was at the bookshop",
+        "Yesterday I wasn't in the library; I was at the bookshop.",
+        "Yesterday I wasn't in the library; I was at the bookshop",
+        "Yesterday I wasn't at the library, I was at the bookshop.",
+        "Yesterday I wasn't at the library, I was at the bookshop",
+        "Yesterday I wasn't at the library; I was at the bookstore.",
+        "Yesterday I wasn't at the library; I was at the bookstore"
+      ],
+      "hintSq": "Kujdes 'wasn't', 'library' (bibliotekë) dhe 'bookshop' (librari)!",
+      "explanationSq": "'Library' = bibliotekë; 'bookshop / bookstore' = librari.",
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ]
+    },
+    {
+      "id": "a1-u10-l16-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilën fjali të gabuar me korrigjimin e saj të saktë:",
+      "pairs": [
+        {
+          "id": "a1-u10-l16-ex12-p1",
+          "en": "She can to draw.",
+          "sq": "She can draw."
+        },
+        {
+          "id": "a1-u10-l16-ex12-p2",
+          "en": "You was late.",
+          "sq": "You were late."
+        },
+        {
+          "id": "a1-u10-l16-ex12-p3",
+          "en": "a hour ago",
+          "sq": "an hour ago"
+        },
+        {
+          "id": "a1-u10-l16-ex12-p4",
+          "en": "They wasn't ready.",
+          "sq": "They weren't ready."
+        }
+      ],
+      "explanationSq": "Tani i ke nën kontroll të plotë gabimet më të zakonshme të Njësisë 10!",
+      "errorTags": []
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "a1-dial-u12-airport-gate",
+  "cefr": "A1",
+  "titleEn": "At the Departure Gate",
+  "titleSq": "Te porta e nisjes në aeroport",
+  "settingSq": "Fationi kontrollon biletën dhe vendin e uljes me punonjësen e linjës ajrore para fluturimit.",
+  "estMinutes": 4,
+  "xp": 20,
+  "speakers": [
+    {
+      "id": "a",
+      "name": "Fation",
+      "roleSq": "Pasagjer"
+    },
+    {
+      "id": "b",
+      "name": "Agent",
+      "roleSq": "Punonjëse aeroporti"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "a1-dial-u12-airport-gate-t1",
+      "speakerId": "b",
+      "textEn": "Good morning! Welcome to departure gate fourteen. May I see your passport and ticket?",
+      "translationSq": "Mirëmëngjes! Mirë se vini te porta e nisjes katërmbëdhjetë. A mund të shoh pasaportën dhe biletën tuaj?"
+    },
+    {
+      "id": "a1-dial-u12-airport-gate-t2",
+      "speakerId": "a",
+      "textEn": "Good morning! Here they are. I only have one small backpack and a travel pillow.",
+      "translationSq": "Mirëmëngjes! Ja ku janë. Kam vetëm një çantë të vogël shpine dhe një jastëk udhëtimi."
+    },
+    {
+      "id": "a1-dial-u12-airport-gate-t3",
+      "speakerId": "b",
+      "textEn": "Perfect! Do you have an aisle seat or a window seat on this flight?",
+      "translationSq": "Perfekt! A keni vend në korridor apo vend te dritarja në këtë fluturim?"
+    },
+    {
+      "id": "a1-dial-u12-airport-gate-t4",
+      "speakerId": "a",
+      "textEn": "I have an aisle seat, row twelve. Is the plane going to leave on time?",
+      "translationSq": "Kam vend në korridor, rreshti dymbëdhjetë. A do të niset avioni në kohë?"
+    },
+    {
+      "id": "a1-dial-u12-airport-gate-t5",
+      "speakerId": "b",
+      "textEn": "Yes, boarding is going to start in fifteen minutes. Remember to fasten your seatbelt during takeoff.",
+      "translationSq": "Po, hipja do të fillojë pas pesëmbëdhjetë minutash. Mos harroni të lidhni rripin e sigurimit gjatë ngritjes."
+    },
+    {
+      "id": "a1-dial-u12-airport-gate-t6",
+      "speakerId": "a",
+      "textEn": "Thank you! Can I still buy a quick postcard at the duty-free shop nearby?",
+      "translationSq": "Faleminderit! A mund të blej ende një kartolinë të shpejtë te dyqani duty-free këtu pranë?"
+    },
+    {
+      "id": "a1-dial-u12-airport-gate-t7",
+      "speakerId": "b",
+      "textEn": "Yes, the duty-free shop is right behind us, just be back here by ten thirty.",
+      "translationSq": "Po, dyqani duty-free është pikërisht pas nesh, vetëm kthehuni këtu deri në dhjetë e gjysmë."
+    },
+    {
+      "id": "a1-dial-u12-airport-gate-t8",
+      "speakerId": "a",
+      "textEn": "I will be right back! Thanks for all the helpful information.",
+      "translationSq": "Kthehem menjëherë! Faleminderit për gjithë informacionin e dobishëm."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "a1-dial-u12-airport-gate-q1",
+      "promptSq": "Te cila portë nisjeje ndodhet Fationi?",
+      "options": [
+        "Te porta katërmbëdhjetë",
+        "Te porta dymbëdhjetë",
+        "Te porta dhjetë",
+        "Te porta gjashtëmbëdhjetë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Punonjësja thotë: \"Welcome to departure gate fourteen.\""
+    },
+    {
+      "id": "a1-dial-u12-airport-gate-q2",
+      "promptSq": "Çfarë vendi uljeje ka Fationi në avion?",
+      "options": [
+        "Vend te dritarja",
+        "Vend në korridor, rreshti 12",
+        "Vend në rreshtin e parë",
+        "Vend në fund të avionit"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fationi thotë: \"I have an aisle seat, row twelve.\""
+    },
+    {
+      "id": "a1-dial-u12-airport-gate-q3",
+      "promptSq": "Çfarë do të blejë Fationi te dyqani duty-free?",
+      "options": [
+        "Një jastëk udhëtimi",
+        "Një valixhe të re",
+        "Një kartolinë",
+        "Një libër udhëtimi"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fationi pyet: \"Can I still buy a quick postcard at the duty-free shop?\""
+    }
+  ]
+}
