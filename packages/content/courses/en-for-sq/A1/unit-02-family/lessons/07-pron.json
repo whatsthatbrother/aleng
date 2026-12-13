@@ -1,0 +1,340 @@
+{
+  "id": "a1-u02-l07-pron",
+  "unitId": "a1-u02-family",
+  "order": 8,
+  "day": 2,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Tingulli 'th' i zëshëm (/ð/)",
+  "estMinutes": 10,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si shqiptohet 'th' i zëshëm (/ð/)?",
+      "en": "/ð/ ≈ 'dh' e shqipes (mother, father, brother, this, that, they)",
+      "noteSq": "Vendos majën e gjuhës lehtë mes dhëmbëve dhe dridh zërin, pikërisht si tingulli 'dh' te fjala shqipe 'dhe'. Mos e shqipto si 'd' (day) apo 'z' (zey)."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Çifte minimale: /ð/ kundrejt /d/",
+      "headers": [
+        "Me /ð/ ('dh')",
+        "IPA",
+        "Me /d/",
+        "IPA"
+      ],
+      "rows": [
+        [
+          "they (ata/ato)",
+          "/ðeɪ/",
+          "day (ditë)",
+          "/deɪ/"
+        ],
+        [
+          "then (pastaj)",
+          "/ðen/",
+          "den (strofull)",
+          "/den/"
+        ],
+        [
+          "those (ata larg)",
+          "/ðoʊz/",
+          "doze (kotem)",
+          "/doʊz/"
+        ],
+        [
+          "there (atje)",
+          "/ðer/",
+          "dare (guxoj)",
+          "/der/"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjalët e familjes me /ð/",
+      "items": [
+        {
+          "en": "My mother and father love this weather.",
+          "sq": "Nëna dhe babai im e duan këtë mot.",
+          "tokens": [
+            "My",
+            "mother",
+            "and",
+            "father",
+            "love",
+            "this",
+            "weather"
+          ]
+        },
+        {
+          "en": "That is my older brother over there.",
+          "sq": "Ai atje është vëllai im i madh.",
+          "tokens": [
+            "That",
+            "is",
+            "my",
+            "older",
+            "brother",
+            "over",
+            "there"
+          ]
+        },
+        {
+          "en": "They visit their grandmother together.",
+          "sq": "Ata vizitojnë gjyshen e tyre së bashku.",
+          "tokens": [
+            "They",
+            "visit",
+            "their",
+            "grandmother",
+            "together"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim tipik i shqipfolësve",
+      "wrong": "Dej (day) në vend të they / Mader në vend të mother",
+      "right": "They (/ðeɪ/) / Mother (/ˈmʌðər/)",
+      "whySq": "Shqipja e ka tingullin 'dh', ndaj përdore pikërisht atë te 'they', 'this', 'that', 'mother', 'father' dhe 'brother'!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u02-l07-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Me cilin tingull të shqipes ngjan më shumë tingulli anglez /ð/ te fjala \"mother\"?",
+      "options": [
+        "Me tingullin 'dh' si te fjala 'dhe'",
+        "Me tingullin 'd' si te fjala 'ditë'",
+        "Me tingullin 'z' si te fjala 'zë'",
+        "Me tingullin 't' si te fjala 'tokë'"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Tingulli i zëshëm /ð/ është pothuajse identik me 'dh' e shqipes (dhe, dhëmbë).",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes çiftin minimal /ð/ vs /d/ dhe zgjidh fjalën që dëgjon:",
+      "audioTextEn": "they",
+      "options": [
+        "day",
+        "they",
+        "say",
+        "may"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjala e dëgjuar është \"they\" (/ðeɪ/ — ata/ato), jo \"day\" (/deɪ/ — ditë).",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën dhe zgjidh shkrimin e saktë (/ð/ vs /d/):",
+      "audioTextEn": "those",
+      "options": [
+        "doze",
+        "nose",
+        "those",
+        "rose"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "\"those\" (/ðoʊz/) fillon me /ð/, ndërsa \"doze\" (/doʊz/) fillon me /d/.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Në cilën grup fjalësh TË GJITHA fjalët përmbajnë tingullin /ð/ ('dh')?",
+      "options": [
+        "day, father, door",
+        "mother, dinner, desk",
+        "sister, son, daughter",
+        "mother, father, brother"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Të tre fjalët 'mother', 'father' dhe 'brother' kanë tingullin e zëshëm /ð/ në mes.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalën me /ð/ dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "then",
+      "options": [
+        "pastaj / atëherë",
+        "strofull",
+        "dhjetë",
+        "stilolaps"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "\"then\" (/ðen/) do të thotë 'pastaj', ndërsa \"den\" (/den/) do të thotë 'strofull'.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me tingullin /ð/ që plotëson kuptimin e fjalisë:",
+      "sentenceWithBlank": "___ arrive on that day.",
+      "accepted": [
+        "They",
+        "they"
+      ],
+      "options": [
+        "Day",
+        "They",
+        "Say",
+        "Way"
+      ],
+      "explanationSq": "\"They\" (/ðeɪ/) është përemri 'ata/ato': \"They arrive on that day.\"",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e plotë me disa tinguj /ð/ dhe zgjidh variantin e saktë:",
+      "audioTextEn": "My mother and father love this weather.",
+      "options": [
+        "My brother and sister love that summer.",
+        "My mother and father love this dinner.",
+        "My mother and father love this weather.",
+        "My aunt and uncle like this garden."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Katër fjalë në këtë fjali kanë /ð/: mother, father, this, weather.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë NUK ka tingullin /ð/ ('dh')?",
+      "options": [
+        "brother",
+        "weather",
+        "together",
+        "daughter"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'daughter' (/ˈdɔːtər/) fillon me /d/, ndërsa 'brother', 'weather' dhe 'together' kanë /ð/.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë me fjalë që përmbajnë /ð/: \"Ky është vëllai im dhe ajo është nëna ime.\"",
+      "tokens": [
+        "This",
+        "is",
+        "my",
+        "brother",
+        "and",
+        "that",
+        "is",
+        "my",
+        "mother",
+        "day",
+        "are",
+        "doze"
+      ],
+      "acceptedEn": [
+        "This is my brother and that is my mother.",
+        "This is my brother and that is my mother"
+      ],
+      "explanationSq": "Fjalia stërvit tingullin /ð/ te: This, brother, that, mother.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex10",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët me tingullin /ð/ me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u02-l07-ex10-p1",
+          "en": "this",
+          "sq": "ky / kjo"
+        },
+        {
+          "id": "a1-u02-l07-ex10-p2",
+          "en": "they",
+          "sq": "ata / ato"
+        },
+        {
+          "id": "a1-u02-l07-ex10-p3",
+          "en": "weather",
+          "sq": "mot"
+        },
+        {
+          "id": "a1-u02-l07-ex10-p4",
+          "en": "together",
+          "sq": "së bashku"
+        }
+      ],
+      "explanationSq": "Të katërta këto fjalë të shpeshta shqiptohen me /ð/ ('dh').",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex11",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur (/ð/ vs /d/) në fjali:",
+      "sentenceWithBlank": "We eat dinner ___ every Sunday.",
+      "accepted": [
+        "together"
+      ],
+      "options": [
+        "together",
+        "daughter",
+        "dinner",
+        "doctor"
+      ],
+      "explanationSq": "\"together\" (/təˈɡeðər/) do të thotë 'së bashku' dhe ka tingullin /ð/.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l07-ex12",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e shqiptimit: \"Ata mbërrijnë atë ditë.\"",
+      "tokens": [
+        "on",
+        "They",
+        "day",
+        "arrive",
+        "that"
+      ],
+      "acceptedEn": [
+        "They arrive on that day.",
+        "They arrive on that day"
+      ],
+      "explanationSq": "Vër re kontrastin në të njëjtën fjali: They (/ð/) — that (/ð/) — day (/d/).",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    }
+  ]
+}

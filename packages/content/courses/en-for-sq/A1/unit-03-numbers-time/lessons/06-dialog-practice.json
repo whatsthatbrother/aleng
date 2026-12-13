@@ -1,0 +1,324 @@
+{
+  "id": "a1-u03-l06-dialog-practice",
+  "unitId": "a1-u03-numbers-time",
+  "order": 7,
+  "day": 3,
+  "section": 2,
+  "type": "listening",
+  "titleSq": "Dialog në praktikë: Pyetja për stacionin e autobusit",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-03-bus-directions",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Pyetja për stacionin e autobusit",
+      "en": "Asking for Directions  •  bus number 5  •  Every ten minutes",
+      "noteSq": "Dreni pyet vendasen Emmën në rrugë për numrin e autobusit drejt qendrës dhe sa shpesh kalon ai."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Dren: Excuse me, does this bus go to the city center?",
+          "sq": "Dreni: Më falni, a shkon ky autobus në qendër të qytetit?",
+          "tokens": [
+            "Excuse",
+            "me",
+            "does",
+            "this",
+            "bus",
+            "go",
+            "to",
+            "the",
+            "city",
+            "center"
+          ]
+        },
+        {
+          "en": "Emma: No, this is number 12. You need bus number 5 across the street.",
+          "sq": "Emma: Jo, ky është numri 12. Ju duhet autobusi numër 5 matanë rrugës.",
+          "tokens": [
+            "No",
+            "this",
+            "is",
+            "number",
+            "12",
+            "You",
+            "need",
+            "bus",
+            "number",
+            "5",
+            "across",
+            "the",
+            "street"
+          ]
+        },
+        {
+          "en": "Dren: Oh, thank you! How often does bus 5 come?",
+          "sq": "Dreni: Oh, faleminderit! Sa shpesh vjen autobusi 5?",
+          "tokens": [
+            "Oh",
+            "thank",
+            "you",
+            "How",
+            "often",
+            "does",
+            "bus",
+            "5",
+            "come"
+          ]
+        },
+        {
+          "en": "Emma: Every ten minutes. And there is a pharmacy right next to the stop if you need water.",
+          "sq": "Emma: Çdo dhjetë minuta. Dhe ka një farmaci ngjitur me stacionin nëse të duhet ujë.",
+          "tokens": [
+            "Every",
+            "ten",
+            "minutes",
+            "there",
+            "is",
+            "a",
+            "pharmacy",
+            "right",
+            "next",
+            "to",
+            "the",
+            "stop"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë",
+      "promptSq": "Si pyesim në anglisht 'Sa shpesh vjen autobusi 5?'",
+      "options": [
+        "What time is bus 5?",
+        "How often does bus 5 come?",
+        "Where is bus 5 going?",
+        "How many bus 5 are there?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Për të pyetur për shpeshtësinë përdorim 'How often': 'How often does bus 5 come?'"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u03-l06-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Nga dialogu «Pyetja për stacionin e autobusit»: Cili autobus shkon në qendër të qytetit?",
+      "options": [
+        "Autobusi numër 12",
+        "Autobusi numër 5",
+        "Autobusi numër 10",
+        "Autobusi numër 15"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Emma i thotë Drenit: \"You need bus number 5 across the street.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l06-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Në bisedën «Pyetja për stacionin e autobusit», çdo sa minuta kalon autobusi numër 5?",
+      "options": [
+        "Çdo pesë minuta",
+        "Çdo pesëmbëdhjetë minuta",
+        "Çdo dhjetë minuta",
+        "Një herë në gjysmë ore"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Emma përgjigjet qartë: \"Every ten minutes.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l06-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas dialogut «Pyetja për stacionin e autobusit», çfarë ka ngjitur me stacionin e autobusit?",
+      "options": [
+        "Një farmaci ku mund të blesh ujë",
+        "Një librari e madhe me revista dhe gazeta",
+        "Një stacion treni për në qendër",
+        "Një hotel i ri matanë rrugës"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Emma shton: \"And there is a pharmacy right next to the stop if you need water.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l06-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen hapëse të Drenit në dialogun «Pyetja për stacionin e autobusit» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Excuse me, does this bus go to the city center?",
+      "options": [
+        "Excuse me, what time does the train leave?",
+        "Excuse me, is there a pharmacy near here?",
+        "Excuse me, how often does bus 5 come?",
+        "Excuse me, does this bus go to the city center?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Dreni e nis bisedën me: \"Excuse me, does this bus go to the city center?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l06-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo përgjigjen e Emmës dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "No, this is number 12. You need bus number 5 across the street.",
+      "options": [
+        "Po, ky është numri 5 dhe shkon drejt qendrës së qytetit.",
+        "Jo, ky është numri 10 dhe stacioni tjetër është pranë farmacisë.",
+        "Jo, ky është numri 12. Ju duhet autobusi numër 5 matanë rrugës.",
+        "Po, ky autobus kalon çdo dhjetë minuta nga stacioni qendror."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "\"No, this is number 12. You need bus number 5 across the street.\" = Jo, ky është numri 12. Ju duhet autobusi numër 5 matanë rrugës.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l06-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e dytë të Drenit dhe zgjidh fjalinë që dëgjon:",
+      "audioTextEn": "Oh, thank you! How often does bus 5 come?",
+      "options": [
+        "Oh, thank you! Where is bus number 12 now?",
+        "Oh, thank you! How often does bus 5 come?",
+        "Oh, thank you! Does this bus stop at the pharmacy?",
+        "Oh, thank you! Is the city center very far away?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Dreni pyet për shpeshtësinë: \"Oh, thank you! How often does bus 5 come?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l06-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në fjalinë e Emmës («Pyetja për stacionin e autobusit»): \"Ju duhet autobusi numër 5 matanë rrugës.\"",
+      "sentenceWithBlank": "You need bus number 5 ___ the street.",
+      "accepted": [
+        "across"
+      ],
+      "options": [
+        "across",
+        "under",
+        "before",
+        "during"
+      ],
+      "explanationSq": "\"across the street\" do të thotë \"matanë rrugës\".",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l06-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon për shpeshtësinë e autobusit: \"Çdo dhjetë minuta.\"",
+      "sentenceWithBlank": "___ ten minutes.",
+      "accepted": [
+        "Every",
+        "every"
+      ],
+      "options": [
+        "Every",
+        "Always",
+        "Often",
+        "Today"
+      ],
+      "explanationSq": "Shprehja \"Every ten minutes\" përdoret për intervale të rregullta kohore.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l06-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen nga dialogu: \"Sa shpesh vjen autobusi 5?\"",
+      "tokens": [
+        "How",
+        "often",
+        "does",
+        "bus",
+        "5",
+        "come",
+        "is",
+        "when",
+        "goes"
+      ],
+      "acceptedEn": [
+        "How often does bus 5 come?",
+        "How often does bus 5 come"
+      ],
+      "explanationSq": "Pyetja e saktë me foljen ndihmëse 'does' është: \"How often does bus 5 come?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u03-l06-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga dialogu: \"Ka një farmaci ngjitur me stacionin.\"",
+      "tokens": [
+        "pharmacy",
+        "is",
+        "stop",
+        "next",
+        "There",
+        "the",
+        "a",
+        "to"
+      ],
+      "acceptedEn": [
+        "There is a pharmacy next to the stop.",
+        "There is a pharmacy next to the stop"
+      ],
+      "explanationSq": "Rendi i saktë në anglisht: \"There is a pharmacy next to the stop.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l06-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht nga dialogu: \"Më falni, a shkon ky autobus në qendër të qytetit?\"",
+      "acceptedEn": [
+        "Excuse me, does this bus go to the city center?",
+        "Excuse me does this bus go to the city center?",
+        "Excuse me, does this bus go to the city center"
+      ],
+      "hintSq": "Fillo me 'Excuse me, does this bus...'",
+      "explanationSq": "Pyetja e saktë është: \"Excuse me, does this bus go to the city center?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u03-l06-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat kryesore nga dialogu «Pyetja për stacionin e autobusit» me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u03-l06-ex12-p1",
+          "en": "to the city center",
+          "sq": "në qendër të qytetit"
+        },
+        {
+          "id": "a1-u03-l06-ex12-p2",
+          "en": "across the street",
+          "sq": "matanë rrugës"
+        },
+        {
+          "id": "a1-u03-l06-ex12-p3",
+          "en": "Every ten minutes",
+          "sq": "Çdo dhjetë minuta"
+        },
+        {
+          "id": "a1-u03-l06-ex12-p4",
+          "en": "right next to the stop",
+          "sq": "ngjitur me stacionin"
+        }
+      ],
+      "explanationSq": "Këto katër fraza janë thelbësore kur pyet për autobusët dhe oraret në qytet.",
+      "errorTags": []
+    }
+  ]
+}

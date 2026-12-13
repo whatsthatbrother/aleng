@@ -1,0 +1,262 @@
+{
+  "id": "a1-u03-l20-writing-test",
+  "unitId": "a1-u03-numbers-time",
+  "order": 24,
+  "day": 8,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Orari im i javës për një mik",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-u03-weekly-plan",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Orari im i javës për një mik",
+      "en": "Fjalët kyçe: on (dita)  •  at (ora)  •  morning (pjesa e ditës)  •  min. 30 fjalë",
+      "noteSq": "Shkruaj një mesazh për një mik ku tregon kur je i zënë dhe kur je i lirë këtë javë. Kontrollo: shkronjat e mëdha te ditët (Monday, Friday), 'at' para orës, 'on' para ditës, dhe një propozim konkret takimi."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për referencë",
+      "items": [
+        {
+          "en": "Hi Sara! From Monday to Thursday, I work in the morning and finish at five o'clock. On Friday evening, I am free after six thirty. Let us meet at seven o'clock near the square for coffee!",
+          "sq": "Përshëndetje Sara! Nga e hëna në të enjte punoj në mëngjes dhe mbaroj në orën pesë. Të premten në mbrëmje jam i lirë pas gjashtë e gjysmë. Le të takohemi në orën shtatë pranë sheshit për kafe!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u03-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për mesazhin «Orari im i javës për një mik», cila hyrje ka tonin më natyral për një mik?",
+      "options": [
+        "Dear Madam, I am writing an official weekly report today.",
+        "Hi Sara! From Monday to Thursday, I work in the morning.",
+        "Sincerely yours, please check the train invoice.",
+        "Goodbye Sara, see you next century!"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Hyrja miqësore model është: \"Hi Sara! From Monday to Thursday, I work in the morning...\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l20-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e zbaton 100% rregullin e pikësimit dhe parafjalëve në «Orari im i javës për një mik»?",
+      "options": [
+        "In Friday evening, I am free after six thirty.",
+        "On Friday evening, am free after six thirty.",
+        "On Friday evening, I am free after six thirty.",
+        "At Friday evening, I am free after six thirty."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Përdorim 'On' para ditës së javës dhe kryefjalën 'I': \"On Friday evening, I am free after six thirty.\"",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l20-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse propozon një orar konkret takimi si në tekstin model të «Orari im i javës për një mik»?",
+      "options": [
+        "Let us meet at seven o'clock near the square for coffee!",
+        "I forgot which days of the week I have to work at the office.",
+        "The bus number five comes every ten minutes.",
+        "February usually has twenty-eight days."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Mbyllja model propozon orën dhe vendin konkret: \"Let us meet at seven o'clock near the square for coffee!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l20-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas listës së kontrollit për «Orari im i javës për një mik», cila fjali ka gabim gramatikor me parafjalën e kohës?",
+      "options": [
+        "From Monday to Thursday, I work in the morning.",
+        "On Friday evening, I am free after six thirty.",
+        "Let us meet at seven o'clock near the square.",
+        "I finish my work on five o'clock every day."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Para orës së saktë përdoret 'at' (at five o'clock), jo 'on'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l20-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme ('on') në tekstin model të «Orari im i javës për një mik»:",
+      "sentenceWithBlank": "___ Friday evening, I am free after six thirty.",
+      "accepted": [
+        "On",
+        "on"
+      ],
+      "options": [
+        "On",
+        "In",
+        "At",
+        "To"
+      ],
+      "explanationSq": "Me ditën e javës përdoret 'On': \"On Friday evening, I am free after six thirty.\"",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l20-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme ('at') në tekstin model të «Orari im i javës për një mik»:",
+      "sentenceWithBlank": "From Monday to Thursday, I work in the morning and finish ___ five o'clock.",
+      "accepted": [
+        "at"
+      ],
+      "options": [
+        "at",
+        "on",
+        "in",
+        "by"
+      ],
+      "explanationSq": "Para orës së saktë përdorim 'at': \"finish at five o'clock.\"",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l20-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme ('morning') në tekstin model të «Orari im i javës për një mik»:",
+      "sentenceWithBlank": "From Monday to Thursday, I work in the ___ and finish at five o'clock.",
+      "accepted": [
+        "morning"
+      ],
+      "options": [
+        "morning",
+        "midnight",
+        "sunset",
+        "countdown"
+      ],
+      "explanationSq": "Fjala kyçe e tretë është 'morning': \"I work in the morning and finish at five o'clock.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l20-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga «Orari im i javës për një mik» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Let us meet at seven o'clock near the square for coffee!",
+      "options": [
+        "Let us meet at seven o'clock near the square for coffee!",
+        "Let us meet at six thirty near the station for tea!",
+        "From Monday to Thursday, I work in the morning.",
+        "On Friday evening, I am free after six thirty."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia e dëgjuar nga modeli i shkrimit është: \"Let us meet at seven o'clock near the square for coffee!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l20-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model për «Orari im i javës për një mik»: \"Të premten në mbrëmje jam i lirë pas gjashtë e gjysmë.\"",
+      "tokens": [
+        "On",
+        "Friday",
+        "evening",
+        "I",
+        "am",
+        "free",
+        "after",
+        "six",
+        "thirty",
+        "in",
+        "is",
+        "at"
+      ],
+      "acceptedEn": [
+        "On Friday evening, I am free after six thirty.",
+        "On Friday evening I am free after six thirty.",
+        "On Friday evening I am free after six thirty"
+      ],
+      "explanationSq": "Fjalia e saktë model: \"On Friday evening, I am free after six thirty.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l20-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë mbyllëse të «Orari im i javës për një mik»: \"Le të takohemi në orën shtatë pranë sheshit për kafe!\"",
+      "tokens": [
+        "square",
+        "seven",
+        "meet",
+        "Let",
+        "near",
+        "coffee",
+        "us",
+        "at",
+        "the",
+        "o'clock",
+        "for"
+      ],
+      "acceptedEn": [
+        "Let us meet at seven o'clock near the square for coffee!",
+        "Let us meet at seven o'clock near the square for coffee.",
+        "Let us meet at seven o'clock near the square for coffee"
+      ],
+      "explanationSq": "Rendi i saktë: \"Let us meet at seven o'clock near the square for coffee!\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l20-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë kryesore të «Orari im i javës për një mik»: \"Nga e hëna në të enjte punoj në mëngjes dhe mbaroj në orën pesë.\"",
+      "acceptedEn": [
+        "From Monday to Thursday, I work in the morning and finish at five o'clock.",
+        "From Monday to Thursday I work in the morning and finish at five o'clock.",
+        "From Monday to Thursday, I work in the morning and finish at five."
+      ],
+      "hintSq": "Përdor 'From Monday to Thursday', 'in the morning' dhe 'at five o'clock'.",
+      "explanationSq": "Fjalia model në anglisht: \"From Monday to Thursday, I work in the morning and finish at five o'clock.\"",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l20-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilën pjesë të mesazhit «Orari im i javës për një mik» me përkthimin në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u03-l20-ex12-p1",
+          "en": "From Monday to Thursday",
+          "sq": "Nga e hëna në të enjte"
+        },
+        {
+          "id": "a1-u03-l20-ex12-p2",
+          "en": "finish at five o'clock",
+          "sq": "mbaroj në orën pesë"
+        },
+        {
+          "id": "a1-u03-l20-ex12-p3",
+          "en": "I am free after six thirty",
+          "sq": "jam i lirë pas gjashtë e gjysmë"
+        },
+        {
+          "id": "a1-u03-l20-ex12-p4",
+          "en": "near the square for coffee",
+          "sq": "pranë sheshit për kafe"
+        }
+      ],
+      "explanationSq": "Tani je gati të shkruash mesazhin tënd të plotë për orarin javor!",
+      "errorTags": []
+    }
+  ]
+}

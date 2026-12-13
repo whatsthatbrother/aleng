@@ -1,0 +1,227 @@
+{
+  "id": "a1-u02-l18-mixed-review-2",
+  "unitId": "a1-u02-family",
+  "order": 22,
+  "day": 6,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 2: Biseda, tregime dhe familja",
+  "estMinutes": 10,
+  "xp": 20,
+  "exercises": [
+    {
+      "id": "a1-u02-l18-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Një mik të pyet: \"Who are these people in your photo?\". Cila është përgjigjja më natyrale?",
+      "options": [
+        "These are my parents and my two younger sisters.",
+        "This are my parents and my two younger sister.",
+        "They has my parents and my two younger sisters.",
+        "Those is my parents and my two younger sisters."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Për njerëz në shumës në foto (afër) përdorim 'These are...' dhe emrin në shumës 'sisters'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l18-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur për dy gra në kopsht:",
+      "sentenceWithBlank": "Those two ___ talking under the apple tree are my aunts.",
+      "accepted": [
+        "women"
+      ],
+      "options": [
+        "woman",
+        "women",
+        "womans",
+        "men"
+      ],
+      "explanationSq": "'two ... are my aunts' (teze/halla → femra, shumës) kërkon 'women'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l18-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë përshkruan fëmijët 13–19 vjeç?",
+      "options": [
+        "Newborns",
+        "Toddlers",
+        "Teenagers",
+        "Elderly"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Teenagers' janë adoleshentët (13–19 vjeç).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l18-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Every Sunday twelve relatives sit around our grandmother's table.",
+      "options": [
+        "Every Saturday ten relatives sit around our grandfather's table.",
+        "Every Sunday twelve neighbors sit inside our mother's kitchen.",
+        "Every Friday twenty colleagues sit around our manager's desk.",
+        "Every Sunday twelve relatives sit around our grandmother's table."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjalia e dëgjuar: \"Every Sunday twelve relatives sit around our grandmother's table.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l18-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e përdor saktë 'his' dhe 'her'?",
+      "options": [
+        "Lira loves her grandfather, and Andi loves his grandmother.",
+        "Lira loves his grandfather, and Andi loves her grandmother.",
+        "Lira loves she grandfather, and Andi loves he grandmother.",
+        "Lira loves him grandfather, and Andi loves her grandmother."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Lira (femër) → 'her grandfather'; Andi (mashkull) → 'his grandmother'.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u02-l18-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur për pronësinë me 's:",
+      "sentenceWithBlank": "My ___ birthday dinner is at seven o'clock.",
+      "accepted": [
+        "grandfather's",
+        "father's",
+        "mother's"
+      ],
+      "options": [
+        "grandfather",
+        "grandfather's",
+        "grandfathers",
+        "of grandfather"
+      ],
+      "explanationSq": "Për pronësinë përdorim apostrof + s: \"My grandfather's birthday dinner.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u02-l18-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Në cilën fjalë 'th' shqiptohet me tingullin e zëshëm /ð/ ('dh')?",
+      "options": [
+        "daughter",
+        "birthday",
+        "stepfather",
+        "toddler"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'stepfather' (/ˈstepˌfɑːðər/) ka tingullin e zëshëm /ð/, njësoj si 'father'. ('birthday' ka /θ/ të pazëshëm.)",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l18-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Vajza e tyre e vogël është tre vjeçe.\"",
+      "tokens": [
+        "Their",
+        "little",
+        "daughter",
+        "is",
+        "three",
+        "years",
+        "old",
+        "has",
+        "are",
+        "They"
+      ],
+      "acceptedEn": [
+        "Their little daughter is three years old.",
+        "Their little daughter is three years old"
+      ],
+      "explanationSq": "Fjalia e saktë: \"Their little daughter is three years old.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l18-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të pyetjes:",
+      "audioTextEn": "Are you married or single?",
+      "options": [
+        "A ke familje të madhe apo të vogël?",
+        "A je i martuar apo beqar?",
+        "A jeton me prindërit apo vetëm?",
+        "A punon nga shtëpia apo në zyrë?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"Are you married or single?\" = A je i martuar apo beqar?",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l18-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Fëmijët luajnë lojëra në oborr.\"",
+      "tokens": [
+        "yard",
+        "The",
+        "play",
+        "in",
+        "children",
+        "the",
+        "games"
+      ],
+      "acceptedEn": [
+        "The children play games in the yard.",
+        "The children play games in the yard"
+      ],
+      "explanationSq": "Rendi i saktë: \"The children play games in the yard.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u02-l18-ex11",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fazat e moshës me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u02-l18-ex11-p1",
+          "en": "newborn",
+          "sq": "i porsalindur"
+        },
+        {
+          "id": "a1-u02-l18-ex11-p2",
+          "en": "toddler",
+          "sq": "fëmijë 1–3 vjeç"
+        },
+        {
+          "id": "a1-u02-l18-ex11-p3",
+          "en": "teenager",
+          "sq": "adoleshent"
+        },
+        {
+          "id": "a1-u02-l18-ex11-p4",
+          "en": "elderly",
+          "sq": "i moshuar"
+        }
+      ],
+      "explanationSq": "Këto katër fjalë të lejojnë të tregosh moshën në mënyrë shumë natyrale.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l18-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Këto janë krushqit e mi.\"",
+      "acceptedEn": [
+        "These are my in-laws.",
+        "These are my in-laws"
+      ],
+      "hintSq": "Përdor 'These are' dhe 'in-laws'.",
+      "explanationSq": "Përkthimi i saktë: \"These are my in-laws.\"",
+      "errorTags": []
+    }
+  ]
+}

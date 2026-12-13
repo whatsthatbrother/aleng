@@ -1,0 +1,247 @@
+{
+  "id": "a1-u02-l20-writing-test",
+  "unitId": "a1-u02-family",
+  "order": 24,
+  "day": 7,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Përshkruaj mikun më të mirë",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-u02-best-friend",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Detyra e shkrimit: Përshkruaj mikun ose mikeshën tënde më të mirë",
+      "en": "Fjalët kyçe: name  •  years  •  family (min. 30 fjalë)",
+      "noteSq": "Shkruaj një paragraf të shkurtër (të paktën 30 fjalë) për mikun ose një anëtar të familjes: emrin, moshën me 'is ... years old', familjen e tyre dhe dy cilësi pozitive."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Paragrafi model për referencë",
+      "items": [
+        {
+          "en": "My best friend's name is Dritan, and he is twenty-six years old. He lives in Durrës with his small family and his younger brother. Dritan is very kind and funny, and we always drink coffee together on Saturdays.",
+          "sq": "Emri i mikut tim më të mirë është Dritan dhe ai është njëzet e gjashtë vjeç. Ai jeton në Durrës me familjen e tij të vogël dhe vëllanë e vogël. Dritani është shumë i sjellshëm dhe qesharak, dhe ne pimë gjithmonë kafe bashkë të shtunave."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u02-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Përshkruaj mikun ose mikeshën tënde më të mirë», cila fjali hyrëse i përdor saktë 's dhe moshën?",
+      "options": [
+        "My best friend's name is Dritan, and he is twenty-six years old.",
+        "The name of my best friend is Dritan, and he has twenty-six years.",
+        "My best friend name is Dritan, and he are twenty-six years old.",
+        "My best friend's name are Dritan, and he have twenty-six years old."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Hyrja model përdor pronësinë me 's ('My best friend's name') dhe 'is ... years old' për moshën.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l20-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme të parë (\"name\") në tekstin model:",
+      "sentenceWithBlank": "My best friend's ___ is Dritan, and he is twenty-six years old.",
+      "accepted": [
+        "name"
+      ],
+      "options": [
+        "surname",
+        "name",
+        "age",
+        "job"
+      ],
+      "explanationSq": "Fjala kyçe e detyrueshme është 'name': \"My best friend's name is Dritan.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l20-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme të dytë (\"years\") për moshën e Dritanit:",
+      "sentenceWithBlank": "My best friend's name is Dritan, and he is twenty-six ___ old.",
+      "accepted": [
+        "years"
+      ],
+      "options": [
+        "months",
+        "days",
+        "years",
+        "weeks"
+      ],
+      "explanationSq": "Për moshën përdorim 'is ... years old': \"he is twenty-six years old.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l20-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme të tretë (\"family\") në fjalinë e dytë model:",
+      "sentenceWithBlank": "He lives in Durrës with his small ___ and his younger brother.",
+      "accepted": [
+        "family"
+      ],
+      "options": [
+        "office",
+        "garden",
+        "meeting",
+        "family"
+      ],
+      "explanationSq": "Fjalia model thotë: \"He lives in Durrës with his small family and his younger brother.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l20-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas listës së kontrollit për «Përshkruaj mikun ose mikeshën tënde më të mirë», cila fjali përshkruan saktë dy cilësi pozitive?",
+      "options": [
+        "Dritan are very kind and funny.",
+        "Dritan has very kind and funny.",
+        "Dritan is kind very and funny.",
+        "Dritan is very kind and funny."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Me kryefjalën 'Dritan' përdorim 'is' dhe ndajfoljen 'very' para mbiemrave: \"Dritan is very kind and funny.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u02-l20-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh pronorin e saktë në fjalinë për Dritanin: \"He lives in Durrës with ___ small family and ___ younger brother.\"",
+      "options": [
+        "her ... her",
+        "his ... his",
+        "he ... his",
+        "their ... her"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Meqë Dritani është mashkull, përdorim 'his' në të dy vendet: \"with his small family and his younger brother.\"",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u02-l20-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse i bashkon saktë idetë dhe pikësimin për detyrën «Përshkruaj mikun ose mikeshën tënde më të mirë»?",
+      "options": [
+        "Dritan is very kind and funny and we drink always coffee on Saturdays",
+        "Dritan is very kind and funny, we always drinking coffee on Saturdays.",
+        "Dritan is very kind and funny, and we always drink coffee together on Saturdays.",
+        "Dritan is very kind and funny, because we always drinks coffee together on Saturdays."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Mbyllja model përdor rendin e saktë ('always drink'), presjen para 'and' dhe pikën në fund.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l20-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e dytë nga modeli i shkrimit dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "He lives in Durrës with his small family and his younger brother.",
+      "options": [
+        "My best friend's name is Dritan, and he is twenty-six years old.",
+        "Dritan is very kind and funny, and we always drink coffee together.",
+        "She lives in Tirana with her big family and her older sister.",
+        "He lives in Durrës with his small family and his younger brother."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Fjalia e dëgjuar nga modeli është: \"He lives in Durrës with his small family and his younger brother.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l20-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model: \"Ne pimë gjithmonë kafe bashkë të shtunave.\"",
+      "tokens": [
+        "We",
+        "always",
+        "drink",
+        "coffee",
+        "together",
+        "on",
+        "Saturdays",
+        "drinks",
+        "in",
+        "at"
+      ],
+      "acceptedEn": [
+        "We always drink coffee together on Saturdays.",
+        "We always drink coffee together on Saturdays"
+      ],
+      "explanationSq": "Para ditëve të javës përdorim parafjalën 'on': \"We always drink coffee together on Saturdays.\"",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u02-l20-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e paragrafit model: \"Ai jeton në Durrës me familjen e tij të vogël.\"",
+      "tokens": [
+        "small",
+        "He",
+        "in",
+        "lives",
+        "with",
+        "Durrës",
+        "family",
+        "his"
+      ],
+      "acceptedEn": [
+        "He lives in Durrës with his small family.",
+        "He lives in Durrës with his small family"
+      ],
+      "explanationSq": "Rendi i saktë: \"He lives in Durrës with his small family.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u02-l20-ex11",
+      "kind": "match_pairs",
+      "promptSq": "Lidh elementet e detyrës së shkrimit me frazën model përkatëse:",
+      "pairs": [
+        {
+          "id": "a1-u02-l20-ex11-p1",
+          "en": "My best friend's name is Dritan",
+          "sq": "Emri i mikut"
+        },
+        {
+          "id": "a1-u02-l20-ex11-p2",
+          "en": "he is twenty-six years old",
+          "sq": "Mosha me 'is ... years old'"
+        },
+        {
+          "id": "a1-u02-l20-ex11-p3",
+          "en": "his small family and his younger brother",
+          "sq": "Familja me pronorin 'his'"
+        },
+        {
+          "id": "a1-u02-l20-ex11-p4",
+          "en": "Dritan is very kind and funny",
+          "sq": "Dy cilësi pozitive"
+        }
+      ],
+      "explanationSq": "Këto katër blloqe e bëjnë paragrafin tënd të plotë, të qartë dhe mbi 30 fjalë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l20-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht fjalinë model: \"Emri i mikut tim më të mirë është Dritan.\"",
+      "acceptedEn": [
+        "My best friend's name is Dritan.",
+        "My best friend's name is Dritan"
+      ],
+      "hintSq": "Përdor 'My best friend's name is...'.",
+      "explanationSq": "Përkthimi i saktë: \"My best friend's name is Dritan.\"",
+      "errorTags": []
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "a1-u03-l12-grammar-b-practice",
+  "unitId": "a1-u03-numbers-time",
+  "order": 15,
+  "day": 5,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Praktikë gramatikore B: there is / are dhe have / have got",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Praktikë e kombinuar: Ekzistenca + Pronësia + Koha",
+      "en": "There is / There are + vendi/koha  •  I have (got) / She has (got) + objekt/plan",
+      "noteSq": "Kujto: 'There isn't / There aren't' për mohimin e ekzistencës; 'don't have / doesn't have' ose 'haven't got / hasn't got' për mohimin e pronësisë."
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes pyetjet me 'have' kundrejt 'have got'",
+      "wrong": "Do you have got a calendar? / Have you a calendar?",
+      "right": "Do you have a calendar? / Have you got a calendar?",
+      "whySq": "Mos i përziej dy format: përdor ose 'Do you have...?' ose 'Have you got...?' — kurrë 'Do you have got...?'"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u03-l12-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh pyetjen e saktë në anglisht:",
+      "options": [
+        "Do you have got the train schedule?",
+        "Do you have the train schedule?",
+        "Are you have the train schedule?",
+        "Does you have the train schedule?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me foljen 'have' (pa 'got') pyetja bëhet me 'Do you have...?'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u03-l12-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mohore është e saktë për: \"Nuk ka asnjë autobus pas mesnate\"?",
+      "options": [
+        "There isn't any evening buses after midnight.",
+        "Hasn't any buses after midnight.",
+        "There aren't any buses after midnight.",
+        "It aren't any buses after midnight."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'buses' është shumës, prandaj forma mohore është 'There aren't any buses...'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u03-l12-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Si thua saktë: \"Dritani nuk ka kohë të mërkurën pasdite\"?",
+      "options": [
+        "Dritan don't have free time on Wednesday afternoon.",
+        "Dritan haven't got time on Wednesday afternoon.",
+        "There doesn't have time on Wednesday afternoon.",
+        "Dritan doesn't have time on Wednesday afternoon."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Në vetën e tretë njëjës ('Dritan'), mohimi me 'have' bëhet 'doesn't have'.",
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u03-l12-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila përgjigje e shkurtër i përshtatet pyetjes 'Is there a clock in the classroom?'?",
+      "options": [
+        "Yes, there is.",
+        "Yes, it has.",
+        "Yes, there are.",
+        "Yes, has got."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pyetjes 'Is there...?' i përgjigjemi shkurt me 'Yes, there is.' ose 'No, there isn't.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l12-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur: \"Sa ditë pune ka në një javë?\"",
+      "sentenceWithBlank": "How many workdays ___ there in a week?",
+      "accepted": [
+        "are"
+      ],
+      "options": [
+        "are",
+        "is",
+        "have",
+        "do"
+      ],
+      "explanationSq": "'How many + shumës' shoqërohet gjithmonë me 'are there': 'How many workdays are there...?'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l12-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'has' ose 'have': \"Ne kemi një pushim gjysmëorësh në mesditë.\"",
+      "sentenceWithBlank": "We ___ a half-hour break at midday.",
+      "accepted": [
+        "have"
+      ],
+      "options": [
+        "have",
+        "has",
+        "are",
+        "is"
+      ],
+      "explanationSq": "Me kryefjalën 'We' përdoret 'have' (ose 'have got').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l12-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në formën 'has got': \"Ajo ka dy bileta për të shtunën.\"",
+      "sentenceWithBlank": "She ___ got two tickets for Saturday.",
+      "accepted": [
+        "has"
+      ],
+      "options": [
+        "has",
+        "have",
+        "is",
+        "does"
+      ],
+      "explanationSq": "Me 'She' përdorim 'has got': \"She has got two tickets for Saturday.\"",
+      "errorTags": [
+        "ALB_3RD_PERSON_S"
+      ]
+    },
+    {
+      "id": "a1-u03-l12-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen dhe zgjidh përgjigjen e saktë:",
+      "audioTextEn": "Have you got twenty minutes before your class?",
+      "options": [
+        "Yes, there are twenty minutes.",
+        "Yes, I have got twenty minutes.",
+        "Yes, it is twenty o'clock.",
+        "Yes, she does have got twenty."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pyetja 'Have you got...?' kërkon përgjigje me 'I have (got)...'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l12-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ka dhjetë studentë në grupin e saj.\"",
+      "tokens": [
+        "There",
+        "are",
+        "ten",
+        "students",
+        "in",
+        "her",
+        "group",
+        "is",
+        "have",
+        "on"
+      ],
+      "acceptedEn": [
+        "There are ten students in her group.",
+        "There are ten students in her group"
+      ],
+      "explanationSq": "Për ekzistencë në shumës përdorim 'There are': \"There are ten students in her group.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l12-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"A ka një tren të shpejtë të premten?\"",
+      "tokens": [
+        "fast",
+        "Friday",
+        "Is",
+        "a",
+        "on",
+        "there",
+        "train"
+      ],
+      "acceptedEn": [
+        "Is there a fast train on Friday?",
+        "Is there a fast train on Friday"
+      ],
+      "explanationSq": "Pyetja fillon me 'Is there + a + emër': \"Is there a fast train on Friday?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l12-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Kemi njëzet e pesë minuta para nisjes.\"",
+      "acceptedEn": [
+        "We have twenty-five minutes before departure.",
+        "We have twenty-five minutes before departure",
+        "We have got twenty-five minutes before departure.",
+        "We have got twenty-five minutes before departure"
+      ],
+      "hintSq": "Fillo me 'We have...' ose 'We have got...'",
+      "explanationSq": "Përkthimi i saktë: \"We have twenty-five minutes before departure.\"",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u03-l12-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilën pyetje me përgjigjen e saj të shkurtër:",
+      "pairs": [
+        {
+          "id": "a1-u03-l12-ex12-p1",
+          "en": "Is there a café here?",
+          "sq": "Yes, there is."
+        },
+        {
+          "id": "a1-u03-l12-ex12-p2",
+          "en": "Are there seats near the window?",
+          "sq": "Yes, there are."
+        },
+        {
+          "id": "a1-u03-l12-ex12-p3",
+          "en": "Do you have a return ticket?",
+          "sq": "Yes, I do."
+        },
+        {
+          "id": "a1-u03-l12-ex12-p4",
+          "en": "Has she got an alarm clock?",
+          "sq": "Yes, she has."
+        }
+      ],
+      "explanationSq": "Përgjigjja e shkurtër ndjek gjithmonë foljen ndihmëse të pyetjes (is/are/do/has).",
+      "errorTags": []
+    }
+  ]
+}

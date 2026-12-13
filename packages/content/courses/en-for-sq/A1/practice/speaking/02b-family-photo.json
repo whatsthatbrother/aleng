@@ -1,0 +1,68 @@
+{
+  "id": "a1-speak-u02-family-photo",
+  "cefr": "A1",
+  "titleSq": "Tregimi i një fotografie familjare",
+  "settingSq": "Je duke pirë kafe me shoqen tënde britanike, Ema, dhe i tregon një foto të familjes në telefon.",
+  "aiPersonaName": "Emma",
+  "aiPersonaRoleSq": "Shoqja nga Londra",
+  "xp": 25,
+  "goalsSq": [
+    "Prezanto dy anëtarë të familjes me 'this is' dhe 'my'",
+    "Trego moshën e një anëtari të familjes duke përdorur 'is ... years old'",
+    "Përdor saktë 'his' ose 'her' kur flet për ta"
+  ],
+  "targetPhrases": [
+    "This is my brother and these are my parents.",
+    "He is twenty-four years old.",
+    "Her name is Lira and she is a teacher."
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u02-family-photo-t1",
+      "aiTextEn": "Oh, what a nice photo! Who are the people standing next to you?",
+      "aiTranslationSq": "Oh, çfarë fotografie e bukur! Cilët janë njerëzit që qëndrojnë pranë teje?",
+      "goalSq": "Prezanto prindërit ose vëllanë/motrën me 'this is / these are'",
+      "hintEn": "These are my parents and this is my sister.",
+      "acceptedKeywords": [
+        "my",
+        "parents",
+        "mother",
+        "father",
+        "brother",
+        "sister"
+      ],
+      "sampleReplyEn": "These are my parents, and this is my younger sister."
+    },
+    {
+      "id": "a1-speak-u02-family-photo-t2",
+      "aiTextEn": "They look so friendly! What is your sister's or brother's name, and how old are they?",
+      "aiTranslationSq": "Ata duken kaq miqësorë! Si quhet motra ose vëllai yt dhe sa vjeç janë?",
+      "goalSq": "Thuaj emrin me 'his/her' dhe moshën me 'is ... years old'",
+      "hintEn": "Her name is Lira and she is twenty years old.",
+      "acceptedKeywords": [
+        "name",
+        "old",
+        "years",
+        "his",
+        "her"
+      ],
+      "sampleReplyEn": "Her name is Lira, and she is twenty-two years old."
+    },
+    {
+      "id": "a1-speak-u02-family-photo-t3",
+      "aiTextEn": "And do you have a big family with lots of cousins?",
+      "aiTranslationSq": "Dhe a ke familje të madhe me shumë kushërinj?",
+      "goalSq": "Përgjigju për numrin e kushërinjve ose anëtarëve të familjes",
+      "hintEn": "Yes, I have a big family with six cousins.",
+      "acceptedKeywords": [
+        "family",
+        "cousins",
+        "big",
+        "small",
+        "yes",
+        "no"
+      ],
+      "sampleReplyEn": "Yes, we have a big family with six cousins and two grandparents."
+    }
+  ]
+}

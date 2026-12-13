@@ -1,0 +1,298 @@
+{
+  "id": "a1-u01-l15-dictation",
+  "unitId": "a1-u01-hello",
+  "order": 18,
+  "day": 6,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktim: Dëgjo dhe shkruaj saktë",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Strategjia e diktimit në anglisht",
+      "en": "Listen -> Catch contractions (I'm, you're, isn't) -> Check spelling",
+      "noteSq": "Në diktim vëmendja kryesore është te fjalët e shkurtra që shqiptohen shpejt (I'm, a/an, is/are), te shkronjat e heshtura dhe te tingulli 'th' (thank, think, three)."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali tipike për diktim në Njësinë 1",
+      "items": [
+        {
+          "en": "Excuse me, how do you spell your last name?",
+          "sq": "Më falni, si e gërmëzoni mbiemrin tuaj?",
+          "tokens": [
+            "Excuse",
+            "me",
+            "how",
+            "do",
+            "you",
+            "spell",
+            "your",
+            "last",
+            "name"
+          ]
+        },
+        {
+          "en": "I'm a new student, and this is my notebook.",
+          "sq": "Unë jam student i ri dhe kjo është fletorja ime.",
+          "tokens": [
+            "I'm",
+            "a",
+            "new",
+            "student",
+            "and",
+            "this",
+            "is",
+            "my",
+            "notebook"
+          ]
+        },
+        {
+          "en": "Thank you for the warm welcome on Thursday.",
+          "sq": "Faleminderit për mirëseardhjen e ngrohtë të enjten.",
+          "tokens": [
+            "Thank",
+            "you",
+            "for",
+            "the",
+            "warm",
+            "welcome",
+            "on",
+            "Thursday"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes shkrimin e fjalëve që dëgjohen ngjashëm",
+      "wrong": "Good afternun! I am a kolig from Tirana.",
+      "right": "Good afternoon! I am a colleague from Tirana.",
+      "whySq": "Fjalë si 'colleague', 'friend', 'notebook' dhe 'whiteboard' kanë shkrim të ndryshëm nga shqiptimi — praktikoji me kujdes në diktim."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin dhe zgjidh shkrimin plotësisht të saktë:",
+      "audioTextEn": "Good afternoon! Please spell your last name.",
+      "options": [
+        "Good afternun! Please spel your last name.",
+        "Good afternoon! Please spell your last name.",
+        "Good afternoon! Plees spell your first name.",
+        "Good evening! Please spell your last name."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Shkrimi i saktë është 'afternoon', 'please' dhe 'spell' (me dy 'l').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u01-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e shkurtër dhe zgjidh variantin e saktë me kontraktime:",
+      "audioTextEn": "I'm not late, and she isn't tired.",
+      "options": [
+        "I'm not late, and she isn't tired.",
+        "I not late, and she isn't tired.",
+        "I'm not late, and she aren't tired.",
+        "Am not late, and she isn't tired."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kontraktimet e sakta në diktim janë 'I'm not' dhe 'she isn't'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l15-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes fjalën e klasës dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "My colleague writes on the whiteboard.",
+      "options": [
+        "My kolig writes on the whitebord.",
+        "My colleague writes on the whitebord.",
+        "My colleague writes on the whiteboard.",
+        "My colegue writes on the whiteboard."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'colleague' (me 'ea' dhe 'ue') dhe 'whiteboard' (white + board) shkruhen kështu.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u01-l15-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe dallo saktë nyjat 'a' dhe 'an':",
+      "audioTextEn": "She has a pencil and an old notebook.",
+      "options": [
+        "She has an pencil and a old notebook.",
+        "She has pencil and old notebook.",
+        "She has a pencil and a old notebook.",
+        "She has a pencil and an old notebook."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Dëgjohet 'a pencil' (bashkëtingëllore) dhe 'an old notebook' (zanore).",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l15-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo diktimin me tingullin /θ/ dhe zgjidh fjalinë e saktë:",
+      "audioTextEn": "Thank you for the three pencils.",
+      "options": [
+        "Thank you for the three pencils.",
+        "Tank you for the tree pencils.",
+        "Thank you for the tree pencils.",
+        "Sank you for the three pencils."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Thank you' dhe 'three' shkruhen të dyja me 'th'.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l15-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e shkruar saktë (shok / shoqe dhome):",
+      "sentenceWithBlank": "My ___ is very polite and cheerful.",
+      "accepted": [
+        "roommate"
+      ],
+      "options": [
+        "roommate",
+        "rommate",
+        "roomate",
+        "rumate"
+      ],
+      "explanationSq": "'roommate' bashkon 'room' + 'mate', prandaj ka dy 'm'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u01-l15-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur me shkrim të saktë (përshëndetje e sjellshme kur pyet):",
+      "sentenceWithBlank": "___ me, is this seat free?",
+      "accepted": [
+        "Excuse",
+        "excuse"
+      ],
+      "options": [
+        "Excuse",
+        "Exkuse",
+        "Ekscuse",
+        "Escuse"
+      ],
+      "explanationSq": "Shkruhet 'Excuse me' (me 'x' dhe 'c').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u01-l15-ex08",
+      "kind": "word_bank",
+      "promptSq": "Shkruaj fjalinë e diktuar me kartela: «Si e gërmëzoni mbiemrin tuaj?»",
+      "tokens": [
+        "How",
+        "do",
+        "you",
+        "spell",
+        "your",
+        "last",
+        "name",
+        "first",
+        "are",
+        "speak"
+      ],
+      "acceptedEn": [
+        "How do you spell your last name",
+        "How do you spell your last name?"
+      ],
+      "explanationSq": "'How do you spell your last name?' është pyetje thelbësore kur regjistron emrin.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l15-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e diktuar: «Kjo është fletorja ime blu.»",
+      "tokens": [
+        "This",
+        "is",
+        "my",
+        "blue",
+        "notebook",
+        "are",
+        "pencil",
+        "they"
+      ],
+      "acceptedEn": [
+        "This is my blue notebook",
+        "This is my blue notebook."
+      ],
+      "explanationSq": "Rendi: This + is + my + blue + notebook.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l15-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e diktimit: «Mirë se vini në klasën tonë të anglishtes.»",
+      "tokens": [
+        "English",
+        "Welcome",
+        "class",
+        "our",
+        "to"
+      ],
+      "acceptedEn": [
+        "Welcome to our English class",
+        "Welcome to our English class."
+      ],
+      "explanationSq": "Pas 'Welcome' përdoret 'to': 'Welcome to our English class.'",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l15-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Më fal, jam pak vonë sot.",
+      "acceptedEn": [
+        "Sorry, I am a little late today",
+        "Sorry, I'm a little late today",
+        "Sorry, I am a little late today.",
+        "Sorry, I'm a little late today.",
+        "Sorry I am a little late today",
+        "Sorry I'm a little late today"
+      ],
+      "hintSq": "Përdor 'Sorry', 'I am / I'm', 'a little late' dhe 'today'.",
+      "explanationSq": "Shkruaj me kujdes 'Sorry' (dy 'r') dhe 'a little' (dy 't').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION",
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l15-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Emri im i plotë është Driton Berisha.",
+      "acceptedEn": [
+        "My full name is Driton Berisha",
+        "My full name is Driton Berisha."
+      ],
+      "hintSq": "Përdor 'My full name is...'",
+      "explanationSq": "'full name' = emri i plotë (emër + mbiemër).",
+      "errorTags": []
+    }
+  ]
+}

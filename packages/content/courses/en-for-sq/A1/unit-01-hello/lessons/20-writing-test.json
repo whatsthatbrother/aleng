@@ -1,0 +1,285 @@
+{
+  "id": "a1-u01-l20-writing-test",
+  "unitId": "a1-u01-hello",
+  "order": 24,
+  "day": 8,
+  "section": 5,
+  "type": "writing",
+  "titleSq": "Test shkrimi: Prezanto veten",
+  "estMinutes": 10,
+  "xp": 25,
+  "refId": "a1-write-01-intro",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e detyrës: Prezanto veten",
+      "en": "Hello! My name is... + I am from... + I am ... years old. + I am a/an ...",
+      "noteSq": "Shkruaj një paragraf të shkurtër (të paktën 15 fjalë) duke prezantuar veten: emrin ('name'), qytetin nga vjen ('from'), moshën me 'I am ... years old' ('years') dhe profesionin ose studimet me nyjën 'a / an'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Teksti model për «Prezanto veten»",
+      "items": [
+        {
+          "en": "Hello! My name is Ardit. I am from Tirana and I am 25 years old. I am a software developer and I live with my family.",
+          "sq": "Përshëndetje! Unë quhem Ardit. Jam nga Tirana dhe jam 25 vjeç. Jam zhvillues softueri dhe jetoj me familjen time.",
+          "tokens": [
+            "Hello",
+            "My",
+            "name",
+            "is",
+            "Ardit",
+            "I",
+            "am",
+            "from",
+            "Tirana",
+            "and",
+            "I",
+            "am",
+            "25",
+            "years",
+            "old"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Lista e kontrollit para se të shkruash",
+      "wrong": "Am from Tirana. I have 25 years old. I am software developer.",
+      "right": "I am from Tirana. I am 25 years old. I am a software developer.",
+      "whySq": "1) Vendos 'I' para çdo foljeje. 2) Thuaj moshën me 'I am ... years old', jo me 'have'. 3) Mos harro nyjën 'a / an' para profesionit."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l20-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Prezanto veten», cila fjali tregon moshën saktë në anglisht?",
+      "options": [
+        "I have 25 years old.",
+        "I am 25 years old.",
+        "Am 25 years old.",
+        "My age have 25 years."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në tekstin model përdoret 'to be' për moshën: \"I am 25 years old.\"",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l20-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali model për «Prezanto veten» ka përemrin, nyjën dhe gramatikën plotësisht të saktë?",
+      "options": [
+        "I am a software developer and I live with my family.",
+        "Am a software developer and live with my family.",
+        "I am software developer and I live with my family.",
+        "I is a software developer and I live with my family."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia model e saktë është: \"I am a software developer and I live with my family.\"",
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u01-l20-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cilat janë tri fjalët kyçe të detyrueshme në detyrën «Prezanto veten»?",
+      "options": [
+        "hello, teacher, whiteboard",
+        "goodbye, office, coffee",
+        "name, from, years",
+        "please, sorry, friend"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Detyra «Prezanto veten» kërkon: 'name' (My name is...), 'from' (I am from...) dhe 'years' (... years old).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l20-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila hyrje i përshtatet më mirë paragrafit «Prezanto veten»?",
+      "options": [
+        "Goodbye everyone, see you on Monday!",
+        "Excuse me, where is room twelve?",
+        "Thank you very much for the coffee.",
+        "Hello! My name is Ardit. I am from Tirana."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Një prezantim i qartë nis me përshëndetje, emër dhe qytet: \"Hello! My name is Ardit. I am from Tirana.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l20-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të parë në tekstin model të «Prezanto veten» ('My name is...'):",
+      "sentenceWithBlank": "Hello! My ___ is Ardit.",
+      "accepted": [
+        "name"
+      ],
+      "options": [
+        "name",
+        "years",
+        "from",
+        "family"
+      ],
+      "explanationSq": "Në tekstin model fjalia nis me: \"Hello! My name is Ardit.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l20-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të dytë në «Prezanto veten» (trego vendin nga vjen):",
+      "sentenceWithBlank": "I am ___ Tirana and I am 25 years old.",
+      "accepted": [
+        "from"
+      ],
+      "options": [
+        "from",
+        "with",
+        "at",
+        "on"
+      ],
+      "explanationSq": "Për të treguar origjinën përdorim 'I am from Tirana'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u01-l20-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të tretë në «Prezanto veten» (trego moshën):",
+      "sentenceWithBlank": "I am from Tirana and I am 25 ___ old.",
+      "accepted": [
+        "years"
+      ],
+      "options": [
+        "years",
+        "name",
+        "from",
+        "live"
+      ],
+      "explanationSq": "Mosha në anglisht shkruhet: 'I am 25 years old.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l20-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë model nga «Prezanto veten» dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "I am from Tirana and I am 25 years old.",
+      "options": [
+        "I am from Tirana and I am 25 years old.",
+        "I am a software developer and I live with my family.",
+        "Hello! My name is Ardit and I am a student.",
+        "I have 25 years old and I am from Tirana."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjalia model në audio është: \"I am from Tirana and I am 25 years old.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l20-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë model nga «Prezanto veten»: «Jam nga Tirana dhe jam 25 vjeç.»",
+      "tokens": [
+        "I",
+        "am",
+        "from",
+        "Tirana",
+        "and",
+        "I",
+        "am",
+        "25",
+        "years",
+        "old",
+        "have",
+        "is",
+        "in"
+      ],
+      "acceptedEn": [
+        "I am from Tirana and I am 25 years old",
+        "I am from Tirana and I am 25 years old."
+      ],
+      "explanationSq": "Kujdes: 'I am' përsëritet para moshës ('and I am 25 years old').",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l20-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e dytë model të «Prezanto veten»: «Jam zhvillues softueri dhe jetoj me familjen time.»",
+      "tokens": [
+        "live",
+        "I",
+        "software",
+        "am",
+        "my",
+        "a",
+        "developer",
+        "with",
+        "and",
+        "I",
+        "family"
+      ],
+      "acceptedEn": [
+        "I am a software developer and I live with my family",
+        "I am a software developer and I live with my family."
+      ],
+      "explanationSq": "Rendi i saktë është: \"I am a software developer and I live with my family.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u01-l20-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përshëndetje! Unë quhem Ardit. Jam 25 vjeç.",
+      "acceptedEn": [
+        "Hello! My name is Ardit. I am 25 years old.",
+        "Hello! My name is Ardit. I'm 25 years old.",
+        "Hello, my name is Ardit. I am 25 years old",
+        "Hello! My name is Ardit. I am 25 years old"
+      ],
+      "hintSq": "Përdor 'My name is Ardit' dhe 'I am 25 years old'.",
+      "explanationSq": "Kjo fjali kombinon fjalët kyçe 'name' dhe 'years' nga detyra «Prezanto veten».",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l20-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh pjesët e detyrës «Prezanto veten» me shembullin model:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Hello! My name is Ardit.",
+          "sq": "Përmend emrin ('My name is...')"
+        },
+        {
+          "id": "p2",
+          "en": "I am from Tirana.",
+          "sq": "Trego vendin ('I am from...')"
+        },
+        {
+          "id": "p3",
+          "en": "I am 25 years old.",
+          "sq": "Trego moshën ('... years old')"
+        },
+        {
+          "id": "p4",
+          "en": "I am a software developer.",
+          "sq": "Trego profesionin me 'a / an'"
+        }
+      ],
+      "explanationSq": "Me këto katër pjesë shkruan një prezantim të plotë, të saktë dhe natyral në anglisht!",
+      "errorTags": []
+    }
+  ]
+}

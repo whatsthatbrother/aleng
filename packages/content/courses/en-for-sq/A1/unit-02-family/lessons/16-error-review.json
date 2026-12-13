@@ -1,0 +1,242 @@
+{
+  "id": "a1-u02-l16-error-review",
+  "unitId": "a1-u02-family",
+  "order": 20,
+  "day": 6,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Rishikim gabimesh tipike të shqipfolësve",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "contrast",
+      "titleSq": "4 kurthet kryesore të njësisë 2",
+      "wrong": "She has 22 years. / The car of my father. / His mother (kur flet për Anën). / Three childs.",
+      "right": "She is 22 years old. / My father's car. / Her mother. / Three children.",
+      "whySq": "Kontrollo gjithmonë: 1) Mosha me 'to be'; 2) Pronësia me 's; 3) 'his' për mashkull dhe 'her' për femër; 4) Shumësat e parregullt (children, men, women, people) pa -s."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u02-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej fjalinë PA gabim për moshën e xhaxhait:",
+      "options": [
+        "My uncle is fifty-two years old.",
+        "My uncle has fifty-two years old.",
+        "My uncle have fifty-two years.",
+        "My uncle are fifty-two years old."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Në anglisht mosha nuk shprehet me 'has/have', por me 'to be': \"My uncle is fifty-two years old.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Po flasim për Erën (femër) dhe vëllanë e saj. Cila fjali është e saktë?",
+      "options": [
+        "This is Era. His brother is a designer.",
+        "This is Era. Her brother is a designer.",
+        "This is Era. She brother is a designer.",
+        "This is Era. Their brother is a designer."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pronori varet nga gjinia e pronarit (Era = femër → Her), jo nga gjinia e fjalës 'brother'.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u02-l16-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Si e korrigjon gabimin tipik: \"The house of my grandmother is old\"?",
+      "options": [
+        "My grandmother house's is old.",
+        "Grandmother's my house is old.",
+        "My grandmother's house is old.",
+        "The my grandmother's house is old."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për njerëzit përdorim 's pas pronarit, pa 'the' para 'my': \"My grandmother's house is old.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u02-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka shumësin e parregullt të saktë?",
+      "options": [
+        "Many peoples love family dinners.",
+        "Two childs are in the courtyard.",
+        "Four womans work at that company.",
+        "Six people live in this house."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'people' është tashmë shumës (pa -s). 'peoples', 'childs' dhe 'womans' janë gabime të shpeshta.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l16-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo pronorin për Besnikun (mashkull) dhe nënën e tij:",
+      "sentenceWithBlank": "Besnik calls ___ mother every morning.",
+      "accepted": [
+        "his"
+      ],
+      "options": [
+        "his",
+        "her",
+        "he",
+        "him"
+      ],
+      "explanationSq": "Besniku është mashkull, ndaj 'nëna e tij' thuhet 'his mother' (jo 'her mother').",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u02-l16-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo fjalinë: \"This are my cousins\" → plotëso dëftorin e saktë:",
+      "sentenceWithBlank": "___ are my cousins from Vlorë.",
+      "accepted": [
+        "These",
+        "Those",
+        "these",
+        "those"
+      ],
+      "options": [
+        "This",
+        "These",
+        "That",
+        "It"
+      ],
+      "explanationSq": "Me foljen në shumës 'are' dhe emrin 'cousins' përdorim 'These' (jo 'This').",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l16-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej fjalinë që NUK ka gabim me nyjen 'a/an' para profesionit:",
+      "options": [
+        "My stepfather is teacher.",
+        "My stepfather is a teacher.",
+        "My stepfather is an teacher.",
+        "My stepfather are a teacher."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në anglisht profesionet në njëjës marrin gjithmonë 'a/an': \"My stepfather is a teacher.\"",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u02-l16-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh fjalinë gramatikisht të saktë:",
+      "audioTextEn": "How old are your children?",
+      "options": [
+        "How many years have your childs?",
+        "How old is your children?",
+        "How old are your children?",
+        "How old have your children?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'children' është shumës, ndaj pyetja e saktë është: \"How old are your children?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l16-ex09",
+      "kind": "word_bank",
+      "promptSq": "Korrigjo dhe ndërto saktë: \"Bashkëshorti i tezës sime është dyzet vjeç.\"",
+      "tokens": [
+        "My",
+        "aunt's",
+        "husband",
+        "is",
+        "forty",
+        "years",
+        "old",
+        "has",
+        "of",
+        "are"
+      ],
+      "acceptedEn": [
+        "My aunt's husband is forty years old.",
+        "My aunt's husband is forty years old"
+      ],
+      "explanationSq": "Përdorim 's për pronësinë ('My aunt's husband') dhe 'is' për moshën.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u02-l16-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit saktë fjalët (pa harruar kryefjalën!): \"Ajo është një mjeke shumë e mirë.\"",
+      "tokens": [
+        "good",
+        "She",
+        "very",
+        "a",
+        "is",
+        "doctor"
+      ],
+      "acceptedEn": [
+        "She is a very good doctor.",
+        "She is a very good doctor"
+      ],
+      "explanationSq": "Në anglisht nuk hiqet kryefjala 'She' dhe mbiemri vendoset para emrit: \"She is a very good doctor.\"",
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_ADJ_POSITION"
+      ]
+    },
+    {
+      "id": "a1-u02-l16-ex11",
+      "kind": "match_pairs",
+      "promptSq": "Lidh gabimin tipik me formën e saktë në anglisht:",
+      "pairs": [
+        {
+          "id": "a1-u02-l16-ex11-p1",
+          "en": "I have 20 years.",
+          "sq": "I am 20 years old."
+        },
+        {
+          "id": "a1-u02-l16-ex11-p2",
+          "en": "The sister of Andi",
+          "sq": "Andi's sister"
+        },
+        {
+          "id": "a1-u02-l16-ex11-p3",
+          "en": "Three childs",
+          "sq": "Three children"
+        },
+        {
+          "id": "a1-u02-l16-ex11-p4",
+          "en": "This are my parents.",
+          "sq": "These are my parents."
+        }
+      ],
+      "explanationSq": "Duke shmangur këto 4 gabime, anglishtja jote tingëllon menjëherë shumë më natyrale!",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l16-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pa gabime: \"Ata burra janë fqinjët tanë.\"",
+      "acceptedEn": [
+        "Those men are our neighbors.",
+        "Those men are our neighbors",
+        "Those men are our neighbours.",
+        "Those men are our neighbours"
+      ],
+      "hintSq": "Përdor 'Those men are...'.",
+      "explanationSq": "'Ata burra' (larg, shumës) = 'Those men'; folja = 'are'.",
+      "errorTags": []
+    }
+  ]
+}

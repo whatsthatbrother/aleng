@@ -2,9 +2,11 @@
   "id": "a1-u01-l02-grammar",
   "unitId": "a1-u01-hello",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "Folja 'to be' dhe përemrat vetorë",
-  "estMinutes": 6,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
@@ -77,6 +79,44 @@
             "is",
             "great"
           ]
+        },
+        {
+          "en": "She is a student from Shkodra.",
+          "sq": "Ajo është studente nga Shkodra.",
+          "tokens": [
+            "She",
+            "is",
+            "a",
+            "student",
+            "from",
+            "Shkodra"
+          ]
+        },
+        {
+          "en": "We are happy to meet you today.",
+          "sq": "Ne jemi të lumtur që po njihemi me ju sot.",
+          "tokens": [
+            "We",
+            "are",
+            "happy",
+            "to",
+            "meet",
+            "you",
+            "today"
+          ]
+        },
+        {
+          "en": "They are polite colleagues at the office.",
+          "sq": "Ata janë kolegë të sjellshëm në zyrë.",
+          "tokens": [
+            "They",
+            "are",
+            "polite",
+            "colleagues",
+            "at",
+            "the",
+            "office"
+          ]
         }
       ]
     },
@@ -86,6 +126,32 @@
       "wrong": "Am teacher. / Phone is new, he is fast.",
       "right": "I am a teacher. / The phone is new, it is fast.",
       "whySq": "Vendos 'I' + 'a/an' para profesionit, dhe përdor 'it' (jo he/she) për sende e kafshë."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjali ka përemrin, foljen 'to be' dhe nyjën në rregull?",
+      "options": [
+        "Am a nurse from Peja.",
+        "I am nurse from Peja.",
+        "I am a nurse from Peja.",
+        "I is a nurse from Peja."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kryefjala 'I' + folja 'am' + nyja 'a' para profesionit 'nurse' është struktura e vetme e saktë."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Po flet për një libër të ri ('the book'). Si e vazhdon fjalinë?",
+      "options": [
+        "He is very useful.",
+        "It is very useful.",
+        "She is very useful.",
+        "Are very useful."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Për sendet në njëjës anglishtja përdor gjithmonë përemrin 'It'."
     }
   ],
   "grammarTopic": {

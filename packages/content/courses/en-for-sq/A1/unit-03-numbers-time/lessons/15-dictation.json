@@ -1,0 +1,278 @@
+{
+  "id": "a1-u03-l15-dictation",
+  "unitId": "a1-u03-numbers-time",
+  "order": 18,
+  "day": 6,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Diktim dhe dëgjim: Orët, numrat dhe oraret",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Strategji për diktimin e numrave dhe orëve",
+      "en": "Dëgjo parafjalën (at/on/in)  •  Dallo theksin (-TEEN vs -ty)  •  Kujto shkronjën e madhe te ditët dhe muajt",
+      "noteSq": "Kur dëgjon një njoftim orari në stacion ose në telefon, kap fillimisht tre elementë: ditën (on + Day), orën (at + Time) dhe numrin e platformës apo çmimit."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali tipike njoftimesh për t'u stërvitur",
+      "items": [
+        {
+          "en": "The morning train to Bristol leaves at seven forty-five.",
+          "sq": "Treni i mëngjesit për në Bristol niset në shtatë e dyzet e pesë.",
+          "tokens": [
+            "The",
+            "morning",
+            "train",
+            "to",
+            "Bristol",
+            "leaves",
+            "at",
+            "seven",
+            "forty-five"
+          ]
+        },
+        {
+          "en": "There is a short break at half past eleven.",
+          "sq": "Ka një pushim të shkurtër në njëmbëdhjetë e gjysmë.",
+          "tokens": [
+            "There",
+            "is",
+            "a",
+            "short",
+            "break",
+            "at",
+            "half",
+            "past",
+            "eleven"
+          ]
+        },
+        {
+          "en": "Your appointment is on Friday, March fifteenth.",
+          "sq": "Takimi juaj është të premten, më pesëmbëdhjetë mars.",
+          "tokens": [
+            "Your",
+            "appointment",
+            "is",
+            "on",
+            "Friday",
+            "March",
+            "fifteenth"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u03-l15-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo njoftimin e trenit dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "The next train leaves at eight fifteen from platform three.",
+      "options": [
+        "The next train leaves at eight fifty from platform three.",
+        "The next train leaves at eight fifteen from platform three.",
+        "The next train leaves at eight fifteen from platform thirteen.",
+        "The next train arrives at eight fifty on platform three."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Dëgjohet qartë 'eight fifteen' (08:15) dhe 'platform three'.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l15-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo datën e takimit dhe zgjidh variantin e saktë:",
+      "audioTextEn": "Our meeting is on Tuesday, April fourteenth.",
+      "options": [
+        "Our meeting is on Thursday, April fourteenth.",
+        "Our meeting is on Tuesday, April fortieth.",
+        "Our meeting is on Tuesday, April fourteenth.",
+        "Our meeting is in Tuesday, April fourth."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Fjalia e saktë e dëgjuar: \"Our meeting is on Tuesday, April fourteenth.\"",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u03-l15-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo orarin e dyqanit dhe zgjidh fjalinë e saktë:",
+      "audioTextEn": "The bakery opens at six o'clock and closes at midday.",
+      "options": [
+        "The bakery opens at six o'clock and closes at midnight.",
+        "The bakery opens at seven o'clock and closes at midday.",
+        "The bakery opens at sixteen o'clock and closes at noon.",
+        "The bakery opens at six o'clock and closes at midday."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'midday' është mesdita (12:00), ndryshe nga 'midnight' (mesnata).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l15-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo çmimin dhe kohëzgjatjen e udhëtimit:",
+      "audioTextEn": "The bus costs thirteen euros and takes thirty minutes.",
+      "options": [
+        "The bus costs thirteen euros and takes thirty minutes.",
+        "The bus costs thirty euros and takes thirteen minutes.",
+        "The bus costs thirteen euros and takes thirteen minutes.",
+        "The bus costs thirty euros and takes thirty minutes."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Çmimi është 'thirteen' (13) me theks në fund, kurse koha është 'thirty' (30) me theks në fillim.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l15-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo mesazhin zanor dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "We have got a half-hour break before the evening class.",
+      "options": [
+        "Kemi një pushim çerekorësh pas mësimit të mëngjesit.",
+        "Kemi një pushim gjysmëorësh para mësimit të mbrëmjes.",
+        "Ka një orë pushim mes mësimit të pasdites dhe mbrëmjes.",
+        "Kemi dy pushime të shkurtra gjatë ditës së punës."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'a half-hour break before the evening class' = një pushim gjysmëorësh para mësimit të mbrëmjes.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l15-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo numrin e telefonit dhe zgjidh shifrat e sakta:",
+      "audioTextEn": "My office number is zero two zero, seven nine four, six one five.",
+      "options": [
+        "020 795 614",
+        "020 749 615",
+        "020 794 615",
+        "029 794 651"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "zero two zero (020), seven nine four (794), six one five (615).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l15-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e dëgjuar në diktim (orë fiks): \"Mbledhja e ekipit fillon në nëntë fiks.\"",
+      "sentenceWithBlank": "The team meeting begins at nine ___.",
+      "accepted": [
+        "o'clock"
+      ],
+      "options": [
+        "o'clock",
+        "quarter",
+        "sunset",
+        "workday"
+      ],
+      "explanationSq": "'at nine o'clock' = në orën nëntë fiks.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l15-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me fjalën e saktë të kohës: \"Ajo mban një orë dore digjitale.\"",
+      "sentenceWithBlank": "She wears a digital ___.",
+      "accepted": [
+        "wristwatch",
+        "watch"
+      ],
+      "options": [
+        "wristwatch",
+        "countdown",
+        "sunrise",
+        "midday"
+      ],
+      "explanationSq": "'digital wristwatch' do të thotë 'orë dore digjitale'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l15-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e diktimit: \"Treni i mëngjesit niset në shtatë e dyzet e pesë.\"",
+      "tokens": [
+        "The",
+        "morning",
+        "train",
+        "leaves",
+        "at",
+        "seven",
+        "forty-five",
+        "on",
+        "fourteen",
+        "are"
+      ],
+      "acceptedEn": [
+        "The morning train leaves at seven forty-five.",
+        "The morning train leaves at seven forty-five"
+      ],
+      "explanationSq": "Fjalia e saktë: \"The morning train leaves at seven forty-five.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l15-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët e diktimit: \"Ka një pushim të shkurtër në njëmbëdhjetë e gjysmë.\"",
+      "tokens": [
+        "past",
+        "a",
+        "is",
+        "break",
+        "There",
+        "half",
+        "at",
+        "short",
+        "eleven"
+      ],
+      "acceptedEn": [
+        "There is a short break at half past eleven.",
+        "There is a short break at half past eleven"
+      ],
+      "explanationSq": "Rendi i saktë: \"There is a short break at half past eleven.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l15-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Shkruaj në anglisht si diktim: \"Ne ecim buzë detit në perëndim të diellit.\"",
+      "acceptedEn": [
+        "We walk by the sea at sunset.",
+        "We walk by the sea at sunset"
+      ],
+      "hintSq": "Përdor 'at sunset' në fund të fjalisë.",
+      "explanationSq": "Përkthimi i saktë: \"We walk by the sea at sunset.\"",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l15-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Në diktim dëgjon: 'It is a quarter to four.' Cila orë digjitale është e saktë?",
+      "options": [
+        "04:15",
+        "04:45",
+        "03:15",
+        "03:45"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'a quarter to four' = katër pa një çerek, pra 03:45.",
+      "errorTags": []
+    }
+  ]
+}

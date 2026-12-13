@@ -1,0 +1,115 @@
+{
+  "id": "a1-dial-u03-train-ticket",
+  "cefr": "A1",
+  "titleEn": "Buying a Train Ticket",
+  "titleSq": "Blerja e biletës së trenit",
+  "settingSq": "Drini pyet te sporteli i stacionit për orarin e trenit dhe çmimin e biletës.",
+  "estMinutes": 4,
+  "xp": 20,
+  "speakers": [
+    {
+      "id": "a",
+      "name": "Drin",
+      "roleSq": "Udhëtar"
+    },
+    {
+      "id": "b",
+      "name": "Clerk",
+      "roleSq": "Punonjëse e sportelit"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "a1-dial-u03-train-ticket-t1",
+      "speakerId": "a",
+      "textEn": "Excuse me! What time is the next train to Oxford?",
+      "translationSq": "Më falni! Në ç'orë është treni i radhës për në Oksford?"
+    },
+    {
+      "id": "a1-dial-u03-train-ticket-t2",
+      "speakerId": "b",
+      "textEn": "There is a fast train at ten fifteen from platform four.",
+      "translationSq": "Ka një tren të shpejtë në orën dhjetë e pesëmbëdhjetë nga platforma katër."
+    },
+    {
+      "id": "a1-dial-u03-train-ticket-t3",
+      "speakerId": "a",
+      "textEn": "Great! What time is it right now? I do not have a watch.",
+      "translationSq": "Shkëlqyeshëm! Sa është ora tani? Nuk kam orë dore."
+    },
+    {
+      "id": "a1-dial-u03-train-ticket-t4",
+      "speakerId": "b",
+      "textEn": "It is nine fifty. You have twenty-five minutes before departure.",
+      "translationSq": "Është nëntë e pesëdhjetë. Keni njëzet e pesë minuta para nisjes."
+    },
+    {
+      "id": "a1-dial-u03-train-ticket-t5",
+      "speakerId": "a",
+      "textEn": "Perfect. Do you have return tickets for Friday evening as well?",
+      "translationSq": "Perfekt. A keni bileta vajtje-ardhje edhe për të premten në mbrëmje?"
+    },
+    {
+      "id": "a1-dial-u03-train-ticket-t6",
+      "speakerId": "b",
+      "textEn": "Yes, a return ticket costs eighteen pounds. Do you want one?",
+      "translationSq": "Po, një biletë vajtje-ardhje kushton tetëmbëdhjetë paund. A dëshironi një?"
+    },
+    {
+      "id": "a1-dial-u03-train-ticket-t7",
+      "speakerId": "a",
+      "textEn": "Yes, please! Are there any seats near the window?",
+      "translationSq": "Po, ju lutem! A ka vende pranë dritares?"
+    },
+    {
+      "id": "a1-dial-u03-train-ticket-t8",
+      "speakerId": "b",
+      "textEn": "Yes, there are plenty of window seats in coach B. Here is your ticket.",
+      "translationSq": "Po, ka plot vende pranë dritares në vagonin B. Ja bileta juaj."
+    },
+    {
+      "id": "a1-dial-u03-train-ticket-t9",
+      "speakerId": "a",
+      "textEn": "Thank you very much! Have a good morning.",
+      "translationSq": "Faleminderit shumë! Kalofshi një mëngjes të mbarë."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "a1-dial-u03-train-ticket-q1",
+      "promptSq": "Në ç'orë niset treni i shpejtë për në Oksford?",
+      "options": [
+        "Në orën nëntë e pesëdhjetë",
+        "Në orën dhjetë e pesëmbëdhjetë",
+        "Në orën dhjetë e tridhjetë",
+        "Në orën njëmbëdhjetë fiks"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Punonjësja thotë: \"There is a fast train at ten fifteen from platform four.\""
+    },
+    {
+      "id": "a1-dial-u03-train-ticket-q2",
+      "promptSq": "Sa kushton bileta vajtje-ardhje?",
+      "options": [
+        "Pesëmbëdhjetë paund",
+        "Njëzet e pesë paund",
+        "Tetëmbëdhjetë paund",
+        "Katërmbëdhjetë paund"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Punonjësja sqaron: \"a return ticket costs eighteen pounds.\""
+    },
+    {
+      "id": "a1-dial-u03-train-ticket-q3",
+      "promptSq": "Nga cila platformë niset treni?",
+      "options": [
+        "Nga platforma katër",
+        "Nga platforma dy",
+        "Nga platforma gjashtë",
+        "Nga platforma tetë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Treni niset nga \"platform four\"."
+    }
+  ]
+}

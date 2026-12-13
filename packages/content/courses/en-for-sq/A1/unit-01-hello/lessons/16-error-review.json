@@ -1,0 +1,279 @@
+{
+  "id": "a1-u01-l16-error-review",
+  "unitId": "a1-u01-hello",
+  "order": 20,
+  "day": 7,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Përsëritje gabimesh: Kurthet tipike shqip–anglisht",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "5 gabimet kryesore të shqipfolësve në Njësinë 1",
+      "en": "Subject (I/It) + a/an + Verb before Subject in Questions + /θ/ + Welcome TO",
+      "noteSq": "Shumica e gabimeve në nivelin A1 vijnë nga përkthimi fjalë për fjalë nga shqipja. Në këtë mësim i kapim dhe i korrigjojmë të gjitha."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Tabela e korrigjimeve të shpejta",
+      "headers": [
+        "Gabim nga shqipja",
+        "Forma e saktë në anglisht",
+        "Arsyeja"
+      ],
+      "rows": [
+        [
+          "Am from Durrës.",
+          "I am from Durrës.",
+          "Kryefjala 'I' nuk hiqet kurrë"
+        ],
+        [
+          "She is doctor.",
+          "She is a doctor.",
+          "Duhet 'a / an' para profesionit në njëjës"
+        ],
+        [
+          "You are a student?",
+          "Are you a student?",
+          "Folja del para kryefjalës në pyetje"
+        ],
+        [
+          "My notebook is new. She is blue.",
+          "My notebook is new. It is blue.",
+          "Sendet në njëjës marrin 'it', jo 'he/she'"
+        ],
+        [
+          "Welcome in Tirana!",
+          "Welcome to Tirana!",
+          "Pas 'Welcome' përdoret 'to', jo 'in'"
+        ]
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Mosha në anglisht: 'to be', JO 'have'",
+      "wrong": "I have 24 years old.",
+      "right": "I am 24 years old.",
+      "whySq": "Në shqip themi 'Kam 24 vjet', por në anglisht mosha thuhet gjithmonë me foljen 'to be': 'I am 24 years old'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e korrigjon saktë gabimin «Am from Gjirokastra»?",
+      "options": [
+        "I am from Gjirokastra.",
+        "Am I from Gjirokastra.",
+        "Is from Gjirokastra.",
+        "Me am from Gjirokastra."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Në anglisht kryefjala 'I' është e detyrueshme para foljes 'am'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej fjalinë e saktë kur prezanton profesionin e vëllait tënd:",
+      "options": [
+        "My brother is architect.",
+        "My brother is an architect.",
+        "My brother is a architect.",
+        "My brother are an architect."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Para 'architect' (tingull zanor) duhet nyja 'an': 'My brother is an architect.'",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Po flet për dhomën e mësimit ('room four'). Cila fjali është e saktë?",
+      "options": [
+        "Room four is big. She is bright.",
+        "Room four is big. He is bright.",
+        "Room four is big. It is bright.",
+        "Room four is big. Is bright."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për sendet dhe vendet në njëjës anglishtja përdor gjithmonë përemrin 'It'.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN",
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila është mënyra e saktë për t'i uruar mirëseardhjen një vizitori në Prishtinë?",
+      "options": [
+        "Welcome in Prishtina!",
+        "Welcome at Prishtina!",
+        "Welcome on Prishtina!",
+        "Welcome to Prishtina!"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Pas 'Welcome' përdoret gjithmonë parafjala 'to': 'Welcome to Prishtina!' (jo 'in').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Si e thua moshën saktë në anglisht (jo si në shqip me 'kam')?",
+      "options": [
+        "I have twenty-two years old.",
+        "I am twenty-two years old.",
+        "Am twenty-two years old.",
+        "I has twenty-two years old."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në anglisht mosha shprehet me 'to be': 'I am twenty-two years old.'",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali ka rendin e saktë të fjalëve për një pyetje në anglisht?",
+      "options": [
+        "Is your roommate from Korça?",
+        "Your roommate is from Korça?",
+        "From Korça is your roommate?",
+        "Are your roommate from Korça?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Në pyetjet me 'to be', folja 'Is' del në krye para kryefjalës 'your roommate'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo gabimin e parafjalës pas 'Welcome':",
+      "sentenceWithBlank": "Good evening! Welcome ___ our language center.",
+      "accepted": [
+        "to"
+      ],
+      "options": [
+        "to",
+        "in",
+        "at",
+        "on"
+      ],
+      "explanationSq": "'Welcome to...' është kolokacioni i vetmi i saktë në anglisht.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo gabimin e shkrimit me 'th' (/θ/):",
+      "sentenceWithBlank": "I ___ our new teacher is very patient.",
+      "accepted": [
+        "think"
+      ],
+      "options": [
+        "think",
+        "tink",
+        "sink",
+        "fink"
+      ],
+      "explanationSq": "Folja 'mendoj' shkruhet 'think' me 'th'.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë e saktë (pa gabime nyje ose përemri) dhe zgjidhe:",
+      "audioTextEn": "It is an easy lesson, and I am ready.",
+      "options": [
+        "Is a easy lesson, and am ready.",
+        "It is a easy lesson, and I am ready.",
+        "It is an easy lesson, and I am ready.",
+        "She is an easy lesson, and I am ready."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kryefjala 'It' + 'an' para 'easy' + kryefjala 'I' te 'I am ready'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex10",
+      "kind": "word_bank",
+      "promptSq": "Korrigjo dhe ndërto fjalinë e saktë: «Nuk jam nga Londra.»",
+      "tokens": [
+        "I",
+        "am",
+        "not",
+        "from",
+        "London",
+        "no",
+        "is",
+        "in"
+      ],
+      "acceptedEn": [
+        "I am not from London",
+        "I am not from London."
+      ],
+      "explanationSq": "Mohimi vjen PAS 'am' ('I am not'), kurrë 'I no am'.",
+      "errorTags": [
+        "ALB_WORD_ORDER",
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit saktë pyetjen (pa e lënë si fjali dëftore): «A janë ata kolegët e tu?»",
+      "tokens": [
+        "colleagues",
+        "they",
+        "Are",
+        "your"
+      ],
+      "acceptedEn": [
+        "Are they your colleagues",
+        "Are they your colleagues?"
+      ],
+      "explanationSq": "Folja 'Are' vendoset e para, para kryefjalës 'they'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l16-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Është ftohtë sot, por unë jam i lumtur.",
+      "acceptedEn": [
+        "It is cold today, but I am happy",
+        "It's cold today, but I'm happy",
+        "It is cold today, but I am happy.",
+        "It's cold today, but I'm happy.",
+        "It is cold today but I am happy",
+        "It's cold today but I'm happy"
+      ],
+      "hintSq": "Përdor 'It is' për motin dhe 'I am' për veten.",
+      "explanationSq": "Mos i hiq kryefjalët 'It' dhe 'I' në asnjërën prej dy pjesëve të fjalisë.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    }
+  ]
+}

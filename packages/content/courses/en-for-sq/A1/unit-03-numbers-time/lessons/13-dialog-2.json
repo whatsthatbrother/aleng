@@ -1,0 +1,277 @@
+{
+  "id": "a1-u03-l13-dialog-2",
+  "unitId": "a1-u03-numbers-time",
+  "order": 16,
+  "day": 6,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Dialog 2: Blerja e biletës së trenit",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u03-train-ticket",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Blerja e biletës së trenit",
+      "en": "Buying a Train Ticket  •  ten fifteen  •  platform four  •  eighteen pounds",
+      "noteSq": "Drini pyet punonjësen te sporteli i stacionit për orarin e trenit drejt Oksfordit, çmimin e biletës vajtje-ardhje dhe vendet pranë dritares."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo dialogun e plotë para ushtrimeve",
+      "items": [
+        {
+          "en": "Drin: Excuse me! What time is the next train to Oxford?",
+          "sq": "Drini: Më falni! Në ç'orë është treni i radhës për në Oksford?"
+        },
+        {
+          "en": "Clerk: There is a fast train at ten fifteen from platform four.",
+          "sq": "Punonjësja: Ka një tren të shpejtë në orën dhjetë e pesëmbëdhjetë nga platforma katër."
+        },
+        {
+          "en": "Drin: Great! What time is it right now? I do not have a watch.",
+          "sq": "Drini: Shkëlqyeshëm! Sa është ora tani? Nuk kam orë dore."
+        },
+        {
+          "en": "Clerk: It is nine fifty. You have twenty-five minutes before departure.",
+          "sq": "Punonjësja: Është nëntë e pesëdhjetë. Keni njëzet e pesë minuta para nisjes."
+        },
+        {
+          "en": "Drin: Perfect. Do you have return tickets for Friday evening as well?",
+          "sq": "Drini: Perfekt. A keni bileta vajtje-ardhje edhe për të premten në mbrëmje?"
+        },
+        {
+          "en": "Clerk: Yes, a return ticket costs eighteen pounds. Do you want one?",
+          "sq": "Punonjësja: Po, një biletë vajtje-ardhje kushton tetëmbëdhjetë paund. A dëshironi një?"
+        },
+        {
+          "en": "Drin: Yes, please! Are there any seats near the window?",
+          "sq": "Drini: Po, ju lutem! A ka vende pranë dritares?"
+        },
+        {
+          "en": "Clerk: Yes, there are plenty of window seats in coach B. Here is your ticket.",
+          "sq": "Punonjësja: Po, ka plot vende pranë dritares në vagonin B. Ja bileta juaj."
+        },
+        {
+          "en": "Drin: Thank you very much! Have a good morning.",
+          "sq": "Drini: Faleminderit shumë! Kalofshi një mëngjes të mbarë."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u03-l13-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Nga dialogu «Blerja e biletës së trenit»: Në ç'orë niset treni i shpejtë për në Oksford?",
+      "options": [
+        "Në orën nëntë e pesëdhjetë",
+        "Në orën dhjetë e pesëmbëdhjetë",
+        "Në orën dhjetë e tridhjetë",
+        "Në orën njëmbëdhjetë fiks"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Punonjësja thotë: \"There is a fast train at ten fifteen from platform four.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l13-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Blerja e biletës së trenit», sa kushton një biletë vajtje-ardhje (return ticket)?",
+      "options": [
+        "Pesëmbëdhjetë paund",
+        "Njëzet e pesë paund",
+        "Tetëmbëdhjetë paund",
+        "Tetëdhjetë paund"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Punonjësja sqaron: \"Yes, a return ticket costs eighteen pounds.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l13-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Nga cila platformë niset treni për në Oksford në «Blerja e biletës së trenit»?",
+      "options": [
+        "Nga platforma katër",
+        "Nga platforma dy",
+        "Nga platforma gjashtë",
+        "Nga platforma tetë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Treni niset nga \"platform four\" (platforma katër).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l13-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Ku ndodhen vendet e lira pranë dritares sipas punonjëses së sportelit?",
+      "options": [
+        "Në vagonin A pranë hyrjes kryesore të trenit",
+        "Në vagonin C në fund të trenit",
+        "Nuk ka asnjë vend pranë dritares",
+        "Në vagonin B ka plot vende pranë dritares"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Punonjësja thotë: \"Yes, there are plenty of window seats in coach B.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l13-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Drinit te sporteli dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Excuse me! What time is the next train to Oxford?",
+      "options": [
+        "Excuse me! What time does the bus arrive in Oxford?",
+        "Excuse me! How much is a single ticket to Oxford?",
+        "Excuse me! Which platform is the train from Oxford?",
+        "Excuse me! What time is the next train to Oxford?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Drini pyet: \"Excuse me! What time is the next train to Oxford?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l13-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e punonjëses dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "It is nine fifty. You have twenty-five minutes before departure.",
+      "options": [
+        "Është nëntë e pesëmbëdhjetë. Keni dhjetë minuta para nisjes.",
+        "Është nëntë e pesëdhjetë. Keni njëzet e pesë minuta para nisjes.",
+        "Është dhjetë e pesëmbëdhjetë. Treni niset nga platforma katër.",
+        "Është nëntë e dyzet. Keni pesëmbëdhjetë minuta para nisjes."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "\"nine fifty\" = 9:50 dhe \"twenty-five minutes before departure\" = 25 minuta para nisjes.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l13-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në dialogun «Blerja e biletës së trenit»: \"A keni bileta vajtje-ardhje edhe për të premten në mbrëmje?\"",
+      "sentenceWithBlank": "Do you have ___ tickets for Friday evening as well?",
+      "accepted": [
+        "return"
+      ],
+      "options": [
+        "return",
+        "morning",
+        "midday",
+        "quarter"
+      ],
+      "explanationSq": "\"return tickets\" do të thotë \"bileta vajtje-ardhje\".",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l13-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon: \"Keni njëzet e pesë minuta para nisjes.\"",
+      "sentenceWithBlank": "You have twenty-five minutes before ___.",
+      "accepted": [
+        "departure"
+      ],
+      "options": [
+        "departure",
+        "sunset",
+        "calendar",
+        "countdown"
+      ],
+      "explanationSq": "'departure' do të thotë 'nisje' (e trenit, autobusit ose avionit).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l13-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga dialogu: \"Ka një tren të shpejtë në dhjetë e pesëmbëdhjetë nga platforma katër.\"",
+      "tokens": [
+        "There",
+        "is",
+        "a",
+        "fast",
+        "train",
+        "at",
+        "ten",
+        "fifteen",
+        "from",
+        "platform",
+        "four",
+        "are",
+        "in"
+      ],
+      "acceptedEn": [
+        "There is a fast train at ten fifteen from platform four.",
+        "There is a fast train at ten fifteen from platform four"
+      ],
+      "explanationSq": "Replika e saktë e punonjëses: \"There is a fast train at ten fifteen from platform four.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l13-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga dialogu: \"Një biletë vajtje-ardhje kushton tetëmbëdhjetë paund.\"",
+      "tokens": [
+        "ticket",
+        "eighteen",
+        "A",
+        "costs",
+        "pounds",
+        "return"
+      ],
+      "acceptedEn": [
+        "A return ticket costs eighteen pounds.",
+        "A return ticket costs eighteen pounds"
+      ],
+      "explanationSq": "Rendi i saktë: \"A return ticket costs eighteen pounds.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l13-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe replikën e Drinit: \"Sa është ora tani? Nuk kam orë dore.\"",
+      "acceptedEn": [
+        "What time is it right now? I do not have a watch.",
+        "What time is it right now? I don't have a watch.",
+        "What time is it right now? I do not have a wristwatch."
+      ],
+      "hintSq": "Përdor 'What time is it right now?' dhe 'I do not have a watch.'",
+      "explanationSq": "Në dialog Drini thotë: \"What time is it right now? I do not have a watch.\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u03-l13-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat nga «Blerja e biletës së trenit» me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u03-l13-ex12-p1",
+          "en": "from platform four",
+          "sq": "nga platforma katër"
+        },
+        {
+          "id": "a1-u03-l13-ex12-p2",
+          "en": "before departure",
+          "sq": "para nisjes"
+        },
+        {
+          "id": "a1-u03-l13-ex12-p3",
+          "en": "return ticket",
+          "sq": "biletë vajtje-ardhje"
+        },
+        {
+          "id": "a1-u03-l13-ex12-p4",
+          "en": "window seats in coach B",
+          "sq": "vende pranë dritares në vagonin B"
+        }
+      ],
+      "explanationSq": "Këto shprehje janë super të dobishme sa herë blen bileta treni në anglisht.",
+      "errorTags": []
+    }
+  ]
+}

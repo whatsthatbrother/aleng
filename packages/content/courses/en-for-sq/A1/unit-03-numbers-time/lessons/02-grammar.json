@@ -2,9 +2,11 @@
   "id": "a1-u03-l02-grammar",
   "unitId": "a1-u03-numbers-time",
   "order": 3,
+  "day": 1,
+  "section": 1,
   "type": "grammar",
   "titleSq": "Parafjalët at / on / in dhe ora me 'It is'",
-  "estMinutes": 5,
+  "estMinutes": 10,
   "xp": 20,
   "learn": [
     {
@@ -80,6 +82,44 @@
             "the",
             "morning"
           ]
+        },
+        {
+          "en": "Our train arrives at noon on Friday.",
+          "sq": "Treni ynë mbërrin në mesditë të premten.",
+          "tokens": [
+            "Our",
+            "train",
+            "arrives",
+            "at",
+            "noon",
+            "on",
+            "Friday"
+          ]
+        },
+        {
+          "en": "My birthday is on May twelfth.",
+          "sq": "Ditëlindja ime është më dymbëdhjetë maj.",
+          "tokens": [
+            "My",
+            "birthday",
+            "is",
+            "on",
+            "May",
+            "twelfth"
+          ]
+        },
+        {
+          "en": "We travel to the coast in July.",
+          "sq": "Ne udhëtojmë drejt bregdetit në korrik.",
+          "tokens": [
+            "We",
+            "travel",
+            "to",
+            "the",
+            "coast",
+            "in",
+            "July"
+          ]
         }
       ]
     },
@@ -89,6 +129,32 @@
       "wrong": "The meeting is in Monday. / Is five o'clock.",
       "right": "The meeting is on Monday. / It is five o'clock.",
       "whySq": "Ditët marrin gjithmonë 'on', dhe ora në anglisht nuk lihet kurrë pa kryefjalën 'It'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila parafjalë përdoret me ditët e javës dhe datat e sakta?",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Me ditët e javës (on Monday) dhe datat (on May 12) përdoret gjithmonë parafjala 'on'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si thua saktë në anglisht 'Ora është tetë e gjysmë'?",
+      "options": [
+        "Is half past eight.",
+        "Are half past eight.",
+        "It is half past eight.",
+        "At half past eight is."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kur tregojmë orën në anglisht, kryefjala 'It' është e detyrueshme: 'It is half past eight.'"
     }
   ],
   "grammarTopic": {

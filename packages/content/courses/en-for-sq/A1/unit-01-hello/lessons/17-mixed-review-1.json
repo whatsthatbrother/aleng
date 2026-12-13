@@ -1,0 +1,284 @@
+{
+  "id": "a1-u01-l17-mixed-review-1",
+  "unitId": "a1-u01-hello",
+  "order": 21,
+  "day": 7,
+  "section": 5,
+  "type": "review",
+  "titleSq": "Përsëritje e përzier 1: Fjalori dhe gramatika e njësisë",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitja për testet e Seksionit 5",
+      "en": "Vocab (1–3) + 'to be' + Pronouns & Articles (a / an / the) + Real Phrases",
+      "noteSq": "Kjo përsëritje bashkon të gjitha temat e fjalorit dhe gramatikës së Njësisë 1 para testeve përfundimtare."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali që ndërthurin fjalorin dhe gramatikën e njësisë",
+      "items": [
+        {
+          "en": "My first name is Arben, and my last name is Hoxha.",
+          "sq": "Emri im i parë është Arben dhe mbiemri im është Hoxha.",
+          "tokens": [
+            "My",
+            "first",
+            "name",
+            "is",
+            "Arben",
+            "and",
+            "my",
+            "last",
+            "name",
+            "is",
+            "Hoxha"
+          ]
+        },
+        {
+          "en": "Excuse me, is Mr. Clark an English teacher here?",
+          "sq": "Më falni, a është zoti Klark mësues anglishteje këtu?",
+          "tokens": [
+            "Excuse",
+            "me",
+            "is",
+            "Mr.",
+            "Clark",
+            "an",
+            "English",
+            "teacher",
+            "here"
+          ]
+        },
+        {
+          "en": "We greet our new roommate with a friendly smile.",
+          "sq": "Ne e përshëndesim shokun tonë të ri të dhomës me një buzëqeshje miqësore.",
+          "tokens": [
+            "We",
+            "greet",
+            "our",
+            "new",
+            "roommate",
+            "with",
+            "a",
+            "friendly",
+            "smile"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l17-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Kur dikush të pyet 'How do you pronounce your last name?', çfarë po kërkon?",
+      "options": [
+        "Si shkruhet mbiemri yt",
+        "Si shqiptohet mbiemri yt",
+        "Cili është emri yt i parë",
+        "Nga cili qytet vjen ti"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'pronounce' = shqiptoj; 'last name' = mbiemër.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l17-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë me kombinimin e saktë të përemrit dhe foljes 'to be':",
+      "options": [
+        "You is a polite visitor.",
+        "We am new classmates.",
+        "She are from Shkodra.",
+        "They are cheerful students."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'They' merr gjithmonë 'are': 'They are cheerful students.'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l17-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë plotëson më natyrshëm bisedën: 'A: Thanks for your pencil! B: ___'",
+      "options": [
+        "You're welcome!",
+        "Excuse me!",
+        "Good morning!",
+        "Long time no see!"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kur dikush të falënderon ('Thanks!'), përgjigjesh me 'You're welcome!' (S'ka përse!).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l17-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh nyjën e duhur: 'There is ___ interesting book on the desk.'",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'interesting' nis me tingull zanor, prandaj përdorim 'an': 'an interesting book'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l17-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Our teacher writes the answer on the whiteboard.",
+      "options": [
+        "Mësuesi ynë e fshin pyetjen nga fletorja.",
+        "Mësuesi ynë e shkruan përgjigjen në tabelën e bardhë.",
+        "Shoku im i klasës pyet mësuesin për lapsin.",
+        "Vizitori i ri prezantohet para tabelës së bardhë."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'answer' = përgjigje; 'on the whiteboard' = në tabelën e bardhë.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l17-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën dhe zgjidh përgjigjen më natyrale:",
+      "audioTextEn": "Hey, how's it going today?",
+      "options": [
+        "Pretty good, thanks! And you?",
+        "My last name is Berisha.",
+        "Good night and sleep well!",
+        "It is on the second floor."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Pyetjes 'How's it going?' i përgjigjemi natyrshëm me 'Pretty good, thanks!'",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l17-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën mohore të foljes 'to be':",
+      "sentenceWithBlank": "No, we ___ from Berat; we are from Vlora.",
+      "accepted": [
+        "are not",
+        "aren't"
+      ],
+      "options": [
+        "aren't",
+        "isn't",
+        "am not",
+        "no are"
+      ],
+      "explanationSq": "Me 'we' përdorim 'are not' ose 'aren't'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l17-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso gjestin e përshëndetjes kur largohesh nga shokët:",
+      "sentenceWithBlank": "Before getting on the bus, she ___ goodbye to her friends.",
+      "accepted": [
+        "waves"
+      ],
+      "options": [
+        "waves",
+        "nods",
+        "spells",
+        "lives"
+      ],
+      "explanationSq": "'wave goodbye' = tund dorën për mirupafshim.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l17-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen: «A është ky lapsi yt i ri?»",
+      "tokens": [
+        "Is",
+        "this",
+        "your",
+        "new",
+        "pencil",
+        "are",
+        "a",
+        "notebook"
+      ],
+      "acceptedEn": [
+        "Is this your new pencil",
+        "Is this your new pencil?"
+      ],
+      "explanationSq": "Pyetja nis me 'Is' + 'this' + 'your new pencil?'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l17-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: «Ne praktikojmë anglisht së bashku çdo ditë.»",
+      "tokens": [
+        "together",
+        "English",
+        "We",
+        "day",
+        "practice",
+        "every"
+      ],
+      "acceptedEn": [
+        "We practice English together every day",
+        "We practice English together every day."
+      ],
+      "explanationSq": "Rendi natyral në anglisht është: We + practice + English + together + every day.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l17-ex11",
+      "kind": "translate_en_sq",
+      "promptEn": "My roommate is a polite visitor's guide.",
+      "acceptedSq": [
+        "Shoku im i dhomës është një udhërrëfyes i sjellshëm vizitorësh",
+        "Shoku im i dhomes eshte nje udherrefyes i sjellshem vizitoresh",
+        "Shoku im i dhomës është udhërrëfyes i sjellshëm",
+        "Shoqja ime e dhomës është një udhërrëfyese e sjellshme vizitorësh"
+      ],
+      "hintSq": "'roommate' = shok/shoqe dhome; 'polite' = i sjellshëm.",
+      "explanationSq": "Fjalët 'roommate', 'polite' dhe 'visitor' janë fjalor kyç i Njësisë 1.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l17-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e Njësisë 1 me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "handshake",
+          "sq": "shtrëngim dore"
+        },
+        {
+          "id": "p2",
+          "en": "first name",
+          "sq": "emri i parë"
+        },
+        {
+          "id": "p3",
+          "en": "nod",
+          "sq": "tund kokën"
+        },
+        {
+          "id": "p4",
+          "en": "introduce",
+          "sq": "prezantoj"
+        }
+      ],
+      "explanationSq": "Të gjitha këto fjalë përdoren në situatat e njohjes së parë.",
+      "errorTags": []
+    }
+  ]
+}

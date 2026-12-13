@@ -1,0 +1,370 @@
+{
+  "id": "a1-u03-l07-pron",
+  "unitId": "a1-u03-numbers-time",
+  "order": 8,
+  "day": 3,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Theksi -teen kundrejt -ty",
+  "estMinutes": 10,
+  "xp": 15,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Theksi te numrat: -TEEN /ˈtiːn/ kundrejt -ty /ti/",
+      "en": "thir-TEEN (13) vs THIR-ty (30)  •  fif-TEEN (15) vs FIF-ty (50)",
+      "noteSq": "Te numrat 13–19 (-teen), zgjate dhe thekso rrokjen e fundit (/tiːn/). Te dhjetëshet 30–90 (-ty), theksi bie fort te rrokja e parë, kurse fundi '-ty' është i shkurtër."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Çiftet minimale më të rëndësishme",
+      "headers": [
+        "13–19 (-TEEN)",
+        "IPA",
+        "30–90 (-ty)",
+        "IPA"
+      ],
+      "rows": [
+        [
+          "thirteen (13)",
+          "/ˌθɜːrˈtiːn/",
+          "thirty (30)",
+          "/ˈθɜːrti/"
+        ],
+        [
+          "fourteen (14)",
+          "/ˌfɔːrˈtiːn/",
+          "forty (40)",
+          "/ˈfɔːrti/"
+        ],
+        [
+          "fifteen (15)",
+          "/ˌfɪfˈtiːn/",
+          "fifty (50)",
+          "/ˈfɪfti/"
+        ],
+        [
+          "sixteen (16)",
+          "/ˌsɪksˈtiːn/",
+          "sixty (60)",
+          "/ˈsɪksti/"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Dëgjo ndryshimin në fjali reale",
+      "items": [
+        {
+          "en": "The ticket costs fifteen euros, not fifty euros.",
+          "sq": "Bileta kushton pesëmbëdhjetë euro, jo pesëdhjetë euro.",
+          "tokens": [
+            "The",
+            "ticket",
+            "costs",
+            "fifteen",
+            "euros",
+            "not",
+            "fifty",
+            "euros"
+          ]
+        },
+        {
+          "en": "Our bus leaves at eight thirty, not eight thirteen.",
+          "sq": "Autobusi ynë niset në tetë e tridhjetë, jo në tetë e trembëdhjetë.",
+          "tokens": [
+            "Our",
+            "bus",
+            "leaves",
+            "at",
+            "eight",
+            "thirty",
+            "not",
+            "eight",
+            "thirteen"
+          ]
+        },
+        {
+          "en": "She works forty hours a week, not fourteen.",
+          "sq": "Ajo punon dyzet orë në javë, jo katërmbëdhjetë.",
+          "tokens": [
+            "She",
+            "works",
+            "forty",
+            "hours",
+            "a",
+            "week",
+            "not",
+            "fourteen"
+          ]
+        },
+        {
+          "en": "Each lesson lasts sixty minutes, not sixteen.",
+          "sq": "Çdo mësim zgjat gjashtëdhjetë minuta, jo gjashtëmbëdhjetë.",
+          "tokens": [
+            "Each",
+            "lesson",
+            "lasts",
+            "sixty",
+            "minutes",
+            "not",
+            "sixteen"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes shkrimin e 'forty' dhe shqiptimin e '-teen'",
+      "wrong": "fourty / thir-ty (theks në fund)",
+      "right": "forty / THIR-ty (theks në fillim)",
+      "whySq": "Fjala 'forty' (40) shkruhet pa shkronjën 'u', ndryshe nga 'fourteen' (14). Gjithashtu, mos e zgjat zanoren në fund të '-ty'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë",
+      "promptSq": "Ku bie theksi kryesor te fjala 'sixteen' (16)?",
+      "options": [
+        "Te rrokja e parë: SIX-teen",
+        "Te rrokja e dytë: six-TEEN",
+        "Njësoj si te fjala 'sixty'",
+        "Nuk ka theks fare"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Te numrat me '-teen' (13–19), theksi kryesor dhe zanorja e gjatë /iː/ bien te rrokja e fundit: six-TEEN."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u03-l07-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes theksin dhe zgjidh numrin e saktë:",
+      "audioTextEn": "thirteen",
+      "options": [
+        "thirteen (13)",
+        "thirty (30)",
+        "three (3)",
+        "thirty-three (33)"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjala e dëgjuar është \"thirteen\" /ˌθɜːrˈtiːn/ me theks dhe zgjatje te '-teen'.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo numrin dhe dallo nëse është '-teen' apo '-ty':",
+      "audioTextEn": "forty",
+      "options": [
+        "fourteen (14)",
+        "forty (40)",
+        "four (4)",
+        "forty-four (44)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Te \"forty\" /ˈfɔːrti/ theksi bie fort te rrokja e parë dhe fundi është i shkurtër.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo çmimin e biletës dhe zgjidh shumën e saktë:",
+      "audioTextEn": "The ticket costs fifteen euros.",
+      "options": [
+        "Bileta kushton pesëdhjetë euro.",
+        "Bileta kushton katërmbëdhjetë euro.",
+        "Bileta kushton pesëmbëdhjetë euro.",
+        "Bileta kushton dyzet euro."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "\"fifteen\" (15) ka rrokjen e fundit të zgjatur dhe të theksuar: /ˌfɪfˈtiːn/.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo kohëzgjatjen e mësimit dhe zgjidh opsionin e saktë:",
+      "audioTextEn": "The class lasts sixty minutes.",
+      "options": [
+        "Mësimi zgjat gjashtëmbëdhjetë minuta.",
+        "Mësimi zgjat shtatëdhjetë minuta.",
+        "Mësimi zgjat pesëdhjetë minuta.",
+        "Mësimi zgjat gjashtëdhjetë minuta."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "\"sixty\" /ˈsɪksti/ do të thotë gjashtëdhjetë (60), me theks në rrokjen e parë.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë shkruhet saktë në anglisht për numrin 40?",
+      "options": [
+        "fourty",
+        "forty",
+        "forteen",
+        "fourthy"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Numri 40 shkruhet 'forty' (pa shkronjën 'u'), kurse 14 shkruhet 'fourteen'.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cili grup numrash ka theksin kryesor te rrokja e parë?",
+      "options": [
+        "thirteen, fourteen, fifteen",
+        "fourteen, sixteen, eighteen",
+        "thirty, forty, fifty, sixty",
+        "fifteen, seventeen, nineteen"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Dhjetëshet me '-ty' (THIR-ty, FOR-ty, FIF-ty, SIX-ty) e kanë theksin kryesor te rrokja e parë.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Kur dëgjon fjalinë 'Our bus leaves at eight thirty', në ç'orë niset autobusi?",
+      "options": [
+        "Në 08:13",
+        "Në 08:03",
+        "Në 08:40",
+        "Në 08:30"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "\"eight thirty\" është 08:30 (tetë e tridhjetë), jo 08:13 (eight thirteen).",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso numrin e saktë me fjalë (14): \"Bileta kushton katërmbëdhjetë euro.\"",
+      "sentenceWithBlank": "The ticket is ___ euros.",
+      "accepted": [
+        "fourteen"
+      ],
+      "options": [
+        "fourteen",
+        "forty",
+        "four",
+        "fifteen"
+      ],
+      "explanationSq": "Katërmbëdhjetë shkruhet 'fourteen' (me 'u' dhe '-teen').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso numrin e saktë me fjalë (50): \"Dyqani mbyllet pas pesëdhjetë minutash.\"",
+      "sentenceWithBlank": "The shop closes in ___ minutes.",
+      "accepted": [
+        "fifty"
+      ],
+      "options": [
+        "fifty",
+        "fifteen",
+        "five",
+        "sixty"
+      ],
+      "explanationSq": "Pesëdhjetë në anglisht është 'fifty' (FIF-ty).",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Autobusi ynë niset në tetë e tridhjetë.\"",
+      "tokens": [
+        "Our",
+        "bus",
+        "leaves",
+        "at",
+        "eight",
+        "thirty",
+        "thirteen",
+        "in",
+        "are"
+      ],
+      "acceptedEn": [
+        "Our bus leaves at eight thirty.",
+        "Our bus leaves at eight thirty"
+      ],
+      "explanationSq": "Fjalia e saktë është: \"Our bus leaves at eight thirty.\" Kujdes 'thirty' (30), jo 'thirteen' (13).",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Bileta kushton pesëmbëdhjetë euro, jo pesëdhjetë.\"",
+      "tokens": [
+        "fifteen",
+        "costs",
+        "not",
+        "The",
+        "euros",
+        "fifty",
+        "ticket"
+      ],
+      "acceptedEn": [
+        "The ticket costs fifteen euros, not fifty.",
+        "The ticket costs fifteen euros not fifty"
+      ],
+      "explanationSq": "Rendi i saktë: \"The ticket costs fifteen euros, not fifty.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u03-l07-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilin numër me shqiptimin/kuptimin e tij të saktë:",
+      "pairs": [
+        {
+          "id": "a1-u03-l07-ex12-p1",
+          "en": "thirteen",
+          "sq": "trembëdhjetë (13)"
+        },
+        {
+          "id": "a1-u03-l07-ex12-p2",
+          "en": "thirty",
+          "sq": "tridhjetë (30)"
+        },
+        {
+          "id": "a1-u03-l07-ex12-p3",
+          "en": "sixteen",
+          "sq": "gjashtëmbëdhjetë (16)"
+        },
+        {
+          "id": "a1-u03-l07-ex12-p4",
+          "en": "sixty",
+          "sq": "gjashtëdhjetë (60)"
+        }
+      ],
+      "explanationSq": "Dallimi i qartë midis '-teen' dhe '-ty' shmang keqkuptimet me orët dhe çmimet.",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "a1-u01-l13-dialog-2",
+  "unitId": "a1-u01-hello",
+  "order": 16,
+  "day": 6,
+  "section": 4,
+  "type": "listening",
+  "titleSq": "Dialog 2: Në recepsionin e shkollës së gjuhëve",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u01-first-class",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Në recepsionin e shkollës së gjuhëve",
+      "en": "At the Language School Reception",
+      "noteSq": "Besa regjistrohet për herë të parë në qendrën e gjuhëve 'City Language School' dhe flet me recepsionistin Daniel për kartën e studentes, klasën dhe mësuesin."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replikat kryesore të dialogut",
+      "items": [
+        {
+          "en": "Daniel: Good afternoon! Welcome to City Language School. How can I help you?",
+          "sq": "Daniel: Mirëdita! Mirë se vini në Shkollën e Gjuhëve të Qytetit. Si mund t'ju ndihmoj?"
+        },
+        {
+          "en": "Besa: Hello! I am a new student in the A1 English group.",
+          "sq": "Besa: Përshëndetje! Unë jam studente e re në grupin e anglishtes A1."
+        },
+        {
+          "en": "Daniel: Wonderful! What is your full name, please? — Besa: My name is Besa Krasniqi. I am from Peja.",
+          "sq": "Daniel: Shkëlqyeshëm! Cili është emri juaj i plotë, ju lutem? — Besa: Emri im është Besa Krasniqi. Unë jam nga Peja."
+        },
+        {
+          "en": "Daniel: No, it is on the second floor, room twelve. Your teacher is Mr. Clark. He is from Canada.",
+          "sq": "Daniel: Jo, është në katin e dytë, dhoma dymbëdhjetë. Mësuesi juaj është zoti Klark. Ai është nga Kanadaja."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l13-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Në recepsionin e shkollës së gjuhëve», nga cili qytet vjen Besa?",
+      "options": [
+        "Nga Prizreni",
+        "Nga Peja",
+        "Nga Gjakova",
+        "Nga Tirana"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Besa thotë: \"My name is Besa Krasniqi. I am from Peja.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l13-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas dialogut «Në recepsionin e shkollës së gjuhëve», ku ndodhet klasa e Besës?",
+      "options": [
+        "Në katin e parë, dhoma dhjetë",
+        "Në katin e tretë, dhoma katër",
+        "Në katin e dytë, dhoma dymbëdhjetë",
+        "Në katin përdhes, pranë recepsionit"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Danieli shpjegon: \"No, it is on the second floor, room twelve.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l13-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Nga cili vend vjen mësuesi, Mr. Clark?",
+      "options": [
+        "Nga Kanadaja",
+        "Nga Anglia",
+        "Nga Shtetet e Bashkuara",
+        "Nga Australia"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Danieli thotë: \"He is from Canada, and he is very friendly and patient.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l13-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë i jep Danieli Besës në recepsionin e City Language School?",
+      "options": [
+        "Një fjalor dhe një laps blu",
+        "Një çelës dhe një hartë qyteti",
+        "Një libër leximi dhe një çantë",
+        "Kartën e studentes dhe një fletore"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Danieli thotë: \"Here is your student card and a notebook.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l13-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo hapjen e Danielit në «Në recepsionin e shkollës së gjuhëve» dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Good afternoon! Welcome to City Language School. How can I help you?",
+      "options": [
+        "Mirëmëngjes! A jeni studente e re në grupin A1?",
+        "Mirëdita! Mirë se vini në Shkollën e Gjuhëve të Qytetit. Si mund t'ju ndihmoj?",
+        "Shkëlqyeshëm! Cili është emri juaj i plotë, ju lutem?",
+        "Ky është lajm i shkëlqyer! Kalofshi një ditë të bukur!"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'How can I help you?' është pyetja standarde e mirësjelljes në recepsion.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l13-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Besës dhe zgjidh tekstin e saktë në anglisht:",
+      "audioTextEn": "Thank you very much! Is my classroom on the first floor?",
+      "options": [
+        "Hello! I am a new student in the A1 English group.",
+        "Is Mr. Clark from England or the United States?",
+        "Thank you very much! Is my classroom on the first floor?",
+        "That is great news! Thanks again, Daniel. Have a nice day!"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Besa pyet: \"Thank you very much! Is my classroom on the first floor?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l13-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo përshkrimin e Danielit për mësuesin dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "He is from Canada, and he is very friendly and patient.",
+      "options": [
+        "He is from Canada, and he is very friendly and patient.",
+        "No, it is on the second floor, room twelve.",
+        "Here is your student card and a notebook.",
+        "Wonderful! What is your full name, please?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'friendly and patient' = miqësor dhe i durueshëm.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l13-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në pyetjen e Danielit për emrin e Besës:",
+      "sentenceWithBlank": "Wonderful! What is your ___ name, please?",
+      "accepted": [
+        "full"
+      ],
+      "options": [
+        "full",
+        "second",
+        "twelve",
+        "patient"
+      ],
+      "explanationSq": "Danieli kërkon emrin e plotë ('full name'): \"What is your full name, please?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l13-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso sendin që Danieli i jep Besës bashkë me kartën e studentes:",
+      "sentenceWithBlank": "Nice to meet you, Besa. Here is your student card and a ___.",
+      "accepted": [
+        "notebook"
+      ],
+      "options": [
+        "notebook",
+        "floor",
+        "news",
+        "group"
+      ],
+      "explanationSq": "Danieli i jep kartën e studentes dhe një fletore: \"your student card and a notebook.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l13-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto replikën e Besës nga dialogu: «Unë jam studente e re në grupin e anglishtes A1.»",
+      "tokens": [
+        "I",
+        "am",
+        "a",
+        "new",
+        "student",
+        "in",
+        "the",
+        "A1",
+        "English",
+        "group",
+        "is",
+        "an",
+        "floor"
+      ],
+      "acceptedEn": [
+        "I am a new student in the A1 English group",
+        "I am a new student in the A1 English group."
+      ],
+      "explanationSq": "Besa prezantohet: \"I am a new student in the A1 English group.\"",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u01-l13-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për pyetjen e Besës: «A është klasa ime në katin e parë?»",
+      "tokens": [
+        "classroom",
+        "on",
+        "Is",
+        "first",
+        "my",
+        "the",
+        "floor"
+      ],
+      "acceptedEn": [
+        "Is my classroom on the first floor",
+        "Is my classroom on the first floor?"
+      ],
+      "explanationSq": "Pyetja nis me 'Is' + kryefjala 'my classroom' + 'on the first floor?'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l13-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat nga «Në recepsionin e shkollës së gjuhëve» me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "student card",
+          "sq": "kartë studenti"
+        },
+        {
+          "id": "p2",
+          "en": "on the second floor",
+          "sq": "në katin e dytë"
+        },
+        {
+          "id": "p3",
+          "en": "friendly and patient",
+          "sq": "miqësor dhe i durueshëm"
+        },
+        {
+          "id": "p4",
+          "en": "That is great news!",
+          "sq": "Ky është lajm i shkëlqyer!"
+        }
+      ],
+      "explanationSq": "Këto shprehje të ndihmojnë shumë kur regjistrohesh në një kurs ose shkollë.",
+      "errorTags": []
+    }
+  ]
+}

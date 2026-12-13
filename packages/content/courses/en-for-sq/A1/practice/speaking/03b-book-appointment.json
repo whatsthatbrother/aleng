@@ -1,0 +1,68 @@
+{
+  "id": "a1-speak-u03-book-appointment",
+  "cefr": "A1",
+  "titleSq": "Caktimi i një takimi me orë dhe ditë",
+  "settingSq": "Telefonon recepsionin e klinikës dentare për të caktuar një vizitë gjatë javës.",
+  "aiPersonaName": "Claire",
+  "aiPersonaRoleSq": "Recepsioniste klinike",
+  "xp": 25,
+  "goalsSq": [
+    "Thuaj ditën e javës kur mund të vish duke përdorur 'on'",
+    "Zgjidh orën e takimit duke përdorur 'at'",
+    "Konfirmo orarin dhe falëndero me mirësjellje"
+  ],
+  "targetPhrases": [
+    "I am free on Wednesday afternoon.",
+    "At half past three is perfect for me.",
+    "Thank you very much, see you on Wednesday!"
+  ],
+  "turns": [
+    {
+      "id": "a1-speak-u03-book-appointment-t1",
+      "aiTextEn": "Good morning, Dental Care Clinic. Which day of the week is best for your appointment?",
+      "aiTranslationSq": "Mirëmëngjes, Klinika Dentare. Cila ditë e javës është më e mira për takimin tuaj?",
+      "goalSq": "Thuaj ditën e javës me parafjalën 'on'",
+      "hintEn": "I am free on Wednesday afternoon.",
+      "acceptedKeywords": [
+        "on",
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "sampleReplyEn": "Good morning! I am free on Wednesday afternoon."
+    },
+    {
+      "id": "a1-speak-u03-book-appointment-t2",
+      "aiTextEn": "We have two open slots on Wednesday: at two fifteen or at half past three. Which time do you prefer?",
+      "aiTranslationSq": "Kemi dy orare të lira të mërkurën: në dy e pesëmbëdhjetë ose në tre e gjysmë. Cilin orar preferoni?",
+      "goalSq": "Zgjidh njërën orë duke përdorur parafjalën 'at'",
+      "hintEn": "At half past three is great, please.",
+      "acceptedKeywords": [
+        "at",
+        "three",
+        "two",
+        "half",
+        "fifteen",
+        "thirty"
+      ],
+      "sampleReplyEn": "At half past three is perfect for me, please."
+    },
+    {
+      "id": "a1-speak-u03-book-appointment-t3",
+      "aiTextEn": "You are all booked for Wednesday at three thirty! Is there anything else I can help with?",
+      "aiTranslationSq": "Rezervimi u krye për të mërkurën në tre e gjysmë! A ka diçka tjetër me të cilën mund t'ju ndihmoj?",
+      "goalSq": "Falëndero dhe mbyll telefonatën me mirësjellje",
+      "hintEn": "No, thank you very much! See you on Wednesday.",
+      "acceptedKeywords": [
+        "thank",
+        "no",
+        "see",
+        "goodbye",
+        "nice"
+      ],
+      "sampleReplyEn": "No, thank you very much! See you on Wednesday."
+    }
+  ]
+}

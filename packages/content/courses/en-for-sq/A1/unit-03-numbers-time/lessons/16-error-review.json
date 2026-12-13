@@ -1,0 +1,296 @@
+{
+  "id": "a1-u03-l16-error-review",
+  "unitId": "a1-u03-numbers-time",
+  "order": 20,
+  "day": 7,
+  "section": 4,
+  "type": "review",
+  "titleSq": "Klinika e gabimeve: Kurthet tipike të shqipfolësve",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "5 kurthet kryesore të njësisë 3 për shqipfolësit",
+      "en": "1) at/on/in  •  2) There is/are vs Has  •  3) It is + ora  •  4) -TEEN vs -ty  •  5) Shkronja e madhe te ditët/muajt",
+      "noteSq": "Shumica e gabimeve vijnë nga përkthimi fjalë për fjalë nga shqipja. Ky mësim i pastron të pesta njëherë e mirë."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Gabimi tipik kundrejt formës së saktë",
+      "headers": [
+        "Gabim i shpeshtë",
+        "Forma e saktë",
+        "Pse?"
+      ],
+      "rows": [
+        [
+          "in Monday / in 8 o'clock",
+          "on Monday / at 8 o'clock",
+          "Ditët marrin 'on', orët marrin 'at'."
+        ],
+        [
+          "Has a bus at nine.",
+          "There is a bus at nine.",
+          "Për ekzistencë përdoret 'There is/are'."
+        ],
+        [
+          "Is half past six.",
+          "It is half past six.",
+          "Ora kërkon gjithmonë kryefjalën 'It'."
+        ],
+        [
+          "monday / february / fourty",
+          "Monday / February / forty",
+          "Ditët dhe muajt me shkronjë të madhe; 40 = forty."
+        ]
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Mos e ngatërro 'have' me 'there are'",
+      "wrong": "In my class have fifteen students on tuesday.",
+      "right": "There are fifteen students in my class on Tuesday.",
+      "whySq": "Për të treguar sa persona ka diku përdoret 'There are', dhe dita e javës 'Tuesday' shkruhet me shkronjë të madhe."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë",
+      "promptSq": "Cila nga fjalitë e mëposhtme ka ZERO gabime?",
+      "options": [
+        "Has a meeting in Wednesday at 10.",
+        "There is a meeting on Wednesday at 10.",
+        "There are a meeting on wednesday at 10.",
+        "Is a meeting at Wednesday on 10."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'There is' (njëjës), 'on Wednesday' (parafjala 'on' + shkronjë e madhe), 'at 10' (parafjala 'at' për orën)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u03-l16-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Gjej fjalinë e SAKTË (korrigjo gabimin e parafjalëve të kohës):",
+      "options": [
+        "Our English course starts on Tuesday at six fifteen.",
+        "Our English course starts in Tuesday at six fifteen.",
+        "Our English course starts at Tuesday on six fifteen.",
+        "Our English course starts on Tuesday in six fifteen."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Me ditën e javës përdoret 'on' (on Tuesday), ndërsa me orën e saktë përdoret 'at' (at six fifteen).",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l16-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Një nxënës shkroi: 'Has two pharmacies near the station.' Cili është korrigjimi i saktë?",
+      "options": [
+        "There is two open pharmacies near the station.",
+        "There are two pharmacies near the station.",
+        "It has two pharmacies near the station.",
+        "Have two pharmacies near the station."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Për ekzistencë në shumës ('two pharmacies') përdoret gjithmonë 'There are'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u03-l16-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali i përdor saktë parafjalët e kohës dhe numrin 40?",
+      "options": [
+        "On Friday in March, the trip takes fourty minutes.",
+        "In Friday on March, the trip takes forty minutes.",
+        "On Friday in March, the trip takes forty minutes.",
+        "At Friday in March, the trip takes fourty minutes."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Përdorim 'on Friday', 'in March' dhe 'forty' (pa 'u'). Gjithashtu 'Friday' dhe 'March' fillojnë me shkronjë të madhe.",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION",
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l16-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Korrigjo gabimin e zakonshëm te pyetja me 'have got': 'Do you have got a watch?'",
+      "options": [
+        "Are you have got a watch?",
+        "Does you have got a watch?",
+        "Has you got a watch?",
+        "Have you got a watch?"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Me 'have got' nuk përdoret 'Do'; pyetja bëhet drejtpërdrejt 'Have you got...?' (ose 'Do you have...?').",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u03-l16-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e përdor saktë 'o'clock' dhe kryefjalën 'It'?",
+      "options": [
+        "It is eleven o'clock right now.",
+        "Is eleven o'clock right now.",
+        "It is eleven thirty o'clock right now.",
+        "Are eleven o'clock right now."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Përdorim 'It is' dhe e vendosim 'o'clock' vetëm pas orës së plotë (eleven o'clock).",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u03-l16-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe dallo nëse folësi thotë 15 apo 50:",
+      "audioTextEn": "The train arrives in fifty minutes.",
+      "options": [
+        "Treni mbërrin pas pesëmbëdhjetë minutash (15).",
+        "Treni mbërrin pas pesëdhjetë minutash (50).",
+        "Treni mbërrin pas katërmbëdhjetë minutash (14).",
+        "Treni mbërrin pas dyzet minutash (40)."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Theksi bie fort në fillim te 'FIF-ty' (50), jo në fund si te 'fif-TEEN' (15).",
+      "errorTags": [
+        "ALB_SHORT_LONG_VOWEL"
+      ]
+    },
+    {
+      "id": "a1-u03-l16-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo gabimin 'in the night' — plotëso parafjalën e saktë me 'night':",
+      "sentenceWithBlank": "She reads a book ___ night.",
+      "accepted": [
+        "at"
+      ],
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "explanationSq": "Ndryshe nga 'in the morning / afternoon / evening', fjala 'night' merr 'at': 'at night'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l16-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Korrigjo gabimin 'There is' para emrit në shumës: \"Ka katër trena pasdite.\"",
+      "sentenceWithBlank": "There ___ four trains in the afternoon.",
+      "accepted": [
+        "are"
+      ],
+      "options": [
+        "are",
+        "is",
+        "has",
+        "have"
+      ],
+      "explanationSq": "Para emrit në shumës ('four trains') duhet 'There are'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u03-l16-ex09",
+      "kind": "word_bank",
+      "promptSq": "Korrigjo fjalinë e gabuar 'Has a fast bus on 8:15' duke ndërtuar versionin e saktë:",
+      "tokens": [
+        "There",
+        "is",
+        "a",
+        "fast",
+        "bus",
+        "at",
+        "8:15",
+        "Has",
+        "on",
+        "are"
+      ],
+      "acceptedEn": [
+        "There is a fast bus at 8:15.",
+        "There is a fast bus at 8:15"
+      ],
+      "explanationSq": "'There is' për ekzistencë në njëjës dhe 'at' para orës 8:15.",
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u03-l16-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit saktë fjalinë (pa lënë jashtë 'It'): \"Është nëntë e dyzet e pesë.\"",
+      "tokens": [
+        "forty-five",
+        "is",
+        "nine",
+        "It"
+      ],
+      "acceptedEn": [
+        "It is nine forty-five.",
+        "It is nine forty-five"
+      ],
+      "explanationSq": "Kur tregojmë orën, kryefjala 'It' vjen gjithmonë e para: \"It is nine forty-five.\"",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u03-l16-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pa gabime (kujdes 'on' dhe shkronjën e madhe): \"Takimi është të mërkurën në mesditë.\"",
+      "acceptedEn": [
+        "The meeting is on Wednesday at noon.",
+        "The meeting is on Wednesday at midday.",
+        "The meeting is on Wednesday at noon",
+        "The meeting is on Wednesday at midday"
+      ],
+      "hintSq": "Përdor 'on Wednesday' dhe 'at noon' ose 'at midday'.",
+      "explanationSq": "Forma e saktë: \"The meeting is on Wednesday at noon.\" (ose 'at midday').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ]
+    },
+    {
+      "id": "a1-u03-l16-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilin gabim të zakonshëm me korrigjimin e tij të saktë:",
+      "pairs": [
+        {
+          "id": "a1-u03-l16-ex12-p1",
+          "en": "in Monday",
+          "sq": "on Monday"
+        },
+        {
+          "id": "a1-u03-l16-ex12-p2",
+          "en": "Has a café here.",
+          "sq": "There is a café here."
+        },
+        {
+          "id": "a1-u03-l16-ex12-p3",
+          "en": "Is seven o'clock.",
+          "sq": "It is seven o'clock."
+        },
+        {
+          "id": "a1-u03-l16-ex12-p4",
+          "en": "fourty minutes",
+          "sq": "forty minutes"
+        }
+      ],
+      "explanationSq": "Duke njohur këto gabime tipike, flet dhe shkruan anglisht shumë më pastër.",
+      "errorTags": []
+    }
+  ]
+}

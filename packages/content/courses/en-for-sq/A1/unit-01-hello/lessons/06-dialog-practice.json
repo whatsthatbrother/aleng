@@ -1,0 +1,307 @@
+{
+  "id": "a1-u01-l06-dialog-practice",
+  "unitId": "a1-u01-hello",
+  "order": 7,
+  "day": 3,
+  "section": 2,
+  "type": "listening",
+  "titleSq": "Praktikë dialogu: Takimi me një fqinj të ri",
+  "estMinutes": 10,
+  "xp": 20,
+  "refId": "a1-dial-u01-neighbor-chat",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: Takimi me një fqinj të ri",
+      "en": "Meeting a New Neighbor",
+      "noteSq": "Liridoni takon fqinjën e tij të re, Anën, në hyrje të pallatit të shtunën në mëngjes. Dëgjo si përshëndeten dhe prezantohen natyrshëm."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Lexo dhe dëgjo replikat kryesore të bisedës",
+      "items": [
+        {
+          "en": "Liridon: Good morning! Are you the new neighbor in apartment six?",
+          "sq": "Liridon: Mirëmëngjes! A je fqinja e re në apartamentin gjashtë?",
+          "tokens": [
+            "Good",
+            "morning",
+            "Are",
+            "you",
+            "the",
+            "new",
+            "neighbor",
+            "in",
+            "apartment",
+            "six"
+          ]
+        },
+        {
+          "en": "Anna: Yes, I am! My name is Anna. I just moved in yesterday.",
+          "sq": "Anna: Po, unë jam! Emri im është Ana. Sapo u vendosa dje.",
+          "tokens": [
+            "Yes",
+            "I",
+            "am",
+            "My",
+            "name",
+            "is",
+            "Anna"
+          ]
+        },
+        {
+          "en": "Liridon: Welcome to the building, Anna! I am Liridon, from apartment five.",
+          "sq": "Liridon: Mirë se erdhe në pallat, Ana! Unë jam Liridoni, nga apartamenti pesë.",
+          "tokens": [
+            "Welcome",
+            "to",
+            "the",
+            "building",
+            "Anna",
+            "I",
+            "am",
+            "Liridon"
+          ]
+        },
+        {
+          "en": "Liridon: I am a nurse at the city hospital, and I study English in the evening.",
+          "sq": "Liridon: Jam infermier në spitalin e qytetit dhe studioj anglisht në mbrëmje.",
+          "tokens": [
+            "I",
+            "am",
+            "a",
+            "nurse",
+            "at",
+            "the",
+            "city",
+            "hospital"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë nga dialogu",
+      "promptSq": "Kur Liridoni pyet 'Are you the new neighbor in apartment six?', si konfirmon Ana?",
+      "options": [
+        "Yes, I'm.",
+        "Yes, I am!",
+        "Yes, am I!",
+        "Yes, you are!"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Përgjigjja e shkurtër pozitive me 'to be' nuk shkurtohet: 'Yes, I am!'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l06-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Takimi me një fqinj të ri», në cilin apartament jeton Ana?",
+      "options": [
+        "Në apartamentin katër",
+        "Në apartamentin pesë",
+        "Në apartamentin gjashtë",
+        "Në apartamentin shtatë"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Liridoni e pyet Anën për apartamentin gjashtë dhe ajo përgjigjet: \"Yes, I am!\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l06-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Sipas bisedës «Takimi me një fqinj të ri», kur u vendos Ana në pallat?",
+      "options": [
+        "Sapo u vendos dje",
+        "Javën e kaluar",
+        "Para dy muajsh",
+        "Sot pasdite vonë"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Ana thotë: \"I just moved in yesterday.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l06-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Takimi me një fqinj të ri», çfarë pune bën Liridoni?",
+      "options": [
+        "Është furrtar pranë qoshes",
+        "Është infermier në spital",
+        "Është mësues anglishteje",
+        "Është student me kohë të plotë"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Liridoni tregon: \"I am a nurse at the city hospital, and I study English in the evening.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l06-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Çfarë ndodhet pas qoshes pranë pallatit të Liridonit dhe Anës?",
+      "options": [
+        "Një stacion i madh treni",
+        "Një bibliotekë e qetë qyteti",
+        "Një shkollë gjuhësh e re",
+        "Një furrë buke e vogël"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Liridoni përmend: \"there is a small bakery around the corner.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l06-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e Liridonit në «Takimi me një fqinj të ri» dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "Welcome to the building, Anna! I am Liridon, from apartment five.",
+      "options": [
+        "Mirë se erdhe në pallat, Ana! Unë jam Liridoni, nga apartamenti pesë.",
+        "Mirëmëngjes, Ana! A je fqinja e re në apartamentin gjashtë?",
+        "Gëzohem që njihemi, Ana! A është e qetë kjo lagje natën?",
+        "Faleminderit shumë, Ana! Shihemi rreth e rrotull në pallat."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Liridoni i uron mirëseardhjen: \"Welcome to the building, Anna! I am Liridon, from apartment five.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l06-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Anës dhe zgjidh tekstin e saktë në anglisht:",
+      "audioTextEn": "Nice to meet you, Liridon! Is this neighborhood quiet at night?",
+      "options": [
+        "Yes, it is very peaceful, and there is a small bakery around the corner.",
+        "Nice to meet you, Liridon! Is this neighborhood quiet at night?",
+        "Oh, I love fresh bread! Are you a student or do you work nearby?",
+        "That is impressive! Please knock on my door if you ever need help."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Ana pyet për qetësinë e lagjes natën: \"Is this neighborhood quiet at night?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l06-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë mbyllëse të Liridonit dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "Thank you so much, Anna. See you around!",
+      "options": [
+        "Good morning! Are you the new neighbor in apartment six?",
+        "Yes, I am! My name is Anna. I just moved in yesterday.",
+        "I am a nurse at the city hospital in the evening.",
+        "Thank you so much, Anna. See you around!"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'See you around!' është shprehje natyrale kur ndahesh me një fqinj ose koleg që do ta shohësh sërish.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l06-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në pyetjen e Liridonit («Takimi me një fqinj të ri»):",
+      "sentenceWithBlank": "Good morning! Are you the new ___ in apartment six?",
+      "accepted": [
+        "neighbor",
+        "neighbour"
+      ],
+      "options": [
+        "neighbor",
+        "bakery",
+        "hospital",
+        "evening"
+      ],
+      "explanationSq": "Në dialog Liridoni pyet: \"Are you the new neighbor in apartment six?\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l06-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso profesionin e Liridonit në replikën e tij:",
+      "sentenceWithBlank": "I am a ___ at the city hospital, and I study English in the evening.",
+      "accepted": [
+        "nurse"
+      ],
+      "options": [
+        "nurse",
+        "bread",
+        "door",
+        "corner"
+      ],
+      "explanationSq": "Liridoni punon si infermier ('a nurse') në spitalin e qytetit.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l06-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e Liridonit nga dialogu: «Po, është shumë e qetë.»",
+      "tokens": [
+        "Yes",
+        "it",
+        "is",
+        "very",
+        "peaceful",
+        "are",
+        "she",
+        "bakery"
+      ],
+      "acceptedEn": [
+        "Yes, it is very peaceful",
+        "Yes it is very peaceful",
+        "Yes, it is very peaceful."
+      ],
+      "explanationSq": "Për lagjen ('this neighborhood') përdorim përemrin 'it': \"Yes, it is very peaceful.\"",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u01-l06-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për fjalinë e Anës: «Të lutem trokit te dera ime.»",
+      "tokens": [
+        "door",
+        "Please",
+        "on",
+        "knock",
+        "my"
+      ],
+      "acceptedEn": [
+        "Please knock on my door",
+        "Please knock on my door."
+      ],
+      "explanationSq": "Në dialog Ana thotë: \"Please knock on my door if you ever need help.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l06-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh frazat nga «Takimi me një fqinj të ri» me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "Welcome to the building!",
+          "sq": "Mirë se erdhe në pallat!"
+        },
+        {
+          "id": "p2",
+          "en": "around the corner",
+          "sq": "pas qoshes"
+        },
+        {
+          "id": "p3",
+          "en": "in the evening",
+          "sq": "në mbrëmje"
+        },
+        {
+          "id": "p4",
+          "en": "See you around!",
+          "sq": "Shihemi rreth e rrotull!"
+        }
+      ],
+      "explanationSq": "Këto katër shprehje përdoren shpesh në bisedat e përditshme me fqinjët.",
+      "errorTags": []
+    }
+  ]
+}

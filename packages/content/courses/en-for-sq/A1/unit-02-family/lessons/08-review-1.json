@@ -1,0 +1,234 @@
+{
+  "id": "a1-u02-l08-review-1",
+  "unitId": "a1-u02-family",
+  "order": 10,
+  "day": 3,
+  "section": 2,
+  "type": "review",
+  "titleSq": "Përsëritje 1: Familja, pronorët dhe prezantimet",
+  "estMinutes": 10,
+  "xp": 20,
+  "exercises": [
+    {
+      "id": "a1-u02-l08-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë e saktë për të treguar moshën e motrës:",
+      "options": [
+        "My younger sister is fourteen years old.",
+        "My younger sister has fourteen years old.",
+        "My younger sister are fourteen years old.",
+        "My younger sister have fourteen years."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Mosha në anglisht shprehet gjithmonë me 'to be' (is), kurrë me 'has/have'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l08-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso pronorin e duhur për Bledin (mashkull):",
+      "sentenceWithBlank": "Bledi is my cousin. ___ sister lives in Shkodër.",
+      "accepted": [
+        "His",
+        "his"
+      ],
+      "options": [
+        "Her",
+        "His",
+        "She",
+        "Their"
+      ],
+      "explanationSq": "Meqë Bledi është mashkull, përdorim 'His' edhe pse 'sister' është femër.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u02-l08-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Kush është 'nephew' në familje?",
+      "options": [
+        "Vëllai i babait ose i nënës",
+        "Vajza e vëllait ose e motrës",
+        "Djali i vëllait ose i motrës",
+        "Bashkëshorti i hallës ose tezes"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'nephew' është nipi (djali i vëllait/motrës), ndërsa 'niece' është mbesa.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l08-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh përkthimin e saktë në shqip:",
+      "audioTextEn": "Her husband is an architect and her son is five.",
+      "options": [
+        "Bashkëshortja e tij është arkitekte dhe vajza është pesë vjeçe.",
+        "Babai i saj është inxhinier dhe vëllai është shtatë vjeç.",
+        "Xhaxhai i tij është mjek dhe nipi është gjashtë vjeç.",
+        "Bashkëshorti i saj është arkitekt dhe djali i saj është pesë vjeç."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Her husband' = bashkëshorti i saj; 'her son is five' = djali i saj është pesë vjeç.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u02-l08-ex05",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Nëna e Sarës është shumë zemërmirë.\"",
+      "tokens": [
+        "Sara's",
+        "mother",
+        "is",
+        "very",
+        "kind",
+        "of",
+        "the",
+        "are"
+      ],
+      "acceptedEn": [
+        "Sara's mother is very kind.",
+        "Sara's mother is very kind"
+      ],
+      "explanationSq": "Pronësia me njerëz formohet me 's: \"Sara's mother is very kind.\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u02-l08-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Si i pyet një kolege të re nëse ka vëllezër apo motra?",
+      "options": [
+        "Are you having brother and sister?",
+        "Do you have any brothers or sisters?",
+        "How old are your brothers or sisters?",
+        "Where live your brothers and sisters?"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pyetja natyrale dhe standarde është: \"Do you have any brothers or sisters?\"",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ]
+    },
+    {
+      "id": "a1-u02-l08-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e duhur për të prezantuar dy anëtarë të familjes:",
+      "sentenceWithBlank": "My ___ live in Prizren, and I call them every evening.",
+      "accepted": [
+        "parents",
+        "grandparents"
+      ],
+      "options": [
+        "mother",
+        "father",
+        "parents",
+        "brother"
+      ],
+      "explanationSq": "Folja 'live' (pa -s) dhe përemri 'them' tregojnë shumës, ndaj duhet 'parents'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l08-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh fjalën që përmban tingullin /ð/ ('dh'):",
+      "audioTextEn": "father",
+      "options": [
+        "father",
+        "daughter",
+        "cousin",
+        "guest"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjala e dëgjuar është \"father\" (/ˈfɑːðər/), me tingullin e zëshëm /ð/.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u02-l08-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"A është gjyshi yt shtatëdhjetë vjeç?\"",
+      "tokens": [
+        "seventy",
+        "grandfather",
+        "old",
+        "Is",
+        "years",
+        "your"
+      ],
+      "acceptedEn": [
+        "Is your grandfather seventy years old?",
+        "Is your grandfather seventy years old"
+      ],
+      "explanationSq": "Në pyetje folja 'Is' del e para: \"Is your grandfather seventy years old?\"",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u02-l08-ex10",
+      "kind": "match_pairs",
+      "promptSq": "Lidh mbiemrat dhe rolet familjare me kuptimin e tyre në shqip:",
+      "pairs": [
+        {
+          "id": "a1-u02-l08-ex10-p1",
+          "en": "married",
+          "sq": "i martuar"
+        },
+        {
+          "id": "a1-u02-l08-ex10-p2",
+          "en": "single",
+          "sq": "beqar"
+        },
+        {
+          "id": "a1-u02-l08-ex10-p3",
+          "en": "proud",
+          "sq": "krenar"
+        },
+        {
+          "id": "a1-u02-l08-ex10-p4",
+          "en": "close",
+          "sq": "i afërt / i lidhur"
+        }
+      ],
+      "explanationSq": "Këta mbiemra të ndihmojnë të përshkruash familjen dhe marrëdhëniet.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l08-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Motra e Jonit është tridhjetë vjeçe.\"",
+      "acceptedEn": [
+        "Jon's sister is thirty years old.",
+        "Jon's sister is thirty years old",
+        "Jon's sister is 30 years old.",
+        "Jon's sister is 30 years old",
+        "Jon's sister is thirty.",
+        "Jon's sister is thirty"
+      ],
+      "hintSq": "Përdor 'Jon's sister' dhe foljen 'is'.",
+      "explanationSq": "Përkthimi i saktë: \"Jon's sister is thirty years old.\"",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u02-l08-ex12",
+      "kind": "translate_en_sq",
+      "promptEn": "Say hi to your parents!",
+      "acceptedSq": [
+        "Të fala prindërve të tu!",
+        "Te fala prinderve te tu!",
+        "Të fala prindërve të tu",
+        "Te fala prinderve te tu",
+        "Të fala prindërve",
+        "Te fala prinderve"
+      ],
+      "hintSq": "'Say hi to...' = Të fala...",
+      "explanationSq": "\"Say hi to your parents!\" = Të fala prindërve të tu!",
+      "errorTags": []
+    }
+  ]
+}

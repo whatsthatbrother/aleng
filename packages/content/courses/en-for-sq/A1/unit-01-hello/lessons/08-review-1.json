@@ -1,0 +1,272 @@
+{
+  "id": "a1-u01-l08-review-1",
+  "unitId": "a1-u01-hello",
+  "order": 10,
+  "day": 4,
+  "section": 2,
+  "type": "review",
+  "titleSq": "Përsëritje 1: Përshëndetjet, 'to be' dhe shqiptimi",
+  "estMinutes": 10,
+  "xp": 25,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Çfarë kemi mësuar në Seksionet 1 dhe 2",
+      "en": "Greetings + Subject + am / is / are (+ not) + Real Phrases + /θ/",
+      "noteSq": "Para se të kalojmë në fjalorin dhe gramatikën e re, forcojmë përshëndetjet sipas kohës së ditës, foljen 'to be' (pohore, mohore, pyetëse), frazat reale dhe tingullin /θ/."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Përmbledhje e shpejtë",
+      "headers": [
+        "Tema",
+        "Shembull i saktë",
+        "Kujdes"
+      ],
+      "rows": [
+        [
+          "Kohët e ditës",
+          "Good evening! / Good night!",
+          "Good night = vetëm kur ndahesh"
+        ],
+        [
+          "Folja 'to be'",
+          "I am a student. / Are you ready?",
+          "Kryefjala nuk hiqet kurrë"
+        ],
+        [
+          "Fraza reale",
+          "How's it going? / Have a good one!",
+          "Përdoren çdo ditë në biseda"
+        ],
+        [
+          "Tingulli /θ/",
+          "Thank you! / I think three is fine.",
+          "Gjuha mes dhëmbëve, jo 't' ose 's'"
+        ]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l08-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Po hyn në një kafene në orën 14:30. Cila përshëndetje është më e sakta?",
+      "options": [
+        "Good morning!",
+        "Good afternoon!",
+        "Good evening!",
+        "Good night!"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Good afternoon!' përdoret nga ora 12:00 deri rreth orës 17:00.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l08-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh pyetjen e saktë për të pyetur nëse kolegja jote është nga Elbasani:",
+      "options": [
+        "She is from Elbasan?",
+        "Are she from Elbasan?",
+        "Is she from Elbasan?",
+        "From Elbasan is she?"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Në pyetjet me 'to be', folja 'Is' vendoset para kryefjalës 'she'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l08-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Dëshiron t'i afrohesh një punonjësi në stacion për të pyetur ku është peroni 2. Si fillon?",
+      "options": [
+        "Excuse me, where is platform two?",
+        "Sorry, where is platform two?",
+        "You're welcome, where is platform two?",
+        "Take care, where is platform two?"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Kur tërheq vëmendjen e dikujt me edukatë për të bërë një pyetje, përdor 'Excuse me'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l08-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila nga fjalitë e mëposhtme ka mohimin e saktë të foljes 'to be'?",
+      "options": [
+        "He no is my classmate.",
+        "He not is my classmate.",
+        "He aren't my classmate.",
+        "He isn't my classmate."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Mohimi i 'he is' është 'he is not' ose 'he isn't'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l08-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo frazën dhe zgjidh situatën kur përdoret:",
+      "audioTextEn": "Thanks for the tea! Have a good one!",
+      "options": [
+        "Kur takon mësuesin për herë të parë në mëngjes",
+        "Kur kërkon falje sepse je vonuar në klasë",
+        "Kur largohesh nga një kafene ose dyqan",
+        "Kur pyet një të panjohur për adresën"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Have a good one!' është urim i ngrohtë dhe i përditshëm kur largohesh.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l08-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë me tingullin /θ/ dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "I think we have three classes on Thursday.",
+      "options": [
+        "I sink we have tree classes on Tuesday.",
+        "I think we have three classes on Thursday.",
+        "I thank we have three classes on Tuesday.",
+        "I think we have tree classes on Thursday."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Fjalia përmban tri fjalë me tingullin /θ/: 'think', 'three' dhe 'Thursday'.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l08-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përgjigjen e shkurtër pozitive:",
+      "sentenceWithBlank": "Are you ready for the English lesson? — Yes, ___.",
+      "accepted": [
+        "I am"
+      ],
+      "options": [
+        "I am",
+        "I'm",
+        "am",
+        "I is"
+      ],
+      "explanationSq": "Përgjigjja e shkurtër pozitive nuk shkurtohet kurrë: 'Yes, I am.'",
+      "errorTags": [
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l08-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin e duhur për një send në njëjës:",
+      "sentenceWithBlank": "This classroom is bright. ___ is on the second floor.",
+      "accepted": [
+        "It",
+        "it"
+      ],
+      "options": [
+        "It",
+        "She",
+        "He",
+        "They"
+      ],
+      "explanationSq": "Edhe pse 'klasa' në shqip është e gjinisë femërore, në anglisht merr përemrin 'It'.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u01-l08-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: «Ato nuk janë studente të reja.»",
+      "tokens": [
+        "They",
+        "are",
+        "not",
+        "new",
+        "students",
+        "is",
+        "a",
+        "no"
+      ],
+      "acceptedEn": [
+        "They are not new students",
+        "They are not new students."
+      ],
+      "explanationSq": "Në shumës ('new students') nuk vendoset nyja 'a', dhe mohimi vjen pas 'are': 'They are not'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l08-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: «Gëzohem që po njihemi sot.»",
+      "tokens": [
+        "meet",
+        "today",
+        "Nice",
+        "you",
+        "to"
+      ],
+      "acceptedEn": [
+        "Nice to meet you today",
+        "Nice to meet you today."
+      ],
+      "explanationSq": "Rendi fiks është: 'Nice to meet you today.'",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l08-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Mirëmbrëma! Unë jam infermier nga Vlora.",
+      "acceptedEn": [
+        "Good evening! I am a nurse from Vlora.",
+        "Good evening! I'm a nurse from Vlora.",
+        "Good evening, I am a nurse from Vlora",
+        "Good evening, I'm a nurse from Vlora"
+      ],
+      "hintSq": "Mos harro 'I am' dhe nyjën 'a' para 'nurse'.",
+      "explanationSq": "Përdor 'Good evening' për takim në mbrëmje, kryefjalën 'I' dhe nyjën 'a' para profesionit.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u01-l08-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët dhe frazat kyçe të Seksioneve 1–2 me kuptimin në shqip:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "hometown",
+          "sq": "vendlindje"
+        },
+        {
+          "id": "p2",
+          "en": "nickname",
+          "sq": "nofkë / emër përkëdhelës"
+        },
+        {
+          "id": "p3",
+          "en": "You're welcome",
+          "sq": "S'ka përse"
+        },
+        {
+          "id": "p4",
+          "en": "How's it going?",
+          "sq": "Si po shkon?"
+        }
+      ],
+      "explanationSq": "Përsëritja e rregullt e fjalorit dhe frazave i bën ato automatike në të folur.",
+      "errorTags": []
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "id": "a1-u01-l11-grammar-b",
+  "unitId": "a1-u01-hello",
+  "order": 14,
+  "day": 5,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Gramatika B: Përemrat vetorë dhe nyjat bazë (a / an / the)",
+  "estMinutes": 10,
+  "xp": 20,
+  "grammarTopic": {
+    "id": "gr-a1-u01-pronouns-articles",
+    "slug": "subject-pronouns-and-basic-articles",
+    "cefr": "A1",
+    "titleSq": "Përemrat vetorë (I, you, he, she, it, we, they) dhe nyjat bazë (a / an / the)",
+    "explanationSq": "Në anglisht çdo fjali dëftore kërkon një kryefjalë të shprehur (I, you, he, she, it, we, they). Përpara emrave të numërueshëm në njëjës përdorim nyjën e pashquar 'a' (para tingullit bashkëtingëllor: a notebook, a pencil) ose 'an' (para tingullit zanor: an engineer, an apple). Nyja e shquar 'the' përdoret kur folësi dhe dëgjuesi e dinë saktësisht për cilin send ose person po flasin (the teacher, the whiteboard).",
+    "albanianContrastSq": "Shqipja i lë shpesh përemrat jashtë ('Jam në klasë', 'Është mësues') dhe e shquan emrin me prapashtesë ('fletorja', 'tabela'). Anglishtja e kërkon kryefjalën gjithmonë para foljes dhe nyjën 'a / an / the' PARA emrit.",
+    "commonErrors": [
+      {
+        "wrong": "Is a good notebook.",
+        "right": "It is a good notebook.",
+        "noteSq": "Mos e hiq përemrin 'It' në fillim të fjalisë.",
+        "errorTag": "ALB_SUBJECT_DROP"
+      },
+      {
+        "wrong": "She is architect.",
+        "right": "She is an architect.",
+        "noteSq": "Para profesioneve dhe emrave në njëjës duhet 'a' ose 'an' (këtu 'an' sepse 'architect' nis me zanore).",
+        "errorTag": "ALB_ARTICLE_OMISSION"
+      },
+      {
+        "wrong": "I have a orange notebook.",
+        "right": "I have an orange notebook.",
+        "noteSq": "Përdor 'an' para tingullit zanor ('orange'), jo 'a'.",
+        "errorTag": "ALB_ARTICLE_MISUSE"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli i dyfishtë: Përemër + Nyjë para emrit",
+      "en": "Pronoun (I/you/he/she/it/we/they) + Verb + a / an / the + Noun",
+      "noteSq": "'a' përdoret para tingullit bashkëtingëllor (a pencil), 'an' para tingullit zanor (an artist), dhe 'the' për diçka të njohur e konkrete (the whiteboard in our room)."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Përemrat vetorë dhe nyjat bazë",
+      "headers": [
+        "Elementi",
+        "Përdorimi",
+        "Shembull i saktë"
+      ],
+      "rows": [
+        [
+          "I / you / we / they",
+          "Për njerëz (dhe 'they' edhe për sende në shumës)",
+          "We are students. They are new pencils."
+        ],
+        [
+          "he / she / it",
+          "he = mashkull, she = femër, it = send / kafshë / mot",
+          "He is a visitor. It is a whiteboard."
+        ],
+        [
+          "a + bashkëtingëllore",
+          "Një send/person i papërcaktuar në njëjës",
+          "a notebook, a roommate, a university"
+        ],
+        [
+          "an + zanore (tingull)",
+          "Para tingullit zanor (a, e, i, o, u / h e heshtur)",
+          "an engineer, an office, an hour"
+        ],
+        [
+          "the (i/e shquar)",
+          "Kur dihet saktësisht cili send ose person",
+          "the teacher, the front door, the A1 class"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst real",
+      "items": [
+        {
+          "en": "I have a blue notebook and an orange pencil.",
+          "sq": "Unë kam një fletore blu dhe një laps portokalli.",
+          "tokens": [
+            "I",
+            "have",
+            "a",
+            "blue",
+            "notebook",
+            "and",
+            "an",
+            "orange",
+            "pencil"
+          ]
+        },
+        {
+          "en": "He is an English teacher at the language center.",
+          "sq": "Ai është mësues anglishteje në qendrën e gjuhëve.",
+          "tokens": [
+            "He",
+            "is",
+            "an",
+            "English",
+            "teacher",
+            "at",
+            "the",
+            "language",
+            "center"
+          ]
+        },
+        {
+          "en": "She is my roommate, and she is a designer.",
+          "sq": "Ajo është shoqja ime e dhomës dhe është dizajnere.",
+          "tokens": [
+            "She",
+            "is",
+            "my",
+            "roommate",
+            "and",
+            "she",
+            "is",
+            "a",
+            "designer"
+          ]
+        },
+        {
+          "en": "The whiteboard is clean. It is ready for the lesson.",
+          "sq": "Tabela e bardhë është e pastër. Është gati për mësimin.",
+          "tokens": [
+            "The",
+            "whiteboard",
+            "is",
+            "clean",
+            "It",
+            "is",
+            "ready",
+            "for",
+            "the",
+            "lesson"
+          ]
+        },
+        {
+          "en": "They are visitors from Tirana.",
+          "sq": "Ata janë vizitorë nga Tirana.",
+          "tokens": [
+            "They",
+            "are",
+            "visitors",
+            "from",
+            "Tirana"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Dy kurthe klasike për shqipfolësit",
+      "wrong": "Am student. / I need a umbrella and pencil.",
+      "right": "I am a student. / I need an umbrella and a pencil.",
+      "whySq": "1) Mos e hiq kurrë kryefjalën ('I am', jo 'Am'). 2) Mos e harro 'a/an' para emrave në njëjës, dhe përdor 'an' para tingullit zanor ('an umbrella')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Zgjidh nyjën e saktë: 'Lira is ___ architect from Durrës.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "(asnjë nyjë)"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'architect' nis me tingull zanor (/ɑː/), prandaj para profesionit në njëjës vendosim 'an'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Po flet për dy lapsa mbi tavolinë ('two pencils'). Cilin përemër përdor?",
+      "options": [
+        "It",
+        "He",
+        "They",
+        "We"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Për sendet në shumës ('two pencils') anglishtja përdor 'They', jo 'It'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l11-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë me nyjën e saktë para profesionit:",
+      "options": [
+        "Arben is a artist.",
+        "Arben is artist.",
+        "Arben is an artist.",
+        "Arben is the artist."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'artist' nis me tingull zanor, prandaj merr nyjën 'an': 'Arben is an artist.'",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l11-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë nyjën e shquar 'the' për një send konkret në klasë?",
+      "options": [
+        "Please look at the whiteboard.",
+        "Please look at a whiteboard.",
+        "Please look at an whiteboard.",
+        "Please look at whiteboard."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Në klasë ka një tabelë konkrete që e shohin të gjithë, prandaj përdorim 'the whiteboard'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u01-l11-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Kemi dy fletore të reja mbi bankë. Cili përemër i zëvendëson ato?",
+      "promptEn": "The notebooks are new. ___ are blue.",
+      "options": [
+        "It",
+        "They",
+        "We",
+        "She"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Për sendet në shumës ('notebooks') përdorim gjithmonë 'They', kurrë 'It'.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u01-l11-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë merr nyjën 'an' në njëjës?",
+      "options": [
+        "roommate",
+        "pencil",
+        "visitor",
+        "office"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'office' nis me tingull zanor, prandaj thuhet 'an office'. Të tjerat nisin me bashkëtingëllore ('a roommate', 'a pencil', 'a visitor').",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l11-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'a', 'an' ose 'the':",
+      "sentenceWithBlank": "My sister is ___ English teacher.",
+      "accepted": [
+        "an"
+      ],
+      "options": [
+        "an",
+        "a",
+        "the",
+        "is"
+      ],
+      "explanationSq": "Fjala pas nyjës është 'English' (nis me zanore), prandaj vendosim 'an': 'an English teacher'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l11-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin vetor që mungon në fillim të fjalisë:",
+      "sentenceWithBlank": "Here is my new pencil. ___ is very sharp.",
+      "accepted": [
+        "It",
+        "it"
+      ],
+      "options": [
+        "It",
+        "He",
+        "She",
+        "They"
+      ],
+      "explanationSq": "Për një send në njëjës ('pencil') përdorim 'It'.",
+      "errorTags": [
+        "ALB_GENDER_PRONOUN"
+      ]
+    },
+    {
+      "id": "a1-u01-l11-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "She is a visitor from Prishtina.",
+      "options": [
+        "Ai është vizitor nga Prishtina.",
+        "Ajo është vizitore nga Prishtina.",
+        "Ne jemi vizitorë nga Prishtina.",
+        "Ata janë vizitorë nga Prishtina."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'She' = ajo; 'a visitor' = një vizitore.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l11-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh fjalinë që ka nyjën e saktë:",
+      "audioTextEn": "I need an orange notebook for class.",
+      "options": [
+        "I need a orange notebook for class.",
+        "I need orange notebook for class.",
+        "I need an orange notebook for class.",
+        "Need an orange notebook for class."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Para mbiemrit 'orange' (tingull zanor) përdorim 'an': 'an orange notebook'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l11-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: «Ai është inxhinier nga Peja.»",
+      "tokens": [
+        "He",
+        "is",
+        "an",
+        "engineer",
+        "from",
+        "Peja",
+        "a",
+        "are",
+        "she"
+      ],
+      "acceptedEn": [
+        "He is an engineer from Peja",
+        "He is an engineer from Peja."
+      ],
+      "explanationSq": "Kryefjala 'He' + folja 'is' + nyja 'an' para 'engineer'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u01-l11-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: «Mësuesja është në klasë.»",
+      "tokens": [
+        "in",
+        "teacher",
+        "classroom",
+        "The",
+        "is",
+        "the"
+      ],
+      "acceptedEn": [
+        "The teacher is in the classroom",
+        "The teacher is in the classroom."
+      ],
+      "explanationSq": "Nyja 'the' vendoset para 'teacher' dhe para 'classroom' kur flasim për klasën tonë konkrete.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l11-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Është një fletore e re.",
+      "acceptedEn": [
+        "It is a new notebook",
+        "It is a new notebook.",
+        "It's a new notebook",
+        "It's a new notebook."
+      ],
+      "hintSq": "Mos harro kryefjalën 'It' dhe nyjën 'a'.",
+      "explanationSq": "Në anglisht nuk mund të themi 'Is a new notebook'; duhet kryefjala 'It'.",
+      "errorTags": [
+        "ALB_SUBJECT_DROP",
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u01-l11-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh secilin emër me nyjën e duhur (a / an / the):",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "a",
+          "sq": "pencil / roommate"
+        },
+        {
+          "id": "p2",
+          "en": "an",
+          "sq": "engineer / office"
+        },
+        {
+          "id": "p3",
+          "en": "the",
+          "sq": "front door (konkrete)"
+        },
+        {
+          "id": "p4",
+          "en": "they",
+          "sq": "notebooks / students (shumës)"
+        }
+      ],
+      "explanationSq": "Zgjedhja mes 'a', 'an' dhe 'the' varet nga tingulli fillestar dhe nëse emri është i njohur/konkret.",
+      "errorTags": []
+    }
+  ]
+}

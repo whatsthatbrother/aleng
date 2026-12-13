@@ -1,0 +1,294 @@
+{
+  "id": "a1-u01-l12-grammar-b-practice",
+  "unitId": "a1-u01-hello",
+  "order": 15,
+  "day": 5,
+  "section": 3,
+  "type": "grammar",
+  "titleSq": "Praktikë e Gramatikës B: Përemrat dhe nyjat në fjali",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Kur përdorim 'a / an', kur 'the', dhe kur asnjë nyjë?",
+      "en": "First mention: a / an  •  Specific / known: the  •  Plural in general: Ø",
+      "noteSq": "Kur përmendim një send për herë të parë themi 'a notebook' ose 'an apple'. Herën e dytë, kur dihet për cilin bëhet fjalë, themi 'the notebook'. Në shumës të përgjithshëm ('We are students') nuk vendoset 'a/an'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Dallimi mes 'a/an' dhe 'the' në dy fjali radhazi",
+      "items": [
+        {
+          "en": "I have a new pencil. The pencil is on the desk.",
+          "sq": "Unë kam një laps të ri. Lapsi është mbi tavolinë.",
+          "tokens": [
+            "I",
+            "have",
+            "a",
+            "new",
+            "pencil",
+            "The",
+            "pencil",
+            "is",
+            "on",
+            "the",
+            "desk"
+          ]
+        },
+        {
+          "en": "There is an old café nearby. The café is very quiet.",
+          "sq": "Ka një kafene të vjetër këtu pranë. Kafeneja është shumë e qetë.",
+          "tokens": [
+            "There",
+            "is",
+            "an",
+            "old",
+            "café",
+            "nearby",
+            "The",
+            "café",
+            "is",
+            "very",
+            "quiet"
+          ]
+        },
+        {
+          "en": "Ardit and Besa are classmates. They are friendly students.",
+          "sq": "Arditi dhe Besa janë shokë klase. Ata janë studentë miqësorë.",
+          "tokens": [
+            "Ardit",
+            "and",
+            "Besa",
+            "are",
+            "classmates",
+            "They",
+            "are",
+            "friendly",
+            "students"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes në shumës!",
+      "wrong": "We are a students from Albania.",
+      "right": "We are students from Albania.",
+      "whySq": "Nyja 'a / an' përdoret VETËM në njëjës (= një). Para emrave në shumës ('students', 'friends', 'notebooks') nuk vendoset kurrë 'a / an'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l12-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh çiftin e saktë të nyjave në dy fjalitë e mëposhtme:",
+      "promptEn": "I see ___ visitor at the door. ___ visitor is from Canada.",
+      "options": [
+        "the / A",
+        "a / The",
+        "an / The",
+        "a / An"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Herën e parë përdorim 'a visitor' (i panjohur), ndërsa herën e dytë 'The visitor' (tani e dimë për kë flasim).",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l12-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali në shumës është e saktë gramatikisht?",
+      "options": [
+        "They are a polite colleagues.",
+        "They are an polite colleagues.",
+        "Are polite colleagues.",
+        "They are polite colleagues."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Në shumës ('polite colleagues') nuk përdoret 'a/an', dhe kryefjala 'They' është e detyrueshme.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE",
+        "ALB_SUBJECT_DROP"
+      ]
+    },
+    {
+      "id": "a1-u01-l12-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Me cilin përemër e zëvendëson grupin 'My roommate and I'?",
+      "promptEn": "My roommate and I live in Tirana. ___ study English together.",
+      "options": [
+        "We",
+        "They",
+        "You",
+        "It"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'My roommate and I' (= shoku im i dhomës dhe unë) zëvendësohet me 'We' (ne).",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l12-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë ku nyja 'an' është përdorur saktë sipas tingullit fillestar:",
+      "options": [
+        "This is an new whiteboard.",
+        "This is an friendly greeting.",
+        "This is an easy question.",
+        "This is an big city."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'easy' nis me tingull zanor (/iː/), prandaj merr 'an': 'an easy question'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l12-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso nyjën e duhur kur dihet saktësisht për cilën adresë bëhet fjalë:",
+      "sentenceWithBlank": "Please write your name on ___ whiteboard.",
+      "accepted": [
+        "the"
+      ],
+      "options": [
+        "the",
+        "an",
+        "a",
+        "it"
+      ],
+      "explanationSq": "Në klasë flasim për tabelën konkrete të dhomës: 'on the whiteboard'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ]
+    },
+    {
+      "id": "a1-u01-l12-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso përemrin e saktë për 'Dren and Sara':",
+      "sentenceWithBlank": "Dren and Sara are in room four. ___ are very cheerful.",
+      "accepted": [
+        "They",
+        "they"
+      ],
+      "options": [
+        "They",
+        "We",
+        "He",
+        "She"
+      ],
+      "explanationSq": "Dy persona (Dren and Sara) zëvendësohen me përemrin 'They'.",
+      "errorTags": []
+    },
+    {
+      "id": "a1-u01-l12-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me 'a' ose 'an' para mbiemrit me zanore:",
+      "sentenceWithBlank": "Durrës is ___ old city on the coast.",
+      "accepted": [
+        "an"
+      ],
+      "options": [
+        "an",
+        "a",
+        "the",
+        "are"
+      ],
+      "explanationSq": "'old' nis me tingull zanor, prandaj vendosim 'an old city'.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l12-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh tekstin e saktë:",
+      "audioTextEn": "He is a designer, and she is an architect.",
+      "options": [
+        "He is an designer, and she is a architect.",
+        "He is designer, and she is architect.",
+        "He is a designer, and she is an architect.",
+        "Is a designer, and is an architect."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'a designer' (bashkëtingëllore) dhe 'an architect' (zanore) janë kombinimi i saktë.",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l12-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: «Ne kemi një pyetje të lehtë.»",
+      "tokens": [
+        "We",
+        "have",
+        "an",
+        "easy",
+        "question",
+        "a",
+        "is",
+        "they"
+      ],
+      "acceptedEn": [
+        "We have an easy question",
+        "We have an easy question."
+      ],
+      "explanationSq": "Para 'easy' (zanore) vendosim 'an': 'We have an easy question.'",
+      "errorTags": [
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l12-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: «Lapsi është mbi tavolinë.»",
+      "tokens": [
+        "desk",
+        "is",
+        "the",
+        "pencil",
+        "on",
+        "The"
+      ],
+      "acceptedEn": [
+        "The pencil is on the desk",
+        "The pencil is on the desk."
+      ],
+      "explanationSq": "Kur flasim për lapsin dhe tavolinën konkrete përdorim 'The pencil is on the desk.'",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l12-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Ai është mësues anglishteje.",
+      "acceptedEn": [
+        "He is an English teacher",
+        "He is an English teacher.",
+        "He's an English teacher",
+        "He's an English teacher."
+      ],
+      "hintSq": "Kujdes nyjën para 'English': 'an English teacher'.",
+      "explanationSq": "Para 'English' vendoset 'an', sepse 'English' nis me tingull zanor.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION",
+        "ALB_ARTICLE_MISUSE"
+      ]
+    },
+    {
+      "id": "a1-u01-l12-ex12",
+      "kind": "translate_en_sq",
+      "promptEn": "The classroom is quiet, and it is clean.",
+      "acceptedSq": [
+        "Klasa është e qetë dhe është e pastër",
+        "Klasa eshte e qete dhe eshte e paster",
+        "Klasa është e qetë, dhe është e pastër"
+      ],
+      "explanationSq": "'The classroom' = klasa (konkrete); 'it' i referohet klasës.",
+      "errorTags": []
+    }
+  ]
+}

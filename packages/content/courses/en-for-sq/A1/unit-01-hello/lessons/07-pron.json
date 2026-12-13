@@ -1,0 +1,363 @@
+{
+  "id": "a1-u01-l07-pron",
+  "unitId": "a1-u01-hello",
+  "order": 8,
+  "day": 3,
+  "section": 2,
+  "type": "pron",
+  "titleSq": "Shqiptimi: Tingulli 'th' i pazëshëm (/θ/)",
+  "estMinutes": 10,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si prodhohet tingulli /θ/ (think, thank, three)",
+      "en": "th = /θ/ (gjuha lehtë mes dhëmbëve + ajër pa zë)",
+      "noteSq": "Tingulli /θ/ nuk ekziston në shqip. Mos e zëvendëso me 't' ('tank') dhe as me 's' ('sink'): vendos majën e gjuhës lehtë mes dhëmbëve dhe nxirr ajër butësisht."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Çifte minimale: /θ/ kundrejt /t/ dhe /s/",
+      "headers": [
+        "Me /θ/ (th)",
+        "IPA",
+        "Kuptimi",
+        "Krahaso me /t/ ose /s/"
+      ],
+      "rows": [
+        [
+          "think",
+          "/θɪŋk/",
+          "mendoj",
+          "sink (/sɪŋk/ = lavaman)"
+        ],
+        [
+          "thank",
+          "/θæŋk/",
+          "falënderoj",
+          "tank (/tæŋk/ = depozitë)"
+        ],
+        [
+          "three",
+          "/θriː/",
+          "tre",
+          "tree (/triː/ = pemë)"
+        ],
+        [
+          "Thursday",
+          "/ˈθɜːrzdeɪ/",
+          "e enjte",
+          "Tuesday (/ˈtuːzdeɪ/ = e martë)"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Dëgjo dhe përsërit fjali me tingullin /θ/",
+      "items": [
+        {
+          "en": "Thank you for the three notebooks.",
+          "sq": "Faleminderit për tre fletoret.",
+          "tokens": [
+            "Thank",
+            "you",
+            "for",
+            "the",
+            "three",
+            "notebooks"
+          ]
+        },
+        {
+          "en": "I think Thursday is a great day.",
+          "sq": "Mendoj se e enjtja është një ditë e shkëlqyer.",
+          "tokens": [
+            "I",
+            "think",
+            "Thursday",
+            "is",
+            "a",
+            "great",
+            "day"
+          ]
+        },
+        {
+          "en": "Thanks for your help, my friend!",
+          "sq": "Faleminderit për ndihmën tënde, shoku im!",
+          "tokens": [
+            "Thanks",
+            "for",
+            "your",
+            "help",
+            "my",
+            "friend"
+          ]
+        },
+        {
+          "en": "We have three English classes on Thursday.",
+          "sq": "Kemi tre orë anglishteje të enjten.",
+          "tokens": [
+            "We",
+            "have",
+            "three",
+            "English",
+            "classes",
+            "on",
+            "Thursday"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabim i shpeshtë te shqipfolësit",
+      "wrong": "I sink tree books are on the table. (shqiptim me 's' dhe 't')",
+      "right": "I think three books are on the table. (/θɪŋk/ dhe /θriː/)",
+      "whySq": "Nëse thua 'sink' në vend të 'think', ose 'tree' në vend të 'three', ndryshon krejtësisht kuptimin e fjalës në anglisht!"
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë i shqiptimit",
+      "promptSq": "Cila fjalë ka tingullin e pazëshëm /θ/ në fillim?",
+      "options": [
+        "tree",
+        "sink",
+        "thank",
+        "tank"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'thank' (/θæŋk/) nis me tingullin /θ/, ndryshe nga 'tank' (/t/) ose 'sink' (/s/)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "a1-u01-l07-ex01",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo me kujdes fjalën dhe zgjidh atë që dëgjon (/θ/ kundrejt /s/):",
+      "audioTextEn": "think",
+      "options": [
+        "think",
+        "sink",
+        "tank",
+        "tree"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Fjala e dëgjuar është 'think' (/θɪŋk/ = mendoj), me gjuhën lehtë mes dhëmbëve.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe dallo fjalën e saktë (/θ/ kundrejt /t/):",
+      "audioTextEn": "three",
+      "options": [
+        "tree",
+        "free",
+        "three",
+        "tea"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'three' (/θriː/ = tre) nis me /θ/, ndërsa 'tree' (/triː/ = pemë) nis me /t/.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo dhe zgjidh fjalën që fillon me tingullin /θ/:",
+      "audioTextEn": "thank",
+      "options": [
+        "tank",
+        "thank",
+        "sank",
+        "bank"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'thank' (/θæŋk/ = falënderoj) nis me tingullin /θ/, jo me /t/ si 'tank'.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo ditën e javës dhe zgjidh shkrimin e saktë:",
+      "audioTextEn": "Thursday",
+      "options": [
+        "Tuesday",
+        "Today",
+        "Sunday",
+        "Thursday"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Thursday' (/ˈθɜːrzdeɪ/ = e enjte) nis me 'th' (/θ/), ndryshe nga 'Tuesday' (e martë).",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Si pozicionohet gjuha kur shqipton tingullin /θ/ te fjala 'thank you'?",
+      "options": [
+        "Gjuha shtypet fort te qiellza si te 't'",
+        "Maja e gjuhës vendoset lehtë mes dhëmbëve",
+        "Gjuha tërhiqet pas në fund të gojës",
+        "Buzët mbyllen plotësisht si te 'p'"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Për tingullin /θ/, maja e gjuhës del pak mes dhëmbëve dhe ajri rrjedh butësisht pa dridhur zërin.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë do të thotë 'pemë' dhe NUK ka tingullin /θ/?",
+      "options": [
+        "three",
+        "think",
+        "tree",
+        "thank"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'tree' (/triː/) do të thotë 'pemë' dhe nis me /t/, ndërsa 'three' (/θriː/) do të thotë 'tre'.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex07",
+      "kind": "multiple_choice",
+      "promptSq": "Në cilin çift të dyja fjalët kanë tingullin /θ/ në fillim?",
+      "options": [
+        "think – Thursday",
+        "thank – tank",
+        "three – tree",
+        "sink – Thursday"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "Si 'think' ashtu edhe 'Thursday' nisin me tingullin e pazëshëm /θ/.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën me 'th' (/θ/) që do të thotë 'mendoj':",
+      "sentenceWithBlank": "I ___ Thursday is fine for our class.",
+      "accepted": [
+        "think"
+      ],
+      "options": [
+        "think",
+        "sink",
+        "tank",
+        "tree"
+      ],
+      "explanationSq": "'I think Thursday is fine.' = Mendoj se e enjtja është në rregull.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso numrin me tingullin /θ/ në fjalinë e mëposhtme:",
+      "sentenceWithBlank": "Thank you for the ___ books.",
+      "accepted": [
+        "three"
+      ],
+      "options": [
+        "three",
+        "tree",
+        "sink",
+        "tank"
+      ],
+      "explanationSq": "Numri 'tre' shkruhet dhe shqiptohet 'three' (/θriː/), jo 'tree'.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë për ushtrim shqiptimi: «Mendoj se e enjtja është në rregull.»",
+      "tokens": [
+        "I",
+        "think",
+        "Thursday",
+        "is",
+        "fine",
+        "sink",
+        "Tuesday",
+        "are"
+      ],
+      "acceptedEn": [
+        "I think Thursday is fine",
+        "I think Thursday is fine."
+      ],
+      "explanationSq": "Kjo fjali kombinon dy fjalë kryesore me tingullin /θ/: 'think' dhe 'Thursday'.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: «Faleminderit për tre librat.»",
+      "tokens": [
+        "three",
+        "Thank",
+        "books",
+        "for",
+        "you",
+        "the"
+      ],
+      "acceptedEn": [
+        "Thank you for the three books",
+        "Thank you for the three books."
+      ],
+      "explanationSq": "Përsërite me zë të lartë: \"Thank you for the three books.\"",
+      "errorTags": [
+        "ALB_TH_SPELLING",
+        "ALB_WORD_ORDER"
+      ]
+    },
+    {
+      "id": "a1-u01-l07-ex12",
+      "kind": "match_pairs",
+      "promptSq": "Lidh fjalët e çifteve minimale me kuptimin e tyre të saktë:",
+      "pairs": [
+        {
+          "id": "p1",
+          "en": "think (/θɪŋk/)",
+          "sq": "mendoj"
+        },
+        {
+          "id": "p2",
+          "en": "sink (/sɪŋk/)",
+          "sq": "lavaman / fundosem"
+        },
+        {
+          "id": "p3",
+          "en": "three (/θriː/)",
+          "sq": "tre"
+        },
+        {
+          "id": "p4",
+          "en": "tree (/triː/)",
+          "sq": "pemë"
+        }
+      ],
+      "explanationSq": "Dallimi i saktë mes /θ/, /s/ dhe /t/ e bën shqiptimin tënd menjëherë më të qartë.",
+      "errorTags": [
+        "ALB_TH_SPELLING"
+      ]
+    }
+  ]
+}
