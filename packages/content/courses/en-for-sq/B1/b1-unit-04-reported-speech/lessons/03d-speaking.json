@@ -1,0 +1,240 @@
+{
+  "id": "b1-u04-reported-speech-l03d-speaking",
+  "unitId": "b1-u04-reported-speech",
+  "order": 8,
+  "type": "speaking",
+  "titleSq": "Të folur: Përcjellja e shënimeve nga takimi",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-speak-05-passing-on-manager-notes",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Përgatitje për skenarin: Përcjellja e shënimeve te Danieli",
+      "en": "She told us that...  •  He asked whether...  •  They warned us not to...  •  She advised us to...  •  She said she would email the minutes",
+      "noteSq": "Kolegu yt Danieli humbi telefonatën e mëngjesit me klientin sepse fluturimi i tij u vonua. Përdor frazat raportuese me zhvendosje kohe dhe rend pohues për ta vënë plotësisht në dijeni."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Model i bisedës me Danielin (Koleg ekipi)",
+      "items": [
+        {
+          "en": "Daniel: \"What did Sarah tell everyone about the project timeline?\"  →  Ti: \"She told us that the client had approved the new design, and she said we would launch the update on Friday.\"",
+          "sq": "Çfarë u tha Sarah të gjithëve për afatin e projektit? (Objektivi: 'She told us that...' + backshift)"
+        },
+        {
+          "en": "Daniel: \"Did the client's technical lead ask anything specific about the mobile dashboard?\"  →  Ti: \"Yes, he asked whether our team could finish testing the mobile dashboard before Thursday afternoon.\"",
+          "sq": "A pyeti drejtuesi teknik i klientit diçka për panelin mobil? (Objektivi: 'He asked whether...' pa 'did')"
+        },
+        {
+          "en": "Daniel: \"Were there any risks or warnings they mentioned during the call?\"  →  Ti: \"Definitely. They warned us not to skip the final security check and reminded us to keep the pricing numbers strictly confidential.\"",
+          "sq": "A përmendën ndonjë paralajmërim? (Objektivi: 'They warned us not to...')"
+        },
+        {
+          "en": "Daniel: \"Did Sarah give any advice on how we should split the tasks today?\"  →  Ti: \"She advised us to focus on the login bugs first and proposed holding a ten-minute recap call at four o'clock.\"",
+          "sq": "A dha Sarah këshillë për ndarjen e detyrave? (Objektivi: 'She advised us to...' + 'proposed + -ing')"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në skenarin «Përcjellja e shënimeve nga takimi me klientin», Danieli pyet: \"What did Sarah tell everyone about the project timeline?\". Cila përgjigje e përdor saktë ligjëratën e zhdrejtë?",
+      "options": [
+        "She said us that the client approves the new design and launch on Friday.",
+        "She told that the client has approved the new design for next Friday morning.",
+        "She told us that the client had approved the design and we would launch Friday.",
+        "She told to us that the client will approve the design by Friday evening."
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "'She told us that...' (me person pa 'to') + backshift 'had approved' dhe 'would launch'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën lidhëse (if/whether) në përgjigjen për Danielin lidhur me pyetjen e drejtuesit teknik:",
+      "sentenceWithBlank": "Yes, he asked ___ our team could finish testing the mobile dashboard before Thursday afternoon.",
+      "accepted": [
+        "whether",
+        "if"
+      ],
+      "errorTags": [],
+      "explanationSq": "Pyetjet Po/Jo të zhdrejta lidhen me 'whether' ose 'if' dhe ndiqen nga rend pohues ('our team could finish')."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Danielit nga «Përcjellja e shënimeve nga takimi me klientin» dhe zgjidh përgjigjen më të përshtatshme:",
+      "audioTextEn": "Were there any risks or warnings they mentioned during the call?",
+      "options": [
+        "My flight into Frankfurt was delayed by two hours this morning.",
+        "They warned us not to skip the final security check and to keep the pricing confidential.",
+        "Yes, Sarah emailed the holiday calendar for December yesterday afternoon.",
+        "To cut a long story short, we decided to cancel the mobile dashboard completely."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Për pyetjen rreth paralajmërimeve, përgjigjja model është: \"They warned us not to skip the final security check...\"."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex04",
+      "kind": "multiple_choice",
+      "promptSq": "Danieli pyet: \"Did Sarah give any advice on how we should split the tasks today?\". Cila replikë është plotësisht e saktë?",
+      "options": [
+        "She advised us to focus on the login bugs first.",
+        "She advised to us focus on the login bugs first today.",
+        "She proposed to holding a ten-minute recap call at four o'clock.",
+        "She urged us that we focusing on the login bugs right away."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Advise + person + to + verb' ('She advised us to focus...'). 'Propose' merr direkt '-ing' ('proposed holding', pa 'to')."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën e saktë të foljes pas 'proposed' në përgjigjen për Danielin ('proposed ___ a ten-minute recap call'):",
+      "sentenceWithBlank": "She advised us to focus on the login bugs first and proposed ___ a ten-minute recap call at four.",
+      "accepted": [
+        "holding",
+        "having"
+      ],
+      "errorTags": [],
+      "explanationSq": "Pas foljes 'propose' vjen forma me '-ing': 'proposed holding a ten-minute recap call'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në replikën mbyllëse për Danielin ('procesverbalin zyrtar'):",
+      "sentenceWithBlank": "She said she would email the official ___ by noon and asked me to notify you.",
+      "accepted": [
+        "minutes"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në skenar, replika mbyllëse është: \"She said she would email the official minutes by noon...\"."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex07",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj fjalët e drejtuesit teknik për Danielin: Technical lead: 'Can your team finish testing the mobile dashboard before Thursday?'",
+      "acceptedEn": [
+        "He asked whether our team could finish testing the mobile dashboard before Thursday.",
+        "He asked if our team could finish testing the mobile dashboard before Thursday.",
+        "He asked whether we could finish testing the mobile dashboard before Thursday.",
+        "He asked if we could finish testing the mobile dashboard before Thursday."
+      ],
+      "hintSq": "Përdor 'He asked whether our team could...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Can your team...?' bëhet 'whether/if our team could...' me kryefjalën para 'could'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj paralajmërimin e klientit për Danielin: Client: 'Don't skip the final security check!'",
+      "acceptedEn": [
+        "They warned us not to skip the final security check.",
+        "The client warned us not to skip the final security check.",
+        "They told us not to skip the final security check.",
+        "The client told us not to skip the final security check."
+      ],
+      "hintSq": "Përdor 'They warned us not to...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Paralajmërimi mohues raportohet me 'warned us not to skip the final security check'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto frazën për Danielin: \"Ajo tha se do ta dërgonte me email procesverbalin zyrtar deri në mesditë.\"",
+      "tokens": [
+        "email",
+        "by",
+        "would",
+        "official",
+        "said",
+        "the",
+        "She",
+        "she",
+        "noon",
+        "minutes",
+        "told",
+        "will",
+        "to"
+      ],
+      "acceptedEn": [
+        "She said she would email the official minutes by noon.",
+        "She said she would email the official minutes by noon"
+      ],
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "Pa person pas foljes përdoret 'said', dhe 'will' zhvendoset në 'would'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për përgjigjen e hapit 5: \"Ajo më kërkoi të të njoftoja sapo të ulej fluturimi yt.\"",
+      "tokens": [
+        "notify",
+        "asked",
+        "flight",
+        "soon",
+        "me",
+        "you",
+        "as",
+        "She",
+        "landed",
+        "to",
+        "your",
+        "as"
+      ],
+      "acceptedEn": [
+        "She asked me to notify you as soon as your flight landed.",
+        "She asked me to notify you as soon as your flight landed"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Asked me to notify you as soon as your flight landed' — kombinim i përsosur B1 për bisedat në punë."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj këshillën e Sarës për Danielin: Sarah: 'Focus on the login bugs first.' (përdor 'advised')",
+      "acceptedEn": [
+        "She advised us to focus on the login bugs first.",
+        "Sarah advised us to focus on the login bugs first.",
+        "She advised us to focus on the login bugs first",
+        "Sarah advised us to focus on the login bugs first"
+      ],
+      "hintSq": "Struktura: She advised us to...",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Në hapin 4 të skenarit: \"She advised us to focus on the login bugs first...\""
+    },
+    {
+      "id": "b1-u04-reported-speech-l03d-speaking-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht replikën hyrëse me shprehjen B1: \"Për ta prerë shkurt, klienti e miratoi dizajnin e ri.\"",
+      "acceptedEn": [
+        "To cut a long story short, the client approved the new design.",
+        "To cut a long story short, the client has approved the new design.",
+        "To cut a long story short the client approved the new design."
+      ],
+      "hintSq": "Fillo me 'To cut a long story short,'.",
+      "errorTags": [],
+      "explanationSq": "'To cut a long story short' është ideal për të hapur një përmbledhje telefonike."
+    }
+  ]
+}

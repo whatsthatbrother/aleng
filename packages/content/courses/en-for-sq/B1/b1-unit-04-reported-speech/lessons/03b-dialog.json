@@ -1,0 +1,233 @@
+{
+  "id": "b1-u04-reported-speech-l03b-dialog",
+  "unitId": "b1-u04-reported-speech",
+  "order": 6,
+  "type": "listening",
+  "titleSq": "Dialog në kontekst: Pas kontrollit në klinikë",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-dial-05-clinic-checkup-update",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Konteksti i dialogut: After the Clinic Checkup",
+      "en": "Dr. Patel assured me that...  •  She asked how long I had been...  •  She warned me not to double the dosage  •  She urged me to rest",
+      "noteSq": "Iliri telefonon Elenën pas vizitës së saj mjekësore. Vër re si Elena përdor një larmi foljesh raportuese ('assured', 'told', 'asked', 'clarified', 'warned', 'advised', 'insisted', 'urged') për t'i treguar saktësisht çfarë i tha Dr. Patel."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Pjesë kyçe nga biseda mes Ilirit dhe Elenës",
+      "items": [
+        {
+          "en": "Elena: \"Dr. Patel assured me that there was nothing serious to worry about.\"",
+          "sq": "Elena: \"Dr. Patel më siguroi se nuk kishte asgjë serioze për t'u shqetësuar.\""
+        },
+        {
+          "en": "Elena: \"She asked how long I had been skipping breakfast and whether I was sleeping at least seven hours a night.\"",
+          "sq": "Elena: \"Ajo më pyeti prej sa kohësh e kisha anashkaluar mëngjesin dhe nëse po flija të paktën shtatë orë në natë.\""
+        },
+        {
+          "en": "Elena: \"She warned me not to double the dosage if I ever missed a day, and she advised me to avoid strong tea right after taking it.\"",
+          "sq": "Elena: \"Më paralajmëroi të mos e dyfishoj dozën nëse harroj ndonjë ditë, dhe më këshilloi të shmang çajin e fortë menjëherë pasi ta marr.\""
+        },
+        {
+          "en": "Elena: \"She said a referral wasn't necessary right now, but she insisted that I book a follow-up blood test in six weeks.\"",
+          "sq": "Elena: \"Tha se një rekomandim nuk ishte i nevojshëm për momentin, por këmbënguli të rezervoj një analizë gjaku kontrolluese pas gjashtë javësh.\""
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Pas kontrollit në klinikë», çfarë diagnoze shpjegoi Elena se i dha Dr. Patel pas analizave të gjakut?",
+      "options": [
+        "Se kishte nevojë për shtrim të menjëhershëm në spital javën e ardhshme.",
+        "Se analizat ishin të pasakta dhe duheshin përsëritur të nesërmen në mëngjes.",
+        "Se niveli i hekurit ishte mjaft i ulët dhe kjo shpjegonte marramendjen.",
+        "Se duhej të ndërpriste plotësisht punën për të gjithë muajin."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Elena i thotë Ilirit: \"she told me that my iron levels were quite low, which explains why I have been feeling dizzy lately.\""
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo replikën e Elenës nga dialogu «Pas kontrollit në klinikë» dhe zgjidh çfarë e pyeti mjekja:",
+      "audioTextEn": "She asked how long I had been skipping breakfast and whether I was sleeping at least seven hours a night.",
+      "options": [
+        "Prej sa kohësh po anashkalonte mëngjesin dhe nëse flinte të paktën shtatë orë në natë.",
+        "Sa tableta hekuri kishte marrë gjatë muajit të kaluar në shtëpi.",
+        "Nëse kishte pirë kafe apo çaj të fortë para se të vinte në klinikë.",
+        "Kur kishte bërë kontrollin e fundit te një specialist në spital."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Vër re dy pyetjet e zhdrejta në rend pohues: 'how long I had been skipping breakfast' dhe 'whether I was sleeping...'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen raportuese që përdori Elena në dialogun «Pas kontrollit në klinikë» ('më siguroi se nuk kishte asgjë serioze'):",
+      "sentenceWithBlank": "Dr. Patel ___ me that there was nothing serious to worry about.",
+      "accepted": [
+        "assured"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në dialog Elena thotë: \"Dr. Patel assured me that there was nothing serious to worry about.\""
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën mjekësore që mungon në paralajmërimin e Dr. Patel nga «Pas kontrollit në klinikë»:",
+      "sentenceWithBlank": "Actually, she warned me not to double the ___ if I ever missed a day.",
+      "accepted": [
+        "dosage"
+      ],
+      "errorTags": [],
+      "explanationSq": "Elena raporton: \"she warned me not to double the dosage if I ever missed a day\"."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Në dialogun «Pas kontrollit në klinikë», si reagon Dr. Patel lidhur me rekomandimin (referral) te specialisti?",
+      "options": [
+        "I thotë Elenës të shkojë menjëherë te specialisti pasdite.",
+        "Kërkon që Iliri ta firmosë rekomandimin online po atë mbrëmje.",
+        "Anulon analizën e gjakut sepse rekomandimi në spital mjafton plotësisht sot.",
+        "Thotë se rekomandimi nuk duhet tani, por kërkon analizë pas 6 javësh."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Elena thotë: \"She said a referral wasn't necessary right now, but she insisted that I book a follow-up blood test in six weeks.\""
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex06",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë fjalët e Dr. Patel nga «Pas kontrollit në klinikë»: Dr. Patel: 'Your iron levels are quite low.'",
+      "acceptedEn": [
+        "She told me that my iron levels were quite low.",
+        "She told me my iron levels were quite low.",
+        "Dr. Patel told me that my iron levels were quite low.",
+        "Dr. Patel told me my iron levels were quite low.",
+        "She said that my iron levels were quite low.",
+        "She said my iron levels were quite low."
+      ],
+      "hintSq": "Përdor 'told me that' + 'are → were'.",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "Në dialog Elena e raporton fiks kështu: \"she told me that my iron levels were quite low\"."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo mbylljen e bisedës «Pas kontrollit në klinikë» dhe zgjidh informacionin e saktë:",
+      "audioTextEn": "She urged me to rest this weekend and promised the clinic would notify me by email as soon as the final lab handout is uploaded.",
+      "options": [
+        "Mjekja e ndaloi Elenën të pushonte dhe tha se rezultatet nuk do të dërgoheshin me email.",
+        "Klinika premtoi t'i telefononte Ilirit pasi të kalonin gjashtë javë nga vizita.",
+        "Mjekja i dha Elenës leje mjekësore për dy javë dhe e dërgoi te laboratori.",
+        "Mjekja e nxiti Elenën të pushonte këtë fundjavë dhe premtoi se klinika do ta njoftonte me email."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'Urged me to rest' = më nxiti të pushoja; 'would notify me by email' = do të më njoftonte me email."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen që përdor Elena kur tregon se mjekja e sqaroi kur ta merrte tabletën ('clarified'):",
+      "sentenceWithBlank": "She prescribed a mild supplement and ___ that I should take one tablet every morning after food.",
+      "accepted": [
+        "clarified"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në dialog: \"She prescribed a mild supplement and clarified that I should take one tablet every morning after food.\""
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto replikën nga «Pas kontrollit në klinikë»: \"Ajo më këshilloi të shmangia çajin e fortë.\"",
+      "tokens": [
+        "advised",
+        "tea",
+        "avoid",
+        "me",
+        "She",
+        "strong",
+        "to",
+        "said",
+        "avoiding",
+        "for"
+      ],
+      "acceptedEn": [
+        "She advised me to avoid strong tea.",
+        "She advised me to avoid strong tea"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Advise + person + to + verb': 'She advised me to avoid strong tea.'"
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pyetjen e Ilirit nga «Pas kontrollit në klinikë»: \"A përmendi ajo nëse të duhet një rekomandim?\"",
+      "acceptedEn": [
+        "Did she mention whether you need a referral?",
+        "Did she mention if you need a referral?",
+        "Did she mention whether you needed a referral?",
+        "Did she mention if you needed a referral?",
+        "Did she mention whether you need a referral",
+        "Did she mention if you need a referral"
+      ],
+      "hintSq": "Përdor 'Did she mention whether you need a referral?'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Në dialog Iliri pyet: \"Did she mention whether you need a referral to see a specialist at the hospital?\""
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët nga «Pas kontrollit në klinikë»: \"Ajo tha se një rekomandim nuk ishte i nevojshëm tani.\"",
+      "tokens": [
+        "now",
+        "wasn't",
+        "referral",
+        "She",
+        "necessary",
+        "right",
+        "a",
+        "said"
+      ],
+      "acceptedEn": [
+        "She said a referral wasn't necessary right now.",
+        "She said a referral wasn't necessary right now"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Replika e saktë e Elenës: \"She said a referral wasn't necessary right now.\""
+    },
+    {
+      "id": "b1-u04-reported-speech-l03b-dialog-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë këshillën e Dr. Patel nga «Pas kontrollit në klinikë»: Dr. Patel: 'Rest this weekend!' (përdor 'urged')",
+      "acceptedEn": [
+        "She urged me to rest this weekend.",
+        "Dr. Patel urged me to rest this weekend.",
+        "She urged me to rest that weekend.",
+        "Dr. Patel urged me to rest that weekend.",
+        "She urged me to rest this weekend",
+        "Dr. Patel urged me to rest this weekend"
+      ],
+      "hintSq": "Struktura: She urged me to...",
+      "errorTags": [],
+      "explanationSq": "Në mbyllje të dialogut Elena thotë: \"She urged me to rest this weekend...\""
+    }
+  ]
+}

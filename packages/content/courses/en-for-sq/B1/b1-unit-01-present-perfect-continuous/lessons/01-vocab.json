@@ -3,25 +3,196 @@
   "unitId": "b1-u01-present-perfect-continuous",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Përpjekja, fokusi dhe progresi",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Përkushtimi, qëndrueshmëria dhe ritmi i punës",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Kolokacionet kryesore të ritmit dhe përpjekjes (B1)",
+      "en": "concentrate on + noun/-ing • build momentum • show commitment / initiative • feel drained lately",
+      "noteSq": "Në nivelin B1 nuk mjafton të dish vetëm fjalën e vetme: foljet dhe mbiemrat lidhen me parafjalë e kolokacione fikse ('concentrate on', 'consistent effort', 'hectic schedule')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalët bërthamë për përkushtimin dhe lodhjen",
+      "headers": [
+        "Anglisht",
+        "Shqip",
+        "Kolokacion natyral"
+      ],
+      "rows": [
+        [
+          "nowadays / lately",
+          "sot / kohët e fundit",
+          "I've been sleeping poorly lately."
+        ],
+        [
+          "concentrate (on)",
+          "përqendrohem (te)",
+          "concentrate on precision"
+        ],
+        [
+          "drained / tiring",
+          "i rraskapitur / lodhës",
+          "feel drained after a tiring sprint"
+        ],
+        [
+          "consistent / diligent",
+          "i qëndrueshëm / i zellshëm",
+          "consistent daily practice"
+        ],
+        [
+          "stamina / endurance",
+          "qëndrueshmëri fizike-mendore",
+          "build mental stamina"
+        ],
+        [
+          "momentum / initiative",
+          "vrull / nismë personale",
+          "keep up the momentum / take the initiative"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjalori i ri në fjali autentike B1",
+      "items": [
+        {
+          "en": "We have been working in an intense two-week sprint since Monday.",
+          "sq": "Po punojmë në një sprint intensiv dyjavor që nga e hëna.",
+          "tokens": [
+            "We",
+            "have",
+            "been",
+            "working",
+            "in",
+            "an",
+            "intense",
+            "two-week",
+            "sprint",
+            "since",
+            "Monday"
+          ]
+        },
+        {
+          "en": "She has been concentrating on accuracy and efficiency all morning.",
+          "sq": "Ajo po përqendrohet te saktësia dhe efikasiteti gjithë mëngjesin.",
+          "tokens": [
+            "She",
+            "has",
+            "been",
+            "concentrating",
+            "on",
+            "accuracy",
+            "and",
+            "efficiency",
+            "all",
+            "morning"
+          ]
+        },
+        {
+          "en": "Nowadays, many young engineers build real momentum through consistent practice.",
+          "sq": "Sot, shumë inxhinierë të rinj krijojnë vrull të vërtetë përmes praktikës së qëndrueshme.",
+          "tokens": [
+            "Nowadays",
+            "many",
+            "young",
+            "engineers",
+            "build",
+            "real",
+            "momentum",
+            "through",
+            "consistent",
+            "practice"
+          ]
+        },
+        {
+          "en": "After a hectic and demanding week, the whole team felt completely drained.",
+          "sq": "Pas një jave të ngjeshur e kërkuese, i gjithë ekipi u ndie plotësisht i rraskapitur.",
+          "tokens": [
+            "After",
+            "a",
+            "hectic",
+            "and",
+            "demanding",
+            "week",
+            "the",
+            "whole",
+            "team",
+            "felt",
+            "completely",
+            "drained"
+          ]
+        },
+        {
+          "en": "His perseverance and quiet determination led to clear career advancement.",
+          "sq": "Këmbëngulja dhe vendosmëria e tij e qetë çuan në përparim të qartë në karrierë.",
+          "tokens": [
+            "His",
+            "perseverance",
+            "and",
+            "quiet",
+            "determination",
+            "led",
+            "to",
+            "clear",
+            "career",
+            "advancement"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes: 'concentrate on' dhe dallimi 'tiring' vs. 'drained'",
+      "wrong": "I have been concentrating in this demanding task, so I feel tiring.",
+      "right": "I have been concentrating on this demanding task, so I feel drained.",
+      "whySq": "Folja 'concentrate' merr gjithmonë parafjalën 'on' (jo 'in'). Përveç kësaj, '-ing' ('tiring') përshkruan punën që të lodh, kurse 'drained' ose 'tired' përshkruan ndjenjën e personit."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjali përdor saktë kolokacionin e foljes 'concentrate'?",
+      "options": [
+        "We have been concentrating at the client report all day.",
+        "We have been concentrating on the client report all day.",
+        "We have been concentrating in the client report all day.",
+        "We have been concentrating to the client report all day."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Në anglisht thuhet gjithmonë 'concentrate on something' (përqendrohem te diçka)."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Kur një projekt kërkon shumë energji dhe të lë pa fuqi, si e përshkruan saktë?",
+      "options": [
+        "The project was drained, so I felt very tiring afterward.",
+        "The project was diligent, so I felt very hectic afterward.",
+        "The project was demanding, so I felt completely drained afterward.",
+        "The project was persistent, so I felt very precision afterward."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Demanding' përshkruan projektin kërkues, ndërsa 'drained' përshkruan gjendjen e njeriut të rraskapitur."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-recently",
-      "lemma": "recently",
+      "lemma": "nowadays",
       "pos": "adverb",
-      "ipaUs": "/ˈriːsəntli/",
-      "ipaUk": "/ˈriːsəntli/",
+      "ipaUs": "/ˈnaʊədeɪz/",
+      "ipaUk": "/ˈnaʊədeɪz/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "kohët e fundit / së fundmi",
-          "exampleEn": "I have been reading a lot of English articles recently.",
-          "exampleSq": "Kohët e fundit kam lexuar shumë artikuj në anglisht.",
+          "meaningSq": "sot / në ditët e sotme",
+          "exampleEn": "Nowadays, many teams work across two or three time zones.",
+          "exampleSq": "Në ditët e sotme, shumë ekipe punojnë në dy ose tri zona kohore.",
           "collocations": [
-            "until recently",
-            "more recently"
+            "nowadays people tend to",
+            "more common nowadays"
           ]
         }
       ]
@@ -36,106 +207,467 @@
       "senses": [
         {
           "meaningSq": "këto ditë / kohët e fundit",
-          "exampleEn": "Have you been sleeping well lately?",
-          "exampleSq": "A ke fjetur mirë këto ditë?",
+          "exampleEn": "Have you been sleeping well lately despite the tight schedule?",
+          "exampleSq": "A po fle mirë kohët e fundit pavarësisht orarit të ngjeshur?",
           "collocations": [
-            "lately I've been",
-            "too busy lately"
+            "too busy lately",
+            "lately I've been"
           ]
         }
       ]
     },
     {
       "id": "v-b1-exhausted",
-      "lemma": "exhausted",
+      "lemma": "drained",
       "pos": "adjective",
-      "ipaUs": "/ɪɡˈzɔːstɪd/",
-      "ipaUk": "/ɪɡˈzɔːstɪd/",
+      "ipaUs": "/dreɪnd/",
+      "ipaUk": "/dreɪnd/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "i dërrmuar / jashtëzakonisht i lodhur",
-          "exampleEn": "She looks exhausted because she has been working all day.",
-          "exampleSq": "Ajo duket e dërrmuar sepse ka punuar gjithë ditën.",
+          "meaningSq": "i rraskapitur / pa energji",
+          "exampleEn": "She feels completely drained after answering client calls all day.",
+          "exampleSq": "Ajo ndihet plotësisht e rraskapitur pasi u është përgjigjur telefonatave të klientëve gjithë ditën.",
           "collocations": [
-            "feel exhausted",
-            "completely exhausted"
+            "feel drained",
+            "emotionally drained"
           ]
         }
       ]
     },
     {
       "id": "v-b1-progress",
-      "lemma": "progress",
+      "lemma": "advancement",
       "pos": "noun",
-      "ipaUs": "/ˈprɑːɡrɛs/",
-      "ipaUk": "/ˈprəʊɡrɛs/",
+      "ipaUs": "/ədˈvænsmənt/",
+      "ipaUk": "/ədˈvɑːnsmənt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "progres / përparim (e panumërueshme)",
-          "exampleEn": "You have made impressive progress this semester.",
-          "exampleSq": "Ke bërë përparim mbresëlënës këtë semestër.",
+          "meaningSq": "përparim / ngritje (në karrierë ose fushë)",
+          "exampleEn": "Continuous training opens clear paths for career advancement.",
+          "exampleSq": "Trajnimi i vazhdueshëm hap rrugë të qarta për përparim në karrierë.",
           "collocations": [
-            "make progress",
-            "steady progress"
+            "career advancement",
+            "technological advancement"
           ]
         }
       ]
     },
     {
       "id": "v-b1-focus",
-      "lemma": "focus",
+      "lemma": "concentrate",
       "pos": "verb",
-      "ipaUs": "/ˈfoʊkəs/",
-      "ipaUk": "/ˈfəʊkəs/",
+      "ipaUs": "/ˈkɑːnsəntreɪt/",
+      "ipaUk": "/ˈkɒnsəntreɪt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "përqendrohem / fokus",
-          "exampleEn": "We have been focusing on speaking fluency this month.",
-          "exampleSq": "Këtë muaj jemi përqendruar te rrjedhshmëria në të folur.",
+          "meaningSq": "përqendrohem",
+          "exampleEn": "It is hard to concentrate on writing when notifications keep popping up.",
+          "exampleSq": "Është e vështirë të përqendrohesh te shkrimi kur njoftimet dalin pa pushim.",
           "collocations": [
-            "focus on",
-            "stay focused"
+            "concentrate on",
+            "hard to concentrate"
           ]
         }
       ]
     },
     {
       "id": "v-b1-effort",
-      "lemma": "effort",
+      "lemma": "devotion",
       "pos": "noun",
-      "ipaUs": "/ˈɛfərt/",
-      "ipaUk": "/ˈɛfət/",
+      "ipaUs": "/dɪˈvoʊʃən/",
+      "ipaUk": "/dɪˈvəʊʃən/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "përpjekje / mund",
-          "exampleEn": "Putting in consistent effort always brings results.",
-          "exampleSq": "Të bësh përpjekje të vazhdueshme sjell gjithmonë rezultate.",
+          "meaningSq": "përkushtim i thellë",
+          "exampleEn": "Her devotion to mastering medical English inspired the whole clinic.",
+          "exampleSq": "Përkushtimi i saj për të zotëruar anglishten mjekësore frymëzoi gjithë klinikën.",
           "collocations": [
-            "make an effort",
-            "worth the effort"
+            "deep devotion",
+            "devotion to work"
           ]
         }
       ]
     },
     {
       "id": "v-b1-overtime",
-      "lemma": "overtime",
+      "lemma": "sprint",
       "pos": "noun",
-      "ipaUs": "/ˈoʊvərtaɪm/",
-      "ipaUk": "/ˈəʊvətaɪm/",
+      "ipaUs": "/sprɪnt/",
+      "ipaUk": "/sprɪnt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "orë shtesë në punë",
-          "exampleEn": "Arben has been working overtime to launch the app.",
-          "exampleSq": "Arbeni ka punuar orë shtesë për ta lancuar aplikacionin.",
+          "meaningSq": "sprint / fazë e shkurtër intensive pune",
+          "exampleEn": "Our developers have been working on a two-week sprint to ship the update.",
+          "exampleSq": "Zhvilluesit tanë po punojnë në një sprint dyjavor për të nxjerrë përditësimin.",
           "collocations": [
-            "work overtime",
-            "paid overtime"
+            "two-week sprint",
+            "final sprint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-08",
+      "lemma": "persistent",
+      "pos": "adjective",
+      "ipaUs": "/pərˈsɪstənt/",
+      "ipaUk": "/pəˈsɪstənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "këmbëngulës / i vazhdueshëm",
+          "exampleEn": "You have to be persistent when troubleshooting an unfamiliar bug.",
+          "exampleSq": "Duhet të jesh këmbëngulës kur zgjidh një gabim të panjohur në sistem.",
+          "collocations": [
+            "persistent effort",
+            "remain persistent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-09",
+      "lemma": "consistent",
+      "pos": "adjective",
+      "ipaUs": "/kənˈsɪstənt/",
+      "ipaUk": "/kənˈsɪstənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i qëndrueshëm / i rregullt",
+          "exampleEn": "Consistent twenty-minute sessions beat one frantic evening before an exam.",
+          "exampleSq": "Seancat e rregullta prej njëzet minutash janë më të mira se një mbrëmje me ngut para provimit.",
+          "collocations": [
+            "consistent routine",
+            "consistent quality"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-10",
+      "lemma": "relentless",
+      "pos": "adjective",
+      "ipaUs": "/rɪˈlɛntləs/",
+      "ipaUk": "/rɪˈlɛntləs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i pandalshëm / pa pushim",
+          "exampleEn": "The relentless pace before product launch left little time for rest.",
+          "exampleSq": "Ritmi i pandalshëm para lancimit të produktit la pak kohë për pushim.",
+          "collocations": [
+            "relentless pace",
+            "relentless pressure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-11",
+      "lemma": "intense",
+      "pos": "adjective",
+      "ipaUs": "/ɪnˈtɛns/",
+      "ipaUk": "/ɪnˈtɛns/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "intensiv / i fortë",
+          "exampleEn": "We have been having intense preparation workshops since early May.",
+          "exampleSq": "Kemi zhvilluar punëtori intensive përgatitore që nga fillimi i majit.",
+          "collocations": [
+            "intense training",
+            "intense concentration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-12",
+      "lemma": "hectic",
+      "pos": "adjective",
+      "ipaUs": "/ˈhɛktɪk/",
+      "ipaUk": "/ˈhɛktɪk/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i ngjeshur / plot lëvizje e nxitim",
+          "exampleEn": "Mondays are always hectic when three client deadlines overlap.",
+          "exampleSq": "Të hënat janë gjithmonë të ngjeshura kur mbivendosen tri afate klientësh.",
+          "collocations": [
+            "hectic schedule",
+            "hectic week"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-13",
+      "lemma": "demanding",
+      "pos": "adjective",
+      "ipaUs": "/dɪˈmændɪŋ/",
+      "ipaUk": "/dɪˈmɑːndɪŋ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kërkues / që kërkon shumë mund",
+          "exampleEn": "Managing an international logistics desk is rewarding yet demanding.",
+          "exampleSq": "Menaxhimi i një zyre logjistike ndërkombëtare është shpërblyes por kërkues.",
+          "collocations": [
+            "demanding role",
+            "physically demanding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-14",
+      "lemma": "tiring",
+      "pos": "adjective",
+      "ipaUs": "/ˈtaɪərɪŋ/",
+      "ipaUk": "/ˈtaɪərɪŋ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "lodhës / rraskapitës",
+          "exampleEn": "Long back-to-back video meetings can be surprisingly tiring.",
+          "exampleSq": "Takimet e gjata me video njëri pas tjetrit mund të jenë çuditërisht lodhëse.",
+          "collocations": [
+            "mentally tiring",
+            "tiring commute"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-15",
+      "lemma": "endurance",
+      "pos": "noun",
+      "ipaUs": "/ɪnˈdʊrəns/",
+      "ipaUk": "/ɪnˈdjʊərəns/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "qëndresë / aftësi për të duruar gjatë",
+          "exampleEn": "Preparing for a language certificate is a test of endurance, not luck.",
+          "exampleSq": "Përgatitja për një certifikatë gjuhe është provë qëndrese, jo fati.",
+          "collocations": [
+            "test of endurance",
+            "build endurance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-16",
+      "lemma": "stamina",
+      "pos": "noun",
+      "ipaUs": "/ˈstæmɪnə/",
+      "ipaUk": "/ˈstæmɪnə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "qëndrueshmëri / fuqi e zgjatur",
+          "exampleEn": "Running three mornings a week has improved both my stamina and mood.",
+          "exampleSq": "Vrapimi tri mëngjese në javë ka përmirësuar si qëndrueshmërinë ashtu edhe humorin tim.",
+          "collocations": [
+            "mental stamina",
+            "require stamina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-17",
+      "lemma": "perseverance",
+      "pos": "noun",
+      "ipaUs": "/ˌpɜːrsəˈvɪrəns/",
+      "ipaUk": "/ˌpɜːsɪˈvɪərəns/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "këmbëngulje e palëkundur",
+          "exampleEn": "Through patience and perseverance, Arta turned her freelance work into a studio.",
+          "exampleSq": "Përmes durimit dhe këmbënguljes, Arta e ktheu punën e pavarur në një studio.",
+          "collocations": [
+            "quiet perseverance",
+            "reward perseverance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-18",
+      "lemma": "commitment",
+      "pos": "noun",
+      "ipaUs": "/kəˈmɪtmənt/",
+      "ipaUk": "/kəˈmɪtmənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "angazhim / zotim serioz",
+          "exampleEn": "The client praised our commitment to delivering reliable software on time.",
+          "exampleSq": "Klienti lavdëroi angazhimin tonë për të dorëzuar softuer të besueshëm në kohë.",
+          "collocations": [
+            "strong commitment",
+            "long-term commitment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-19",
+      "lemma": "determination",
+      "pos": "noun",
+      "ipaUs": "/dɪˌtɜːrməˈneɪʃən/",
+      "ipaUk": "/dɪˌtɜːmɪˈneɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "vendosmëri",
+          "exampleEn": "With real determination, she passed the B1 exam on her first attempt.",
+          "exampleSq": "Me vendosmëri të vërtetë, ajo e kaloi provimin B1 që në provën e parë.",
+          "collocations": [
+            "sheer determination",
+            "show determination"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-20",
+      "lemma": "momentum",
+      "pos": "noun",
+      "ipaUs": "/moʊˈmɛntəm/",
+      "ipaUk": "/məʊˈmɛntəm/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "vrull / shtysë pozitive",
+          "exampleEn": "We have been gaining momentum on the redesign since early February.",
+          "exampleSq": "Kemi marrë vrull me ridizajnimin që nga fillimi i shkurtit.",
+          "collocations": [
+            "gain momentum",
+            "lose momentum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-21",
+      "lemma": "ambition",
+      "pos": "noun",
+      "ipaUs": "/æmˈbɪʃən/",
+      "ipaUk": "/æmˈbɪʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "ambicie / synim i lartë",
+          "exampleEn": "His long-term ambition is to lead an engineering team in Tirana.",
+          "exampleSq": "Ambicia e tij afatgjatë është të drejtojë një ekip inxhinierësh në Tiranë.",
+          "collocations": [
+            "achieve an ambition",
+            "career ambition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-22",
+      "lemma": "initiative",
+      "pos": "noun",
+      "ipaUs": "/ɪˈnɪʃətɪv/",
+      "ipaUk": "/ɪˈnɪʃətɪv/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "nismë / gatishmëri për të vepruar vetë",
+          "exampleEn": "Managers value employees who take the initiative before problems grow.",
+          "exampleSq": "Menaxherët vlerësojnë punonjësit që marrin nismën para se problemet të rriten.",
+          "collocations": [
+            "take the initiative",
+            "show initiative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-23",
+      "lemma": "efficiency",
+      "pos": "noun",
+      "ipaUs": "/ɪˈfɪʃənsi/",
+      "ipaUk": "/ɪˈfɪʃənsi/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "efikasitet / rendiment i lartë",
+          "exampleEn": "Shorter morning stand-ups have noticeably raised our team's efficiency.",
+          "exampleSq": "Takimet më të shkurtra të mëngjesit kanë rritur dukshëm efikasitetin e ekipit tonë.",
+          "collocations": [
+            "improve efficiency",
+            "work with efficiency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-24",
+      "lemma": "precision",
+      "pos": "noun",
+      "ipaUs": "/prɪˈsɪʒən/",
+      "ipaUk": "/prɪˈsɪʒən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "saktësi / përpikmëri",
+          "exampleEn": "Financial audits demand high precision rather than hasty guesses.",
+          "exampleSq": "Auditet financiare kërkojnë saktësi të lartë dhe jo hamendje të nxituara.",
+          "collocations": [
+            "high precision",
+            "with precision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-25",
+      "lemma": "consistency",
+      "pos": "noun",
+      "ipaUs": "/kənˈsɪstənsi/",
+      "ipaUk": "/kənˈsɪstənsi/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "qëndrueshmëri / rregullsi në vazhdimësi",
+          "exampleEn": "Consistency matters far more than talent when building language fluency.",
+          "exampleSq": "Qëndrueshmëria ka shumë më tepër rëndësi se talenti kur ndërton rrjedhshmëri në gjuhë.",
+          "collocations": [
+            "lack of consistency",
+            "maintain consistency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u01-26",
+      "lemma": "diligent",
+      "pos": "adjective",
+      "ipaUs": "/ˈdɪlɪdʒənt/",
+      "ipaUk": "/ˈdɪlɪdʒənt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i zellshëm / i kujdesshëm e punëtor",
+          "exampleEn": "Besa has been a diligent analyst since the day she joined our office.",
+          "exampleSq": "Besa ka qenë një analiste e zellshme që ditën kur u bashkua me zyrën tonë.",
+          "collocations": [
+            "diligent worker",
+            "diligent research"
           ]
         }
       ]
@@ -145,116 +677,105 @@
     {
       "id": "b1-u01-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Cila folje përdoret natyrshëm me fjalën 'progress' (progres)?",
+      "promptSq": "Cila fjalë plotëson më natyrshëm fjalinë? \"After three back-to-back workshops, the coordinator felt completely ___.\"",
       "options": [
-        "make progress",
-        "do progress",
-        "have progress",
-        "take progress"
+        "drained",
+        "tiring",
+        "hectic",
+        "relentless"
       ],
       "correctIndex": 0,
-      "errorTags": [
-        "ALB_MAKE_DO",
-        "ALB_UNCOUNTABLE"
-      ],
-      "explanationSq": "Gjithmonë thuhet 'make progress' (jo 'do progress' dhe kurrë 'progresses')."
+      "errorTags": [],
+      "explanationSq": "'Drained' (i rraskapitur) përshkruan ndjenjën e njeriut pas lodhjes; 'tiring', 'hectic' dhe 'relentless' përshkruajnë punën ose ritmin."
     },
     {
       "id": "b1-u01-l1-ex2",
       "kind": "match_pairs",
-      "promptSq": "Lidh fjalët me kuptimin në shqip:",
+      "promptSq": "Lidh kolokacionet profesionale në anglisht me kuptimin e tyre në shqip:",
       "pairs": [
         {
           "id": "p1",
-          "en": "lately",
-          "sq": "këto ditë / kohët e fundit"
+          "en": "take the initiative",
+          "sq": "marr nismën vetë"
         },
         {
           "id": "p2",
-          "en": "exhausted",
-          "sq": "i dërrmuar nga lodhja"
+          "en": "gain momentum",
+          "sq": "marr vrull pozitiv"
         },
         {
           "id": "p3",
-          "en": "effort",
-          "sq": "përpjekje"
+          "en": "career advancement",
+          "sq": "përparim në karrierë"
         },
         {
           "id": "p4",
-          "en": "overtime",
-          "sq": "orë shtesë"
+          "en": "hectic schedule",
+          "sq": "orar shumë i ngjeshur"
         }
       ],
       "errorTags": [],
-      "explanationSq": "Fjalor kyç për të përshkruar punën dhe gjendjen."
+      "explanationSq": "Këto janë katër kolokacione kyçe B1 për punën, rritjen profesionale dhe menaxhimin e kohës."
     },
     {
       "id": "b1-u01-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "She has been focusing on her presentation lately.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "She has been concentrating on precision and consistency since January.",
       "options": [
-        "Ajo është përqendruar te prezantimi i saj kohët e fundit.",
-        "Ajo e humbi prezantimin dje.",
-        "Ajo po punon orë shtesë nesër.",
-        "Puna është se... / Çështja është se..."
+        "Ajo e përfundoi raportin e saj të parë në fund të janarit.",
+        "Ajo po shmang projektet e ngjeshura që nga fillimi i dimrit.",
+        "Ajo po përqendrohet te saktësia dhe qëndrueshmëria që nga janari.",
+        "Ajo ndihet e rraskapitur nga takimet e gjata që nga janari."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "errorTags": [],
-      "explanationSq": "'Focus on' = përqendrohem te; 'lately' = kohët e fundit."
+      "explanationSq": "'Concentrating on precision and consistency since January' = po përqendrohet te saktësia dhe qëndrueshmëria që nga janari."
     },
     {
       "id": "b1-u01-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me parafjalën e duhur pas 'focus':",
-      "sentenceWithBlank": "Today I want to focus ___ pronunciation.",
+      "promptSq": "Plotëso me parafjalën e saktë që shkon pas foljes 'concentrate':",
+      "sentenceWithBlank": "Turn off your phone so you can concentrate ___ the final report.",
       "accepted": [
         "on"
-      ],
-      "options": [
-        "on",
-        "in",
-        "at",
-        "to"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Gjithmonë 'focus on something' (jo 'in')."
+      "explanationSq": "Pas foljes 'concentrate' përdoret gjithmonë parafjala 'on' (jo 'in' apo 'at')."
     },
     {
       "id": "b1-u01-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ke bërë progres të madh.",
+      "promptSq": "Përkthe: Kohët e fundit po punoj në një sprint shumë intensiv.",
       "acceptedEn": [
-        "You have made great progress.",
-        "You've made great progress.",
-        "You made great progress."
+        "I have been working on a very intense sprint lately.",
+        "I've been working on a very intense sprint lately.",
+        "Lately, I have been working on a very intense sprint.",
+        "Lately, I've been working on a very intense sprint."
       ],
-      "hintSq": "Përdor 'made great progress' (pa 'a', sepse 'progress' është e panumërueshme).",
+      "hintSq": "Përdor 'have been working on' + 'intense sprint' + 'lately'.",
       "errorTags": [
-        "ALB_MAKE_DO",
-        "ALB_UNCOUNTABLE"
+        "ALB_PRESENT_PERFECT"
       ],
-      "explanationSq": "'Progress' është e panumërueshme, prandaj nuk merr 'a' ose '-es'."
+      "explanationSq": "'Kohët e fundit po punoj...' përkthehet me Present Perfect Continuous ('I have been working...') dhe 'lately'."
     },
     {
       "id": "b1-u01-l01-vocab-ex06",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalën që mungon (\"Kohët e fundit kam lexuar shumë artikuj në anglisht.\"):",
-      "sentenceWithBlank": "I have been reading a lot of English articles ____.",
+      "promptSq": "Plotëso emrin që do të thotë 'vrull / shtysë pozitive' (në anglisht):",
+      "sentenceWithBlank": "Our project has been gaining ___ since two senior designers joined.",
       "accepted": [
-        "recently"
+        "momentum"
       ],
-      "explanationSq": "\"recently\" do të thotë \"kohët e fundit / së fundmi\". Shembull: \"I have been reading a lot of English articles recently.\"",
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+      "errorTags": [],
+      "explanationSq": "'Gain momentum' është kolokacion i zakonshëm B1 për një projekt që po ecën me ritëm gjithnjë e më të mirë."
     },
     {
       "id": "b1-u01-l01-vocab-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"A ke fjetur mirë këto ditë?\"",
+      "promptSq": "Ndërto fjalinë në anglisht: \"A po fle mirë kohët e fundit?\"",
       "tokens": [
         "Have",
         "you",
@@ -262,17 +783,96 @@
         "sleeping",
         "well",
         "lately",
-        "to",
-        "is",
-        "are"
+        "Are",
+        "slept",
+        "since"
       ],
       "acceptedEn": [
         "Have you been sleeping well lately?"
       ],
-      "explanationSq": "Përkthimi i saktë: \"Have you been sleeping well lately?\".",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetja për një periudhë të kohëve të fundit formohet me 'Have you been + verb-ing ... lately?' (jo 'Are you sleeping')."
+    },
+    {
+      "id": "b1-u01-l01-vocab-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje përshkruan më saktë një punonjës që nuk dorëzohet edhe kur has vështirësi të vazhdueshme?",
+      "options": [
+        "hectic and mentally tiring",
+        "diligent and truly persistent",
+        "completely drained this week",
+        "relentless traffic every morning"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Diligent' (i zellshëm) dhe 'persistent' (këmbëngulës) janë cilësi pozitive të një personi që vazhdon me përkushtim."
+    },
+    {
+      "id": "b1-u01-l01-vocab-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën në anglisht që do të thotë 'nismë personale' (kolokacion me 'take the ___'):",
+      "sentenceWithBlank": "Good managers appreciate teammates who take the ___ without waiting to be asked.",
+      "accepted": [
+        "initiative"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Take the initiative' do të thotë 'marr nismën vetë' — një shprehje shumë e çmuar në intervista pune."
+    },
+    {
+      "id": "b1-u01-l01-vocab-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Në ditët e sotme, qëndrueshmëria ka më shumë rëndësi se fati.",
+      "acceptedEn": [
+        "Nowadays, consistency matters more than luck.",
+        "Nowadays consistency matters more than luck.",
+        "Nowadays, consistency is more important than luck.",
+        "Nowadays consistency is more important than luck."
+      ],
+      "hintSq": "Fillo me 'Nowadays,' dhe përdor emrin 'consistency'.",
+      "errorTags": [],
+      "explanationSq": "'Nowadays' (sot / në ditët e sotme) dhe 'consistency' (qëndrueshmëri) përdoren shpesh për vëzhgime të përgjithshme në B1."
+    },
+    {
+      "id": "b1-u01-l01-vocab-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Përkushtimi dhe këmbëngulja e tij u shpërblyen.\"",
+      "tokens": [
+        "His",
+        "devotion",
+        "and",
+        "perseverance",
+        "paid",
+        "off",
+        "have",
+        "pay",
+        "for"
+      ],
+      "acceptedEn": [
+        "His devotion and perseverance paid off."
+      ],
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'Devotion' (përkushtim) dhe 'perseverance' (këmbëngulje) kombinohen natyrshëm me 'paid off' (u shpërblyen / dhanë rezultat)."
+    },
+    {
+      "id": "b1-u01-l01-vocab-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj dhe korrigjo gabimin në anglisht: \"I am feeling tiring because I am working on a demanding project since Monday.\"",
+      "acceptedEn": [
+        "I feel drained because I have been working on a demanding project since Monday.",
+        "I am feeling drained because I have been working on a demanding project since Monday.",
+        "I'm feeling drained because I've been working on a demanding project since Monday.",
+        "I feel tired because I have been working on a demanding project since Monday."
+      ],
+      "hintSq": "Ndërro 'tiring' -> 'drained' (ose 'tired') dhe 'am working ... since' -> 'have been working ... since'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Njeriu ndihet 'drained/tired' (jo 'tiring'), dhe veprimi që zgjat që nga e hëna merr 'have been working since Monday'."
     }
   ]
 }

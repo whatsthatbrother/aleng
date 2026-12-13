@@ -3,63 +3,235 @@
   "unitId": "b1-u03-past-perfect",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Kthesat dhe ngjarjet e papritura",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Koha në rrëfim dhe udhëtimet (Fjalori 1)",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Ndajfoljet e kohës që sinjalizojnë Past Perfect",
+      "en": "previously / beforehand / earlier + had + V3  |  instantly / abruptly / ultimately + Past Simple",
+      "noteSq": "Fjalët si 'previously', 'beforehand' dhe 'earlier' zakonisht shoqërojnë veprimin që kishte ndodhur MË PARË ('had + V3'), ndërsa 'afterward', 'subsequently' dhe 'ultimately' tregojnë çfarë pasoi më vonë."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalë kyçe të rrëfimit kohor dhe tranzitit",
+      "headers": [
+        "Fjala",
+        "Shqip",
+        "Përdorimi në kontekst"
+      ],
+      "rows": [
+        [
+          "previously / beforehand",
+          "më parë / paraprakisht",
+          "We had previously booked the transfer beforehand."
+        ],
+        [
+          "barely / scarcely",
+          "mezi / sapo",
+          "We had barely reached the dock when the vessel departed."
+        ],
+        [
+          "unforeseen / relief",
+          "i paparashikuar / lehtësim",
+          "After an unforeseen diversion, landing felt like a huge relief."
+        ],
+        [
+          "connection / stopover",
+          "fluturim lidhës / ndalesë tranzit",
+          "Our short stopover wasn't enough to catch the connection."
+        ],
+        [
+          "harbor / vessel / crossing",
+          "port / anije / kalim detar",
+          "The morning vessel had left the harbor before the crossing."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kliko fjalët për shqiptimin në kontekst",
+      "items": [
+        {
+          "en": "By the time our coach reached the harbor, the vessel had departed earlier.",
+          "sq": "Derisa autobusi ynë mbërriti në port, anija ishte nisur më herët.",
+          "tokens": [
+            "By",
+            "the",
+            "time",
+            "our",
+            "coach",
+            "reached",
+            "the",
+            "harbor",
+            "the",
+            "vessel",
+            "had",
+            "departed",
+            "earlier"
+          ]
+        },
+        {
+          "en": "We had barely sat down when the captain announced an unforeseen diversion.",
+          "sq": "Mezi ishim ulur kur kapiteni njoftoi një devijim të paparashikuar.",
+          "tokens": [
+            "We",
+            "had",
+            "barely",
+            "sat",
+            "down",
+            "when",
+            "the",
+            "captain",
+            "announced",
+            "an",
+            "unforeseen",
+            "diversion"
+          ]
+        },
+        {
+          "en": "She instantly recognized the clerk who had helped her previously.",
+          "sq": "Ajo e njohu menjëherë nëpunësin që e kishte ndihmuar më parë.",
+          "tokens": [
+            "She",
+            "instantly",
+            "recognized",
+            "the",
+            "clerk",
+            "who",
+            "had",
+            "helped",
+            "her",
+            "previously"
+          ]
+        },
+        {
+          "en": "Ultimately, they caught the evening crossing and didn't miss out on the festival.",
+          "sq": "Më në fund, ata kapën kalimin e mbrëmjes dhe nuk e humbën festivalin.",
+          "tokens": [
+            "Ultimately",
+            "they",
+            "caught",
+            "the",
+            "evening",
+            "crossing",
+            "and",
+            "didn't",
+            "miss",
+            "out",
+            "on",
+            "the",
+            "festival"
+          ]
+        },
+        {
+          "en": "What a relief that we had checked our transfer time beforehand!",
+          "sq": "Çfarë lehtësimi që e kishim kontrolluar paraprakisht orën e transferimit!",
+          "tokens": [
+            "What",
+            "a",
+            "relief",
+            "that",
+            "we",
+            "had",
+            "checked",
+            "our",
+            "transfer",
+            "time",
+            "beforehand"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes: 'realize' (mik i rremë) vs 'recognize' dhe 'barely'",
+      "wrong": "We didn't barely reach the dock, and I realized my project at the harbor.",
+      "right": "We barely reached the dock, and I realized we had missed the boat.",
+      "whySq": "'Barely' dhe 'scarcely' kanë vetë kuptim mohues ('mezi / gati fare'), prandaj kurrë nuk bashkohen me 'didn't'. Gjithashtu, 'realize' do të thotë 'kuptoj papritur', jo 'realizoj një projekt' ('achieve / carry out')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila ndajfolje plotëson saktë: \"They had ___ paid for the hotel transfer before boarding.\"",
+      "options": [
+        "afterward",
+        "previously",
+        "subsequently",
+        "abruptly"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Previously' (më parë) lidhet natyrshëm me Past Perfect ('had previously paid'). 'Afterward' dhe 'subsequently' tregojnë diçka që ndodh më vonë."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila fjalë përshkruan ndalesën e shkurtër mes dy fluturimeve në një aeroport tjetër?",
+      "options": [
+        "a dock",
+        "a voyage",
+        "a stopover",
+        "a harbor"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Stopover' është ndalesa tranzit mes dy fluturimeve, ndërsa 'harbor', 'dock' dhe 'voyage' i përkasin udhëtimit detar."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-realize",
-      "lemma": "realize",
+      "lemma": "recognize",
       "pos": "verb",
-      "ipaUs": "/ˈriːəlaɪz/",
-      "ipaUk": "/ˈrɪəlaɪz/",
+      "ipaUs": "/ˈrɛkəɡnaɪz/",
+      "ipaUk": "/ˈrɛkəɡnaɪz/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "kuptoj papritur / bëhem i vetëdijshëm (kujdes: jo 'realizoj'!)",
-          "exampleEn": "When I got home, I realized I had left my keys at work.",
-          "exampleSq": "Kur shkova në shtëpi, kuptova se i kisha harruar çelësat në punë.",
+          "meaningSq": "njoh (dikë/diçka që e ke parë më parë) / pranoj si të vërtetë",
+          "exampleEn": "I instantly recognized the driver who had taken us to the harbor last summer.",
+          "exampleSq": "E njoha menjëherë shoferin që na kishte çuar në port verën e kaluar.",
           "collocations": [
-            "suddenly realize",
-            "realize that"
+            "instantly recognize",
+            "recognize a face"
           ]
         }
       ]
     },
     {
       "id": "v-b1-discover",
-      "lemma": "discover",
+      "lemma": "uncover",
       "pos": "verb",
-      "ipaUs": "/dɪˈskʌvər/",
-      "ipaUk": "/dɪˈskʌvə/",
+      "ipaUs": "/ʌnˈkʌvər/",
+      "ipaUk": "/ʌnˈkʌvə/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "zbuloj / marr vesh",
-          "exampleEn": "They discovered that the museum had closed an hour earlier.",
-          "exampleSq": "Ata zbuluan se muzeu ishte mbyllur një orë më parë.",
+          "meaningSq": "zbuloj (një fakt, gabim ose sekret të fshehur)",
+          "exampleEn": "After checking the records, the manager uncovered why our booking had vanished.",
+          "exampleSq": "Pasi kontrolloi regjistrat, menaxheri zbuloi pse rezervimi ynë ishte zhdukur.",
           "collocations": [
-            "discover the truth",
-            "recently discovered"
+            "uncover the truth",
+            "uncover a mistake"
           ]
         }
       ]
     },
     {
       "id": "v-b1-meanwhile",
-      "lemma": "meanwhile",
+      "lemma": "previously",
       "pos": "adverb",
-      "ipaUs": "/ˈmiːnwaɪl/",
-      "ipaUk": "/ˈmiːnwaɪl/",
+      "ipaUs": "/ˈpriːviəsli/",
+      "ipaUk": "/ˈpriːviəsli/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "ndërkohë / në të njëjtën kohë",
-          "exampleEn": "I was checking the map; meanwhile, my friend bought tickets.",
-          "exampleSq": "Unë po shikoja hartën; ndërkohë, shoku im bleu biletat.",
+          "meaningSq": "më parë / më herët (para një momenti tjetër)",
+          "exampleEn": "The hotel claimed we hadn't paid, although we had previously sent the transfer.",
+          "exampleSq": "Hoteli pretendoi se nuk kishim paguar, ndonëse kishim dërguar më parë pagesën.",
           "collocations": [
-            "in the meanwhile",
-            "meanwhile back at"
+            "previously booked",
+            "as previously mentioned"
           ]
         }
       ]
@@ -73,9 +245,9 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "lehtësim (pas një shqetësimi)",
-          "exampleEn": "What a relief to hear that everyone arrived safely!",
-          "exampleSq": "Çfarë lehtësimi të dëgjosh që të gjithë mbërritën shëndoshë!",
+          "meaningSq": "lehtësim (pas një shqetësimi apo stresi)",
+          "exampleEn": "What a relief to learn that our baggage had arrived on the earlier plane!",
+          "exampleSq": "Çfarë lehtësimi të merrnim vesh se bagazhi ynë kishte mbërritur me avionin e mëparshëm!",
           "collocations": [
             "what a relief",
             "sigh of relief"
@@ -85,19 +257,19 @@
     },
     {
       "id": "v-b1-unexpected",
-      "lemma": "unexpected",
+      "lemma": "unforeseen",
       "pos": "adjective",
-      "ipaUs": "/ˌʌnɪkˈspɛktɪd/",
-      "ipaUk": "/ˌʌnɪkˈspɛktɪd/",
+      "ipaUs": "/ˌʌnfɔːrˈsiːn/",
+      "ipaUk": "/ˌʌnfɔːˈsiːn/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "i papritur",
-          "exampleEn": "We had an unexpected delay because of the snow.",
-          "exampleSq": "Patëm një vonesë të papritur për shkak të borës.",
+          "meaningSq": "i paparashikuar / i papritur",
+          "exampleEn": "An unforeseen storm forced the pilot to divert our flight to Graz.",
+          "exampleSq": "Një stuhi e paparashikuar e detyroi pilotin ta devijonte fluturimin tonë në Grac.",
           "collocations": [
-            "unexpected news",
-            "completely unexpected"
+            "unforeseen circumstances",
+            "unforeseen delay"
           ]
         }
       ]
@@ -105,18 +277,398 @@
     {
       "id": "v-b1-miss-out",
       "lemma": "miss out",
-      "pos": "verb",
+      "pos": "phrase",
       "ipaUs": "/mɪs aʊt/",
       "ipaUk": "/mɪs aʊt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "humbas një rast / mundësi",
-          "exampleEn": "Hurry up so we don't miss out on the concert!",
-          "exampleSq": "Nxitoni që të mos e humbasim koncertin!",
+          "meaningSq": "humbas një rast / mundësi të mirë",
+          "exampleEn": "If we hadn't caught the afternoon crossing, we would have missed out on the concert.",
+          "exampleSq": "Po të mos kishim kapur kalimin e pasdites, do ta kishim humbur koncertin.",
           "collocations": [
             "miss out on",
-            "never miss out"
+            "hate to miss out"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-07",
+      "lemma": "beforehand",
+      "pos": "adverb",
+      "ipaUs": "/bɪˈfɔːrhænd/",
+      "ipaUk": "/bɪˈfɔːhænd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "paraprakisht / më përpara se të ndodhë diçka",
+          "exampleEn": "Nobody had warned us beforehand that the mountain tunnel was closed.",
+          "exampleSq": "Askush nuk na kishte paralajmëruar paraprakisht se tuneli malor ishte mbyllur.",
+          "collocations": [
+            "book beforehand",
+            "know beforehand"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-08",
+      "lemma": "earlier",
+      "pos": "adverb",
+      "ipaUs": "/ˈɜːrliər/",
+      "ipaUk": "/ˈɜːliə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "më herët / më parë",
+          "exampleEn": "By the time we reached the platform, the coach had left ten minutes earlier.",
+          "exampleSq": "Derisa mbërritëm në peron, autobusi ishte nisur dhjetë minuta më herët.",
+          "collocations": [
+            "ten minutes earlier",
+            "earlier that day"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-09",
+      "lemma": "formerly",
+      "pos": "adverb",
+      "ipaUs": "/ˈfɔːrmərli/",
+      "ipaUk": "/ˈfɔːməli/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "dikur / më parë (në një status ose emër të mëparshëm)",
+          "exampleEn": "The boutique hotel near the harbor had formerly been a customs house.",
+          "exampleSq": "Hoteli i vogël pranë portit dikur kishte qenë godinë dogane.",
+          "collocations": [
+            "formerly known as",
+            "formerly employed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-10",
+      "lemma": "afterward",
+      "pos": "adverb",
+      "ipaUs": "/ˈæftərwərd/",
+      "ipaUk": "/ˈɑːftəwəd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "më pas / pas kësaj",
+          "exampleEn": "We missed the morning ferry, but afterward we had a wonderful lunch by the bay.",
+          "exampleSq": "Humbëm tragetin e mëngjesit, por më pas hëngrëm një drekë të mrekullueshme buzë gjirit.",
+          "collocations": [
+            "shortly afterward",
+            "immediately afterward"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-11",
+      "lemma": "subsequently",
+      "pos": "adverb",
+      "ipaUs": "/ˈsʌbsɪkwəntli/",
+      "ipaUk": "/ˈsʌbsɪkwəntli/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "më vonë / pas kësaj (në stil më formal)",
+          "exampleEn": "The evening flight was delayed and subsequently canceled due to fog.",
+          "exampleSq": "Fluturimi i mbrëmjes u vonua dhe më pas u anulua për shkak të mjegullës.",
+          "collocations": [
+            "subsequently canceled",
+            "subsequently discovered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-12",
+      "lemma": "ultimately",
+      "pos": "adverb",
+      "ipaUs": "/ˈʌltɪmətli/",
+      "ipaUk": "/ˈʌltɪmətli/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "më në fund / në fund të fundit",
+          "exampleEn": "After two transfers and a long delay, we ultimately reached Corfu before sunset.",
+          "exampleSq": "Pas dy transferimeve dhe një vonese të gjatë, më në fund mbërritëm në Korfuz para perëndimit.",
+          "collocations": [
+            "ultimately decided",
+            "ultimately succeeded"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-13",
+      "lemma": "instantly",
+      "pos": "adverb",
+      "ipaUs": "/ˈɪnstəntli/",
+      "ipaUk": "/ˈɪnstəntli/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "menjëherë / në çast",
+          "exampleEn": "When she checked her pocket, she instantly knew she had dropped her rail pass.",
+          "exampleSq": "Kur kontrolloi xhepin, ajo e kuptoi menjëherë se i kishte rënë bileta e trenit.",
+          "collocations": [
+            "instantly realized",
+            "respond instantly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-14",
+      "lemma": "abruptly",
+      "pos": "adverb",
+      "ipaUs": "/əˈbrʌptli/",
+      "ipaUk": "/əˈbrʌptli/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "papritmas / befas / prerazi",
+          "exampleEn": "The boarding call stopped abruptly because a technical warning had appeared.",
+          "exampleSq": "Thirrja për imbarkim u ndal papritmas sepse ishte shfaqur një sinjal teknik.",
+          "collocations": [
+            "stop abruptly",
+            "end abruptly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-15",
+      "lemma": "barely",
+      "pos": "adverb",
+      "ipaUs": "/ˈbɛrli/",
+      "ipaUk": "/ˈbeəli/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mezi / sapo / gati fare",
+          "exampleEn": "We had barely stepped off the coach when the downpour began.",
+          "exampleSq": "Mezi kishim zbritur nga autobusi kur filloi rrebeshi.",
+          "collocations": [
+            "barely had time",
+            "had barely arrived"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-16",
+      "lemma": "scarcely",
+      "pos": "adverb",
+      "ipaUs": "/ˈskɛrsli/",
+      "ipaUk": "/ˈskeəsli/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mezi / pothuajse fare",
+          "exampleEn": "I could scarcely believe that the hotel had lost my paid reservation.",
+          "exampleSq": "Mezi mund ta besoja se hoteli e kishte humbur rezervimin tim të paguar.",
+          "collocations": [
+            "scarcely believe",
+            "had scarcely begun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-17",
+      "lemma": "harbor",
+      "pos": "noun",
+      "ipaUs": "/ˈhɑːrbər/",
+      "ipaUk": "/ˈhɑːbə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "port / liman detar",
+          "exampleEn": "By the time they arrived at the harbor, the morning hydrofoil had already sailed.",
+          "exampleSq": "Derisa mbërritën në port, anija e shpejtë e mëngjesit tashmë kishte lundruar.",
+          "collocations": [
+            "reach the harbor",
+            "harbor entrance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-18",
+      "lemma": "vessel",
+      "pos": "noun",
+      "ipaUs": "/ˈvɛsəl/",
+      "ipaUk": "/ˈvɛsəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "anije / mjet lundrues",
+          "exampleEn": "The larger vessel had been inspected twice before passengers were allowed aboard.",
+          "exampleSq": "Anija më e madhe ishte inspektuar dy herë para se pasagjerët të lejoheshin në bord.",
+          "collocations": [
+            "passenger vessel",
+            "board a vessel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-19",
+      "lemma": "dock",
+      "pos": "noun",
+      "ipaUs": "/dɑːk/",
+      "ipaUk": "/dɒk/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mol / skelë ankorimi",
+          "exampleEn": "Only a few gulls remained on the empty dock after the ferry pulled away.",
+          "exampleSq": "Vetëm disa pulëbardha mbetën në molin e zbrazët pasi trageti u largua.",
+          "collocations": [
+            "leave the dock",
+            "empty dock"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-20",
+      "lemma": "crossing",
+      "pos": "noun",
+      "ipaUs": "/ˈkrɔːsɪŋ/",
+      "ipaUk": "/ˈkrɒsɪŋ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kalim detar (me traget ose anije)",
+          "exampleEn": "The afternoon crossing from Saranda to Corfu was remarkably smooth.",
+          "exampleSq": "Kalimi i pasdites nga Saranda në Korfuz ishte jashtëzakonisht i qetë.",
+          "collocations": [
+            "ferry crossing",
+            "rough crossing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-21",
+      "lemma": "voyage",
+      "pos": "noun",
+      "ipaUs": "/ˈvɔɪɪdʒ/",
+      "ipaUk": "/ˈvɔɪɪdʒ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "udhëtim detar / lundrim",
+          "exampleEn": "They had packed warm jackets because the night voyage across the Adriatic could be windy.",
+          "exampleSq": "Ata kishin marrë xhaketa të ngrohta sepse lundrimi i natës nëpër Adriatik mund të kishte erë.",
+          "collocations": [
+            "sea voyage",
+            "overnight voyage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-22",
+      "lemma": "diversion",
+      "pos": "noun",
+      "ipaUs": "/daɪˈvɜːrʒən/",
+      "ipaUk": "/daɪˈvɜːʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "devijim (i rrugës ose fluturimit)",
+          "exampleEn": "A sudden road diversion added forty minutes to our trip to the port.",
+          "exampleSq": "Një devijim i papritur rruge na shtoi dyzet minuta në udhëtimin drejt portit.",
+          "collocations": [
+            "traffic diversion",
+            "flight diversion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-23",
+      "lemma": "stopover",
+      "pos": "noun",
+      "ipaUs": "/ˈstɑːpoʊvər/",
+      "ipaUk": "/ˈstɒpəʊvə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "ndalesë tranzit (mes dy fluturimeve)",
+          "exampleEn": "Because of the storm in Tirana, our ninety-minute stopover in Vienna disappeared.",
+          "exampleSq": "Për shkak të stuhisë në Tiranë, ndalesa jonë nëntëdhjetë-minutëshe në Vjenë u zhduk.",
+          "collocations": [
+            "short stopover",
+            "overnight stopover"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-24",
+      "lemma": "connection",
+      "pos": "noun",
+      "ipaUs": "/kəˈnɛkʃən/",
+      "ipaUk": "/kəˈnɛkʃən/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "fluturim ose tren lidhës (tranzit)",
+          "exampleEn": "She sprinted across the terminal, yet she still missed her connection to Amsterdam.",
+          "exampleSq": "Ajo vrapoi me shpejtësi nëpër terminal, por prapë e humbi fluturimin lidhës për në Amsterdam.",
+          "collocations": [
+            "miss a connection",
+            "tight connection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-25",
+      "lemma": "transfer",
+      "pos": "noun",
+      "ipaUs": "/ˈtrænsfɜːr/",
+      "ipaUk": "/ˈtrænsfɜː/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "transferim (transport i organizuar nga aeroporti/porti në hotel)",
+          "exampleEn": "By the time we cleared customs, our pre-booked airport transfer had already left.",
+          "exampleSq": "Derisa kaluam doganën, transferimi ynë i rezervuar nga aeroporti tashmë ishte nisur.",
+          "collocations": [
+            "airport transfer",
+            "private transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u03-26",
+      "lemma": "coach",
+      "pos": "noun",
+      "ipaUs": "/koʊtʃ/",
+      "ipaUk": "/kəʊtʃ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "autobus ndërqytetas (për distanca të gjata)",
+          "exampleEn": "The coastal coach had been delayed by fog along the mountain pass.",
+          "exampleSq": "Autobusi ndërqytetas bregdetar ishte vonuar nga mjegulla përgjatë qafës malore.",
+          "collocations": [
+            "long-distance coach",
+            "board a coach"
           ]
         }
       ]
@@ -126,122 +678,99 @@
     {
       "id": "b1-u03-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Çfarë do të thotë 'realize' në anglisht? (Kujdes mikun e rremë!)",
+      "promptSq": "Kujdes mikun e rremë! Çfarë do të thotë në të vërtetë folja 'realize' në fjalinë: \"At the dock, I realized I had left my tickets on the coach\"?",
       "options": [
-        "kuptoj / vetëdijesohem për diçka",
-        "realizoj / ndërtoj një projekt",
-        "anuloj një takim",
-        "Meqë ra fjala, nuk kam qenë kurrë atje."
+        "kuptova papritur / u bëra i vetëdijshëm",
+        "realizova një plan ndërtimi në port",
+        "rezervova paraprakisht një kalim",
+        "harrova plotësisht orën e takimit tonë"
       ],
       "correctIndex": 0,
       "errorTags": [
         "ALB_FALSE_FRIEND"
       ],
-      "explanationSq": "'Realize' në anglisht do të thotë 'kuptoj papritur' (jo 'realizoj një projekt', që thuhet 'carry out / achieve')."
+      "explanationSq": "'Realize' është mik i rremë për shqipfolësit: do të thotë 'kuptoj papritur / vetëdijesohem', kurse 'realizoj një projekt' thuhet 'achieve' ose 'carry out'."
     },
     {
       "id": "b1-u03-l1-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh fjalët me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "discover",
-          "sq": "zbuloj"
-        },
-        {
-          "id": "p2",
-          "en": "meanwhile",
-          "sq": "ndërkohë"
-        },
-        {
-          "id": "p3",
-          "en": "relief",
-          "sq": "lehtësim"
-        },
-        {
-          "id": "p4",
-          "en": "unexpected",
-          "sq": "i papritur"
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon për 'paraprakisht / më përpara' (një fjalë):",
+      "sentenceWithBlank": "Had anyone warned you ___ that the morning ferry was moving to another dock?",
+      "accepted": [
+        "beforehand",
+        "previously",
+        "earlier"
       ],
       "errorTags": [],
-      "explanationSq": "Fjalë të rëndësishme për rrëfimet e nivelit B1."
+      "explanationSq": "'Beforehand' (ose 'previously / earlier') do të thotë 'paraprakisht / më herët', duke lidhur paralajmërimin me kohën para nisjes."
     },
     {
       "id": "b1-u03-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "What a relief! They found our missing luggage.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh përkthimin e saktë në shqip:",
+      "audioTextEn": "What a relief! Our checked bags had arrived on the earlier flight.",
       "options": [
-        "Çfarë lehtësimi! E gjetën bagazhin tonë të humbur.",
-        "Ndërkohë humbëm edhe pasaportat.",
-        "Ishte një takim i papritur.",
-        "Çështja është se selia u mbyll."
+        "Çfarë lehtësimi! Valixhet tona kishin mbërritur me fluturimin e mëparshëm.",
+        "Sa habi! Autobusi i aeroportit ishte nisur dhjetë minuta më herët.",
+        "Fatkeqësisht, ndalesa tranzit në Vjenë u anulua për shkak të erës.",
+        "Mezi arritëm në port para se anija të largohej nga moli kryesor."
       ],
       "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'What a relief!' = Çfarë lehtësimi!"
+      "explanationSq": "'What a relief!' = Çfarë lehtësimi! dhe 'had arrived on the earlier flight' = kishin mbërritur me fluturimin e mëparshëm."
     },
     {
       "id": "b1-u03-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me parafjalën pas 'miss out':",
-      "sentenceWithBlank": "Book early or you'll miss out ___ the best seats.",
+      "promptSq": "Plotëso me parafjalën e duhur pas shprehjes 'miss out':",
+      "sentenceWithBlank": "Reserve your cabin beforehand or you'll miss out ___ the quietest deck.",
       "accepted": [
         "on"
-      ],
-      "options": [
-        "on",
-        "at",
-        "in",
-        "from"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Gjithmonë thuhet 'miss out on something'."
+      "explanationSq": "Shprehja e plotë është gjithmonë 'miss out on something' (humbas rastin për diçka)."
     },
     {
       "id": "b1-u03-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ishte krejt e papritur.",
+      "promptSq": "Përkthe në anglisht duke përdorur 'unforeseen': Ishte një devijim i paparashikuar.",
       "acceptedEn": [
-        "It was completely unexpected.",
-        "It was unexpected."
+        "It was an unforeseen diversion.",
+        "That was an unforeseen diversion."
       ],
-      "hintSq": "Mos harro kryefjalën 'It'.",
+      "hintSq": "Mos harro kryefjalën 'It' dhe nyjën 'an' para 'unforeseen'.",
       "errorTags": [
-        "ALB_SUBJECT_DROP"
+        "ALB_SUBJECT_DROP",
+        "ALB_ARTICLE_OMISSION"
       ],
-      "explanationSq": "'It was unexpected.'"
+      "explanationSq": "Në anglisht kryefjala 'It' nuk hiqet kurrë, dhe para 'unforeseen' (tingull zanor) përdoret nyja 'an': 'It was an unforeseen diversion.'"
     },
     {
       "id": "b1-u03-l01-vocab-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kur shkova në shtëpi, kuptova se i kisha harruar çelësat në punë.\"",
+      "promptSq": "Ndërto fjalinë: \"Ajo e njohu menjëherë shoferin që kishte pritur në port.\"",
       "tokens": [
-        "When",
-        "I",
-        "got",
-        "home",
-        "I",
-        "realized",
-        "I",
+        "She",
+        "instantly",
+        "recognized",
+        "the",
+        "driver",
+        "who",
         "had",
-        "left",
-        "my",
-        "keys",
+        "waited",
         "at",
-        "work",
-        "to",
-        "is",
-        "are"
+        "the",
+        "harbor",
+        "have",
+        "waiting",
+        "on"
       ],
       "acceptedEn": [
-        "When I got home, I realized I had left my keys at work."
+        "She instantly recognized the driver who had waited at the harbor."
       ],
-      "explanationSq": "Përkthimi i saktë: \"When I got home, I realized I had left my keys at work.\".",
+      "explanationSq": "'Instantly recognized' (njohu menjëherë) ndiqet nga Past Perfect 'had waited' për veprimin që kishte ndodhur më herët në port.",
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
@@ -249,29 +778,98 @@
     {
       "id": "b1-u03-l01-vocab-ex08",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Ata zbuluan se muzeu ishte mbyllur një orë më parë.\"",
+      "promptSq": "Ndërto fjalinë: \"Mezi kishim mbërritur në mol kur anija u nis.\"",
       "tokens": [
-        "They",
-        "discovered",
-        "that",
-        "the",
-        "museum",
+        "We",
         "had",
-        "closed",
-        "an",
-        "hour",
-        "earlier",
-        "to",
-        "is",
-        "are"
+        "barely",
+        "reached",
+        "the",
+        "dock",
+        "when",
+        "the",
+        "vessel",
+        "departed",
+        "didn't",
+        "have",
+        "arriving"
       ],
       "acceptedEn": [
-        "They discovered that the museum had closed an hour earlier."
+        "We had barely reached the dock when the vessel departed."
       ],
-      "explanationSq": "Përkthimi i saktë: \"They discovered that the museum had closed an hour earlier.\".",
+      "explanationSq": "'Had barely reached' (mezi kishim mbërritur) nuk merr kurrë mohim shtesë ('didn't') sepse 'barely' është vetë fjalë me vlerë mohuese.",
+      "errorTags": [
+        "ALB_WORD_ORDER",
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "b1-u03-l01-vocab-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjalë plotëson më natyrshëm kontekstin e fluturimeve: \"Because our plane from Tirana arrived late, we missed our ___ to Zurich\"?",
+      "options": [
+        "overnight voyage",
+        "connection",
+        "empty harbor dock",
+        "seaside ferry crossing"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Kur një fluturim vonohet dhe humbet avionin tjetër pasues, përdoret 'miss a connection' (humbas fluturimin lidhës)."
+    },
+    {
+      "id": "b1-u03-l01-vocab-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me një fjalë nga fjalori që do të thotë 'zbuloj (një gabim ose fakt të fshehur)' në formën e shkuar (-ed):",
+      "sentenceWithBlank": "After reviewing the logs, the agent ___ why our airport transfer had never shown up.",
+      "accepted": [
+        "uncovered"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Uncover → uncovered' përdoret për të zbuluar një gabim, shkak ose fakt që nuk dihej më parë."
+    },
+    {
+      "id": "b1-u03-l01-vocab-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht duke përdorur 'previously': Ata kishin rezervuar më parë një transferim nga aeroporti.",
+      "acceptedEn": [
+        "They had previously booked an airport transfer.",
+        "They had previously reserved an airport transfer.",
+        "They'd previously booked an airport transfer."
+      ],
+      "hintSq": "Vendose 'previously' mes 'had' dhe foljes V3 ('booked' ose 'reserved').",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Ndajfolja 'previously' qëndron mes foljes ndihmëse 'had' dhe pjesores V3: 'They had previously booked an airport transfer.'"
+    },
+    {
+      "id": "b1-u03-l01-vocab-ex12",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo njoftimin dhe zgjidh çfarë kishte ndodhur fillimisht:",
+      "audioTextEn": "The coach stopped abruptly because heavy fog had closed the coastal pass earlier.",
+      "options": [
+        "Autobusi u nis më herët sepse rruga bregdetare ishte bosh.",
+        "Mjegulla e dendur e kishte mbyllur më herët qafën bregdetare.",
+        "Shoferi e njohu menjëherë pasagjerin që kishte humbur tragetin.",
+        "Kalimi detar u shty pasdite për shkak të një devijimi të rrugës."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Heavy fog had closed the coastal pass earlier' tregon shkakun që kishte ndodhur MË PARË para se autobusi të ndalonte papritmas ('stopped abruptly')."
+    },
+    {
+      "id": "b1-u03-l01-vocab-ex13",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur 'ultimately': Më në fund, ata kapën kalimin e pasdites.",
+      "acceptedEn": [
+        "Ultimately, they caught the afternoon crossing.",
+        "Ultimately they caught the afternoon crossing.",
+        "They ultimately caught the afternoon crossing."
+      ],
+      "hintSq": "Përdor 'caught' (koha e shkuar e 'catch') dhe 'afternoon crossing'.",
+      "errorTags": [],
+      "explanationSq": "'Ultimately' (më në fund) jep rezultatin përfundimtar të rrëfimit: 'Ultimately, they caught the afternoon crossing.'"
     }
   ]
 }

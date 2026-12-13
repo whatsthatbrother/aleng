@@ -56,6 +56,7 @@ const writingGenreLabelSq: Record<WritingPromptData["genre"], string> = {
   routine: "Rutinë",
   message: "Mesazh",
   email: "Email",
+  essay: "Ese",
 };
 
 interface PracticeHubProps {

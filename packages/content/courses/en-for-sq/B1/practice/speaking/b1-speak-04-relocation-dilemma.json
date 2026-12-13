@@ -1,0 +1,114 @@
+{
+  "id": "b1-speak-04-relocation-dilemma",
+  "cefr": "B1",
+  "titleSq": "Dilema e shpërnguljes për një ofertë pune jashtë vendit",
+  "settingSq": "Po bisedon me Besën, këshilltaren tënde të karrierës, për një ofertë pune në teknologji/financa në Mynih dhe po peshon qiranë, kursimet dhe perspektivat e karrierës duke përdorur Kushtoren e Dytë.",
+  "aiPersonaName": "Besa",
+  "aiPersonaRoleSq": "Këshilltare Karriere",
+  "xp": 30,
+  "goalsSq": [
+    "Shpreh dilemën dhe skenarin hipotetik me 'If I moved / relocated...'",
+    "Krahason kompromisin mes pagës së lartë dhe qirasë së kushtueshme ('trade-off', 'costly', 'savings')",
+    "Kërkon këshillë me 'What would you do if you were in my shoes?'",
+    "Përfundon me një vendim të matur duke përdorur 'could', 'might' ose 'take a chance'"
+  ],
+  "targetPhrases": [
+    "If I relocated to Munich, I would...",
+    "What would you do if you were in my shoes?",
+    "It's a tough trade-off between rent and career prospects.",
+    "I could build solid savings if I budgeted carefully.",
+    "It's easier said than done, so I need to think twice."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Congratulations on the tech-finance offer in Munich! You look torn, though. What's holding you back from accepting right away?",
+      "aiTranslationSq": "Urime për ofertën në teknologji-financa në Mynih! Megjithatë dukesh i/e lëkundur. Çfarë po të pengon ta pranosh menjëherë?",
+      "goalSq": "Shpjego dilemën duke përdorur 'make up my mind' ose 'If I relocated...'",
+      "hintEn": "Honestly, I can't make up my mind. If I relocated to Munich, I would leave my family and my current network behind.",
+      "acceptedKeywords": [
+        "relocated",
+        "moved",
+        "mind",
+        "dilemma",
+        "family",
+        "would",
+        "munich",
+        "leave"
+      ],
+      "sampleReplyEn": "Honestly, I can't make up my mind yet. If I relocated to Munich, I would gain amazing experience, but I would miss my family and friends."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "That's a very real dilemma. How do the numbers look? Would the higher salary cover rent, deposit, and monthly utilities comfortably?",
+      "aiTranslationSq": "Kjo është një dilemë shumë reale. Si duken shifrat? A do t'i mbulonte paga më e lartë qiranë, garancinë dhe faturat mujore rehatshëm?",
+      "goalSq": "Analizo financat hipotetike me 'affordable / costly / savings / budgeting'.",
+      "hintEn": "Housing is quite costly there, but if I budgeted sensibly, I could still build decent savings every month.",
+      "acceptedKeywords": [
+        "rent",
+        "costly",
+        "savings",
+        "budget",
+        "budgeted",
+        "could",
+        "affordable",
+        "utilities",
+        "salary"
+      ],
+      "sampleReplyEn": "Rent is definitely costly at first, especially the security deposit, but if I budgeted sensibly, I could still put away solid savings every month."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Smart budgeting makes a huge difference. What about the long-term career prospects—what would happen if you turned this offer down?",
+      "aiTranslationSq": "Buxhetimi i zgjuar bën diferencë të madhe. Po perspektivat afatgjata të karrierës — çfarë do të ndodhte sikur ta refuzoje këtë ofertë?",
+      "goalSq": "Përdor 'If I turned it down, I might...' dhe 'prospects' ose 'regret'.",
+      "hintEn": "If I turned it down, I might regret missing such strong international prospects.",
+      "acceptedKeywords": [
+        "might",
+        "would",
+        "regret",
+        "prospects",
+        "turned",
+        "opportunity",
+        "growth",
+        "career"
+      ],
+      "sampleReplyEn": "If I turned it down out of fear, I might regret missing such strong international career prospects for years."
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "You're weighing every angle carefully. Do you want to hear my honest perspective as a mentor?",
+      "aiTranslationSq": "Po e peshon çdo këndvështrim me kujdes. A do ta dëgjosh këndvështrimin tim të sinqertë si mentore?",
+      "goalSq": "Pyet Besën me shprehjen 'What would you do if you were in my shoes?'",
+      "hintEn": "Yes, please! What would you do if you were in my shoes?",
+      "acceptedKeywords": [
+        "shoes",
+        "were",
+        "would",
+        "advice",
+        "do",
+        "yes"
+      ],
+      "sampleReplyEn": "Yes, please! What would you do if you were in my shoes, especially with the relocation costs?"
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "If I were in your shoes, I'd ask the company for a relocation bonus or temporary flat coverage, and then take a chance for two years. How does that sound?",
+      "aiTranslationSq": "Sikur të isha në vendin tënd, do t'i kërkoja kompanisë një bonus shpërnguljeje ose mbulim të përkohshëm të apartamentit, dhe pastaj do ta provoja për dy vite. Si të duket kjo?",
+      "goalSq": "Prano idenë me 'feasible / sensible / take a chance' dhe një kushtore të dytë mbyllëse.",
+      "hintEn": "That's a very sensible suggestion. If they offered a relocation incentive, I would definitely take a chance and sign!",
+      "acceptedKeywords": [
+        "sensible",
+        "chance",
+        "feasible",
+        "incentive",
+        "bonus",
+        "offered",
+        "would",
+        "sign",
+        "agree"
+      ],
+      "sampleReplyEn": "That's a really sensible idea! If they offered a relocation incentive to cover the initial deposit, I would gladly take a chance and sign the contract."
+    }
+  ]
+}

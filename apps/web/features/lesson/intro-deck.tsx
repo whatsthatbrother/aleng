@@ -6,11 +6,14 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  CheckCircle2,
+  HelpCircle,
   MessageCircle,
   Sparkles,
   Table2,
   Turtle,
   Volume2,
+  XCircle,
 } from "lucide-react";
 import type { LearnBlock, LessonData } from "@aleng/content";
 import type { AccentPref } from "@/lib/progress/guest-store";
@@ -47,6 +50,76 @@ const registerLabels: Record<string, { label: string; color: string }> = {
       "bg-purple-500/15 text-purple-700 border-purple-500/30 dark:text-purple-300",
   },
 };
+
+function LearnCheckCard({
+  block,
+}: {
+  block: Extract<LearnBlock, { kind: "check" }>;
+}) {
+  const [selected, setSelected] = useState<number | null>(null);
+  const answered = selected !== null;
+  const isCorrect = selected === block.correctIndex;
+
+  return (
+    <Card className="border-sky-500/35 bg-sky-50/40 dark:bg-sky-950/20">
+      <CardContent className="p-4 space-y-2.5">
+        <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-sky-700 dark:text-sky-400">
+          <HelpCircle className="h-3.5 w-3.5" />
+          {block.titleSq ?? "Kontroll i shpejtë"}
+        </div>
+        <p className="text-xs sm:text-sm font-semibold text-foreground leading-relaxed">
+          {block.promptSq}
+        </p>
+        <div className="grid gap-1.5">
+          {block.options.map((opt, oIdx) => {
+            const picked = selected === oIdx;
+            const rightOpt = oIdx === block.correctIndex;
+            let cls =
+              "border-border/80 bg-card text-foreground hover:border-sky-500/50";
+            if (answered) {
+              if (rightOpt) {
+                cls =
+                  "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300 font-semibold";
+              } else if (picked) {
+                cls =
+                  "border-rose-500 bg-rose-500/15 text-rose-800 dark:text-rose-300";
+              } else {
+                cls = "border-border/50 bg-card/50 text-muted-foreground";
+              }
+            }
+            return (
+              <button
+                key={oIdx}
+                type="button"
+                onClick={() => setSelected(oIdx)}
+                className={`flex items-center justify-between gap-2 rounded-lg border px-3 py-2 text-left text-xs sm:text-sm transition-colors ${cls}`}
+              >
+                <span>{opt}</span>
+                {answered && rightOpt && (
+                  <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" />
+                )}
+                {answered && picked && !rightOpt && (
+                  <XCircle className="h-4 w-4 shrink-0 text-rose-600 dark:text-rose-400" />
+                )}
+              </button>
+            );
+          })}
+        </div>
+        {answered && (
+          <p
+            className={`text-xs leading-relaxed rounded-lg px-2.5 py-2 ${
+              isCorrect
+                ? "bg-emerald-500/10 text-emerald-800 dark:text-emerald-300"
+                : "bg-amber-500/10 text-amber-900 dark:text-amber-200"
+            }`}
+          >
+            {block.explanationSq}
+          </p>
+        )}
+      </CardContent>
+    </Card>
+  );
+}
 
 function LearnBlocksView({
   blocks,
@@ -174,6 +247,10 @@ function LearnBlocksView({
               </CardContent>
             </Card>
           );
+        }
+
+        if (block.kind === "check") {
+          return <LearnCheckCard key={idx} block={block} />;
         }
 
         return (

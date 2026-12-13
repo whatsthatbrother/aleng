@@ -1,51 +1,45 @@
 {
   "id": "b1-u02-l04-checkpoint",
   "unitId": "b1-u02-second-conditional",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Situata hipotetike dhe ëndrrat (Second Conditional)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 6,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u02-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë e saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë në Kushtoren e Dytë:",
       "options": [
-        "If I would be rich, I'd travel.",
-        "If I was rich, I will travel.",
-        "If I were rich, I would travel.",
-        "If I were rich, I will travel."
+        "If I would be autonomous, I'd travel.",
+        "If I was financially autonomous, I will travel.",
+        "If I were financially autonomous, I would travel.",
+        "If I were financially autonomous, I will travel all year."
       ],
       "correctIndex": 2,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Kushtorja e dytë: 'If + were/Past Simple, would + folje'."
+      "explanationSq": "Kushtorja e dytë kërkon 'If + were/Past Simple, would + V1' — kurrë 'would' pas 'if' ose 'will' në pjesën kryesore."
     },
     {
       "id": "b1-u02-l4-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me parafjalën e duhur:",
-      "sentenceWithBlank": "Good companies invest ___ their employees' training.",
+      "promptSq": "Plotëso me parafjalën e duhur pas foljes 'invest':",
+      "sentenceWithBlank": "Forward-thinking companies invest ___ their employees' long-term growth and training.",
       "accepted": [
         "in"
-      ],
-      "options": [
-        "in",
-        "on",
-        "to",
-        "for"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Gjithmonë 'invest in'."
+      "explanationSq": "Pas foljes 'invest' përdoret gjithmonë parafjala 'in' ('invest in something')."
     },
     {
       "id": "b1-u02-l4-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Po ta dija përgjigjen, do të ta thoja.",
+      "promptSq": "Ndërto fjalinë: \"Po ta dija përgjigjen, do të ta thoja menjëherë.\"",
       "tokens": [
         "If",
         "I",
@@ -56,80 +50,155 @@
         "would",
         "tell",
         "you",
+        "immediately",
+        "say",
         "to",
-        "is",
-        "are"
+        "will"
       ],
       "acceptedEn": [
-        "If I knew the answer, I would tell you."
+        "If I knew the answer, I would tell you immediately."
       ],
       "errorTags": [
         "ALB_SAY_TELL",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Tell you' pa 'to'."
+      "explanationSq": "'Tell you' përdoret drejtpërdrejt pa 'to' (kurse 'say' kërkon 'to you'); pas 'If I' shkon Past Simple ('knew')."
     },
     {
       "id": "b1-u02-l4-ex4",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Nuk po vendos dot.",
+      "promptSq": "Përkthe duke përdorur idiomën B1: Të dyja opsionet kanë avantazhe, ndaj nuk po vendos dot.",
       "acceptedEn": [
-        "I can't make up my mind.",
-        "I cannot make up my mind.",
-        "I can't decide."
+        "Both options have advantages, so I can't make up my mind.",
+        "Both options have advantages, so I cannot make up my mind.",
+        "Both options have pros, so I can't make up my mind.",
+        "Both options have advantages, so I can't decide."
       ],
       "hintSq": "Përdor idiomën 'make up my mind'.",
       "errorTags": [],
-      "explanationSq": "'I can't make up my mind.'"
+      "explanationSq": "'I can't make up my mind' = nuk po vendos dot."
     },
     {
       "id": "b1-u02-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "Having remote work gives me the freedom to travel.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "If remote work gave me greater freedom, I would settle in a quiet coastal town and lower my living costs.",
       "options": [
-        "Nuk kam kohë të udhëtoj.",
-        "Sfida ishte shumë e madhe.",
-        "Më lejo të të kujtoj se...",
-        "Puna në distancë më jep lirinë të udhëtoj."
+        "Puna në zyrë më dha lirinë të shpërngulesha në kryeqytet dhe të rrisja shpenzimet mujore.",
+        "Qytetet bregdetare janë tepër të zhurmshme, ndaj nuk do të pranoja punë në distancë.",
+        "Kam vendosur tashmë të blej një apartament në bregdet sepse qiraja u ul këtë muaj.",
+        "Sikur puna në distancë të më jepte më shumë liri, do të vendosesha në një qytet të qetë bregdetar dhe do të ulja kostot e jetesës."
       ],
       "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'Freedom to travel' = liria për të udhëtuar."
+      "explanationSq": "'Gave me greater freedom' = të më jepte më shumë liri; 'settle in a quiet coastal town' = të vendosesha në një qytet të qetë bregdetar."
     },
     {
       "id": "b1-u02-l4-ex6",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë (kujdes formën e foljes pas 'Imagine'):",
       "tokens": [
         "Imagine",
-        "having",
+        "launching",
         "your",
         "own",
-        "business",
+        "profitable",
+        "venture",
         "someday"
       ],
       "acceptedEn": [
-        "Imagine having your own business someday."
+        "Imagine launching your own profitable venture someday."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Pas 'imagine' vjen folja me '-ing'."
+      "explanationSq": "Pas 'imagine' folja tjetër merr gjithmonë '-ing' ('Imagine launching...'), dhe mbiemri 'profitable' qëndron para emrit 'venture'."
     },
     {
       "id": "b1-u02-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"risk\"?",
+      "promptSq": "Cila fjali përdor saktë dallimin mes 'sensible' (i arsyeshëm) dhe mikut të rremë 'sensitive' (i ndjeshëm)?",
       "options": [
-        "çdo ditë",
-        "në kohë",
-        "në mëngjes",
-        "rrezik / risk"
+        "Asking for a lower deposit was very sensitive.",
+        "Signing a clear lease before paying is a sensible step.",
+        "She took a sensitive financial risk after studying the revenue.",
+        "Comparing monthly utilities is a sensitive habit before relocating."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'A sensible step' = një hap i arsyeshëm dhe i mençur; 'sensitive' përdoret për ndjeshmëri emocionale ose fizike."
+    },
+    {
+      "id": "b1-u02-l04-checkpoint-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me emrin në shumës për faturat bazë mujore (ujë, energji, ngrohje):",
+      "sentenceWithBlank": "If we didn't pay such steep monthly ___, we could put more money into our savings account.",
+      "accepted": [
+        "utilities"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Monthly utilities' janë shërbimet dhe faturat bazë të banesës (ujë, drita, ngrohje)."
+    },
+    {
+      "id": "b1-u02-l04-checkpoint-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Pronarja sapo të njoftoi se do ta ulë qiranë nëse firmos sot pasdite (një mundësi reale sot). Cila fjali përdor Kushtoren e duhur?",
+      "options": [
+        "If I signed the lease today, she'd lower rent.",
+        "If I would sign the lease today, she will lower the rent.",
+        "If I sign the lease today, she would lower the monthly rent.",
+        "If I sign the lease today, she will lower the rent."
       ],
       "correctIndex": 3,
-      "explanationSq": "\"risk\" do të thotë \"rrezik / risk\". Shembull: \"Sometimes you need to take a calculated risk.\"",
-      "errorTags": []
+      "errorTags": [],
+      "explanationSq": "Për një situatë reale me gjasa të larta sot përdoret Kushtorja e Parë: 'If + Present Simple (sign), will + V1 (will lower)'."
+    },
+    {
+      "id": "b1-u02-l04-checkpoint-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Shndërro faktin real në Kushtoren e Dytë: \"Nuk kemi financim të mjaftueshëm, ndaj nuk mund ta zgjerojmë startup-in.\" → \"Sikur të kishim financim të mjaftueshëm, do të mund ta zgjeronim startup-in.\"",
+      "acceptedEn": [
+        "If we had enough funding, we could expand the startup.",
+        "If we had sufficient funding, we could expand the startup.",
+        "If we had enough funding, we could grow the startup.",
+        "If we had sufficient funding, we could grow the startup."
+      ],
+      "hintSq": "Përdor 'funding' (pa 'a'!) dhe 'could expand'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Funding' është emër i panumërueshëm (pa 'a' dhe pa '-s'); 'could expand' shpreh aftësinë hipotetike."
+    },
+    {
+      "id": "b1-u02-l04-checkpoint-ex11",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen që mungon në shprehjen 'pesho anët pozitive dhe negative':",
+      "sentenceWithBlank": "Before accepting a costly relocation, it is wise to ___ the pros and cons carefully.",
+      "accepted": [
+        "weigh"
+      ],
+      "errorTags": [],
+      "explanationSq": "Shprehja e plotë është 'weigh the pros and cons' (kujdes drejtshkrimin e foljes 'weigh', jo 'weight')."
+    },
+    {
+      "id": "b1-u02-l04-checkpoint-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe këshillën e plotë B1: Sikur të isha në vendin tënd, do të mendohesha dy herë para se të merrja një kredi hipotekore.",
+      "acceptedEn": [
+        "If I were in your shoes, I would think twice before taking out a mortgage.",
+        "If I were in your shoes, I'd think twice before taking out a mortgage.",
+        "If I were in your shoes, I would think twice before getting a mortgage.",
+        "If I were in your shoes, I'd think twice before getting a mortgage.",
+        "If I were you, I would think twice before taking out a mortgage.",
+        "If I were you, I'd think twice before getting a mortgage."
+      ],
+      "hintSq": "Përdor 'If I were in your shoes', 'think twice before + -ing' dhe 'a mortgage'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'Think twice before taking out / getting a mortgage' kombinon idiomën, gerundin pas 'before' dhe nyjën 'a' te 'a mortgage'."
     }
   ]
 }

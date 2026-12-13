@@ -3,8 +3,8 @@
   "cefr": "B1",
   "titleEn": "Negotiating a Project Deadline",
   "titleSq": "Negocimi i afatit të projektit",
-  "settingSq": "Një takim i shkurtër në zyrë mes menaxheres dhe zhvilluesit për një afat të ngjeshur.",
-  "estMinutes": 4,
+  "settingSq": "Një takim i shkurtër në zyrë mes menaxheres dhe zhvilluesit për ecurinë e sprintit dhe një afat të ngjeshur.",
+  "estMinutes": 5,
   "xp": 25,
   "speakers": [
     {
@@ -23,72 +23,135 @@
       "id": "t1",
       "speakerId": "mira",
       "textEn": "Gent, have you been working on the analytics dashboard since Monday?",
-      "translationSq": "Gent, a ke punuar te paneli i statistikave që të hënën?"
+      "translationSq": "Gent, a po punon te paneli i statistikave që të hënën?"
     },
     {
       "id": "t2",
       "speakerId": "gent",
-      "textEn": "Yes, I have. To be honest, the new data filter turned out to be trickier than we expected.",
-      "translationSq": "Po, kam punuar. Të jem i sinqertë, filtri i ri i të dhënave doli më i ndërlikuar nga sa prisnim."
+      "textEn": "Yes, I have. I've been troubleshooting the new data filter for three days, and it turned out trickier than we expected.",
+      "translationSq": "Po, kam punuar. Kam tri ditë që po zgjidh problemet e filtrit të ri të të dhënave dhe doli më i ndërlikuar nga sa prisnim."
     },
     {
       "id": "t3",
       "speakerId": "mira",
-      "textEn": "I see. Do you think you can manage to finish it before Thursday afternoon?",
-      "translationSq": "Kuptoj. A mendon se ia del ta përfundosh para të enjtes pasdite?"
+      "textEn": "How much of this sprint have you actually completed so far?",
+      "translationSq": "Sa pjesë të këtij sprinti ke përfunduar në fakt deri tani?"
     },
     {
       "id": "t4",
       "speakerId": "gent",
-      "textEn": "If I rushed it today, I might leave small bugs. What if we release the core charts tomorrow and deliver the filter on Friday?",
-      "translationSq": "Po ta nxitoja sot, mund të lija gabime të vogla. Po sikur t'i nxjerrim grafikët bazë nesër dhe ta dorëzojmë filtrin të premten?"
+      "textEn": "I've already compiled the core charts and revised the user permissions, so two of the three deliverables are ready.",
+      "translationSq": "I kam përmbledhur tashmë grafikët bazë dhe i kam rishikuar lejet e përdoruesve, kështu që dy nga tri detyrat janë gati."
     },
     {
       "id": "t5",
       "speakerId": "mira",
-      "textEn": "That makes total sense. Let's go with that compromise so the quality stays high.",
-      "translationSq": "Ka plotësisht kuptim. Ta bëjmë kështu me këtë kompromis që cilësia të mbetet e lartë."
+      "textEn": "That's solid advancement. Have you been coordinating with Elira on the visual prototype too?",
+      "translationSq": "Ky është përparim i fortë. A ke bashkërenduar punën me Elirën edhe për prototipin pamor?"
     },
     {
       "id": "t6",
       "speakerId": "gent",
-      "textEn": "Great—I'll keep you updated as soon as the core charts are approved.",
-      "translationSq": "Shkëlqyeshëm — do të të mbaj të përditësuar sapo të miratohen grafikët bazë."
+      "textEn": "We've been brainstorming layout fixes since Tuesday morning, and she has just polished the mobile view.",
+      "translationSq": "Kemi shkëmbyer ide për rregullimet e paraqitjes që të martën në mëngjes dhe ajo sapo e ka lëmuar pamjen në celular."
+    },
+    {
+      "id": "t7",
+      "speakerId": "mira",
+      "textEn": "Great. The client in Zurich has been asking for a preview, so can you finish the filter before Thursday afternoon?",
+      "translationSq": "Shkëlqyeshëm. Klienti në Cyrih ka kërkuar një pamje paraprake, prandaj a mund ta mbarosh filtrin para të enjtes pasdite?"
+    },
+    {
+      "id": "t8",
+      "speakerId": "gent",
+      "textEn": "To be honest, I've been working nonstop lately and I'm feeling quite drained. If I rushed the filter today, I might leave hidden bugs.",
+      "translationSq": "Të jem i sinqertë, kam punuar pa pushim kohët e fundit dhe ndihem mjaft i rraskapitur. Po ta nxitoja filtrin sot, mund të lija gabime të fshehta."
+    },
+    {
+      "id": "t9",
+      "speakerId": "mira",
+      "textEn": "I definitely don't want burnout on the team, and precision matters more than speed. What alternative would you suggest?",
+      "translationSq": "Patjetër nuk dua rraskapitje profesionale në ekip dhe saktësia ka më shumë rëndësi se shpejtësia. Çfarë alternative do të propozoje?"
+    },
+    {
+      "id": "t10",
+      "speakerId": "gent",
+      "textEn": "What if we release the core charts tomorrow morning and deliver the fully tested filter on Friday at noon?",
+      "translationSq": "Po sikur t'i nxjerrim grafikët bazë nesër në mëngjes dhe ta dorëzojmë filtrin plotësisht të testuar të premten në mesditë?"
+    },
+    {
+      "id": "t11",
+      "speakerId": "mira",
+      "textEn": "That sounds like a sensible compromise. Have you tracked how many test cases are left to run?",
+      "translationSq": "Tingëllon si një kompromis i arsyeshëm. A ke ndjekur sa raste testimi kanë mbetur për t'u ekzekutuar?"
+    },
+    {
+      "id": "t12",
+      "speakerId": "gent",
+      "textEn": "Yes, I've already run eighteen tests and only six complex ones remain. One extra day will guarantee high quality.",
+      "translationSq": "Po, kam kryer tashmë tetëmbëdhjetë teste dhe mbeten vetëm gjashtë raste të ndërlikuara. Një ditë shtesë do të garantojë cilësi të lartë."
+    },
+    {
+      "id": "t13",
+      "speakerId": "mira",
+      "textEn": "Agreed. I'll email the client this afternoon to explain the two-step schedule—thank you for speaking up early.",
+      "translationSq": "Dakord. Do t'i shkruaj klientit sot pasdite për t'i shpjeguar orarin me dy hapa — faleminderit që e ngrite çështjen herët."
+    },
+    {
+      "id": "t14",
+      "speakerId": "gent",
+      "textEn": "Thanks for understanding, Mira. I'll keep you updated as soon as the core charts pass final review tomorrow.",
+      "translationSq": "Faleminderit për mirëkuptimin, Mira. Do të të mbaj të përditësuar sapo grafikët bazë të kalojnë shqyrtimin përfundimtar nesër."
     }
   ],
   "quiz": [
     {
       "id": "dq1",
-      "promptSq": "Pse nuk do Genti ta dorëzojë filtrin e ri sot me ngut?",
+      "promptSq": "Pse nuk dëshiron Genti ta nxitojë filtrin e ri të të dhënave sot?",
       "options": [
-        "Sepse mund të lërë gabime (bugs) në kod.",
-        "Sepse nuk ka punuar që të hënën.",
-        "Sepse nuk i pëlqejnë grafikët bazë."
+        "Sepse mund të lërë gabime të fshehta në kod.",
+        "Sepse ende nuk e ka hapur panelin që të hënën.",
+        "Sepse Elira nuk e ka filluar pamjen e celularit.",
+        "Sepse klienti në Cyrih e anuloi porosinë dje."
       ],
       "correctIndex": 0,
-      "explanationSq": "Genti thotë: 'If I rushed it today, I might leave small bugs.'"
+      "explanationSq": "Genti shpjegon: 'If I rushed the filter today, I might leave hidden bugs.'"
     },
     {
       "id": "dq2",
-      "promptSq": "Cilin kompromis bien dakord Mira dhe Genti?",
+      "promptSq": "Cilat dy detyra i ka përfunduar tashmë Genti nga sprinti aktual?",
       "options": [
-        "Grafikët bazë nesër, kurse filtri të premten.",
-        "Ta shtyjnë projektin për muajin tjetër.",
-        "Ta fshijnë filtrin krejtësisht."
+        "Emailin e klientit dhe të gjitha testet finale.",
+        "Grafikët bazë dhe rishikimin e lejeve të përdoruesve.",
+        "Pamjen e celularit dhe takimin me ekipin e Cyrihut.",
+        "Filtrin e ri të të dhënave dhe gjashtë rastet e mbetura."
       ],
-      "correctIndex": 0,
-      "explanationSq": "'release the core charts tomorrow and deliver the filter on Friday.'"
+      "correctIndex": 1,
+      "explanationSq": "Genti thotë: 'I've already compiled the core charts and revised the user permissions.'"
     },
     {
       "id": "dq3",
-      "promptSq": "Si reagon Mira ndaj propozimit të Gentit?",
+      "promptSq": "Cilin kompromis me dy hapa bien dakord Mira dhe Genti?",
       "options": [
-        "E pranon sepse ruan cilësinë e lartë.",
-        "E refuzon menjëherë.",
-        "Thotë që s'ka kuptim."
+        "Ta shtyjnë krejt projektin për javën tjetër.",
+        "Të heqin dorë plotësisht nga testet e fundit.",
+        "Grafikët bazë nesër në mëngjes, kurse filtri të premten në mesditë.",
+        "Të dërgojnë vetëm pamjen e celularit pa grafikët."
       ],
-      "correctIndex": 0,
-      "explanationSq": "Mira thotë: 'That makes total sense. Let's go with that compromise...'"
+      "correctIndex": 2,
+      "explanationSq": "Genti propozon: 'release the core charts tomorrow morning and deliver the fully tested filter on Friday at noon.'"
+    },
+    {
+      "id": "dq4",
+      "promptSq": "Sa raste testimi kanë mbetur pa u ekzekutuar sipas Gentit?",
+      "options": [
+        "Tetëmbëdhjetë teste të plota.",
+        "Dy teste të shkurtra për celularin.",
+        "Asnjë, sepse i ka mbaruar të gjitha.",
+        "Vetëm gjashtë raste të ndërlikuara."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Genti thotë: 'I've already run eighteen tests and only six complex ones remain.'"
     }
   ]
 }

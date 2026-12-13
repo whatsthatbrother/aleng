@@ -1,0 +1,114 @@
+{
+  "id": "b1-speak-05-passing-on-manager-notes",
+  "cefr": "B1",
+  "titleSq": "Përcjellja e shënimeve nga takimi me klientin",
+  "settingSq": "Kolegu yt Danieli humbi telefonatën e mëngjesit me klientin sepse u bllokua në aeroport. Tani ai të telefonon dhe ti i përcjell me ligjëratë të zhdrejtë vendimet, pyetjet dhe paralajmërimet e menaxheres (Sarah) dhe të klientit.",
+  "aiPersonaName": "Daniel",
+  "aiPersonaRoleSq": "Koleg ekipi (Zhvillues i Lartë)",
+  "xp": 30,
+  "goalsSq": [
+    "Përcjell vendimin kryesor të menaxheres me 'she told us that...'",
+    "Raporton pyetjen e klientit me rend pohues duke përdorur 'he asked whether / if...'",
+    "Përcjell një paralajmërim me 'they warned us not to...'",
+    "Përmbledh këshillën dhe afatin e ri me 'she advised us to...' dhe 'she insisted that...'"
+  ],
+  "targetPhrases": [
+    "She told us that...",
+    "He asked whether...",
+    "They warned us not to...",
+    "She advised us to...",
+    "To cut a long story short..."
+  ],
+  "turns": [
+    {
+      "id": "st1",
+      "aiTextEn": "Hey! Sorry I missed the morning client call—my flight into Frankfurt was delayed. To cut a long story short, what did Sarah tell everyone about the project timeline?",
+      "aiTranslationSq": "Hej! Më fal që humba telefonatën e mëngjesit me klientin — fluturimi im për në Frankfurt u vonua. Për ta prerë shkurt, çfarë u tha Sarah të gjithëve për afatin e projektit?",
+      "goalSq": "Raporto çfarë tha menaxherja duke përdorur 'She told us that...' + zhvendosje kohe (backshift).",
+      "hintEn": "She told us that the client had approved the design, but the launch would move to Friday.",
+      "acceptedKeywords": [
+        "told",
+        "said",
+        "that",
+        "would",
+        "had",
+        "approved",
+        "timeline",
+        "friday"
+      ],
+      "sampleReplyEn": "No worries! She told us that the client had approved the new design, and she said we would launch the update on Friday."
+    },
+    {
+      "id": "st2",
+      "aiTextEn": "Okay, Friday sounds manageable. Did the client's technical lead ask anything specific about the mobile dashboard?",
+      "aiTranslationSq": "Në rregull, e premtja duket e menaxhueshme. A pyeti drejtuesi teknik i klientit diçka konkrete për panelin mobil?",
+      "goalSq": "Raporto pyetjen e klientit me 'He asked whether / if...' dhe rend pohues (pa 'do/did').",
+      "hintEn": "Yes, he asked whether we could test the mobile dashboard before Thursday afternoon.",
+      "acceptedKeywords": [
+        "asked",
+        "whether",
+        "if",
+        "could",
+        "dashboard",
+        "mobile",
+        "test",
+        "ready"
+      ],
+      "sampleReplyEn": "Yes, he asked whether our team could finish testing the mobile dashboard before Thursday afternoon."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Good to know—I can run those tests tomorrow morning. Were there any risks or warnings they mentioned during the call?",
+      "aiTranslationSq": "Mirë ta di — mund t'i bëj ato teste nesër në mëngjes. A përmendën ndonjë rrezik apo paralajmërim gjatë telefonatës?",
+      "goalSq": "Përcjell paralajmërimin duke përdorur strukturën 'They warned us not to...'.",
+      "hintEn": "Yes, they warned us not to skip the security check and not to share the pricing memo.",
+      "acceptedKeywords": [
+        "warned",
+        "not",
+        "to",
+        "security",
+        "skip",
+        "share",
+        "confidential",
+        "change"
+      ],
+      "sampleReplyEn": "Definitely. They warned us not to skip the final security check and reminded us to keep the pricing numbers strictly confidential."
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "Understood, I will keep those figures private. Did Sarah give any advice on how we should split the tasks today?",
+      "aiTranslationSq": "Kuptova, do t'i mbaj private ato shifra. A dha Sarah ndonjë këshillë se si duhet t'i ndajmë detyrat sot?",
+      "goalSq": "Raporto këshillën e menaxheres me 'She advised us to...' ose 'She urged us to...'.",
+      "hintEn": "She advised us to focus on the login bugs first and send her a short recap by four.",
+      "acceptedKeywords": [
+        "advised",
+        "urged",
+        "suggested",
+        "proposed",
+        "to",
+        "focus",
+        "recap",
+        "minutes"
+      ],
+      "sampleReplyEn": "She advised us to focus on the login bugs first and proposed holding a ten-minute recap call at four o'clock."
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "That makes everything clear. Should I send Sarah a quick note now, or did she say she would circulate the official minutes?",
+      "aiTranslationSq": "Kjo e bën gjithçka të qartë. A duhet t'i dërgoj Sarës një shënim të shkurtër tani, apo tha ajo se do ta shpërndante vetë procesverbalin zyrtar?",
+      "goalSq": "Konfirmo se ajo tha/premtoi se do të dërgonte procesverbalin dhe mbyll bisedën natyrshëm.",
+      "hintEn": "She said she would email the official minutes by noon, and she asked me to notify you once you landed.",
+      "acceptedKeywords": [
+        "said",
+        "told",
+        "promised",
+        "would",
+        "minutes",
+        "email",
+        "notify",
+        "send"
+      ],
+      "sampleReplyEn": "She said she would email the official minutes by noon, and she asked me to notify you as soon as your flight landed."
+    }
+  ]
+}

@@ -1,133 +1,219 @@
 {
   "id": "b1-u01-l04-checkpoint",
   "unitId": "b1-u01-present-perfect-continuous",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Vazhdimësia e veprimeve (Present Perfect Continuous)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 7,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u01-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë e saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë për një projekt që nisi në vitin 2022 dhe vazhdon sot:",
       "options": [
-        "He has been studying medicine since 2022.",
-        "He is studying medicine since 2022.",
-        "He has been study medicine for 2022.",
-        "He has been studying medicine from 2022."
+        "He is coordinating this international sprint since 2022.",
+        "He has been coordinate the sprint for 2022.",
+        "He has been coordinating this sprint since 2022.",
+        "He coordinates this sprint from 2022 onwards."
       ],
-      "correctIndex": 0,
-      "errorTags": [
-        "ALB_PRESENT_PERFECT"
-      ],
-      "explanationSq": "Veprim që zgjat që nga 2022: 'has been studying since 2022'."
-    },
-    {
-      "id": "b1-u01-l4-ex2",
-      "kind": "fill_blank",
-      "promptSq": "Plotëso fjalinë (pa nyjën 'a' dhe pa shumës):",
-      "sentenceWithBlank": "You have made fantastic ___ this month.",
-      "accepted": [
-        "progress"
-      ],
-      "options": [
-        "progress",
-        "progresses",
-        "effort",
-        "exhausted"
-      ],
-      "errorTags": [
-        "ALB_UNCOUNTABLE"
-      ],
-      "explanationSq": "'Progress' është e panumërueshme."
-    },
-    {
-      "id": "b1-u01-l4-ex3",
-      "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Dukesh i dërrmuar! A ke punuar orë shtesë?",
-      "tokens": [
-        "Have",
-        "you",
-        "been",
-        "working",
-        "overtime",
-        "recently",
-        "to",
-        "is",
-        "are"
-      ],
-      "acceptedEn": [
-        "Have you been working overtime recently?"
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "Pyetja: 'Have you been working...?'"
-    },
-    {
-      "id": "b1-u01-l4-ex4",
-      "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Po pres prej dy orësh.",
-      "acceptedEn": [
-        "I have been waiting for two hours.",
-        "I've been waiting for two hours."
-      ],
-      "hintSq": "Përdor 'have been waiting for...'",
+      "correctIndex": 2,
       "errorTags": [
         "ALB_PRESENT_PERFECT",
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Kohëzgjatja me 'for two hours'."
+      "explanationSq": "Veprimi që filloi në një vit fiks ('2022') dhe ende vazhdon kërkon 'has been coordinating ... since 2022'."
+    },
+    {
+      "id": "b1-u01-l4-ex2",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso emrin e panumërueshëm të njësisë që do të thotë 'rraskapitje profesionale' (pa nyjën 'a'):",
+      "sentenceWithBlank": "Setting clear boundaries after work hours helps remote teams prevent ___.",
+      "accepted": [
+        "burnout"
+      ],
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Burnout' është emër i panumërueshëm dhe shkon natyrshëm në kolokacionin 'prevent burnout'."
+    },
+    {
+      "id": "b1-u01-l4-ex3",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen: \"A po zgjidh problemet e filtrit të të dhënave që të hënën?\"",
+      "tokens": [
+        "Have",
+        "you",
+        "been",
+        "troubleshooting",
+        "the",
+        "data",
+        "filter",
+        "since",
+        "Monday",
+        "for",
+        "Are",
+        "troubleshot"
+      ],
+      "acceptedEn": [
+        "Have you been troubleshooting the data filter since Monday?"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetja në Present Perfect Continuous me pikë fikse fillimi: 'Have you been troubleshooting ... since Monday?'"
+    },
+    {
+      "id": "b1-u01-l4-ex4",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Po pres komentet e klientit prej dy orësh.",
+      "acceptedEn": [
+        "I have been waiting for the client's feedback for two hours.",
+        "I've been waiting for the client's feedback for two hours.",
+        "I have been waiting for the client's comments for two hours.",
+        "I've been waiting for the client's comments for two hours."
+      ],
+      "hintSq": "Përdor 'have been waiting for ... for two hours'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Wait for something' merr parafjalën 'for', po ashtu edhe kohëzgjatja 'for two hours'."
     },
     {
       "id": "b1-u01-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
-      "audioTextEn": "She has read twenty pages so far today.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "She has compiled eighteen test cases so far today, yet she still has plenty of stamina.",
       "options": [
-        "Ajo po fle gjithë ditën.",
-        "Ajo ka punuar orë shtesë mbrëmë.",
-        "Ata konfirmuan se takimi do të niste në orën dhjetë.",
-        "Ajo ka lexuar njëzet faqe deri tani sot."
+        "Ajo ka mbetur prapa me tetëmbëdhjetë teste dhe ndihet e rraskapitur.",
+        "Ajo ka përmbledhur tetëmbëdhjetë raste testimi deri tani sot dhe ka ende plot qëndrueshmëri.",
+        "Ajo do të fillojë tetëmbëdhjetë teste të reja nesër në mëngjes herët.",
+        "Ajo ka refuzuar të punojë në sprintin e sotëm sepse i mungon energjia."
       ],
-      "correctIndex": 3,
-      "errorTags": [],
-      "explanationSq": "Numër i saktë faqesh ('twenty pages') -> Present Perfect Simple."
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Numri i kryer ('eighteen test cases so far today') përdor Present Perfect Simple ('has compiled'); 'stamina' = qëndrueshmëri."
     },
     {
       "id": "b1-u01-l4-ex6",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Rendit fjalët për të formuar një shprehje natyrale falënderimi me vonesë:",
       "tokens": [
-        "I've",
-        "been",
-        "meaning",
         "to",
+        "been",
+        "I've",
         "thank",
-        "you"
+        "meaning",
+        "you",
+        "all",
+        "week"
       ],
       "acceptedEn": [
-        "I've been meaning to thank you."
+        "I've been meaning to thank you all week."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Shprehje e bukur falënderimi me vonesë."
+      "explanationSq": "'I've been meaning to thank you all week.' = Kam pasur ndërmend të të falënderoj gjithë javën."
     },
     {
       "id": "b1-u01-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"overtime\"?",
+      "promptSq": "Zgjidh fjalinë 100% të saktë me foljen e gjendjes 'know' dhe kohëzgjatjen 'pesë vjet':",
       "options": [
-        "çdo ditë",
-        "orë shtesë në punë",
-        "në kohë",
-        "në mëngjes"
+        "We have been knowing our Zurich partner for five years.",
+        "We know our Zurich partner since five years ago.",
+        "We have known our Zurich partner since five years.",
+        "We have known our Zurich partner for five full years."
       ],
-      "correctIndex": 1,
-      "explanationSq": "\"overtime\" do të thotë \"orë shtesë në punë\". Shembull: \"Arben has been working overtime to launch the app.\"",
-      "errorTags": []
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Know' është folje gjendjeje (kurrë 'been knowing'), dhe periudha 'five full years' kërkon 'for' (kurrë 'since')."
+    },
+    {
+      "id": "b1-u01-l04-checkpoint-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen 'join' në kohën e duhur pas 'since + kryefjalë' (një fjalë):",
+      "sentenceWithBlank": "Our mobile prototype has been gaining real momentum since Elira ___ the studio.",
+      "accepted": [
+        "joined"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Pas 'since + kryefjalë' (ngjarje fillestare e mbyllur në të shkuarën) përdoret gjithmonë Past Simple: 'since Elira joined'."
+    },
+    {
+      "id": "b1-u01-l04-checkpoint-ex09",
+      "kind": "translate_en_sq",
+      "promptEn": "Although the sprint was demanding, our team's devotion and precision finally paid off.",
+      "acceptedSq": [
+        "Edhe pse sprinti ishte kërkues, përkushtimi dhe saktësia e ekipit tonë më në fund ia vlejtën.",
+        "Megjithëse sprinti ishte kërkues, përkushtimi dhe saktësia e ekipit tonë më në fund dhanë rezultat.",
+        "Edhe pse sprinti ishte i vështirë, përkushtimi dhe saktësia e ekipit tonë më në fund dhanë rezultat.",
+        "Megjithëse sprinti ishte kërkues, përkushtimi dhe saktësia e ekipit tonë më në fund ia vlejtën."
+      ],
+      "hintSq": "'Demanding' = kërkues; 'devotion' = përkushtim; 'precision' = saktësi; 'paid off' = ia vlejti / dha rezultat.",
+      "errorTags": [],
+      "explanationSq": "Fjali përmbledhëse që bashkon fjalorin kryesor të njësisë me shprehjen idiomatike 'paid off'."
+    },
+    {
+      "id": "b1-u01-l04-checkpoint-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke dalluar procesin nga rezultati: \"Po lëmoj prezantimin prej tri orësh dhe kam përfunduar tetë sllajde.\"",
+      "acceptedEn": [
+        "I have been polishing the presentation for three hours and I have finished eight slides.",
+        "I've been polishing the presentation for three hours and I've finished eight slides.",
+        "I have been polishing the presentation for three hours, and I have finished eight slides.",
+        "I've been polishing the presentation for three hours, and I've finished eight slides.",
+        "I have been polishing the presentation for three hours and I have completed eight slides."
+      ],
+      "hintSq": "Pjesa 1 (proces/kohëzgjatje): 'have been polishing ... for three hours'; pjesa 2 (sasi): 'have finished/completed eight slides'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Ky është kontrasti thelbësor i Njësisë 1: 'have been polishing for three hours' (sa zgjat) vs. 'have finished eight slides' (sa u arrit)."
+    },
+    {
+      "id": "b1-u01-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo punon në distancë që nga viti 2023 dhe nuk është ankuar kurrë për rotacionin hibrid.",
+      "acceptedEn": [
+        "She has been telecommuting since 2023 and has never complained about the hybrid rotation.",
+        "She's been telecommuting since 2023 and has never complained about the hybrid rotation.",
+        "She has been telecommuting since 2023, and she has never complained about the hybrid rotation.",
+        "She has been working remotely since 2023 and has never complained about the hybrid rotation."
+      ],
+      "hintSq": "Përdor 'has been telecommuting since 2023' + 'has never complained about the hybrid rotation'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Telecommute' + 'since 2023' në Present Perfect Continuous dhe 'never complained about' në Present Perfect Simple."
+    },
+    {
+      "id": "b1-u01-l04-checkpoint-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Korrigjo të dy gabimet tipike B1 në këtë fjali: \"I am concentrating in this hectic task since two hours, and I look forward to finish it.\"",
+      "acceptedEn": [
+        "I have been concentrating on this hectic task for two hours, and I look forward to finishing it.",
+        "I've been concentrating on this hectic task for two hours, and I look forward to finishing it.",
+        "I have been concentrating on this hectic task for two hours and I look forward to finishing it."
+      ],
+      "hintSq": "Korrigjo: 'have been concentrating on', 'for two hours' dhe 'look forward to finishing'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Përmbledh tri kurthe tipike të shqipfolësve: 'concentrate on' (jo 'in'), 'have been + -ing + for two hours' (jo 'am ... since') dhe 'look forward to + -ing' ('finishing')."
     }
   ]
 }

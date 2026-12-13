@@ -285,11 +285,21 @@ export const learnContrastBlockSchema = z.object({
   whySq: z.string().min(1),
 });
 
+export const learnCheckBlockSchema = z.object({
+  kind: z.literal("check"),
+  titleSq: z.string().min(1).optional(),
+  promptSq: z.string().min(1),
+  options: z.array(z.string().min(1)).min(2),
+  correctIndex: z.number().int().nonnegative(),
+  explanationSq: z.string().min(1),
+});
+
 export const learnBlockSchema = z.discriminatedUnion("kind", [
   learnFormulaBlockSchema,
   learnTableBlockSchema,
   learnExamplesBlockSchema,
   learnContrastBlockSchema,
+  learnCheckBlockSchema,
 ]);
 export type LearnBlock = z.infer<typeof learnBlockSchema>;
 
@@ -433,7 +443,7 @@ export type FalseFriendData = z.infer<typeof falseFriendSchema>;
 export const writingPromptSchema = z.object({
   id: z.string().min(1),
   cefr: cefrEnum,
-  genre: z.enum(["intro", "routine", "message", "email"]),
+  genre: z.enum(["intro", "routine", "message", "email", "essay"]),
   titleSq: z.string().min(1),
   instructionsSq: z.string().min(1),
   minWords: z.number().int().positive(),

@@ -1,0 +1,322 @@
+{
+  "id": "b1-u01-present-perfect-continuous-l03e-writing",
+  "unitId": "b1-u01-present-perfect-continuous",
+  "order": 9,
+  "type": "writing",
+  "titleSq": "Shkrim profesional: Email përditësimi të progresit për klientin",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-write-04-progress-update-email",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura me 4 blloqe e emailit të progresit (B1)",
+      "en": "1. Subject + Greeting  ->  2. Ongoing work (have been + -ing + for/since)  ->  3. Completed milestones (have + V3)  ->  4. Diplomatic proposal + Closing ('look forward to + -ing')",
+      "noteSq": "Një email i qartë për klientin ndërkombëtar ndan procesin që vazhdon ('we have been building... for four days') nga rezultatet e dorëzuara ('we have completed... and revised...'), paralajmëron herët për pengesat dhe mbyllet profesionalisht."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali model nga emaili i Arbenit për Lukasin",
+      "items": [
+        {
+          "en": "I am writing to share a brief update on what our team in Tirana has been working on since Monday.",
+          "sq": "Po ju shkruaj për të ndarë një përditësim të shkurtër mbi atë me të cilën po punon ekipi ynë në Tiranë që nga e hëna.",
+          "tokens": [
+            "I",
+            "am",
+            "writing",
+            "to",
+            "share",
+            "a",
+            "brief",
+            "update",
+            "on",
+            "what",
+            "our",
+            "team",
+            "in",
+            "Tirana",
+            "has",
+            "been",
+            "working",
+            "on",
+            "since",
+            "Monday"
+          ]
+        },
+        {
+          "en": "We have been building and testing the new analytics dashboard for four days with consistent momentum.",
+          "sq": "Kemi katër ditë që po ndërtojmë dhe testojmë panelin e ri të statistikave me ritëm të qëndrueshëm.",
+          "tokens": [
+            "We",
+            "have",
+            "been",
+            "building",
+            "and",
+            "testing",
+            "the",
+            "new",
+            "analytics",
+            "dashboard",
+            "for",
+            "four",
+            "days",
+            "with",
+            "consistent",
+            "momentum"
+          ]
+        },
+        {
+          "en": "So far, we have completed the core charts, compiled the monthly revenue summary, and revised all user access permissions.",
+          "sq": "Deri tani, kemi përfunduar grafikët bazë, kemi përmbledhur raportin mujor të të ardhurave dhe kemi rishikuar të gjitha lejet e aksesit të përdoruesve.",
+          "tokens": [
+            "So",
+            "far",
+            "we",
+            "have",
+            "completed",
+            "the",
+            "core",
+            "charts",
+            "compiled",
+            "the",
+            "monthly",
+            "revenue",
+            "summary",
+            "and",
+            "revised",
+            "all",
+            "user",
+            "access",
+            "permissions"
+          ]
+        },
+        {
+          "en": "Please let me know if this schedule works for you. I look forward to hearing your feedback.",
+          "sq": "Ju lutem më njoftoni nëse ky orar ju përshtatet. Pres me kënaqësi komentet tuaja.",
+          "tokens": [
+            "Please",
+            "let",
+            "me",
+            "know",
+            "if",
+            "this",
+            "schedule",
+            "works",
+            "for",
+            "you",
+            "I",
+            "look",
+            "forward",
+            "to",
+            "hearing",
+            "your",
+            "feedback"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u01-l03e-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për emailin «Përditësim i progresit të projektit për një klient ndërkombëtar», cila fjali hapëse ka tonin më profesional?",
+      "options": [
+        "Hi Lukas, give me more days now.",
+        "I am writing to share a brief update on our sprint.",
+        "Dear Lukas, I am sending you an invoice for the analytics dashboard right away.",
+        "Hello, our team stopped everything on Monday."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'I am writing to share a brief update on...' është formula më e qartë dhe më e sjellshme për të hapur një email progresi profesional."
+    },
+    {
+      "id": "b1-u01-l03e-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën e detyrueshme ('for' ose 'since') në paragrafin e dytë të emailit model:",
+      "sentenceWithBlank": "We have been building and testing the new analytics dashboard ___ four days with consistent momentum.",
+      "accepted": [
+        "for"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Four days' është periudhë kohëzgjatjeje, prandaj përdoret 'for four days' (ndryshe nga 'since Monday')."
+    },
+    {
+      "id": "b1-u01-l03e-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë e rezultateve nga emaili model: \"Deri tani kemi përfunduar grafikët bazë dhe kemi rishikuar të gjitha lejet e aksesit të përdoruesve.\"",
+      "acceptedEn": [
+        "So far, we have completed the core charts and revised all user access permissions.",
+        "So far we have completed the core charts and revised all user access permissions.",
+        "So far, we've completed the core charts and revised all user access permissions."
+      ],
+      "hintSq": "Përdor 'So far, we have completed ... and revised all user access permissions.'",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Kur raporton detyra të kryera në email, përdoret Present Perfect Simple ('have completed ... and revised')."
+    },
+    {
+      "id": "b1-u01-l03e-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën e saktë të foljes 'polish' në emailin model (një fjalë, pas 'has also'):",
+      "sentenceWithBlank": "Our designer has also ___ the mobile prototype, which is ready for your review.",
+      "accepted": [
+        "polished"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në emailin model: 'Our designer has also polished the mobile prototype, which is ready for your review.'"
+    },
+    {
+      "id": "b1-u01-l03e-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë lidhëzën 'Although' në paragrafin e tretë të emailit (pa gabimin tipik të 'but')?",
+      "options": [
+        "Although we planned Thursday, but rushing could fail.",
+        "Although we initially planned Thursday, but we need Friday.",
+        "Although we initially planned Thursday, rushing could cause errors.",
+        "Although we initially planned to deliver everything on Thursday, so we propose Friday."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Në anglisht, 'Although' nuk bashkohet KURRË me 'but' ose 'so' në të njëjtën fjali: 'Although we initially planned..., rushing could cause...'"
+    },
+    {
+      "id": "b1-u01-l03e-ex06",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e emailit: \"Kohët e fundit po zgjidhim problemet e një funksioni të ndërlikuar filtrimi.\"",
+      "tokens": [
+        "Lately",
+        "we",
+        "have",
+        "been",
+        "troubleshooting",
+        "a",
+        "complex",
+        "filtering",
+        "feature",
+        "are",
+        "troubleshot",
+        "since"
+      ],
+      "acceptedEn": [
+        "Lately we have been troubleshooting a complex filtering feature.",
+        "Lately, we have been troubleshooting a complex filtering feature."
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Me 'Lately' për një punë teknike ende në vazhdim përdoret 'we have been troubleshooting a complex filtering feature'."
+    },
+    {
+      "id": "b1-u01-l03e-ex07",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo propozimin diplomatik nga emaili i Arbenit për Lukasin dhe zgjidh çfarë propozon ekipi:",
+      "audioTextEn": "To protect overall quality, we propose releasing the core charts tomorrow morning and delivering the tested filter on Friday afternoon.",
+      "options": [
+        "Të dërgojnë vetëm raportin e të ardhurave dhe ta heqin krejt filtrin.",
+        "Ta shtyjnë gjithë projektin për muajin tjetër pa dhënë asnjë grafik.",
+        "T'i nxjerrin të gjitha funksionet sonte pa kryer testet përfundimtare.",
+        "T'i nxjerrin grafikët bazë nesër në mëngjes dhe filtrin e testuar të premten pasdite."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'Propose + verb-ing' ('propose releasing... and delivering...') është strukturë shumë elegante B1 për emaile biznesi."
+    },
+    {
+      "id": "b1-u01-l03e-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të mbylljes në emailin model (kujdes formën '-ing' pas 'look forward to'):",
+      "sentenceWithBlank": "Please let me know if this schedule works for you. I look forward to ___ your feedback.",
+      "accepted": [
+        "hearing",
+        "receiving"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Mbyllja model: 'I look forward to hearing your feedback.' (pas 'look forward to' përdoret gjithmonë forma '-ing')."
+    },
+    {
+      "id": "b1-u01-l03e-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse është më e natyrshme dhe e saktë para 'Best regards,' në një email për një klient?",
+      "options": [
+        "Please let me know if this schedule works for you.",
+        "Tell me right now if you accept our new dates.",
+        "Please let me know if this two-step schedule works yesterday.",
+        "Write back fast because we want your answer."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Please let me know if this schedule works for you.' është fjali e sjellshme, e drejtpërdrejtë dhe tipike e komunikimit profesional."
+    },
+    {
+      "id": "b1-u01-l03e-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ekipi ynë në Tiranë po punon te ky sprint që nga e hëna.\"",
+      "tokens": [
+        "Our",
+        "team",
+        "in",
+        "Tirana",
+        "has",
+        "been",
+        "working",
+        "on",
+        "this",
+        "sprint",
+        "since",
+        "Monday",
+        "for",
+        "is",
+        "worked"
+      ],
+      "acceptedEn": [
+        "Our team in Tirana has been working on this sprint since Monday."
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Our team' (njëjës) + 'has been working on' + 'since Monday' (pikë fikse fillimi)."
+    },
+    {
+      "id": "b1-u01-l03e-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe për emailin e progresit: \"Kemi përmbledhur raportin mujor të të ardhurave me saktësi të lartë.\"",
+      "acceptedEn": [
+        "We have compiled the monthly revenue summary with high precision.",
+        "We've compiled the monthly revenue summary with high precision.",
+        "We have compiled the monthly revenue report with high precision.",
+        "We've compiled the monthly revenue report with high precision."
+      ],
+      "hintSq": "Përdor 'We have compiled the monthly revenue summary/report with high precision.'",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Kombinon Present Perfect Simple ('have compiled') me fjalorin e njësisë ('monthly revenue summary', 'high precision')."
+    },
+    {
+      "id": "b1-u01-l03e-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Korrigjo gabimet në këtë fjali emaili: \"I am writing for sharing an update and I look forward to hear your feedback.\"",
+      "acceptedEn": [
+        "I am writing to share an update, and I look forward to hearing your feedback.",
+        "I am writing to share an update and I look forward to hearing your feedback.",
+        "I'm writing to share an update, and I look forward to hearing your feedback.",
+        "I'm writing to share an update and I look forward to hearing your feedback."
+      ],
+      "hintSq": "Përdor 'writing to share' (qëllimi me 'to + V1') dhe 'look forward to hearing'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Dy rregulla kyçe të emailit B1: qëllimi shprehet me 'writing to share' (jo 'for sharing'), kurse mbyllja me 'look forward to hearing' (jo 'to hear')."
+    }
+  ]
+}

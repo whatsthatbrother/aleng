@@ -1,11 +1,98 @@
 {
   "id": "b1-u03-l03-phrases",
   "unitId": "b1-u03-past-perfect",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
-  "titleSq": "Shprehje B1 për rrëfimet kohore",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Shprehje B1 për rrëfimet kohore dhe kthesat",
+  "estMinutes": 5,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si i japim ritëm një historie në nivelin B1",
+      "en": "By the time + Past Simple, Past Perfect  |  It turned out that + Past Perfect  |  In hindsight, ...",
+      "noteSq": "Folësit e nivelit B1 nuk radhisin vetëm 'and then... and then...'. Këto shprehje tregojnë momentin e befasisë ('Before I knew it', 'Out of the blue'), përkeqësimin ('To make matters worse'), shpëtimin në sekondën e fundit ('In the nick of time') dhe reflektimin pas ngjarjes ('In hindsight', 'A blessing in disguise')."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shprehjet kryesore në rrëfime reale",
+      "items": [
+        {
+          "en": "By the time we reached the harbor, the morning ferry had already left.",
+          "sq": "Derisa mbërritëm në port, trageti i mëngjesit tashmë ishte nisur.",
+          "tokens": [
+            "By",
+            "the",
+            "time",
+            "we",
+            "reached",
+            "the",
+            "harbor",
+            "the",
+            "morning",
+            "ferry",
+            "had",
+            "already",
+            "left"
+          ]
+        },
+        {
+          "en": "To make matters worse, the hotel had overbooked our room.",
+          "sq": "Për ta bërë situatën edhe më keq, hoteli e kishte mbirezervuar dhomën tonë.",
+          "tokens": [
+            "To",
+            "make",
+            "matters",
+            "worse",
+            "the",
+            "hotel",
+            "had",
+            "overbooked",
+            "our",
+            "room"
+          ]
+        },
+        {
+          "en": "Out of the blue, another couple canceled their tickets just in time.",
+          "sq": "Krejt papritur, një çift tjetër i anuloi biletat pikërisht në kohë.",
+          "tokens": [
+            "Out",
+            "of",
+            "the",
+            "blue",
+            "another",
+            "couple",
+            "canceled",
+            "their",
+            "tickets",
+            "just",
+            "in",
+            "time"
+          ]
+        },
+        {
+          "en": "In hindsight, missing the early boat turned out to be a blessing in disguise.",
+          "sq": "Duke parë prapa në kohë, humbja e anijes së hershme doli të ishte një fat i mirë i maskuar.",
+          "tokens": [
+            "In",
+            "hindsight",
+            "missing",
+            "the",
+            "early",
+            "boat",
+            "turned",
+            "out",
+            "to",
+            "be",
+            "a",
+            "blessing",
+            "in",
+            "disguise"
+          ]
+        }
+      ]
+    }
+  ],
   "phrases": [
     {
       "id": "ph-b1-by-the-time",
@@ -13,8 +100,8 @@
       "meaningSq": "Derisa mbërritëm ne (tashmë kishte ndodhur)...",
       "register": "neutral",
       "contextSq": "Shprehja kyçe që lidh Past Simple me Past Perfect.",
-      "exampleEn": "By the time we arrived, the shop had already closed.",
-      "exampleSq": "Derisa mbërritëm ne, dyqani ishte mbyllur tashmë.",
+      "exampleEn": "By the time we arrived, the ticket office had already closed.",
+      "exampleSq": "Derisa mbërritëm ne, zyra e biletave ishte mbyllur tashmë.",
       "cefr": "B1"
     },
     {
@@ -23,8 +110,8 @@
       "meaningSq": "Pa e kuptuar fare / Sa hap e mbyll sytë...",
       "register": "informal",
       "contextSq": "Kur diçka ndodh shumë shpejt dhe befas.",
-      "exampleEn": "Before I knew it, the two-hour workshop had ended.",
-      "exampleSq": "Sa hap e mbyll sytë, trajnimi dyditor kishte mbaruar.",
+      "exampleEn": "Before I knew it, the two-hour stopover had vanished completely.",
+      "exampleSq": "Sa hap e mbyll sytë, ndalesa tranzit dyorëshe ishte zhdukur krejtësisht.",
       "cefr": "B1"
     },
     {
@@ -32,9 +119,9 @@
       "textEn": "It turned out that...",
       "meaningSq": "Doli se / Rezultoi që...",
       "register": "neutral",
-      "contextSq": "Kur zbulon të vërtetën ose fundin e papritur të një historie.",
-      "exampleEn": "It turned out that we had taken the wrong bus.",
-      "exampleSq": "Doli se kishim marrë autobusin e gabuar.",
+      "contextSq": "Kur zbulon të vërtetën ose kthesën e papritur të një historie.",
+      "exampleEn": "It turned out that we had taken the wrong airport coach.",
+      "exampleSq": "Doli se kishim marrë autobusin e gabuar të aeroportit.",
       "cefr": "B1"
     },
     {
@@ -46,140 +133,235 @@
       "exampleEn": "We reached the gate in the nick of time before boarding closed.",
       "exampleSq": "Arritëm te porta në sekondën e fundit para se të mbyllej imbarkimi.",
       "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u03-in-hindsight",
+      "textEn": "In hindsight...",
+      "meaningSq": "Duke parë prapa në kohë / Tani që e mendoj mbrapsht...",
+      "register": "neutral",
+      "contextSq": "Kur reflekton mbi një vendim ose pengesë pasi ngjarja ka kaluar.",
+      "exampleEn": "In hindsight, we should have checked the harbor schedule beforehand.",
+      "exampleSq": "Duke parë prapa në kohë, duhej ta kishim kontrolluar orarin e portit paraprakisht.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u03-out-of-the-blue",
+      "textEn": "Out of the blue",
+      "meaningSq": "Krejt papritur / Nga hiçi (si rrufe në qiell të hapur)",
+      "register": "informal",
+      "contextSq": "Kur ndodh diçka pa asnjë paralajmërim.",
+      "exampleEn": "Out of the blue, the airline sent a message offering a free hotel voucher.",
+      "exampleSq": "Krejt papritur, linja ajrore dërgoi një mesazh duke ofruar kupon hoteli falas.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u03-make-matters-worse",
+      "textEn": "To make matters worse...",
+      "meaningSq": "Për ta bërë situatën edhe më keq / Për më tepër...",
+      "register": "neutral",
+      "contextSq": "Kur një problem i dytë i shtohet një pengese që tashmë ka ndodhur.",
+      "exampleEn": "To make matters worse, my phone battery had died before we landed.",
+      "exampleSq": "Për ta bërë situatën edhe më keq, bateria e telefonit tim kishte rënë para se të uleshim.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u03-blessing-in-disguise",
+      "textEn": "A blessing in disguise",
+      "meaningSq": "Një e mirë e fshehur / Fat i mirë i maskuar pas një pengese",
+      "register": "neutral",
+      "contextSq": "Kur diçka që në fillim duket si fatkeqësi, në fund sjell një rezultat shumë të mirë.",
+      "exampleEn": "Missing the early ferry turned out to be a blessing in disguise.",
+      "exampleSq": "Humbja e tragetit të hershëm doli të ishte një e mirë e fshehur.",
+      "cefr": "B1"
     }
   ],
   "exercises": [
     {
       "id": "b1-u03-l3-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Cila shprehje do të thotë 'Doli se / Rezultoi që'?",
+      "promptSq": "Cila shprehje B1 përdoret kur zbulohet e vërteta pas një keqkuptimi ('Doli se / Rezultoi që')?",
       "options": [
-        "In the nick of time",
-        "Easier said than done",
-        "He mustn't be tired—he slept 11 hours!",
+        "In the nick of time...",
+        "To make matters worse...",
+        "A blessing in disguise...",
         "It turned out that..."
       ],
       "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'It turned out that...' përdoret shumë shpesh kur zbulohet e vërteta."
+      "explanationSq": "'It turned out that...' (Doli se / Rezultoi që...) përdoret kur zbulohet shkaku ose fundi i papritur i një historie."
     },
     {
       "id": "b1-u03-l3-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh frazat me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "By the time...",
-          "sq": "Derisa / Kur..."
-        },
-        {
-          "id": "p2",
-          "en": "It turned out that...",
-          "sq": "Doli se / Rezultoi që..."
-        },
-        {
-          "id": "p3",
-          "en": "Before I knew it",
-          "sq": "Sa hap e mbyll sytë"
-        },
-        {
-          "id": "p4",
-          "en": "In the nick of time",
-          "sq": "Në sekondën e fundit"
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso shprehjen që do të thotë 'Për ta bërë situatën edhe më keq' (një fjalë):",
+      "sentenceWithBlank": "Our flight was overdue; to make ___ worse, the airport shuttle had already left.",
+      "accepted": [
+        "matters"
       ],
       "errorTags": [],
-      "explanationSq": "Shprehje të shkëlqyera lidhëse në nivelin B1."
+      "explanationSq": "Shprehja fikse është 'to make matters worse' (për ta bërë situatën edhe më keq) — gjithmonë në shumës 'matters'."
     },
     {
       "id": "b1-u03-l3-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e duhur:",
-      "audioTextEn": "It turned out that the meeting had been moved to Friday.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "It turned out that our ferry crossing had been moved to Pier Four.",
       "options": [
-        "Mbërritëm në sekondën e fundit.",
-        "Doli se takimi ishte shtyrë për të premten.",
-        "Askush nuk e kuptoi arsyen.",
-        "Flitet se po hapet një degë e re."
+        "Mbërritëm te skela katër pikërisht në sekondën e fundit.",
+        "Doli se kalimi ynë me traget ishte zhvendosur te skela katër.",
+        "Krejt papritur, anija u nis para se të blinim biletat.",
+        "Duke parë prapa, duhej ta kishim shtyrë lundrimin për nesër."
       ],
       "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "'Had been moved' = ishte zhvendosur më parë."
+      "explanationSq": "'It turned out that' = Doli se; 'had been moved' = ishte zhvendosur më parë."
     },
     {
       "id": "b1-u03-l3-ex4",
       "kind": "translate_en_sq",
-      "promptEn": "We arrived in the nick of time.",
+      "promptEn": "We reached the harbor in the nick of time.",
       "acceptedSq": [
-        "Mbërritëm në momentin e fundit.",
-        "Arritëm fiks në momentin e fundit.",
-        "Mbërritëm në sekondën e fundit."
+        "Mbërritëm në port në momentin e fundit.",
+        "Arritëm në port në sekondën e fundit.",
+        "Mbërritëm në port në sekondën e fundit.",
+        "Arritëm në port në momentin e fundit."
       ],
-      "hintSq": "'In the nick of time' = fiks para se të mbyllej/ikë.",
+      "hintSq": "'In the nick of time' = në momentin/sekondën e fundit.",
       "errorTags": [],
-      "explanationSq": "Idiomë klasike e rrëfimeve."
+      "explanationSq": "'In the nick of time' përdoret kur arrin diçka pikërisht para se të mbyllet porta ose të ikë mjeti."
     },
     {
       "id": "b1-u03-l3-ex5",
       "kind": "word_bank",
-      "promptSq": "Formo frazën: Kur mbërritëm ne, filmi kishte filluar.",
+      "promptSq": "Ndërto fjalinë: \"Derisa mbërritëm ne, imbarkimi kishte filluar.\"",
       "tokens": [
         "By",
         "the",
         "time",
         "we",
         "arrived",
-        "it",
+        "boarding",
         "had",
         "started",
-        "to",
-        "is",
-        "are"
+        "has",
+        "starting",
+        "already"
       ],
       "acceptedEn": [
-        "By the time we arrived, it had started."
+        "By the time we arrived, boarding had started.",
+        "By the time we arrived, boarding had already started."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'By the time + Past Simple, Past Perfect'."
+      "explanationSq": "'By the time + Past Simple (we arrived), Past Perfect (boarding had started).'"
     },
     {
       "id": "b1-u03-l03-phrases-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
-      "audioTextEn": "By the time we arrived...",
+      "promptSq": "Dëgjo shprehjen në kontekst dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "In hindsight, waiting three hours in Saranda turned out to be a blessing in disguise.",
       "options": [
-        "Ajo po punon orë shtesë nesër.",
-        "Ajo ka lexuar njëzet faqe deri tani sot.",
-        "Derisa mbërritëm ne (tashmë kishte ndodhur)...",
-        "Sikur të isha në vendin tënd..."
+        "Për ta bërë situatën edhe më keq, pritëm tri orë në shi në Sarandë.",
+        "Sa hap e mbyll sytë, trageti i Sarandës u nis pa ne.",
+        "Duke parë pas, pritja treorëshe në Sarandë doli një fat i mirë i fshehur.",
+        "Krejt papritur, takuam në Sarandë një mik që nuk e kishim parë prej vitesh."
       ],
       "correctIndex": 2,
-      "explanationSq": "\"By the time we arrived...\" do të thotë \"Derisa mbërritëm ne (tashmë kishte ndodhur)...\". Shprehja kyçe që lidh Past Simple me Past Perfect.",
+      "explanationSq": "'In hindsight' = duke parë pas në kohë; 'a blessing in disguise' = një e mirë e fshehur pas asaj që fillimisht u duk pengesë.",
       "errorTags": []
     },
     {
       "id": "b1-u03-l03-phrases-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto frazën reale në anglisht: \"Pa e kuptuar fare / Sa hap e mbyll sytë...\"",
+      "promptSq": "Ndërto fjalinë: \"Sa hap e mbyll sytë, ndalesa tranzit kishte mbaruar.\"",
       "tokens": [
         "Before",
         "I",
         "knew",
         "it",
-        "to",
-        "is",
-        "are"
+        "the",
+        "stopover",
+        "had",
+        "ended",
+        "know",
+        "has",
+        "ending"
       ],
       "acceptedEn": [
-        "Before I knew it..."
+        "Before I knew it, the stopover had ended."
       ],
-      "explanationSq": "Shprehja natyrale është: \"Before I knew it...\".",
+      "explanationSq": "'Before I knew it' (pa e kuptuar fare / sa hap e mbyll sytë) lidhet natyrshëm me Past Perfect 'had ended'.",
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "b1-u03-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje zëvendëson më mirë 'completely unexpectedly' në fjalinë: \"___, the clerk offered us two free seats on the next crossing\"?",
+      "options": [
+        "In hindsight",
+        "Out of the blue",
+        "By the time we knew",
+        "To make matters worse"
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Out of the blue' do të thotë 'krejt papritur / pa asnjë paralajmërim'."
+    },
+    {
+      "id": "b1-u03-l03-phrases-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në shprehjen 'In ___' (Duke parë prapa në kohë):",
+      "sentenceWithBlank": "In ___, booking a tighter stopover in Vienna had been a risky idea.",
+      "accepted": [
+        "hindsight"
+      ],
+      "errorTags": [],
+      "explanationSq": "'In hindsight' (duke parë prapa në kohë) përdoret para se të vlerësojmë një vendim të kaluar."
+    },
+    {
+      "id": "b1-u03-l03-phrases-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur 'It turned out that...': Doli se kishim marrë autobusin e gabuar.",
+      "acceptedEn": [
+        "It turned out that we had taken the wrong bus.",
+        "It turned out we had taken the wrong bus.",
+        "It turned out that we had taken the wrong coach.",
+        "It turned out we had taken the wrong coach."
+      ],
+      "hintSq": "Përdor 'had taken' (V3 e 'take', jo 'took').",
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "'It turned out (that) we had taken the wrong bus/coach.' kombinon idiomën narrative me Past Perfect."
+    },
+    {
+      "id": "b1-u03-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur 'To make matters worse': Për ta bërë situatën edhe më keq, hoteli ishte i mbirezervuar.",
+      "acceptedEn": [
+        "To make matters worse, the hotel was overbooked.",
+        "To make matters worse, the hotel had been overbooked."
+      ],
+      "hintSq": "Fillo me 'To make matters worse,' dhe përdor 'overbooked'.",
+      "errorTags": [],
+      "explanationSq": "'To make matters worse, the hotel was overbooked / had been overbooked.' shton pengesën e dytë në rrëfim."
+    },
+    {
+      "id": "b1-u03-l03-phrases-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke përdorur 'a blessing in disguise': Humbja e trenit të hershëm ishte një fat i mirë i fshehur.",
+      "acceptedEn": [
+        "Missing the early train was a blessing in disguise.",
+        "Missing the early train turned out to be a blessing in disguise."
+      ],
+      "hintSq": "Fillo me gerundin 'Missing the early train...' dhe mos harro nyjën 'a' para 'blessing'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "Shprehja fikse merr nyjën 'a': 'Missing the early train was a blessing in disguise.'"
     }
   ]
 }

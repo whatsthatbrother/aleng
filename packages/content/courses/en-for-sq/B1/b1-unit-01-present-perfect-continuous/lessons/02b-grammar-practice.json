@@ -1,0 +1,410 @@
+{
+  "id": "b1-u01-present-perfect-continuous-l02b-grammar-practice",
+  "unitId": "b1-u01-present-perfect-continuous",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë e avancuar: Foljet e gjendjes (stative) dhe gjurmët e dukshme",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Rregulli i artë i foljeve të gjendjes (Stative Verbs)",
+      "en": "know / own / understand / believe / belong -> ALWAYS have/has + V3 (NEVER 'have been knowing')",
+      "noteSq": "Edhe kur flet për kohëzgjatje me 'for' ose 'since', foljet e gjendjes (know, own, love, understand, believe, have = zotëroj) NUK marrin formën '-ing'. Përdor Present Perfect Simple."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Folje veprimi (-ing e lejueshme) vs. Folje gjendjeje (vetëm Simple)",
+      "headers": [
+        "Lloji i foljes",
+        "E saktë me 'for / since'",
+        "Gabim i ndaluar",
+        "Arsyeja"
+      ],
+      "rows": [
+        [
+          "Gjendje: know",
+          "I have known Mira for six years.",
+          "I have been knowing Mira for six years.",
+          "'Know' është gjendje mendore, jo veprim."
+        ],
+        [
+          "Gjendje: own / have",
+          "They have owned this studio since 2021.",
+          "They have been owning this studio since 2021.",
+          "Pronësia nuk përdoret me '-ing'."
+        ],
+        [
+          "Veprim: coordinate",
+          "She has been coordinating clients since May.",
+          "She coordinates clients since May.",
+          "Veprim në vazhdim deri tani -> '-ing'."
+        ],
+        [
+          "Veprim me gjurmë tani",
+          "His eyes hurt because he has been staring at screens.",
+          "His eyes hurt because he stared at screens.",
+          "Lidhja direkte me pasojën e tanishme."
+        ],
+        [
+          "Lidhëz kohore me 'since'",
+          "I've been telecommuting since I moved to Tirana.",
+          "I've been telecommuting since I have moved.",
+          "Pas 'since + fjali' vjen gjithmonë Past Simple!"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Kontraste të vërteta të nivelit B1",
+      "items": [
+        {
+          "en": "I have known my project partner since we graduated from university.",
+          "sq": "E njoh partnerin tim të projektit që kur u diplomuam në universitet.",
+          "tokens": [
+            "I",
+            "have",
+            "known",
+            "my",
+            "project",
+            "partner",
+            "since",
+            "we",
+            "graduated",
+            "from",
+            "university"
+          ]
+        },
+        {
+          "en": "Her desk is covered in notes because she has been drafting the proposal all afternoon.",
+          "sq": "Tavolina e saj është plot shënime sepse ka hartuar propozimin gjithë pasditen.",
+          "tokens": [
+            "Her",
+            "desk",
+            "is",
+            "covered",
+            "in",
+            "notes",
+            "because",
+            "she",
+            "has",
+            "been",
+            "drafting",
+            "the",
+            "proposal",
+            "all",
+            "afternoon"
+          ]
+        },
+        {
+          "en": "We have owned this coworking space for nearly four years.",
+          "sq": "E zotërojmë këtë hapësirë coworking prej gati katër vitesh.",
+          "tokens": [
+            "We",
+            "have",
+            "owned",
+            "this",
+            "coworking",
+            "space",
+            "for",
+            "nearly",
+            "four",
+            "years"
+          ]
+        },
+        {
+          "en": "Has your team been using the new rotation since the autumn started?",
+          "sq": "A po e përdor ekipi yt rotacionin e ri që kur nisi vjeshta?",
+          "tokens": [
+            "Has",
+            "your",
+            "team",
+            "been",
+            "using",
+            "the",
+            "new",
+            "rotation",
+            "since",
+            "the",
+            "autumn",
+            "started"
+          ]
+        },
+        {
+          "en": "I have been reading the audit report for an hour, and I have only checked ten pages.",
+          "sq": "Po e lexoj raportin e auditit prej një ore dhe kam kontrolluar vetëm dhjetë faqe.",
+          "tokens": [
+            "I",
+            "have",
+            "been",
+            "reading",
+            "the",
+            "audit",
+            "report",
+            "for",
+            "an",
+            "hour",
+            "and",
+            "I",
+            "have",
+            "only",
+            "checked",
+            "ten",
+            "pages"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes me 'know' dhe me kohën pas 'since + fjali'",
+      "wrong": "I have been knowing Besa since we have started working together.",
+      "right": "I have known Besa since we started working together.",
+      "whySq": "Dy rregulla kyçe në një fjali: 'know' është folje gjendjeje (merr 'have known', kurrë 'been knowing'), dhe pas 'since + kryefjalë' koha e saktë është Past Simple ('since we started')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Zgjidh fjalinë e saktë me foljen e gjendjes 'know':",
+      "options": [
+        "We have known the Zurich client since 2022.",
+        "We have been knowing the Zurich client since 2022.",
+        "We are knowing the Zurich client for 2022.",
+        "We know the Zurich client since 2022."
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Know' nuk përdoret me '-ing', dhe me 'since 2022' kërkon Present Perfect Simple: 'have known'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila fjali përdor saktë kohën e foljes pas 'since + fjali'?",
+      "options": [
+        "Efficiency has been rising since we have streamlined the workflow.",
+        "Efficiency has been rising since we streamline the workflow.",
+        "Efficiency has been rising since we were streamlining the workflow.",
+        "Efficiency has been rising since we streamlined the workflow."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Kur pas 'since' vjen një fjali e plotë që shënon pikën e fillimit, folja vihet në Past Simple: 'since we streamlined'."
+    }
+  ],
+  "grammarTopic": {
+    "id": "gr-b1-ppc-practice",
+    "slug": "b1-ppc-stative-vs-continuous",
+    "titleSq": "Foljet e gjendjes, 'since + Past Simple' dhe gjurmët e dukshme",
+    "explanationSq": "Edhe pse Present Perfect Continuous shpreh kohëzgjatje, foljet e gjendjes ('know', 'own', 'believe', 'understand', 'belong', 'want') nuk pranojnë '-ing' dhe përdoren në Present Perfect Simple ('I have known him for ten years'). Gjithashtu, kur 'since' pasohet nga një fjali që shënon ngjarjen fillestare, ajo fjali vihet gjithmonë në Past Simple ('since she joined the company').",
+    "albanianContrastSq": "Në shqip themi 'E njoh që kur filluam punë' (koha e tashme + e kryer e thjeshtë). Shqipfolësit ose përdorin Present Simple ('I know him since...') ose e mbipërdorin '-ing' ('I have been knowing'). Për gjendjet përdor vetëm 'have/has + V3', dhe mbaj mend se pas 'since' ngjarja fillestare është gjithmonë Past Simple.",
+    "commonErrors": [
+      {
+        "wrong": "I have been knowing my supervisor for five years.",
+        "right": "I have known my supervisor for five years.",
+        "noteSq": "'Know' është folje gjendjeje dhe nuk përdoret kurrë në kohën Continuous.",
+        "errorTag": "ALB_PRESENT_PERFECT"
+      },
+      {
+        "wrong": "She has been living in Tirana since she has changed jobs.",
+        "right": "She has been living in Tirana since she changed jobs.",
+        "noteSq": "Pas 'since + kryefjalë' përdoret Past Simple ('changed'), jo Present Perfect.",
+        "errorTag": "ALB_PRESENT_PERFECT"
+      }
+    ],
+    "cefr": "B1"
+  },
+  "exercises": [
+    {
+      "id": "b1-u01-l02b-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë 100% të saktë me foljen e gjendjes 'own' (zotëroj):",
+      "options": [
+        "They have owned this coworking space for four years.",
+        "They have been owning this coworking space for four years.",
+        "They are owning this coworking space since four years.",
+        "They own this coworking space since four years ago."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'Own' është folje gjendjeje (pronësi), prandaj merr Present Perfect Simple ('have owned') + 'for four years'."
+    },
+    {
+      "id": "b1-u01-l02b-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur të foljes 'know' (kujdes: folje gjendjeje, dy fjalë):",
+      "sentenceWithBlank": "I ___ Mira since we worked on our first Berlin project together.",
+      "accepted": [
+        "have known",
+        "'ve known"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Meqenëse 'know' është folje gjendjeje, përdoret 'have known' (kurrë 'have been knowing' dhe kurrë 'know')."
+    },
+    {
+      "id": "b1-u01-l02b-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh përfundimin logjik që del prej saj:",
+      "audioTextEn": "I have been polishing the presentation for two hours, and I have finalized nine slides so far.",
+      "options": [
+        "Prezantimi u mbyll plotësisht dje pasdite dhe nuk ka mbetur asnjë sllajd.",
+        "Puna po zgjat prej dy orësh dhe deri tani nëntë sllajde janë përfunduar.",
+        "Folësi ka nisur të punojë vetëm pesë minuta më parë për nëntë sllajde.",
+        "Folësi nuk i ka prekur fare sllajdet sepse ka qenë në mbledhje gjithë ditën."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'Have been polishing for two hours' jep kohëzgjatjen e procesit; 'have finalized nine slides' jep rezultatin e numërueshëm deri tani."
+    },
+    {
+      "id": "b1-u01-l02b-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: E njoh kolegun tim prej pesë vitesh.",
+      "acceptedEn": [
+        "I have known my colleague for five years.",
+        "I've known my colleague for five years."
+      ],
+      "hintSq": "'Know' është folje gjendjeje -> 'have known' + 'for five years'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Shmang kurthin 'I know him since five years': në anglisht përdoret 'I have known ... for five years'."
+    },
+    {
+      "id": "b1-u01-l02b-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen 'join' në kohën e saktë pas 'since + kryefjalë' (një fjalë):",
+      "sentenceWithBlank": "Our sprint efficiency has been rising steadily since Gent ___ the engineering team.",
+      "accepted": [
+        "joined"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Pas 'since + kryefjalë' (pika fillestare e një ngjarjeje të kryer) vjen gjithmonë Past Simple: 'since Gent joined'."
+    },
+    {
+      "id": "b1-u01-l02b-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Sytë e kolegut tënd janë të skuqur dhe ai duket i rraskapitur. Cila pyetje lidhet më natyrshëm me gjurmën e dukshme tani?",
+      "options": [
+        "Did you ever stare at two screens last winter?",
+        "How many monitors do you own at the office?",
+        "Are you usually staring at a screen on Tuesdays?",
+        "Have you been staring at your screen all day?"
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'Have you been staring at your screen all day?' lidh drejtpërdrejt lodhjen e dukshme në momentin e tanishëm me aktivitetin e zgjatur."
+    },
+    {
+      "id": "b1-u01-l02b-ex07",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Ajo po i monitoron statistikat që kur u kthye nga pushimet.",
+      "acceptedEn": [
+        "She has been monitoring the statistics since she returned from vacation.",
+        "She's been monitoring the statistics since she returned from vacation.",
+        "She has been monitoring the statistics since she came back from vacation.",
+        "She has been monitoring the statistics since she returned from holiday.",
+        "She's been monitoring the statistics since she came back from holiday."
+      ],
+      "hintSq": "Përdor 'has been monitoring' + 'since she returned / came back' (Past Simple pas 'since').",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Pjesa kryesore merr 'has been monitoring', kurse fjalia pas 'since' merr Past Simple ('returned / came back')."
+    },
+    {
+      "id": "b1-u01-l02b-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Ata nuk kanë qenë duke bashkëpunuar ngushtë kohët e fundit.\"",
+      "tokens": [
+        "They",
+        "haven't",
+        "been",
+        "cooperating",
+        "closely",
+        "lately",
+        "didn't",
+        "aren't",
+        "cooperated"
+      ],
+      "acceptedEn": [
+        "They haven't been cooperating closely lately."
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Forma mohore e Present Perfect Continuous është 'haven't / hasn't been + verb-ing'."
+    },
+    {
+      "id": "b1-u01-l02b-ex09",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh çiftin e saktë që dallon procesin nga rezultati në të njëjtën fjali: \"I ___ the client manual all morning, and I ___ three chapters so far.\"",
+      "options": [
+        "have revised / have been reading",
+        "have been revising / have finished",
+        "am revising / have been finishing",
+        "revised / am currently finishing"
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'All morning' (proces/kohëzgjatje) -> 'have been revising'; 'three chapters so far' (sasi e përfunduar) -> 'have finished'."
+    },
+    {
+      "id": "b1-u01-l02b-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me parafjalën 'for' ose 'since' para një periudhe të pacaktuar ('ages'):",
+      "sentenceWithBlank": "We have been meaning to modernize our billing system ___ ages.",
+      "accepted": [
+        "for"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Ages' (një kohë shumë e gjatë) tregon periudhë kohëzgjatjeje, prandaj merr gjithmonë 'for ages' (kurrë 'since ages')."
+    },
+    {
+      "id": "b1-u01-l02b-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy faktet në një fjali të vetme me Present Perfect Continuous: (1) He started drafting the contract at 9 a.m. (2) He is still drafting it now.",
+      "acceptedEn": [
+        "He has been drafting the contract since 9 a.m.",
+        "He's been drafting the contract since 9 a.m.",
+        "He has been drafting the contract since 9 am.",
+        "He's been drafting the contract since 9 am.",
+        "He has been drafting the contract since nine o'clock."
+      ],
+      "hintSq": "Përdor 'He has been drafting...' + 'since 9 a.m.'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Kur një veprim nisi në një orë fikse ('9 a.m.') dhe ende vazhdon, e përmbledhim me 'He has been drafting the contract since 9 a.m.'."
+    },
+    {
+      "id": "b1-u01-l02b-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Korrigjo gabimin në anglisht (kujdes foljen 'understand' dhe parafjalën): \"We have been understanding the client's needs since five months.\"",
+      "acceptedEn": [
+        "We have understood the client's needs for five months.",
+        "We've understood the client's needs for five months."
+      ],
+      "hintSq": "'Understand' është folje gjendjeje -> 'have understood'; 'five months' merr 'for'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Understand' nuk përdoret me '-ing' ('have understood'), dhe 'five months' është periudhë kohe ('for five months')."
+    }
+  ]
+}

@@ -1,134 +1,203 @@
 {
   "id": "b1-u03-l04-checkpoint",
   "unitId": "b1-u03-past-perfect",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Ngjarje para së shkuarës (Past Perfect)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 6,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u03-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë gramatikisht (kujdes pjesoren V3 pas 'had'):",
       "options": [
-        "When I got home, my parents had gone out.",
-        "When I got home, my parents had went out.",
-        "When I got home, my parents gone out.",
-        "It takes a bit of getting used to."
+        "When we reached the dock, the ferry had went away.",
+        "When we reached the dock, the ferry had gone out to sea.",
+        "When we reached the dock, the ferry has gone out to sea.",
+        "When we reached the dock, the ferry had going out to sea."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Pas 'had' përdoret 'gone' (jo 'went')."
+      "explanationSq": "Pas 'had' përdoret gjithmonë pjesorja V3 'gone' (kurrë 'went'), dhe me 'When we reached' (Past Simple) përdoret 'had', jo 'has'."
     },
     {
       "id": "b1-u03-l4-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me fjalën e saktë (jo mikun e rremë për 'realizoj projekt'!):",
-      "sentenceWithBlank": "Halfway to the airport, I ___ I had left my passport on the table.",
+      "promptSq": "Plotëso me foljen bazë (mik i rremë!) që do të thotë 'kuptoj papritur' (jo 'realizoj një projekt'):",
+      "sentenceWithBlank": "When we reached the desk, we didn't ___ that our flight had already been canceled.",
       "accepted": [
-        "realized",
-        "noticed",
-        "discovered"
+        "realize",
+        "realise"
       ],
-      "options": [
-        "realized",
-        "relief",
-        "meanwhile",
-        "missed"
+      "errorTags": [
+        "ALB_FALSE_FRIEND",
+        "ALB_DO_SUPPORT"
       ],
-      "errorTags": [],
-      "explanationSq": "'Realize' = kuptoj papritur."
+      "explanationSq": "Pas 'didn't' përdoret forma bazë 'realize' (mik i rremë: do të thotë 'kuptoj papritur', jo 'realizoj një projekt')."
     },
     {
       "id": "b1-u03-l4-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Doli se kishim fituar.",
+      "promptSq": "Ndërto fjalinë: \"Doli se ata kishin mbirezervuar të gjitha dhomat standarde.\"",
       "tokens": [
         "It",
         "turned",
         "out",
         "that",
-        "we",
+        "they",
         "had",
-        "won",
-        "to",
-        "is",
-        "are"
+        "overbooked",
+        "all",
+        "the",
+        "standard",
+        "rooms",
+        "have",
+        "overbooking",
+        "turns"
       ],
       "acceptedEn": [
-        "It turned out that we had won."
+        "It turned out that they had overbooked all the standard rooms."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'It turned out that...' + Past Perfect."
+      "explanationSq": "'It turned out that...' (Doli se...) pasohet nga Past Perfect 'had overbooked' për veprimin që kishte ndodhur më parë."
     },
     {
       "id": "b1-u03-l4-ex4",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Çfarë lehtësimi!",
+      "promptSq": "Përkthe duke mos harruar nyjën 'a': Çfarë lehtësimi që e kishim ruajtur faturën!",
       "acceptedEn": [
-        "What a relief!",
-        "What a relief"
+        "What a relief that we had saved the invoice!",
+        "What a relief that we'd saved the invoice!",
+        "What a relief we had saved the invoice!",
+        "What a relief we'd saved the invoice!"
       ],
-      "hintSq": "Mos harro nyjën 'a'!",
+      "hintSq": "Fillo me 'What a relief (that)...' dhe përdor Past Perfect 'had saved'.",
       "errorTags": [
         "ALB_ARTICLE_OMISSION"
       ],
-      "explanationSq": "'What a relief!'"
+      "explanationSq": "Shprehja thirrmore është gjithmonë 'What a relief!' (me nyjën 'a'), e ndjekur nga Past Perfect 'we had saved the invoice'."
     },
     {
       "id": "b1-u03-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "She didn't want to miss out on the summer internship.",
+      "promptSq": "Dëgjo njoftimin e udhëtarit dhe zgjidh përfundimin e saktë të ngjarjes:",
+      "audioTextEn": "We had barely reached Gate B in the nick of time when the clerk told us our baggage had already been redirected.",
       "options": [
-        "Ajo e kishte mbaruar stazhin më parë.",
-        "Ishte një vendim i papritur.",
-        "Ia vlen patjetër ta provosh.",
-        "Ajo nuk donte ta humbiste stazhin e verës."
+        "Ata e humbën fluturimin sepse porta B ishte mbyllur gjysmë ore më parë.",
+        "Ata arritën në momentin e fundit dhe bagazhi i tyre tashmë ishte ridrejtuar.",
+        "Nëpunësi u kërkoi të paguanin një tarifë të lartë për dy valixhe shtesë.",
+        "Fluturimi u anulua dhe ata mbetën të bllokuar në korridor gjithë natën."
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "'Miss out on' = humbas një rast."
+      "explanationSq": "'Had barely reached ... in the nick of time' = mezi arritën në momentin e fundit; 'had already been redirected' = tashmë ishte ridrejtuar."
     },
     {
       "id": "b1-u03-l4-ex6",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë (kujdes Past Perfect pas 'uncovered'):",
       "tokens": [
-        "He",
-        "discovered",
-        "who",
         "had",
-        "sent",
         "the",
-        "message"
+        "who",
+        "He",
+        "uncovered",
+        "canceled",
+        "transfer"
       ],
       "acceptedEn": [
-        "He discovered who had sent the message."
+        "He uncovered who had canceled the transfer."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Had sent' tregon veprimin para zbulimit."
+      "explanationSq": "'Uncovered' (zbuloi, Past Simple) + 'who had canceled the transfer' (kush e kishte anuluar transferimin më parë)."
     },
     {
       "id": "b1-u03-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"miss out\"?",
+      "promptSq": "Cila fjali i shmang të gjitha gabimet tipike B1 (mohim i dyfishtë, emër i panumërueshëm dhe Past Perfect)?",
       "options": [
-        "çdo ditë",
-        "humbas një rast / mundësi",
-        "në kohë",
-        "në mëngjes"
+        "By the time we landed, our baggages had already been lost.",
+        "I hadn't never seen such an unforeseen diversion before.",
+        "She missed out to the crossing because she had misreaded.",
+        "By the time we landed, our baggage had already been redirected."
       ],
-      "correctIndex": 1,
-      "explanationSq": "\"miss out\" do të thotë \"humbas një rast / mundësi\". Shembull: \"Hurry up so we don't miss out on the concert!\"",
-      "errorTags": []
+      "correctIndex": 3,
+      "explanationSq": "'Baggage' nuk merr '-s', 'hadn't never' është mohim i dyfishtë i gabuar, 'miss out' merr 'on' dhe 'misread' nuk merr '-ed'. E sakta është opsioni 4.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE",
+        "ALB_DOUBLE_NEGATION"
+      ]
+    },
+    {
+      "id": "b1-u03-l04-checkpoint-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me pësoren e Past Perfect ('had been + V3') të foljes 'delay':",
+      "sentenceWithBlank": "Because the coastal coach ___ by heavy fog, they reached the harbor ten minutes too late.",
+      "accepted": [
+        "had been delayed"
+      ],
+      "errorTags": [],
+      "explanationSq": "Autobusi u vonua nga mjegulla (pësore) PARA se ata të mbërrinin në port, ndaj përdoret 'had been delayed'."
+    },
+    {
+      "id": "b1-u03-l04-checkpoint-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy ngjarjet me 'By the time...' dhe Past Perfect: 1) The airport shuttle left. 2) We cleared customs.",
+      "acceptedEn": [
+        "By the time we cleared customs, the airport shuttle had left.",
+        "By the time we cleared customs, the airport shuttle had already left."
+      ],
+      "hintSq": "Pas 'By the time' përdor Past Simple ('we cleared customs'), pastaj Past Perfect ('had left').",
+      "errorTags": [],
+      "explanationSq": "'By the time we cleared customs, the airport shuttle had (already) left.' tregon saktë renditjen e dy ngjarjeve."
+    },
+    {
+      "id": "b1-u03-l04-checkpoint-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me parafjalën e saktë pas 'miss out' (një fjalë):",
+      "sentenceWithBlank": "Thanks to the 6:45 a.m. rebooking, Drita didn't miss out ___ her Amsterdam workshop.",
+      "accepted": [
+        "on"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Gjithmonë thuhet 'miss out on + emër/aktivitet'."
+    },
+    {
+      "id": "b1-u03-l04-checkpoint-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Cila shprehje plotëson natyrshëm mbylljen: \"___, missing the early boat was a blessing in disguise because we discovered a wonderful bay terrace.\"?",
+      "options": [
+        "Beforehand",
+        "Subsequently",
+        "In hindsight",
+        "To make matters worse"
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'In hindsight' (duke parë prapa në kohë) lidhet direkt me vlerësimin pozitiv pasi ka kaluar pengesa ('a blessing in disguise')."
+    },
+    {
+      "id": "b1-u03-l04-checkpoint-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe për emailin e rimbursimit: Kërkoj me mirësjellje rimbursim dhe kam bashkëngjitur konfirmimin dhe faturën.",
+      "acceptedEn": [
+        "I kindly request reimbursement and have attached the confirmation and invoice.",
+        "I kindly request reimbursement and I have attached my confirmation and invoice.",
+        "I kindly request reimbursement and have attached my confirmation and invoice.",
+        "I kindly request reimbursement and have attached the confirmation and the invoice."
+      ],
+      "hintSq": "Përdor 'kindly request reimbursement', 'have attached', 'confirmation' dhe 'invoice'.",
+      "errorTags": [],
+      "explanationSq": "Fjali model e nivelit B1 për një kërkesë zyrtare rimbursimi pas një pengese udhëtimi."
     }
   ]
 }

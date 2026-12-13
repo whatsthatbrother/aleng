@@ -1,0 +1,348 @@
+{
+  "id": "b1-u03-past-perfect-l02b-grammar-practice",
+  "unitId": "b1-u03-past-perfect",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë e thelluar: Past Perfect vs Past Simple & Passive",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Kur përdorim Past Perfect dhe kur mjafton Past Simple?",
+      "en": "Rend kronologjik: A happened, then B happened (Past Simple)  •  Kthim prapa / shkak: B happened because A had happened (Past Perfect)",
+      "noteSq": "Kur ngjarjet tregohen sipas radhës natyrale me 'and then', përdorim Past Simple. Kur kthehemi pas në kohë me 'because', 'by the time', 'when', 'realized that' ose 'it turned out that', përdorim Past Perfect ('had + V3' ose pësoren 'had been + V3')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Lidhëzat kohore me Past Perfect në nivelin B1",
+      "headers": [
+        "Lidhëza",
+        "Kuptimi",
+        "Modeli i saktë i fjalisë"
+      ],
+      "rows": [
+        [
+          "By the time + Past Simple",
+          "Derisa / Kur (tashmë kishte ndodhur)...",
+          "By the time we landed, the hotel shuttle had already left."
+        ],
+        [
+          "After + Past Perfect",
+          "Pasi kishte ndodhur...",
+          "After the flight had been delayed, they issued meal coupons."
+        ],
+        [
+          "Before + Past Simple",
+          "Para se të ndodhte...",
+          "We had barely reached the gate before boarding closed."
+        ],
+        [
+          "Because + Past Perfect",
+          "Sepse kishte ndodhur (shkaku)...",
+          "He missed the crossing because he had misread the email."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Krahasoni dy ngjarjet në çdo fjali",
+      "items": [
+        {
+          "en": "The plane had been delayed by two hours, so Drita missed her connection.",
+          "sq": "Avioni ishte vonuar dy orë, kështu që Drita humbi fluturimin lidhës.",
+          "tokens": [
+            "The",
+            "plane",
+            "had",
+            "been",
+            "delayed",
+            "by",
+            "two",
+            "hours",
+            "so",
+            "Drita",
+            "missed",
+            "her",
+            "connection"
+          ]
+        },
+        {
+          "en": "By the time reception checked the system, our room had been given to another guest.",
+          "sq": "Derisa recepsioni kontrolloi sistemin, dhoma jonë i ishte dhënë një mysafiri tjetër.",
+          "tokens": [
+            "By",
+            "the",
+            "time",
+            "reception",
+            "checked",
+            "the",
+            "system",
+            "our",
+            "room",
+            "had",
+            "been",
+            "given",
+            "to",
+            "another",
+            "guest"
+          ]
+        },
+        {
+          "en": "She wasn't worried because she had already downloaded her confirmation beforehand.",
+          "sq": "Ajo nuk ishte e shqetësuar sepse tashmë e kishte shkarkuar paraprakisht konfirmimin.",
+          "tokens": [
+            "She",
+            "wasn't",
+            "worried",
+            "because",
+            "she",
+            "had",
+            "already",
+            "downloaded",
+            "her",
+            "confirmation",
+            "beforehand"
+          ]
+        },
+        {
+          "en": "We took a taxi after we discovered that nobody had informed the shuttle driver.",
+          "sq": "Morëm një taksi pasi zbuluam se askush nuk e kishte njoftuar shoferin e shuttle-it.",
+          "tokens": [
+            "We",
+            "took",
+            "a",
+            "taxi",
+            "after",
+            "we",
+            "discovered",
+            "that",
+            "nobody",
+            "had",
+            "informed",
+            "the",
+            "shuttle",
+            "driver"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes: Past Perfect Passive ('had been + V3') dhe 'by the time'",
+      "wrong": "By the time we had arrived, our flight had canceled.",
+      "right": "By the time we arrived, our flight had been canceled.",
+      "whySq": "1) Pas 'By the time' përdoret Past Simple ('we arrived'), jo Past Perfect. 2) Fluturimi nuk e anuloi veten — u anulua nga linja ajrore, ndaj duhet forma pësore 'had been canceled'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Zgjidh çiftin e saktë të foljeve: \"By the time the coach ___ at the port, the gate ___.\"",
+      "options": [
+        "had arrived / closed",
+        "arrived / had closed",
+        "arrived / has closed",
+        "was arriving / closes"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'By the time' përdorim Past Simple ('arrived'), ndërsa ngjarja që kishte përfunduar më herët merr Past Perfect ('had closed')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila formë është e saktë në pësoren e Past Perfect: \"When I checked the app, my baggage ___ to the morning flight.\"?",
+      "options": [
+        "had redirected",
+        "was redirect",
+        "has been redirected",
+        "had been redirected"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Bagazhi u ridrejtuar nga stafi (pësore) para se ta kontrolloja aplikacionin (Past Simple), ndaj përdoret 'had been redirected'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh fjalinë me kombinimin e saktë të kohëve pas 'By the time':",
+      "options": [
+        "By the time we had reached Gate C14, boarding closed.",
+        "By the time we reached Gate C14, boarding has closed.",
+        "By the time we reached Gate C14, boarding had been close.",
+        "By the time we reached Gate C14, boarding had already closed."
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Struktura fikse është: 'By the time + Past Simple (we reached), Past Perfect (boarding had already closed).'"
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso në pësoren e Past Perfect ('had been + V3') të foljes 'delay':",
+      "sentenceWithBlank": "She missed her Vienna connection because her first flight ___ by two hours.",
+      "accepted": [
+        "had been delayed"
+      ],
+      "errorTags": [],
+      "explanationSq": "Fluturimi u vonua (pësore) më parë se të humbiste lidhjen, prandaj përdoret 'had been delayed'."
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex03",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy ngjarjet me 'because' duke përdorur Past Perfect: 1) He misread the departure time. 2) They missed the ferry.",
+      "acceptedEn": [
+        "They missed the ferry because he had misread the departure time.",
+        "They missed the ferry because he'd misread the departure time."
+      ],
+      "hintSq": "Vendos pasojën në Past Simple ('They missed...') dhe shkakun më të hershëm pas 'because' me Past Perfect.",
+      "errorTags": [],
+      "explanationSq": "Shkaku që ndodhi më herët shprehet me Past Perfect: 'They missed the ferry because he had misread the departure time.'"
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me Past Perfect të foljes 'take' (kujdes pjesoren V3!):",
+      "sentenceWithBlank": "It turned out that we ___ the wrong shuttle bus from Terminal 1.",
+      "accepted": [
+        "had taken",
+        "had already taken"
+      ],
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Format e 'take' janë 'take → took → taken'. Pas 'had' përdoret gjithmonë V3 'taken' (kurrë 'had took')."
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy ngjarjet me 'By the time...' duke përdorur Past Perfect: 1) The hotel shuttle left. 2) Our plane landed.",
+      "acceptedEn": [
+        "By the time our plane landed, the hotel shuttle had left.",
+        "By the time our plane landed, the hotel shuttle had already left."
+      ],
+      "hintSq": "Pas 'By the time' përdor Past Simple ('our plane landed'), pastaj Past Perfect ('had left').",
+      "errorTags": [],
+      "explanationSq": "'By the time our plane landed, the hotel shuttle had (already) left.' tregon qartë se autobusi u nis para uljes së avionit."
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Krahasoni dy fjalitë. Cila tregon se Elira hëngri drekë PARA se të nisej trageti?",
+      "options": [
+        "When the ferry sailed, Elira had finished her lunch.",
+        "When the ferry sailed, Elira finished her lunch.",
+        "When the ferry sailed, Elira was still ordering lunch.",
+        "When the ferry sailed, Elira hadn't eaten lunch yet."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Elira had finished her lunch' (Past Perfect) do të thotë se dreka kishte mbaruar tashmë para se të lundronte trageti."
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Askush nuk e kishte njoftuar shoferin për vonesën.\"",
+      "tokens": [
+        "Nobody",
+        "had",
+        "informed",
+        "the",
+        "driver",
+        "about",
+        "the",
+        "delay",
+        "hadn't",
+        "has",
+        "informing"
+      ],
+      "acceptedEn": [
+        "Nobody had informed the driver about the delay."
+      ],
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Me kryefjalën mohore 'Nobody', folja ndihmëse mbetet pohore ('had informed', kurrë 'Nobody hadn't informed')."
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex08",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo shpjegimin e recepsionistit dhe zgjidh çfarë kishte ndodhur me dhomën:",
+      "audioTextEn": "I apologize—by the time your email came through, the corner room had already been booked by another family.",
+      "options": [
+        "Dhoma e qoshes ishte rezervuar tashmë nga një familje tjetër.",
+        "Familja tjetër e kishte anuluar dhomën para se të vinte emaili.",
+        "Recepsioni nuk e kishte lexuar ende mesazhin e mëngjesit.",
+        "Hoteli u ofroi falas një transferim nga aeroporti i Vjenës."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Had already been booked by another family' është pësore në Past Perfect: dhoma ishte rezervuar tashmë më herët."
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën mohore në Past Perfect të foljes 'check' (nuk kishim kontrolluar):",
+      "sentenceWithBlank": "We were stuck in traffic because we ___ the highway diversion beforehand.",
+      "accepted": [
+        "hadn't checked",
+        "had not checked"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Hadn't checked' (ose 'had not checked') shpjegon arsyen e mëparshme pse ngecën në trafik."
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët në fjalinë pësore: \"Bagazhi ynë tashmë ishte ridrejtuar te avioni i mëngjesit.\"",
+      "tokens": [
+        "been",
+        "baggage",
+        "had",
+        "redirected",
+        "Our",
+        "already",
+        "to",
+        "morning",
+        "the",
+        "flight"
+      ],
+      "acceptedEn": [
+        "Our baggage had already been redirected to the morning flight."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Rendi në Past Perfect Passive me 'already' është: 'had + already + been + V3' ('had already been redirected')."
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në Past Perfect Passive: Rezervimi im ishte anuluar gabimisht.",
+      "acceptedEn": [
+        "My reservation had been canceled by mistake.",
+        "My reservation had been cancelled by mistake.",
+        "My booking had been canceled by mistake.",
+        "My booking had been cancelled by mistake."
+      ],
+      "hintSq": "Përdor pësoren 'had been canceled' (ose 'cancelled') + 'by mistake'.",
+      "errorTags": [],
+      "explanationSq": "Pësore e Past Perfect: 'My reservation/booking had been canceled by mistake.'"
+    },
+    {
+      "id": "b1-u03-past-perfect-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'After' + Past Perfect: First we paid the modest fee. Then the clerk moved our seats.",
+      "acceptedEn": [
+        "After we had paid the modest fee, the clerk moved our seats.",
+        "After we'd paid the modest fee, the clerk moved our seats."
+      ],
+      "hintSq": "Fillo me 'After we had paid the modest fee,' dhe vazhdo me Past Simple.",
+      "errorTags": [],
+      "explanationSq": "'After + Past Perfect (we had paid), Past Simple (the clerk moved)' e bën të qartë radhën e dy hapave."
+    }
+  ]
+}

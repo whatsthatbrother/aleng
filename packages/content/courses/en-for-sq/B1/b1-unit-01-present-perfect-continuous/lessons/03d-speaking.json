@@ -1,0 +1,302 @@
+{
+  "id": "b1-u01-present-perfect-continuous-l03d-speaking",
+  "unitId": "b1-u01-present-perfect-continuous",
+  "order": 8,
+  "type": "speaking",
+  "titleSq": "Të folur në praktikë: Intervistë pune në anglisht",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-speak-01-job-interview",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si të shkëlqesh në një intervistë pune B1 (me Claire)",
+      "en": "1. Përvoja në vazhdim: I have been coordinating... for 2 years  |  2. Rezultatet: So far, I have delivered 5 projects  |  3. Mbyllja: I look forward to hearing from you.",
+      "noteSq": "Rekrutuesit ndërkombëtarë vlerësojnë qartësinë gramatikore: përdor 'have been + -ing' për rolin tënd të vazhdueshëm, 'have + V3' për numrin e rezultateve, 'I would prioritize...' për skenarët nën presion dhe 'look forward to + -ing' në mbyllje."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Përgjigje model nga skenari i intervistës me Claire",
+      "items": [
+        {
+          "en": "Lately, I have been coordinating client projects in Tirana for two years.",
+          "sq": "Kohët e fundit, po bashkërendoj projekte klientësh në Tiranë prej dy vitesh.",
+          "tokens": [
+            "Lately",
+            "I",
+            "have",
+            "been",
+            "coordinating",
+            "client",
+            "projects",
+            "in",
+            "Tirana",
+            "for",
+            "two",
+            "years"
+          ]
+        },
+        {
+          "en": "So far, I have delivered five international projects on time and compiled weekly efficiency reports.",
+          "sq": "Deri tani, kam dorëzuar pesë projekte ndërkombëtare në kohë dhe kam përmbledhur raporte javore efikasiteti.",
+          "tokens": [
+            "So",
+            "far",
+            "I",
+            "have",
+            "delivered",
+            "five",
+            "international",
+            "projects",
+            "on",
+            "time",
+            "and",
+            "compiled",
+            "weekly",
+            "efficiency",
+            "reports"
+          ]
+        },
+        {
+          "en": "If that happened, I would inform the client early and prioritize the core deliverables.",
+          "sq": "Sikur të ndodhte kjo, do ta njoftoja klientin herët dhe do t'u jepja përparësi dorëzimeve bazë.",
+          "tokens": [
+            "If",
+            "that",
+            "happened",
+            "I",
+            "would",
+            "inform",
+            "the",
+            "client",
+            "early",
+            "and",
+            "prioritize",
+            "the",
+            "core",
+            "deliverables"
+          ]
+        },
+        {
+          "en": "I could start in two weeks, and I really look forward to hearing from you!",
+          "sq": "Mund të filloj pas dy javësh dhe pres me shumë kënaqësi të dëgjoj prej jush!",
+          "tokens": [
+            "I",
+            "could",
+            "start",
+            "in",
+            "two",
+            "weeks",
+            "and",
+            "I",
+            "really",
+            "look",
+            "forward",
+            "to",
+            "hearing",
+            "from",
+            "you"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u01-l03d-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në intervistë, Claire të pyet: \"What concrete results have you achieved in your current role so far?\". Cila përgjigje përdor saktë kohën për rezultate të numërueshme?",
+      "options": [
+        "So far, I have delivered five international projects on time.",
+        "So far, I deliver five projects last year.",
+        "So far, I have been delivering five international projects on time since yesterday.",
+        "So far, I am delivering five projects for my team."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'Five international projects' është rezultat i numërueshëm me 'so far', prandaj kërkon Present Perfect Simple ('I have delivered')."
+    },
+    {
+      "id": "b1-u01-l03d-ex02",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e parë të Claire në intervistë dhe zgjidh çfarë po të kërkon të shpjegosh:",
+      "audioTextEn": "Could you tell me what you have been working on or studying lately?",
+      "options": [
+        "Me çfarë punësh ose studimesh je marrë kohët e fundit në vazhdimësi.",
+        "Cili është paga mujore që pret të marrësh në zyrën e Londrës.",
+        "Pse ke vendosur ta lësh pozicionin tënd të mëparshëm pa njoftim.",
+        "Sa orë udhëton çdo ditë për të shkuar nga shtëpia në qendër."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Claire pyet: 'Could you tell me what you have been working on or studying lately?' — kërkon një përgjigje me 'have been + -ing'."
+    },
+    {
+      "id": "b1-u01-l03d-ex03",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalinë model për pyetjen e parë të Claire (tri fjalë: koha Present Perfect Continuous e 'coordinate'):",
+      "sentenceWithBlank": "Lately, I ___ client projects in Tirana for two years.",
+      "accepted": [
+        "have been coordinating",
+        "'ve been coordinating"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Me 'for two years' (punë ende në vazhdim) përdoret 'have been coordinating'."
+    },
+    {
+      "id": "b1-u01-l03d-ex04",
+      "kind": "translate_sq_en",
+      "promptSq": "Përgjigju pyetjes së Claire për arritjet: \"Deri tani kam përmbledhur raporte javore efikasiteti për dy klientë europianë.\"",
+      "acceptedEn": [
+        "So far, I have compiled weekly efficiency reports for two European clients.",
+        "So far I have compiled weekly efficiency reports for two European clients.",
+        "So far, I've compiled weekly efficiency reports for two European clients."
+      ],
+      "hintSq": "Fillo me 'So far, I have compiled...'",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Përgjigjja model në hapin 2 të intervistës: 'So far, I have compiled weekly efficiency reports for two European clients.'"
+    },
+    {
+      "id": "b1-u01-l03d-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Claire pyet si do ta menaxhoje një sprint të ngjeshur para telefonatës me klientin. Plotëso foljen që do të thotë 'i jap përparësi' (një fjalë):",
+      "sentenceWithBlank": "If that happened, I would inform the client early and ___ the core deliverables.",
+      "accepted": [
+        "prioritize",
+        "prioritise"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në hapin 3 të intervistës: 'If that happened, I would inform the client early, prioritize the core deliverables, and propose a sensible compromise.'"
+    },
+    {
+      "id": "b1-u01-l03d-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Në fund të intervistës me Claire, cila fjali mbyllëse është 100% e saktë gramatikisht?",
+      "options": [
+        "I look forward to hear from you soon.",
+        "I am looking forward hear from you after the interview finishes.",
+        "I look forward for hearing your answer.",
+        "I really look forward to hearing from you!"
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas 'look forward to', fjala 'to' është parafjalë dhe ndiqet gjithmonë nga '-ing' ('to hearing'), kurrë nga forma bazë ('to hear')."
+    },
+    {
+      "id": "b1-u01-l03d-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto përgjigjen e intervistës për punën hibride: \"Nga këndvështrimi im, një rutinë e qëndrueshme më ndihmon të përqendrohem.\"",
+      "tokens": [
+        "From",
+        "my",
+        "perspective",
+        "a",
+        "consistent",
+        "routine",
+        "helps",
+        "me",
+        "concentrate",
+        "help",
+        "concentrating",
+        "in"
+      ],
+      "acceptedEn": [
+        "From my perspective a consistent routine helps me concentrate.",
+        "From my perspective, a consistent routine helps me concentrate."
+      ],
+      "errorTags": [
+        "ALB_3RD_PERSON_S",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'A consistent routine' (veta III njëjës) merr 'helps' + 'me concentrate' (ose 'helps me to concentrate')."
+    },
+    {
+      "id": "b1-u01-l03d-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e mbylljes për Claire (kujdes formën '-ing' pas 'look forward to'):",
+      "sentenceWithBlank": "I could start in two weeks once I hand over my current tasks, and I look forward to ___ from you.",
+      "accepted": [
+        "hearing"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Pas 'look forward to' vjen gjithmonë forma '-ing': 'look forward to hearing from you'."
+    },
+    {
+      "id": "b1-u01-l03d-ex09",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët për të formuar një përgjigje të qartë për shmangien e burnout-it në punën hibride:",
+      "tokens": [
+        "clear",
+        "setting",
+        "prevents",
+        "hours",
+        "after",
+        "a",
+        "boundary",
+        "work",
+        "burnout"
+      ],
+      "acceptedEn": [
+        "Setting a clear boundary after work hours prevents burnout."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER",
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Fraza gerundiale si kryefjalë ('Setting a clear boundary after work hours') merr foljen në njëjës 'prevents burnout'."
+    },
+    {
+      "id": "b1-u01-l03d-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përgjigju në intervistë: \"Po përmirësoj anglishten time të biznesit çdo mbrëmje që nga janari.\"",
+      "acceptedEn": [
+        "I have been improving my business English every evening since January.",
+        "I've been improving my business English every evening since January."
+      ],
+      "hintSq": "Përdor 'I have been improving my business English...' + 'since January'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Aktiviteti i vazhdueshëm që nga janari shprehet me 'I have been improving ... since January'."
+    },
+    {
+      "id": "b1-u01-l03d-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe përgjigjen për skenarin nën presion: \"Do ta njoftoja klientin herët dhe do të propozoja një kompromis të arsyeshëm.\"",
+      "acceptedEn": [
+        "I would inform the client early and propose a sensible compromise.",
+        "I'd inform the client early and propose a sensible compromise.",
+        "I would inform the client early and suggest a sensible compromise.",
+        "I'd inform the client early and suggest a sensible compromise."
+      ],
+      "hintSq": "Përdor 'I would inform ... and propose a sensible compromise.'",
+      "errorTags": [],
+      "explanationSq": "Në hapin 3 të intervistës me Claire, kjo përgjigje tregon profesionalizëm dhe përdorim të saktë të 'would + V1' dhe 'sensible compromise'."
+    },
+    {
+      "id": "b1-u01-l03d-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe përgjigjen për datën e fillimit: \"Mund të filloj pas dy javësh sapo t'i dorëzoj detyrat e mia aktuale.\"",
+      "acceptedEn": [
+        "I could start in two weeks once I hand over my current tasks.",
+        "I can start in two weeks once I hand over my current tasks.",
+        "I could start in two weeks as soon as I hand over my current tasks."
+      ],
+      "hintSq": "Përdor 'I could start in two weeks once I hand over my current tasks.'",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Pas dy javësh' (nga sot drejt së ardhmes) në anglisht është 'in two weeks' (jo 'after two weeks'), dhe 'hand over' = dorëzoj detyrat."
+    }
+  ]
+}

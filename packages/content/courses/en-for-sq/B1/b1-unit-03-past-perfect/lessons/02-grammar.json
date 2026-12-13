@@ -1,72 +1,79 @@
 {
   "id": "b1-u03-l02-grammar",
   "unitId": "b1-u03-past-perfect",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
-  "titleSq": "Past Perfect (had + V3)",
-  "estMinutes": 5,
-  "xp": 15,
+  "titleSq": "Past Perfect (had + V3): Forma dhe renditja e ngjarjeve",
+  "estMinutes": 6,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
       "titleSq": "Past Perfect: E kaluara para një të kaluare tjetër",
-      "en": "Veprimi i 1-rë: Subject + had + V3 • Veprimi i 2-të: When + Past Simple (V2)",
-      "noteSq": "'Had + V3' tregon çfarë kishte ndodhur MË HERËT. Pas 'had' përdor gjithmonë formën e tretë V3 ('had gone', 'had seen')."
+      "en": "Veprimi 1 (më i hershmi): Subject + had / hadn't + V3  •  Veprimi 2 (më i voni): Past Simple (V2)",
+      "noteSq": "'Had + V3' përdoret për të gjitha vetat (I/you/he/she/we/they had + V3) pa ndryshuar kurrë. Ai vendos 'vijën e kohës': tregon qartë se cili veprim kishte mbaruar tashmë para momentit tjetër në të shkuarën."
     },
     {
       "kind": "table",
-      "titleSq": "Renditja e ngjarjeve në të shkuarën",
+      "titleSq": "Pohore, mohore, pyetëse dhe grackat V2 vs V3",
       "headers": [
-        "Koha",
-        "Roli në tregim",
-        "Shembull",
-        "Kujdes te V3!"
+        "Forma",
+        "Struktura",
+        "Shembull B1",
+        "Kujdes (V3 e saktë!)"
       ],
       "rows": [
         [
-          "had + V3",
-          "ndodhi i pari (më herët)",
-          "The train had already left.",
-          "gone / seen / written (jo went/saw)"
+          "Pohore",
+          "Subject + had ('d) + V3",
+          "By the time we arrived, the ferry had already left.",
+          "gone / seen / forgotten (jo went/saw/forgot)"
         ],
         [
-          "Past Simple (V2)",
-          "ndodhi i dyti",
-          "When I arrived at the station...",
-          "arrived / noticed / got"
+          "Mohore",
+          "Subject + hadn't + V3",
+          "She realized she hadn't saved the confirmation.",
+          "hadn't written / hadn't spoken"
         ],
         [
-          "hadn't + V3",
-          "nuk kishte ndodhur ende",
-          "She realized she hadn't locked the door.",
-          "hadn't forgotten"
+          "Pyetëse",
+          "Had + subject + V3?",
+          "Had you ever crossed that bay before?",
+          "Had he gone...? / Had they seen...?"
+        ],
+        [
+          "Pësore (Past Perfect Passive)",
+          "Subject + had been + V3",
+          "Our flight had been delayed for two hours.",
+          "had been overbooked / had been redirected"
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Kliko fjalët për shqiptimin e saktë",
       "items": [
         {
-          "en": "When we arrived at the hall, the concert had already started.",
-          "sq": "Kur mbërritëm në sallë, koncerti kishte filluar tashmë.",
+          "en": "When we arrived at the harbor, the morning ferry had already left.",
+          "sq": "Kur mbërritëm në port, trageti i mëngjesit tashmë ishte nisur.",
           "tokens": [
             "When",
             "we",
             "arrived",
             "at",
             "the",
-            "hall",
+            "harbor",
             "the",
-            "concert",
+            "morning",
+            "ferry",
             "had",
             "already",
-            "started"
+            "left"
           ]
         },
         {
-          "en": "He realized he had left his boarding pass at the café.",
-          "sq": "Ai kuptoi se e kishte harruar kartën e imbarkimit te kafeneja.",
+          "en": "He realized he had left his boarding pass at the airport café.",
+          "sq": "Ai kuptoi se e kishte harruar kartën e imbarkimit te kafeneja e aeroportit.",
           "tokens": [
             "He",
             "realized",
@@ -78,37 +85,120 @@
             "pass",
             "at",
             "the",
+            "airport",
             "café"
+          ]
+        },
+        {
+          "en": "She had never seen the Ionian coast before that weekend trip.",
+          "sq": "Ajo nuk e kishte parë kurrë më parë bregdetin e Jonit para atij udhëtimi fundjave.",
+          "tokens": [
+            "She",
+            "had",
+            "never",
+            "seen",
+            "the",
+            "Ionian",
+            "coast",
+            "before",
+            "that",
+            "weekend",
+            "trip"
+          ]
+        },
+        {
+          "en": "Had they confirmed the hotel shuttle before the plane took off?",
+          "sq": "A e kishin konfirmuar ata autobusin e hotelit para se të ngrihej avioni?",
+          "tokens": [
+            "Had",
+            "they",
+            "confirmed",
+            "the",
+            "hotel",
+            "shuttle",
+            "before",
+            "the",
+            "plane",
+            "took",
+            "off"
+          ]
+        },
+        {
+          "en": "We couldn't board because the airline had overbooked the connection.",
+          "sq": "Nuk mundëm të imbarkoheshim sepse linja ajrore e kishte mbirezervuar fluturimin lidhës.",
+          "tokens": [
+            "We",
+            "couldn't",
+            "board",
+            "because",
+            "the",
+            "airline",
+            "had",
+            "overbooked",
+            "the",
+            "connection"
           ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "She had went to the wrong gate. / The train already left when I came.",
-      "right": "She had gone to the wrong gate. / The train had already left when I came.",
-      "whySq": "Pas 'had' vjen pjesorja V3 ('gone', 'left'), dhe veprimi i mëparshëm merr patjetër 'had + V3'."
+      "titleSq": "Dy gabimet më të shpeshta të shqipfolësve në Past Perfect",
+      "wrong": "By the time we arrived, the ferry left. / She realized she had went to Gate B.",
+      "right": "By the time we arrived, the ferry had already left. / She realized she had gone to Gate B.",
+      "whySq": "1) Kur ngjarja e parë ndodh PARA mbërritjes ('By the time we arrived'), përdoret 'had + V3', jo dy Past Simple. 2) Pas 'had' vjen gjithmonë pjesorja V3 ('gone / seen / forgotten / taken'), kurrë V2 ('went / saw / forgot / took')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila formë është e saktë pas 'had' për foljen 'see'?",
+      "options": [
+        "had saw",
+        "had seen",
+        "had seeing",
+        "had seed"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Folja 'see' ka format 'see → saw → seen'. Pas 'had' përdoret gjithmonë forma e tretë V3: 'had seen'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cili veprim ndodhi I PARI në fjalinë: \"When Drita reached the desk, the agent had already found a seat\"?",
+      "options": [
+        "Drita mbërriti e para te sporteli.",
+        "Agjenti gjeti një vend të lirë pasi Drita iku.",
+        "Agjenti kishte gjetur një vend të lirë më parë.",
+        "Të dyja ndodhën pas nisjes së avionit."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Koha Past Perfect ('had already found') tregon gjithmonë veprimin që ndodhi MË HERËT para pikës në Past Simple ('reached')."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-past-perfect",
     "slug": "b1-past-perfect",
     "titleSq": "E shkuara para së shkuarës: 'had + pjesore (V3)'",
-    "explanationSq": "Përdor Past Perfect ('had + V3') kur flet për një pikë në të shkuarën dhe do të tregosh diçka që kishte ndodhur MË HERËT akoma: 'When I arrived at the station, the train had already left.' (Treni u nis i pari, pastaj mbërrita unë).",
-    "albanianContrastSq": "Në shqip përkon fiks me të kryerën e tejshkuar ('Treni kishte ikur'). Kujdes vetëm formën e foljes së tretë (V3) pas 'had': mos thuaj 'had went' ose 'had saw', por gjithmonë 'had gone', 'had seen', 'had forgotten'!",
+    "explanationSq": "Përdor Past Perfect ('had + V3') kur flet për një pikë në të shkuarën (Past Simple) dhe do të kthehesh pas në kohë për të treguar çfarë kishte ndodhur MË HERËT akoma: 'By the time we arrived at the harbor, the ferry had already left.' (Trageti u nis i pari; ne mbërritëm të dytët). Forma është e njëjtë për të gjitha vetat: 'had + V3', mohore 'hadn't + V3', pyetëse 'Had + kryefjalë + V3?'.",
+    "albanianContrastSq": "Në shqip përkon saktësisht me kohën më se të kryer ('Trageti ishte nisur / e kishte harruar'). Dy gracka klasike për shqipfolësit janë: (1) përdorimi i formës V2 pas 'had' ('had went', 'had saw', 'had forgot' në vend të 'had gone', 'had seen', 'had forgotten') dhe (2) mohimi i dyfishtë me 'never' ('hadn't never seen' në vend të 'had never seen').",
     "commonErrors": [
       {
-        "wrong": "When we arrived, the concert already started.",
-        "right": "When we arrived, the concert had already started.",
-        "noteSq": "Për veprimin që ndodhi i pari para mbërritjes përdoret 'had started'.",
+        "wrong": "By the time we arrived, the ferry already left.",
+        "right": "By the time we arrived, the ferry had already left.",
+        "noteSq": "Me 'by the time + Past Simple', veprimi që kishte përfunduar më herët kërkon patjetër 'had + V3'.",
         "errorTag": "ALB_WORD_ORDER"
       },
       {
         "wrong": "She realized she had went to the wrong gate.",
         "right": "She realized she had gone to the wrong gate.",
-        "noteSq": "Pas 'had' vjen gjithmonë pjesorja V3 ('gone'), jo Past Simple ('went').",
+        "noteSq": "Pas 'had' vjen gjithmonë pjesorja V3 ('gone'), kurrë koha e shkuar e thjeshtë ('went').",
         "errorTag": "ALB_SPELLING_PRONUNCIATION"
+      },
+      {
+        "wrong": "I hadn't never taken an overnight ferry before.",
+        "right": "I had never taken an overnight ferry before.",
+        "noteSq": "Në anglisht nuk bëhet mohim i dyfishtë: 'had never + V3' (jo 'hadn't never').",
+        "errorTag": "ALB_DOUBLE_NEGATION"
       }
     ],
     "cefr": "B1"
@@ -119,38 +209,33 @@
       "kind": "multiple_choice",
       "promptSq": "Zgjidh fjalinë me pjesoren e saktë V3 pas 'had':",
       "options": [
-        "I couldn't enter because I had forgot my password.",
-        "I couldn't enter because I had forgotten my password.",
-        "I couldn't enter because I have forget my password.",
-        "Jam 100% i sigurt"
+        "I couldn't log in because I had forgot my code.",
+        "I couldn't log in because I had forgotten my code.",
+        "I couldn't log in because I have forget my code.",
+        "I couldn't log in because I had forgetting my code."
       ],
       "correctIndex": 1,
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ],
-      "explanationSq": "Pas 'had' vjen V3: 'forget → forgot → forgotten'."
+      "explanationSq": "Format e foljes janë 'forget → forgot → forgotten'. Pas 'had' përdoret gjithmonë V3: 'had forgotten'."
     },
     {
       "id": "b1-u03-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso formën V3 të foljes 'leave':",
-      "sentenceWithBlank": "By the time the police arrived, the thief had already ___.",
+      "promptSq": "Plotëso me Past Perfect ('had already + V3') të foljes 'leave':",
+      "sentenceWithBlank": "By the time we reached the harbor, the morning ferry ___ (already / leave).",
       "accepted": [
-        "left"
-      ],
-      "options": [
-        "left",
-        "leave",
-        "leaving",
-        "leaved"
+        "had already left",
+        "had left"
       ],
       "errorTags": [],
-      "explanationSq": "'Leave → left → left'."
+      "explanationSq": "Folja 'leave' ka pjesoren V3 'left' ('leave → left → left'), prandaj: 'had already left' (ose 'had ... left')."
     },
     {
       "id": "b1-u03-l2-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Kuptova se kisha harruar portofolin.",
+      "promptSq": "Ndërto fjalinë: \"Kuptova se e kisha harruar portofolin në autobus.\"",
       "tokens": [
         "I",
         "realized",
@@ -159,64 +244,67 @@
         "forgotten",
         "my",
         "wallet",
-        "to",
-        "is",
-        "are"
+        "on",
+        "the",
+        "coach",
+        "forgot",
+        "have",
+        "in"
       ],
       "acceptedEn": [
-        "I realized I had forgotten my wallet."
+        "I realized I had forgotten my wallet on the coach."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Realized' (Past Simple) -> 'had forgotten' (ndodhi më parë)."
+      "explanationSq": "'Realized' (Past Simple) pasohet nga 'had forgotten' (veprimi më i hershëm), me parafjalën 'on the coach'."
     },
     {
       "id": "b1-u03-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë (kujdes pozicionin e 'never' dhe pa mohim të dyfishtë!):",
       "tokens": [
-        "She",
-        "had",
         "never",
+        "before",
+        "She",
         "seen",
-        "the",
-        "ocean",
-        "before"
+        "had",
+        "coast",
+        "the"
       ],
       "acceptedEn": [
-        "She had never seen the ocean before."
+        "She had never seen the coast before."
       ],
       "errorTags": [
         "ALB_WORD_ORDER",
         "ALB_DOUBLE_NEGATION"
       ],
-      "explanationSq": "'Had never seen' + 'before'."
+      "explanationSq": "Ndajfolja 'never' qëndron mes 'had' dhe pjesores V3 'seen': 'She had never seen the coast before.'"
     },
     {
       "id": "b1-u03-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Treni kishte ikur.",
+      "promptSq": "Bashko dy ngjarjet me 'By the time...' duke përdorur Past Perfect: 1) The ferry left. 2) We reached the harbor.",
       "acceptedEn": [
-        "The train had left.",
-        "The train had already left."
+        "By the time we reached the harbor, the ferry had left.",
+        "By the time we reached the harbor, the ferry had already left."
       ],
-      "hintSq": "Përdor 'had left'.",
+      "hintSq": "Fillo me 'By the time we reached the harbor,' dhe vëre ngjarjen e parë në Past Perfect ('had left').",
       "errorTags": [],
-      "explanationSq": "'The train had left.'"
+      "explanationSq": "'By the time + Past Simple (we reached), Past Perfect (the ferry had left).' Trageti u nis i pari, ne mbërritëm pas tij."
     },
     {
       "id": "b1-u03-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali zbaton saktë Past Perfect pas 'realized' (pa gabimin klasik 'had + V2')?",
       "options": [
         "She realized she had went to the wrong gate.",
-        "She realized she has went to the wrong gate.",
+        "She realized she has gone to the wrong gate.",
         "She realized she had gone to the wrong gate.",
-        "She realized she had go to the wrong gate."
+        "She realized she had been go to the wrong gate."
       ],
       "correctIndex": 2,
-      "explanationSq": "Pas 'had' vjen gjithmonë pjesorja V3 ('gone'), jo Past Simple ('went'). Forma e saktë: \"She realized she had gone to the wrong gate.\".",
+      "explanationSq": "Pas 'had' vjen gjithmonë pjesorja V3 ('gone'), kurrë V2 ('went'). Gjithashtu 'realized' në të shkuarën kërkon 'had', jo 'has'.",
       "errorTags": [
         "ALB_SPELLING_PRONUNCIATION"
       ]
@@ -224,7 +312,7 @@
     {
       "id": "b1-u03-l02-grammar-ex07",
       "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Ai kuptoi se e kishte harruar kartën e imbarkimit te kafeneja.\"",
+      "promptSq": "Ndërto fjalinë: \"Ai kuptoi se e kishte lënë kartën e imbarkimit te kafeneja.\"",
       "tokens": [
         "He",
         "realized",
@@ -237,17 +325,89 @@
         "at",
         "the",
         "café",
-        "to",
-        "is",
-        "are"
+        "leave",
+        "has",
+        "leaving"
       ],
       "acceptedEn": [
-        "He realized he had left his boarding pass at the café."
+        "He realized he had left his boarding pass at the café.",
+        "He realized he had left his boarding pass at the cafe."
       ],
-      "explanationSq": "Fjalia e saktë është: \"He realized he had left his boarding pass at the café.\".",
+      "explanationSq": "'Realized' (Past Simple) tregon momentin kur e kuptoi, kurse 'had left' tregon veprimin që kishte ndodhur më parë.",
       "errorTags": [
         "ALB_WORD_ORDER"
       ]
+    },
+    {
+      "id": "b1-u03-l02-grammar-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën mohore në Past Perfect të foljes 'receive' (nuk kishte marrë):",
+      "sentenceWithBlank": "Drita panicked at Gate C14 because she ___ any SMS update before landing.",
+      "accepted": [
+        "hadn't received",
+        "had not received"
+      ],
+      "errorTags": [],
+      "explanationSq": "Forma mohore në Past Perfect është 'hadn't + V3' (ose 'had not + V3'): 'hadn't received'."
+    },
+    {
+      "id": "b1-u03-l02-grammar-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe pyetjen në Past Perfect: A kishe udhëtuar ndonjëherë me traget më parë?",
+      "acceptedEn": [
+        "Had you ever traveled by ferry before?",
+        "Had you ever travelled by ferry before?"
+      ],
+      "hintSq": "Fillo pyetjen me 'Had you ever + V3...?' (jo 'Did you...').",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetjet në Past Perfect hapen me 'Had + kryefjalë + (ever) + V3': 'Had you ever traveled by ferry before?'"
+    },
+    {
+      "id": "b1-u03-l02-grammar-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me Past Perfect të foljes 'speak' (kujdes pjesoren e parregullt V3!):",
+      "sentenceWithBlank": "Before she called the travel agency, Elira ___ to the hotel manager (already / speak).",
+      "accepted": [
+        "had already spoken",
+        "had spoken"
+      ],
+      "errorTags": [
+        "ALB_SPELLING_PRONUNCIATION"
+      ],
+      "explanationSq": "Format e 'speak' janë 'speak → spoke → spoken'. Pas 'had' përdoret gjithmonë V3 'spoken', kurrë 'spoke'."
+    },
+    {
+      "id": "b1-u03-l02-grammar-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh cili veprim ndodhi I PARI në kohë:",
+      "audioTextEn": "When the coach finally arrived, the ticket office had already closed for lunch.",
+      "options": [
+        "Zyra e biletave u mbyll pasi mbërriti autobusi.",
+        "Pasagjerët blenë biletat pikërisht kur u hap zyra.",
+        "Autobusi u nis nga stacioni para se të mbylleshin dyert.",
+        "Zyra e biletave ishte mbyllur më parë për pushimin e drekës."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'Had already closed' (Past Perfect) ndodhi E PARA; mbërritja e autobusit ('arrived', Past Simple) ndodhi më pas."
+    },
+    {
+      "id": "b1-u03-l02-grammar-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe duke shmangur mohimin e dyfishtë: Nuk kisha parë kurrë një mjegull kaq të dendur më parë.",
+      "acceptedEn": [
+        "I had never seen such thick fog before.",
+        "I'd never seen such thick fog before.",
+        "I had never seen such heavy fog before.",
+        "I'd never seen such heavy fog before."
+      ],
+      "hintSq": "Përdor 'I had never seen' (kurrë 'hadn't never' dhe kurrë 'saw').",
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION"
+      ],
+      "explanationSq": "Me 'never' folja ndihmëse qëndron pohore ('had never seen'), kurse pjesorja e 'see' është 'seen'."
     }
   ]
 }

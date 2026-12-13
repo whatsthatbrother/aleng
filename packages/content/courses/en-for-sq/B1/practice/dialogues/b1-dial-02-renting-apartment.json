@@ -1,10 +1,10 @@
 {
   "id": "b1-dial-02-renting-apartment",
   "cefr": "B1",
-  "titleEn": "Asking Questions About a Flat",
-  "titleSq": "Pyetje për marrjen e një apartamenti me qira",
-  "settingSq": "Vizitë në një apartament të mobiluar me pronaren.",
-  "estMinutes": 4,
+  "titleEn": "Negotiating a Flat Lease",
+  "titleSq": "Negocimi i kontratës së qirasë për një apartament",
+  "settingSq": "Loriku viziton një apartament të mobiluar me pronaren Donika dhe diskuton kushtet e qirasë, garancinë, faturat dhe kontratën duke përdorur skenarë hipotetikë.",
+  "estMinutes": 5,
   "xp": 25,
   "speakers": [
     {
@@ -22,73 +22,136 @@
     {
       "id": "t1",
       "speakerId": "lorik",
-      "textEn": "The living room is really bright. Was this building renovated recently?",
-      "translationSq": "Dhoma e ndenjjes është vërtet e ndriçuar. A u rinovua kjo ndërtesë kohët e fundit?"
+      "textEn": "The living room is remarkably roomy and bright. Was this building renovated recently?",
+      "translationSq": "Dhoma e ndenjjes është jashtëzakonisht e bollshme dhe e ndriçuar. A u rinovua kjo ndërtesë kohët e fundit?"
     },
     {
       "id": "t2",
       "speakerId": "donika",
-      "textEn": "Yes, the windows and heating system were replaced two years ago, so winter bills stay low.",
-      "translationSq": "Po, dritaret dhe sistemi i ngrohjes u zëvendësuan para dy vitesh, ndaj faturat e dimrit mbeten të ulëta."
+      "textEn": "Yes, the windows and heating system were replaced two years ago, so winter utilities stay quite reasonable.",
+      "translationSq": "Po, dritaret dhe sistemi i ngrohjes u zëvendësuan para dy vitesh, ndaj faturat e dimrit mbeten mjaft të arsyeshme."
     },
     {
       "id": "t3",
       "speakerId": "lorik",
-      "textEn": "That's a big plus. I work remotely, so reliable internet matters a lot. Is fiber installed?",
-      "translationSq": "Kjo është një anë shumë e mirë. Unë punoj në distancë, ndaj interneti i besueshëm ka shumë rëndësi. A është instaluar fibra?"
+      "textEn": "That's a huge relief. Since I work remotely, reliable internet matters a lot. Is fiber already installed?",
+      "translationSq": "Ky është një lehtësim i madh. Meqë punoj në distancë, interneti i besueshëm ka shumë rëndësi. A është instaluar tashmë fibra?"
     },
     {
       "id": "t4",
       "speakerId": "donika",
-      "textEn": "Yes, the tenant who lived here before was a designer and had fast fiber installed.",
-      "translationSq": "Po, qiramarrësi që jetonte këtu më parë ishte dizajner dhe kishte instaluar fibër të shpejtë."
+      "textEn": "Yes, the previous tenant was a product designer and had fast fiber wired straight into the study corner.",
+      "translationSq": "Po, qiramarrësi i mëparshëm ishte dizajner produkti dhe kishte lidhur fibër të shpejtë drejtpërdrejt në këndin e punës."
     },
     {
       "id": "t5",
       "speakerId": "lorik",
-      "textEn": "Perfect. If I decided to rent it from the first of next month, how much would the deposit be?",
-      "translationSq": "Perfekt. Sikur të vendosja ta merrja nga data 1 e muajit tjetër, sa do të ishte garancia?"
+      "textEn": "I love the small terrace overlooking the courtyard too. If I worked out there in spring, mornings would feel effortless.",
+      "translationSq": "Më pëlqen edhe tarraca e vogël me pamje nga oborri. Sikur të punoja atje jashtë në pranverë, mëngjeset do të më dukeshin shumë të lehta."
     },
     {
       "id": "t6",
       "speakerId": "donika",
-      "textEn": "Usually one month's rent. Take your time to think it over and let me know by Monday.",
-      "translationSq": "Zakonisht një qira mujore. Merre kohën tënde ta mendosh dhe më njofto deri të hënën."
+      "textEn": "It really is peaceful. The flat comes fully furnished, though you could bring your own ergonomic desk chair if you preferred.",
+      "translationSq": "Vërtet është e qetë. Apartamenti jepet i mobiluar plotësisht, megjithëse mund të sillje karrigen tënde ergonomike të zyrës po të preferoje."
+    },
+    {
+      "id": "t7",
+      "speakerId": "lorik",
+      "textEn": "Good to know. If I decided to rent it from the first of next month, how much would the security deposit be?",
+      "translationSq": "Mirë ta di. Sikur të vendosja ta merrja me qira nga data 1 e muajit tjetër, sa do të ishte garancia?"
+    },
+    {
+      "id": "t8",
+      "speakerId": "donika",
+      "textEn": "Normally I ask for a deposit equal to one month's rent, returned in full when the lease ends.",
+      "translationSq": "Zakonisht kërkoj një garanci sa një qira mujore, e cila kthehet e plotë kur përfundon kontrata e qirasë."
+    },
+    {
+      "id": "t9",
+      "speakerId": "lorik",
+      "textEn": "That sounds fair. What if I signed a two-year lease instead of twelve months? Would you consider lowering the monthly rent slightly?",
+      "translationSq": "Tingëllon e drejtë. Po sikur të nënshkruaja një kontratë dyvjeçare në vend të dymbëdhjetë muajve? A do ta shqyrtoje uljen e lehtë të qirasë mujore?"
+    },
+    {
+      "id": "t10",
+      "speakerId": "donika",
+      "textEn": "If you committed to two years, I could reduce the rent by forty euros a month. Stable tenants save me a lot of time.",
+      "translationSq": "Sikur të angazhoheshe për dy vite, mund ta ulja qiranë me dyzet euro në muaj. Qiramarrësit e qëndrueshëm më kursejnë shumë kohë."
+    },
+    {
+      "id": "t11",
+      "speakerId": "lorik",
+      "textEn": "That would make the flat much more affordable for my budgeting. One more question: if the boiler broke down in January, who would cover the repair?",
+      "translationSq": "Kjo do ta bënte apartamentin shumë më të përballueshëm për buxhetimin tim. Edhe një pyetje: sikur të prishej bojleri në janar, kush do ta mbulonte riparimin?"
+    },
+    {
+      "id": "t12",
+      "speakerId": "donika",
+      "textEn": "As the landlord, I always pay for major appliance or heating repairs unless damage is caused by misuse.",
+      "translationSq": "Si pronare, unë paguaj gjithmonë për riparimet e mëdha të pajisjeve ose të ngrohjes, përveç nëse dëmi shkaktohet nga keqpërdorimi."
+    },
+    {
+      "id": "t13",
+      "speakerId": "lorik",
+      "textEn": "Honestly, I'm weighing a slight trade-off because another place is closer to the station, yet noisier. I'd like one evening to compare the numbers.",
+      "translationSq": "Sinqerisht, po peshoj një kompromis të vogël sepse një shtëpi tjetër është më afër stacionit, por më e zhurmshme. Do të doja një mbrëmje për të krahasuar shifrat."
+    },
+    {
+      "id": "t14",
+      "speakerId": "donika",
+      "textEn": "That's completely sensible. If I were in your shoes, I'd compare monthly utilities and quietness too. Just text me your decision by Monday afternoon.",
+      "translationSq": "Kjo është plotësisht e arsyeshme. Sikur të isha në vendin tënd, do të krahasoja edhe faturat mujore e qetësinë. Thjesht më dërgo vendimin me mesazh deri të hënën pasdite."
     }
   ],
   "quiz": [
     {
       "id": "dq1",
-      "promptSq": "Pse mbeten të ulëta faturat e dimrit në këtë apartament?",
+      "promptSq": "Pse mbeten të arsyeshme faturat e dimrit në këtë apartament?",
       "options": [
-        "Sepse dritaret dhe sistemi i ngrohjes u zëvendësuan para dy vitesh.",
-        "Sepse nuk ka ngrohje fare.",
-        "Sepse pronarja paguan faturat."
+        "Sepse dritaret dhe ngrohja u ndërruan para dy vitesh.",
+        "Sepse pronarja paguan gjysmën e faturës së energjisë.",
+        "Sepse ndërtesa nuk ka fare sistem ngrohjeje qendrore.",
+        "Sepse apartamenti përdor vetëm panele diellore në çati."
       ],
       "correctIndex": 0,
-      "explanationSq": "'the windows and heating system were replaced two years ago'."
+      "explanationSq": "Donika shpjegon: 'the windows and heating system were replaced two years ago, so winter utilities stay quite reasonable.'"
     },
     {
       "id": "dq2",
-      "promptSq": "Pse pyet Loriku për internetin me fibër?",
+      "promptSq": "Çfarë propozon Donika nëse Loriku nënshkruan kontratë dyvjeçare?",
       "options": [
-        "Sepse punon në distancë.",
-        "Sepse do të shikojë vetëm filma natën.",
-        "Sepse interneti është falas."
+        "T'i falë garancinë e muajit të parë pa asnjë kusht.",
+        "Ta ulë qiranë mujore me dyzet euro në muaj.",
+        "Të përfshijë falas internetin me fibër dhe ujin.",
+        "Të blejë një tavolinë dhe karrige të re pune."
       ],
-      "correctIndex": 0,
-      "explanationSq": "'I work remotely, so reliable internet matters a lot.'"
+      "correctIndex": 1,
+      "explanationSq": "Donika thotë: 'If you committed to two years, I could reduce the rent by forty euros a month.'"
     },
     {
       "id": "dq3",
-      "promptSq": "Sa është garancia (deposit) e apartamentit?",
+      "promptSq": "Kush e paguan riparimin nëse prishet bojleri ose ngrohja nga përdorimi normal?",
       "options": [
-        "Tre muaj qira.",
-        "Një muaj qira.",
-        "Pa garanci."
+        "Qiramarrësi i mëparshëm që instaloi fibrën optike.",
+        "Kompania e sigurimit e ndërtesës pas një muaji.",
+        "Pronarja, përveç kur dëmi vjen nga keqpërdorimi.",
+        "Të dy palët duke e ndarë faturën saktësisht përgjysmë."
       ],
-      "correctIndex": 1,
-      "explanationSq": "'Usually one month's rent.'"
+      "correctIndex": 2,
+      "explanationSq": "Donika sqaron: 'As the landlord, I always pay for major appliance or heating repairs unless damage is caused by misuse.'"
+    },
+    {
+      "id": "dq4",
+      "promptSq": "Cilin kompromis (trade-off) po peshon Loriku para se të japë përgjigjen të hënën?",
+      "options": [
+        "Apartamenti tjetër ka tarracë më të madhe por nuk ka mobilie.",
+        "Apartamenti tjetër ka garanci më të ulët por pa internet fibër.",
+        "Apartamenti tjetër është rinovuar këtë vit por ndodhet larg qendrës.",
+        "Apartamenti tjetër është më afër stacionit, por shumë më i zhurmshëm."
+      ],
+      "correctIndex": 3,
+      "explanationSq": "Loriku thotë: 'another place is closer to the station, yet noisier.'"
     }
   ]
 }

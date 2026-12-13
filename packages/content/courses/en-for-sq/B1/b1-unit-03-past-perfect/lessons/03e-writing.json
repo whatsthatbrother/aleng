@@ -1,0 +1,296 @@
+{
+  "id": "b1-u03-past-perfect-l03e-writing",
+  "unitId": "b1-u03-past-perfect",
+  "order": 9,
+  "type": "writing",
+  "titleSq": "Shkrim: Email formal për pengesat e udhëtimit dhe rimbursimin",
+  "estMinutes": 6,
+  "xp": 20,
+  "refId": "b1-write-06-travel-mishap-email",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e një emaili B1 për ankesë të sjellshme dhe rimbursim",
+      "en": "Dear Customer Support Team, → Booking reference + summary → Timeline (By the time..., had already left / had overbooked) → Polite claim (I kindly request reimbursement... I have attached...) → Kind regards,",
+      "noteSq": "Një email efektiv ankesash nuk përdor ton agresiv. Përdor fakte të qarta me Past Perfect + Past Simple, lidhëza rrjedhëse ('Consequently', 'To make matters worse', 'Since both setbacks...') dhe kërkesë konkrete me shumën dhe faturën ('invoice')."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Fjali model nga emaili i Elirës për agjencinë e udhëtimit",
+      "items": [
+        {
+          "en": "I am writing regarding booking reference BW-4829 for my trip to Vienna last Friday.",
+          "sq": "Po ju shkruaj në lidhje me referencën e rezervimit BW-4829 për udhëtimin tim në Vjenë të premten e kaluar.",
+          "tokens": [
+            "I",
+            "am",
+            "writing",
+            "regarding",
+            "booking",
+            "reference",
+            "BW-4829",
+            "for",
+            "my",
+            "trip",
+            "to",
+            "Vienna",
+            "last",
+            "Friday"
+          ]
+        },
+        {
+          "en": "By the time my flight from Tirana finally landed, the pre-booked airport transfer had already left the terminal.",
+          "sq": "Derisa fluturimi im nga Tirana u ul më në fund, transferimi i rezervuar nga aeroporti tashmë ishte larguar nga terminali.",
+          "tokens": [
+            "By",
+            "the",
+            "time",
+            "my",
+            "flight",
+            "from",
+            "Tirana",
+            "finally",
+            "landed",
+            "the",
+            "pre-booked",
+            "airport",
+            "transfer",
+            "had",
+            "already",
+            "left",
+            "the",
+            "terminal"
+          ]
+        },
+        {
+          "en": "To make matters worse, reception told me they had overbooked the standard rooms.",
+          "sq": "Për ta bërë situatën edhe më keq, recepsioni më tha se i kishin mbirezervuar dhomat standarde.",
+          "tokens": [
+            "To",
+            "make",
+            "matters",
+            "worse",
+            "reception",
+            "told",
+            "me",
+            "they",
+            "had",
+            "overbooked",
+            "the",
+            "standard",
+            "rooms"
+          ]
+        },
+        {
+          "en": "I kindly request reimbursement of 65 euros and have attached my confirmation and taxi invoice.",
+          "sq": "Kërkoj me mirësjellje rimbursimin prej 65 eurosh dhe kam bashkëngjitur konfirmimin dhe faturën e taksisë.",
+          "tokens": [
+            "I",
+            "kindly",
+            "request",
+            "reimbursement",
+            "of",
+            "65",
+            "euros",
+            "and",
+            "have",
+            "attached",
+            "my",
+            "confirmation",
+            "and",
+            "taxi",
+            "invoice"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për emailin drejtuar agjencisë së udhëtimit (referenca BW-4829), cila fjali hapëse ka tonin më profesional B1?",
+      "options": [
+        "Hey guys, your transfer driver ruined my Friday night in Vienna!",
+        "I hope you are super well, let me tell you a crazy airport story from Friday!",
+        "I am writing regarding booking reference BW-4829 for my trip to Vienna.",
+        "Give me back my 65 euros right away because your hotel was full."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'I am writing regarding booking reference...' është hapja standarde profesionale për një email zyrtar ankesash ose rimbursimi."
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me shprehjen kyçe nga detyra e shkrimit (dy fjalë + 'the' -> 'by the time'):",
+      "sentenceWithBlank": "___ my flight from Tirana finally landed after a two-hour delay, the pre-booked airport transfer had already left.",
+      "accepted": [
+        "By the time",
+        "by the time"
+      ],
+      "errorTags": [],
+      "explanationSq": "'By the time' lidh uljen e vonuar të avionit (Past Simple) me largimin më të hershëm të transferimit ('had already left')."
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex03",
+      "kind": "multiple_choice",
+      "promptSq": "Cila lidhëz formale lidh shkakun me pasojën në emailin e Elirës: \"Nobody had informed the driver about the overdue flight. ___, I had to take a taxi to the city center.\"?",
+      "options": [
+        "Consequently",
+        "In hindsight",
+        "Previously",
+        "Unfortunately"
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Consequently' (për rrjedhojë / si pasojë) tregon rezultatin e drejtpërdrejtë të faktit që shoferi nuk ishte njoftuar."
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me fjalën e detyrueshme nga detyra e shkrimit që do të thotë 'mbirezervuar':",
+      "sentenceWithBlank": "When I arrived at the hotel around midnight, reception told me they had ___ the standard rooms.",
+      "accepted": [
+        "overbooked"
+      ],
+      "errorTags": [],
+      "explanationSq": "'They had overbooked the standard rooms' shpreh me saktësi problemin e hotelit në kohën Past Perfect."
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex05",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo paragrafin mbyllës të emailit model dhe zgjidh çfarë dokumentesh ka bashkëngjitur Elira:",
+      "audioTextEn": "Since both setbacks happened outside my control, I kindly request reimbursement of 65 euros for the taxi and transfer fee. I have attached my confirmation and taxi invoice.",
+      "options": [
+        "Konfirmimin e rezervimit dhe faturën e taksisë.",
+        "Kartën e imbarkimit dhe dy kuponë mëngjesi.",
+        "Pasaportën e saj dhe kontratën e hotelit partner.",
+        "Mesazhet me shoferin dhe hartën e terminalit."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "Në fjalinë e fundit Elira thotë: 'I have attached my confirmation and taxi invoice.'"
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex06",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë e emailit: Fatkeqësisht, një zinxhir i paparashikuar pengesash më prishi mbërritjen.",
+      "acceptedEn": [
+        "Unfortunately, an unforeseen chain of mishaps disrupted my arrival.",
+        "Unfortunately, an unforeseen chain of setbacks disrupted my arrival."
+      ],
+      "hintSq": "Përdor 'an unforeseen chain of mishaps' dhe foljen 'disrupted'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "Fjalia hyrëse e emailit model: 'Unfortunately, an unforeseen chain of mishaps disrupted my arrival.'"
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e emailit: \"Doli se askush nuk e kishte njoftuar për fluturimin e vonuar.\"",
+      "tokens": [
+        "It",
+        "turned",
+        "out",
+        "that",
+        "nobody",
+        "had",
+        "informed",
+        "him",
+        "about",
+        "the",
+        "overdue",
+        "flight",
+        "hadn't",
+        "has",
+        "informing"
+      ],
+      "acceptedEn": [
+        "It turned out that nobody had informed him about the overdue flight."
+      ],
+      "errorTags": [
+        "ALB_DOUBLE_NEGATION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kujdes: pas 'nobody' nuk përdoret kurrë 'hadn't', por 'had informed'."
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me fjalën kyçe të detyrës për 'faturë' (një fjalë):",
+      "sentenceWithBlank": "I have attached my paid booking confirmation and the licensed taxi ___.",
+      "accepted": [
+        "invoice"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Taxi invoice' është fatura zyrtare e taksisë që bashkëngjitet me kërkesën për rimbursim."
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Bashko dy faktet për emailin me 'even though' + Past Perfect: 1) I received a paid confirmation email earlier. 2) Reception had overbooked the rooms.",
+      "acceptedEn": [
+        "Reception had overbooked the rooms, even though I had previously received a paid confirmation email.",
+        "Reception had overbooked the rooms even though I had received a paid confirmation email earlier.",
+        "They had overbooked the rooms, even though I had previously received a paid confirmation email."
+      ],
+      "hintSq": "Përdor 'even though I had (previously) received a paid confirmation email'.",
+      "errorTags": [],
+      "explanationSq": "Lidhëza kontrastuese 'even though' me Past Perfect thekson pse gabimi ishte përgjegjësi e hotelit/agjencisë."
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex10",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët në fjalinë e kërkesës për rimbursim: \"Kërkoj me mirësjellje rimbursimin prej 65 eurosh për taksinë.\"",
+      "tokens": [
+        "request",
+        "reimbursement",
+        "I",
+        "65",
+        "kindly",
+        "of",
+        "euros",
+        "taxi",
+        "the",
+        "for"
+      ],
+      "acceptedEn": [
+        "I kindly request reimbursement of 65 euros for the taxi."
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Rendi formal në email është: 'I kindly request reimbursement of 65 euros for the taxi.'"
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë e emailit: Pas një ore pritjeje, ata më ridrejtuan në një hotel partner aty pranë.",
+      "acceptedEn": [
+        "After an hour of waiting, they redirected me to a partner hotel nearby.",
+        "After waiting for an hour, they redirected me to a partner hotel nearby.",
+        "After an hour of waiting, they redirected me to a nearby partner hotel."
+      ],
+      "hintSq": "Përdor foljen 'redirected' dhe 'a partner hotel nearby'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'After an hour of waiting, they redirected me to a partner hotel nearby.' — kujdes 'an hour' (h e heshtur) dhe 'redirected me to'."
+    },
+    {
+      "id": "b1-u03-past-perfect-l03e-writing-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe mbylljen formale të emailit: Meqë të dyja pengesat ndodhën jashtë kontrollit tim, kërkoj rimbursim.",
+      "acceptedEn": [
+        "Since both setbacks happened outside my control, I request reimbursement.",
+        "Since both setbacks happened outside my control, I kindly request reimbursement.",
+        "As both setbacks happened outside my control, I request reimbursement."
+      ],
+      "hintSq": "Fillo me 'Since both setbacks happened outside my control,' + 'I (kindly) request reimbursement.'",
+      "errorTags": [],
+      "explanationSq": "'Since' në fillim të fjalisë ka kuptimin formal 'Meqë / Duke qenë se', ideal për emaile B1."
+    }
+  ]
+}

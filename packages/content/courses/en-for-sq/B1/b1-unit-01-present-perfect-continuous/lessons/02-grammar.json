@@ -1,60 +1,73 @@
 {
   "id": "b1-u01-l02-grammar",
   "unitId": "b1-u01-present-perfect-continuous",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
-  "titleSq": "Present Perfect Continuous (have/has been + -ing)",
-  "estMinutes": 5,
-  "xp": 15,
+  "titleSq": "Present Perfect Continuous (have/has been + -ing) vs. Simple",
+  "estMinutes": 7,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
-      "titleSq": "Present Perfect Continuous (sa zgjat) vs. Simple (sa u arrit)",
-      "en": "have/has been + verb-ing (for 2 hours / since 9 AM) • have/has + V3 (3 emails / 5 pages)",
-      "noteSq": "Kur pyet 'How long?' ose jep kohëzgjatjen deri tani, përdor 'have been + -ing'. Kur jep numrin e rezultateve, përdor 'have + V3'."
+      "titleSq": "Kohëzgjatja/procesi (-ing) vs. rezultati i numërueshëm (V3)",
+      "en": "Subject + have/has been + verb-ing (for 3 days / since Monday)  |  Subject + have/has + V3 (3 reports / twice)",
+      "noteSq": "Përdor 'have/has been + -ing' kur pyet 'How long?' ose thekson procesin që vazhdon deri tani (ose gjurmën e dukshme tani). Përdor 'have/has + V3' kur tregon sa gjëra ke përfunduar."
     },
     {
       "kind": "table",
-      "titleSq": "Procesi i vazhdueshëm vs. rezultati i përfunduar",
+      "titleSq": "Kur përdorim Continuous, Simple, 'for' dhe 'since'",
       "headers": [
         "Fokusi",
         "Struktura",
-        "Shembull",
-        "Gabim tipik"
+        "Shembull i saktë",
+        "Gabimi tipik i shqipfolësve"
       ],
       "rows": [
         [
-          "Kohëzgjatja deri tani",
-          "have/has been + -ing",
+          "Kohëzgjatja deri tani ('for')",
+          "have/has been + -ing + for",
           "I have been waiting for 30 minutes.",
-          "I am waiting since 30 minutes"
+          "I am waiting since 30 minutes."
+        ],
+        [
+          "Pika fillestare ('since')",
+          "have/has been + -ing + since",
+          "It has been raining since 8 o'clock.",
+          "It is raining from 8 o'clock."
+        ],
+        [
+          "Pyetja për kohëzgjatjen",
+          "How long have/has + subj + been + -ing?",
+          "How long have you been learning English?",
+          "From how long are you learning English?"
         ],
         [
           "Gjurma e dukshme tani",
           "have/has been + -ing",
-          "She is tired because she has been running.",
-          "She ran (pa lidhje me tani)"
+          "He looks drained because he has been running.",
+          "He looks drained because he ran."
         ],
         [
           "Numri / rezultati i kryer",
           "have/has + V3",
-          "She has written three reports today.",
-          "She has been writing three reports"
+          "She has compiled three reports today.",
+          "She has been compiling three reports today."
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Shembuj me dallim të qartë mes procesit dhe rezultatit",
       "items": [
         {
-          "en": "I have been studying English for two hours without a break.",
-          "sq": "Po studioj anglisht prej dy orësh pa pushim.",
+          "en": "I have been studying business English for two hours without a break.",
+          "sq": "Po studioj anglisht biznesi prej dy orësh pa pushim.",
           "tokens": [
             "I",
             "have",
             "been",
             "studying",
+            "business",
             "English",
             "for",
             "two",
@@ -77,35 +90,118 @@
             "this",
             "morning"
           ]
+        },
+        {
+          "en": "Gent has been troubleshooting the data filter since Monday morning.",
+          "sq": "Genti po zgjidh problemet e filtrit të të dhënave që të hënën në mëngjes.",
+          "tokens": [
+            "Gent",
+            "has",
+            "been",
+            "troubleshooting",
+            "the",
+            "data",
+            "filter",
+            "since",
+            "Monday",
+            "morning"
+          ]
+        },
+        {
+          "en": "How long have you been telecommuting from that coworking space?",
+          "sq": "Prej sa kohësh po punon në distancë nga ajo hapësirë coworking?",
+          "tokens": [
+            "How",
+            "long",
+            "have",
+            "you",
+            "been",
+            "telecommuting",
+            "from",
+            "that",
+            "coworking",
+            "space"
+          ]
+        },
+        {
+          "en": "She has sent four client updates, so she can finally take a break.",
+          "sq": "Ajo ka dërguar katër përditësime për klientët, kështu që më në fund mund të bëjë pushim.",
+          "tokens": [
+            "She",
+            "has",
+            "sent",
+            "four",
+            "client",
+            "updates",
+            "so",
+            "she",
+            "can",
+            "finally",
+            "take",
+            "a",
+            "break"
+          ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "I am waiting here since 30 minutes. / She has been writing 3 reports.",
-      "right": "I have been waiting here for 30 minutes. / She has written 3 reports.",
-      "whySq": "Kohëzgjatja deri tani merr 'have been + -ing' dhe 'for' (jo 'since 30 minutes'); sasia e përfunduar merr 'have/has + V3'."
+      "titleSq": "Dy kurthet kryesore nga shqipja: koha e tashme dhe 'since' me periudhë",
+      "wrong": "I am working here since three years. / She has been writing three reports today.",
+      "right": "I have been working here for three years. / She has written three reports today.",
+      "whySq": "Në shqip themi 'Po punoj këtu prej tri vitesh' (koha e tashme), por në anglisht veprimi që nisi në të kaluarën dhe vazhdon tani kërkon 'have been working' + 'for' (periudhë). Kur numëron rezultatet ('three reports'), kalon në Present Perfect Simple ('has written')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Zgjidh fjalinë që përdor saktë 'for' ose 'since' me Present Perfect Continuous:",
+      "options": [
+        "They are coordinating the launch since four weeks.",
+        "They have been coordinating the launch for four weeks.",
+        "They have been coordinating the launch since four weeks.",
+        "They coordinate the launch from four weeks."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Four weeks' është kohëzgjatje (periudhë), prandaj merr 'for' + 'have been coordinating'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila fjali fokusohet saktë te numri i gjërave të përfunduara sot?",
+      "options": [
+        "He has been drafting five client emails this morning.",
+        "He is drafting five client emails already today.",
+        "He has drafted five client emails this morning.",
+        "He has draft five client emails this morning."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Kur përmendim një sasi të përfunduar ('five client emails'), përdorim Present Perfect Simple: 'has drafted'."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-present-perfect-continuous",
     "slug": "b1-present-perfect-continuous",
     "titleSq": "Have/has been + -ing vs Present Perfect Simple",
-    "explanationSq": "Përdor 'have/has been + folje-ing' për një veprim që filloi në të kaluarën dhe ende vazhdon ose sapo ka lënë gjurmë të dukshme ('I'm tired because I have been running'). Kur fokusohesh te sa herë ose sa gjëra ke përfunduar (numri/rezultati), përdor Present Perfect Simple ('I have written five emails today').",
-    "albanianContrastSq": "Në shqip themi 'Po studioj anglisht prej dy orësh' (me kohën e tashme!). Shqipfolësit shpesh thonë gabimisht 'I am studying English since two hours'. Në anglisht, kur thua sa zgjat deri tani, duhet 'have been studying for two hours' (ose 'since 9 AM').",
+    "explanationSq": "Përdor 'have/has been + folje-ing' për një veprim që filloi në të kaluarën dhe ende vazhdon ('I have been working here for three years') ose që sapo ka lënë gjurmë të dukshme në të tashmen ('You look drained — have you been working late?'). Kur fokusohesh te rezultati përfundimtar ose sa herë/sa njësi ke kryer ('three reports', 'five emails'), përdor Present Perfect Simple ('have/has + V3').",
+    "albanianContrastSq": "Në shqip përdorim kohën e tashme me 'prej' ose 'që' ('Po studioj anglisht prej dy orësh' / 'Punoj këtu që më 2022'). Kjo i shtyn shqipfolësit të thonë gabimisht 'I am studying since two hours'. Në anglisht: (1) koha kalon në 'have/has been + -ing', (2) 'for' përdoret për kohëzgjatjen ('for two hours'), ndërsa 'since' për pikën e fillimit ('since 2022').",
     "commonErrors": [
       {
         "wrong": "I am waiting here since 30 minutes.",
         "right": "I have been waiting here for 30 minutes.",
-        "noteSq": "Për veprimin që zgjat deri në momentin e tanishëm përdoret 'have been + -ing' dhe 'for' para kohëzgjatjes.",
+        "noteSq": "Veprimi që zgjat deri në momentin e tanishëm merr 'have been + -ing' dhe 'for' para kohëzgjatjes.",
         "errorTag": "ALB_PRESENT_PERFECT"
       },
       {
         "wrong": "She has been writing three reports today.",
         "right": "She has written three reports today.",
-        "noteSq": "Kur përmend numrin e saktë të rezultateve ('three reports'), përdor 'have/has + V3'.",
+        "noteSq": "Kur përmend numrin e saktë të rezultateve të kryera ('three reports'), përdor 'have/has + V3'.",
         "errorTag": "ALB_PRESENT_PERFECT"
+      },
+      {
+        "wrong": "It has been raining from 8 o'clock.",
+        "right": "It has been raining since 8 o'clock.",
+        "noteSq": "Me Present Perfect nuk përdoret 'from' për pikën e fillimit, por 'since'.",
+        "errorTag": "ALB_PREPOSITION"
       }
     ],
     "cefr": "B1"
@@ -114,43 +210,37 @@
     {
       "id": "b1-u01-l2-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë për një punë që nisi para tri vitesh dhe vazhdon ende:",
       "options": [
-        "I am working here since three years.",
+        "I am working at this Tirana studio since three years.",
         "I have been working here for three years.",
-        "I work here since three years.",
-        "I have been working here since three years."
+        "I work at this Tirana studio since three years.",
+        "I have been working at this studio since three years."
       ],
       "correctIndex": 1,
       "errorTags": [
         "ALB_PRESENT_PERFECT",
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Kohëzgjatja deri tani kërkon 'have been working' + 'for three years'."
+      "explanationSq": "Kohëzgjatja deri tani kërkon 'have been working' + 'for three years' (kurrë 'am working' dhe kurrë 'since three years')."
     },
     {
       "id": "b1-u01-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me 'for' ose 'since' para orës së fiksuar:",
-      "sentenceWithBlank": "It has been raining ___ 8 o'clock this morning.",
+      "promptSq": "Plotëso me parafjalën e duhur ('for' ose 'since') para orës së fiksuar:",
+      "sentenceWithBlank": "It has been raining heavily ___ 8 o'clock this morning.",
       "accepted": [
         "since"
-      ],
-      "options": [
-        "since",
-        "for",
-        "from",
-        "during"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Para një pike fikse në kohë (8 o'clock) përdoret 'since'."
+      "explanationSq": "'8 o'clock' është një pikë fikse fillimi në kohë, prandaj përdoret 'since' (jo 'for' dhe jo 'from')."
     },
     {
       "id": "b1-u01-l2-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Prej sa kohësh po mëson anglisht?",
+      "promptSq": "Ndërto pyetjen: \"Prej sa kohësh po mëson anglisht?\"",
       "tokens": [
         "How",
         "long",
@@ -159,9 +249,9 @@
         "been",
         "learning",
         "English",
-        "to",
-        "is",
-        "are"
+        "are",
+        "since",
+        "did"
       ],
       "acceptedEn": [
         "How long have you been learning English?"
@@ -170,64 +260,67 @@
         "ALB_PRESENT_PERFECT",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'How long have you been + -ing?' është pyetja standarde për kohëzgjatjen."
+      "explanationSq": "'How long have you been + -ing?' është pyetja standarde për kohëzgjatjen e një veprimi që ende vazhdon."
     },
     {
       "id": "b1-u01-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë (fokus te numri = Simple):",
+      "promptSq": "Rendit fjalët për të formuar një fjali me fokus te numri i rezultateve (Present Perfect Simple):",
       "tokens": [
-        "I",
-        "have",
         "sent",
-        "four",
+        "I",
         "emails",
-        "this",
-        "morning"
+        "four",
+        "have",
+        "morning",
+        "this"
       ],
       "acceptedEn": [
         "I have sent four emails this morning."
       ],
       "errorTags": [
-        "ALB_PRESENT_PERFECT"
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Sepse ka sasi të përfunduar ('four emails'), përdoret 'have sent'."
+      "explanationSq": "Sepse kemi një sasi të numërueshme ('four emails'), përdoret Present Perfect Simple: 'I have sent four emails this morning.'"
     },
     {
       "id": "b1-u01-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Po punoj orë shtesë kohët e fundit.",
+      "promptSq": "Përkthe: Po punoj në një projekt të vështirë prej gjashtë javësh.",
       "acceptedEn": [
-        "I have been working overtime lately.",
-        "I've been working overtime lately.",
-        "I have been working overtime recently."
+        "I have been working on a difficult project for six weeks.",
+        "I've been working on a difficult project for six weeks.",
+        "I have been working on a hard project for six weeks.",
+        "I've been working on a hard project for six weeks."
       ],
-      "hintSq": "Përdor 'I have been working...'",
+      "hintSq": "Përdor 'I have been working on...' dhe 'for six weeks'.",
       "errorTags": [
-        "ALB_PRESENT_PERFECT"
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Have been working' shpreh veprimin e vazhdueshëm kohët e fundit."
+      "explanationSq": "'Prej gjashtë javësh' shpreh kohëzgjatje deri tani, prandaj kërkon 'have been working' + 'for six weeks'."
     },
     {
       "id": "b1-u01-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali zbaton saktë rregullin për një numër të përfunduar raportesh?",
       "options": [
-        "She has been writing three reports today.",
-        "She has wrote three reports today.",
+        "She has been writing three comprehensive reports today.",
+        "She has wrote three reports for her manager today.",
         "She has written three reports today.",
-        "She is written three reports today."
+        "She is writing three completed reports since morning."
       ],
       "correctIndex": 2,
-      "explanationSq": "Kur përmend numrin e saktë të rezultateve ('three reports'), përdor 'have/has + V3'. Forma e saktë: \"She has written three reports today.\".",
       "errorTags": [
         "ALB_PRESENT_PERFECT"
-      ]
+      ],
+      "explanationSq": "Numri i saktë i rezultateve ('three reports') kërkon Present Perfect Simple me pjesoren e saktë 'written': 'She has written three reports today.'"
     },
     {
       "id": "b1-u01-l02-grammar-ex07",
       "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Kemi shqyrtuar tashmë dymbëdhjetë aplikime këtë mëngjes.\"",
+      "promptSq": "Ndërto fjalinë: \"Kemi shqyrtuar tashmë dymbëdhjetë aplikime këtë mëngjes.\"",
       "tokens": [
         "We",
         "have",
@@ -237,17 +330,95 @@
         "applications",
         "this",
         "morning",
-        "to",
-        "is",
-        "are"
+        "been",
+        "reviewing",
+        "did"
       ],
       "acceptedEn": [
         "We have already reviewed twelve applications this morning."
       ],
-      "explanationSq": "Fjalia e saktë është: \"We have already reviewed twelve applications this morning.\".",
       "errorTags": [
+        "ALB_PRESENT_PERFECT",
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Me numër të përfunduar ('twelve applications') dhe 'already' përdoret 'have already reviewed' (jo 'been reviewing')."
+    },
+    {
+      "id": "b1-u01-l02-grammar-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur të foljes 'revise' në Present Perfect Continuous (tri fjalë):",
+      "sentenceWithBlank": "Arta ___ the contract since 9 a.m., and she still needs another hour.",
+      "accepted": [
+        "has been revising",
+        "'s been revising"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_3RD_PERSON_S"
+      ],
+      "explanationSq": "Me 'Arta' (veta III njëjës) dhe 'since 9 a.m.' për një veprim ende në vazhdim përdoret 'has been revising'."
+    },
+    {
+      "id": "b1-u01-l02-grammar-ex09",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh situatën që përshkruan saktë kuptimin e saj:",
+      "audioTextEn": "You look drained—have you been troubleshooting that payment bug all night?",
+      "options": [
+        "Ai sapo ka nisur punën në mëngjes dhe ka energji të plotë.",
+        "Ai e ka zgjidhur problemin javën e kaluar dhe ka pushuar mbrëmë.",
+        "Ai nuk ka lidhje me sistemin e pagesave në këtë projekt.",
+        "Lodhja e tij e dukshme tani vjen nga puna e zgjatur gjithë natën."
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'You look drained — have you been troubleshooting... all night?' shpjegon një gjurmë të dukshme në të tashmen përmes një veprimi të vazhdueshëm."
+    },
+    {
+      "id": "b1-u01-l02-grammar-ex10",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me formën e duhur të foljes 'compile' (kujdes: ka numër rezultatesh = Present Perfect Simple, dy fjalë):",
+      "sentenceWithBlank": "So far this week, our data team ___ six quarterly summaries.",
+      "accepted": [
+        "has compiled",
+        "have compiled"
+      ],
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "Sepse kemi 'six quarterly summaries' (rezultat i numërueshëm), përdoret 'has compiled' (ose 'have compiled' në anglishten britanike për emra kolektivë)."
+    },
+    {
+      "id": "b1-u01-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Sa raporte keni dorëzuar deri tani këtë muaj?",
+      "acceptedEn": [
+        "How many reports have you submitted so far this month?",
+        "How many reports have you delivered so far this month?",
+        "How many reports have you sent so far this month?"
+      ],
+      "hintSq": "Pyetja 'How many...?' kërkon Present Perfect Simple ('have you submitted/delivered...?').",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'How many...?' fokusohet gjithmonë te numri i përfunduar, prandaj merr Present Perfect Simple ('have you submitted'), jo '-ing'."
+    },
+    {
+      "id": "b1-u01-l02-grammar-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Korrigjo të dy gabimet në fjalinë e mëposhtme: \"He is coordinating the Tirana office from two years.\"",
+      "acceptedEn": [
+        "He has been coordinating the Tirana office for two years.",
+        "He's been coordinating the Tirana office for two years."
+      ],
+      "hintSq": "Zëvendëso 'is coordinating' -> 'has been coordinating' dhe 'from' -> 'for'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Veprimi që vazhdon për dy vjet deri tani kërkon 'has been coordinating' + 'for two years'."
     }
   ]
 }

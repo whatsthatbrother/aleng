@@ -1,0 +1,391 @@
+{
+  "id": "b1-u04-reported-speech-l02b-grammar-practice",
+  "unitId": "b1-u04-reported-speech",
+  "order": 4,
+  "type": "grammar",
+  "titleSq": "Praktikë e thelluar: urdhrat, këshillat, Past Perfect & koha",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Raportimi i urdhrave, kërkesave, këshillave & kohës",
+      "en": "told / asked / advised / urged + PERSON + (not) to + V  •  Past Simple / Present Perfect → had + V3  •  today → that day, tomorrow → the next day",
+      "noteSq": "Për të raportuar një urdhër, kërkesë apo paralajmërim, përdor 'person + (not) to + folje' ('warned us NOT TO share', jo 'to not share' ose 'said us not to'). Kur raportojmë fjalë në Past Simple ose Present Perfect, ato shpesh kthehen në Past Perfect ('had + V3')."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Modele të avancuara B1 në Ligjëratën e Zhdrejtë",
+      "headers": [
+        "Ligjërata e drejtë (Direct)",
+        "Ligjërata e zhdrejtë (Reported)",
+        "Struktura"
+      ],
+      "rows": [
+        [
+          "'Take one tablet after food.'",
+          "She told me to take one tablet after food.",
+          "tell + person + to + V"
+        ],
+        [
+          "'Don't share the pricing memo!'",
+          "They warned us not to share the pricing memo.",
+          "warn + person + NOT to + V"
+        ],
+        [
+          "'We have already checked the file.'",
+          "He said they had already checked the file.",
+          "have checked → had checked"
+        ],
+        [
+          "'I didn't leak the transcript.'",
+          "She denied leaking the transcript.",
+          "deny + V-ing"
+        ],
+        [
+          "'Let's meet tomorrow morning.'",
+          "They proposed meeting the next morning.",
+          "propose + V-ing; tomorrow → the next day"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj B1 nga klinika, zyra dhe redaksia",
+      "items": [
+        {
+          "en": "The doctor warned me not to double the dosage if I missed a day.",
+          "sq": "Mjekja më paralajmëroi të mos e dyfishoja dozën nëse harroja një ditë.",
+          "tokens": [
+            "The",
+            "doctor",
+            "warned",
+            "me",
+            "not",
+            "to",
+            "double",
+            "the",
+            "dosage",
+            "if",
+            "I",
+            "missed",
+            "a",
+            "day"
+          ]
+        },
+        {
+          "en": "Sarah told us that the client had approved the design the day before.",
+          "sq": "Sarah na tha se klienti e kishte miratuar dizajnin një ditë më parë.",
+          "tokens": [
+            "Sarah",
+            "told",
+            "us",
+            "that",
+            "the",
+            "client",
+            "had",
+            "approved",
+            "the",
+            "design",
+            "the",
+            "day",
+            "before"
+          ]
+        },
+        {
+          "en": "The two engineers urged the reporter not to quote their shift numbers.",
+          "sq": "Dy inxhinierët e nxitën gazetaren të mos citonte numrat e turneve të tyre.",
+          "tokens": [
+            "The",
+            "two",
+            "engineers",
+            "urged",
+            "the",
+            "reporter",
+            "not",
+            "to",
+            "quote",
+            "their",
+            "shift",
+            "numbers"
+          ]
+        },
+        {
+          "en": "The spokesperson denied knowing anything about the leaked internal memo.",
+          "sq": "Zëdhënësi mohoi të dinte gjë për memorandumin e brendshëm të rrjedhur.",
+          "tokens": [
+            "The",
+            "spokesperson",
+            "denied",
+            "knowing",
+            "anything",
+            "about",
+            "the",
+            "leaked",
+            "internal",
+            "memo"
+          ]
+        },
+        {
+          "en": "Our manager advised us to send a brief recap before the next day.",
+          "sq": "Menaxherja jonë na këshilloi të dërgonim një përmbledhje të shkurtër para ditës tjetër.",
+          "tokens": [
+            "Our",
+            "manager",
+            "advised",
+            "us",
+            "to",
+            "send",
+            "a",
+            "brief",
+            "recap",
+            "before",
+            "the",
+            "next",
+            "day"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Pozicioni i 'not' te urdhrat dhe paralajmërimet mohore",
+      "wrong": "She said me to not open the file. / He advised to me that I wait.",
+      "right": "She told me not to open the file. / He advised me to wait.",
+      "whySq": "Mohimi 'not' vendoset gjithmonë PARA 'to' ('not to open', jo 'to not open'). Dhe foljet 'tell / ask / advise / warn / urge' marrin personin direkt pa 'to' ('told me', 'advised me')."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Si raportohet saktë paralajmërimi: 'Don't skip the security audit!'?",
+      "options": [
+        "She warned us don't skip the security audit.",
+        "She warned us not to skip the security audit.",
+        "She warned to us not skip the security audit.",
+        "She said us not to skip the security audit."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Urdhrat mohore kthehen në 'warned/told + person + not to + folje'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cili është raportimi i saktë i: 'We received the lab results yesterday'?",
+      "options": [
+        "They told that they received the lab results yesterday.",
+        "They said they have received the lab results the day before.",
+        "They said they had received the lab results the day before.",
+        "They said us they had received the lab results yesterday."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Past Simple ('received') kthehet në Past Perfect ('had received') dhe 'yesterday' kthehet në 'the day before'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Zgjidh mënyrën e saktë për të raportuar: Doctor: 'Don't drink strong tea right after taking the iron tablet.'",
+      "options": [
+        "The doctor advised me don't drink strong tea right after taking the tablet.",
+        "The doctor said me not to drink strong tea after taking the tablet.",
+        "The doctor advised me not to drink strong tea after taking the tablet.",
+        "The doctor advised to me to not drink strong tea after taking the tablet."
+      ],
+      "correctIndex": 2,
+      "errorTags": [
+        "ALB_PREPOSITION",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Struktura e saktë është 'advised + person + not to + folje bazë' ('advised me not to drink')."
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso dy fjalët që mungojnë për urdhrin mohues (Direct: 'Don't publish unverified claims'):",
+      "sentenceWithBlank": "The chief editor warned the interns ___ ___ publish unverified claims.",
+      "accepted": [
+        "not to"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Te paralajmërimet dhe urdhrat mohore përdoret 'not to' para foljes bazë."
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo raportimin nga zyra dhe zgjidh se çfarë kishte thënë drejtpërdrejt klienti:",
+      "audioTextEn": "They said they had already signed the revised contract the day before.",
+      "options": [
+        "\"We already signed the revised contract yesterday.\"",
+        "\"We will sign the revised contract tomorrow morning.\"",
+        "\"We are signing the revised contract right now in Berlin.\"",
+        "\"Please don't sign the revised contract until next week.\""
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Had already signed' + 'the day before' vjen nga fjalia e drejtë në të shkuarën: 'We already signed... yesterday.'"
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso formën e saktë të foljes 'send' në Past Perfect (Direct: 'I have already sent the handout'):",
+      "sentenceWithBlank": "Dritan assured us that he ___ already sent the handout.",
+      "accepted": [
+        "had"
+      ],
+      "errorTags": [],
+      "explanationSq": "Present Perfect ('have sent') zhvendoset në Past Perfect ('had sent') në ligjëratën e zhdrejtë."
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex05",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë (Reported Speech): Doctor: 'Take the tablets twice a day.'",
+      "acceptedEn": [
+        "The doctor told me to take the tablets twice a day.",
+        "The doctor told us to take the tablets twice a day.",
+        "The doctor advised me to take the tablets twice a day.",
+        "The doctor told me to take the tablets twice a day",
+        "The doctor advised me to take the tablets twice a day"
+      ],
+      "hintSq": "Përdor 'The doctor told me to...' ose 'advised me to...'.",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "Urdhërorja në ligjëratën e drejtë ('Take...') kthehet në 'told/advised + person + to + take'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex06",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë foljet raportuese me formën '-ing' (pa 'to' pas 'denied' ose 'proposed')?",
+      "options": [
+        "The consultant proposed to moving the meeting to Thursday afternoon.",
+        "The consultant proposed moving the weekly check-in to Wednesday.",
+        "The consultant denied to share the confidential budget sheet yesterday.",
+        "The consultant insisted to check every single transcript once more."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Propose' dhe 'deny' ndiqen direkt nga '-ing' ('proposed moving', 'denied sharing'), ndërsa 'insist' merr 'on + -ing' ('insisted on checking')."
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso parafjalën që shkon gjithmonë pas 'insisted' para një foljeje me '-ing':",
+      "sentenceWithBlank": "Our editor insisted ___ checking a second independent source first.",
+      "accepted": [
+        "on"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Insist on + -ing' = këmbëngul për të bërë diçka ('insisted on checking')."
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë (Reported Speech): Manager: 'Don't share the pricing figures with outside vendors.'",
+      "acceptedEn": [
+        "The manager warned us not to share the pricing figures with outside vendors.",
+        "The manager told us not to share the pricing figures with outside vendors.",
+        "The manager asked us not to share the pricing figures with outside vendors.",
+        "The manager warned us not to share the pricing figures with outside vendors",
+        "The manager told us not to share the pricing figures with outside vendors"
+      ],
+      "hintSq": "Përdor 'The manager warned/told us not to...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Don't share...' raportohet me 'warned/told us not to share...'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex09",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë: \"Zëdhënësi mohoi se kishte parë memorandumin konfidencial.\"",
+      "tokens": [
+        "the",
+        "denied",
+        "memo",
+        "spokesperson",
+        "seeing",
+        "confidential",
+        "The",
+        "to",
+        "see",
+        "did"
+      ],
+      "acceptedEn": [
+        "The spokesperson denied seeing the confidential memo.",
+        "The spokesperson denied seeing the confidential memo"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Deny + -ing' ('denied seeing') është mënyra më natyrale B1 për të raportuar një mohim."
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë (Reported Speech): Witness: 'I saw the blue van here yesterday.'",
+      "acceptedEn": [
+        "The witness said she had seen the blue van there the day before.",
+        "The witness said he had seen the blue van there the day before.",
+        "The witness said that she had seen the blue van there the day before.",
+        "The witness said that he had seen the blue van there the day before.",
+        "The witness said she had seen the blue van there the previous day.",
+        "The witness said he had seen the blue van there the previous day."
+      ],
+      "hintSq": "'saw' → 'had seen', 'here' → 'there', 'yesterday' → 'the day before'.",
+      "errorTags": [],
+      "explanationSq": "Kur raportojmë më vonë nga një vend tjetër, ndryshojnë edhe koha e vendi: 'saw → had seen', 'here → there', 'yesterday → the day before'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex11",
+      "kind": "reorder_sentence",
+      "promptSq": "Rendit fjalët: \"Mjekja më nxiti të rezervoja një analizë kontrolluese pas gjashtë javësh.\"",
+      "tokens": [
+        "me",
+        "weeks",
+        "book",
+        "a",
+        "urged",
+        "six",
+        "follow-up",
+        "in",
+        "test",
+        "to",
+        "The",
+        "doctor"
+      ],
+      "acceptedEn": [
+        "The doctor urged me to book a follow-up test in six weeks.",
+        "The doctor urged me to book a follow-up test in six weeks"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Urge + person + to + verb': 'The doctor urged me to book a follow-up test in six weeks.'"
+    },
+    {
+      "id": "b1-u04-reported-speech-l02b-grammar-practice-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me 'ask' (kërkesë e sjellshme): Colleague: 'Could you email me the meeting minutes?'",
+      "acceptedEn": [
+        "My colleague asked me to email him the meeting minutes.",
+        "My colleague asked me to email her the meeting minutes.",
+        "The colleague asked me to email him the meeting minutes.",
+        "The colleague asked me to email her the meeting minutes.",
+        "My colleague asked me to send him the meeting minutes.",
+        "My colleague asked me to send her the meeting minutes."
+      ],
+      "hintSq": "Kërkesat me 'Could you...?' raportohen me 'asked me to + folje'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Kërkesa e sjellshme 'Could you email...?' raportohet shkurt me 'asked me to email...'."
+    }
+  ]
+}

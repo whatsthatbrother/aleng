@@ -1,20 +1,116 @@
 {
   "id": "b1-u04-l03-phrases",
   "unitId": "b1-u04-reported-speech",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
-  "titleSq": "Shprehje B1 për përcjelljen e lajmeve",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Shprehje B1 për përcjelljen e lajmeve dhe përmbledhjet",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Regjistrat e komunikimit kur përcjell informacion",
+      "en": "Informal (Word has it that..., Between you and me...)  •  Neutral (To cut a long story short..., Don't quote me on that.)  •  Formal (Let me remind you that..., According to reliable sources...)",
+      "noteSq": "Zgjedhja e shprehjes së duhur varet nga situata: në kafe me një koleg thua 'Between you and me...', kurse në email zyrtar ose redaksi përdor 'Let me remind you that...' ose 'According to reliable sources...'."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shprehjet në biseda reale B1",
+      "items": [
+        {
+          "en": "Off the record, the board is considering moving the office to Durrës.",
+          "sq": "Jo zyrtarisht, bordi po shqyrton zhvendosjen e zyrës në Durrës.",
+          "tokens": [
+            "Off",
+            "the",
+            "record",
+            "the",
+            "board",
+            "is",
+            "considering",
+            "moving",
+            "the",
+            "office",
+            "to",
+            "Durrës"
+          ]
+        },
+        {
+          "en": "To get straight to the point, we need the final transcript by four.",
+          "sq": "Për të hyrë drejt e në temë, na duhet transkripti përfundimtar deri në orën katër.",
+          "tokens": [
+            "To",
+            "get",
+            "straight",
+            "to",
+            "the",
+            "point",
+            "we",
+            "need",
+            "the",
+            "final",
+            "transcript",
+            "by",
+            "four"
+          ]
+        },
+        {
+          "en": "I think the new clinic opens on Monday, but don't quote me on that.",
+          "sq": "Mendoj se klinika e re hapet të hënën, por mos më cito për këtë.",
+          "tokens": [
+            "I",
+            "think",
+            "the",
+            "new",
+            "clinic",
+            "opens",
+            "on",
+            "Monday",
+            "but",
+            "don't",
+            "quote",
+            "me",
+            "on",
+            "that"
+          ]
+        },
+        {
+          "en": "According to reliable sources, the rail company will publish a statement tonight.",
+          "sq": "Sipas burimeve të besueshme, kompania hekurudhore do të publikojë një deklaratë sonte.",
+          "tokens": [
+            "According",
+            "to",
+            "reliable",
+            "sources",
+            "the",
+            "rail",
+            "company",
+            "will",
+            "publish",
+            "a",
+            "statement",
+            "tonight"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Gabime të zakonshme te parafjalët dhe përemrat",
+      "wrong": "Between you and I... / According me, the rumor is false.",
+      "right": "Between you and me... / In my opinion, the rumor is false.",
+      "whySq": "1) Pas parafjalës 'between' përdoret gjithmonë 'me', kurrë 'I'. 2) 'According to' përdoret për burime të tjera ('According to the report / According to Sarah'), KURRË 'according to me'!"
+    }
+  ],
   "phrases": [
     {
       "id": "ph-b1-word-has-it",
       "textEn": "Word has it that...",
       "meaningSq": "Flitet se / Thuhet që...",
       "register": "informal",
-      "contextSq": "Kur përcjell një lajm ose thashethem që po qarkullon.",
-      "exampleEn": "Word has it that the company is opening a new branch.",
-      "exampleSq": "Flitet se kompania po hap një degë të re.",
+      "contextSq": "Kur përcjell një lajm ose thashethem që po qarkullon ende pa konfirmim zyrtar.",
+      "exampleEn": "Word has it that the company is opening a new regional branch in autumn.",
+      "exampleSq": "Flitet se kompania po hap një degë të re rajonale në vjeshtë.",
       "cefr": "B1"
     },
     {
@@ -22,9 +118,9 @@
       "textEn": "To cut a long story short...",
       "meaningSq": "Për ta prerë shkurt...",
       "register": "neutral",
-      "contextSq": "Varianti pak më i plotë B1 kur përmbledh një bisedë ose raport.",
-      "exampleEn": "To cut a long story short, she persuaded them to agree.",
-      "exampleSq": "Për ta prerë shkurt, ajo i bindi të pajtoheshin.",
+      "contextSq": "Kur përmbledh shpejt rezultatin kryesor të një bisede të gjatë ose takimi.",
+      "exampleEn": "To cut a long story short, she convinced the board to fund the audit.",
+      "exampleSq": "Për ta prerë shkurt, ajo e bindi bordin të financonte auditimin.",
       "cefr": "B1"
     },
     {
@@ -32,9 +128,9 @@
       "textEn": "Let me remind you that...",
       "meaningSq": "Më lejo të të kujtoj se...",
       "register": "formal",
-      "contextSq": "Shumë e dobishme në emaila dhe takime profesionale.",
-      "exampleEn": "Let me remind you that the deadline is tomorrow at noon.",
-      "exampleSq": "Më lejo t'ju kujtoj se afati i fundit është nesër në mesditë.",
+      "contextSq": "Shumë e dobishme në emaila dhe takime profesionale për të rikujtuar një rregull ose afat.",
+      "exampleEn": "Let me remind you that all client pricing figures remain strictly confidential.",
+      "exampleSq": "Më lejo t'ju kujtoj se të gjitha shifrat e çmimeve të klientit mbeten rreptësisht konfidenciale.",
       "cefr": "B1"
     },
     {
@@ -42,9 +138,49 @@
       "textEn": "Between you and me...",
       "meaningSq": "Mes nesh / Të mbetet mes nesh...",
       "register": "informal",
-      "contextSq": "Kur ndan diçka konfidenciale me një mik ose koleg.",
-      "exampleEn": "Between you and me, I think the rumor is false.",
-      "exampleSq": "Të mbetet mes nesh, mendoj se thashethemi është i rremë.",
+      "contextSq": "Kur ndan një mendim personal ose diçka private me një mik a koleg të besuar.",
+      "exampleEn": "Between you and me, I think that online rumor is completely misleading.",
+      "exampleSq": "Të mbetet mes nesh, mendoj se ai thashethem online është plotësisht çorientues.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u04-off-the-record",
+      "textEn": "Off the record...",
+      "meaningSq": "Jo zyrtarisht / Jashtë procesverbalit...",
+      "register": "neutral",
+      "contextSq": "Përdoret në gazetari dhe në zyrë kur informacioni nuk duhet botuar ose cituar zyrtarisht.",
+      "exampleEn": "The engineer spoke off the record because he worried about losing his job.",
+      "exampleSq": "Inxhinieri foli jo zyrtarisht sepse shqetësohej mos humbiste punën.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u04-according-to-sources",
+      "textEn": "According to reliable sources...",
+      "meaningSq": "Sipas burimeve të besueshme...",
+      "register": "formal",
+      "contextSq": "Shprehje standarde në lajme, buletine dhe raporte kur atribuon informacionin te një burim.",
+      "exampleEn": "According to reliable sources, the clinic will hire two new specialists this spring.",
+      "exampleSq": "Sipas burimeve të besueshme, klinika do të punësojë dy specialistë të rinj këtë pranverë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u04-quote-me-on-that",
+      "textEn": "Don't quote me on that.",
+      "meaningSq": "Mos më cito për këtë (nuk jam 100% i sigurt).",
+      "register": "informal",
+      "contextSq": "Kur jep një detaj që e mban mend përafërsisht dhe nuk do që tjetri ta marrë si fakt të garantuar.",
+      "exampleEn": "I believe the referral takes ten days, though don't quote me on that.",
+      "exampleSq": "Besoj se rekomandimi zgjat dhjetë ditë, por mos më cito për këtë.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u04-get-straight-to-point",
+      "textEn": "To get straight to the point...",
+      "meaningSq": "Për të hyrë drejt e në temë...",
+      "register": "neutral",
+      "contextSq": "Kur fillon një raportim apo telefonatë pune pa hyrje të gjata.",
+      "exampleEn": "To get straight to the point, the client asked whether we could deliver early.",
+      "exampleSq": "Për të hyrë drejt e në temë, klienti pyeti nëse mund të dorëzonim më herët.",
       "cefr": "B1"
     }
   ],
@@ -52,135 +188,195 @@
     {
       "id": "b1-u04-l3-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Si thua në mënyrë natyrale 'Të mbetet mes nesh'?",
+      "promptSq": "Do t'i thuash një kolegu diçka private me frazën 'Të mbetet mes nesh...'. Cila është forma e saktë gramatikisht?",
       "options": [
-        "Word has it...",
-        "Between you and me...",
-        "Let me confirm you...",
-        "Nuk ka asnjë dyshim për shifrat."
+        "Between you and I, the timeline feels tight.",
+        "Between you and me, the timeline feels tight.",
+        "According to me, the timeline feels too tight.",
+        "Off the rumor, the timeline feels quite tight."
       ],
       "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "Pas parafjalës 'between' përdoret gjithmonë 'me' (kurrë 'I')."
+      "explanationSq": "Pas parafjalës 'between' përdoret gjithmonë forma kundrinore 'me' ('Between you and me'), kurrë 'I'."
     },
     {
       "id": "b1-u04-l3-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh frazat me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "Word has it that...",
-          "sq": "Flitet se..."
-        },
-        {
-          "id": "p2",
-          "en": "Between you and me...",
-          "sq": "Të mbetet mes nesh..."
-        },
-        {
-          "id": "p3",
-          "en": "Let me remind you",
-          "sq": "Më lejo të të kujtoj"
-        },
-        {
-          "id": "p4",
-          "en": "To cut a long story short",
-          "sq": "Për ta prerë shkurt"
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në shprehjen gazetareske për 'jo zyrtarisht / jashtë procesverbalit':",
+      "sentenceWithBlank": "The source agreed to speak off the ___ so her name would not appear.",
+      "accepted": [
+        "record"
       ],
       "errorTags": [],
-      "explanationSq": "Fraza të natyrshme për komunikim B1."
+      "explanationSq": "'Off the record' = jo zyrtarisht / për të mos u regjistruar apo cituar."
     },
     {
       "id": "b1-u04-l3-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "Between you and me, he wasn't very happy with the salary.",
+      "promptSq": "Dëgjo komentin e kolegut dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "Between you and me, he wasn't very happy with the revised salary offer.",
       "options": [
-        "Ai e konfirmoi takimin për nesër.",
-        "Të mbetet mes nesh, ai nuk ishte shumë i kënaqur me pagën.",
-        "Flitet se po hapet një degë e re.",
-        "Rezultati nuk është shpallur ende."
+        "Ai e konfirmoi me kënaqësi ofertën e re të pagës para bordit.",
+        "Të mbetet mes nesh, ai nuk ishte shumë i kënaqur me ofertën e rishikuar të pagës.",
+        "Sipas burimeve zyrtare, oferta e pagës do të publikohet javën e ardhshme.",
+        "Për ta prerë shkurt, ai harroi ta lexonte ofertën e re të pagës."
       ],
       "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "'Between you and me' = mes nesh."
+      "explanationSq": "'Between you and me' = të mbetet mes nesh; 'revised salary offer' = oferta e rishikuar e pagës."
     },
     {
       "id": "b1-u04-l3-ex4",
       "kind": "translate_en_sq",
-      "promptEn": "Word has it that she got promoted.",
+      "promptEn": "Word has it that she got promoted to senior correspondent.",
       "acceptedSq": [
-        "Flitet se ajo u ngrit në detyrë.",
-        "Thuhet se ajo mori promovim.",
-        "Flitet se u promovua."
+        "Flitet se ajo u ngrit në detyrë si korrespondente e lartë.",
+        "Thuhet se ajo u promovua si korrespondente e lartë.",
+        "Flitet se ajo u promovua korrespondente e lartë.",
+        "Thuhet se ajo u ngrit në detyrë si korrespondente e lartë."
       ],
-      "hintSq": "'Word has it that...' = Flitet se...",
+      "hintSq": "'Word has it that...' = Flitet se / Thuhet që...",
       "errorTags": [],
-      "explanationSq": "Shprehje idiomatike për lajmet që qarkullojnë."
+      "explanationSq": "'Word has it that...' përdoret kur përcjell një lajm që po qarkullon ende në mënyrë jozyrtare."
     },
     {
       "id": "b1-u04-l3-ex5",
       "kind": "word_bank",
-      "promptSq": "Formo frazën profesionale: Më lejo të të kujtoj afatin.",
+      "promptSq": "Ndërto frazën profesionale: \"Më lejo të të kujtoj për afatin e së premtes.\"",
       "tokens": [
-        "Let",
-        "me",
-        "remind",
-        "you",
         "about",
-        "the",
+        "Let",
         "deadline",
+        "remind",
+        "Friday's",
+        "me",
+        "you",
+        "remember",
         "to",
-        "is",
-        "are"
+        "of"
       ],
       "acceptedEn": [
-        "Let me remind you about the deadline."
+        "Let me remind you about Friday's deadline.",
+        "Let me remind you about Friday's deadline"
       ],
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Remind someone about something'."
+      "explanationSq": "'Remind someone about something' (jo 'remember someone'!) — 'Let me remind you about Friday's deadline.'"
     },
     {
       "id": "b1-u04-l03-phrases-ex06",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
-      "audioTextEn": "Word has it that...",
+      "promptSq": "Dëgjo bisedën dhe zgjidh pse folësi e përdor frazën në fund:",
+      "audioTextEn": "I think the final handout comes out tomorrow, but don't quote me on that.",
       "options": [
-        "Nuk po vendos dot / Jam i lëkundur.",
-        "kuptoj papritur / bëhem i vetëdijshëm (kujdes: jo 'realizoj'!)",
-        "Flitet se / Thuhet që...",
-        "Ndërkohë humbëm edhe pasaportat."
+        "Sepse folësi është plotësisht i sigurt dhe dëshiron ta citojnë në buletin.",
+        "Sepse folësi kërkon me ngulm që fleta udhëzuese të shtyhet për muajin tjetër.",
+        "Sepse folësi nuk është 100% i sigurt dhe nuk do që fjala e tij të merret si garanci.",
+        "Sepse folësi po mohon që të ketë marrë pjesë në takimin e djeshëm."
       ],
       "correctIndex": 2,
-      "explanationSq": "\"Word has it that...\" do të thotë \"Flitet se / Thuhet që...\". Kur përcjell një lajm ose thashethem që po qarkullon.",
-      "errorTags": []
+      "errorTags": [],
+      "explanationSq": "'Don't quote me on that' përdoret kur nuk je plotësisht i sigurt për një detaj që po thua."
     },
     {
       "id": "b1-u04-l03-phrases-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto frazën reale në anglisht: \"Për ta prerë shkurt...\"",
+      "promptSq": "Ndërto frazën përmbledhëse: \"Për ta prerë shkurt, klienti e miratoi planin.\"",
       "tokens": [
-        "To",
+        "long",
+        "approved",
         "cut",
         "a",
-        "long",
         "story",
+        "To",
+        "the",
         "short",
-        "is",
-        "are",
-        "the"
+        "client",
+        "plan",
+        "the",
+        "tell",
+        "fast",
+        "did"
       ],
       "acceptedEn": [
-        "To cut a long story short..."
+        "To cut a long story short, the client approved the plan.",
+        "To cut a long story short the client approved the plan"
       ],
-      "explanationSq": "Shprehja natyrale është: \"To cut a long story short...\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Shprehja fikse është 'To cut a long story short' (për ta prerë shkurt)."
+    },
+    {
+      "id": "b1-u04-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali përdor saktë 'According to...' në një raport profesional?",
+      "options": [
+        "According to reliable sources, the clinic will open early.",
+        "According to me, the clinic should definitely open much earlier.",
+        "According the reliable sources, the clinic opens today.",
+        "According to myself, I heard the clinic opens earlier in spring."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'According to' kërkon parafjalën 'to' dhe përdoret vetëm për burime ose persona të tjerë, kurrë 'according to me'!"
+    },
+    {
+      "id": "b1-u04-l03-phrases-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në shprehjen 'Për të hyrë drejt e në temë':",
+      "sentenceWithBlank": "To get ___ to the point, we need your feedback before noon.",
+      "accepted": [
+        "straight"
+      ],
+      "errorTags": [],
+      "explanationSq": "'To get straight to the point' = për të hyrë drejt e në temë (pa u zgjatur)."
+    },
+    {
+      "id": "b1-u04-l03-phrases-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Më lejo t'ju kujtoj se takimi fillon në orën nëntë.\"",
+      "acceptedEn": [
+        "Let me remind you that the meeting starts at nine.",
+        "Let me remind you that the meeting starts at 9.",
+        "Let me remind you that the meeting starts at nine",
+        "Let me remind you that the meeting starts at 9"
+      ],
+      "hintSq": "Përdor shprehjen formale 'Let me remind you that...'.",
+      "errorTags": [],
+      "explanationSq": "'Let me remind you that...' është mënyrë e sjellshme e formale për të sjellë në vëmendje një fakt."
+    },
+    {
+      "id": "b1-u04-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Flitet se kompania po hap një zyrë të re në Tiranë.\"",
+      "acceptedEn": [
+        "Word has it that the company is opening a new office in Tirana.",
+        "Word has it that the company is opening a new office in Tirana"
+      ],
+      "hintSq": "Fillo me 'Word has it that...'.",
+      "errorTags": [
+        "ALB_ARTICLE_OMISSION"
+      ],
+      "explanationSq": "'Word has it that...' + Present Continuous për plane që po qarkullojnë si lajm."
+    },
+    {
+      "id": "b1-u04-l03-phrases-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Sipas procesverbalit të takimit, buxheti u miratua.\"",
+      "acceptedEn": [
+        "According to the meeting minutes, the budget was approved.",
+        "According to the meeting minutes, the budget was approved",
+        "According to the minutes of the meeting, the budget was approved."
+      ],
+      "hintSq": "Përdor 'According to the meeting minutes,...'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'According to the meeting minutes' = sipas procesverbalit të takimit."
     }
   ]
 }

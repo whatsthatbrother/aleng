@@ -1,131 +1,220 @@
 {
   "id": "b1-u04-l04-checkpoint",
   "unitId": "b1-u04-reported-speech",
-  "order": 4,
+  "order": 10,
   "type": "checkpoint",
   "titleSq": "Checkpoint: Ligjërata e zhdrejtë (Reported Speech)",
-  "estMinutes": 5,
-  "xp": 30,
+  "estMinutes": 7,
+  "xp": 35,
   "exercises": [
     {
       "id": "b1-u04-l4-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë e saktë:",
+      "promptSq": "Zgjidh fjalinë ku përdoren saktë 'say / tell' dhe zhvendosja e kohës (backshift):",
       "options": [
-        "He told that he could come.",
-        "He said me that he could come.",
-        "He told me that he could come.",
-        "Nuk ka kuptim të debatojmë për një vonesë të vogël."
+        "He told that he could join the morning briefing later.",
+        "He said me that he could join the briefing from London.",
+        "He told me that he could come to the briefing.",
+        "He told to me that he can join our briefing soon."
       ],
       "correctIndex": 2,
       "errorTags": [
         "ALB_SAY_TELL"
       ],
-      "explanationSq": "'Told me' (me person); 'said' (pa person ose me 'to me')."
+      "explanationSq": "'Told me' merr personin direkt pa 'to', kurse 'can' zhvendoset në 'could'."
     },
     {
       "id": "b1-u04-l4-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso pyetjen e zhdrejtë (pa 'did'):",
-      "sentenceWithBlank": "The manager asked me when I ___ start.",
+      "promptSq": "Plotëso foljen modale me backshift (Direct: 'When can you start?') në pyetjen e zhdrejtë:",
+      "sentenceWithBlank": "The hiring manager asked me when I ___ start the new role.",
       "accepted": [
         "could",
         "would"
       ],
-      "options": [
-        "could",
-        "can",
-        "will",
-        "did"
-      ],
       "errorTags": [
         "ALB_DO_SUPPORT"
       ],
-      "explanationSq": "'Can' zhvendoset në 'could' në ligjëratën e zhdrejtë."
+      "explanationSq": "Në pyetjen e zhdrejtë kryefjala 'I' del para foljes modale dhe 'can' shkon në 'could' (ose 'will → would')."
     },
     {
       "id": "b1-u04-l4-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Ajo e konfirmoi që kishte mbërritur.",
+      "promptSq": "Ndërto fjalinë: \"Drejtori pohoi zyrtarisht se buxheti kishte mbërritur në kohë.\"",
       "tokens": [
-        "She",
-        "confirmed",
-        "that",
-        "she",
+        "budget",
+        "affirmed",
         "had",
+        "The",
+        "time",
+        "that",
         "arrived",
-        "to",
-        "is",
-        "are"
+        "director",
+        "on",
+        "the",
+        "has",
+        "did",
+        "to"
       ],
       "acceptedEn": [
-        "She confirmed that she had arrived."
+        "The director affirmed that the budget had arrived on time.",
+        "The director affirmed that the budget had arrived on time"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Kombinim i raportimit me Past Perfect."
+      "explanationSq": "'Affirmed that' + Past Perfect ('had arrived') për të treguar veprimin para raportimit."
     },
     {
       "id": "b1-u04-l4-ex4",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Më kujto të telefonoj nënën.",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë: Nurse: 'Don't skip breakfast before taking the iron supplement.'",
       "acceptedEn": [
-        "Remind me to call my mother.",
-        "Remind me to call mom."
+        "The nurse warned me not to skip breakfast before taking the iron supplement.",
+        "The nurse told me not to skip breakfast before taking the iron supplement.",
+        "The nurse advised me not to skip breakfast before taking the iron supplement.",
+        "The nurse warned me not to skip breakfast before taking the iron supplement",
+        "The nurse advised me not to skip breakfast before taking the iron supplement"
       ],
-      "hintSq": "Përdor 'Remind me to...'",
-      "errorTags": [],
-      "explanationSq": "Kujdes: 'Remind me', jo 'Remember me'!"
+      "hintSq": "Përdor 'warned/told/advised me not to skip...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Urdhrat dhe këshillat mohore raportohen me 'person + not to + folje bazë'."
     },
     {
       "id": "b1-u04-l4-ex5",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "They warned us not to trust that strange website.",
+      "promptSq": "Dëgjo paralajmërimin dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "They warned us not to trust that misleading bulletin without checking a second source.",
       "options": [
-        "Ata na bindën ta blejmë produktin.",
-        "Ata përmendën një lajm të mirë.",
-        "Kam pasur ndërmend të të pyes për projektin tënd të ri.",
-        "Ata na paralajmëruan të mos i besojmë asaj faqeje të çuditshme."
+        "Ata na bindën të besonim buletinin e parë pa kontrolluar burime të tjera.",
+        "Ata përmendën se buletini i dytë kishte dalë më herët në mëngjes.",
+        "Ata propozuan ta botonim buletinin menjëherë para se të verifikohej.",
+        "Ata na paralajmëruan të mos i besonim atij buletini çorientues pa kontrolluar një burim të dytë."
       ],
       "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'Warned us not to...' = na paralajmëruan të mos..."
+      "explanationSq": "'Warned us not to trust' = na paralajmëruan të mos i besonim; 'misleading bulletin' = buletin çorientues."
     },
     {
       "id": "b1-u04-l4-ex6",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Rendit fjalët për të formuar pyetjen: \"A përmendi ajo pse u largua herët?\"",
       "tokens": [
-        "Did",
-        "she",
-        "mention",
+        "left",
         "why",
+        "Did",
+        "early",
+        "mention",
         "she",
-        "left"
+        "she"
       ],
       "acceptedEn": [
-        "Did she mention why she left?"
+        "Did she mention why she left early?",
+        "Did she mention why she left early"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Pjesa e dytë pas 'why' mban rendin pohues ('she left')."
+      "explanationSq": "Pjesa e parë është pyetje direkte ('Did she mention'), kurse pjesa pas 'why' mban rend pohues ('why she left early', pa 'did')."
     },
     {
       "id": "b1-u04-l04-checkpoint-ex07",
       "kind": "multiple_choice",
-      "promptSq": "Përsëritje fjalori — çfarë do të thotë \"persuade\"?",
+      "promptSq": "Një gazetare refuzon të botojë një informacion pa verifikim dhe flet me një mik në kafe. Cila fjali kombinon saktë fjalorin B1 pa mikun e rremë 'demand'?",
       "options": [
-        "çdo ditë",
-        "në kohë",
-        "në mëngjes",
-        "bind (dikë)"
+        "She demanded her friend quietly whether he liked the new café.",
+        "She assured to her editor that the eyewitness was completely confident.",
+        "She objected for publishing the transcript before checking the memo.",
+        "She insisted on verifying the allegation to protect her credibility."
       ],
       "correctIndex": 3,
-      "explanationSq": "\"persuade\" do të thotë \"bind (dikë)\". Shembull: \"She persuaded her team to try a simpler design.\"",
-      "errorTags": []
+      "errorTags": [
+        "ALB_FALSE_FRIEND",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Insisted on verifying' (on + -ing), 'allegation' (akuzë e paprovuar) dhe 'credibility' (besueshmëri). Kujdes: 'demand' nuk është 'pyes'!"
+    },
+    {
+      "id": "b1-u04-l04-checkpoint-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cili është raportimi i saktë i pyetjes: Manager: 'Have you sent the meeting minutes to the client?'",
+      "options": [
+        "The manager asked had we already sent the meeting minutes to the client.",
+        "The manager asked whether we had sent the minutes to the client.",
+        "The manager asked whether did we send the meeting minutes today.",
+        "The manager told us if we have sent the minutes to the client."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Pyetja Po/Jo me Present Perfect kthehet në 'asked whether + kryefjalë + had + V3' ('whether we had sent')."
+    },
+    {
+      "id": "b1-u04-l04-checkpoint-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen me '-ing' pas 'denied' (Direct: 'I did not leak the confidential handout'):",
+      "sentenceWithBlank": "The former contractor strongly denied ___ the confidential handout to competitors.",
+      "accepted": [
+        "leaking",
+        "sharing",
+        "sending"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Deny + -ing' ('denied leaking') është struktura standarde B1 pa 'to'."
+    },
+    {
+      "id": "b1-u04-l04-checkpoint-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë: Correspondent: 'I will file the dispatch from Brussels tomorrow.'",
+      "acceptedEn": [
+        "The correspondent said she would file the dispatch from Brussels the next day.",
+        "The correspondent said he would file the dispatch from Brussels the next day.",
+        "The correspondent said that she would file the dispatch from Brussels the next day.",
+        "The correspondent said that he would file the dispatch from Brussels the next day.",
+        "The correspondent said she would file the dispatch from Brussels the following day.",
+        "The correspondent said he would file the dispatch from Brussels the following day."
+      ],
+      "hintSq": "'will' → 'would' dhe 'tomorrow' → 'the next day / the following day'.",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "Zhvendosje e plotë e kohës dhe treguesit kohor: 'will file → would file', 'tomorrow → the next day'."
+    },
+    {
+      "id": "b1-u04-l04-checkpoint-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht duke përdorur shprehjen B1: \"Të mbetet mes nesh, mendoj se ajo akuzë është mashtruese.\"",
+      "acceptedEn": [
+        "Between you and me, I think that allegation is misleading.",
+        "Between you and me, I think that allegation is misleading",
+        "Between you and me, I think the allegation is misleading."
+      ],
+      "hintSq": "Përdor 'Between you and me' (jo 'I'), 'allegation' dhe 'misleading'.",
+      "errorTags": [],
+      "explanationSq": "'Between you and me' (gjithmonë 'me') + 'allegation' (akuzë) + 'misleading' (mashtruese)."
+    },
+    {
+      "id": "b1-u04-l04-checkpoint-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë: Doctor: 'Did you get a referral from your family clinic yesterday?'",
+      "acceptedEn": [
+        "The doctor asked whether I had gotten a referral from my family clinic the day before.",
+        "The doctor asked if I had gotten a referral from my family clinic the day before.",
+        "The doctor asked whether I had got a referral from my family clinic the day before.",
+        "The doctor asked if I had got a referral from my family clinic the day before.",
+        "The doctor asked me whether I had got a referral from my family clinic the day before.",
+        "The doctor asked me if I had gotten a referral from my family clinic the day before."
+      ],
+      "hintSq": "Hiq 'Did'! Përdor 'asked if/whether I had got(ten)... the day before'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kjo fjali integron gjithçka: heqjen e 'did', lidhëzën 'if/whether', Past Perfect ('had got/gotten') dhe 'yesterday → the day before'!"
     }
   ]
 }

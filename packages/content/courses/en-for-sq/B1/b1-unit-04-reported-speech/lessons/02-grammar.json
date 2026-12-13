@@ -1,56 +1,61 @@
 {
   "id": "b1-u04-l02-grammar",
   "unitId": "b1-u04-reported-speech",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
-  "titleSq": "Reported Speech: say vs tell, backshift & pyetjet",
-  "estMinutes": 5,
-  "xp": 15,
+  "titleSq": "Reported Speech: say vs tell, backshift & pyetjet e zhdrejta",
+  "estMinutes": 7,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
-      "titleSq": "Ligjërata e Zhdrejtë: Backshift, Say vs. Tell & Pyetjet",
-      "en": "am→was, will→would, can→could • said (that)... vs. told ME (that)... • Pyetjet: rend pohues pa do/did!",
-      "noteSq": "Pas 'asked where/what/if', hiq ndihmëset 'do/did' dhe vendos kryefjalën PARA foljes ('asked where I lived', jo 'where did I live')."
+      "titleSq": "Tri shtyllat e Ligjëratës së Zhdrejtë (Reported Speech)",
+      "en": "said (that) ... vs. told + PERSON (that) ...  •  Backshift: am→was, will→would, can→could  •  Pyetjet: asked + wh-/if/whether + S + V (pa do/did!)",
+      "noteSq": "Kur raportojmë fjalët e dikujt në të shkuarën: 1) 'tell' kërkon patjetër personin ('told me'), ndërsa 'say' jo ('said that' ose 'said to me'); 2) koha e foljes shkon një hap pas (backshift); 3) në pyetjet e zhdrejta hiqet 'do/did' dhe kthehet rendi pohues (kryefjala para foljes)."
     },
     {
       "kind": "table",
-      "titleSq": "Ndryshimet kryesore në Reported Speech",
+      "titleSq": "Tabela e zhvendosjes së kohëve (Backshift) & pyetjeve",
       "headers": [
-        "Ligjërata e drejtë",
-        "Ligjërata e zhdrejtë",
-        "Rregulla"
+        "Ligjërata e drejtë (Direct)",
+        "Ligjërata e zhdrejtë (Reported)",
+        "Rregulla kyçe"
       ],
       "rows": [
         [
-          "'I am tired.'",
-          "He said (that) he was tired.",
-          "say nuk merr person; am → was"
+          "'I am reviewing the report.'",
+          "He said (that) he was reviewing the report.",
+          "am/is → was; 'said' pa person"
         ],
         [
-          "'I will call.'",
-          "She told me (that) she would call.",
+          "'I will email the minutes.'",
+          "She told me (that) she would email the minutes.",
           "tell + person; will → would"
         ],
         [
-          "'Where do you work?'",
-          "She asked me where I worked.",
-          "Hiqet 'do' + rend pohues"
+          "'We can finish by Friday.'",
+          "They assured us they could finish by Friday.",
+          "can → could"
         ],
         [
-          "'Did you lock it?'",
-          "He asked if I had locked it.",
-          "Pyetje Po/Jo → if / whether"
+          "'Where do you live?'",
+          "He asked me where I lived.",
+          "Hiqet 'do' + rend pohues (S + V)"
+        ],
+        [
+          "'Did you verify the source?'",
+          "She asked whether I had verified the source.",
+          "Pyetje Po/Jo → if / whether (pa 'did'!)"
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Shembuj të qartë në kontekst B1",
       "items": [
         {
-          "en": "He told me that he would send the invoice later.",
-          "sq": "Ai më tha se do ta dërgonte faturën më vonë.",
+          "en": "He told me that he would send the revised invoice later.",
+          "sq": "Ai më tha se do ta dërgonte faturën e rishikuar më vonë.",
           "tokens": [
             "He",
             "told",
@@ -60,6 +65,7 @@
             "would",
             "send",
             "the",
+            "revised",
             "invoice",
             "later"
           ]
@@ -82,28 +88,109 @@
             "were",
             "staying"
           ]
+        },
+        {
+          "en": "She said that she could not attend the morning briefing.",
+          "sq": "Ajo tha se nuk mund të merrte pjesë në takimin e mëngjesit.",
+          "tokens": [
+            "She",
+            "said",
+            "that",
+            "she",
+            "could",
+            "not",
+            "attend",
+            "the",
+            "morning",
+            "briefing"
+          ]
+        },
+        {
+          "en": "The doctor asked whether I was sleeping at least seven hours.",
+          "sq": "Mjekja pyeti nëse po flija të paktën shtatë orë.",
+          "tokens": [
+            "The",
+            "doctor",
+            "asked",
+            "whether",
+            "I",
+            "was",
+            "sleeping",
+            "at",
+            "least",
+            "seven",
+            "hours"
+          ]
+        },
+        {
+          "en": "Our editor inquired why the witness had changed her statement.",
+          "sq": "Redaktori ynë pyeti pse dëshmitarja kishte ndryshuar deklaratën e saj.",
+          "tokens": [
+            "Our",
+            "editor",
+            "inquired",
+            "why",
+            "the",
+            "witness",
+            "had",
+            "changed",
+            "her",
+            "statement"
+          ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "He told that he is busy. / She asked where did I work.",
-      "right": "He said that he was busy. / She asked where I worked.",
-      "whySq": "'Tell' do patjetër personin ('told me'), dhe pyetjet e zhdrejta nuk mbajnë 'do/did'."
+      "titleSq": "3 gabimet më të shpeshta të shqipfolësve",
+      "wrong": "He said me that he is busy. / He told that he will come. / She asked where did I work.",
+      "right": "He told me that he was busy. / He said that he would come. / She asked where I worked.",
+      "whySq": "1) Kurrë 'said me' (thuaj 'told me' ose 'said to me'). 2) Kurrë 'told that' pa person ('told me that' ose 'said that'). 3) Në pyetjet e zhdrejta nuk ka 'do/did' dhe kryefjala del para foljes."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila fjali raporton saktë: 'I will call you tomorrow'?",
+      "options": [
+        "She said me she would call me the next day.",
+        "She told that she will call me the next day.",
+        "She told me she would call me the next day.",
+        "She told to me she would call me tomorrow."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "'Told me' (me person, pa 'to') + 'will → would' + 'tomorrow → the next day'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Si raportohet saktë pyetja: 'Do you speak German?'",
+      "options": [
+        "He asked me did I speak German.",
+        "He asked me if I spoke German.",
+        "He asked me if did I spoke German.",
+        "He told me if I speak German."
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pyetjet Po/Jo lidhen me 'if / whether', hiqet 'do/did' dhe folja shkon në Past Simple ('spoke')."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-reported-speech",
     "slug": "b1-reported-speech",
-    "titleSq": "Ligjërata e zhdrejtë (said, told, asked)",
-    "explanationSq": "Kur raportojmë fjalët e dikujt në të shkuarën, koha shkon një hap pas: Present Simple → Past Simple ('am → was'), 'will → would', 'can → could'. Kujdes: 'said (that) ...' vs 'told ME (that) ...' ('tell' kërkon personin!). Te pyetjet e zhdrejta përdoret rendi pohues dhe HIQET 'do/did': 'Where do you live?' → 'She asked where I lived.'",
-    "albanianContrastSq": "Dy gabime klasike të shqipfolësve: 1) 'He told that he is tired' (gabim: 'tell' duhet të ketë personin: 'He told ME that he WAS tired' ose përdor 'He said'); 2) 'She asked where did I go' (gabim: hiq 'did' dhe ktheje në rend pohues: 'She asked where I had gone / went').",
+    "titleSq": "Ligjërata e zhdrejtë (said, told, asked & backshift)",
+    "explanationSq": "Kur raportojmë fjalët e dikujt në të shkuarën, koha shkon një hap pas (backshift): Present Simple → Past Simple ('am → was', 'live → lived'), Present Continuous → Past Continuous ('am working → was working'), 'will → would', 'can → could'. Kujdes dallimin mes 'said (that)...' (pa person ose 'said to me') dhe 'told ME (that)...' ('tell' kërkon gjithmonë personin pa 'to'). Te pyetjet e zhdrejta përdoret rendi pohues (S + V), hiqet 'do/did', dhe për pyetjet Po/Jo përdoret 'if' ose 'whether'.",
+    "albanianContrastSq": "Tre gabime klasike të shqipfolësve: 1) 'He said me' në vend të 'He told me' (sepse në shqip 'më tha' ka trajtë të shkurtër); 2) 'He told that he is tired' në vend të 'He said that he was tired' (mungesa e personit te 'tell' dhe moszhvendosja e kohës); 3) 'She asked where did I go' në vend të 'She asked where I went / had gone' (mbajtja e 'did' dhe rendit pyetës).",
     "commonErrors": [
+      {
+        "wrong": "He said me that he would arrive late.",
+        "right": "He told me that he would arrive late.",
+        "noteSq": "Me person direkt pas foljes përdoret 'told me' (ose 'said to me', kurrë 'said me').",
+        "errorTag": "ALB_SAY_TELL"
+      },
       {
         "wrong": "He told that he would arrive late.",
         "right": "He said that he would arrive late.",
-        "noteSq": "Pa personin pas foljes përdoret 'said'; 'told' kërkon patjetër personin ('told me').",
+        "noteSq": "Pa person pas foljes përdoret 'said'; 'told' kërkon patjetër personin ('told me/us').",
         "errorTag": "ALB_SAY_TELL"
       },
       {
@@ -119,11 +206,11 @@
     {
       "id": "b1-u04-l2-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh raportimin e saktë të frazës 'Where do you live?':",
+      "promptSq": "Zgjidh raportimin e saktë të pyetjes: 'Where do you live?'",
       "options": [
-        "He asked me where did I live.",
-        "He told where I live.",
-        "kompromis / zgjidhje e mesme (kujdes: jo veç 'turpërim'!)",
+        "He asked me where did I live back then.",
+        "He told me where do I live right now.",
+        "He said me where I was living before.",
         "He asked me where I lived."
       ],
       "correctIndex": 3,
@@ -131,130 +218,212 @@
         "ALB_DO_SUPPORT",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Hiqet 'did' dhe folja shkon në Past Simple: 'where I lived'."
+      "explanationSq": "Në pyetjen e zhdrejtë hiqet 'do/did', ruhet rendi pohues dhe folja shkon në Past Simple: 'where I lived'."
     },
     {
       "id": "b1-u04-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me 'said' ose 'told' (shiko: s'ka person pas boshllëkut):",
-      "sentenceWithBlank": "Anna ___ that she couldn't attend the meeting.",
+      "promptSq": "Plotëso me 'said' ose 'told' (vër re që pas boshllëkut nuk ka person):",
+      "sentenceWithBlank": "Anna ___ that she couldn't attend the client briefing.",
       "accepted": [
         "said"
-      ],
-      "options": [
-        "said",
-        "told",
-        "reminded",
-        "warned"
       ],
       "errorTags": [
         "ALB_SAY_TELL"
       ],
-      "explanationSq": "Kur pason direkt 'that' pa person, përdoret 'said'."
+      "explanationSq": "Kur pason direkt 'that' pa person, përdoret 'said' (kurrë 'told that')."
     },
     {
       "id": "b1-u04-l2-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Ai më tha se do të më ndihmonte ('will → would').",
+      "promptSq": "Ndërto fjalinë: \"Ai më tha se do të më ndihmonte me raportin.\" (will → would)",
       "tokens": [
-        "He",
-        "told",
         "me",
-        "he",
         "would",
         "help",
-        "to",
-        "is",
-        "are"
+        "He",
+        "told",
+        "with",
+        "the",
+        "he",
+        "report",
+        "me",
+        "said",
+        "will",
+        "to"
       ],
       "acceptedEn": [
-        "He told me he would help."
+        "He told me he would help me with the report.",
+        "He told me he would help me with the report"
       ],
       "errorTags": [
         "ALB_SAY_TELL",
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'Told me' + 'he would help'."
+      "explanationSq": "'Told me' (pa 'to') + 'he would help me' (zhvendosje 'will → would')."
     },
     {
       "id": "b1-u04-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Rendit fjalët për të formuar pyetjen e zhdrejtë: \"Ajo pyeti nëse isha gati për telefonatën.\"",
       "tokens": [
-        "She",
-        "asked",
         "if",
+        "ready",
+        "for",
+        "She",
         "I",
+        "call",
+        "asked",
         "was",
-        "ready"
+        "the"
       ],
       "acceptedEn": [
-        "She asked if I was ready."
+        "She asked if I was ready for the call.",
+        "She asked if I was ready for the call"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Pyetjet Po/Jo të zhdrejta lidhen me 'if / whether' dhe rend pohues."
+      "explanationSq": "Pyetjet Po/Jo të zhdrejta lidhen me 'if / whether' dhe mbajnë rend pohues ('I was ready', jo 'was I ready')."
     },
     {
       "id": "b1-u04-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ajo tha se ishte e lodhur.",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë (Reported Speech): Elena: 'I am too tired to drive tonight.'",
       "acceptedEn": [
-        "She said she was tired.",
-        "She said that she was tired."
+        "Elena said she was too tired to drive that night.",
+        "Elena said that she was too tired to drive that night.",
+        "Elena said she was too tired to drive tonight.",
+        "Elena said that she was too tired to drive tonight.",
+        "She said she was too tired to drive that night.",
+        "She said that she was too tired to drive that night."
       ],
-      "hintSq": "'Is' bëhet 'was'.",
+      "hintSq": "'am' → 'was', 'tonight' → 'that night'.",
       "errorTags": [
         "ALB_SAY_TELL"
       ],
-      "explanationSq": "'She said (that) she was tired.'"
+      "explanationSq": "Përemri ndryshon ('I → she'), koha shkon një hap pas ('am → was') dhe 'tonight' zakonisht bëhet 'that night'."
     },
     {
       "id": "b1-u04-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali zbaton saktë rregullin e pyetjes së zhdrejtë (pa 'do/did' dhe pa 'to' pas 'asked')?",
       "options": [
         "She asked me where I worked.",
-        "She asked me where did I work.",
-        "She asked me where do I work.",
-        "She asked to me where I worked."
+        "She asked me where did I work last year.",
+        "She asked to me where I worked.",
+        "She asked where do I work."
       ],
       "correctIndex": 0,
-      "explanationSq": "Në pyetjet e zhdrejta nuk përdoret 'do/did' dhe kryefjala del para foljes. Forma e saktë: \"She asked me where I worked.\".",
       "errorTags": [
         "ALB_DO_SUPPORT"
-      ]
+      ],
+      "explanationSq": "Pas 'asked' personi vjen pa 'to' ('asked me') dhe në pjesën e dytë hiqet 'do/did': 'where I worked'."
     },
     {
       "id": "b1-u04-l02-grammar-ex07",
       "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Recepsionistja pyeti nga vinim dhe sa gjatë po qëndronim.\"",
+      "promptSq": "Ndërto fjalinë: \"Recepsionistja pyeti nga vinim dhe sa gjatë po qëndronim.\"",
       "tokens": [
-        "The",
-        "receptionist",
         "asked",
-        "where",
-        "we",
-        "came",
-        "from",
-        "and",
         "how",
-        "long",
-        "we",
-        "were",
+        "came",
+        "The",
+        "where",
         "staying",
-        "to",
-        "is",
-        "are"
+        "receptionist",
+        "and",
+        "we",
+        "from",
+        "long",
+        "were",
+        "we",
+        "did",
+        "are",
+        "to"
       ],
       "acceptedEn": [
-        "The receptionist asked where we came from and how long we were staying."
+        "The receptionist asked where we came from and how long we were staying.",
+        "The receptionist asked where we came from and how long we were staying"
       ],
-      "explanationSq": "Fjalia e saktë është: \"The receptionist asked where we came from and how long we were staying.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Të dyja pyetjet e zhdrejta ruajnë rendin pohues pa 'did/were' para kryefjalës: 'where we came from' dhe 'how long we were staying'."
+    },
+    {
+      "id": "b1-u04-l02-grammar-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me foljen e saktë ('said' ose 'told') duke parë personin 'us' menjëherë pas boshllëkut:",
+      "sentenceWithBlank": "The director ___ us that the new office would open in October.",
+      "accepted": [
+        "told"
+      ],
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "Me personin direkt pas foljes ('us') përdoret 'told', kurrë 'said us'."
+    },
+    {
+      "id": "b1-u04-l02-grammar-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen me backshift (Present Continuous → Past Continuous): Direct: 'I am waiting at the clinic.'",
+      "sentenceWithBlank": "Ilir told me that he ___ waiting at the clinic.",
+      "accepted": [
+        "was"
+      ],
+      "errorTags": [],
+      "explanationSq": "'I am waiting' zhvendoset në 'he was waiting' në ligjëratën e zhdrejtë."
+    },
+    {
+      "id": "b1-u04-l02-grammar-ex10",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e raportuar dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "The editor asked whether the correspondent could verify the transcript before noon.",
+      "options": [
+        "Redaktori tha se korrespondentja e kishte botuar tashmë transkriptin në mesditë.",
+        "Redaktori e paralajmëroi korrespondenten të mos e prekte transkriptin.",
+        "Redaktori njoftoi se transkripti kishte humbur gjatë natës në redaksi.",
+        "Redaktori pyeti nëse korrespondentja mund ta verifikonte transkriptin para mesditës."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'Asked whether ... could verify' = pyeti nëse mund ta verifikonte (pyetje Po/Jo e zhdrejtë me 'can → could')."
+    },
+    {
+      "id": "b1-u04-l02-grammar-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë (Reported Speech): Manager: 'Can you send the budget today?'",
+      "acceptedEn": [
+        "The manager asked if I could send the budget that day.",
+        "The manager asked whether I could send the budget that day.",
+        "The manager asked me if I could send the budget that day.",
+        "The manager asked me whether I could send the budget that day.",
+        "The manager asked if I could send the budget today.",
+        "The manager asked whether I could send the budget today."
+      ],
+      "hintSq": "Përdor 'asked if/whether I could...' (hiq rendin pyetës dhe 'can → could').",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Can you...?' bëhet 'asked (me) if/whether I could...' me kryefjalën para 'could'."
+    },
+    {
+      "id": "b1-u04-l02-grammar-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj në ligjëratë të zhdrejtë (Reported Speech): Client: 'Why did the delivery arrive late?'",
+      "acceptedEn": [
+        "The client asked why the delivery had arrived late.",
+        "The client asked why the delivery arrived late.",
+        "The client asked why the delivery had arrived late",
+        "The client asked why the delivery arrived late"
+      ],
+      "hintSq": "Hiq 'did'! Përdor rend pohues: 'why the delivery (had) arrived late'.",
+      "errorTags": [
+        "ALB_DO_SUPPORT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Hiqet ndihmësja 'did' dhe folja shkon në Past Perfect ('had arrived') ose Past Simple ('arrived') me rend pohues."
     }
   ]
 }

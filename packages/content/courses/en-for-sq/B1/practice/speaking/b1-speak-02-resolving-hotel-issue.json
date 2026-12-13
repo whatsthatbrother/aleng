@@ -1,73 +1,108 @@
 {
   "id": "b1-speak-02-resolving-hotel-issue",
   "cefr": "B1",
-  "titleSq": "Zgjidhja e një keqkuptimi në hotel me qetësi",
-  "settingSq": "Dhoma jote nuk ka rezervimin e duhur dhe po bisedon me recepsionistin për një kompromis.",
+  "titleSq": "Zgjidhja e një mbirezervimi në hotel me qetësi",
+  "settingSq": "Pasi mbërrin në hotel, kupton se dhoma e konfirmuar më parë është regjistruar gabim dhe hoteli është i mbirezervuar. Bisedon me qetësi me menaxherin e turnit.",
   "aiPersonaName": "Daniel",
-  "aiPersonaRoleSq": "Menaxher turni në hotel",
+  "aiPersonaRoleSq": "Menaxher turni në Hotel Horizon",
   "xp": 30,
   "goalsSq": [
-    "Shpjegon se rezervimi u konfirmua më parë (Past Perfect / Passive)",
-    "Përdor shprehje të sjellshme B1 për zgjidhje dhe kompromis",
-    "Pranon marrëveshjen me mirësjellje"
+    "Shpjegon me Past Perfect se rezervimi për tri net ishte konfirmuar më parë",
+    "Paraqet emailin e konfirmimit dhe kërkon me mirësjellje një zgjidhje konkrete",
+    "Negocion qetësisht detajet e kompensimit (upgrade, kupon mëngjesi, transferim) dhe mbyll bisedën me mirësjellje"
   ],
   "targetPhrases": [
-    "I realized my booking had been...",
-    "We are supposed to...",
-    "Could we figure something out?",
-    "That makes sense, thank you."
+    "When I checked in, I realized my booking had been...",
+    "I had previously confirmed three nights...",
+    "Could we figure out a fair solution?",
+    "Will there be any extra fee for the upgrade?",
+    "What a relief—thank you for sorting that out!"
   ],
   "turns": [
     {
       "id": "st1",
-      "aiTextEn": "Good evening! Welcome to Horizon Hotel. You look worried—did something go wrong with your reservation?",
-      "aiTranslationSq": "Mirëmbrëma! Mirë se vini në Hotel Horizon. Dukeni i/e shqetësuar — a shkoi diçka keq me rezervimin tuaj?",
-      "goalSq": "Shpjego qartë se konfirmove një dhomë të qetë, por pate një surprizë.",
-      "hintEn": "Yes, I realized my room was marked for one night instead of three.",
+      "aiTextEn": "Good evening! Welcome to Horizon Hotel. You look a bit worried—did something unforeseen go wrong with your reservation?",
+      "aiTranslationSq": "Mirëmbrëma! Mirë se vini në Hotel Horizon. Dukeni paksa i/e shqetësuar — a ndodhi diçka e paparashikuar me rezervimin tuaj?",
+      "goalSq": "Shpjego me Past Perfect se kishe konfirmuar tri net, por te sporteli rezervimi figuron vetëm për një natë.",
+      "hintEn": "Yes, when I checked in I realized my booking had been listed for one night, although I had confirmed three nights beforehand.",
       "acceptedKeywords": [
         "booking",
         "reservation",
-        "room",
+        "had",
         "confirmed",
         "realized",
         "nights",
-        "booked"
+        "one"
       ],
-      "sampleReplyEn": "Yes, when I checked in I realized my booking had been listed for one night even though I confirmed three."
+      "sampleReplyEn": "Yes, when I checked in I realized my booking had been listed for one night, even though I had previously confirmed three nights."
     },
     {
       "id": "st2",
-      "aiTextEn": "Oh, I'm truly sorry about that! Our system was updated yesterday. Do you still have the confirmation number?",
-      "aiTranslationSq": "Oh, më vjen vërtet keq për këtë! Sistemi ynë u përditësua dje. A e keni ende numrin e konfirmimit?",
-      "goalSq": "Përgjigju pozitivisht dhe pyet si mund të gjendet një zgjidhje.",
-      "hintEn": "Yes, here it is. Do you think we can figure it out tonight?",
+      "aiTextEn": "I'm truly sorry about that setback! Our reservation software was updated earlier today. Do you happen to have the confirmation email or invoice handy?",
+      "aiTranslationSq": "Më vjen vërtet keq për këtë pengesë! Programi ynë i rezervimeve u përditësua më herët sot. A e keni me vete emailin e konfirmimit ose faturën?",
+      "goalSq": "Trego se e ke ruajtur emailin e konfirmimit më parë dhe pyet qetësisht si mund ta zgjidhni sonte.",
+      "hintEn": "Yes, I had saved the confirmation email and invoice on my phone. Could we figure out a solution for the weekend?",
       "acceptedKeywords": [
-        "here",
         "yes",
         "confirmation",
-        "figure",
         "email",
-        "number",
-        "please"
+        "invoice",
+        "figure",
+        "solution",
+        "saved"
       ],
-      "sampleReplyEn": "Yes, here is the confirmation email from last week. Can we figure out a solution for the weekend?"
+      "sampleReplyEn": "Yes, here is the confirmation email and invoice I had saved last week. Could we figure out a fair solution for all three nights?"
     },
     {
       "id": "st3",
-      "aiTextEn": "Everything is clear on your email. Standard rooms are full tomorrow, but I can offer a free upgrade to a quiet suite as a compromise.",
-      "aiTranslationSq": "Gjithçka është e qartë në emailin tuaj. Dhomat standarde janë plot nesër, por mund t'ju ofroj kalim falas në një suitë të qetë si kompromis.",
-      "goalSq": "Falëndero për fleksibilitetin dhe konfirmo që kjo ka kuptim e mjafton.",
-      "hintEn": "That makes total sense! I really appreciate your help.",
+      "aiTextEn": "Everything on your confirmation is completely clear. Unfortunately, it turns out our standard rooms had already been overbooked for tomorrow night, so I'd like to offer you a quiet junior suite on the top floor instead.",
+      "aiTranslationSq": "Gjithçka në konfirmimin tuaj është krejtësisht e qartë. Fatkeqësisht, doli se dhomat tona standarde tashmë ishin mbirezervuar për natën e nesërme, ndaj dua t'ju ofroj në vend të saj një suitë të qetë në katin e fundit.",
+      "goalSq": "Reago pozitivisht ndaj ofertës, por pyet me mirësjellje nëse ka tarifë shtesë dhe nëse përfshihet mëngjesi.",
+      "hintEn": "That sounds very reasonable. Just to be sure, will there be any extra fee for the suite, and is breakfast included?",
       "acceptedKeywords": [
-        "sense",
-        "thank",
-        "grateful",
-        "compromise",
-        "great",
-        "perfect",
-        "helpful"
+        "suite",
+        "fee",
+        "extra",
+        "charge",
+        "breakfast",
+        "included",
+        "free"
       ],
-      "sampleReplyEn": "That makes total sense and sounds great. I'm really grateful for taking care of it so quickly!"
+      "sampleReplyEn": "That sounds very reasonable, thank you. Just to double-check, will there be any extra fee for the upgrade, and are breakfast coupons included?"
+    },
+    {
+      "id": "st4",
+      "aiTextEn": "There is zero extra charge—the upgrade and breakfast coupons for all three mornings are on us. By the way, had you already arranged your airport transfer for Monday morning, or would you like me to reserve our hotel shuttle?",
+      "aiTranslationSq": "Nuk ka asnjë tarifë shtesë — kalimi në suitë dhe kuponët e mëngjesit për të tria mëngjeset janë nga ne. Meqë ra fjala, a e kishit organizuar tashmë transferimin për në aeroport të hënën në mëngjes, apo doni t'ju rezervoj autobusin e hotelit?",
+      "goalSq": "Shpjego se nuk e kishe rezervuar ende transferimin e kthimit dhe prano me kënaqësi ofertën për shuttle.",
+      "hintEn": "Actually, I hadn't booked my return transfer yet, so reserving the early hotel shuttle would be a huge help.",
+      "acceptedKeywords": [
+        "transfer",
+        "shuttle",
+        "hadn't",
+        "not",
+        "booked",
+        "reserve",
+        "airport"
+      ],
+      "sampleReplyEn": "Actually, I hadn't arranged my return transfer yet, so booking the Monday morning hotel shuttle would be a huge help."
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "All set! Here are your suite keycards, your breakfast coupons, and a printed confirmation showing the Monday shuttle at 7:00 a.m. Is there anything else I can take care of tonight?",
+      "aiTranslationSq": "Gjithçka gati! Ja kartat e suitës suaj, kuponët e mëngjesit dhe një konfirmim i printuar me autobusin e së hënës në orën 7:00 të mëngjesit. A ka ndonjë gjë tjetër për të cilën mund të kujdesem sonte?",
+      "goalSq": "Shpreh lehtësimin, falëndero Danielin për mënyrën profesionale si e zgjidhi problemin dhe mbylle bisedën.",
+      "hintEn": "What a relief! That covers everything—thank you for sorting this mishap out so smoothly. Good night!",
+      "acceptedKeywords": [
+        "relief",
+        "thank",
+        "appreciate",
+        "everything",
+        "smoothly",
+        "night",
+        "grateful"
+      ],
+      "sampleReplyEn": "What a relief! That covers everything I needed—thank you so much for sorting this out so calmly. Have a good evening!"
     }
   ]
 }

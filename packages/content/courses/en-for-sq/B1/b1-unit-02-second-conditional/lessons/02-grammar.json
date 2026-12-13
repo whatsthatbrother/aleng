@@ -1,47 +1,63 @@
 {
   "id": "b1-u02-l02-grammar",
   "unitId": "b1-u02-second-conditional",
-  "order": 2,
+  "order": 3,
   "type": "grammar",
-  "titleSq": "Kushtorja e dytë (If + Past Simple, would)",
-  "estMinutes": 5,
-  "xp": 15,
+  "titleSq": "Kushtorja e dytë (If + Past Simple, would / could / might)",
+  "estMinutes": 6,
+  "xp": 20,
   "learn": [
     {
       "kind": "formula",
-      "titleSq": "Kushtorja e Dytë: Situata imagjinare tani",
-      "en": "If + Past Simple (had / spoke / were), ... Subject + would / could + V1",
-      "noteSq": "Kurrë mos vendos 'would' brenda pjesës me 'if' ('If I would have' = GABIM). Te 'to be' përdoret 'were' ('If I were you')."
+      "titleSq": "Kushtorja e Dytë: Skenarë imagjinarë ose të pagjasë tani",
+      "en": "If + Subject + Past Simple (V2 / were / didn't + V1), Subject + would / could / might + V1",
+      "noteSq": "Kurrë mos vendos 'would' brenda pjesës me 'if' ('If I would have' = GABIM). Edhe pse përdoret Past Simple pas 'if', kuptimi i referohet së tashmes ose së ardhmes imagjinare, jo së shkuarës!"
     },
     {
       "kind": "table",
-      "titleSq": "Struktura e Kushtores së Dytë",
+      "titleSq": "Format pohore, mohore, pyetëse dhe foljet modale",
       "headers": [
-        "Pjesa me IF (Imagjinarja)",
-        "Pjesa kryesore",
-        "Shembull"
+        "Lloji / Nuanca",
+        "Pjesa me IF (Kushti)",
+        "Pjesa kryesore (Pasoja)",
+        "Shembull B1"
       ],
       "rows": [
         [
-          "If + S + V2 (had, knew)",
-          "would + V1",
-          "If I had more time, I would learn Italian."
+          "Pohore (pasojë e qartë)",
+          "If + S + V2 (had, spoke, lived)",
+          "would ('d) + V1",
+          "If I spoke German, I'd apply for that role."
         ],
         [
+          "Këshillë me 'to be'",
           "If I / he / she + were",
           "would / wouldn't + V1",
-          "If I were you, I would accept the job."
+          "If I were you, I would read the lease carefully."
         ],
         [
-          "If + didn't + V1",
-          "could / might + V1",
-          "If we didn't have traffic, we could arrive earlier."
+          "Mohore + Aftësi",
+          "If + S + didn't + V1",
+          "could + V1 (do të mundja)",
+          "If rent weren't so high, we could save more."
+        ],
+        [
+          "Mundësi e pasigurt",
+          "If + S + V2",
+          "might + V1 (ndoshta do të)",
+          "If we raised the offer, she might relocate."
+        ],
+        [
+          "Pyetje hipotetike",
+          "What + would + S + V1",
+          "if + S + V2?",
+          "What would you do if you won a startup grant?"
         ]
       ]
     },
     {
       "kind": "examples",
-      "titleSq": "Kliko fjalët për shqiptimin",
+      "titleSq": "Kliko fjalët për ritmin dhe strukturën",
       "items": [
         {
           "en": "If I spoke German fluently, I would apply for that role.",
@@ -75,34 +91,114 @@
             "contract",
             "first"
           ]
+        },
+        {
+          "en": "If we didn't pay high utilities, we could save every month.",
+          "sq": "Sikur të mos paguanim fatura të larta, do të mund të kursenim çdo muaj.",
+          "tokens": [
+            "If",
+            "we",
+            "didn't",
+            "pay",
+            "high",
+            "utilities",
+            "we",
+            "could",
+            "save",
+            "every",
+            "month"
+          ]
+        },
+        {
+          "en": "If the startup offered equity, more engineers might join.",
+          "sq": "Sikur startup-i të ofronte aksione, ndoshta do të bashkoheshin më shumë inxhinierë.",
+          "tokens": [
+            "If",
+            "the",
+            "startup",
+            "offered",
+            "equity",
+            "more",
+            "engineers",
+            "might",
+            "join"
+          ]
+        },
+        {
+          "en": "Where would you settle if you could work from anywhere?",
+          "sq": "Ku do të vendoseshe sikur të mund të punoje nga kudo?",
+          "tokens": [
+            "Where",
+            "would",
+            "you",
+            "settle",
+            "if",
+            "you",
+            "could",
+            "work",
+            "from",
+            "anywhere"
+          ]
         }
       ]
     },
     {
       "kind": "contrast",
-      "titleSq": "2 gabime që duhen shmangur",
-      "wrong": "If I would have money, I would travel. / If I am you...",
-      "right": "If I had money, I would travel. / If I were you...",
-      "whySq": "Pas 'if' përdoret Past Simple ('had', 'were'), kurrë 'would' ose Present Simple."
+      "titleSq": "Dy kurthe kryesore për shqipfolësit",
+      "wrong": "If I would have savings, I would invest. / If I am you, I wouldn't sign.",
+      "right": "If I had savings, I would invest. / If I were you, I wouldn't sign.",
+      "whySq": "Shqipja përdor lidhoren ('Sikur të kisha'), gjë që i shtyn nxënësit të vendosin gabimisht 'would' pas 'if'. Në anglisht pas 'if' shkon gjithmonë Past Simple ('had', 'were', 'knew'), kurrë 'would' ose Present Simple."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila formë e foljes plotëson saktë pjesën me 'if': \"If our team ___ more funding, we would expand.\"",
+      "options": [
+        "would have",
+        "had",
+        "has",
+        "will have"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "Pas 'if' në Kushtoren e Dytë përdoret Past Simple ('had'), kurrë 'would have' ose 'has'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Kur dëshiron të shprehësh një mundësi më pak të sigurt ('ndoshta do të...'), cilin modal përdor në vend të 'would'?",
+      "options": [
+        "must",
+        "will",
+        "should",
+        "might"
+      ],
+      "correctIndex": 3,
+      "explanationSq": "'Might + V1' zëvendëson 'would + V1' kur pasoja është e mundshme por jo plotësisht e sigurt."
     }
   ],
   "grammarTopic": {
     "id": "gr-b1-second-conditional",
     "slug": "b1-second-conditional",
-    "titleSq": "Kushtorja e dytë: 'If + Past Simple, would + folje'",
-    "explanationSq": "Përdor Kushtoren e Dytë për situata imagjinare ose të pamundura tani dhe në të ardhmen: 'If + Past Simple, ... would + folje bazë' ('If I spoke Japanese, I would move to Tokyo'). Te folja 'to be', forma më e preferuar me çdo kryefjalë është 'were' ('If I were you, I would accept the offer').",
-    "albanianContrastSq": "Shqipja thotë 'Sikur të kisha kohë, do të vija', kurse në anglisht shumë nxënës gabojnë duke vënë 'would' pas 'if': 'If I would have time'. Kurrë mos vendos 'would' brenda pjesës me 'if'! Pas 'if' vihet Past Simple ('If I had time').",
+    "titleSq": "Kushtorja e dytë: 'If + Past Simple, would / could / might + folje'",
+    "explanationSq": "Përdor Kushtoren e Dytë për situata imagjinare, të pagjasa ose kundër realitetit aktual: 'If + Past Simple, ... would / could / might + folje bazë' ('If I lived near the station, I wouldn't commute by bus'). Te folja 'to be', forma standarde me çdo kryefjalë është 'were' ('If I were you, I would negotiate the deposit'). Përdor 'would' për pasojë të drejtpërdrejtë, 'could' për aftësi/mundësi, dhe 'might' për pasiguri.",
+    "albanianContrastSq": "Shqipja thotë 'Sikur të kisha kohë, do të vija', ndaj shumë shqipfolës gabojnë duke vënë 'would' pas 'if' ('If I would have time') ose duke përzier Past Simple me 'will' ('If I knew, I will tell you'). Rregulli i artë: 'would' nuk hyn kurrë brenda fjalisë së varur me 'if' — aty përdoret vetëm Past Simple!",
     "commonErrors": [
       {
-        "wrong": "If I would have more money, I would travel.",
-        "right": "If I had more money, I would travel.",
-        "noteSq": "Kurrë mos përdor 'would' pas 'if'; përdor 'had' (Past Simple).",
+        "wrong": "If I would have more savings, I would travel.",
+        "right": "If I had more savings, I would travel.",
+        "noteSq": "Kurrë mos përdor 'would' pas 'if'; përdor Past Simple ('had').",
         "errorTag": "ALB_WORD_ORDER"
       },
       {
-        "wrong": "If I am you, I wouldn't worry.",
-        "right": "If I were you, I wouldn't worry.",
-        "noteSq": "Për këshillat imagjinare thuhet 'If I were you' (jo 'If I am you').",
+        "wrong": "If I am you, I wouldn't worry about the lease.",
+        "right": "If I were you, I wouldn't worry about the lease.",
+        "noteSq": "Për këshilla hipotetike përdoret 'If I were you' (jo 'If I am you').",
+        "errorTag": "ALB_WORD_ORDER"
+      },
+      {
+        "wrong": "If she knew German, she will get the job.",
+        "right": "If she knew German, she would get the job.",
+        "noteSq": "Mos e përziej Kushtoren e Dytë ('knew') me 'will'; në pjesën kryesore duhet 'would / could / might'.",
         "errorTag": "ALB_WORD_ORDER"
       }
     ],
@@ -112,66 +208,61 @@
     {
       "id": "b1-u02-l2-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Zgjidh fjalinë 100% të saktë:",
+      "promptSq": "Zgjidh fjalinë 100% të saktë në Kushtoren e Dytë:",
       "options": [
-        "If she would know English, she got the job.",
-        "If she knows English, she would get the job.",
-        "If she knew English, she will get the job.",
-        "If she knew English, she would get the job."
+        "If she would speak fluent German, she got the role.",
+        "If she speaks German, she would apply today.",
+        "If she knew German, she will get the job.",
+        "If she spoke German, she would get the job."
       ],
       "correctIndex": 3,
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'If + Past Simple (knew), would + folje bazë (would get)'."
+      "explanationSq": "Struktura e saktë është 'If + Past Simple (spoke), Subject + would + V1 (would get)'."
     },
     {
       "id": "b1-u02-l2-ex2",
       "kind": "fill_blank",
-      "promptSq": "Plotëso këshillën standarde:",
-      "sentenceWithBlank": "If I ___ you, I would apply for that scholarship.",
+      "promptSq": "Plotëso këshillën standarde në anglisht me formën e duhur të 'to be':",
+      "sentenceWithBlank": "If I ___ you, I would read every clause of the lease before signing.",
       "accepted": [
         "were",
         "was"
       ],
-      "options": [
-        "were",
-        "am",
-        "would be",
-        "will be"
-      ],
       "errorTags": [],
-      "explanationSq": "'If I were you' është forma e artë për këshilla."
+      "explanationSq": "'If I were you' është forma standarde dhe më e preferuar për dhënien e këshillave në B1 (në gjuhën bisedore pranohet edhe 'was')."
     },
     {
       "id": "b1-u02-l2-ex3",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë: Sikur të kisha kohë, do të mësoja kitarë.",
+      "promptSq": "Ndërto fjalinë: \"Sikur të kisha më shumë kohë, do të mësoja spanjisht.\"",
       "tokens": [
         "If",
         "I",
         "had",
+        "more",
         "time",
         "I",
         "would",
         "learn",
-        "guitar",
-        "to",
-        "is",
-        "are"
+        "Spanish",
+        "have",
+        "will",
+        "learned"
       ],
       "acceptedEn": [
-        "If I had time, I would learn guitar."
+        "If I had more time, I would learn Spanish."
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'If I had' (Past Simple) + 'I would learn'."
+      "explanationSq": "Pas 'If I' përdoret 'had' (Past Simple), dhe pas 'would' folja bazë 'learn' (jo 'learned')."
     },
     {
       "id": "b1-u02-l2-ex4",
       "kind": "reorder_sentence",
-      "promptSq": "Vendos fjalët në rendin e saktë:",
+      "promptSq": "Vendos fjalët në rendin e saktë për të pyetur në Kushtoren e Dytë:",
       "tokens": [
         "What",
         "would",
@@ -179,50 +270,55 @@
         "do",
         "if",
         "you",
-        "won"
+        "won",
+        "a",
+        "startup",
+        "grant"
       ],
       "acceptedEn": [
-        "What would you do if you won?"
+        "What would you do if you won a startup grant?"
       ],
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "Pyetja: What + would + you + do + if + Past Simple."
+      "explanationSq": "Pyetja: 'What + would + you + do + if + you + Past Simple (won)?'"
     },
     {
       "id": "b1-u02-l2-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Në vendin tënd, unë do të prisja.",
+      "promptSq": "Përkthe në anglisht: Po të isha në vendin tënd, unë do të prisja një javë.",
       "acceptedEn": [
-        "If I were you, I would wait.",
-        "If I were you, I'd wait."
+        "If I were you, I would wait a week.",
+        "If I were you, I'd wait a week.",
+        "If I were you, I would wait one week.",
+        "If I were you, I'd wait one week."
       ],
-      "hintSq": "Përdor 'If I were you...'",
+      "hintSq": "Përdor 'If I were you, I would / I'd...'",
       "errorTags": [
         "ALB_WORD_ORDER"
       ],
-      "explanationSq": "'If I were you, I would wait.'"
+      "explanationSq": "'If I were you, I would wait a week.' — mund të përdoret edhe forma e shkurtuar 'I'd wait'."
     },
     {
       "id": "b1-u02-l02-grammar-ex06",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjali zbaton saktë rregullin gramatikor të këtij mësimi?",
+      "promptSq": "Cila fjali e shmang saktë gabimin e shpeshtë me 'would' brenda pjesës me 'if'?",
       "options": [
-        "If I were you, I wouldn't worry.",
-        "If I am you, I wouldn't worry.",
-        "If I will were you, I wouldn't worry.",
-        "If I will will were you, I wouldn't worry."
+        "If I had enough equity, I wouldn't sell yet.",
+        "If I would have equity, I wouldn't sell yet.",
+        "If I have enough equity, I wouldn't sell.",
+        "If I had enough equity, I won't sell right away."
       ],
       "correctIndex": 0,
-      "explanationSq": "Për këshillat imagjinare thuhet 'If I were you' (jo 'If I am you'). Forma e saktë: \"If I were you, I wouldn't worry.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Pas 'if' përdoret 'had' (kurrë 'would have' ose 'have'), ndërsa në pjesën kryesore duhet 'wouldn't' (jo 'won't')."
     },
     {
       "id": "b1-u02-l02-grammar-ex07",
       "kind": "word_bank",
-      "promptSq": "Përkthe duke zbatuar rregullin: \"Po të isha në vendin tënd, do ta kontrolloja dy herë kontratën më parë.\"",
+      "promptSq": "Ndërto këshillën: \"Po të isha në vendin tënd, do ta kontrolloja dy herë kontratën më parë.\"",
       "tokens": [
         "If",
         "I",
@@ -234,17 +330,91 @@
         "the",
         "contract",
         "first",
-        "to",
-        "is",
-        "are"
+        "am",
+        "will",
+        "checking"
       ],
       "acceptedEn": [
         "If I were you, I would double-check the contract first."
       ],
-      "explanationSq": "Fjalia e saktë është: \"If I were you, I would double-check the contract first.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Këshilla me 'If I were you' ndiqet nga 'I would + folje bazë' ('double-check')."
+    },
+    {
+      "id": "b1-u02-l02-grammar-ex08",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso mohoren në pjesën me 'if' (Past Simple mohore):",
+      "sentenceWithBlank": "If we ___ have such high utilities, we could save two hundred euros a month.",
+      "accepted": [
+        "didn't",
+        "did not"
+      ],
+      "errorTags": [
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Forma mohore e Past Simple në pjesën me 'if' formohet me 'didn't + V1' ('If we didn't have...')."
+    },
+    {
+      "id": "b1-u02-l02-grammar-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Shndërro situatën reale në Kushtoren e Dytë: \"Nuk jetoj pranë stacionit, ndaj udhëtoj me autobus.\" → \"Sikur të jetoja pranë stacionit, nuk do të udhëtoja me autobus.\"",
+      "acceptedEn": [
+        "If I lived near the station, I wouldn't commute by bus.",
+        "If I lived near the station, I would not commute by bus.",
+        "If I lived near the station, I wouldn't travel by bus.",
+        "If I lived near the station, I would not travel by bus.",
+        "If I lived close to the station, I wouldn't commute by bus."
+      ],
+      "hintSq": "Përdor 'If I lived...' dhe 'I wouldn't commute / travel by bus'.",
+      "errorTags": [],
+      "explanationSq": "Fakti aktual mohues kthehet në kusht pohues me Past Simple ('lived'), kurse pasoja bëhet mohore ('wouldn't commute by bus')."
+    },
+    {
+      "id": "b1-u02-l02-grammar-ex10",
+      "kind": "multiple_choice",
+      "promptSq": "Nuk je 100% i sigurt, por ekziston mundësia që ai ta pranojë ofertën po të rritet paga. Cila fjali e shpreh më saktë këtë nuancë?",
+      "options": [
+        "If we raised the salary, he would surely resign.",
+        "If we raised the salary, he might accept the offer.",
+        "If we raise the salary, he might have accepted it.",
+        "If we would raise the salary, he could accept the offer."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Might accept' shpreh pikërisht mundësinë e pasigurt ('ndoshta do ta pranonte') pas pjesës me 'if + Past Simple (raised)'."
+    },
+    {
+      "id": "b1-u02-l02-grammar-ex11",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen dhe zgjidh përkthimin e saktë në shqip:",
+      "audioTextEn": "Where would you settle if you could work remotely from anywhere in Europe?",
+      "options": [
+        "Kur u vendose në Europë për të nisur punën në distancë?",
+        "Sa kohë do të punoje në zyrë sikur të shpërnguleshe jashtë?",
+        "Pse nuk do të punoje në distancë sikur të kishe internet të shpejtë?",
+        "Ku do të vendoseshe sikur të mund të punoje në distancë nga kudo në Europë?"
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'Where would you settle' = Ku do të vendoseshe; 'if you could work remotely' = sikur të mund të punoje në distancë."
+    },
+    {
+      "id": "b1-u02-l02-grammar-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: Sikur ajo të fliste anglisht rrjedhshëm, do të mund të aplikonte për atë pozicion.",
+      "acceptedEn": [
+        "If she spoke English fluently, she could apply for that position.",
+        "If she spoke English fluently, she could apply for that role.",
+        "If she spoke fluent English, she could apply for that position.",
+        "If she spoke fluent English, she could apply for that role."
+      ],
+      "hintSq": "Përdor 'spoke' (Past Simple) dhe 'could apply for' për 'do të mund të aplikonte'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Apply for a position/role' përdor parafjalën 'for'; 'could + V1' shpreh aftësinë/mundësinë hipotetike."
     }
   ]
 }

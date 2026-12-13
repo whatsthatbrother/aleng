@@ -794,6 +794,22 @@ for (const levelDir of levelDirs) {
         recordUnique("grammar", lesson.grammarTopic.id, lessonPath);
       }
 
+      for (const blk of lesson.learn ?? []) {
+        if (blk.kind === "check") {
+          if (blk.correctIndex < 0 || blk.correctIndex >= blk.options.length) {
+            errors.push(
+              `Lesson "${lesson.id}" learn check block has out-of-bounds correctIndex ${blk.correctIndex} (${lessonPath})`
+            );
+          }
+          const normOpts = blk.options.map((o) => o.trim().toLowerCase());
+          if (new Set(normOpts).size !== normOpts.length) {
+            errors.push(
+              `Lesson "${lesson.id}" learn check block has duplicate options (${lessonPath})`
+            );
+          }
+        }
+      }
+
       // If lesson has refId, validate reference exists and >= 8 of 12 exercises reference it
       let refMatcher: ((ex: Exercise) => boolean) | null = null;
       let refMatchedCount = 0;

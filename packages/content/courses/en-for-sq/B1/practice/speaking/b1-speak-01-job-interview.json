@@ -1,80 +1,108 @@
 {
   "id": "b1-speak-01-job-interview",
   "cefr": "B1",
-  "titleSq": "Intervistë pune: Përvoja, pikat e forta dhe situata hipotetike",
-  "settingSq": "Je në intervistë online për një pozicion koordinimi me një menaxhere në Londër.",
+  "titleSq": "Intervistë pune: Përvoja e vazhdueshme, arritjet dhe menaxhimi i afateve",
+  "settingSq": "Je në një intervistë online për një pozicion koordinimi projektesh me Claire, menaxhere rekrutimi në Londër.",
   "aiPersonaName": "Claire",
   "aiPersonaRoleSq": "Menaxhere Rekrutimi",
   "xp": 30,
   "goalsSq": [
-    "Tregon prej sa kohësh punon ose studion me Present Perfect Continuous",
-    "Përshkruan si ia del nën presion me shprehje B1",
-    "Jep një përgjigje hipotetike me Second Conditional ('If I joined...')"
+    "Tregon prej sa kohësh punon ose studion me Present Perfect Continuous ('have been + -ing')",
+    "Përshkruan rezultate konkrete të kryera deri tani me Present Perfect Simple ('have + V3')",
+    "Shpjegon si i vendos përparësitë nën presion dhe si shmang lodhjen e tepërt ('burnout')",
+    "Mbylle intervistën profesionalisht me 'look forward to + -ing'"
   ],
   "targetPhrases": [
-    "I have been working / studying for...",
-    "We figured it out.",
-    "If I joined your team, I would...",
-    "From my perspective..."
+    "I have been working / coordinating for...",
+    "So far, I have completed / compiled...",
+    "If a deadline got tight, I would prioritize...",
+    "From my perspective, staying consistent...",
+    "I look forward to hearing from you."
   ],
   "turns": [
     {
       "id": "st1",
       "aiTextEn": "Thanks for joining today! Could you tell me what you have been working on or studying lately?",
-      "aiTranslationSq": "Faleminderit që u bashkove sot! A mund të më tregosh me çfarë ke punuar ose çfarë ke studiuar kohët e fundit?",
-      "goalSq": "Trego me 'have been + -ing' sa kohë po punon ose studion.",
-      "hintEn": "Lately, I have been working/studying ... for two years.",
+      "aiTranslationSq": "Faleminderit që u bashkove sot! A mund të më tregosh me çfarë po punon ose çfarë po studion kohët e fundit?",
+      "goalSq": "Trego me 'have been + -ing' dhe 'for/since' prej sa kohësh punon ose studion.",
+      "hintEn": "Lately, I have been working in ... for two years / since 2024.",
       "acceptedKeywords": [
         "been",
         "working",
         "studying",
+        "coordinating",
         "learning",
         "for",
         "since",
         "lately"
       ],
-      "sampleReplyEn": "Recently, I have been working in customer operations for two years and improving my English daily."
+      "sampleReplyEn": "Lately, I have been coordinating client projects in Tirana for two years and improving my business English every evening."
     },
     {
       "id": "st2",
-      "aiTextEn": "Great. Imagine you ran out of time before an important client call—what would you do?",
-      "aiTranslationSq": "Shkëlqyeshëm. Imagjino sikur të mbaronte koha para një telefonate të rëndësishme me klientin — çfarë do të bëje?",
-      "goalSq": "Përdor Second Conditional ('I would...') dhe folje frazore ose kompromis.",
-      "hintEn": "If that happened, I would inform the client early and prioritize...",
+      "aiTextEn": "That sounds like solid momentum. What concrete results have you achieved in your current role so far?",
+      "aiTranslationSq": "Tingëllon si vrull shumë i mirë. Çfarë rezultatesh konkrete ke arritur në rolin tënd aktual deri tani?",
+      "goalSq": "Përdor Present Perfect Simple ('I have completed / launched / compiled...') me një sasi të numërueshme.",
+      "hintEn": "So far, I have completed three major sprints and streamlined...",
+      "acceptedKeywords": [
+        "have",
+        "completed",
+        "compiled",
+        "launched",
+        "delivered",
+        "streamlined",
+        "projects",
+        "reports",
+        "three",
+        "two",
+        "five"
+      ],
+      "sampleReplyEn": "So far, I have delivered five international projects on time and compiled weekly efficiency reports for two European clients."
+    },
+    {
+      "id": "st3",
+      "aiTextEn": "Impressive. Imagine a sprint became really hectic and you ran out of time before a client call—how would you handle it?",
+      "aiTranslationSq": "Mbresëlënëse. Imagjino sikur një sprint të bëhej shumë i ngjeshur dhe të të mbaronte koha para telefonatës me klientin — si do ta menaxhoje?",
+      "goalSq": "Shpjego si i vendos përparësitë dhe propozon një kompromis me 'I would prioritize...'.",
+      "hintEn": "If that happened, I would inform the client early, prioritize the core tasks, and suggest a fair compromise.",
       "acceptedKeywords": [
         "would",
         "i'd",
         "if",
-        "figure",
-        "inform",
         "prioritize",
-        "call"
+        "inform",
+        "compromise",
+        "client",
+        "core",
+        "coordinate"
       ],
-      "sampleReplyEn": "If that happened, I would inform the client immediately and focus on the most urgent items first."
-    },
-    {
-      "id": "st3",
-      "aiTextEn": "Smart approach. Although remote work has clear advantages, what do you think is its biggest drawback?",
-      "aiTranslationSq": "Qasje e zgjuar. Edhe pse puna në distancë ka avantazhe të qarta, cili mendon se është disavantazhi i saj më i madh?",
-      "goalSq": "Shpreh një pikëpamje me 'From my perspective / Although / Despite' pa gabime.",
-      "hintEn": "From my perspective, the main drawback is..., although I'm used to staying connected.",
-      "acceptedKeywords": [
-        "perspective",
-        "drawback",
-        "although",
-        "despite",
-        "team",
-        "communication",
-        "used"
-      ],
-      "sampleReplyEn": "From my perspective, missing casual team chats is the main drawback, although daily video calls really help."
+      "sampleReplyEn": "If that happened, I would inform the client early, prioritize the core deliverables, and propose a sensible compromise for the remaining features."
     },
     {
       "id": "st4",
-      "aiTextEn": "Thank you! Before we finish, when would you be available to start if we offered you the role?",
-      "aiTranslationSq": "Faleminderit! Para se ta mbyllim, kur do të ishe i/e lirë të nisje nëse ta ofronim rolin?",
-      "goalSq": "Konfirmo gatishmërinë ose thuaj se pret me padurim me 'look forward to + -ing'.",
-      "hintEn": "I could start in two weeks, and I look forward to hearing from you!",
+      "aiTextEn": "Smart approach. Since our team works in a hybrid rotation, how do you stay concentrated and avoid burnout when telecommuting?",
+      "aiTranslationSq": "Qasje e zgjuar. Meqenëse ekipi ynë punon me rotacion hibrid, si qëndron i/e përqendruar dhe si e shmang rraskapitjen kur punon në distancë?",
+      "goalSq": "Shpreh pikëpamjen tënde me 'From my perspective...' dhe përmend rutinat ose kufijtë e qartë.",
+      "hintEn": "From my perspective, keeping a consistent routine and clear boundaries helps me concentrate and avoid burnout.",
+      "acceptedKeywords": [
+        "perspective",
+        "routine",
+        "consistent",
+        "boundary",
+        "boundaries",
+        "concentrate",
+        "burnout",
+        "breaks",
+        "schedule"
+      ],
+      "sampleReplyEn": "From my perspective, keeping a consistent daily routine and setting a clear boundary after work hours helps me stay concentrated and prevent burnout."
+    },
+    {
+      "id": "st5",
+      "aiTextEn": "Thank you for the clear answers! Before we wrap up, when would you be available to start if we offered you the role?",
+      "aiTranslationSq": "Faleminderit për përgjigjet e qarta! Para se ta mbyllim, kur do të ishe i/e lirë të nisje nëse ta ofronim pozicionin?",
+      "goalSq": "Konfirmo datën e nisjes dhe mbylle me 'I look forward to hearing from you.'",
+      "hintEn": "I could start in two weeks after handing over my tasks, and I look forward to hearing from you!",
       "acceptedKeywords": [
         "start",
         "weeks",
@@ -84,7 +112,7 @@
         "available",
         "thank"
       ],
-      "sampleReplyEn": "I could start in two weeks after handing over my tasks, and I look forward to hearing from you!"
+      "sampleReplyEn": "I could start in two weeks once I hand over my current tasks, and I really look forward to hearing from you!"
     }
   ]
 }

@@ -1,0 +1,244 @@
+{
+  "id": "b1-u04-reported-speech-l03e-writing",
+  "unitId": "b1-u04-reported-speech",
+  "order": 9,
+  "type": "writing",
+  "titleSq": "Shkrim: Email përmbledhës pas takimit me klientin",
+  "estMinutes": 7,
+  "xp": 25,
+  "refId": "b1-write-07-meeting-summary-email",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Struktura e emailit përmbledhës (min. 120 fjalë)",
+      "en": "Subject  →  Opening recap (minutes)  →  Decisions & warnings (told us that / warned us not to)  →  Questions & next steps (asked whether / proposed)",
+      "noteSq": "Fjalët kyçe të detyrueshme: 'told', 'asked whether', 'warned', 'minutes', 'proposed'. Ndaje emailin në paragrafë të qartë dhe përdor zhvendosjen e kohëve (had approved, would confirm, could deliver)."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Pjesë nga emaili model i Dritanit për ekipin",
+      "items": [
+        {
+          "en": "I am writing to share a quick recap of today's call with the client so everyone has the minutes before tomorrow's sprint planning.",
+          "sq": "Po shkruaj për të ndarë një përmbledhje të shkurtër të telefonatës së sotme me klientin, që të gjithë të kenë procesverbalin para planifikimit të nesërm të sprintit."
+        },
+        {
+          "en": "First, their operations director told us that the leadership board had approved the revised budget. However, she also warned us not to delay the security audit.",
+          "sq": "Së pari, drejtoresha e tyre e operacioneve na tha se bordi drejtues kishte miratuar buxhetin e rishikuar. Megjithatë, ajo gjithashtu na paralajmëroi të mos e vonojmë auditimin e sigurisë."
+        },
+        {
+          "en": "Next, the technical lead asked whether our engineers could deliver the updated mobile dashboard before the end of the month. I assured him that we would confirm the exact timeline.",
+          "sq": "Më pas, drejtuesi teknik pyeti nëse inxhinierët tanë mund ta dorëzonin panelin e përditësuar mobil para fundit të muajit. Unë e sigurova se do të konfirmonim afatin e saktë."
+        },
+        {
+          "en": "Finally, they proposed scheduling a brief check-in every Wednesday morning and asked us to keep the pricing figures strictly confidential.",
+          "sq": "Së fundmi, ata propozuan të caktonim një takim të shkurtër kontrollues çdo të mërkurë në mëngjes dhe na kërkuan t'i mbanim shifrat e çmimeve rreptësisht konfidenciale."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Për detyrën «Email përmbledhës pas takimit me klientin», cila fjali hyrëse ka tonin më profesional dhe të saktë?",
+      "options": [
+        "Hey everyone, listen to the crazy rumors I heard on the phone this morning!",
+        "I am writing to share a quick recap of today's call so everyone has the minutes.",
+        "Dear Sir or Madam, I am demanding an urgent refund for today's sprint planning.",
+        "Goodbye team, thanks for reading the revised budget from last Friday afternoon."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Hyrja profesionale e emailit model është: \"I am writing to share a quick recap of today's call with the client so everyone has the minutes...\"."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex02",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe të detyrueshme në emailin përmbledhës ('told' me personin 'us'):",
+      "sentenceWithBlank": "First, their operations director ___ us that the leadership board had approved the revised budget.",
+      "accepted": [
+        "told"
+      ],
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "Pasi vjen personi 'us', folja e saktë është 'told' ('told us that...')."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo fjalinë nga emaili model i Dritanit dhe zgjidh çfarë u kërkoi drejtoresha e operacioneve:",
+      "audioTextEn": "However, she also warned us not to delay the security audit, because their legal team requires a full report by Friday afternoon.",
+      "options": [
+        "Të mos e vononin auditimin e sigurisë, pasi ekipi ligjor kërkon raport të plotë deri të premten.",
+        "Ta anulonin auditimin e sigurisë sepse ekipi ligjor kishte miratuar tashmë buxhetin.",
+        "Ta shtynin auditimin e sigurisë për muajin tjetër derisa të përfundonte paneli mobil.",
+        "T'ia dërgonin procesverbalin e takimit vetëm ekipit ligjor para së mërkurës."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Warned us not to delay the security audit' = na paralajmëroi të mos e vononim auditimin e sigurisë."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex04",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso dy fjalët kyçe të detyrueshme ('asked whether') në pyetjen e drejtuesit teknik nga emaili model:",
+      "sentenceWithBlank": "Next, the technical lead ___ ___ our engineers could deliver the updated mobile dashboard before the end of the month.",
+      "accepted": [
+        "asked whether",
+        "asked if"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në emailin model: \"the technical lead asked whether our engineers could deliver the updated mobile dashboard...\"."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex05",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali mbyllëse në «Email përmbledhës pas takimit me klientin» është e saktë gramatikisht dhe shmang mikun e rremë 'confident'?",
+      "options": [
+        "They proposed to schedule a check-in and asked us keeping the pricing confident.",
+        "They proposed schedule a brief check-in and told us not share pricing figures.",
+        "They demanded us to keep the check-in confident every Wednesday morning.",
+        "They proposed scheduling a check-in and asked us to keep pricing confidential."
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Propose + -ing' ('proposed scheduling'), 'ask someone to' ('asked us to keep') dhe 'confidential' (jo 'confident'!)."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe nga emaili model që do të thotë 'fletë udhëzuese e shkurtër':",
+      "sentenceWithBlank": "He also mentioned that their support staff needed a short ___ explaining the new features.",
+      "accepted": [
+        "handout"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në emailin model: \"He also mentioned that their support staff needed a short handout explaining the new features.\""
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë nga emaili model: \"Unë e sigurova atë se do të konfirmonim afatin e saktë.\"",
+      "tokens": [
+        "exact",
+        "would",
+        "him",
+        "confirm",
+        "that",
+        "I",
+        "we",
+        "the",
+        "assured",
+        "timeline",
+        "will",
+        "to",
+        "said"
+      ],
+      "acceptedEn": [
+        "I assured him that we would confirm the exact timeline.",
+        "I assured him that we would confirm the exact timeline"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Assure someone that...' merr personin pa 'to', dhe 'will' kthehet në 'would'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex08",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj për emailin përmbledhës fjalët e drejtoreshës: Director: 'The leadership board has approved the revised budget.'",
+      "acceptedEn": [
+        "She told us that the leadership board had approved the revised budget.",
+        "The director told us that the leadership board had approved the revised budget.",
+        "She said that the leadership board had approved the revised budget.",
+        "The director said that the leadership board had approved the revised budget.",
+        "She told us the leadership board had approved the revised budget."
+      ],
+      "hintSq": "'has approved' → 'had approved' (Present Perfect → Past Perfect).",
+      "errorTags": [
+        "ALB_SAY_TELL"
+      ],
+      "explanationSq": "Në emailin model: \"their operations director told us that the leadership board had approved the revised budget.\""
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj për emailin përmbledhës paralajmërimin: Director: 'Don't delay the security audit!'",
+      "acceptedEn": [
+        "She warned us not to delay the security audit.",
+        "The director warned us not to delay the security audit.",
+        "She told us not to delay the security audit.",
+        "She warned us not to delay the security audit"
+      ],
+      "hintSq": "Përdor 'She warned us not to...'.",
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Fjala kyçe 'warned' me mohimin 'not to': 'She warned us not to delay the security audit.'"
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex10",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë mbyllëse nga emaili model: \"Ata propozuan të caktonim një takim të shkurtër kontrollues çdo të mërkurë në mëngjes.\"",
+      "tokens": [
+        "check-in",
+        "proposed",
+        "brief",
+        "morning",
+        "a",
+        "every",
+        "They",
+        "scheduling",
+        "Wednesday",
+        "to",
+        "schedule",
+        "on"
+      ],
+      "acceptedEn": [
+        "They proposed scheduling a brief check-in every Wednesday morning.",
+        "They proposed scheduling a brief check-in every Wednesday morning"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "'Propose + -ing' ('proposed scheduling') dhe para 'every Wednesday morning' nuk vihet parafjalë 'on'."
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj kërkesën për emailin përmbledhës: Client: 'Please keep the pricing figures strictly confidential.'",
+      "acceptedEn": [
+        "They asked us to keep the pricing figures strictly confidential.",
+        "The client asked us to keep the pricing figures strictly confidential.",
+        "They told us to keep the pricing figures strictly confidential.",
+        "They asked us to keep the pricing figures strictly confidential"
+      ],
+      "hintSq": "Përdor 'They asked us to keep... strictly confidential'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Në emailin model: \"asked us to keep the pricing figures strictly confidential.\""
+    },
+    {
+      "id": "b1-u04-reported-speech-l03e-writing-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe fjalinë mbyllëse nga emaili i Dritanit: \"Ju lutem më njoftoni deri në orën 4 pasdite nëse vëreni ndonjë rrezik.\"",
+      "acceptedEn": [
+        "Please notify me by 4 p.m. if you spot any risks.",
+        "Please notify me by 4 pm if you spot any risks.",
+        "Please notify me by four if you notice any risks.",
+        "Please notify me by 4 p.m. if you notice any risks.",
+        "Please notify me by 4 p.m. if you spot any risks"
+      ],
+      "hintSq": "Përdor 'Please notify me by 4 p.m. if you spot any risks.'.",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Mbyllja e qartë dhe veprimi konkret: \"Please notify me by 4 p.m. if you spot any risks.\""
+    }
+  ]
+}

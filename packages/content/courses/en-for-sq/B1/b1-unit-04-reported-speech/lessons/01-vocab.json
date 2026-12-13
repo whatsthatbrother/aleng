@@ -3,9 +3,174 @@
   "unitId": "b1-u04-reported-speech",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Komunikimi, lajmet dhe kujtesa",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Foljet raportuese: pohimi, paralajmërimi dhe bindja",
+  "estMinutes": 7,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Tri familjet kryesore të foljeve raportuese (Reporting Verbs)",
+      "en": "verb + that (claim, insist, state)  •  verb + person + (not) to (warn, advise, urge, convince)  •  verb + -ing (deny, propose)",
+      "noteSq": "Në nivelin B1 nuk mjafton vetëm 'said' dhe 'told'. Folja raportuese tregon qëllimin e folësit: a po paralajmëron, a po këmbëngul, a po mohon, apo po bind dikë."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Strukturat kryesore të foljeve raportuese B1",
+      "headers": [
+        "Folja",
+        "Struktura e saktë",
+        "Shembull në kontekst"
+      ],
+      "rows": [
+        [
+          "warn / advise / urge",
+          "verb + person + (not) to + V",
+          "She warned us not to sign the draft yet."
+        ],
+        [
+          "assure / notify / convince",
+          "verb + person + that ...",
+          "The clinic notified me that my results were ready."
+        ],
+        [
+          "claim / insist / clarify",
+          "verb + (that) + clause",
+          "He insisted that he had checked every figure."
+        ],
+        [
+          "deny / propose",
+          "verb + V-ing / that ...",
+          "The spokesperson denied leaking the internal memo."
+        ],
+        [
+          "object",
+          "object to + noun / V-ing",
+          "Several staff members objected to working late."
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Foljet raportuese në situata reale",
+      "items": [
+        {
+          "en": "The engineer assured us that the bridge was completely safe.",
+          "sq": "Inxhinieri na siguroi se ura ishte plotësisht e sigurt.",
+          "tokens": [
+            "The",
+            "engineer",
+            "assured",
+            "us",
+            "that",
+            "the",
+            "bridge",
+            "was",
+            "completely",
+            "safe"
+          ]
+        },
+        {
+          "en": "Our lawyer advised him not to sign before reading the fine print.",
+          "sq": "Avokati ynë e këshilloi të mos firmoste para se të lexonte detajet e imëta.",
+          "tokens": [
+            "Our",
+            "lawyer",
+            "advised",
+            "him",
+            "not",
+            "to",
+            "sign",
+            "before",
+            "reading",
+            "the",
+            "fine",
+            "print"
+          ]
+        },
+        {
+          "en": "She denied sharing the client's phone number with anyone.",
+          "sq": "Ajo mohoi se e kishte ndarë numrin e telefonit të klientit me dikë.",
+          "tokens": [
+            "She",
+            "denied",
+            "sharing",
+            "the",
+            "client's",
+            "phone",
+            "number",
+            "with",
+            "anyone"
+          ]
+        },
+        {
+          "en": "The manager recapped the key decisions and urged everyone to stay focused.",
+          "sq": "Menaxheri përmblodhi vendimet kryesore dhe i nxiti të gjithë të mbeteshin të përqendruar.",
+          "tokens": [
+            "The",
+            "manager",
+            "recapped",
+            "the",
+            "key",
+            "decisions",
+            "and",
+            "urged",
+            "everyone",
+            "to",
+            "stay",
+            "focused"
+          ]
+        },
+        {
+          "en": "Residents demanded an immediate explanation after the power outage.",
+          "sq": "Banorët kërkuan me ngulm një shpjegim të menjëhershëm pas ndërprerjes së energjisë.",
+          "tokens": [
+            "Residents",
+            "demanded",
+            "an",
+            "immediate",
+            "explanation",
+            "after",
+            "the",
+            "power",
+            "outage"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes miku i rremë 'demand' dhe parafjala 'to'",
+      "wrong": "He demanded me where the station was. / She warned to us not to go.",
+      "right": "He asked me where the station was. / She warned us not to go.",
+      "whySq": "'Demand' NUK do të thotë 'pyes' (si në gjuhët romane) — do të thotë 'kërkoj me ngulm / me autoritet'! Për 'pyes' përdor 'ask' ose 'inquire'. Gjithashtu 'warn', 'notify', 'assure' dhe 'convince' marrin personin direkt, pa 'to'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cila folje plotëson saktë kuptimin 'kërkuan me ngulm një rimbursim të plotë'?",
+      "options": [
+        "inquired",
+        "demanded",
+        "murmured",
+        "remarked"
+      ],
+      "correctIndex": 1,
+      "explanationSq": "'Demanded' shpreh një kërkesë të fortë e këmbëngulëse; 'inquired' do të thotë 'pyeti zyrtarisht'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Zgjidh strukturën e saktë me foljen 'deny':",
+      "options": [
+        "He denied to take the confidential file.",
+        "He denied me that he took the file.",
+        "He denied taking the confidential file.",
+        "He denied for taking the confidential file."
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Folja 'deny' ndiqet nga '-ing' ('denied taking') ose 'that + fjali' ('denied that he had taken'), kurrë nga 'to + folje'."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-mention",
@@ -16,9 +181,9 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "përmend",
-          "exampleEn": "Did he mention when the training starts?",
-          "exampleSq": "A e përmendi ai kur fillon trajnimi?",
+          "meaningSq": "përmend (shkurtimisht në bisedë)",
+          "exampleEn": "Did she mention when the clinic reopens after lunch?",
+          "exampleSq": "A përmendi ajo kur rihapet klinika pas drekës?",
           "collocations": [
             "mention that",
             "worth mentioning"
@@ -35,12 +200,12 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "pretendoj / pohoj",
-          "exampleEn": "The company claimed that the update fixed every bug.",
-          "exampleSq": "Kompania pohoi se përditësimi i rregulloi të gjitha gabimet.",
+          "meaningSq": "pretendoj / pohoj (pa u provuar ende)",
+          "exampleEn": "The vendor claimed that the software update solved every crash.",
+          "exampleSq": "Furnizuesi pretendoi se përditësimi i softuerit zgjidhi çdo bllokim.",
           "collocations": [
             "claim that",
-            "make a claim"
+            "falsely claim"
           ]
         }
       ]
@@ -55,30 +220,30 @@
       "senses": [
         {
           "meaningSq": "paralajmëroj",
-          "exampleEn": "The driver warned us about the icy road.",
-          "exampleSq": "Shoferi na paralajmëroi për rrugën me akull.",
+          "exampleEn": "The pharmacist warned us not to take the pills on an empty stomach.",
+          "exampleSq": "Farmacisti na paralajmëroi të mos i merrnim pilulat me stomak bosh.",
           "collocations": [
-            "warn someone about",
-            "warn not to"
+            "warn someone not to",
+            "warn about a risk"
           ]
         }
       ]
     },
     {
       "id": "v-b1-confirm",
-      "lemma": "confirm",
+      "lemma": "affirm",
       "pos": "verb",
-      "ipaUs": "/kənˈfɜːrm/",
-      "ipaUk": "/kənˈfɜːm/",
+      "ipaUs": "/əˈfɜːrm/",
+      "ipaUk": "/əˈfɜːm/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "konfirmoj / vërtetoj",
-          "exampleEn": "The hotel confirmed our booking by email.",
-          "exampleSq": "Hoteli e konfirmoi rezervimin tonë me email.",
+          "meaningSq": "pohoj zyrtarisht / vërtetoj me vendosmëri",
+          "exampleEn": "The director affirmed that all employee contracts would remain unchanged.",
+          "exampleSq": "Drejtori pohoi zyrtarisht se të gjitha kontratat e punonjësve do të mbeteshin të pandryshuara.",
           "collocations": [
-            "confirm a booking",
-            "please confirm"
+            "affirm a commitment",
+            "publicly affirm"
           ]
         }
       ]
@@ -92,50 +257,411 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "thashethem / fjalë që qarkullon",
-          "exampleEn": "Don't believe every rumor you hear online.",
-          "exampleSq": "Mos beso çdo thashethem që dëgjon online.",
+          "meaningSq": "thashethem / fjalë e paverifikuar që qarkullon",
+          "exampleEn": "A false rumor about office closures spread through the chat group.",
+          "exampleSq": "Një thashethem i rremë për mbylljen e zyrave u përhap në grupin e bisedës.",
           "collocations": [
             "spread a rumor",
-            "hear a rumor"
+            "deny a rumor"
           ]
         }
       ]
     },
     {
       "id": "v-b1-remind",
-      "lemma": "remind",
+      "lemma": "notify",
       "pos": "verb",
-      "ipaUs": "/rɪˈmaɪnd/",
-      "ipaUk": "/rɪˈmaɪnd/",
+      "ipaUs": "/ˈnoʊtɪfaɪ/",
+      "ipaUk": "/ˈnəʊtɪfaɪ/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "kujtoj (dikujt diçka)",
-          "exampleEn": "Could you remind me to send the invoice?",
-          "exampleSq": "A mund të më kujtosh ta dërgoj faturën?",
+          "meaningSq": "njoftoj zyrtarisht / lajmëroj",
+          "exampleEn": "Please notify the front desk if your flight arrives after midnight.",
+          "exampleSq": "Ju lutem njoftoni recepsionin nëse fluturimi juaj mbërrin pas mesnate.",
           "collocations": [
-            "remind someone to",
-            "remind me of"
+            "notify someone by email",
+            "notify in advance"
           ]
         }
       ]
     },
     {
       "id": "v-b1-persuade",
-      "lemma": "persuade",
+      "lemma": "convince",
       "pos": "verb",
-      "ipaUs": "/pərˈsweɪd/",
-      "ipaUk": "/pəˈsweɪd/",
+      "ipaUs": "/kənˈvɪns/",
+      "ipaUk": "/kənˈvɪns/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "bind (dikë)",
-          "exampleEn": "She persuaded her team to try a simpler design.",
-          "exampleSq": "Ajo e bindi ekipin e saj të provonte një dizajn më të thjeshtë.",
+          "meaningSq": "bind (dikë me argumente)",
+          "exampleEn": "Her clear data convinced the board to approve the extra budget.",
+          "exampleSq": "Të dhënat e saj të qarta e bindën bordin të miratonte buxhetin shtesë.",
           "collocations": [
-            "persuade someone to",
-            "hard to persuade"
+            "convince someone to",
+            "convince someone that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-08",
+      "lemma": "insist",
+      "pos": "verb",
+      "ipaUs": "/ɪnˈsɪst/",
+      "ipaUk": "/ɪnˈsɪst/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "këmbëngul",
+          "exampleEn": "The doctor insisted that he take a full week of rest.",
+          "exampleSq": "Mjeku këmbënguli që ai të merrte një javë të plotë pushim.",
+          "collocations": [
+            "insist that",
+            "insist on checking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-09",
+      "lemma": "deny",
+      "pos": "verb",
+      "ipaUs": "/dɪˈnaɪ/",
+      "ipaUk": "/dɪˈnaɪ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mohoj",
+          "exampleEn": "The company denied leaking customer addresses to third parties.",
+          "exampleSq": "Kompania mohoi se kishte rrjedhur adresat e klientëve te palë të treta.",
+          "collocations": [
+            "deny an allegation",
+            "strongly deny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-10",
+      "lemma": "assure",
+      "pos": "verb",
+      "ipaUs": "/əˈʃʊr/",
+      "ipaUk": "/əˈʃʊə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "siguroj (dikë për t'i hequr merakun)",
+          "exampleEn": "Dr. Patel assured me that the mild side effects would pass soon.",
+          "exampleSq": "Dr. Patel më siguroi se efektet anësore të lehta do të kalonin shpejt.",
+          "collocations": [
+            "assure someone that",
+            "rest assured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-11",
+      "lemma": "clarify",
+      "pos": "verb",
+      "ipaUs": "/ˈklærəfaɪ/",
+      "ipaUk": "/ˈklærəfaɪ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "sqaroj / qartësoj",
+          "exampleEn": "Could you clarify whether the deadline applies to both offices?",
+          "exampleSq": "A mund të sqaroni nëse afati i fundit vlen për të dyja zyrat?",
+          "collocations": [
+            "clarify a point",
+            "clarify whether"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-12",
+      "lemma": "recap",
+      "pos": "verb",
+      "ipaUs": "/ˈriːkæp/",
+      "ipaUk": "/ˈriːkæp/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "përmbledh shkurtimisht pikat kryesore",
+          "exampleEn": "Let's recap the main decisions before we end the video call.",
+          "exampleSq": "Le të përmbledhim shkurtimisht vendimet kryesore para se ta mbyllim thirrjen me video.",
+          "collocations": [
+            "recap the main points",
+            "briefly recap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-13",
+      "lemma": "quote",
+      "pos": "verb",
+      "ipaUs": "/kwoʊt/",
+      "ipaUk": "/kwəʊt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "citoj fjalë për fjalë",
+          "exampleEn": "The journalist asked for permission before quoting the witness directly.",
+          "exampleSq": "Gazetarja kërkoi leje para se ta citonte dëshmitarin drejtpërdrejt.",
+          "collocations": [
+            "quote someone directly",
+            "quote from a report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-14",
+      "lemma": "cite",
+      "pos": "verb",
+      "ipaUs": "/saɪt/",
+      "ipaUk": "/saɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "përmend si burim / referohem zyrtarisht",
+          "exampleEn": "Her article cited two independent safety studies from last year.",
+          "exampleSq": "Artikulli i saj përmendi si burim dy studime të pavarura sigurie nga viti i kaluar.",
+          "collocations": [
+            "cite a source",
+            "cite official data"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-15",
+      "lemma": "state",
+      "pos": "verb",
+      "ipaUs": "/steɪt/",
+      "ipaUk": "/steɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "deklaroj / parashtroj qartë (me shkrim ose gojë)",
+          "exampleEn": "The contract clearly states that invoices are paid within thirty days.",
+          "exampleSq": "Kontrata deklaron qartë se faturat paguhen brenda tridhjetë ditësh.",
+          "collocations": [
+            "clearly state",
+            "state the reason"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-16",
+      "lemma": "declare",
+      "pos": "verb",
+      "ipaUs": "/dɪˈklɛr/",
+      "ipaUk": "/dɪˈkleə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "shpall zyrtarisht / deklaroj hapur",
+          "exampleEn": "The mayor declared that the renovated square would open on Saturday.",
+          "exampleSq": "Kryetari i bashkisë shpalli zyrtarisht se sheshi i rinovuar do të hapej të shtunën.",
+          "collocations": [
+            "officially declare",
+            "declare openly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-17",
+      "lemma": "remark",
+      "pos": "verb",
+      "ipaUs": "/rɪˈmɑːrk/",
+      "ipaUk": "/rɪˈmɑːk/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "vërej me zë / komentoj kalimthi",
+          "exampleEn": "Several visitors remarked that the new train schedule was much faster.",
+          "exampleSq": "Disa vizitorë komentuan se orari i ri i trenave ishte shumë më i shpejtë.",
+          "collocations": [
+            "remark that",
+            "casually remark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-18",
+      "lemma": "murmur",
+      "pos": "verb",
+      "ipaUs": "/ˈmɜːrmər/",
+      "ipaUk": "/ˈmɜːmə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "pëshpërit / flas me zë shumë të ulët e të qetë",
+          "exampleEn": "He murmured a brief apology and quietly took a seat in the back.",
+          "exampleSq": "Ai pëshpëriti një ndjesë të shkurtër dhe u ul qetësisht në fund.",
+          "collocations": [
+            "murmur an apology",
+            "murmur softly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-19",
+      "lemma": "mutter",
+      "pos": "verb",
+      "ipaUs": "/ˈmʌtər/",
+      "ipaUk": "/ˈmʌtə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "mërmërit nëpër dhëmbë (nga pakënaqësia)",
+          "exampleEn": "Commuters muttered about the third signal delay this week.",
+          "exampleSq": "Udhëtarët mërmëritën nëpër dhëmbë për vonesën e tretë të sinjalistikës këtë javë.",
+          "collocations": [
+            "mutter under one's breath",
+            "mutter angrily"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-20",
+      "lemma": "exclaim",
+      "pos": "verb",
+      "ipaUs": "/ɪkˈskleɪm/",
+      "ipaUk": "/ɪkˈskleɪm/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "thërras me habi / shpërthej me emocion",
+          "exampleEn": "She exclaimed in surprise when she saw her article on the front page.",
+          "exampleSq": "Ajo thirri me habi kur pa artikullin e saj në faqen e parë.",
+          "collocations": [
+            "exclaim in surprise",
+            "exclaim loudly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-21",
+      "lemma": "inquire",
+      "pos": "verb",
+      "ipaUs": "/ɪnˈkwaɪər/",
+      "ipaUk": "/ɪnˈkwaɪə/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "pyes zyrtarisht / interesohem (për informacion)",
+          "exampleEn": "I called the embassy to inquire about the document processing time.",
+          "exampleSq": "Telefonova ambasadën për të pyetur zyrtarisht për kohën e përpunimit të dokumenteve.",
+          "collocations": [
+            "inquire about",
+            "inquire whether"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-22",
+      "lemma": "demand",
+      "pos": "verb",
+      "ipaUs": "/dɪˈmænd/",
+      "ipaUk": "/dɪˈmɑːnd/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kërkoj me ngulm / me këmbëngulje (jo 'pyes'!)",
+          "exampleEn": "Passengers demanded a refund after the ferry was canceled overnight.",
+          "exampleSq": "Pasagjerët kërkuan me ngulm rimbursim pasi trageti u anulua gjatë natës.",
+          "collocations": [
+            "demand an explanation",
+            "demand a refund"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-23",
+      "lemma": "urge",
+      "pos": "verb",
+      "ipaUs": "/ɜːrdʒ/",
+      "ipaUk": "/ɜːdʒ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "nxis me forcë / i bëj thirrje urgjente",
+          "exampleEn": "Doctors urged residents to drink more water during the heatwave.",
+          "exampleSq": "Mjekët i nxitën banorët të pinin më shumë ujë gjatë valës së të nxehtit.",
+          "collocations": [
+            "urge someone to",
+            "strongly urge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-24",
+      "lemma": "advise",
+      "pos": "verb",
+      "ipaUs": "/ədˈvaɪz/",
+      "ipaUk": "/ədˈvaɪz/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "këshilloj (profesionalisht ose me maturi)",
+          "exampleEn": "Our accountant advised us to save every travel receipt for the audit.",
+          "exampleSq": "Kontabilisti ynë na këshilloi të ruanim çdo faturë udhëtimi për auditimin.",
+          "collocations": [
+            "advise someone to",
+            "strongly advise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-25",
+      "lemma": "propose",
+      "pos": "verb",
+      "ipaUs": "/prəˈpoʊz/",
+      "ipaUk": "/prəˈpəʊz/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "propozoj (një plan ose zgjidhje)",
+          "exampleEn": "The client proposed moving the weekly briefing to Wednesday morning.",
+          "exampleSq": "Klienti propozoi ta zhvendosnim takimin javor të mërkurën në mëngjes.",
+          "collocations": [
+            "propose a solution",
+            "propose moving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u04-26",
+      "lemma": "object",
+      "pos": "verb",
+      "ipaUs": "/əbˈdʒɛkt/",
+      "ipaUk": "/əbˈdʒɛkt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "kundërshtoj / shpreh mospajtim",
+          "exampleEn": "Two engineers objected to launching the app without a final security test.",
+          "exampleSq": "Dy inxhinierë kundërshtuan lançimin e aplikacionit pa një test përfundimtar sigurie.",
+          "collocations": [
+            "object to + -ing",
+            "strongly object"
           ]
         }
       ]
@@ -145,131 +671,192 @@
     {
       "id": "b1-u04-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Cila fjalë do të thotë 'i kujtoj dikujt të bëjë diçka'?",
+      "promptSq": "Një udhëtar do t'i kërkojë me ngulm linjës ajrore rimbursimin e biletës. Cila fjali e përdor saktë foljen 'demand'?",
       "options": [
-        "remember me",
-        "rumor me",
-        "remind me",
-        "këndeveshtrim / perspektivë"
+        "He demanded a full refund after the flight was canceled.",
+        "He demanded the clerk where the nearest train platform was.",
+        "He demanded to know gently if the café served iced espresso.",
+        "He demanded his friend what time the movie started."
       ],
-      "correctIndex": 2,
-      "errorTags": [],
-      "explanationSq": "'Remember' = mbaj mend vetë; 'Remind someone' = i kujtoj dikujt tjetër!"
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Demand' do të thotë 'kërkoj me ngulm / me autoritet', jo 'pyes thjesht' (mik i rremë!). Për pyetje të zakonshme përdor 'ask' ose 'inquire'."
     },
     {
       "id": "b1-u04-l1-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh fjalët me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "mention",
-          "sq": "përmend"
-        },
-        {
-          "id": "p2",
-          "en": "warn",
-          "sq": "paralajmëroj"
-        },
-        {
-          "id": "p3",
-          "en": "confirm",
-          "sq": "konfirmoj"
-        },
-        {
-          "id": "p4",
-          "en": "persuade",
-          "sq": "bind"
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen raportuese që do të thotë 'mohoi' (përdor kohën Past Simple):",
+      "sentenceWithBlank": "The company spokesperson ___ leaking the private figures to the press.",
+      "accepted": [
+        "denied"
       ],
       "errorTags": [],
-      "explanationSq": "Folje shumë të dobishme për raportimin e bisedave."
+      "explanationSq": "'Denied' është Past Simple i 'deny' (mohoj) dhe ndiqet natyrshëm nga '-ing' ('denied leaking')."
     },
     {
       "id": "b1-u04-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "They confirmed that the meeting would start at ten.",
+      "promptSq": "Dëgjo njoftimin dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "The clinic assured us that the test results would be ready by Thursday.",
       "options": [
-        "Ata konfirmuan se takimi do të niste në orën dhjetë.",
-        "Ata e anuluan takimin për shkak të thashethemeve.",
-        "Ajo më kujtoi ta dërgoja faturën.",
-        "Nuk jam mësuar me zhurmën."
+        "Klinika na paralajmëroi se analizat duheshin përsëritur të enjten.",
+        "Klinika na siguroi se rezultatet e analizave do të ishin gati deri të enjten.",
+        "Klinika kundërshtoi dërgimin e rezultateve me email deri të premten.",
+        "Klinika përmblodhi raportin e analizave dhe e fshiu nga sistemi."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "errorTags": [],
-      "explanationSq": "'Confirmed that ... would start' = konfirmuan se do të fillonte."
+      "explanationSq": "'Assured us that ... would be ready' = na siguroi se do të ishin gati (heq merakun)."
     },
     {
       "id": "b1-u04-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me foljen e saktë (jo 'remember'):",
-      "sentenceWithBlank": "Please ___ me to lock the office door.",
+      "promptSq": "Plotëso foljen që do të thotë 'sqaroj / qartësoj' (forma bazë pas 'Could you'):",
+      "sentenceWithBlank": "Could you ___ whether the new policy applies to part-time staff?",
       "accepted": [
-        "remind"
-      ],
-      "options": [
-        "remind",
-        "remember",
-        "mention",
-        "claim"
+        "clarify"
       ],
       "errorTags": [],
-      "explanationSq": "'Remind me to...' = më kujto të..."
+      "explanationSq": "'Clarify whether...' = sqaroj nëse... — shumë e përdorur në takime dhe emaila pune."
     },
     {
       "id": "b1-u04-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ajo më paralajmëroi.",
+      "promptSq": "Përkthe në anglisht: \"Mjeku na paralajmëroi të mos e dyfishonim dozën.\"",
       "acceptedEn": [
-        "She warned me.",
-        "She warned me"
+        "The doctor warned us not to double the dosage.",
+        "The doctor warned us not to double the dosage",
+        "The doctor warned us not to double the dose.",
+        "The doctor warned us not to double the dose"
       ],
-      "hintSq": "Përdor 'She warned me.' (pa 'to').",
+      "hintSq": "Përdor 'warned us not to...' (pa 'to' para 'us').",
       "errorTags": [
-        "ALB_GENDER_PRONOUN",
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "'Warn someone' merr kundrinor direkt pa 'to'."
+      "explanationSq": "'Warn someone not to + folje' merr personin direkt pa 'to': 'warned us not to double'."
     },
     {
       "id": "b1-u04-l01-vocab-ex06",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalën që mungon (\"A e përmendi ai kur fillon trajnimi?\"):",
-      "sentenceWithBlank": "Did he ____ when the training starts?",
+      "promptSq": "Plotëso foljen raportuese që do të thotë 'përmendi' (Past Simple):",
+      "sentenceWithBlank": "Did she ___ whether the training starts at nine or ten?",
       "accepted": [
         "mention"
       ],
-      "explanationSq": "\"mention\" do të thotë \"përmend\". Shembull: \"Did he mention when the training starts?\"",
       "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+        "ALB_DO_SUPPORT"
+      ],
+      "explanationSq": "Pas 'Did she' folja mbetet në formën bazë: 'Did she mention...?' (A përmendi ajo...?)."
     },
     {
       "id": "b1-u04-l01-vocab-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Kompania pohoi se përditësimi i rregulloi të gjitha gabimet.\"",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Kompania pretendoi se përditësimi i rregulloi të gjitha gabimet.\"",
       "tokens": [
-        "The",
-        "company",
         "claimed",
-        "that",
-        "the",
-        "update",
-        "fixed",
         "every",
+        "the",
+        "company",
         "bug",
+        "fixed",
+        "The",
+        "that",
+        "update",
         "to",
-        "is",
-        "are"
+        "told",
+        "did"
       ],
       "acceptedEn": [
-        "The company claimed that the update fixed every bug."
+        "The company claimed that the update fixed every bug.",
+        "The company claimed that the update fixed every bug"
       ],
-      "explanationSq": "Përkthimi i saktë: \"The company claimed that the update fixed every bug.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "'Claimed that' lidhet direkt me fjalinë raportuese pa ndihmëse të tepërta."
+    },
+    {
+      "id": "b1-u04-l01-vocab-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Kur dikush flet me zë të ulët nëpër dhëmbë sepse është i mërzitur nga vonesa e trenit, cila folje e përshkruan më saktë?",
+      "options": [
+        "The commuter loudly exclaimed about the schedule.",
+        "The commuter officially declared the next departure.",
+        "The commuter muttered angrily about the signal delay.",
+        "The commuter publicly affirmed the ticket price."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "'Mutter' do të thotë 'mërmërit nëpër dhëmbë' zakonisht nga pakënaqësia, ndërsa 'murmur' është pëshpëritje më e qetë."
+    },
+    {
+      "id": "b1-u04-l01-vocab-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Rishkruaj me foljen 'advise' (këshilloj): Lawyer: 'Read the contract carefully before signing.'",
+      "acceptedEn": [
+        "The lawyer advised me to read the contract carefully before signing.",
+        "The lawyer advised us to read the contract carefully before signing.",
+        "The lawyer advised me to read the contract carefully before signing",
+        "The lawyer advised us to read the contract carefully before signing"
+      ],
+      "hintSq": "Struktura: The lawyer advised me/us to...",
+      "errorTags": [],
+      "explanationSq": "Kur raportojmë një këshillë, përdorim 'advise + person + to + folje'."
+    },
+    {
+      "id": "b1-u04-l01-vocab-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht duke përdorur 'convince': \"Të dhënat e saj e bindën ekipin të provonte planin e ri.\"",
+      "acceptedEn": [
+        "Her data convinced the team to try the new plan.",
+        "Her data convinced the team to try the new plan"
+      ],
+      "hintSq": "'Convince someone to + folje' (pa parafjalë para personit).",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Convince someone to do something' = bind dikë të bëjë diçka."
+    },
+    {
+      "id": "b1-u04-l01-vocab-ex11",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Dy inxhinierë kundërshtuan ndryshimin e afatit.\"",
+      "tokens": [
+        "objected",
+        "deadline",
+        "changing",
+        "engineers",
+        "to",
+        "Two",
+        "the",
+        "for",
+        "change",
+        "did"
+      ],
+      "acceptedEn": [
+        "Two engineers objected to changing the deadline.",
+        "Two engineers objected to changing the deadline"
+      ],
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Kujdes: pas 'object to', fjala 'to' është parafjalë, prandaj vjen '-ing' ('objected to changing', jo 'objected to change')!"
+    },
+    {
+      "id": "b1-u04-l01-vocab-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: \"Ju lutem na njoftoni me email sapo të mbërrijë raporti.\"",
+      "acceptedEn": [
+        "Please notify us by email as soon as the report arrives.",
+        "Please notify us by email as soon as the report arrives"
+      ],
+      "hintSq": "Përdor 'notify us by email' (pa 'to' para 'us').",
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Notify someone by email' = njoftoj dikë zyrtarisht me email."
     }
   ]
 }

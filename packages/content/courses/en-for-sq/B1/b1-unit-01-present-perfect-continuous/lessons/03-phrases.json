@@ -1,18 +1,119 @@
 {
   "id": "b1-u01-l03-phrases",
   "unitId": "b1-u01-present-perfect-continuous",
-  "order": 3,
+  "order": 5,
   "type": "phrases",
-  "titleSq": "Shprehje B1 për punën dhe përkushtimin",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Shprehje B1 për punën, ritmin dhe përkushtimin",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Shprehje idiomatike dhe profesionale për progresin e përditshëm",
+      "en": "I've been meaning to + V1 • stay on track • catch up on + noun • pay off • keep someone posted",
+      "noteSq": "Këto shtatë shprehje janë bërthama e komunikimit natyral B1 në punë e studime: tregojnë qëllime të shtyra, ritëm intensiv, rikuperim pune, shpërblim të mundit dhe përditësime me kolegët."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Si përdoren shprehjet në biseda reale",
+      "items": [
+        {
+          "en": "I've been meaning to call you since Monday, but this sprint has been hectic.",
+          "sq": "Kam pasur ndërmend të të telefonoj që të hënën, por ky sprint ka qenë shumë i ngjeshur.",
+          "tokens": [
+            "I've",
+            "been",
+            "meaning",
+            "to",
+            "call",
+            "you",
+            "since",
+            "Monday",
+            "but",
+            "this",
+            "sprint",
+            "has",
+            "been",
+            "hectic"
+          ]
+        },
+        {
+          "en": "We've been burning the midnight oil all week to stay on track for Friday's launch.",
+          "sq": "Kemi punuar deri vonë natën gjithë javën që të qëndrojmë brenda planit për lancimin e së premtes.",
+          "tokens": [
+            "We've",
+            "been",
+            "burning",
+            "the",
+            "midnight",
+            "oil",
+            "all",
+            "week",
+            "to",
+            "stay",
+            "on",
+            "track",
+            "for",
+            "Friday's",
+            "launch"
+          ]
+        },
+        {
+          "en": "I spent Sunday afternoon catching up on unread client emails.",
+          "sq": "E kalova pasditen e së dielës duke rikuperuar emailet e palexuara të klientëve.",
+          "tokens": [
+            "I",
+            "spent",
+            "Sunday",
+            "afternoon",
+            "catching",
+            "up",
+            "on",
+            "unread",
+            "client",
+            "emails"
+          ]
+        },
+        {
+          "en": "Your persistence really paid off—keep it up and I'll keep you posted on the next phase!",
+          "sq": "Këmbëngulja jote vërtet ia vlejti — vazhdo kështu dhe do të të mbaj të informuar për fazën tjetër!",
+          "tokens": [
+            "Your",
+            "persistence",
+            "really",
+            "paid",
+            "off",
+            "keep",
+            "it",
+            "up",
+            "and",
+            "I'll",
+            "keep",
+            "you",
+            "posted",
+            "on",
+            "the",
+            "next",
+            "phase"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes parafjalët fikse të shprehjeve",
+      "wrong": "I've been meaning calling you to catch up with my emails.",
+      "right": "I've been meaning to call you after I catch up on my emails.",
+      "whySq": "'Have been meaning' ndiqet nga 'to + folje bazë' ('meaning to call'). Po ashtu, me detyra ose punë përdoret 'catch up on' ('catch up on emails/sleep'), kurse 'catch up with' përdoret për njerëz ('catch up with a friend')."
+    }
+  ],
   "phrases": [
     {
       "id": "ph-b1-been-meaning-to",
       "textEn": "I've been meaning to call you.",
       "meaningSq": "Kam pasur ndërmend të të telefonoj (por s'më doli koha).",
       "register": "informal",
-      "contextSq": "Shprehje shumë natyrale e B1 kur takon ose i shkruan dikujt pas ca kohe.",
+      "contextSq": "Shprehje shumë natyrale e B1 kur takon ose i shkruan dikujt pas ca kohe me një ndjesë të lehtë.",
       "exampleEn": "Hi Dritan! I've been meaning to call you all week.",
       "exampleSq": "Përshëndetje Dritan! Kam pasur ndërmend të të telefonoj gjithë javën.",
       "cefr": "B1"
@@ -22,9 +123,9 @@
       "textEn": "Burn the midnight oil",
       "meaningSq": "Punoj/studioj deri vonë natën",
       "register": "informal",
-      "contextSq": "Idiomë e famshme kur rri zgjuar natën për një provim ose projekt.",
-      "exampleEn": "We've been burning the midnight oil to finish the report.",
-      "exampleSq": "Kemi punuar deri vonë natën për ta mbaruar raportin.",
+      "contextSq": "Idiomë klasike kur rri zgjuar deri vonë për një provim, prezantim ose afat projekti.",
+      "exampleEn": "We've been burning the midnight oil to finish the prototype.",
+      "exampleSq": "Kemi punuar deri vonë natën për ta mbaruar prototipin.",
       "cefr": "B1"
     },
     {
@@ -32,7 +133,7 @@
       "textEn": "All that effort paid off.",
       "meaningSq": "Gjithë ajo përpjekje ia vlejti / dha rezultat.",
       "register": "neutral",
-      "contextSq": "Kur mundi i madh sjell suksesin e pritur.",
+      "contextSq": "Kur mundi i vazhdueshëm më në fund sjell suksesin ose rezultatin e pritur.",
       "exampleEn": "She passed with top marks—all her effort paid off!",
       "exampleSq": "Ajo kaloi me nota maksimale — gjithë mundi i saj ia vlejti!",
       "cefr": "B1"
@@ -42,9 +143,39 @@
       "textEn": "Keep it up!",
       "meaningSq": "Vazhdo kështu! / Mos u ndal!",
       "register": "informal",
-      "contextSq": "Inkurajim pozitiv për dikë që po bën progres të mirë.",
+      "contextSq": "Inkurajim pozitiv për dikë që po mban ritëm e cilësi të mirë.",
       "exampleEn": "Your English sounds much more natural. Keep it up!",
       "exampleSq": "Anglishtja jote tingëllon shumë më natyrale. Vazhdo kështu!",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u01-stay-on-track",
+      "textEn": "Stay on track",
+      "meaningSq": "Qëndroj brenda planit / ritmit të caktuar",
+      "register": "neutral",
+      "contextSq": "Shumë e zakonshme në takime projektesh kur konfirmon se afatet po respektohen.",
+      "exampleEn": "Daily ten-minute check-ins help our remote team stay on track.",
+      "exampleSq": "Takimet e shkurtra dhjetëminutëshe e ndihmojnë ekipin tonë në distancë të qëndrojë brenda planit.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u01-keep-you-posted",
+      "textEn": "I'll keep you posted.",
+      "meaningSq": "Do të të mbaj të informuar me zhvillimet.",
+      "register": "neutral",
+      "contextSq": "Mbyllje profesionale e shkurtër në email ose bisedë kur pret konfirmimin e hapit tjetër.",
+      "exampleEn": "Once the Zurich client reviews the draft, I'll keep you posted.",
+      "exampleSq": "Sapo klienti në Cyrih ta shqyrtojë draftin, do të të mbaj të informuar.",
+      "cefr": "B1"
+    },
+    {
+      "id": "ph-b1-u01-catch-up-on",
+      "textEn": "Catch up on my work",
+      "meaningSq": "Rikuperoj punët e mbetura prapa",
+      "register": "neutral",
+      "contextSq": "Përdoret me detyra, emaile, gjumë ose lexime që janë grumbulluar ('catch up on + emër').",
+      "exampleEn": "After three days at a conference, I've been catching up on my emails.",
+      "exampleSq": "Pas tri ditësh në konferencë, po rikuperoj emailet e mbetura.",
       "cefr": "B1"
     }
   ],
@@ -52,132 +183,196 @@
     {
       "id": "b1-u01-l3-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Mësuesi sheh që po përparon shpejt dhe të inkurajon:",
+      "promptSq": "Menaxherja vëren se prezantimet e tua po bëhen gjithnjë e më të qarta dhe të inkurajon. Çfarë të thotë?",
       "options": [
-        "Burn the midnight oil.",
-        "Run out of time.",
-        "imagjinoj / mendoj",
-        "Keep it up!"
+        "We've been burning the midnight oil.",
+        "I need to catch up on my sleep.",
+        "You should pause the whole sprint.",
+        "Great work lately—keep it up!"
       ],
       "correctIndex": 3,
       "errorTags": [],
-      "explanationSq": "'Keep it up!' = Vazhdo me të njëjtin ritëm të mirë!"
+      "explanationSq": "'Keep it up!' është shprehja më natyrale për të inkurajuar dikë të vazhdojë me të njëjtin ritëm të shkëlqyer."
     },
     {
       "id": "b1-u01-l3-ex2",
-      "kind": "match_pairs",
-      "promptSq": "Lidh frazat B1 me kuptimin në shqip:",
-      "pairs": [
-        {
-          "id": "p1",
-          "en": "Keep it up!",
-          "sq": "Vazhdo kështu!"
-        },
-        {
-          "id": "p2",
-          "en": "It paid off.",
-          "sq": "Ia vlejti mundi."
-        },
-        {
-          "id": "p3",
-          "en": "Burn the midnight oil",
-          "sq": "Punoj deri vonë natën"
-        },
-        {
-          "id": "p4",
-          "en": "I've been meaning to...",
-          "sq": "Kam pasur ndërmend të..."
-        }
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me dy parafjalët që mungojnë në shprehjen 'rikuperoj emailet e mbetura' (dy fjalë):",
+      "sentenceWithBlank": "I've been staying late to catch ___ my unread client messages.",
+      "accepted": [
+        "up on"
       ],
-      "errorTags": [],
-      "explanationSq": "Shprehje autentike B1 për punën dhe synimet."
+      "errorTags": [
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "Me detyra, mesazhe ose gjumë përdoret gjithmonë folja frazore me dy parafjalë 'catch up on' (jo vetëm 'catch up')."
     },
     {
       "id": "b1-u01-l3-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "I've been meaning to ask you about your new project.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "I've been meaning to ask you about your new coworking space.",
       "options": [
-        "E kam mbaruar projektin tim dje.",
-        "Kam pasur ndërmend të të pyes për projektin tënd të ri.",
-        "Nuk mund të punoj orë shtesë.",
-        "ta nisësh takimin herët"
+        "E kam vizituar tashmë hapësirën tënde të re coworking javën e kaluar.",
+        "Nuk kam kohë të merrem me zyrën tënde të re këtë muaj.",
+        "Kam pasur ndërmend të të pyes për hapësirën tënde të re coworking.",
+        "Po planifikoj të hap vetë një hapësirë coworking në fund të vitit."
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "errorTags": [],
-      "explanationSq": "'I've been meaning to' = kam pasur në mendje të..."
+      "explanationSq": "'I've been meaning to ask you...' = Kam pasur ndërmend / kam dashur prej kohësh të të pyes..."
     },
     {
       "id": "b1-u01-l3-ex4",
       "kind": "translate_en_sq",
-      "promptEn": "All that effort paid off.",
+      "promptEn": "All that persistent effort finally paid off.",
       "acceptedSq": [
-        "Gjithë ajo përpjekje ia vlejti.",
-        "Gjithë ai mund dha rezultat.",
-        "Gjithë ajo përpjekje dha rezultat."
+        "Gjithë ajo përpjekje këmbëngulëse më në fund ia vlejti.",
+        "Gjithë ai mund këmbëngulës më në fund dha rezultat.",
+        "Gjithë ajo përpjekje këmbëngulëse më në fund dha rezultat.",
+        "Gjithë ai mund këmbëngulës më në fund ia vlejti."
       ],
-      "hintSq": "'Paid off' = dha fryte / ia vlejti.",
+      "hintSq": "'Paid off' = ia vlejti / dha rezultat.",
       "errorTags": [],
-      "explanationSq": "Shprehje shumë e përdorur pas arritjeve."
+      "explanationSq": "'Pay off' në këtë kontekst do të thotë se përpjekja e vazhdueshme dha frytet e pritura."
     },
     {
       "id": "b1-u01-l3-ex5",
       "kind": "word_bank",
-      "promptSq": "Formo frazën: Kemi punuar fort kohët e fundit.",
+      "promptSq": "Ndërto fjalinë: \"Kemi punuar deri vonë natën për të qëndruar brenda planit.\"",
       "tokens": [
-        "We",
-        "have",
+        "We've",
         "been",
-        "working",
-        "hard",
-        "lately",
-        "to",
-        "is",
-        "are"
-      ],
-      "acceptedEn": [
-        "We have been working hard lately."
-      ],
-      "errorTags": [
-        "ALB_WORD_ORDER"
-      ],
-      "explanationSq": "'Have been working hard lately'."
-    },
-    {
-      "id": "b1-u01-l03-phrases-ex06",
-      "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë të shprehjes:",
-      "audioTextEn": "I've been meaning to call you.",
-      "options": [
-        "lehtësim (pas një shqetësimi)",
-        "Derisa mbërritëm ne (tashmë kishte ndodhur)...",
-        "Kam pasur ndërmend të të telefonoj (por s'më doli koha).",
-        "Ajo nuk donte ta humbiste stazhin e verës."
-      ],
-      "correctIndex": 2,
-      "explanationSq": "\"I've been meaning to call you.\" do të thotë \"Kam pasur ndërmend të të telefonoj (por s'më doli koha).\". Shprehje shumë natyrale e B1 kur takon ose i shkruan dikujt pas ca kohe.",
-      "errorTags": []
-    },
-    {
-      "id": "b1-u01-l03-phrases-ex07",
-      "kind": "word_bank",
-      "promptSq": "Ndërto frazën reale në anglisht: \"Punoj/studioj deri vonë natën\"",
-      "tokens": [
-        "Burn",
+        "burning",
         "the",
         "midnight",
         "oil",
         "to",
-        "is",
+        "stay",
+        "on",
+        "track",
+        "in",
+        "burned",
         "are"
       ],
       "acceptedEn": [
-        "Burn the midnight oil"
+        "We've been burning the midnight oil to stay on track."
       ],
-      "explanationSq": "Shprehja natyrale është: \"Burn the midnight oil\".",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Dy idioma B1 të bashkuara natyrshëm: 'We've been burning the midnight oil' + 'to stay on track'."
+    },
+    {
+      "id": "b1-u01-l03-phrases-ex06",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo mbylljen e bisedës dhe zgjidh çfarë premton folësi:",
+      "audioTextEn": "I'll keep you posted as soon as the Zurich client approves the schedule.",
+      "options": [
+        "Do ta anulojë orarin sapo të flasë me klientin në Cyrih.",
+        "Do të të mbajë të informuar sapo klienti në Cyrih ta miratojë orarin.",
+        "Do të dërgojë një letër me postë tradicionale drejt Zvicrës.",
+        "Ka harruar t'i shkruajë klientit në Cyrih për ndryshimin e orarit."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "'Keep someone posted' do të thotë 'mbaj dikë të përditësuar me lajmet më të fundit' (nuk ka lidhje me postën fizike)."
+    },
+    {
+      "id": "b1-u01-l03-phrases-ex07",
+      "kind": "word_bank",
+      "promptSq": "Ndërto fjalinë e plotë në anglisht: \"Kam pasur ndërmend të të dërgoj raportin e përditësuar.\"",
+      "tokens": [
+        "I've",
+        "been",
+        "meaning",
+        "to",
+        "send",
+        "you",
+        "the",
+        "updated",
+        "report",
+        "sending",
+        "for",
+        "am"
+      ],
+      "acceptedEn": [
+        "I've been meaning to send you the updated report."
+      ],
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Struktura e saktë është 'I've been meaning to + folje bazë' ('to send', jo 'sending')."
+    },
+    {
+      "id": "b1-u01-l03-phrases-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Kolegu yt të pyet nëse ekipi do ta kapë afatin e të premtes. Cila përgjigje përdor saktë shprehjen për respektimin e planit?",
+      "options": [
+        "Yes, our daily check-ins help us stay on track.",
+        "Yes, our daily check-ins keep us under the oil.",
+        "Yes, our daily check-ins pay off the entire desk.",
+        "Yes, our daily check-ins have been meaning on track."
+      ],
+      "correctIndex": 0,
+      "errorTags": [],
+      "explanationSq": "'Stay on track' do të thotë të mbetesh brenda planit dhe afatit të parashikuar."
+    },
+    {
+      "id": "b1-u01-l03-phrases-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën që mungon në shprehjen 'Do të të mbaj të informuar' (një fjalë):",
+      "sentenceWithBlank": "Don't worry about the client review—I'll keep you ___ as soon as I hear back.",
+      "accepted": [
+        "posted",
+        "updated"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Keep you posted' (ose 'keep you updated') është formula standarde në komunikimin profesional."
+    },
+    {
+      "id": "b1-u01-l03-phrases-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Kemi pasur ndërmend të rishikojmë buxhetin që të mërkurën.",
+      "acceptedEn": [
+        "We have been meaning to revise the budget since Wednesday.",
+        "We've been meaning to revise the budget since Wednesday."
+      ],
+      "hintSq": "Përdor 'We have been meaning to revise...' + 'since Wednesday'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT"
+      ],
+      "explanationSq": "'Have been meaning to + V1' shpreh një synim të shtyrë prej disa ditësh; 'që të mërkurën' = 'since Wednesday'."
+    },
+    {
+      "id": "b1-u01-l03-phrases-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Pas pushimeve, po rikuperoj punët e mbetura prapa prej tri ditësh.",
+      "acceptedEn": [
+        "After the holidays, I have been catching up on my work for three days.",
+        "After the holidays, I've been catching up on my work for three days.",
+        "After vacation, I have been catching up on my work for three days.",
+        "After vacation, I've been catching up on my work for three days."
+      ],
+      "hintSq": "Përdor 'have been catching up on my work' + 'for three days'.",
+      "errorTags": [
+        "ALB_PRESENT_PERFECT",
+        "ALB_PREPOSITION"
+      ],
+      "explanationSq": "'Catch up on my work' (me 'on') + Present Perfect Continuous dhe 'for three days'."
+    },
+    {
+      "id": "b1-u01-l03-phrases-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe: Qëndrueshmëria e tyre më në fund dha rezultat dhe ekipi qëndroi brenda planit.",
+      "acceptedEn": [
+        "Their consistency finally paid off and the team stayed on track.",
+        "Their consistency finally paid off, and the team stayed on track."
+      ],
+      "hintSq": "Përdor 'consistency', 'paid off' dhe 'stayed on track'.",
+      "errorTags": [],
+      "explanationSq": "Kombinim i fjalorit të njësisë ('consistency') me dy shprehjet kyçe ('paid off', 'stayed on track')."
     }
   ]
 }

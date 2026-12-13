@@ -3,9 +3,165 @@
   "unitId": "b1-u02-second-conditional",
   "order": 1,
   "type": "vocab",
-  "titleSq": "Mundësitë, rreziku dhe ambicia",
-  "estMinutes": 4,
-  "xp": 15,
+  "titleSq": "Mundësitë, rreziku dhe vendimet strategjike",
+  "estMinutes": 6,
+  "xp": 20,
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Fjalori i skenarëve hipotetikë dhe sipërmarrjes",
+      "en": "imagine + V-ing | invest in + noun | take a calculated risk | relocate to + place",
+      "noteSq": "Këto folje dhe mbiemra kombinohen natyrshëm me Kushtoren e Dytë për të diskutuar plane, shpërngulje dhe zgjedhje karriere në nivelin B1."
+    },
+    {
+      "kind": "table",
+      "titleSq": "Fjalë kyçe për vendime të pjekura",
+      "headers": [
+        "Kategoria",
+        "Fjalët kyçe",
+        "Nuanca në kontekst"
+      ],
+      "rows": [
+        [
+          "Qëndrimi ndaj rrezikut",
+          "bold, daring, cautious, pragmatic",
+          "guximtar / i matur / praktik"
+        ],
+        [
+          "Vlerësimi ekonomik",
+          "feasible, profitable, lucrative, affordable, costly",
+          "i realizueshëm / fitimprurës / i përballueshëm / i kushtueshëm"
+        ],
+        [
+          "Lëvizja dhe karriera",
+          "relocate, emigrate, settle, prospect, obstacle",
+          "shpërngulem / emigroj / sistemohem / perspektivë / pengesë"
+        ],
+        [
+          "Vlera dhe pavarësi",
+          "freedom, autonomous, reasonable, sensible, charitable",
+          "liri / autonom / i arsyeshëm / me mend / bamirës"
+        ]
+      ]
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Shembuj në kontekst B1",
+      "items": [
+        {
+          "en": "If the plan were feasible, investors would back it immediately.",
+          "sq": "Sikur plani të ishte i realizueshëm, investitorët do ta mbështetnin menjëherë.",
+          "tokens": [
+            "If",
+            "the",
+            "plan",
+            "were",
+            "feasible",
+            "investors",
+            "would",
+            "back",
+            "it",
+            "immediately"
+          ]
+        },
+        {
+          "en": "She is a pragmatic entrepreneur who never takes reckless risks.",
+          "sq": "Ajo është një sipërmarrëse pragmatike që nuk merr kurrë rreziqe të pamatura.",
+          "tokens": [
+            "She",
+            "is",
+            "a",
+            "pragmatic",
+            "entrepreneur",
+            "who",
+            "never",
+            "takes",
+            "reckless",
+            "risks"
+          ]
+        },
+        {
+          "en": "If housing were more affordable, young families would settle here.",
+          "sq": "Sikur strehimi të ishte më i përballueshëm, familjet e reja do të vendoseshin këtu.",
+          "tokens": [
+            "If",
+            "housing",
+            "were",
+            "more",
+            "affordable",
+            "young",
+            "families",
+            "would",
+            "settle",
+            "here"
+          ]
+        },
+        {
+          "en": "Choosing a sensible budget before launching is always wise.",
+          "sq": "Zgjedhja e një buxheti të arsyeshëm para nisjes është gjithmonë e mençur.",
+          "tokens": [
+            "Choosing",
+            "a",
+            "sensible",
+            "budget",
+            "before",
+            "launching",
+            "is",
+            "always",
+            "wise"
+          ]
+        },
+        {
+          "en": "Would you relocate abroad for a lucrative engineering prospect?",
+          "sq": "A do të shpërnguleshe jashtë vendit për një perspektivë fitimprurëse në inxhinieri?",
+          "tokens": [
+            "Would",
+            "you",
+            "relocate",
+            "abroad",
+            "for",
+            "a",
+            "lucrative",
+            "engineering",
+            "prospect"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "contrast",
+      "titleSq": "Kujdes miku i rremë: sensible vs sensitive",
+      "wrong": "That financial plan is very sensitive—it avoids unnecessary debt.",
+      "right": "That financial plan is very sensible—it avoids unnecessary debt.",
+      "whySq": "Në shqip 'sensibël' ngjason me 'i ndjeshëm', por në anglisht 'sensible' do të thotë 'i arsyeshëm / me mend në kokë', ndërsa 'sensitive' do të thotë 'i ndjeshëm emocionalisht ose fizikisht'."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 1",
+      "promptSq": "Cili mbiemër përshkruan një ide biznesi që mund të zbatohet vërtet në praktikë?",
+      "options": [
+        "feasible",
+        "charitable",
+        "unlikely",
+        "sensitive"
+      ],
+      "correctIndex": 0,
+      "explanationSq": "'Feasible' do të thotë i realizueshëm në praktikë me burimet dhe kohën ekzistuese."
+    },
+    {
+      "kind": "check",
+      "titleSq": "Kontroll i shpejtë 2",
+      "promptSq": "Cila parafjalë përdoret gjithmonë me foljen 'invest'?",
+      "options": [
+        "invest on",
+        "invest at",
+        "invest in",
+        "invest for"
+      ],
+      "correctIndex": 2,
+      "explanationSq": "Në anglisht thuhet gjithmonë 'invest in something' (p.sh. 'invest in renewable energy')."
+    }
+  ],
   "vocabItems": [
     {
       "id": "v-b1-imagine",
@@ -16,31 +172,31 @@
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "imagjinoj / mendoj",
-          "exampleEn": "Imagine living in a quiet house by the lake.",
-          "exampleSq": "Imagjino të jetosh në një shtëpi të qetë buzë liqenit.",
+          "meaningSq": "imagjinoj / përfytyroj",
+          "exampleEn": "Imagine living in a quiet house overlooking the lake.",
+          "exampleSq": "Imagjino të jetosh në një shtëpi të qetë me pamje nga liqeni.",
           "collocations": [
             "can't imagine",
-            "imagine doing"
+            "imagine doing something"
           ]
         }
       ]
     },
     {
       "id": "v-b1-opportunity",
-      "lemma": "opportunity",
+      "lemma": "prospect",
       "pos": "noun",
-      "ipaUs": "/ˌɑːpərˈtuːnəti/",
-      "ipaUk": "/ˌɒpəˈtjuːnəti/",
+      "ipaUs": "/ˈprɑːspɛkt/",
+      "ipaUk": "/ˈprɒspɛkt/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "mundësi (e artë / shans)",
-          "exampleEn": "If I had the opportunity, I would learn Italian too.",
-          "exampleSq": "Sikur të kisha mundësinë, do të mësoja edhe italisht.",
+          "meaningSq": "perspektivë / mundësi e ardhshme",
+          "exampleEn": "The career prospects in renewable energy look very promising.",
+          "exampleSq": "Perspektivat e karrierës në energjinë e rinovueshme duken shumë premtuese.",
           "collocations": [
-            "miss an opportunity",
-            "job opportunity"
+            "career prospects",
+            "job prospects"
           ]
         }
       ]
@@ -55,10 +211,10 @@
       "senses": [
         {
           "meaningSq": "sipërmarrës",
-          "exampleEn": "Becoming a successful entrepreneur requires patience.",
-          "exampleSq": "Të bëhesh sipërmarrës i suksesshëm kërkon durim.",
+          "exampleEn": "Becoming a successful entrepreneur requires patience and resilience.",
+          "exampleSq": "Të bëhesh sipërmarrës i suksesshëm kërkon durim dhe qëndrueshmëri.",
           "collocations": [
-            "young entrepreneur",
+            "aspiring entrepreneur",
             "tech entrepreneur"
           ]
         }
@@ -74,30 +230,30 @@
       "senses": [
         {
           "meaningSq": "investoj",
-          "exampleEn": "I would invest in education before starting a business.",
-          "exampleSq": "Do të investoja në arsim para se të nisja një biznes.",
+          "exampleEn": "I would invest in my skills before launching a new company.",
+          "exampleSq": "Do të investoja në aftësitë e mia para se të nisja një kompani të re.",
           "collocations": [
-            "invest in",
-            "invest time"
+            "invest in property",
+            "invest time and energy"
           ]
         }
       ]
     },
     {
       "id": "v-b1-challenge",
-      "lemma": "challenge",
+      "lemma": "obstacle",
       "pos": "noun",
-      "ipaUs": "/ˈtʃælɪndʒ/",
-      "ipaUk": "/ˈtʃælɪndʒ/",
+      "ipaUs": "/ˈɑːbstəkəl/",
+      "ipaUk": "/ˈɒbstəkəl/",
       "cefr": "B1",
       "senses": [
         {
-          "meaningSq": "sfidë",
-          "exampleEn": "Moving abroad was a huge challenge at first.",
-          "exampleSq": "Shpërngulja jashtë vendit ishte një sfidë e madhe në fillim.",
+          "meaningSq": "pengesë / vështirësi që duhet kapërcyer",
+          "exampleEn": "High initial rent was the biggest obstacle for the young founders.",
+          "exampleSq": "Qiraja e lartë fillestare ishte pengesa më e madhe për themeluesit e rinj.",
           "collocations": [
-            "face a challenge",
-            "big challenge"
+            "overcome an obstacle",
+            "major obstacle"
           ]
         }
       ]
@@ -112,11 +268,11 @@
       "senses": [
         {
           "meaningSq": "liri",
-          "exampleEn": "Remote work gives people more freedom with their time.",
-          "exampleSq": "Puna në distancë u jep njerëzve më shumë liri me kohën e tyre.",
+          "exampleEn": "Remote work gives professionals greater freedom over their daily schedule.",
+          "exampleSq": "Puna në distancë u jep profesionistëve më shumë liri mbi orarin e tyre ditor.",
           "collocations": [
-            "freedom of choice",
-            "financial freedom"
+            "financial freedom",
+            "freedom of choice"
           ]
         }
       ]
@@ -131,11 +287,372 @@
       "senses": [
         {
           "meaningSq": "rrezik / risk",
-          "exampleEn": "Sometimes you need to take a calculated risk.",
-          "exampleSq": "Ndonjëherë duhet të marrësh një rrezik të llogaritur.",
+          "exampleEn": "Sometimes you have to take a calculated risk to grow professionally.",
+          "exampleSq": "Ndonjëherë duhet të marrësh një rrezik të llogaritur për t'u rritur profesionalisht.",
           "collocations": [
-            "take a risk",
+            "take a calculated risk",
             "worth the risk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-08",
+      "lemma": "hypothetical",
+      "pos": "adjective",
+      "ipaUs": "/ˌhaɪpəˈθɛtɪkəl/",
+      "ipaUk": "/ˌhaɪpəˈθɛtɪkəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "hipotetik / i supozuar",
+          "exampleEn": "Let's discuss a hypothetical scenario where you win a research grant.",
+          "exampleSq": "Le të diskutojmë një skenar hipotetik ku fiton një grant kërkimor.",
+          "collocations": [
+            "hypothetical situation",
+            "hypothetical question"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-09",
+      "lemma": "unlikely",
+      "pos": "adjective",
+      "ipaUs": "/ʌnˈlaɪkli/",
+      "ipaUk": "/ʌnˈlaɪkli/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i pagjasë / vështirë të ndodhë",
+          "exampleEn": "It is unlikely that house prices in the center will drop this year.",
+          "exampleSq": "Është e pagjasë që çmimet e shtëpive në qendër të bien këtë vit.",
+          "collocations": [
+            "highly unlikely",
+            "unlikely outcome"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-10",
+      "lemma": "aspiring",
+      "pos": "adjective",
+      "ipaUs": "/əˈspaɪərɪŋ/",
+      "ipaUk": "/əˈspaɪərɪŋ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "ambicioz / që synon të bëhet (diçka)",
+          "exampleEn": "The workshop attracted dozens of aspiring software architects.",
+          "exampleSq": "Punëtoria tërhoqi dhjetëra arkitektë të rinj softueri me ambicie.",
+          "collocations": [
+            "aspiring entrepreneur",
+            "aspiring designer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-11",
+      "lemma": "bold",
+      "pos": "adjective",
+      "ipaUs": "/boʊld/",
+      "ipaUk": "/bəʊld/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i guximshëm / i vendosur",
+          "exampleEn": "Quitting a safe bank job to build an app was a bold move.",
+          "exampleSq": "Lënia e një pune të sigurt në bankë për të ndërtuar një aplikacion ishte hap i guximshëm.",
+          "collocations": [
+            "a bold move",
+            "bold decision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-12",
+      "lemma": "daring",
+      "pos": "adjective",
+      "ipaUs": "/ˈdɛrɪŋ/",
+      "ipaUk": "/ˈdɛərɪŋ/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "guximtar / aventurier që merr rreziqe",
+          "exampleEn": "Only a daring investor would fund an untested hardware idea.",
+          "exampleSq": "Vetëm një investitor guximtar do të financonte një ide pajisjeje të patestuar.",
+          "collocations": [
+            "a daring plan",
+            "daring approach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-13",
+      "lemma": "cautious",
+      "pos": "adjective",
+      "ipaUs": "/ˈkɔːʃəs/",
+      "ipaUk": "/ˈkɔːʃəs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i kujdesshëm / i matur (që shmang rrezikun)",
+          "exampleEn": "She is cautious about signing long contracts without legal advice.",
+          "exampleSq": "Ajo është e kujdesshme për të nënshkruar kontrata të gjata pa këshillë ligjore.",
+          "collocations": [
+            "cautious approach",
+            "be cautious about"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-14",
+      "lemma": "sensible",
+      "pos": "adjective",
+      "ipaUs": "/ˈsɛnsəbəl/",
+      "ipaUk": "/ˈsɛnsəbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i arsyeshëm / i mençur dhe praktik (jo 'i ndjeshëm'!)",
+          "exampleEn": "Keeping an emergency fund before relocating is a sensible choice.",
+          "exampleSq": "Mbajtja e një fondi emergjence para shpërnguljes është zgjedhje e arsyeshme.",
+          "collocations": [
+            "sensible decision",
+            "sensible advice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-15",
+      "lemma": "pragmatic",
+      "pos": "adjective",
+      "ipaUs": "/præɡˈmætɪk/",
+      "ipaUk": "/præɡˈmætɪk/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "pragmatik / i fokusuar te zgjidhjet reale",
+          "exampleEn": "We need a pragmatic strategy rather than vague promises.",
+          "exampleSq": "Na duhet një strategji pragmatike në vend të premtimeve të paqarta.",
+          "collocations": [
+            "pragmatic solution",
+            "pragmatic approach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-16",
+      "lemma": "feasible",
+      "pos": "adjective",
+      "ipaUs": "/ˈfiːzəbəl/",
+      "ipaUk": "/ˈfiːzəbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i realizueshëm / praktikisht i mundur",
+          "exampleEn": "With three engineers, finishing the prototype in two months is feasible.",
+          "exampleSq": "Me tre inxhinierë, përfundimi i prototipit brenda dy muajsh është i realizueshëm.",
+          "collocations": [
+            "economically feasible",
+            "feasible plan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-17",
+      "lemma": "profitable",
+      "pos": "adjective",
+      "ipaUs": "/ˈprɑːfɪtəbəl/",
+      "ipaUk": "/ˈprɒfɪtəbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "fitimprurës (që gjeneron fitim neto)",
+          "exampleEn": "The small bakery became profitable within its first eighteen months.",
+          "exampleSq": "Furra e vogël e bukës u bë fitimprurëse brenda tetëmbëdhjetë muajve të parë.",
+          "collocations": [
+            "highly profitable",
+            "become profitable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-18",
+      "lemma": "lucrative",
+      "pos": "adjective",
+      "ipaUs": "/ˈluːkrətɪv/",
+      "ipaUk": "/ˈluːkrətɪv/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "shumë fitimprurës / me të ardhura të larta",
+          "exampleEn": "He turned down a lucrative contract in London to stay near family.",
+          "exampleSq": "Ai refuzoi një kontratë shumë fitimprurëse në Londër për të qëndruar pranë familjes.",
+          "collocations": [
+            "lucrative contract",
+            "lucrative career"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-19",
+      "lemma": "affordable",
+      "pos": "adjective",
+      "ipaUs": "/əˈfɔːrdəbəl/",
+      "ipaUk": "/əˈfɔːdəbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i përballueshëm financiarisht",
+          "exampleEn": "If studio flats were more affordable, graduates could live independently.",
+          "exampleSq": "Sikur garsoniere të ishin më të përballueshme, të diplomuarit mund të jetonin të pavarur.",
+          "collocations": [
+            "affordable housing",
+            "affordable price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-20",
+      "lemma": "costly",
+      "pos": "adjective",
+      "ipaUs": "/ˈkɔːstli/",
+      "ipaUk": "/ˈkɒstli/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i kushtueshëm / që kushton shtrenjtë",
+          "exampleEn": "Ignoring minor roof leaks can lead to costly repairs later.",
+          "exampleSq": "Shpërfillja e rrjedhjeve të vogla të çatisë mund të çojë në riparime të kushtueshme më vonë.",
+          "collocations": [
+            "costly mistake",
+            "costly repair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-21",
+      "lemma": "reasonable",
+      "pos": "adjective",
+      "ipaUs": "/ˈriːzənəbəl/",
+      "ipaUk": "/ˈriːzənəbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "i arsyeshëm / i drejtë (për çmim ose kërkesë)",
+          "exampleEn": "Asking for two weeks before starting a new role is completely reasonable.",
+          "exampleSq": "Të kërkosh dy javë para fillimit të një roli të ri është plotësisht e arsyeshme.",
+          "collocations": [
+            "reasonable price",
+            "reasonable request"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-22",
+      "lemma": "charitable",
+      "pos": "adjective",
+      "ipaUs": "/ˈtʃærɪtəbəl/",
+      "ipaUk": "/ˈtʃærɪtəbəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "bamirës / filantropik",
+          "exampleEn": "If I won a large prize, I would donate part of it to a charitable foundation.",
+          "exampleSq": "Sikur të fitoja një çmim të madh, një pjesë do t'ia dhuroja një fondacioni bamirës.",
+          "collocations": [
+            "charitable foundation",
+            "charitable donation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-23",
+      "lemma": "autonomous",
+      "pos": "adjective",
+      "ipaUs": "/ɔːˈtɑːnəməs/",
+      "ipaUk": "/ɔːˈtɒnəməs/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "autonom / i pavarur në vendime",
+          "exampleEn": "Many developers prefer working in small, autonomous teams.",
+          "exampleSq": "Shumë zhvillues preferojnë të punojnë në ekipe të vogla e autonome.",
+          "collocations": [
+            "autonomous team",
+            "financially autonomous"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-24",
+      "lemma": "relocate",
+      "pos": "verb",
+      "ipaUs": "/ˌriːˈloʊkeɪt/",
+      "ipaUk": "/ˌriːləʊˈkeɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "shpërngulem (sidomos për punë ose biznes)",
+          "exampleEn": "Would you relocate to another city if your firm paid moving expenses?",
+          "exampleSq": "A do të shpërnguleshe në një qytet tjetër sikur firma jote t'i paguante shpenzimet e lëvizjes?",
+          "collocations": [
+            "relocate for work",
+            "relocate abroad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-25",
+      "lemma": "emigrate",
+      "pos": "verb",
+      "ipaUs": "/ˈɛmɪɡreɪt/",
+      "ipaUk": "/ˈɛmɪɡreɪt/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "emigroj (largohem përgjithmonë nga vendi im)",
+          "exampleEn": "Her grandparents decided to emigrate to Canada in the nineties.",
+          "exampleSq": "Gjyshërit e saj vendosën të emigronin në Kanada në vitet nëntëdhjetë.",
+          "collocations": [
+            "emigrate to",
+            "emigrate from"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-b1-u02-26",
+      "lemma": "settle",
+      "pos": "verb",
+      "ipaUs": "/ˈsɛtəl/",
+      "ipaUk": "/ˈsɛtəl/",
+      "cefr": "B1",
+      "senses": [
+        {
+          "meaningSq": "vendosem / sistemohem për të jetuar në një vend",
+          "exampleEn": "After five years of traveling, they chose to settle in Shkodër.",
+          "exampleSq": "Pas pesë vitesh udhëtimesh, ata zgjodhën të vendoseshin në Shkodër.",
+          "collocations": [
+            "settle down",
+            "settle into a new city"
           ]
         }
       ]
@@ -145,135 +662,199 @@
     {
       "id": "b1-u02-l1-ex1",
       "kind": "multiple_choice",
-      "promptSq": "Cila parafjalë përdoret pas foljes 'invest'?",
+      "promptSq": "Zgjidh kombinimin e saktë folje + parafjalë në fjalinë: \"If I had extra capital, I would ___.\"",
       "options": [
-        "invest on",
-        "invest at",
-        "invest in",
-        "invest for"
+        "invest on startups",
+        "invest at new startups",
+        "invest in new startups",
+        "invest for new startups"
       ],
       "correctIndex": 2,
       "errorTags": [
         "ALB_PREPOSITION"
       ],
-      "explanationSq": "Gjithmonë thuhet 'invest in something' (p.sh. 'invest in yourself')."
+      "explanationSq": "Pas foljes 'invest' përdoret gjithmonë parafjala 'in' ('invest in new startups'), kurrë 'on', 'at' ose 'for'."
     },
     {
       "id": "b1-u02-l1-ex2",
       "kind": "match_pairs",
-      "promptSq": "Lidh fjalët me kuptimin në shqip:",
+      "promptSq": "Lidh fjalët kryesore B1 me kuptimin e saktë në shqip:",
       "pairs": [
         {
           "id": "p1",
-          "en": "opportunity",
-          "sq": "mundësi / shans"
+          "en": "prospect",
+          "sq": "perspektivë / mundësi e ardhshme"
         },
         {
           "id": "p2",
-          "en": "challenge",
-          "sq": "sfidë"
+          "en": "obstacle",
+          "sq": "pengesë që duhet kapërcyer"
         },
         {
           "id": "p3",
-          "en": "freedom",
-          "sq": "liri"
+          "en": "feasible",
+          "sq": "i realizueshëm në praktikë"
         },
         {
           "id": "p4",
-          "en": "risk",
-          "sq": "rrezik / risk"
+          "en": "cautious",
+          "sq": "i kujdesshëm / i matur"
         }
       ],
       "errorTags": [],
-      "explanationSq": "Fjalë themelore për tema karriere dhe vendimmarrjeje."
+      "explanationSq": "Këto katër fjalë përdoren vazhdimisht kur analizojmë skenarë hipotetikë karriere dhe biznesi."
     },
     {
       "id": "b1-u02-l1-ex3",
       "kind": "listen_select",
-      "promptSq": "Dëgjo dhe zgjidh kuptimin e saktë:",
-      "audioTextEn": "If I had the opportunity, I would invest in a small café.",
+      "promptSq": "Dëgjo fjalinë dhe zgjidh përkthimin e saktë në shqip:",
+      "audioTextEn": "If I received a lucrative offer abroad, I would relocate and settle near the coast.",
       "options": [
-        "Sikur të kisha mundësinë, do të investoja në një kafene të vogël.",
-        "Kam blerë një kafene javën e kaluar.",
-        "Nuk më pëlqen të marr rreziqe.",
-        "kohët e fundit / së fundmi"
+        "Sikur të merrja një ofertë shumë fitimprurëse jashtë, do të shpërngulesha e do të vendosesha pranë bregdetit.",
+        "Pasi refuzova një ofertë të kushtueshme jashtë, vendosa të qendroj pranë qendrës së qytetit.",
+        "Sikur qiraja pranë bregdetit të ishte e përballueshme, do të hapja një fondacion bamirës atje.",
+        "Kam planifikuar të emigroj muajin tjetër sepse kontrata ime aktuale përfundon shumë shpejt."
       ],
       "correctIndex": 0,
       "errorTags": [],
-      "explanationSq": "'Opportunity' = mundësi; 'would invest' = do të investoja."
+      "explanationSq": "'Lucrative' = shumë fitimprurës; 'relocate' = shpërngulem; 'settle near the coast' = vendosem pranë bregdetit."
     },
     {
       "id": "b1-u02-l1-ex4",
       "kind": "fill_blank",
-      "promptSq": "Plotëso me foljen e duhur pas 'imagine' (+ -ing):",
-      "sentenceWithBlank": "Can you ___ working from a beach in Saranda?",
+      "promptSq": "Plotëso me foljen e duhur që ndiqet nga forma '-ing' (\"A mund ta imagjinosh...?\"):",
+      "sentenceWithBlank": "Can you ___ leading an autonomous team from another country?",
       "accepted": [
         "imagine"
       ],
-      "options": [
-        "imagine",
-        "invest",
-        "challenge",
-        "freedom"
-      ],
       "errorTags": [],
-      "explanationSq": "Pas 'imagine' folja tjetër merr '-ing' ('imagine working')."
+      "explanationSq": "Folja 'imagine' (imagjinoj) ndiqet gjithmonë nga forma '-ing' ('imagine leading', jo 'imagine to lead')."
     },
     {
       "id": "b1-u02-l1-ex5",
       "kind": "translate_sq_en",
-      "promptSq": "Përkthe: Ishte një sfidë e madhe.",
+      "promptSq": "Përkthe në anglisht: Gjuha ishte një pengesë e madhe në fillim.",
       "acceptedEn": [
-        "It was a big challenge.",
-        "It was a huge challenge."
+        "Language was a big obstacle at first.",
+        "Language was a major obstacle at first.",
+        "The language was a big obstacle at first.",
+        "The language was a major obstacle at first."
       ],
-      "hintSq": "Mos harro nyjën 'a' para 'big challenge'.",
+      "hintSq": "Përdor 'obstacle' dhe mos harro nyjën 'a' para 'big/major obstacle'.",
       "errorTags": [
-        "ALB_ARTICLE_OMISSION",
-        "ALB_SUBJECT_DROP"
+        "ALB_ARTICLE_OMISSION"
       ],
-      "explanationSq": "'It was a big challenge.'"
+      "explanationSq": "'A big/major obstacle' kërkon detyrimisht nyjën 'a' para emrit të numërueshëm në njëjës."
     },
     {
       "id": "b1-u02-l01-vocab-ex06",
       "kind": "fill_blank",
-      "promptSq": "Plotëso fjalën që mungon (\"Imagjino të jetosh në një shtëpi të qetë buzë liqenit.\"):",
-      "sentenceWithBlank": "____ living in a quiet house by the lake.",
+      "promptSq": "Plotëso me mbiemrin që do të thotë 'i arsyeshëm / me mend në kokë' (kujdes nga miku i rremë 'sensitive'!):",
+      "sentenceWithBlank": "Keeping three months of rent saved before relocating is a very ___ decision.",
       "accepted": [
-        "Imagine",
-        "imagine"
+        "sensible"
       ],
-      "explanationSq": "\"Imagine\" do të thotë \"imagjinoj / mendoj\". Shembull: \"Imagine living in a quiet house by the lake.\"",
       "errorTags": [
-        "ALB_WORD_ORDER"
-      ]
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Sensible' = i arsyeshëm dhe praktik; 'sensitive' = i ndjeshëm emocionalisht ose fizikisht."
     },
     {
       "id": "b1-u02-l01-vocab-ex07",
       "kind": "word_bank",
-      "promptSq": "Ndërto fjalinë në anglisht: \"Sikur të kisha mundësinë, do të mësoja edhe italisht.\"",
+      "promptSq": "Ndërto fjalinë në anglisht: \"Sikur të kisha perspektiva më të mira, nuk do të emigroja.\"",
       "tokens": [
         "If",
         "I",
         "had",
-        "the",
-        "opportunity",
+        "better",
+        "prospects",
         "I",
+        "wouldn't",
+        "emigrate",
         "would",
-        "learn",
-        "Italian",
-        "too",
-        "to",
-        "is",
-        "are"
+        "have",
+        "emigrated"
       ],
       "acceptedEn": [
-        "If I had the opportunity, I would learn Italian too."
+        "If I had better prospects, I wouldn't emigrate."
       ],
-      "explanationSq": "Përkthimi i saktë: \"If I had the opportunity, I would learn Italian too.\".",
       "errorTags": [
         "ALB_WORD_ORDER"
-      ]
+      ],
+      "explanationSq": "Në pjesën me 'if' përdoret Past Simple ('had'), kurse 'wouldn't + V1' ('wouldn't emigrate') shkon vetëm në pjesën kryesore."
+    },
+    {
+      "id": "b1-u02-l01-vocab-ex08",
+      "kind": "multiple_choice",
+      "promptSq": "Cila fjali e përdor saktë dallimin mes 'sensible' dhe mikut të rremë 'sensitive'?",
+      "options": [
+        "He is very sensible about loud noise.",
+        "She made a sensible budget for her new flat.",
+        "Our boss proposed a sensitive savings plan.",
+        "A sensitive price helped young buyers choose it."
+      ],
+      "correctIndex": 1,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'A sensible budget' = një buxhet i arsyeshëm. Për ndjeshmërinë ndaj zhurmës do të duhej 'sensitive to loud noise'."
+    },
+    {
+      "id": "b1-u02-l01-vocab-ex09",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me mbiemrin B1 që do të thotë 'fitimprurës' (që sjell fitim neto):",
+      "sentenceWithBlank": "If that small design studio became ___, they would hire two more illustrators.",
+      "accepted": [
+        "profitable"
+      ],
+      "errorTags": [],
+      "explanationSq": "'Profitable' do të thotë fitimprurës (p.sh. 'become profitable')."
+    },
+    {
+      "id": "b1-u02-l01-vocab-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe në anglisht: Sikur kostoja të ishte e arsyeshme, do të investonim menjëherë.",
+      "acceptedEn": [
+        "If the cost were reasonable, we would invest immediately.",
+        "If the cost was reasonable, we would invest immediately.",
+        "If the cost were reasonable, we'd invest immediately.",
+        "If the cost were reasonable, we would invest right away.",
+        "If the cost was reasonable, we'd invest right away."
+      ],
+      "hintSq": "Përdor 'reasonable' dhe Kushtoren e Dytë ('If the cost were..., we would...').",
+      "errorTags": [],
+      "explanationSq": "'Reasonable' = i arsyeshëm (për kosto/çmim). Pas 'if' përdoret 'were' (ose 'was'), kurrë 'would be'."
+    },
+    {
+      "id": "b1-u02-l01-vocab-ex11",
+      "kind": "translate_sq_en",
+      "promptSq": "Shndërro situatën reale në Kushtoren e Dytë: \"Qiraja nuk është e përballueshme, ndaj nuk shpërngulem atje.\" → \"Sikur qiraja të ishte e përballueshme, do të shpërngulesha atje.\"",
+      "acceptedEn": [
+        "If rent were affordable, I would relocate there.",
+        "If the rent were affordable, I would relocate there.",
+        "If rent was affordable, I would relocate there.",
+        "If the rent was affordable, I would relocate there.",
+        "If rent were affordable, I'd relocate there.",
+        "If the rent were affordable, I'd relocate there."
+      ],
+      "hintSq": "Përdor mbiemrin 'affordable' dhe foljen 'relocate'.",
+      "errorTags": [],
+      "explanationSq": "Situata reale mohore ('is not affordable') kthehet në kushtore pohore me Past Simple ('were affordable') + 'would relocate'."
+    },
+    {
+      "id": "b1-u02-l01-vocab-ex12",
+      "kind": "multiple_choice",
+      "promptSq": "Era teston një prototip të vogël para se të lërë punën aktuale. Cili mbiemër e përshkruan më saktë strategjinë e saj?",
+      "options": [
+        "hypothetical and unlikely",
+        "charitable and spontaneous",
+        "costly and unmanageable",
+        "pragmatic and cautious"
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "Testimi i një prototipi para se të marrësh rrezik të plotë është qasje praktike ('pragmatic') dhe e matur ('cautious')."
     }
   ]
 }

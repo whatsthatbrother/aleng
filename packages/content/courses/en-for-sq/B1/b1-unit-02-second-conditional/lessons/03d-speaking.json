@@ -1,0 +1,275 @@
+{
+  "id": "b1-u02-second-conditional-l03d-speaking",
+  "unitId": "b1-u02-second-conditional",
+  "order": 8,
+  "type": "speaking",
+  "titleSq": "Të folur: Dilema e shpërnguljes jashtë vendit",
+  "estMinutes": 5,
+  "xp": 20,
+  "refId": "b1-speak-04-relocation-dilemma",
+  "learn": [
+    {
+      "kind": "formula",
+      "titleSq": "Si të peshosh një dilemë karriere në bisedë B1",
+      "en": "If I relocated to..., I would... | What would you do if you were in my shoes? | If I turned it down, I might...",
+      "noteSq": "Në skenarin e të folurit me Besën, kombinon Kushtoren e Dytë me fjalor real financiar ('costly', 'deposit', 'savings', 'incentive') për të argumentuar pro dhe kundër."
+    },
+    {
+      "kind": "examples",
+      "titleSq": "Replika model për bisedën me këshilltaren e karrierës",
+      "items": [
+        {
+          "en": "If I relocated to Munich, I would gain amazing experience.",
+          "sq": "Sikur të shpërngulesha në Mynih, do të fitoja përvojë të shkëlqyer.",
+          "tokens": [
+            "If",
+            "I",
+            "relocated",
+            "to",
+            "Munich",
+            "I",
+            "would",
+            "gain",
+            "amazing",
+            "experience"
+          ]
+        },
+        {
+          "en": "If I budgeted sensibly, I could build solid savings every month.",
+          "sq": "Sikur të buxhetoja me mend, do të mund të ndërtoja kursime të qëndrueshme çdo muaj.",
+          "tokens": [
+            "If",
+            "I",
+            "budgeted",
+            "sensibly",
+            "I",
+            "could",
+            "build",
+            "solid",
+            "savings",
+            "every",
+            "month"
+          ]
+        },
+        {
+          "en": "If I turned it down, I might regret missing those prospects.",
+          "sq": "Sikur ta refuzoja, ndoshta do të pendohesha që humba ato perspektiva.",
+          "tokens": [
+            "If",
+            "I",
+            "turned",
+            "it",
+            "down",
+            "I",
+            "might",
+            "regret",
+            "missing",
+            "those",
+            "prospects"
+          ]
+        },
+        {
+          "en": "What would you do if you were in my shoes?",
+          "sq": "Çfarë do të bëje sikur të ishe në vendin tim?",
+          "tokens": [
+            "What",
+            "would",
+            "you",
+            "do",
+            "if",
+            "you",
+            "were",
+            "in",
+            "my",
+            "shoes"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1-u02-l03d-speaking-ex01",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin 1 të bisedës «Dilema e shpërnguljes», Besa të pyet: \"What's holding you back from accepting right away?\". Cila përgjigje e përdor më saktë Kushtoren e Dytë?",
+      "options": [
+        "If I will move to Munich, I am missing my close friends.",
+        "I already accepted the job in Munich last Monday morning.",
+        "If I would relocate to Munich, I leave my whole network behind.",
+        "If I relocated to Munich, I would miss my family and friends."
+      ],
+      "correctIndex": 3,
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Përgjigjja e saktë ndjek strukturën 'If + Past Simple (relocated), I would + V1 (miss)'."
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex02",
+      "kind": "multiple_choice",
+      "promptSq": "Në hapin 3 Besa të pyet: \"What would happen if you turned this offer down?\". Cila replikë e shpreh më qartë pasigurinë dhe perspektivën e karrierës?",
+      "options": [
+        "If I turn it down, I rented a cheap flat nearby.",
+        "If I turned it down, I might regret missing such strong career prospects.",
+        "If I turned it down, I will start my own bakery right away.",
+        "I turned it down yesterday because utilities were too affordable."
+      ],
+      "correctIndex": 1,
+      "errorTags": [],
+      "explanationSq": "Pas 'If I turned it down', përdorimi i 'I might regret' shpreh me natyrshmëri pendesën e mundshme për perspektivat ('career prospects')."
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex03",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo pyetjen e Besës në hapin 2 të bisedës dhe zgjidh kuptimin e saktë në shqip:",
+      "audioTextEn": "That's a very real dilemma. How do the numbers look? Would the higher salary cover rent, deposit, and monthly utilities comfortably?",
+      "options": [
+        "Nuk ke pse shqetësohesh për shifrat sepse qiraja në Mynih është gjithmonë shumë e lirë.",
+        "Sa kohë duhet të punosh në Mynih para se të aplikosh për një kredi hipotekore?",
+        "Kjo është një dilemë shumë reale. Si duken shifrat? A do t'i mbulonte paga më e lartë qiranë, garancinë dhe faturat mujore rehatshëm?",
+        "Paga më e lartë nuk i mbulon kurrë faturat mujore nëse nuk jeton me kolegë të tjerë."
+      ],
+      "correctIndex": 2,
+      "errorTags": [],
+      "explanationSq": "Besa pyet: 'Would the higher salary cover rent, deposit, and monthly utilities comfortably?'"
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex04",
+      "kind": "listen_select",
+      "promptSq": "Dëgjo këshillën e Besës në hapin 5 të bisedës dhe zgjidh kuptimin e saktë:",
+      "audioTextEn": "If I were in your shoes, I'd ask the company for a relocation bonus or temporary flat coverage, and then take a chance for two years.",
+      "options": [
+        "Sikur të isha në vendin tënd, do ta refuzoja menjëherë ofertën dhe do të qëndroja këtu.",
+        "Nëse kompania nuk paguan kredi shtëpie, nuk ia vlen të shpërngulesh as për gjashtë muaj.",
+        "Do të të sugjeroja të punoje pa bonus shpërnguljeje dhe të firmosje për pesë vite.",
+        "Sikur të isha në vendin tënd, do t'i kërkoja kompanisë një bonus shpërnguljeje ose mbulim të përkohshëm të apartamentit, dhe pastaj do ta provoja për dy vite."
+      ],
+      "correctIndex": 3,
+      "errorTags": [],
+      "explanationSq": "'Relocation bonus' = bonus shpërnguljeje; 'temporary flat coverage' = mbulim i përkohshëm i banesës; 'take a chance' = provoje fatin."
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex05",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso fjalën kyçe në përgjigjen e hapit 1 të bisedës (\"Sinqerisht, nuk po vendos dot ende...\"):",
+      "sentenceWithBlank": "Honestly, I can't make up my ___ yet about relocating to Munich.",
+      "accepted": [
+        "mind"
+      ],
+      "errorTags": [],
+      "explanationSq": "Idiomë fikse nga frazat kyçe të njësisë: 'I can't make up my mind' (nuk po vendos dot)."
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex06",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso foljen 'budget' në Past Simple në përgjigjen e hapit 2 (\"sikur të buxhetoja me mend...\"):",
+      "sentenceWithBlank": "Rent is definitely costly at first, but if I ___ sensibly, I could still put away solid savings every month.",
+      "accepted": [
+        "budgeted"
+      ],
+      "errorTags": [],
+      "explanationSq": "Pas 'if' në Kushtoren e Dytë folja 'budget' merr prapashtesën '-ed' ('if I budgeted sensibly')."
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex07",
+      "kind": "fill_blank",
+      "promptSq": "Plotëso me emrin B1 që do të thotë 'stimul' (ose 'bonus') në mbylljen e bisedës me Besën:",
+      "sentenceWithBlank": "If they offered a relocation ___ to cover the initial deposit, I would gladly take a chance and sign the contract.",
+      "accepted": [
+        "incentive",
+        "bonus"
+      ],
+      "errorTags": [],
+      "explanationSq": "Në përgjigjen model përdoret 'a relocation incentive' (stimul shpërnguljeje), por pranohet natyrshëm edhe 'bonus'."
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex08",
+      "kind": "word_bank",
+      "promptSq": "Ndërto pyetjen për t'i kërkuar këshillë Besës në hapin 4: \"Çfarë do të bëje sikur të ishe në vendin tim?\"",
+      "tokens": [
+        "What",
+        "would",
+        "you",
+        "do",
+        "if",
+        "you",
+        "were",
+        "in",
+        "my",
+        "shoes",
+        "will",
+        "are",
+        "shoe"
+      ],
+      "acceptedEn": [
+        "What would you do if you were in my shoes?"
+      ],
+      "errorTags": [
+        "ALB_WORD_ORDER"
+      ],
+      "explanationSq": "Kujdes: 'in my shoes' është gjithmonë në shumës ('shoes') dhe përdor 'were' pas 'if you'."
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex09",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe përgjigjen për bisedën me Besën: Sikur të shpërngulesha në Mynih, do të fitoja përvojë të shkëlqyer.",
+      "acceptedEn": [
+        "If I relocated to Munich, I would gain amazing experience.",
+        "If I relocated to Munich, I would gain great experience.",
+        "If I moved to Munich, I would gain amazing experience.",
+        "If I moved to Munich, I would gain great experience.",
+        "If I relocated to Munich, I'd gain amazing experience.",
+        "If I relocated to Munich, I'd gain great experience."
+      ],
+      "hintSq": "Përdor 'If I relocated / moved to Munich, I would gain...'",
+      "errorTags": [],
+      "explanationSq": "'Gain amazing/great experience' (pa nyjën 'a' sepse 'experience' këtu është i panumërueshëm!)."
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex10",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe përgjigjen e hapit 3: Sikur ta refuzoja ofertën, ndoshta do të pendohesha më vonë.",
+      "acceptedEn": [
+        "If I turned down the offer, I might regret it later.",
+        "If I turned the offer down, I might regret it later.",
+        "If I refused the offer, I might regret it later.",
+        "If I rejected the offer, I might regret it later."
+      ],
+      "hintSq": "Përdor 'turned down' (ose 'refused') dhe 'might regret it later'.",
+      "errorTags": [],
+      "explanationSq": "'Might regret it' shpreh pikërisht pasojën e mundshme ('ndoshta do të pendohesha')."
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex11",
+      "kind": "multiple_choice",
+      "promptSq": "Besa të sugjeron t'i kërkosh kompanisë një bonus shpërnguljeje dhe ta provosh për dy vite. Cila mbyllje e përdor saktë 'sensible' (jo mikun e rremë 'sensitive') dhe Kushtoren e Dytë?",
+      "options": [
+        "That's a sensible idea—if they helped with the deposit, I'd sign!",
+        "That's a sensitive idea, so I will never speak to HR again.",
+        "If they would offer me a bonus, I rejected the whole contract.",
+        "Thank you for your help, the bus station closes at nine tonight."
+      ],
+      "correctIndex": 0,
+      "errorTags": [
+        "ALB_FALSE_FRIEND"
+      ],
+      "explanationSq": "'Sensible idea' = ide e arsyeshme (jo 'sensitive'!), dhe 'if they helped..., I'd sign' respekton Kushtoren e Dytë."
+    },
+    {
+      "id": "b1-u02-l03d-speaking-ex12",
+      "kind": "translate_sq_en",
+      "promptSq": "Përkthe frazën kyçe të bisedës: Do të mund të ndërtoja kursime të qëndrueshme sikur të buxhetoja me kujdes.",
+      "acceptedEn": [
+        "I could build solid savings if I budgeted carefully.",
+        "I could build steady savings if I budgeted carefully.",
+        "If I budgeted carefully, I could build solid savings.",
+        "If I budgeted carefully, I could build steady savings."
+      ],
+      "hintSq": "Përdor 'could build solid/steady savings' + 'if I budgeted carefully'.",
+      "errorTags": [
+        "ALB_UNCOUNTABLE"
+      ],
+      "explanationSq": "'Savings' përdoret gjithmonë në shumës, dhe kur 'if' vjen e dyta nuk vendoset presje."
+    }
+  ]
+}
