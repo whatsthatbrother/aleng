@@ -16,7 +16,8 @@ import {
   useGuestState,
   type AccentPref,
 } from "@/lib/progress/guest-store";
-import { completeLessonAction } from "./actions";
+import { getBasePath } from "@/lib/base-path";
+import type { CompleteLessonResult } from "./actions";
 import {
   requestAiTutorFeedback,
   type AiTutorFeedback,
@@ -158,6 +159,7 @@ export function LessonPlayer({
   const [mistakes, setMistakes] = useState<RecordedMistake[]>([]);
   const [answersById, setAnswersById] = useState<Record<string, unknown>>({});
   const [isSaving, setIsSaving] = useState(false);
+  const [saveError, setSaveError] = useState<string | null>(null);
   const [aiExplain, setAiExplain] = useState<AiTutorFeedback | null>(null);
   const [aiExplainError, setAiExplainError] = useState<string | null>(null);
   const [isAiExplainLoading, setIsAiExplainLoading] = useState(false);
@@ -287,12 +289,26 @@ export function LessonPlayer({
     ];
 
     setIsSaving(true);
+    setSaveError(null);
     try {
       if (isAuthenticated) {
-        const res = await completeLessonAction({
-          lessonId: lesson.id,
-          answers: answersById,
+        const resp = await fetch(`${getBasePath()}/api/lesson/complete`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            lessonId: lesson.id,
+            answers: answersById,
+          }),
         });
+        if (!resp.ok) {
+          const errBody = (await resp.json().catch(() => null)) as {
+            error?: string;
+          } | null;
+          throw new Error(
+            errBody?.error || "Nuk u ruajt progresi në server. Provo sërish."
+          );
+        }
+        const res = (await resp.json()) as CompleteLessonResult;
         setSummaryData({
           accuracyPercent: res.accuracyPercent,
           xpEarned: res.xpEarned,
@@ -323,6 +339,12 @@ export function LessonPlayer({
         });
       }
       setStage("summary");
+    } catch (err) {
+      setSaveError(
+        err instanceof Error && err.message
+          ? err.message
+          : "Nuk u lidh me serverin për të ruajtur progresin. Rifresko faqen ose provo sërish."
+      );
     } finally {
       setIsSaving(false);
     }
@@ -347,6 +369,7 @@ export function LessonPlayer({
     setCorrectCount(0);
     setMistakes([]);
     setAnswersById({});
+    setSaveError(null);
     setSummaryData(null);
   };
 
@@ -650,6 +673,12 @@ export function LessonPlayer({
                       )}
                     </div>
                   </div>
+
+                  {saveError && (
+                    <p className="rounded-lg border border-rose-500/40 bg-rose-500/10 px-3 py-2 text-xs font-medium text-rose-700 dark:text-rose-300">
+                      {saveError}
+                    </p>
+                  )}
 
                   <Button
                     type="button"
