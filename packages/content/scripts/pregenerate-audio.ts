@@ -5,6 +5,8 @@ import { Mp3Encoder } from "@breezystack/lamejs";
 import { createClient } from "@supabase/supabase-js";
 import {
   getAllDialogues,
+  getAllReadings,
+  getDictations,
   getFinalExam,
   getUnitsForLevel,
   type CefrLevel,
@@ -66,6 +68,18 @@ function collectTextsForLevel(level: CefrLevel): string[] {
     for (const line of dlg.transcript) {
       if (line.textEn?.trim()) texts.add(line.textEn.trim());
     }
+  }
+
+  for (const rdg of getAllReadings()) {
+    if (rdg.cefr !== level) continue;
+    for (const p of rdg.paragraphs) {
+      if (p.textEn?.trim()) texts.add(p.textEn.trim());
+    }
+  }
+
+  for (const dict of getDictations()) {
+    if (dict.cefr !== level) continue;
+    if (dict.sentenceEn?.trim()) texts.add(dict.sentenceEn.trim());
   }
 
   const exam = getFinalExam(level);
